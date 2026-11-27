@@ -217,7 +217,8 @@ def post(row, body):
         raise LLMError("返回的不是 JSON") from None
     try:
         choice = data["choices"][0]
-        content = choice["message"].get("content") or ""
+        # Some relays (e.g. lanyiapi) put content straight on the choice, without a "message" object.
+        content = (choice["message"] if "message" in choice else choice).get("content") or ""
     except (KeyError, IndexError, TypeError, AttributeError):
         raise LLMError("返回格式不对：" + json.dumps(data, ensure_ascii=False)[:300]) from None
     if not content.strip() and choice.get("finish_reason") == "length":

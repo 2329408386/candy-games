@@ -1897,6 +1897,15 @@ def test_post_explains_thinking_model_out_of_tokens(monkeypatch):
     assert "最大输出 token" in str(e.value) and not e.value.retry
 
 
+def test_post_reads_content_without_message_object(monkeypatch):
+    import io, urllib.request
+
+    answer = b'{"choices": [{"role": "assistant", "content": "\xe4\xbd\xa0\xe5\xa5\xbd"}], "usage": {"prompt_tokens": 56, "completion_tokens": 2}}'
+    monkeypatch.setattr(urllib.request, "urlopen", lambda req, timeout: io.BytesIO(answer))
+    row = {"base_url": "https://x/v1", "key_enc": llm.encrypt_key("sk-1"), "timeout": 5, "provider_id": 998, "concurrency": 1}
+    assert llm.post(row, {"model": "claude-haiku-5-5", "messages": []}) == ("你好", 56, 0, 2)
+
+
 def test_miswritten_characters_helpers():
     page = grading.parse_ocr({"title": "〔暖|x〕冬", "lines": [
         {"text": "今天很〔暖|日字旁写成了目字旁〕和，〔真｜少一横〕好。", "box": [1, 1, 900, 60], "para": True},
