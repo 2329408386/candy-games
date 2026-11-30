@@ -1,13 +1,13 @@
 # candy-games：语文 / 数学 / 英语小游戏 + 语文老师工作台
 
-一个服务同时提供四个站点（语文、数学的网址与合并前完全一致）：
+一个服务同时提供四个站点（语文、数学的网址与合并前完全一致）。域名 `ihuixue.com.cn`（及 `www.`）和 IP `39.106.16.99` 都可访问，http 与 https 都可用：
 
 | 站点 | 网址 | 后台 |
 |---|---|---|
-| 语文 | `http://39.106.16.99/` | `/admin` |
-| 数学 | `http://39.106.16.99/math/` | `/math/admin` |
-| 英语 | `http://39.106.16.99/english/` | `/english/admin` |
-| 语文老师工作台 | `http://39.106.16.99/workspace/chinese/` | `/workspace/chinese/admin` |
+| 语文 | `https://ihuixue.com.cn/` | `/admin` |
+| 数学 | `https://ihuixue.com.cn/math/` | `/math/admin` |
+| 英语 | `https://ihuixue.com.cn/english/` | `/english/admin` |
+| 语文老师工作台 | `https://ihuixue.com.cn/workspace/chinese/` | `/workspace/chinese/admin` |
 
 后台只有一个管理员账号、一个密码：在 `/admin/login` 登录一次，四个后台和统计页（`/admin/stats`）都能直接进入，每个后台页面顶部都有同一套导航（统计、语文、数学、英语、工作台、用户建议、模型设置、修改密码、退出）。登录状态存在独立的 Cookie `candy_admin` 里（路径 `/`，签名密钥由 `CHINESE_SECRET` 派生，四个站点都认），管理员记录是 `admin` 表里 `site='all'` 那一行。
 

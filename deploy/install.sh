@@ -3,7 +3,7 @@
 #   install.sh activate <release>   install that release and switch to it (rolls back if unhealthy)
 #   install.sh rollback             switch to the release before the current one
 #   install.sh status               show the running revision and the kept releases
-#   install.sh cert                 first issue of the Let's Encrypt IP certificate (https); renewals run from a timer
+#   install.sh cert                 (re)issues the Let's Encrypt certificate for the IP and $DOMAINS; renewals run from a timer
 # Layout: /opt/candy-games/releases/<time>-<sha>/  code, one per deploy (the newest $KEEP are kept)
 #         /opt/candy-games/venvs/<hash>/           virtualenvs, shared by releases with the same requirements.txt
 #         /opt/candy-games/current, venv           symlinks to the running release and its virtualenv
@@ -13,6 +13,7 @@ DATA=/var/lib/candy-games
 KEEP=5
 CERT=/etc/letsencrypt/live/candy-games
 IP=39.106.16.99
+DOMAINS="ihuixue.com.cn www.ihuixue.com.cn"
 
 running() { basename "$(readlink -f $APP/current)"; }
 releases() { ls -1 $APP/releases | sort; }
@@ -152,10 +153,11 @@ cert)
     [ -x /opt/certbot/bin/certbot ] || { echo "请先安装 certbot 到 /opt/certbot" >&2; exit 1; }
     install -d -m 755 /var/www/acme
     /opt/certbot/bin/certbot certonly --non-interactive --agree-tos --register-unsafely-without-email \
-        --cert-name candy-games --webroot -w /var/www/acme --ip-address $IP --preferred-profile shortlived
+        --cert-name candy-games --webroot -w /var/www/acme --ip-address $IP $(printf -- "-d %s " $DOMAINS) \
+        --preferred-profile shortlived
     install_config "$APP/current" || true
     systemctl reload nginx
-    echo "https 已启用：https://$IP/"
+    echo "https 已启用：https://$IP/ $(printf "https://%s/ " $DOMAINS)"
     ;;
 status)
     echo "运行中：$(running)（提交 $(cat $APP/current/REVISION)）"
