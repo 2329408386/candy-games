@@ -1,0 +1,113 @@
+{% extends 'base.html' %}
+{% block title %}作文批改 · 语文小游戏{% endblock %}
+{% block content %}
+  <link rel="stylesheet" href="{{workbench_asset('essay.css')}}">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <defs><symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol></defs>
+  </svg>
+  <div class="section-heading essay-heading">
+    <div>
+      <h1>作文批改</h1>
+      <p>拍下写好的作文，老师用红笔批在原稿上：错别字、好词好句、修改建议，一看就懂。</p>
+    </div>
+    <a class="button secondary" href="{{url_for('home', year=year, term=term)}}#games-heading">返回游戏</a>
+  </div>
+  <form class="grade-picker" method="get" action="{{url_for('game_essay')}}">
+    <div>
+      <label for="year">选择年级</label><select id="year" name="year" onchange="this.form.submit()">{% for y in range(1,7) %}
+        <option value="{{y}}" {% if y==year %}selected{% endif %}>{{grade_names[y-1]}}年级</option>{% endfor %}</select>
+    </div>
+    <div>
+      <label for="term">选择学期</label><select id="term" name="term" onchange="this.form.submit()">
+        <option value="1" {% if term==1 %}selected{% endif %}>上册</option>
+        <option value="2" {% if term==2 %}selected{% endif %}>下册</option>
+      </select>
+    </div>
+    <button class="secondary">切换</button>
+  </form>
+
+  {% set left = total - used %}
+  <div class="notice essay-standing{{' error' if left <= 0 and not trial_open}}" role="status">
+    {% if left > 0 %}
+      {{grades[scope]}}：还可以批改 <strong>{{left}}</strong> 篇（共 {{total}} 篇，每买一组 {{per_group}} 篇）
+    {% elif trial_open %}
+      {% if total %}{{grades[scope]}}的 {{total}} 篇已经用完。{% elif license %}你的授权码不包含{{grades[scope]}}。{% endif %}这台设备可以<strong>免费试批 1 篇</strong>。
+      <button type="button" class="text-button inline-link" data-contact>获取授权码</button>
+    {% else %}
+      {% if total %}{{grades[scope]}}的 {{total}} 篇作文批改已经用完。{% else %}免费试批已经用过了。{% endif %}买了{{grades[scope]}}的授权码，每买一组可以批改 {{per_group}} 篇。
+      <button type="button" class="text-button inline-link" data-contact>获取授权码</button>
+    {% endif %}
+  </div>
+
+  {% if left > 0 or trial_open %}
+  <section class="panel essay-panel">
+    <form id="essay-form" class="wb-form">
+      <input type="hidden" name="year" value="{{year}}"><input type="hidden" name="term" value="{{term}}">
+      <label>作文题目
+        <select name="unit" id="essay-unit">
+          {% for u in units %}<option value="{{loop.index0}}">{{u.unit}}　{{u.topic}}</option>{% endfor %}
+          <option value="">自己出题目</option>
+        </select>
+      </label>
+      {% for u in units %}
+        <div class="essay-unit-info" data-unit="{{loop.index0}}" hidden>
+          <p><strong>《{{u.topic}}》</strong>{% for gname in u.genres %}<span class="tag">{{gname}}</span>{% endfor %}</p>
+          <p class="muted">{{u.intro}}</p>
+          <details><summary>写作要求</summary><p class="muted essay-req">{{u.requirement}}</p></details>
+        </div>
+      {% endfor %}
+      <div class="essay-own" hidden>
+        <label>题目（可不填）<input name="title" maxlength="40" placeholder="例如 我的植物朋友"></label>
+        <label>文体<select name="genre"><option value="">不指定</option>{% for gname in genres %}<option>{{gname}}</option>{% endfor %}</select></label>
+      </div>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" class="tab active" data-tab="photo" aria-selected="true"><svg><use href="#i-camera"/></svg>拍照</button>
+        <button type="button" role="tab" class="tab" data-tab="typed" aria-selected="false"><svg><use href="#i-pen"/></svg>打字</button>
+      </div>
+      <div data-pane="photo">
+        <div class="photo-picker" data-max="{{max_photos}}">
+          <div class="photo-list"></div>
+          <label class="photo-add">
+            <svg><use href="#i-camera"/></svg>
+            <span>拍照或选照片</span>
+            <small><strong>一页拍一张</strong>（最多 {{max_photos}} 张），按顺序拍。拍正、拍全、光线亮一点。</small>
+            <input type="file" accept="image/*" multiple hidden>
+          </label>
+        </div>
+      </div>
+      <div data-pane="typed" hidden><label>作文正文<textarea name="text" rows="12" placeholder="把作文写在这里，至少 20 个字"></textarea></label></div>
+      <p class="wb-error" role="alert"></p>
+      <button>交给老师批改{% if left <= 0 %}（免费试批）{% endif %}</button>
+    </form>
+  </section>
+  {% endif %}
+
+  {% if mine %}
+  <section class="essay-mine">
+    <h2>我的作文</h2>
+    <ul>
+      {% for m in mine %}
+        <li><a href="{{url_for('game_essay_result', sid=m.id)}}"><strong>《{{m.name}}》</strong>
+          <span class="muted">{{grades.get(m.scope, '')}}{{' · 免费试批' if m.trial}} · {{m.created_at|essay_moment}}</span>
+          <span class="essay-state">{% if m.status == 'published' and m.review %}{{m.review.total}} 分 · {{m.review.level}}{% elif m.status == 'failed' %}{{fails[m.fail][0] if m.fail in fails else '没批完'}}{% else %}{{student_status.get(m.status, '')}}{% endif %}</span></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  <script>window.WB_CSRF={{url_for('csrf_token')|tojson}};</script>
+  <script src="{{workbench_asset('essay.js')}}"></script>
+  <script>
+    (function () {
+      const form = document.getElementById('essay-form');
+      if (!form) return;
+      const unit = document.getElementById('essay-unit');
+      const show = () => {
+        form.querySelectorAll('.essay-unit-info').forEach((el) => (el.hidden = el.dataset.unit !== unit.value));
+        form.querySelector('.essay-own').hidden = unit.value !== '';
+      };
+      unit.addEventListener('change', show);
+      show();
+      WB.submitEssay(form, {{url_for('game_essay_submit')|tojson}}, WB.photoPicker(form.querySelector('.photo-picker')), (answer) => location.assign(answer.url));
+    })();
+  </script>
+{% endblock %}

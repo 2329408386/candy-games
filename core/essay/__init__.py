@@ -27,15 +27,11 @@ bound browsers (with 最近使用, kept by touch_device) and may unbind them.
 Students never read "AI" or "模型": their pages and the status API they poll speak of the teacher marking the work
 (STUDENT_STATUS); why a job waits (HOLDS) is shown to teachers only.
 
-Trial. Without a license, each browser may try 作文批改 once, the whole way through: 开始试用 creates a real teacher
-license bound to this browser (ess_trials; buyer 免费试用) with 作文批改 for TRIAL_DAYS days, TRIAL_STUDENTS students
-and TRIAL_ESSAYS essays in all (not per month); it may set one assignment (TRIAL_ASSIGNMENTS). Everything else — the
-class, students signing in, grading, export — is the normal flow. Pressing 开始试用 again on the same browser signs
-back in to its trial. trial_check() (trials table, game "essay-class") limits one per browser, a few per network a
-day and trial_daily() across the site. When the teacher buys, the admin converts the trial in place (后台授权详情
-「转为正式」, admin.trial_convert): the ess_trials row goes, quota, expiry and buyer are set, and the class, students and
-essays stay; the browser still counts as having had its trial. Earlier trials graded one essay under a hidden class of license 0; their
-results can still be viewed (session["trial_essay"]).
+Trial. Without a license, each browser may have one essay graded (试批 1 篇, /teacher/trial/essay): it is a 单篇批改
+(solo.py, filed under a hidden class of license 0) and its result is shown on the trial page (session["trial_essay"]).
+trial_check() (trials table, game "essay") limits one per browser, a few per network a day and trial_daily() across
+the site; a browser that had the earlier full trial account (game "essay-class", accounts disabled since) counts as
+having tried. The 语文小游戏 site grades single essays the same way (solo.py).
 
 Module map: llm.py (configurable OpenAI-compatible models), grading.py (prompts and validation), worker.py,
 features.py, admin.py (模型设置, quotas and feature expiry in the back office); pages are in sites/teacher/templates.
@@ -67,11 +63,8 @@ PHOTO_BYTES = 8 * 1024 * 1024
 PHOTO_SIDE = 2000
 TRIAL_DAILY = 50
 TRIAL_PER_IP = 3
-TRIAL_GAME = "essay-class"  # trials.game of the full trial (the old one-essay trial used "essay")
-TRIAL_DAYS = 7
-TRIAL_STUDENTS = 70
-TRIAL_ESSAYS = 80
-TRIAL_ASSIGNMENTS = 1
+TRIAL_GAME = "essay"  # trials.game of the one-essay trial
+TRIAL_GAMES = ("essay", "essay-class")  # either means this browser has tried (essay-class: the earlier full trial)
 BUSY = ("queued", "grading")
 STATUS = {"queued": "排队批改中", "grading": "AI 批改中", "review": "等老师审核", "published": "已发布", "failed": "批改失败"}
 STUDENT_STATUS = {"queued": "老师批改中", "grading": "老师批改中", "review": "老师正在看", "published": "老师批好了", "failed": "老师还没批完，可以重新交一次"}
@@ -110,7 +103,16 @@ HOLDS = {
 }
 
 
+NO_TOPIC = "试用"  # an assignment title meaning "no topic given" (grading.topic_of leaves it out)
+
+
 # ---- helpers ----
+def current_term(now=None):
+    """上册 or 下册 for today (Beijing time): 下册 from February to July."""
+    month = time.gmtime(int(now if now is not None else time.time()) + BEIJING).tm_mon
+    return "下册" if 2 <= month <= 7 else "上册"
+
+
 def month_start(now=None):
     local = time.gmtime(int(now if now is not None else time.time()) + BEIJING)
     return calendar.timegm((local.tm_year, local.tm_mon, 1, 0, 0, 0)) - BEIJING
@@ -135,32 +137,15 @@ def students_used(lid):
 
 
 def monthly_used(lid):
-    """Essays handed in this month (a trial: since it started, its quota is for the whole trial). One that failed on a
-    photo problem (FAILS) is not counted, as it is not an attempt either."""
+    """Essays handed in this month. One that failed on a photo problem (FAILS) is not counted, as it is not an attempt
+    either."""
     marks = ",".join("?" * len(FAILS))
     return db().execute(
         "SELECT count(*) FROM ess_submissions s JOIN ess_assignments a ON a.id=s.assignment_id"
         " JOIN ess_classes c ON c.id=a.class_id WHERE c.license_id=? AND s.created_at>=?"
         f" AND NOT (s.status='failed' AND s.fail IN ({marks}))",
-        (lid, 0 if is_trial(lid) else month_start(), *FAILS),
+        (lid, month_start(), *FAILS),
     ).fetchone()[0]
-
-
-def is_trial(lid):
-    cache = g.setdefault("trial_lids", {})
-    if lid not in cache:
-        cache[lid] = bool(db().execute("SELECT 1 FROM ess_trials WHERE license_id=?", (lid,)).fetchone())
-    return cache[lid]
-
-
-def trial_info(lid):
-    """For the trial banner: days left (None once over), essays used and the limit."""
-    info = features.describe(features.rows(db(), lid).get("essay"))
-    return {
-        "days": info["days"] if info["state"] in ("active", "soon") else None,
-        "used": monthly_used(lid),
-        "limit": quota(lid)["monthly"],
-    }
 
 
 def trial_daily():
@@ -180,25 +165,39 @@ def touch_device(lid):
     devices.touch(lid)
 
 
-# ---- trials: each browser may try each feature once ----
-def trial_used(game):
-    return bool(db().execute("SELECT 1 FROM trials WHERE site='teacher' AND device_hash=? AND game=?", (device_hash(), game)).fetchone())
+# ---- trials: each browser may have one essay graded free (here and, per site, on 语文小游戏: solo.py) ----
+def trial_used(games=TRIAL_GAMES):
+    marks = ",".join("?" * len(games))
+    return bool(
+        db().execute(
+            f"SELECT 1 FROM trials WHERE site=? AND device_hash=? AND game IN ({marks})", (site().key, device_hash(), *games)
+        ).fetchone()
+    )
 
 
-def trial_check(game, name):
-    """None when this browser may start a trial of the feature now, else the error response."""
-    if trial_used(game):
-        return error(f"这台设备已经试用过{name}了。输入授权码就能继续使用。", 403)
-    today = db().execute("SELECT count(*) FROM trials WHERE site='teacher' AND game=? AND started_at>=?", (game, day_start())).fetchone()[0]
+def trial_check(games=TRIAL_GAMES):
+    """None when this browser may have its free essay graded now, else the error response. Call it before taking the
+    write lock (limited() commits)."""
+    if trial_used(games):
+        return error("这台设备已经免费试批过一篇了。输入授权码就能继续使用。", 403)
+    today = db().execute(
+        "SELECT count(*) FROM trials WHERE site=? AND game=? AND started_at>=?", (site().key, TRIAL_GAME, day_start())
+    ).fetchone()[0]
     if today >= trial_daily():
-        return error("今天的免费试用名额已经用完了，请明天再来", 429)
-    if limited("trial_" + game, TRIAL_PER_IP, 86400):
-        return error("今天这个网络已经试用过好几次了，请明天再来", 429)
+        return error("今天的免费试批名额已经用完了，请明天再来", 429)
+    if limited("trial_" + TRIAL_GAME, TRIAL_PER_IP, 86400):
+        return error("今天这个网络已经试批过好几次了，请明天再来", 429)
     return None
 
 
-def record_trial(game):
-    db().execute("INSERT INTO trials(site,device_hash,game,started_at) VALUES('teacher',?,?,?)", (device_hash(), game, int(time.time())))
+def record_trial():
+    """Marks this browser's free essay as used; False when it already was (the caller holds the write lock)."""
+    return bool(
+        db().execute(
+            "INSERT OR IGNORE INTO trials(site,device_hash,game,started_at) VALUES(?,?,?,?)",
+            (site().key, device_hash(), TRIAL_GAME, int(time.time())),
+        ).rowcount
+    )
 
 
 def pending_reviews(lid):
@@ -543,7 +542,7 @@ def create_submission(assignment, student_id, title, text, source, photos=None, 
     if check_quota:
         lid = d.execute("SELECT license_id FROM ess_classes WHERE id=?", (assignment["class_id"],)).fetchone()[0]
         if monthly_used(lid) >= quota(lid)["monthly"]:
-            raise ValueError("试用的批改篇数已经用完了" if is_trial(lid) else "本月的批改篇数已经用完，请联系老师")
+            raise ValueError("本月的批改篇数已经用完，请联系老师")
     now = int(time.time())
     sid = d.execute(
         "INSERT INTO ess_submissions(assignment_id,student_id,attempt,source,title,text,status,created_at) VALUES(?,?,?,?,?,?,'queued',?)",
@@ -563,17 +562,19 @@ def state_payload(row, for_student=False):
     return {"status": row["status"], "label": label, "hold": HOLDS.get(row["hold"], "")}
 
 
-def redpen_data(sub, review, show_score=True):
+def redpen_data(sub, review, show_score=True, image_url=None):
     """What static/redpen.js draws: the photos with each recognised line's place, or (typed essays, photos without
-    usable places) the text on squared paper; the marks and the short comments."""
+    usable places) the text on squared paper; the marks and the short comments. image_url(iid): a photo's address
+    (default: the workbench's)."""
+    image_url = image_url or (lambda iid: url_for("essay_image", iid=iid))
     pages = [
-        {"src": url_for("essay_image", iid=r["id"]), "w": r["w"], "h": r["h"], "lines": json.loads(r["lines"]) if r["lines"] else []}
+        {"src": image_url(r["id"]), "w": r["w"], "h": r["h"], "lines": json.loads(r["lines"]) if r["lines"] else []}
         for r in images_of(sub["id"])
     ]
     on_photo = bool(pages) and all(p["lines"] for p in pages)
     return {
         "text": sub["text"],
-        "title": sub["title"] or sub["assignment_title"],
+        "title": sub["title"] or (sub["assignment_title"] if sub["assignment_title"] != NO_TOPIC else ""),
         "pages": pages,
         "onPhoto": on_photo,
         "marks": [{k: m[k] for k in ("type", "start", "end", "fix", "note")} for m in review["marks"]],
@@ -606,7 +607,6 @@ def register_essay(app):
         essay_quota=quota,
         essay_students_used=students_used,
         essay_monthly_used=monthly_used,
-        essay_is_trial=is_trial,
         essay_default_students=DEFAULT_STUDENTS,
         essay_default_monthly=DEFAULT_MONTHLY,
         workbench_features=lambda lid: features.overview(db(), lid),
@@ -627,8 +627,7 @@ def register_essay(app):
             me["classes"] = db().execute(
                 "SELECT count(*) FROM ess_classes WHERE license_id=? AND archived_at IS NULL", (row["id"],)
             ).fetchone()[0]
-            me["trial"] = dict(trial_info(row["id"]), id=row["id"]) if is_trial(row["id"]) else None
-            me["feedback_unread"] = 0 if me["trial"] else user_feedback.unread(row["id"])
+            me["feedback_unread"] = user_feedback.unread(row["id"])
         return {
             "side": side,
             "me_teacher": me if row else None,
@@ -959,12 +958,11 @@ def register_pages(app):
             return redirect(url_for("teacher_home"))
         classes = class_rows(row["id"])
         chosen = request.args.get("class", type=int)
-        month = time.gmtime(time.time() + BEIJING).tm_mon
         return render_template(
             "essay_new.html",
             classes=classes,
             units=UNITS,
-            term="下册" if 2 <= month <= 7 else "上册",
+            term=current_term(),
             chosen=chosen if any(c["id"] == chosen for c in classes) else (classes[0]["id"] if classes else None),
             feature=features.describe(features.rows(db(), row["id"]).get("essay")),
         )
@@ -1483,12 +1481,6 @@ def register_teacher_api(app):
     def assignment_create(row, cid):
         own_class(cid, row["id"])
         features.require(db(), row["id"], "essay")
-        if is_trial(row["id"]):
-            made = db().execute(
-                "SELECT count(*) FROM ess_assignments a JOIN ess_classes c ON c.id=a.class_id WHERE c.license_id=?", (row["id"],)
-            ).fetchone()[0]
-            if made >= TRIAL_ASSIGNMENTS:
-                raise ValueError(f"试用只能布置 {TRIAL_ASSIGNMENTS} 次作文，输入授权码后可以继续布置")
         f = assignment_fields(payload())
         aid = db().execute(
             "INSERT INTO ess_assignments(class_id,title,intro,requirement,genre,min_chars,due_at,auto_publish,created_at)"
@@ -1606,7 +1598,7 @@ def register_teacher_api(app):
             raise ValueError(f"这次作业已经用满 {MAX_ATTEMPTS} 次（学生提交和再次检视合计），不能再检视")
         features.require(d, sub["license_id"], "essay")
         if monthly_used(sub["license_id"]) >= quota(sub["license_id"])["monthly"]:
-            raise ValueError("试用的批改篇数已经用完了" if is_trial(sub["license_id"]) else "本月的批改篇数已经用完")
+            raise ValueError("本月的批改篇数已经用完")
         now = int(time.time())
         new_id = d.execute(
             "INSERT INTO ess_submissions(assignment_id,student_id,attempt,source,title,text,writing,status,created_at,recheck_of,shapes)"
@@ -1735,49 +1727,7 @@ def register_student_api(app):
         return jsonify(ok=True, id=sid, state=url_for("submission_state", sid=sid, **{"as": "student"}))
 
 
-# ---- trial: a temporary teacher account per browser, for one whole assignment ----
-def trial_of_this_device():
-    """The license id of this browser's trial when it can still sign in to it, else None."""
-    from core.app import digest
-
-    token = session.get("device")
-    if not token:
-        return None
-    row = db().execute(
-        "SELECT t.license_id FROM ess_trials t JOIN licenses l ON l.site='teacher' AND l.id=t.license_id"
-        " JOIN devices v ON v.site='teacher' AND v.license_id=t.license_id AND v.token_hash=?"
-        " WHERE t.device_hash=? AND l.enabled=1 AND l.archived_at IS NULL ORDER BY t.license_id DESC LIMIT 1",
-        (digest(token), digest(token)),
-    ).fetchone()
-    return row[0] if row else None
-
-
-def create_trial_license(d, now):
-    """A teacher license for this browser's trial (the caller holds the write lock); returns its id."""
-    from core.app import digest, group_map
-
-    token = session["device"]
-    lid = d.execute("SELECT coalesce(max(id),0)+1 FROM licenses WHERE site='teacher'").fetchone()[0]
-    while True:
-        key = "".join(secrets.choice(KEY_ALPHABET) for _ in range(16))
-        if not d.execute("SELECT 1 FROM licenses WHERE site='teacher' AND key_hash=?", (digest(key),)).fetchone():
-            break
-    d.execute(
-        "INSERT INTO licenses(site,id,key_hash,games,buyer,assigned_at,created_at,device_limit) VALUES('teacher',?,?,'[]',?,?,?,1)",
-        (lid, digest(key), "免费试用 " + time.strftime("%Y-%m-%d", time.gmtime(now + BEIJING)), now, now),
-    )
-    d.execute("INSERT INTO license_keys(site,license_id,code) VALUES('teacher',?,?)", (lid, key))
-    d.executemany("INSERT INTO license_groups(site,license_id,group_id) VALUES('teacher',?,?)", [(lid, gid) for gid in group_map()])
-    features.grant(d, lid, "essay", TRIAL_DAYS, started=True, now=now)
-    d.execute("INSERT INTO ess_quota(license_id,students,monthly) VALUES(?,?,?)", (lid, TRIAL_STUDENTS, TRIAL_ESSAYS))
-    d.execute(
-        "INSERT INTO devices(site,license_id,token_hash,label,created_at,last_seen) VALUES('teacher',?,?,?,?,?)",
-        (lid, digest(token), request.user_agent.string[:200], now, now),
-    )
-    d.execute("INSERT INTO ess_trials(license_id,device_hash,created_at) VALUES(?,?,?)", (lid, digest(token), now))
-    return lid
-
-
+# ---- trial: one essay per browser without a license ----
 def register_trial(app):
     @app.get("/teacher/trial/essay")
     def trial_page():
@@ -1785,7 +1735,6 @@ def register_trial(app):
         if row and features.active(db(), row["id"], "essay"):
             return redirect(url_for("essay_home"))
         csrf()
-        # A result of the earlier one-essay trial stays viewable.
         sid = session.get("trial_essay")
         sub = sid and db().execute(SUBMISSION_SQL + " WHERE s.id=?", (sid,)).fetchone()
         final = None
@@ -1794,29 +1743,36 @@ def register_trial(app):
             final = review["final"] or review["ai"]
         return render_template(
             "trial.html",
+            sub=sub or None,
             final=final,
-            redpen=redpen_data(sub, final) if final else None,
-            mine=bool(trial_of_this_device()),
-            used=trial_used(TRIAL_GAME),
-            days=TRIAL_DAYS,
-            students=TRIAL_STUDENTS,
-            essays=TRIAL_ESSAYS,
+            redpen=dict(redpen_data(sub, final), student="") if final else None,
+            used=trial_used(),
+            max_photos=MAX_PHOTOS,
         )
 
-    @app.post("/api/trial/essay/start")
-    def trial_start_essay():
-        """Signs this browser in to its trial account, creating it the first time."""
-        lid = trial_of_this_device()
-        if not lid:
-            problem = trial_check(TRIAL_GAME, "作文批改")
-            if problem:
-                return problem
-            d = db()
-            d.execute("BEGIN IMMEDIATE")
-            now = int(time.time())
-            lid = create_trial_license(d, now)
-            record_trial(TRIAL_GAME)
-            d.commit()
-        session["license"] = lid
-        session.permanent = True
-        return jsonify(ok=True, url=url_for("teacher_home"))
+    @app.post("/api/trial/essay")
+    def trial_submit():
+        from . import solo
+
+        try:
+            data = payload()
+            year = int_field(data, "grade", 1, 6, "年级")
+            topic = solo.topic_fields(data, year)
+            photos = submission_photos()
+        except ValueError as e:
+            return error(str(e))
+        problem = trial_check()
+        if problem:
+            return problem
+        d = db()
+        d.execute("BEGIN IMMEDIATE")
+        try:
+            if not record_trial():
+                raise ValueError("这台设备已经免费试批过一篇了。输入授权码就能继续使用。")
+            sid = solo.create_solo(year, topic, data.get("text"), photos, license_id=None, scope=str(year), trial=True)
+        except ValueError as e:
+            d.rollback()
+            return error(str(e))
+        d.commit()
+        session["trial_essay"] = sid
+        return jsonify(ok=True, id=sid, url=url_for("trial_page"))

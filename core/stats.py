@@ -74,25 +74,32 @@ def site_summary(key, since):
 
 def workbench_stats(since, first):
     d = db()
-    trial_ids = "SELECT license_id FROM ess_trials"
     teachers = d.execute(
-        "SELECT count(*) FROM licenses l WHERE l.site='teacher' AND l.archived_at IS NULL AND l.id NOT IN (" + trial_ids + ")"
+        "SELECT count(*) FROM licenses l WHERE l.site='teacher' AND l.archived_at IS NULL"
         " AND EXISTS(SELECT 1 FROM devices v WHERE v.site='teacher' AND v.license_id=l.id)"
     ).fetchone()[0]
     active = d.execute(
-        "SELECT count(DISTINCT license_id) FROM devices WHERE site='teacher' AND last_seen>=? AND license_id NOT IN ("
-        + trial_ids + ")",
+        "SELECT count(DISTINCT v.license_id) FROM devices v JOIN licenses l ON l.site=v.site AND l.id=v.license_id"
+        " WHERE v.site='teacher' AND v.last_seen>=? AND l.archived_at IS NULL",
         (since,),
     ).fetchone()[0]
     essays, students, writers = d.execute(
         "SELECT count(*),count(DISTINCT s.student_id),count(DISTINCT c.license_id) FROM ess_submissions s"
-        " JOIN ess_assignments a ON a.id=s.assignment_id JOIN ess_classes c ON c.id=a.class_id WHERE s.created_at>=?",
+        " JOIN ess_assignments a ON a.id=s.assignment_id JOIN ess_classes c ON c.id=a.class_id WHERE s.created_at>=? AND c.license_id!=0",
         (since,),
     ).fetchone()
     graded = d.execute("SELECT count(*) FROM ess_submissions WHERE graded_at>=?", (since,)).fetchone()[0]
     published = d.execute("SELECT count(*) FROM ess_submissions WHERE published_at>=?", (since,)).fetchone()[0]
-    assignments = d.execute("SELECT count(*) FROM ess_assignments WHERE created_at>=?", (since,)).fetchone()[0]
-    trials = d.execute("SELECT count(*) FROM ess_trials WHERE created_at>=?", (since,)).fetchone()[0]
+    assignments = d.execute(
+        "SELECT count(*) FROM ess_assignments a JOIN ess_classes c ON c.id=a.class_id WHERE a.created_at>=? AND c.license_id!=0", (since,)
+    ).fetchone()[0]
+    # 单篇批改 (core/essay/solo.py): the workbench's free 试批 and 语文小游戏's 作文批改 (paid / free).
+    solo = dict(
+        d.execute(
+            "SELECT site||':'||trial,count(*) FROM ess_solo WHERE created_at>=? GROUP BY site,trial", (since,)
+        ).fetchall()
+    )
+    trials = d.execute("SELECT count(*) FROM trials WHERE site='teacher' AND game='essay' AND started_at>=?", (since,)).fetchone()[0]
     cost = d.execute("SELECT coalesce(sum(cost),0) FROM ess_usage WHERE created_at>=?", (since,)).fetchone()[0]
     daily = dict(
         d.execute(
@@ -110,6 +117,8 @@ def workbench_stats(since, first):
         "published": published,
         "assignments": assignments,
         "trials": trials,
+        "game_essays": solo.get("chinese:0", 0),
+        "game_trials": solo.get("chinese:1", 0),
         "cost": cost,
         "daily": daily,
     }

@@ -1297,85 +1297,57 @@ def test_photo_waits_until_ocr_is_configured(models, klass, db):
     assert db.execute("SELECT hold FROM ess_submissions WHERE id=?", (sid,)).fetchone()[0] == "not_configured"
 
 
-def test_trial_runs_one_whole_assignment(models, db):
-    from core import essay
-
+def test_trial_grades_one_essay(models, db):
+    db.execute("DELETE FROM limits")
+    db.commit()
+    licenses = db.execute("SELECT count(*) FROM licenses WHERE site='teacher'").fetchone()[0]
     c = SiteClient("teacher")
     assert "/teacher/trial/essay" in c.get("/teacher/").get_data(as_text=True)
-    assert "开始试用" in c.get("/teacher/trial/essay").get_data(as_text=True)
-    r = jpost(c, "/api/trial/essay/start")
+    assert "开始批改" in c.get("/teacher/trial/essay").get_data(as_text=True)
+    r = jpost(c, "/api/trial/essay", {"grade": 4, "genre": "记事", "title": "快乐的一天", "text": ESSAY})
     assert r.status_code == 200, r.get_json()
-    lid = db.execute("SELECT max(license_id) FROM ess_trials").fetchone()[0]
-    lic = db.execute("SELECT * FROM licenses WHERE site='teacher' AND id=?", (lid,)).fetchone()
-    assert lic["buyer"].startswith("免费试用") and lic["device_limit"] == 1
-    assert tuple(db.execute("SELECT students,monthly FROM ess_quota WHERE license_id=?", (lid,)).fetchone()) == (essay.TRIAL_STUDENTS, essay.TRIAL_ESSAYS)
-    home = c.get("/teacher/").get_data(as_text=True)
-    assert "trial-banner" in home and "还剩 7 天" in home
-    # The normal flow: a class, students, one assignment; a second one is refused.
-    cid = jpost(c, "/api/classes", {"name": "试用班", "grade": 3}).get_json()["id"]
-    assert jpost(c, f"/api/classes/{cid}/students", {"names": "小红\n小蓝"}).get_json()["added"] == 2
-    aid = jpost(c, f"/api/classes/{cid}/assignments", {"title": "快乐的一天", "auto_publish": True}).get_json()["id"]
-    assert "只能布置 1 次" in jpost(c, f"/api/classes/{cid}/assignments", {"title": "再来"}).get_json()["error"]
-    jpost(c, f"/api/assignments/{aid}/delete")
-    assert "只能布置 1 次" in jpost(c, f"/api/classes/{cid}/assignments", {"title": "删了再来"}).get_json()["error"]
-    db.execute("UPDATE ess_assignments SET deleted_at=NULL WHERE id=?", (aid,))
-    db.commit()
-    s, _ = student_client(db, cid, "小红")
-    sid = jpost(s, f"/api/write/{aid}", {"text": ESSAY}).get_json()["id"]
+    sid = r.get_json()["id"]
+    solo = db.execute("SELECT * FROM ess_solo WHERE submission_id=?", (sid,)).fetchone()
+    assert (solo["site"], solo["trial"], solo["license_id"]) == ("teacher", 1, None)
+    a = db.execute("SELECT a.*,c.license_id,c.archived_at,c.grade FROM ess_assignments a JOIN ess_classes c ON c.id=a.class_id"
+                   " JOIN ess_submissions s ON s.assignment_id=a.id WHERE s.id=?", (sid,)).fetchone()
+    assert (a["title"], a["genre"], a["auto_publish"], a["license_id"], a["grade"]) == ("快乐的一天", "记事", 1, 0, 4) and a["archived_at"]
+    assert "data-poll" in c.get("/teacher/trial/essay").get_data(as_text=True)
     run_worker()
-    assert s.get(f"/student/essay/results/{sid}").status_code == 200
-    # The essay limit counts the whole trial, not the month.
-    db.execute("UPDATE ess_quota SET monthly=1 WHERE license_id=?", (lid,))
-    db.execute("UPDATE ess_submissions SET created_at=1 WHERE id=?", (sid,))
+    page = c.get("/teacher/trial/essay").get_data(as_text=True)
+    assert "window.REDPEN" in page and "觉得好用" in page
+    # No teacher account is made, and the browser has had its one essay.
+    assert db.execute("SELECT count(*) FROM licenses WHERE site='teacher'").fetchone()[0] == licenses
+    assert "已经免费试批" in jpost(c, "/api/trial/essay", {"grade": 3, "text": ESSAY}).get_json()["error"]
+    # A browser that had the earlier full trial account counts as having tried.
+    c2 = SiteClient("teacher")
+    sid2 = jpost(c2, "/api/trial/essay", {"grade": 3, "text": ESSAY}).get_json()["id"]
+    device = db.execute("SELECT device_hash FROM ess_solo WHERE submission_id=?", (sid2,)).fetchone()[0]
+    db.execute("UPDATE trials SET game='essay-class' WHERE site='teacher' AND device_hash=?", (device,))
     db.commit()
-    s2, _ = student_client(db, cid, "小蓝")
-    assert "试用的批改篇数已经用完" in jpost(s2, f"/api/write/{aid}", {"text": ESSAY}).get_json()["error"]
-    # Signed out, the same browser gets back into its trial; it cannot open a second one.
-    jpost(c, "/api/logout")
-    assert "回到我的试用" in c.get("/teacher/trial/essay").get_data(as_text=True)
-    assert jpost(c, "/api/trial/essay/start").status_code == 200
-    assert db.execute("SELECT count(*) FROM ess_trials WHERE license_id>=?", (lid,)).fetchone()[0] == 1
-    assert "trial-banner" in c.get("/teacher/").get_data(as_text=True)
-    # Another browser: the daily cap across the site.
+    assert jpost(c2, "/api/trial/essay", {"grade": 3, "text": ESSAY}).status_code == 403
+    # The daily cap across the site.
     db.execute("INSERT OR REPLACE INTO ess_meta VALUES('trial_daily','1')")
+    db.execute("DELETE FROM limits")
     db.commit()
-    assert "名额" in jpost(SiteClient("teacher"), "/api/trial/essay/start").get_json()["error"]
+    assert "名额" in jpost(SiteClient("teacher"), "/api/trial/essay", {"grade": 3, "text": ESSAY}).get_json()["error"]
     db.execute("DELETE FROM ess_meta WHERE key='trial_daily'")
     db.commit()
 
 
-def test_admin_converts_a_trial_and_keeps_its_data(models, db):
-    c = SiteClient("teacher")
-    assert jpost(c, "/api/trial/essay/start").status_code == 200
-    lid = db.execute("SELECT max(license_id) FROM ess_trials").fetchone()[0]
-    assert f"试用编号 {lid}" in c.get("/teacher/").get_data(as_text=True)
-    cid = jpost(c, "/api/classes", {"name": "试用班", "grade": 3}).get_json()["id"]
-    jpost(c, f"/api/classes/{cid}/students", {"names": "小红"})
-    jpost(c, f"/api/classes/{cid}/assignments", {"title": "快乐的一天"})
-    a = SiteClient("teacher")
-    a.login()
-    assert "转为正式" in a.get(f"/admin/licenses/{lid}").get_data(as_text=True)
-    assert "转为正式" not in a.get("/admin/licenses/2").get_data(as_text=True)
-    assert a.post("/admin/licenses/2/trial_convert", {"buyer": "x", "days": "365", "students": "60", "monthly": "300"}).status_code == 404
-    form = {"buyer": "王老师 订单 123", "days": "365", "students": "50", "monthly": "200"}
-    a.post(f"/admin/licenses/{lid}/trial_convert", dict(form, buyer=" "))
-    assert db.execute("SELECT 1 FROM ess_trials WHERE license_id=?", (lid,)).fetchone()
-    a.post(f"/admin/licenses/{lid}/trial_convert", form)
-    assert not db.execute("SELECT 1 FROM ess_trials WHERE license_id=?", (lid,)).fetchone()
+def test_full_trial_accounts_are_disabled(db):
+    from teacher_helpers import activate, make_teacher
+    from core import schema
+
+    lid, key = make_teacher(db, days=7, trial=True)
+    db.execute("DELETE FROM migrations WHERE name='disable_full_trials'")
+    schema.migrate(db)
+    db.commit()
     lic = db.execute("SELECT * FROM licenses WHERE site='teacher' AND id=?", (lid,)).fetchone()
-    assert lic["buyer"] == "王老师 订单 123"
-    assert tuple(db.execute("SELECT students,monthly FROM ess_quota WHERE license_id=?", (lid,)).fetchone()) == (50, 200)
-    expires = db.execute("SELECT expires_at FROM ws_entitlements WHERE license_id=? AND feature='essay'", (lid,)).fetchone()[0]
-    assert 364 * 86400 < expires - time.time() < 366 * 86400
-    assert db.execute("SELECT 1 FROM audit WHERE action='trial_convert' AND license_id=?", (lid,)).fetchone()
-    # The teacher carries on in the same browser: no banner, the class is still there, more assignments are allowed.
-    home = c.get("/teacher/").get_data(as_text=True)
-    assert "trial-banner" not in home
-    assert [r[0] for r in db.execute("SELECT name FROM ess_students WHERE class_id=?", (cid,))] == ["小红"]
-    assert jpost(c, f"/api/classes/{cid}/assignments", {"title": "第二次"}).get_json().get("id")
-    # This browser still cannot open another trial.
-    jpost(c, "/api/logout")
-    assert "已经试用过" in jpost(c, "/api/trial/essay/start").get_json()["error"]
+    assert lic["enabled"] == 0 and lic["archived_at"]
+    assert db.execute("SELECT enabled FROM licenses WHERE site='teacher' AND id=1").fetchone()[0] == 1
+    assert activate(key)[1].status_code == 403
+    assert not hasattr(essay, "create_trial_license")
 
 
 def test_corrections_that_cannot_be_right_are_dropped():
@@ -1571,7 +1543,7 @@ def test_migration_drops_lesson_data(tmp_path):
 def test_default_students_is_70_and_the_admin_may_set_more(db):
     import core.essay as essay
 
-    assert essay.DEFAULT_STUDENTS == essay.TRIAL_STUDENTS == 70
+    assert essay.DEFAULT_STUDENTS == 70
     a = SiteClient("teacher")
     a.login()
     a.post("/admin/licenses/2/essay_quota", {"students": "100", "monthly": "300"})

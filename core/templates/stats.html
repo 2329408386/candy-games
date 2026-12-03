@@ -64,7 +64,7 @@
         <div><span>{{ranges[span]}}活跃</span><strong>{{work.active}}</strong></div>
         <div><span>{{ranges[span]}}作文</span><strong>{{work.essays}}</strong></div>
       </div>
-      <p>{{work.students}} 名学生交作文 · 布置 {{work.assignments}} 次 · 试用 {{work.trials}} 位 · 模型花费 ¥{{'%.2f'|format(work.cost)}}</p>
+      <p>{{work.students}} 名学生交作文 · 布置 {{work.assignments}} 次 · 试批 {{work.trials}} 篇 · 语文小游戏作文 {{work.game_essays}} 篇（免费试批 {{work.game_trials}}） · 模型花费 ¥{{'%.2f'|format(work.cost)}}</p>
     </section>
   </div>
 
@@ -114,8 +114,8 @@
     </div>
     <div class="scroll" style="margin-top:18px">
       <table>
-        <thead><tr><th>{{workbench.title}}</th><th class="st-num">活跃老师</th><th class="st-num">交作文的老师</th><th class="st-num">学生</th><th class="st-num">交作文</th><th class="st-num">已批改</th><th class="st-num">已发布</th><th class="st-num">布置作文</th><th class="st-num">试用</th><th class="st-num">模型花费</th></tr></thead>
-        <tbody><tr><td class="st-name">作文批改</td><td class="st-num">{{work.active}}</td><td class="st-num">{{work.writers}}</td><td class="st-num">{{work.students}}</td><td class="st-num"><strong>{{work.essays}}</strong></td><td class="st-num">{{work.graded}}</td><td class="st-num">{{work.published}}</td><td class="st-num">{{work.assignments}}</td><td class="st-num">{{work.trials}}</td><td class="st-num">¥{{'%.2f'|format(work.cost)}}</td></tr></tbody>
+        <thead><tr><th>{{workbench.title}}</th><th class="st-num">活跃老师</th><th class="st-num">交作文的老师</th><th class="st-num">学生</th><th class="st-num">交作文</th><th class="st-num">已批改</th><th class="st-num">已发布</th><th class="st-num">布置作文</th><th class="st-num">试批</th><th class="st-num">小游戏作文</th><th class="st-num">模型花费</th></tr></thead>
+        <tbody><tr><td class="st-name">作文批改</td><td class="st-num">{{work.active}}</td><td class="st-num">{{work.writers}}</td><td class="st-num">{{work.students}}</td><td class="st-num"><strong>{{work.essays}}</strong></td><td class="st-num">{{work.graded}}</td><td class="st-num">{{work.published}}</td><td class="st-num">{{work.assignments}}</td><td class="st-num">{{work.trials}}</td><td class="st-num">{{work.game_essays}}+{{work.game_trials}}</td><td class="st-num">¥{{'%.2f'|format(work.cost)}}</td></tr></tbody>
       </table>
     </div>
     <p class="st-note">活跃老师按设备最后一次打开工作台的时间算；交作文的老师 = 这段时间有学生交了作文的老师。</p>

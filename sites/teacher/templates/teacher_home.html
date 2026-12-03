@@ -21,7 +21,7 @@
                 {% if f.state in ('active', 'soon') %}{% if f.days == 0 %}今天到期{% else %}剩余 <strong>{{f.days}}</strong> 天{% endif %} · <span class="nowrap">{{f.expires|date}} 到期</span>
                 {% elif f.state == 'expired' %}已于 {{f.expires|date}} 到期，请联系管理员续期
                 {% elif f.state == 'pending' %}已开通 {{f.days}} 天
-                {% else %}未开通 · 可以免费试用 1 次{% endif %}
+                {% else %}未开通 · 可以免费试批 1 篇{% endif %}
               </p>
             </div>
           </div>
@@ -30,7 +30,7 @@
             {% if f.key == 'essay' %}<p class="feature-meta">{% if pending %}<span class="badge">{{pending}}</span> 篇作文等审核{% elif not has_classes %}先在右上角「班级」里建班、添加学生{% else %}布置作文、审核批改{% endif %}</p>{% endif %}
             <span class="feature-go">进入 →</span>
           {% else %}
-            <span class="button secondary small">免费试用</span>
+            <span class="button secondary small">免费试批 1 篇</span>
           {% endif %}
         </a>
       {% endfor %}

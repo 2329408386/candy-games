@@ -13,7 +13,7 @@
     <div class="heading-actions">
       {% if open and classes %}<a class="button" href="{{url_for('essay_new')}}">＋ 布置作文</a>
       {% elif open %}<a class="button" href="{{url_for('classes_page')}}">先建一个班</a>
-      {% elif feature.state == 'none' %}<a class="button secondary" href="{{url_for('trial_page')}}">免费试用</a>{% endif %}
+      {% elif feature.state == 'none' %}<a class="button secondary" href="{{url_for('trial_page')}}">免费试批 1 篇</a>{% endif %}
     </div>
   </div>
   {% if feature.state == 'expired' %}<p class="notice error">作文批改已经到期：不能布置新作文，学生也不能再交。以前的作文和批改都还能看。</p>{% endif %}

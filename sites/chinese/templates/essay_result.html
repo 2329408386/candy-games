@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block title %}《{{name}}》的批改 · 语文小游戏{% endblock %}
+{% block content %}
+  <link rel="stylesheet" href="{{workbench_asset('essay.css')}}">
+  {% for p in (redpen.pages if redpen else []) %}<link rel="preload" as="image" href="{{p.src}}">{% endfor %}
+  <div class="section-heading essay-heading">
+    <div>
+      <h1>《{{name}}》</h1>
+      {% if final %}<p>{{final.total}} 分 · {{final.level}}</p>{% endif %}
+    </div>
+    <a class="button secondary" href="{{back}}">返回作文批改</a>
+  </div>
+  {% if final %}
+    <div class="redpen" id="redpen"></div>
+    <p class="hint center">点一点红笔批注，可以看到老师写的详细说明。</p>
+    <p class="rp-export"><button type="button" class="secondary" id="rp-export">导出打印（PDF）</button></p>
+  {% elif sub.status == 'failed' %}
+    <p class="notice error">{{label}}</p>
+  {% else %}
+    <div class="panel waiting" data-poll="{{url_for('game_essay_state', sid=sub.id)}}">
+      <div class="spinner" aria-hidden="true"></div>
+      <p data-label>{{label}}</p>
+      <p class="hint">一般需要一两分钟，批好以后页面会自动刷新。</p>
+    </div>
+  {% endif %}
+  <script>window.WB_CSRF={{url_for('csrf_token')|tojson}};</script>
+  <script src="{{workbench_asset('essay.js')}}"></script>
+  {% if redpen %}<script>window.REDPEN={{redpen|tojson}};</script><script src="{{workbench_asset('redpen.js')}}"></script>
+  <script>
+    const pen = document.getElementById('redpen'), exportButton = document.getElementById('rp-export');
+    RedPen.render(pen, window.REDPEN);
+    // Android WeChat cannot save the PDF and the workbench's temporary links need a workbench sign-in.
+    if (WB.androidWeChat()) exportButton.hidden = true;
+    exportButton.addEventListener('click', () => RedPen.exportPdf(pen, exportButton));
+  </script>{% endif %}
+{% endblock %}

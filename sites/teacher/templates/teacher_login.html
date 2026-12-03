@@ -17,13 +17,13 @@
     </section>
     <section class="wb-card trial-card">
       <h2>免费试用</h2>
-      <p class="muted">没有授权码也可以先试：完整布置 1 次作文，学生交作文、批改、审核全流程都能用，7 天有效。</p>
+      <p class="muted">没有授权码也可以先试：拍一篇学生作文，看看怎样用红笔批在原稿上。每台设备可以免费试批 1 篇。</p>
       <ul class="trial-list">
         {% for key, f in workbench_feature_list.items() %}
           <li>
             <span class="entry-icon small"><svg><use href="#{{f.icon}}"/></svg></span>
             <div><strong>{{f.name}}</strong><small>{{f.desc}}</small></div>
-            <a class="button small" href="{{url_for(f.trial)}}">免费试用</a>
+            <a class="button small" href="{{url_for(f.trial)}}">免费试批 1 篇</a>
           </li>
         {% endfor %}
       </ul>

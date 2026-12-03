@@ -585,7 +585,7 @@ def create_app(site_config):
     @app.after_request
     def headers(r):
         # Static files are fingerprinted, so only dynamic responses must bypass caches.
-        if request.endpoint not in ("static", "shared_static", "shared_audio", "avatar", "essay_image"):
+        if request.endpoint not in ("static", "shared_static", "shared_audio", "avatar", "essay_image", "game_essay_image"):
             r.headers["Cache-Control"] = "no-store"
         r.headers["X-Content-Type-Options"] = "nosniff"
         r.headers["X-Frame-Options"] = "SAMEORIGIN"
@@ -610,6 +610,10 @@ def create_app(site_config):
 
     register_social(app)
     register_rooms(app)
+    if site_config.key == "chinese":
+        from .essay.solo import register_game_essay  # 作文批改 on 语文小游戏
+
+        register_game_essay(app)
     if site_config.key == "english":
         from .speech import register_speech
 

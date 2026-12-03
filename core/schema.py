@@ -69,6 +69,9 @@ CREATE INDEX IF NOT EXISTS ess_images_submission ON ess_images(submission_id,pag
 CREATE TABLE IF NOT EXISTS ws_entitlements(license_id INTEGER NOT NULL,feature TEXT NOT NULL,days INTEGER NOT NULL,starts_at INTEGER,expires_at INTEGER,PRIMARY KEY(license_id,feature));
 CREATE TABLE IF NOT EXISTS ess_trials(license_id INTEGER PRIMARY KEY,device_hash TEXT NOT NULL,created_at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS ess_trials_device ON ess_trials(device_hash);
+CREATE TABLE IF NOT EXISTS ess_solo(submission_id INTEGER PRIMARY KEY REFERENCES ess_submissions(id),site TEXT NOT NULL,license_id INTEGER,device_hash TEXT NOT NULL,scope TEXT NOT NULL DEFAULT '',trial INTEGER NOT NULL DEFAULT 0,created_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS ess_solo_owner ON ess_solo(site,license_id,scope);
+CREATE INDEX IF NOT EXISTS ess_solo_device ON ess_solo(site,device_hash);
 CREATE TABLE IF NOT EXISTS ess_papers(id INTEGER PRIMARY KEY,assignment_id INTEGER NOT NULL UNIQUE REFERENCES ess_assignments(id),name TEXT NOT NULL,issue INTEGER NOT NULL,intro TEXT NOT NULL DEFAULT '',created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL,published_at INTEGER,title TEXT NOT NULL DEFAULT '',subject TEXT NOT NULL DEFAULT '',tagline TEXT NOT NULL DEFAULT '',art TEXT NOT NULL DEFAULT '');
 CREATE TABLE IF NOT EXISTS ess_paper_items(paper_id INTEGER NOT NULL REFERENCES ess_papers(id),submission_id INTEGER NOT NULL REFERENCES ess_submissions(id),position INTEGER NOT NULL,title TEXT NOT NULL,text TEXT NOT NULL,comment TEXT NOT NULL DEFAULT '',goods TEXT NOT NULL DEFAULT '[]',PRIMARY KEY(paper_id,submission_id));
 CREATE TABLE IF NOT EXISTS feedback(id INTEGER PRIMARY KEY,site TEXT NOT NULL,license_id INTEGER NOT NULL,content TEXT NOT NULL,created_at INTEGER NOT NULL,reply TEXT,replied_at INTEGER,reply_seen_at INTEGER);
@@ -271,6 +274,16 @@ def migrate(d):
             d.execute("INSERT OR IGNORE INTO admin VALUES('all',?,?,1)", row)
         d.execute("DELETE FROM admin WHERE site!='all'")
         d.execute("INSERT INTO migrations VALUES('admin_unified',?)", (int(time.time()),))
+    if "disable_full_trials" not in done:
+        # The workbench's free trial became one essay (试批 1 篇): the temporary teacher accounts of the earlier full
+        # trial (ess_trials) are switched off and archived. Their browsers still count as having tried (trials).
+        now = int(time.time())
+        d.execute(
+            "UPDATE licenses SET enabled=0,archived_at=coalesce(archived_at,?) WHERE site='teacher'"
+            " AND id IN (SELECT license_id FROM ess_trials)",
+            (now,),
+        )
+        d.execute("INSERT INTO migrations VALUES('disable_full_trials',?)", (now,))
 
 
 BEIJING = 8 * 3600

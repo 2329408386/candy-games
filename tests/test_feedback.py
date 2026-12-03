@@ -2,7 +2,6 @@
 
 import pytest
 from conftest import TEACHER2_KEY, SiteClient
-from teacher_helpers import activate, make_teacher
 
 PATH = {"chinese": "/feedback", "math": "/feedback", "english": "/feedback", "teacher": "/teacher/feedback"}
 
@@ -48,14 +47,6 @@ def test_without_license_no_way_in(site, db):
     assert c.get(PATH[site]).status_code == 302
     assert send(c, site, "x").status_code == 403
     assert not db.execute("SELECT 1 FROM feedback").fetchone()
-
-
-def test_trial_teacher_cannot_write(db):
-    _, key = make_teacher(db, days=7, trial=True)
-    c, _ = activate(key)
-    assert c.get("/teacher/feedback").status_code == 302
-    assert send(c, "teacher", "x").status_code == 403
-    assert "提改进建议" not in c.get("/teacher/").get_data(as_text=True)
 
 
 def test_student_cannot_write_or_see_the_way_in(db, models_free_klass):

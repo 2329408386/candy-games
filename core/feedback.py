@@ -1,7 +1,7 @@
 """改进建议: licensed users of any site tell us what could be better and read the answer here.
 
-The way in is quiet on purpose (the teacher's avatar menu, the bottom of a game site's 我的 page). Free-trial teachers
-and workbench students have no license of their own, so they cannot write. Suggestions are read and answered on the
+The way in is quiet on purpose (the teacher's avatar menu, the bottom of a game site's 我的 page). Workbench students
+and browsers on a free trial have no license of their own, so they cannot write. Suggestions are read and answered on the
 workbench's back office (core/essay/admin.py), which sees every site.
 """
 
@@ -17,12 +17,7 @@ DAILY_LIMIT = 5
 
 def author():
     """The license allowed to write here, or None."""
-    row = current()
-    if not row:
-        return None
-    if site().kind == "workbench" and db().execute("SELECT 1 FROM ess_trials WHERE license_id=?", (row["id"],)).fetchone():
-        return None
-    return row
+    return current()
 
 
 def unread(lid):

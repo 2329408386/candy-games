@@ -72,6 +72,14 @@
       </div>
       <button class="secondary">查看游戏</button>
     </form>
+    <a class="essay-entry" href="{{url_for('game_essay', year=selected_year, term=selected_term)}}">
+      <span class="game-icon" aria-hidden="true"><svg><use href="#i-pen"/></svg></span>
+      <div>
+        <h3>作文批改 · {{grades[selected_grade]}}</h3>
+        <p>选本册的习作单元或自己出题目，拍下作文，老师用红笔批在原稿上。{{'已授权的组每组可批改 10 篇。' if license else '没有授权码可以免费试批 1 篇。'}}</p>
+      </div>
+      <span class="game-link">去批改<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+    </a>
     {% if not grade_games %}
       <div class="grade-empty">
         <span class="game-icon"><svg><use href="#i-leaf"/></svg></span>
