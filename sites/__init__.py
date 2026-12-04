@@ -110,6 +110,12 @@ MATH = Site(
         "area": "面积小测量师",
         "chance": "摸球可能性",
         "trees": "植树小队长",
+        "sorting": "分类小管家",
+        "times": "乘法口诀屋",
+        "share": "平均分糖果",
+        "compass": "方向小向导",
+        "cm": "厘米和米",
+        "nines": "七八九口诀",
     },
     files={
         "conversion": "unit-conversion.html",
@@ -136,9 +142,16 @@ MATH = Site(
         "area": "polygon-area.html",
         "chance": "chance-bag.html",
         "trees": "tree-planting.html",
+        "sorting": "sort-tidy.html",
+        "times": "multiply-table.html",
+        "share": "fair-share.html",
+        "compass": "compass-guide.html",
+        "cm": "cm-and-m.html",
+        "nines": "table-nines.html",
     },
-    # Grouped by term (三上, 四上, 五上): the home page shows one term at a time.
+    # Grouped by term (二上, 三上, 四上, 五上): the home page shows one term at a time.
     game_grades={
+        **{g: "g2-t1" for g in ("sorting", "times", "share", "compass", "cm", "nines")},
         **{g: "g3-t1" for g in ("conversion", "mental", "measure", "units", "directions", "outfit", "angles", "odometer", "shop", "decimals")},
         **{g: "g4-t1" for g in ("bignum", "protractor", "multiply", "models", "lines", "barchart")},
         **{g: "g5-t1" for g in ("views", "decimul", "decidiv", "motion", "letters", "area", "chance", "trees")},

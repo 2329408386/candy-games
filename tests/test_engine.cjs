@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {} });
 }
@@ -149,6 +149,85 @@ for (const game of ['outfit', 'angles', 'odometer', 'shop', 'decimals']) {
 }
 // 数学四年级上册起的游戏: per hands-on mode, the stored answer is graded right and each typical slip wrong.
 const HANDS_ON = {
+  bins: {
+    right: q => [...q.answer],
+    // one thing in the next basket, one left unsorted, and everything in the first basket
+    slips: q => [
+      q.answer.map((p, i) => (i === 0 ? (p + 1) % q.bins.length : p)),
+      q.answer.map((p, i) => (i === q.answer.length - 1 ? -1 : p)),
+      q.answer.map(() => 0),
+    ],
+  },
+  place: {
+    right: q => q.answer.map(([r, c]) => r * q.map.cols + c),
+    // east/west (or north/south) mirrored around the reference, two buildings swapped, one building one cell off
+    slips: q => {
+      const at = q.answer.map(([r, c]) => r * q.map.cols + c), out = [];
+      const pos = {};
+      q.map.spots.forEach(s => (pos[s.name] = [s.r, s.c]));
+      q.items.forEach((it, i) => (pos[it.name] = q.answer[i]));
+      const cl = q.clues[0], i = q.items.findIndex(it => it.name === cl.a), ref = pos[cl.b], [r, c] = q.answer[i];
+      const mr = 2 * ref[0] - r, mc = 2 * ref[1] - c;
+      if (mr >= 0 && mr < q.map.rows && mc >= 0 && mc < q.map.cols) out.push(at.map((v, j) => (j === i ? mr * q.map.cols + mc : v)));
+      if (at.length > 1) out.push([at[1], at[0], ...at.slice(2)]);
+      const free = [...Array(q.map.rows * q.map.cols).keys()].find(k => !at.includes(k) && !q.map.spots.some(s => s.r * q.map.cols + s.c === k));
+      out.push(at.map((v, j) => (j === at.length - 1 ? free : v)));
+      return out;
+    },
+  },
+  deal: {
+    // plates: every plate gets the quotient; bags: q.total / q.size bags of q.size
+    right: q => ({ held: q.kind === 'plates' ? Array(q.n).fill(q.total / q.n) : Array(q.total / q.size).fill(q.size), typed: q.answer }),
+    // one plate with one extra (another one short), one item left in the pile, the divisor typed as the answer
+    slips: q => {
+      const ok = HANDS_ON.deal.right(q), out = [];
+      if (q.kind === 'plates') out.push({ held: ok.held.map((n, i) => (i === 0 ? n + 1 : i === 1 ? n - 1 : n)), typed: q.answer });
+      else out.push({ held: [...ok.held.slice(0, -1), q.size - 1, 1], typed: q.answer });
+      out.push({ held: ok.held.map((n, i) => (i === ok.held.length - 1 ? n - 1 : n)), typed: q.answer });
+      const given = String(q.kind === 'plates' ? q.n : q.size);
+      if (given !== String(q.answer)) out.push({ held: ok.held, typed: given });
+      out.push({ held: ok.held, typed: String(Number(q.answer) + 1) });
+      return out;
+    },
+  },
+  span: {
+    // read: the length typed; draw: the end tick of the segment
+    right: q => (q.kind === 'read' ? { length: String(q.end - q.start) } : { end: q.start + q.len }),
+    // read: the right-end reading (left end not at 0), the left-end reading, one more; draw: drawn to tick q.len from a
+    // start that is not 0, one tick short, one tick too far
+    slips: q => {
+      if (q.kind === 'read') {
+        const n = q.end - q.start, out = [{ length: String(n + 1) }, { length: String(n - 1) }];
+        if (q.start) out.push({ length: String(q.end) }, { length: String(q.start) });
+        return out;
+      }
+      const out = [{ end: q.start + q.len - 1 }];
+      if (q.start + q.len < q.max) out.push({ end: q.start + q.len + 1 });
+      if (q.start) out.push({ end: q.len });
+      return out;
+    },
+  },
+  array: {
+    right: q => ({ r: q.rows, c: q.cols, total: String(q.product) }),
+    // rows and columns swapped for "几个几", one row short, and the product off by one
+    slips: q => [
+      ...(q.swap || q.rows === q.cols ? [] : [{ r: q.cols, c: q.rows, total: String(q.product) }]),
+      { r: q.rows - 1, c: q.cols, total: String(q.product) },
+      { r: q.rows, c: q.cols, total: String(q.product + 1) },
+    ],
+  },
+  chant: {
+    right: q => q.answer,
+    // the two numbers swapped (八七五十六), 得 left out (一七七), the product one off (七八五十七), and an unfinished 口诀
+    slips: q => {
+      const out = [q.answer.slice(0, -1), q.answer.slice(0, 2) + '十' + q.answer.slice(2)];
+      if (q.a !== q.b) out.push(q.answer[1] + q.answer[0] + q.answer.slice(2));
+      if (q.answer.includes('得')) out.push(q.answer.replace('得', ''));
+      const last = '一二三四五六七八九'.indexOf(q.answer.slice(-1));
+      if (last >= 0) out.push(q.answer.slice(0, -1) + '一二三四五六七八九'[(last + 1) % 9]);
+      return out;
+    },
+  },
   stack: {
     right: q => q.solution,
     // an extra cube on the tallest stack, and the leftmost column left empty

@@ -1,0 +1,39 @@
+/* 分类小管家 (types/sorting.js). Sizes in rem, so 投屏 scales them with the page. */
+.sorting-emoji { display: block; font-size: 1.75rem; line-height: 1; }
+.sorting-shape { width: 2.25rem; height: 2.25rem; }
+.sorting-shape svg { display: block; width: 100%; height: 100%; }
+.sorting-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.375rem; min-height: 3rem; }
+.sorting-item { display: inline-flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; padding: 0; background: white; border: 2px solid #d9e2cf; border-radius: 12px; }
+.sorting-item.selected { border-color: #2f7a4d; box-shadow: 0 0 0 3px #b9e2c6; transform: translateY(-2px); }
+.sorting-item.right { border-color: #4fae5a; }
+.sorting-item.wrong { border-color: #d9534f; background: #fdecea; }
+.sorting-item:disabled { opacity: 1; color: inherit; }
+.sorting-tray { padding: 0.5rem; background: #fbf6ea; border: 2px dashed #e0d3b4; border-radius: 14px; text-align: center; }
+.sorting-tray.target, .sorting-basket.target { border-color: #2f7a4d; cursor: pointer; }
+.sorting-tray-label { display: block; margin-bottom: 0.375rem; font-size: 0.9375rem; color: #7a6a4c; }
+.sorting-hint { margin: 0.5rem 0; text-align: center; font-size: 0.9375rem; color: #53635b; min-height: 1.3em; }
+.sorting-baskets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+.sorting-baskets.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sorting-basket { display: flex; flex-direction: column; gap: 0.375rem; min-height: 6.5rem; padding: 0.5rem 0.375rem; background: #eef5ea; border: 2px solid #cfe0c6; border-radius: 0 0 18px 18px; border-top-width: 5px; text-align: center; }
+.sorting-basket .sorting-row { gap: 0.25rem; }
+.sorting-basket-label { font-size: 1rem; color: #2f4a3a; }
+.sorting-chip { display: inline-flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; }
+.sorting-chip .sorting-emoji { font-size: 1.625rem; }
+.sorting-chip .sorting-shape { width: 2rem; height: 2rem; }
+.sorting-pile { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem; padding: 0.5rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 12px; }
+.sorting-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: 0.5rem; }
+.sorting-group { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.375rem; background: #eef5ea; border: 1px solid #cfe0c6; border-radius: 12px; text-align: center; }
+.sorting-named { display: inline-flex; flex-direction: column; align-items: center; width: 4.25rem; }
+.sorting-named small { font-size: 0.75rem; white-space: nowrap; line-height: 1.2; color: #53635b; }
+.sorting-tree-fig { display: flex; flex-direction: column; gap: 0.5rem; }
+.sorting-tree { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.sorting-cols { display: flex; justify-content: center; gap: 0.25rem; width: 100%; flex-wrap: wrap; }
+.sorting-col { display: flex; flex-direction: column; align-items: center; gap: 0.375rem; padding: 0.375rem 0.125rem; border-top: 2px solid #b8c9ad; }
+.sorting-smalls { display: flex; gap: 0.1875rem; flex-wrap: wrap; justify-content: center; }
+.sorting-pill { display: inline-flex; flex-direction: column; align-items: center; padding: 0.25rem 0.3125rem; border-radius: 10px; border: 1px solid #cfdac5; background: white; font-size: 0.875rem; }
+.sorting-pill b { font-size: 1rem; }
+.sorting-pill b.hidden { color: #c0392b; font-size: 1.125rem; }
+.sorting-pill.root { background: #fbf6ea; border-color: #e0d3b4; }
+.sorting-pill.big { background: #eef5ea; }
+.sorting-pill.small { font-size: 0.8125rem; }
+.sorting-pill.small b { font-size: 0.9375rem; }

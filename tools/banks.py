@@ -2070,6 +2070,733 @@ def calc_dir(q):
     return q["calc"]["dir"]
 
 
+NINES_DIGITS = "零一二三四五六七八九"
+
+
+def nines_chant(a, b):
+    """乘法口诀 for a × b: smaller number first, 得 under 10, 十几 for 10–19, no 零 for whole tens (五八四十)."""
+    d, s, l = NINES_DIGITS, min(a, b), max(a, b)
+    p = s * l
+    if p < 10:
+        tail = "得" + d[p]
+    elif p < 20:
+        tail = "十" + (d[p % 10] if p % 10 else "")
+    else:
+        tail = d[p // 10] + "十" + (d[p % 10] if p % 10 else "")
+    return d[s] + d[l] + tail
+
+
+def check_nines(q):
+    """七八九口诀: recompute every answer from q.calc (and q.a/q.b for chant); every question uses 7, 8 or 9."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    big = {7, 8, 9}
+    fields = [f["answer"] for f in q.get("fields", [])]
+    want, used = None, set()
+    if q.get("mode") == "chant":
+        a, b = q["a"], q["b"]
+        used = {a, b}
+        if q["answer"] != nines_chant(a, b) or q["answer"] not in q["answerText"]:
+            errors.append(f"口诀应为 {nines_chant(a, b)}")
+        show = q.get("show", "") + q["prompt"]
+        nums = {int(x) for x in __import__("re").findall(r"\d+", show)}
+        if not nums & ({a, b} | {a * b}) or not ({a, b} <= nums or a * b in nums):
+            errors.append("题目里没有这道算式的数")
+        if a * b > 81:
+            errors.append("积超过 81")
+    elif kind == "blank":
+        s, l = calc["s"], calc["l"]
+        used = {s, l}
+        text = nines_chant(s, l)
+        blank = text[:calc["pos"]] + "（　）" + text[calc["pos"] + 1:]
+        if blank not in q["prompt"]:
+            errors.append("题目里的口诀不对")
+        want = [l if calc["pos"] == 1 else s]
+    elif kind == "which":
+        used = {calc["a"], calc["b"]}
+        if q["answer"] != nines_chant(calc["a"], calc["b"]):
+            errors.append(f"应选 {nines_chant(calc['a'], calc['b'])}")
+        if len(set(q["options"])) != len(q["options"]):
+            errors.append("选项重复")
+    elif kind == "four":
+        s, l = calc["s"], calc["l"]
+        used = {s, l}
+        want = [l, s]
+        if f"“{nines_chant(s, l)}”" not in q["prompt"]:
+            errors.append("题目里的口诀不对")
+    elif kind == "mul":
+        used = {calc["a"], calc["b"]}
+        want = [calc["a"] * calc["b"]]
+    elif kind == "missing":
+        k, p = calc["known"], calc["p"]
+        if p % k:
+            errors.append("除不尽")
+        used = {k, p // k}
+        want = [p // k]
+    elif kind == "compare":
+        import re
+        val = lambda t: eval(t.replace("×", "*")) if re.fullmatch(r"\d+(×\d+)?", t) else None
+        lv, rv = val(calc["left"]), val(calc["right"])
+        used = {int(x) for x in re.findall(r"\d+", calc["left"])}
+        sign = "＞" if lv > rv else "＜" if lv < rv else "＝"
+        if q["answer"] != sign:
+            errors.append(f"应选 {sign}")
+    elif kind == "mix":
+        a, b = calc["a"], calc["b"]
+        used = {a, b}
+        v = a * b + a if calc["op"] == "+" else a * b - a
+        if v > 100:
+            errors.append("超过 100")
+        want = [v]
+    elif kind in ("div", "think"):
+        p, d = calc["p"], calc["d"]
+        used = {d, p // d}
+        if p % d:
+            errors.append("有余数")
+        want = [p // d]
+    elif kind == "divisor":
+        p, qv = calc["p"], calc["q"]
+        used = {qv, p // qv}
+        if p % qv:
+            errors.append("有余数")
+        want = [p // qv]
+    elif kind == "dividend":
+        used = {calc["q"], calc["d"]}
+        want = [calc["q"] * calc["d"]]
+    elif kind == "meaning":
+        p, d = calc["p"], calc["d"]
+        used = {d, p // d}
+        if p % d:
+            errors.append("有余数")
+        want = [d, p // d, p // d]
+    elif kind == "pick":
+        if calc["op"] == "×":
+            a, b = calc["a"], calc["b"]
+            used, right = {a, b}, f"{a}×{b}＝{a * b}"
+        else:
+            p, by = calc["p"], calc["by"]
+            used, right = {by, p // by}, f"{p}÷{by}＝{p // by}"
+            if p % by:
+                errors.append("有余数")
+        if q["answer"] != right:
+            errors.append(f"应选 {right}")
+    elif kind == "word":
+        if calc["op"] == "×":
+            used, want = {calc["a"], calc["b"]}, [calc["a"] * calc["b"]]
+        else:
+            p, d = calc["p"], calc["d"]
+            used, want = {d, p // d}, [p // d]
+            if p % d:
+                errors.append("有余数")
+    else:
+        errors.append(f"不认识的 calc.kind：{kind}")
+    if want is not None and [str(w) for w in want] != fields:
+        errors.append(f"答案应为 {want}")
+    if used and not used & big:
+        errors.append("没有用到 7、8、9")
+    if used and max(used) * min(used) > 81:
+        errors.append("超出表内乘法")
+    return errors
+
+
+TIMES_CN = "零一二三四五六七八九"
+
+
+def times_kou(a, b):
+    """乘法口诀, smaller number first: 一一得一, 二五一十, 三四十二, 四六二十四."""
+    a, b = min(a, b), max(a, b)
+    p = a * b
+    if p < 10:
+        tail = "得" + TIMES_CN[p]
+    elif p == 10:
+        tail = "一十"
+    elif p < 20:
+        tail = "十" + TIMES_CN[p % 10]
+    else:
+        tail = TIMES_CN[p // 10] + "十" + (TIMES_CN[p % 10] if p % 10 else "")
+    return TIMES_CN[a] + TIMES_CN[b] + tail
+
+
+def times_eval(expr):
+    """Value of a small expression of whole numbers with ×＋－ (先乘后加减), or None if it is not one."""
+    s = expr.replace("×", "*").replace("＋", "+").replace("－", "-")
+    if not re.fullmatch(r"\d+([*+-]\d+)*", s):
+        return None
+    return eval(s)  # only digits and * + - reach here
+
+
+def check_times(q):
+    """乘法口诀屋: every answer recomputed from q.calc (or the array's rows and columns)."""
+    errors = []
+    kind = q.get("calc", {}).get("kind")
+    c = q.get("calc", {})
+    if q.get("mode") == "array":
+        n, m = q["rows"], q["cols"]
+        if not (1 <= n <= 6 and 1 <= m <= 6):
+            errors.append("行数和每行个数要在 1～6 之间")
+        if q["product"] != n * m:
+            errors.append(f"积应为 {n * m}")
+        if str(n * m) not in q["answerText"] or f"摆 {n} 行，每行 {m} 个" not in q["answerText"]:
+            errors.append("answerText 要写出摆法和积")
+        if "＋" in q["prompt"]:
+            if not q["prompt"].startswith("＋".join([str(m)] * n) + " "):
+                errors.append(f"加法算式应是 {n} 个 {m} 相加")
+        elif not (str(n) in q["prompt"] and str(m) in q["prompt"]):
+            errors.append("题干里没有两个数")
+        if q["swap"] != q["prompt"].startswith(f"用小圆片摆出 {n}×{m}，"):
+            errors.append("只有单独的乘法算式才两种摆法都对")
+        return errors
+    if q.get("mode") is None and len(q.get("options", [])) < 3:
+        errors.append("选择题至少 3 个选项")
+    got = q["fields"][0]["answer"] if q.get("mode") == "fill" else q.get("answer")
+    want = None
+    if kind == "add2mul":
+        m, n = c["m"], c["n"]
+        if got not in (f"{m}×{n}", f"{n}×{m}") or q["prompt"].split(" ")[0] != "＋".join([str(m)] * n):
+            errors.append("加法改写成乘法不对")
+        if f"{m}×{n}" in q["options"] and f"{n}×{m}" in q["options"] and m != n:
+            errors.append("两种写法都在选项里")
+        return errors
+    if kind == "means":
+        want = f"{c['b']} 个 {c['a']} 相加"
+        if f"{c['a']} 个 {c['b']} 相加" in q["options"]:
+            errors.append("另一种意义也在选项里")
+    elif kind == "read":
+        want = f"{c['a']} 乘 {c['b']} 等于 {c['a'] * c['b']}"
+    elif kind == "name":
+        want = "积" if c["ask"] == "product" else "乘数"
+    elif kind == "words":
+        a, b = c["a"], c["b"]
+        want = str(a + b if c["how"] == "plus" else a * b)
+    elif kind == "same":
+        for o in q["options"]:
+            parts = o.split("＋")
+            if (len(set(parts)) == 1) != (o == got):
+                errors.append(f"选项 {o} 能否改写成乘法判断不对")
+        return errors
+    elif kind == "kou_product":
+        want = str(c["a"] * c["b"])
+        if not q["prompt"].startswith("把乘法口诀填完整：" + times_kou(c["a"], c["b"])[:2]):
+            errors.append("口诀开头不对")
+    elif kind == "kou_factor":
+        want = str(c["b"])
+        k = times_kou(c["a"], c["b"])
+        if q["fields"][0].get("unit") != k[2:] or q["fields"][0].get("before") != k[0]:
+            errors.append("口诀填空的前后文字不对")
+    elif kind == "which_kou":
+        want = times_kou(c["a"], c["b"])
+    elif kind == "kou_eq":
+        a, b, p = c["a"], c["b"], c["a"] * c["b"]
+        want = f"{a}×{b}＝{p} 和 {b}×{a}＝{p}" if a != b else f"{a}×{b}＝{p}"
+        if f"“{times_kou(a, b)}”" not in q["prompt"]:
+            errors.append("题干口诀不对")
+        for o in q["options"]:
+            if o == want:
+                continue
+            for eq in o.split(" 和 "):
+                left, right = eq.split("＝")
+                if "×" in left and times_eval(left) == int(right):
+                    errors.append(f"错误选项 {o} 其实是对的")
+    elif kind == "mul":
+        want = str(c["a"] * c["b"])
+    elif kind == "missing":
+        want = str(c["a"])
+    elif kind == "cmp":
+        p = c["a"] * c["b"]
+        want = ">" if p > c["c"] else "<" if p < c["c"] else "="
+    elif kind == "pic_total":
+        want = str(sum(q["fig"]["groups"]))
+    elif kind == "pic_expr":
+        total = sum(q["fig"]["groups"])
+        for o in q["options"]:
+            v = times_eval(o)
+            if v is None or (v == total) != (o == got):
+                errors.append(f"选项 {o} 和图里的总数 {total} 对不上")
+        return errors
+    elif kind == "expr":
+        want = str(times_eval(c["expr"]))
+        if not 0 <= int(want) <= 100:
+            errors.append("乘加乘减的结果要在 0～100")
+    else:
+        return errors + [f"未知 calc.kind：{kind}"]
+    if got != want:
+        errors.append(f"答案应为 {want}")
+    for x in ("a", "b"):
+        if x in c and not 1 <= c[x] <= 6:
+            errors.append("乘数只用 1～6")
+    return errors
+
+
+# 厘米和米: the right answer of every key question, and how long each 选单位 item can sensibly be (in 厘米).
+CM_KEYS = {
+    "short": "厘米", "long": "米", "cm": "厘米", "m": "米", "usem": "操场跑道一圈的长", "usecm": "文具盒的长",
+    "ends": "2 个", "true": "线段是直的", "false": "线段可以是弯的", "first": "摆尺子", "last": "写长度", "next": "画直线",
+    "order": "摆尺子→找刻度→标端点→画直线→写长度", "zero": "0", "broken": "能，用右端的刻度减去 3",
+    "zha1": "1 拃", "bu1": "1 步", "tuo1": "1 庹", "zha2": "把手张开，大拇指尖到中指尖", "bu2": "走路时一只脚向前迈出一次",
+    "tuo2": "两臂平伸，两个中指尖之间", "desk": "拃", "book": "拃", "room": "步", "hall": "步", "rope": "庹",
+    "head": "软尺", "waist": "软尺", "bookruler": "直尺", "pencilr": "直尺", "jump": "卷尺", "class": "卷尺",
+    "height": "身高", "differ": "每个人的 1 拃长短不一样", "name": "身体尺",
+}
+CM_ITEMS = {  # item: (shortest, longest) in 厘米
+    "一支铅笔长": (10, 25), "教室的门高": (180, 300), "课桌高": (50, 90), "旗杆高": (500, 2000), "一本数学书长": (18, 30),
+    "黑板长": (200, 600), "小明身高": (100, 160), "一棵大树高": (300, 3000), "一根跳绳长": (150, 400), "一块橡皮长": (2, 8),
+    "一张床长": (150, 250), "一支牙刷长": (12, 22), "一座楼房高": (600, 10000), "一根筷子长": (18, 30),
+}
+
+
+def cm_len(pair):
+    return pair[0] * (100 if pair[1] == "米" else 1)
+
+
+def check_cm(q):
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    if q.get("mode") == "span":
+        mx, start = q["max"], q["start"]
+        if mx not in (12, 15) or not 0 <= start < mx:
+            errors.append("直尺是 0—12 或 0—15 厘米，起点要在尺子上")
+        if q["kind"] == "read":
+            n = q["end"] - start
+            if not (0 < q["end"] <= mx and n >= 2):
+                errors.append("物体要在尺子上，至少 2 厘米")
+            if start == n:
+                errors.append("左端刻度不能等于长度（读左端的错误会被判对）")
+            want = f"{q['end']}－{start}＝{n}（厘米）" if start else f"右端对着 {q['end']}，长 {n} 厘米"
+            if q["answerText"] != want or str(n) not in q["explanation"]:
+                errors.append(f"答案应为 {want}")
+        elif q["kind"] == "draw":
+            n = q["len"]
+            if not (n >= 2 and start + n <= mx) or f"{n} 厘米" not in q["prompt"] or (start and f"对着 {start}" not in q["prompt"]):
+                errors.append("线段要画得下，题干要写清长度和起点")
+            if start and start in (n, 2 * n):
+                errors.append("起点不能等于长度或长度的 2 倍（画到“长度”那格或往左画会和正确答案混淆）")
+            if f"画到 {start + n}" not in q["answerText"]:
+                errors.append(f"应画到 {start + n}")
+        else:
+            errors.append("span 题的 kind 只能是 read 或 draw")
+        return errors
+    if kind == "key":
+        want = CM_KEYS.get(calc["key"])
+        if want is None or q["answer"] != want:
+            errors.append(f"答案应为 {want}")
+        return errors
+    if kind == "unit":
+        item, num = calc["item"].rsplit(" ", 1)
+        lo, hi = CM_ITEMS[item]
+        fits = [u for u in ("厘米", "米") if lo <= int(num) * (100 if u == "米" else 1) <= hi]
+        if fits != [q["answer"]]:
+            errors.append(f"合适的单位是 {fits}，题库里是 {q['answer']}")
+        return errors
+    if kind == "cmp":
+        a, b = cm_len(calc["a"]), cm_len(calc["b"])
+        want = "＞" if a > b else "＜" if a < b else "＝"
+        if q["answer"] != want:
+            errors.append(f"应为 {want}")
+        return errors
+    if kind == "diff":
+        if q["answer"] != f"{calc['b'] - calc['a']} 厘米":
+            errors.append(f"应为 {calc['b'] - calc['a']} 厘米")
+        return errors
+    got = int(q["fields"][0]["answer"])
+    if kind == "conv":
+        want = calc["m"] * 100 if "m" in calc else calc["cm"] // 100
+        unit = "厘米" if "m" in calc else "米"
+    elif kind == "arith":
+        a, b = cm_len(calc["a"]), cm_len(calc["b"])
+        r = a + b if calc["op"] == "+" else a - b
+        unit = calc["unit"]
+        if r <= 0 or r > 100 or (unit == "米" and r % 100):
+            errors.append("结果要在 1—100 厘米之间（化成米时要正好是整米）")
+        want = r // 100 if unit == "米" else r
+    elif kind == "segs":
+        shape = q["shape"]
+        want = {"triangle": 3, "square": 4, "square-diag": 5}.get(shape) or q["points"] * (q["points"] - 1) // 2
+        unit = "条"
+    elif kind == "ends":
+        want, unit = 2, "个"
+    else:
+        return errors + [f"未知的 calc：{kind}"]
+    if got != want or q["fields"][0]["unit"] != unit:
+        errors.append(f"答案应为 {want}{unit}，题库里是 {got}{q['fields'][0]['unit']}")
+    return errors
+
+
+SHARE_CN = "零一二三四五六七八九"
+
+
+def share_rhyme(a, b):
+    """乘法口诀, smaller factor first: 二三得六, 二五一十, 三四十二, 四六二十四."""
+    a, b = sorted((a, b))
+    p, cn = a * b, SHARE_CN
+    if p < 10:
+        tail = "得" + cn[p]
+    elif p == 10:
+        tail = "一十"
+    else:
+        t, u = divmod(p, 10)
+        tail = ("十" if t == 1 else cn[t] + "十") + (cn[u] if u else "")
+    return cn[a] + cn[b] + tail
+
+
+def share_in_table(a, b):
+    """a÷b with divisor and quotient 1—6 and no remainder."""
+    return b > 0 and a % b == 0 and 1 <= b <= 6 and 1 <= a // b <= 6
+
+
+def check_share(q):
+    errors = []
+    c = q.get("calc") or {}
+    kind = c.get("kind")
+    mode = q.get("mode")
+    ans = q["fields"][0]["answer"] if mode == "fill" else q.get("answer")
+    ansn = lambda: int(q["fields"][0]["answer"])
+
+    def need(cond, msg):
+        if not cond:
+            errors.append(msg)
+
+    if mode == "deal":
+        t = q["total"]
+        need(q.get("kind") in ("plates", "bags"), "deal 的 kind 不对")
+        if q.get("kind") == "plates":
+            need(share_in_table(t, q["n"]), f"{t}÷{q['n']} 不在 1—6 的表内")
+            need(str(q["answer"]) == str(t // q["n"]), "deal 答案不对")
+            need(q.get("holder") in ("plate", "kid", "box"), "holder 不对")
+            need(f"{t}÷{q['n']}＝{t // q['n']}" in q["answerText"], "answerText 算式不对")
+        else:
+            need(share_in_table(t, q["size"]), f"{t}÷{q['size']} 不在 1—6 的表内")
+            need(str(q["answer"]) == str(t // q["size"]), "deal 答案不对")
+            need(bool(q.get("bag")), "缺少 bag 量词")
+            need(f"{t}÷{q['size']}＝{t // q['size']}" in q["answerText"], "answerText 算式不对")
+        need(str(t) in q["prompt"], "题干里没有总数")
+        need(t <= 36 and q.get("item") and q.get("unit") and q.get("name") and q.get("ask"), "deal 缺字段")
+        return errors
+
+    if kind == "fair_pick":
+        sets = q["fig"]["sets"]
+        equal = [s["label"] for s in sets if len(set(s["groups"])) == 1 and sum(s["groups"]) == c["total"]]
+        need(len(equal) == 1 and ans == equal[0], f"平均分的图应正好一幅且为答案：{equal}")
+        need(all(sum(s["groups"]) == c["total"] for s in sets), "每幅图的总数应相同")
+    elif kind == "fair_yesno":
+        need(ans == ("是" if len(set(c["parts"])) == 1 else "不是"), "是不是平均分判断错")
+    elif kind == "fair_move":
+        g = q["fig"]["sets"][0]["groups"]
+        need(len(g) == 2 and (g[0] - g[1]) % 2 == 0 and g[0] != g[1], "移动题两盘的差应为偶数")
+        need(ansn() == abs(g[0] - g[1]) // 2, "移动个数不对")
+    elif kind == "fair_fact":
+        need(ans == c["answer"], "概念题答案不一致")
+    elif kind == "read_say":
+        a, b, r = c["a"], c["b"], c["c"]
+        need(share_in_table(a, b) and a // b == r, "读法题算式不对")
+        need(ans == f"{a} 除以 {b} 等于 {r}", "读法答案不对")
+    elif kind == "read_name":
+        a, b, r = c["a"], c["b"], c["c"]
+        need(share_in_table(a, b) and a // b == r and len({a, b, r}) == 3, "名称题算式不对或数字重复")
+        role = {a: "被除数", b: "除数", r: "商"}[c["ask"]]
+        need(ans == role, "名称答案不对")
+    elif kind == "read_parts":
+        a, b, r = c["a"], c["b"], c["c"]
+        need(share_in_table(a, b) and a // b == r, "算式不对")
+        need(ansn() == {"dividend": a, "divisor": b, "quotient": r}[c["ask"]], "名称填空答案不对")
+    elif kind == "read_fig":
+        t, n, s = c["total"], c["n"], c["size"]
+        need(t == n * s and share_in_table(t, n) and share_in_table(t, s), "图的算式不对")
+        need(q["fig"]["sets"][0]["groups"] == [s] * n, "图和算式不一致")
+        right = f"{t}÷{n}＝{s}" if c["by"] == "parts" else f"{t}÷{s}＝{n}"
+        need(ans == right, f"看图写算式答案应为 {right}")
+    elif kind == "read_mean":
+        a, b, r = c["a"], c["b"], c["c"]
+        need(share_in_table(a, b) and a // b == r, "算式不对")
+        need(ansn() == (b if c["ask"] == "parts" else r), "除法含义答案不对")
+    elif kind == "quot_div":
+        need(share_in_table(c["a"], c["b"]) and ansn() == c["a"] // c["b"], "口算答案不对")
+    elif kind == "quot_think":
+        a, b = c["a"], c["b"]
+        need(share_in_table(a, b) and [int(f["answer"]) for f in q["fields"]] == [a // b] * 2, "想乘算除答案不对")
+    elif kind == "quot_rhyme":
+        a, b = c["a"], c["b"]
+        need(share_in_table(a, b) and ans == share_rhyme(b, a // b), "口诀答案不对")
+        need(len(set(q["options"])) == len(q["options"]), "口诀选项重复")
+    elif kind == "quot_missing":
+        a, b, r = c["a"], c["b"], c["c"]
+        need(a == b * r and 1 <= b <= 6 and 1 <= r <= 6, "算式不对")
+        need(ansn() == {"dividend": a, "divisor": b, "factor": r}[c["ask"]], "求未知数答案不对")
+    elif kind == "story_each":
+        need(share_in_table(c["total"], c["n"]) and ansn() == c["total"] // c["n"], "每份数不对")
+    elif kind == "story_parts":
+        need(share_in_table(c["total"], c["size"]) and ansn() == c["total"] // c["size"], "份数不对")
+    elif kind == "story_two":
+        t = c["x"] * c["y"]
+        need(t <= 36 and share_in_table(t, c["n"]) and ansn() == t // c["n"], "两步题答案不对")
+    elif kind == "story_pick":
+        need(ans == c["expr"], "选算式答案不对")
+        x, op, y = c["x"], c["op"], c["y"]
+        need((op == "×" and ans == f"{x}×{y}") or (op == "÷" and share_in_table(x, y) and ans == f"{x}÷{y}"), "算式不对")
+    else:
+        errors.append(f"未知 calc.kind：{kind}")
+    return errors
+
+
+# ---- 方向小向导 (compass, 二年级上册 校园小导游) ----
+# Maps: q.map = {rows, cols, north: up|right|down|left (where the 北 arrow points on screen), spots: [{name, icon, r, c}]}.
+COMPASS_DIRS = ["北", "东", "南", "西"]  # clockwise
+COMPASS_SCREEN = ["up", "right", "down", "left"]  # clockwise on screen
+COMPASS_STEP = {"up": (-1, 0), "right": (0, 1), "down": (1, 0), "left": (0, -1)}
+COMPASS_OPP = {"北": "南", "南": "北", "东": "西", "西": "东"}
+
+
+def compass_turn(d, k):
+    """The direction k quarter turns clockwise from d."""
+    return COMPASS_DIRS[(COMPASS_DIRS.index(d) + k) % 4]
+
+
+def compass_step(d, north="up"):
+    """Screen (dr, dc) of one step towards compass direction d on a map whose 北 arrow points `north`."""
+    return COMPASS_STEP[COMPASS_SCREEN[(COMPASS_SCREEN.index(north) + COMPASS_DIRS.index(d)) % 4]]
+
+
+def compass_dir_of(a, b, north="up"):
+    """Compass direction of cell a seen from cell b (same row or column), else None."""
+    dr, dc = a[0] - b[0], a[1] - b[1]
+    if (dr == 0) == (dc == 0):
+        return None
+    unit = (dr // abs(dr), 0) if dr else (0, dc // abs(dc))
+    for d in COMPASS_DIRS:
+        if compass_step(d, north) == unit:
+            return d
+
+
+def compass_face(face, ask):
+    """Facing `face`: the direction in front of / behind / to the left / right of the child."""
+    return compass_turn(face, {"前": 0, "右": 1, "后": 2, "左": 3}[ask])
+
+
+COMPASS_SUN = {"早晨": "东", "傍晚": "西"}
+COMPASS_FACTS = {
+    "clockwise": "和钟表指针转动的方向一样",
+    "mapway": "上北下南、左西右东",
+    "first": "先确定一个方向",
+    "needle": "北",
+    "mapleft": "西",
+    "mapdown": "南",
+    "mapright": "东",
+    "pair": "北",
+    "sunrise": "东",
+    "sunset": "西",
+}
+
+
+def compass_solve(q):
+    """Positions of q.items from q.clues, each clue 'a 紧挨着在 b 的 dir 面'; None when a clue lands off the map,
+    on a taken cell, or names an unknown place."""
+    m = q["map"]
+    pos = {s["name"]: (s["r"], s["c"]) for s in m["spots"]}
+    for cl in q["clues"]:
+        if cl["b"] not in pos or cl["a"] in pos:
+            return None
+        dr, dc = compass_step(cl["dir"], m["north"])
+        r, c = pos[cl["b"]][0] + dr, pos[cl["b"]][1] + dc
+        if not (0 <= r < m["rows"] and 0 <= c < m["cols"]) or (r, c) in pos.values():
+            return None
+        pos[cl["a"]] = (r, c)
+    return pos
+
+
+def check_compass(q):
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    m = q.get("map")
+    spots = {s["name"]: (s["r"], s["c"]) for s in m["spots"]} if m else {}
+    if m and len(set(spots.values())) != len(spots):
+        errors.append("地图上两个地方在同一格")
+    if q.get("mode") == "place":
+        pos = compass_solve(q)
+        names = [it["name"] for it in q["items"]]
+        if pos is None:
+            return errors + ["提示放不下（出界、重叠或参照物未知）"]
+        if sorted(cl["a"] for cl in q["clues"]) != sorted(names):
+            errors.append("每个要放的建筑应正好有一条提示")
+        want = [[pos[n][0], pos[n][1]] for n in names]
+        if q.get("answer") != want:
+            errors.append(f"answer 应为 {want}")
+        text = "；".join(f"{n}在第{r + 1}行第{c + 1}列" for n, (r, c) in zip(names, want))
+        if q.get("answerText") != text:
+            errors.append(f"answerText 应为 {text}")
+        return errors
+    answer = q.get("answer")
+    expect = None
+    if kind in ("dir", "walk"):
+        expect = compass_dir_of(spots[calc["a"]], spots[calc["b"]], m["north"])
+    elif kind == "next":
+        dr, dc = compass_step(calc["dir"], m["north"])
+        r, c = spots[calc["b"]]
+        hit = [n for n, p in spots.items() if p == (r + dr, c + dc)]
+        expect = hit[0] if hit else None
+    elif kind == "most":
+        dr, dc = compass_step(calc["dir"], m["north"])
+        score = {n: p[0] * dr + p[1] * dc for n, p in spots.items()}
+        best = max(score.values())
+        tops = [n for n, v in score.items() if v == best]
+        expect = tops[0] if len(tops) == 1 else None
+    elif kind == "sun":
+        face = COMPASS_SUN[calc["time"]]
+        if calc["face"] == "背对":
+            face = COMPASS_OPP[face]
+        expect = compass_face(face, calc["ask"])
+    elif kind == "opp":
+        expect = COMPASS_OPP[calc["d"]]
+    elif kind == "face":
+        expect = compass_face(calc["face"], calc["ask"])
+    elif kind == "turn":
+        expect = compass_turn(calc["face"], {"右": 1, "后": 2, "左": 3}[calc["turn"]])
+    elif kind == "sign":
+        arms = q["sign"]
+        north_arm = calc["north"]
+        full = {COMPASS_SCREEN[(COMPASS_SCREEN.index(north_arm) + i) % 4]: COMPASS_DIRS[i] for i in range(4)}
+        for arm, label in arms.items():
+            if label not in ("?", "") and label != full[arm]:
+                errors.append(f"方向牌 {arm} 臂应是 {full[arm]}")
+        if arms.get(calc["ask"]) != "?" or list(arms.values()).count("?") != 1:
+            errors.append("问号应正好在所问的那一臂")
+        if not any(v not in ("?", "") for v in arms.values()):
+            errors.append("方向牌至少要标出一个方向")
+        expect = full[calc["ask"]]
+    elif kind == "fact":
+        expect = COMPASS_FACTS.get(calc["fact"])
+    else:
+        errors.append(f"未知 calc.kind {kind}")
+    if expect is None:
+        errors.append("按图算不出唯一答案")
+    elif answer != expect:
+        errors.append(f"答案应为 {expect}")
+    return errors
+
+
+SORTING_BY = {"color": "颜色", "shape": "形状", "size": "大小", "use": "用途"}
+
+
+def sorting_fits(item, where):
+    """True when the item has every tag of `where` ({} fits everything)."""
+    return all(item.get("tags", {}).get(k) == v for k, v in where.items())
+
+
+def sorting_places(items, bins):
+    """The basket index of each item, or None when an item fits no basket or more than one."""
+    out = []
+    for it in items:
+        hits = [i for i, b in enumerate(bins) if sorting_fits(it, b["where"])]
+        out.append(hits[0] if len(hits) == 1 else None)
+    return out
+
+
+def sorting_count(items, where):
+    return sum(1 for it in items if sorting_fits(it, where))
+
+
+def sorting_uniform_keys(groups):
+    """Tags by which the groups were made: one value inside every group, different values across groups."""
+    keys = set.intersection(*[set(it.get("tags", {})) for g in groups for it in g["items"]])
+    out = []
+    for k in sorted(keys):
+        vals = []
+        for g in groups:
+            vs = {it["tags"][k] for it in g["items"]}
+            if len(vs) != 1:
+                break
+            vals.append(vs.pop())
+        else:
+            if len(set(vals)) == len(vals):
+                out.append(k)
+    return out
+
+
+def sorting_tree(items, by, path=()):
+    """Counts of the layered sorting: {"n": total, "kids": {value: subtree}} following the tag keys in `by`."""
+    node = {"n": len(items), "kids": {}}
+    if by:
+        k = by[0]
+        for v in dict.fromkeys(it["tags"][k] for it in items):
+            node["kids"][v] = sorting_tree([it for it in items if it["tags"][k] == v], by[1:])
+    return node
+
+
+def sorting_text(items, bins, places):
+    return "；".join(f"{b['label']}：" + "、".join(it["name"] for it, p in zip(items, places) if p == i) for i, b in enumerate(bins))
+
+
+def check_sorting(q):
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fig = q.get("fig", {})
+    answer = q["fields"][0]["answer"] if q.get("mode") == "fill" else q.get("answer")
+    for it in q.get("items", []) + fig.get("items", []) + [it for g in fig.get("groups", []) for it in g["items"]]:
+        if not it.get("name") or not (it.get("e") or it.get("shape")):
+            errors.append(f"物品缺少名字或图：{it}")
+    if q.get("mode") == "bins":
+        places = sorting_places(q["items"], q["bins"])
+        if None in places:
+            errors.append("有物品不属于任何筐或属于几个筐")
+        elif places != q.get("answer"):
+            errors.append(f"answer 应是 {places}")
+        elif q.get("answerText") != sorting_text(q["items"], q["bins"], places):
+            errors.append("answerText 应写出每个筐里的物品")
+        elif any(p not in places for p in range(len(q["bins"]))):
+            errors.append("有空筐")
+        if not 4 <= len(q["items"]) <= 12 or not 2 <= len(q["bins"]) <= 4:
+            errors.append("物品 4—12 个、筐 2—4 个")
+        if len({it["name"] for it in q["items"]}) != len(q["items"]):
+            errors.append("物品名字重复")
+    elif kind == "byWhat":
+        keys = sorting_uniform_keys(fig["groups"])
+        if len(keys) != 1 or SORTING_BY[keys[0]] != answer:
+            errors.append(f"分类标准应唯一：{keys}")
+        if any(o not in SORTING_BY.values() for o in q["options"]):
+            errors.append("选项应是分类标准")
+    elif kind == "wrongOne":
+        bad = [it["name"] for g in fig["groups"] for it in g["items"] if not sorting_fits(it, g["where"])]
+        if bad != [answer]:
+            errors.append(f"放错的应正好一个：{bad}")
+        names = [it["name"] for g in fig["groups"] for it in g["items"]]
+        if any(o not in names for o in q["options"]):
+            errors.append("选项应是图里的物品")
+    elif kind == "badWay":
+        bad = [w for w, bins in calc["ways"].items() if None in sorting_places(fig["items"], bins)]
+        if bad != [answer] or set(q["options"]) != set(calc["ways"]):
+            errors.append(f"不对的分法应正好一个：{bad}")
+    elif kind == "count":
+        items = fig["items"]
+        for f, where in zip(q["fields"], calc["where"]):
+            if f["answer"] != str(sorting_count(items, where)):
+                errors.append(f"{where} 应有 {sorting_count(items, where)} 个")
+        if len(q["fields"]) != len(calc["where"]) or len(items) > 20:
+            errors.append("空的个数和 calc.where 不一致，或物品超过 20 个")
+    elif kind == "diff":
+        items = fig["items"]
+        ns = [sorting_count(items, {calc["by"]: v}) for v in dict.fromkeys(it["tags"][calc["by"]] for it in items)]
+        if answer != str(max(ns) - min(ns)) or ns.count(max(ns)) != 1 or ns.count(min(ns)) != 1:
+            errors.append(f"最多比最少多 {max(ns) - min(ns)}，且最多、最少都要唯一：{ns}")
+    elif kind == "tree":
+        node = sorting_tree(fig["items"], fig["by"])
+        for v in calc["path"]:
+            node = node["kids"][v]
+        if answer != str(node["n"]):
+            errors.append(f"{calc['path']} 应有 {node['n']} 个")
+    elif kind == "classes":
+        n = len({tuple(it["tags"][k] for k in calc["by"]) for it in fig["items"]})
+        if answer != str(n):
+            errors.append(f"一共分成 {n} 类")
+    elif kind == "idea":
+        if answer not in q["options"]:
+            errors.append("答案不在选项里")
+    else:
+        errors.append(f"未知的 calc：{kind}")
+    return errors
+
+
 MODE_CHECKS = {
     "outfit": check_outfit,
     "angles": check_angles,
@@ -2077,6 +2804,12 @@ MODE_CHECKS = {
     "shop": check_shop,
     "decimals": check_decimals,
     "bignum": check_bignum,
+    "sorting": check_sorting,
+    "compass": check_compass,
+    "share": check_share,
+    "cm": check_cm,
+    "times": check_times,
+    "nines": check_nines,
     "views": check_views,
     "area": check_area,
     "motion": check_motion,

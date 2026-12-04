@@ -1,0 +1,16 @@
+/* 七八九口诀 (types/nines.js). Sizes in rem, so 投屏 scales them with the page. */
+.nines-show { margin: 0.25rem auto 0.5rem; padding: 0.5rem 1rem; width: fit-content; border-radius: 12px; background: #fff4d6; color: #8a5a00; font: 700 1.75rem/1.2 ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.05em; }
+.nines-slots { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.375rem; min-height: 4rem; margin: 0.5rem 0; padding: 0.5rem; background: white; border: 2px solid #cfdac5; border-radius: 12px; }
+.nines-slots.right { border-color: var(--right-line); background: var(--right); }
+.nines-slots.wrong { border-color: var(--wrong-line); background: var(--wrong); }
+.nines-slot { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 10px; background: #eef4fb; border: 1px solid #c4d6ea; color: #1f4f7a; font-size: 1.625rem; font-weight: 700; }
+.nines-slot.de { background: #e3f1df; border-color: #b9d8b1; color: #2f6b2b; }
+.nines-slot.next { background: transparent; border: 2px dashed #b8c4b0; }
+.nines-empty { font-size: 1rem; color: #8a968f; }
+.nines-chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin-top: 0.5rem; }
+.nines-chip { min-height: 3.5rem; border: 1px solid #c4d6ea; border-radius: 12px; background: #eef4fb; color: #1f4f7a; font-size: 1.75rem; font-weight: 700; }
+.nines-chip.ten { background: #f3eefa; border-color: #d6c8ea; color: #5b3d8a; }
+.nines-chip.de { background: #e3f1df; border-color: #b9d8b1; color: #2f6b2b; }
+.nines-chip:disabled { opacity: 0.45; }
+.nines-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.5rem; }
+.nines-tool { min-height: 2.75rem; border: 1px solid #cfdac5; border-radius: 10px; background: white; font-size: 1rem; }

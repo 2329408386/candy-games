@@ -1,0 +1,29 @@
+/* 方向小向导 (types/compass.js). Sizes in rem, so 投屏 scales them with the page. */
+.compass-clues { margin: 0.25rem 0 0.5rem; padding-left: 1.5rem; font-size: 1.0625rem; line-height: 1.6; }
+.compass-map { max-width: 20rem; margin: 0 auto; padding: 0.5rem; background: #f4f8ee; border: 2px solid #c9d6bd; border-radius: 14px; }
+.compass-map-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.25rem; }
+.compass-map-title { font-size: 0.875rem; color: #53635b; font-weight: 700; }
+.compass-rose { width: 4.5rem; }
+.compass-rose svg, .compass-sign svg { display: block; width: 100%; height: auto; }
+.compass-grid { display: grid; gap: 0.375rem; }
+.compass-cell { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; min-height: 4.5rem; padding: 0.25rem; border: 1.5px dashed #c3cfb8; border-radius: 10px; background: #fbfcf8; font: inherit; color: inherit; }
+button.compass-cell { cursor: pointer; }
+button.compass-cell:disabled { cursor: default; }
+.compass-cell.fixed { border: 2px solid #c9a34f; background: #fff4d6; }
+.compass-cell.placed { border: 2px solid #4a86d6; background: #e8f1fc; }
+.compass-cell.placed.right { border-color: #3c8d5a; background: #e6f4e9; }
+.compass-cell.placed.wrong { border-color: #d0533f; background: #fde9e5; }
+.compass-cell.ghost { border: 2px dashed #3c8d5a; }
+.compass-cell-body { display: flex; flex-direction: column; align-items: center; gap: 0.125rem; line-height: 1.1; }
+.compass-cell-body.faint { opacity: 0.5; }
+.compass-icon { font-size: 1.75rem; line-height: 1; }
+.compass-name { font-size: 0.875rem; font-weight: 700; }
+.compass-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 0.625rem; }
+.compass-chip { display: inline-flex; align-items: center; gap: 0.375rem; min-height: 3rem; padding: 0.375rem 0.875rem; border: 2px solid #cfdac5; border-radius: 999px; background: white; font: inherit; color: inherit; cursor: pointer; }
+.compass-chip .compass-icon { font-size: 1.375rem; }
+.compass-chip .compass-name { font-size: 1rem; }
+.compass-chip.active { border-color: #4a86d6; background: #e8f1fc; box-shadow: 0 0 0 2px #bcd4f3; }
+.compass-chip.done { color: #53635b; }
+.compass-hint { margin: 0.5rem 0 0; text-align: center; font-size: 0.9375rem; color: #53635b; }
+.compass-figure { text-align: center; }
+.compass-sign { max-width: 12rem; margin: 0 auto; }

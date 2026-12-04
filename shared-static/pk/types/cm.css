@@ -1,0 +1,9 @@
+/* 厘米和米 (types/cm.js). Sizes in rem, so 投屏 scales them with the page. */
+.cm-pic { max-width: 34rem; margin: 0.25rem auto 0; padding: 0.25rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.cm-pic svg, .cm-fig svg { display: block; width: 100%; height: auto; }
+.cm-pic svg text, .cm-fig svg text { font-family: inherit; }
+.cm-fig { max-width: 24rem; margin: 0.25rem auto 0.5rem; }
+.cm-nudge { display: flex; justify-content: center; gap: 0.75rem; margin-top: 0.625rem; }
+.cm-btn { min-width: 8.5rem; min-height: 2.75rem; padding: 0.375rem 0.875rem; border: 1px solid #cfd8c6; border-radius: 12px; background: #f3f7ee; color: #2f4a3c; font-size: 1rem; font-weight: 700; cursor: pointer; }
+.cm-btn:active { background: #e3eed9; }
+.cm-hint { min-height: 1.25rem; margin: 0.5rem 0 0; font-size: 0.9375rem; text-align: center; color: #53635b; }

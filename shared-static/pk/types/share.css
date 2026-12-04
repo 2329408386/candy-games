@@ -1,0 +1,30 @@
+/* 平均分糖果 (types/share.js). Sizes in rem, so 投屏 scales them with the page. */
+.share-items { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 0.125rem; }
+.share-item { font-size: 1.5rem; line-height: 1.15; }
+.share-item.small { font-size: 1.125rem; }
+.share-pile { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; padding: 0.5rem; background: #fbf6ea; border: 1px dashed #d9c9a3; border-radius: 14px; min-height: 3rem; }
+.share-pile-title { font-size: 1rem; color: #6b5532; }
+.share-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin: 0.625rem 0; }
+.share-tool { min-height: 2.75rem; padding: 0 0.875rem; border: 1px solid #b9cdb0; border-radius: 10px; background: #eef5e8; font-size: 1rem; font-weight: 700; color: #2f5a3a; }
+.share-tool.ghost { background: white; font-weight: 400; color: #53635b; }
+.share-tool:disabled { opacity: 0.45; }
+.share-shelf { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.25rem, 1fr)); gap: 0.5rem; }
+.share-shelf.bags { grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); }
+.share-holder { display: flex; flex-direction: column; align-items: stretch; gap: 0.25rem; padding: 0.25rem; background: #fbfcf8; border: 2px solid #e5eadc; border-radius: 14px; }
+.share-holder.bag { align-items: center; padding: 0.5rem 0.25rem; background: #f3eefb; border-color: #ddd2ee; border-radius: 6px 6px 18px 18px; }
+.share-holder.right { border-color: #4f9a5c; }
+.share-holder.wrong { border-color: #d0574b; }
+.share-plate { display: flex; flex-direction: column; align-items: center; gap: 0.125rem; min-height: 5.5rem; padding: 0.25rem; border: 0; border-radius: 10px; background: transparent; }
+.share-plate:not(:disabled):active { background: #eef5e8; }
+.share-holder-icon { font-size: 1.375rem; line-height: 1; }
+.share-holder-name { font-size: 0.875rem; color: #53635b; }
+.share-back { height: 2.25rem; border: 1px solid #e0d3c0; border-radius: 8px; background: white; font-size: 1.125rem; }
+.share-empty { grid-column: 1 / -1; margin: 0; text-align: center; color: #8a7a5f; font-size: 0.9375rem; }
+.share-figure { display: flex; flex-direction: column; gap: 0.5rem; }
+.share-set { display: flex; align-items: center; gap: 0.5rem; padding: 0.375rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 12px; }
+.share-set-label { min-width: 1.5rem; font-size: 1.125rem; text-align: center; }
+.share-set-plates { flex: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem; }
+.share-mini { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.25rem; padding: 0.1875rem 0.25rem; background: #fff7e6; border: 2px solid #e8d4a8; border-radius: 50% / 40%; }
+.share-mini .share-items { max-width: 3.5rem; }
+.share-mini .share-item.small { font-size: 0.9375rem; }
+.share-plate:disabled { opacity: 1; color: inherit; cursor: default; }

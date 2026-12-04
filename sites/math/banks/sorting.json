@@ -1,0 +1,3350 @@
+{
+ "type": "modes",
+ "meta": {
+  "notes": [
+   "题目依据二年级上册重点知识（分类与整理）自编，非教材原题；情境是虚构的。",
+   "图形用 SVG 画（圆形、三角形、正方形、五角星；红黄蓝绿；大小），物品用 emoji；分一分题按 tags 和筐的 where 判定，每个物品正好属于一个筐。"
+  ]
+ },
+ "draw": {"by": ["category"], "counts": {"bins": 6, "rule": 4, "count": 4, "layer": 3, "idea": 3}},
+ "ui": {},
+ "questions": [
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按颜色分一分。",
+   "items": [
+    {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+    {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+    {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+    {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+    {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+    {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"}
+   ],
+   "bins": [{"label": "绿色", "where": {"color": "绿色"}}, {"label": "红色", "where": {"color": "红色"}}],
+   "answer": [0, 0, 1, 0, 1, 1],
+   "answerText": "绿色：绿色正方形、绿色三角形、绿色五角星；红色：红色三角形、红色正方形、红色五角星",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色（自编）"
+   },
+   "id": "sorting-001"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按颜色分一分。",
+   "items": [
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+    {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+    {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+    {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+    {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+    {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+    {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"}
+   ],
+   "bins": [
+    {"label": "绿色", "where": {"color": "绿色"}},
+    {"label": "黄色", "where": {"color": "黄色"}},
+    {"label": "蓝色", "where": {"color": "蓝色"}}
+   ],
+   "answer": [2, 0, 1, 2, 0, 0, 2, 1],
+   "answerText": "绿色：绿色五角星、绿色圆形、绿色三角形；黄色：黄色圆形、黄色三角形；蓝色：蓝色圆形、蓝色五角星、蓝色三角形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色（自编）"
+   },
+   "id": "sorting-002"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按颜色分一分。",
+   "items": [
+    {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+    {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+    {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+    {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+    {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"}
+   ],
+   "bins": [{"label": "黄色", "where": {"color": "黄色"}}, {"label": "蓝色", "where": {"color": "蓝色"}}],
+   "answer": [1, 0, 1, 0, 1, 0],
+   "answerText": "黄色：黄色正方形、黄色三角形、黄色五角星；蓝色：蓝色正方形、蓝色五角星、蓝色三角形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色（自编）"
+   },
+   "id": "sorting-003"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按颜色分一分。",
+   "items": [
+    {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+    {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+    {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+    {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+    {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+    {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+    {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"}
+   ],
+   "bins": [
+    {"label": "蓝色", "where": {"color": "蓝色"}},
+    {"label": "黄色", "where": {"color": "黄色"}},
+    {"label": "绿色", "where": {"color": "绿色"}}
+   ],
+   "answer": [0, 1, 1, 2, 1, 2, 2, 0, 0],
+   "answerText": "蓝色：蓝色三角形、蓝色圆形、蓝色正方形；黄色：黄色正方形、黄色三角形、黄色圆形；绿色：绿色正方形、绿色三角形、绿色圆形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色（自编）"
+   },
+   "id": "sorting-004"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按形状分一分。",
+   "items": [
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+    {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+    {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+    {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"}
+   ],
+   "bins": [{"label": "五角星", "where": {"shape": "五角星"}}, {"label": "圆形", "where": {"shape": "圆形"}}],
+   "answer": [1, 0, 1, 0, 0, 1],
+   "answerText": "五角星：红色五角星、蓝色五角星、黄色五角星；圆形：蓝色圆形、黄色圆形、红色圆形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：形状",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：形状（自编）"
+   },
+   "id": "sorting-005"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按形状分一分。",
+   "items": [
+    {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+    {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+    {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+    {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+    {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+    {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+    {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"}
+   ],
+   "bins": [
+    {"label": "正方形", "where": {"shape": "正方形"}},
+    {"label": "圆形", "where": {"shape": "圆形"}},
+    {"label": "三角形", "where": {"shape": "三角形"}}
+   ],
+   "answer": [0, 2, 0, 2, 2, 0, 1, 1],
+   "answerText": "正方形：黄色正方形、蓝色正方形、绿色正方形；圆形：绿色圆形、蓝色圆形；三角形：蓝色三角形、绿色三角形、黄色三角形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：形状",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：形状（自编）"
+   },
+   "id": "sorting-006"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按形状分一分。",
+   "items": [
+    {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+    {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+    {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+    {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+    {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"}
+   ],
+   "bins": [{"label": "五角星", "where": {"shape": "五角星"}}, {"label": "正方形", "where": {"shape": "正方形"}}],
+   "answer": [1, 1, 0, 0, 0, 1],
+   "answerText": "五角星：红色五角星、绿色五角星、黄色五角星；正方形：黄色正方形、绿色正方形、红色正方形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：形状",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：形状（自编）"
+   },
+   "id": "sorting-007"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按形状分一分。",
+   "items": [
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+    {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+    {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+    {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+    {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+    {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+    {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"}
+   ],
+   "bins": [
+    {"label": "圆形", "where": {"shape": "圆形"}},
+    {"label": "五角星", "where": {"shape": "五角星"}},
+    {"label": "正方形", "where": {"shape": "正方形"}}
+   ],
+   "answer": [0, 0, 2, 1, 2, 1, 2, 1, 0],
+   "answerText": "圆形：蓝色圆形、红色圆形、黄色圆形；五角星：黄色五角星、蓝色五角星、红色五角星；正方形：红色正方形、黄色正方形、蓝色正方形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：形状",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：形状（自编）"
+   },
+   "id": "sorting-008"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按大小分一分。",
+   "items": [
+    {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "小"}, "name": "红色小三角形"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "小"}, "name": "黄色小圆形"},
+    {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "小"}, "name": "红色小圆形"},
+    {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "小"}, "name": "黄色小三角形"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色大圆形"},
+    {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色大三角形"},
+    {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色大三角形"}
+   ],
+   "bins": [{"label": "大的", "where": {"size": "大"}}, {"label": "小的", "where": {"size": "小"}}],
+   "answer": [1, 1, 1, 1, 0, 0, 0],
+   "answerText": "大的：黄色大圆形、黄色大三角形、红色大三角形；小的：红色小三角形、黄色小圆形、红色小圆形、黄色小三角形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：大小",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按大小",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：大小（自编）"
+   },
+   "id": "sorting-009"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些图形按大小分一分。",
+   "items": [
+    {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "小"}, "name": "红色小三角形"},
+    {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色大三角形"},
+    {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "小"}, "name": "蓝色小三角形"},
+    {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "小"}, "name": "红色小圆形"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "小"}, "name": "蓝色小圆形"},
+    {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色大圆形"},
+    {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色大三角形"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色大圆形"}
+   ],
+   "bins": [{"label": "大的", "where": {"size": "大"}}, {"label": "小的", "where": {"size": "小"}}],
+   "answer": [1, 0, 1, 1, 1, 0, 0, 0],
+   "answerText": "大的：蓝色大三角形、红色大圆形、红色大三角形、蓝色大圆形；小的：红色小三角形、蓝色小三角形、红色小圆形、蓝色小圆形",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：大小",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按大小",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：大小（自编）"
+   },
+   "id": "sorting-010"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按用途分。",
+   "items": [
+    {"e": "✏️", "name": "铅笔", "tags": {"use": "学习用品"}},
+    {"e": "🍞", "name": "面包", "tags": {"use": "吃的"}},
+    {"e": "✂️", "name": "剪刀", "tags": {"use": "学习用品"}},
+    {"e": "🏸", "name": "羽毛球", "tags": {"use": "玩的"}},
+    {"e": "🍌", "name": "香蕉", "tags": {"use": "吃的"}},
+    {"e": "🎈", "name": "气球", "tags": {"use": "玩的"}},
+    {"e": "🖍️", "name": "蜡笔", "tags": {"use": "学习用品"}},
+    {"e": "🧸", "name": "小熊", "tags": {"use": "玩的"}},
+    {"e": "🍉", "name": "西瓜", "tags": {"use": "吃的"}}
+   ],
+   "bins": [
+    {"label": "吃的", "where": {"use": "吃的"}},
+    {"label": "玩的", "where": {"use": "玩的"}},
+    {"label": "学习用品", "where": {"use": "学习用品"}}
+   ],
+   "answer": [2, 0, 2, 1, 0, 1, 2, 1, 0],
+   "answerText": "吃的：面包、香蕉、西瓜；玩的：羽毛球、气球、小熊；学习用品：铅笔、剪刀、蜡笔",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：用途",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按用途分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：用途（自编）"
+   },
+   "id": "sorting-011"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按用途分。",
+   "items": [
+    {"e": "🍎", "name": "苹果", "tags": {"use": "吃的"}},
+    {"e": "🖍️", "name": "蜡笔", "tags": {"use": "学习用品"}},
+    {"e": "📚", "name": "书", "tags": {"use": "学习用品"}},
+    {"e": "🍞", "name": "面包", "tags": {"use": "吃的"}},
+    {"e": "🧸", "name": "小熊", "tags": {"use": "玩的"}},
+    {"e": "🎈", "name": "气球", "tags": {"use": "玩的"}}
+   ],
+   "bins": [
+    {"label": "吃的", "where": {"use": "吃的"}},
+    {"label": "玩的", "where": {"use": "玩的"}},
+    {"label": "学习用品", "where": {"use": "学习用品"}}
+   ],
+   "answer": [0, 2, 2, 0, 1, 1],
+   "answerText": "吃的：苹果、面包；玩的：小熊、气球；学习用品：蜡笔、书",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：用途",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按用途分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：用途（自编）"
+   },
+   "id": "sorting-012"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按用途分。",
+   "items": [
+    {"e": "🍉", "name": "西瓜", "tags": {"use": "吃的"}},
+    {"e": "⚽", "name": "足球", "tags": {"use": "玩的"}},
+    {"e": "🍌", "name": "香蕉", "tags": {"use": "吃的"}},
+    {"e": "🧸", "name": "小熊", "tags": {"use": "玩的"}},
+    {"e": "✂️", "name": "剪刀", "tags": {"use": "学习用品"}},
+    {"e": "🏸", "name": "羽毛球", "tags": {"use": "玩的"}},
+    {"e": "📏", "name": "尺子", "tags": {"use": "学习用品"}},
+    {"e": "🥕", "name": "胡萝卜", "tags": {"use": "吃的"}},
+    {"e": "🖍️", "name": "蜡笔", "tags": {"use": "学习用品"}}
+   ],
+   "bins": [
+    {"label": "吃的", "where": {"use": "吃的"}},
+    {"label": "玩的", "where": {"use": "玩的"}},
+    {"label": "学习用品", "where": {"use": "学习用品"}}
+   ],
+   "answer": [0, 1, 0, 1, 2, 1, 2, 0, 2],
+   "answerText": "吃的：西瓜、香蕉、胡萝卜；玩的：足球、小熊、羽毛球；学习用品：剪刀、尺子、蜡笔",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：用途",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按用途分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：用途（自编）"
+   },
+   "id": "sorting-013"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西分成水果和蔬菜。",
+   "items": [
+    {"e": "🍊", "name": "橘子", "tags": {"kind": "水果"}},
+    {"e": "🥕", "name": "胡萝卜", "tags": {"kind": "蔬菜"}},
+    {"e": "🍇", "name": "葡萄", "tags": {"kind": "水果"}},
+    {"e": "🥒", "name": "黄瓜", "tags": {"kind": "蔬菜"}},
+    {"e": "🥬", "name": "白菜", "tags": {"kind": "蔬菜"}},
+    {"e": "🍓", "name": "草莓", "tags": {"kind": "水果"}},
+    {"e": "🍎", "name": "苹果", "tags": {"kind": "水果"}},
+    {"e": "🍆", "name": "茄子", "tags": {"kind": "蔬菜"}}
+   ],
+   "bins": [{"label": "水果", "where": {"kind": "水果"}}, {"label": "蔬菜", "where": {"kind": "蔬菜"}}],
+   "answer": [0, 1, 0, 1, 1, 0, 0, 1],
+   "answerText": "水果：橘子、葡萄、草莓、苹果；蔬菜：胡萝卜、黄瓜、白菜、茄子",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·分成水果和蔬菜",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-014"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西分成水果和蔬菜。",
+   "items": [
+    {"e": "🍎", "name": "苹果", "tags": {"kind": "水果"}},
+    {"e": "🥦", "name": "西兰花", "tags": {"kind": "蔬菜"}},
+    {"e": "🍉", "name": "西瓜", "tags": {"kind": "水果"}},
+    {"e": "🌶️", "name": "辣椒", "tags": {"kind": "蔬菜"}},
+    {"e": "🥒", "name": "黄瓜", "tags": {"kind": "蔬菜"}},
+    {"e": "🍆", "name": "茄子", "tags": {"kind": "蔬菜"}},
+    {"e": "🍇", "name": "葡萄", "tags": {"kind": "水果"}},
+    {"e": "🍌", "name": "香蕉", "tags": {"kind": "水果"}}
+   ],
+   "bins": [{"label": "水果", "where": {"kind": "水果"}}, {"label": "蔬菜", "where": {"kind": "蔬菜"}}],
+   "answer": [0, 1, 0, 1, 1, 1, 0, 0],
+   "answerText": "水果：苹果、西瓜、葡萄、香蕉；蔬菜：西兰花、辣椒、黄瓜、茄子",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·分成水果和蔬菜",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-015"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按会不会飞分。",
+   "items": [
+    {"e": "🐶", "name": "小狗", "tags": {"fly": "不会飞的"}},
+    {"e": "🦅", "name": "老鹰", "tags": {"fly": "会飞的"}},
+    {"e": "🐰", "name": "小兔", "tags": {"fly": "不会飞的"}},
+    {"e": "🦋", "name": "蝴蝶", "tags": {"fly": "会飞的"}},
+    {"e": "🐦", "name": "小鸟", "tags": {"fly": "会飞的"}},
+    {"e": "🐝", "name": "蜜蜂", "tags": {"fly": "会飞的"}},
+    {"e": "🐢", "name": "乌龟", "tags": {"fly": "不会飞的"}},
+    {"e": "🐷", "name": "小猪", "tags": {"fly": "不会飞的"}}
+   ],
+   "bins": [{"label": "会飞的", "where": {"fly": "会飞的"}}, {"label": "不会飞的", "where": {"fly": "不会飞的"}}],
+   "answer": [1, 0, 1, 0, 0, 0, 1, 1],
+   "answerText": "会飞的：老鹰、蝴蝶、小鸟、蜜蜂；不会飞的：小狗、小兔、乌龟、小猪",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按会不会飞分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-016"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按会不会飞分。",
+   "items": [
+    {"e": "🐦", "name": "小鸟", "tags": {"fly": "会飞的"}},
+    {"e": "🐢", "name": "乌龟", "tags": {"fly": "不会飞的"}},
+    {"e": "🦅", "name": "老鹰", "tags": {"fly": "会飞的"}},
+    {"e": "🐷", "name": "小猪", "tags": {"fly": "不会飞的"}},
+    {"e": "🐱", "name": "小猫", "tags": {"fly": "不会飞的"}},
+    {"e": "🐘", "name": "大象", "tags": {"fly": "不会飞的"}},
+    {"e": "🦋", "name": "蝴蝶", "tags": {"fly": "会飞的"}},
+    {"e": "🐝", "name": "蜜蜂", "tags": {"fly": "会飞的"}}
+   ],
+   "bins": [{"label": "会飞的", "where": {"fly": "会飞的"}}, {"label": "不会飞的", "where": {"fly": "不会飞的"}}],
+   "answer": [0, 1, 0, 1, 1, 1, 0, 0],
+   "answerText": "会飞的：小鸟、老鹰、蝴蝶、蜜蜂；不会飞的：乌龟、小猪、小猫、大象",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按会不会飞分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-017"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按生活在哪里分。",
+   "items": [
+    {"e": "🐟", "name": "小鱼", "tags": {"live": "生活在水里"}},
+    {"e": "🦈", "name": "鲨鱼", "tags": {"live": "生活在水里"}},
+    {"e": "🐰", "name": "小兔", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐙", "name": "章鱼", "tags": {"live": "生活在水里"}},
+    {"e": "🐴", "name": "小马", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐘", "name": "大象", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐄", "name": "奶牛", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐬", "name": "海豚", "tags": {"live": "生活在水里"}}
+   ],
+   "bins": [{"label": "生活在水里", "where": {"live": "生活在水里"}}, {"label": "生活在陆地上", "where": {"live": "生活在陆地上"}}],
+   "answer": [0, 0, 1, 0, 1, 1, 1, 0],
+   "answerText": "生活在水里：小鱼、鲨鱼、章鱼、海豚；生活在陆地上：小兔、小马、大象、奶牛",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按生活在哪里分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-018"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按生活在哪里分。",
+   "items": [
+    {"e": "🐟", "name": "小鱼", "tags": {"live": "生活在水里"}},
+    {"e": "🐶", "name": "小狗", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐙", "name": "章鱼", "tags": {"live": "生活在水里"}},
+    {"e": "🐰", "name": "小兔", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐷", "name": "小猪", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐬", "name": "海豚", "tags": {"live": "生活在水里"}},
+    {"e": "🐄", "name": "奶牛", "tags": {"live": "生活在陆地上"}},
+    {"e": "🐳", "name": "鲸", "tags": {"live": "生活在水里"}}
+   ],
+   "bins": [{"label": "生活在水里", "where": {"live": "生活在水里"}}, {"label": "生活在陆地上", "where": {"live": "生活在陆地上"}}],
+   "answer": [0, 1, 0, 1, 1, 0, 1, 0],
+   "answerText": "生活在水里：小鱼、章鱼、海豚、鲸；生活在陆地上：小狗、小兔、小猪、奶牛",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按生活在哪里分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-019"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按在哪里行驶分。",
+   "items": [
+    {"e": "🚌", "name": "公共汽车", "tags": {"way": "地上跑的"}},
+    {"e": "⛵", "name": "帆船", "tags": {"way": "水上行的"}},
+    {"e": "🚗", "name": "小汽车", "tags": {"way": "地上跑的"}},
+    {"e": "🚢", "name": "轮船", "tags": {"way": "水上行的"}},
+    {"e": "🚲", "name": "自行车", "tags": {"way": "地上跑的"}},
+    {"e": "🚤", "name": "快艇", "tags": {"way": "水上行的"}},
+    {"e": "✈️", "name": "飞机", "tags": {"way": "天上飞的"}},
+    {"e": "🚀", "name": "火箭", "tags": {"way": "天上飞的"}},
+    {"e": "🚁", "name": "直升机", "tags": {"way": "天上飞的"}}
+   ],
+   "bins": [
+    {"label": "天上飞的", "where": {"way": "天上飞的"}},
+    {"label": "地上跑的", "where": {"way": "地上跑的"}},
+    {"label": "水上行的", "where": {"way": "水上行的"}}
+   ],
+   "answer": [1, 2, 1, 2, 1, 2, 0, 0, 0],
+   "answerText": "天上飞的：飞机、火箭、直升机；地上跑的：公共汽车、小汽车、自行车；水上行的：帆船、轮船、快艇",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按在哪里行驶分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-020"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "把这些东西按在哪里行驶分。",
+   "items": [
+    {"e": "⛵", "name": "帆船", "tags": {"way": "水上行的"}},
+    {"e": "🚁", "name": "直升机", "tags": {"way": "天上飞的"}},
+    {"e": "🚗", "name": "小汽车", "tags": {"way": "地上跑的"}},
+    {"e": "🚤", "name": "快艇", "tags": {"way": "水上行的"}},
+    {"e": "🚢", "name": "轮船", "tags": {"way": "水上行的"}},
+    {"e": "✈️", "name": "飞机", "tags": {"way": "天上飞的"}},
+    {"e": "🚓", "name": "警车", "tags": {"way": "地上跑的"}},
+    {"e": "🚀", "name": "火箭", "tags": {"way": "天上飞的"}},
+    {"e": "🚌", "name": "公共汽车", "tags": {"way": "地上跑的"}}
+   ],
+   "bins": [
+    {"label": "天上飞的", "where": {"way": "天上飞的"}},
+    {"label": "地上跑的", "where": {"way": "地上跑的"}},
+    {"label": "水上行的", "where": {"way": "水上行的"}}
+   ],
+   "answer": [2, 0, 1, 2, 2, 0, 1, 0, 1],
+   "answerText": "天上飞的：直升机、飞机、火箭；地上跑的：小汽车、警车、公共汽车；水上行的：帆船、快艇、轮船",
+   "explanation": "同一类的放进同一个筐，每样东西只放一次，不重不漏。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起",
+    "type": "依据知识点总结自编",
+    "label": "分一分·按在哪里行驶分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起（自编）"
+   },
+   "id": "sorting-021"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "先看颜色，再看形状：把每个图形放进写着它的颜色和形状的筐里。",
+   "items": [
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形①"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形②"},
+    {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形①"},
+    {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形③"},
+    {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形②"}
+   ],
+   "bins": [
+    {"label": "黄色圆形", "where": {"color": "黄色", "shape": "圆形"}},
+    {"label": "黄色五角星", "where": {"color": "黄色", "shape": "五角星"}},
+    {"label": "红色圆形", "where": {"color": "红色", "shape": "圆形"}},
+    {"label": "红色五角星", "where": {"color": "红色", "shape": "五角星"}}
+   ],
+   "answer": [0, 1, 0, 2, 3, 0, 2],
+   "answerText": "黄色圆形：黄色圆形①、黄色圆形②、黄色圆形③；黄色五角星：黄色五角星；红色圆形：红色圆形①、红色圆形②；红色五角星：红色五角星",
+   "explanation": "先看颜色分成两大类，再在每一类里看形状，颜色和形状都对上的筐才是它的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先按一个标准分，再按另一个标准细分",
+    "type": "依据知识点总结自编",
+    "label": "分一分·两个标准",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先按一个标准分，再按另一个标准细分（自编）"
+   },
+   "id": "sorting-022"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "先看颜色，再看形状：把每个图形放进写着它的颜色和形状的筐里。",
+   "items": [
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形①"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形①"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形②"},
+    {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星①"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形③"},
+    {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星②"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形②"}
+   ],
+   "bins": [
+    {"label": "黄色圆形", "where": {"color": "黄色", "shape": "圆形"}},
+    {"label": "黄色五角星", "where": {"color": "黄色", "shape": "五角星"}},
+    {"label": "蓝色圆形", "where": {"color": "蓝色", "shape": "圆形"}},
+    {"label": "蓝色五角星", "where": {"color": "蓝色", "shape": "五角星"}}
+   ],
+   "answer": [2, 1, 0, 0, 3, 0, 3, 2],
+   "answerText": "黄色圆形：黄色圆形①、黄色圆形②、黄色圆形③；黄色五角星：黄色五角星；蓝色圆形：蓝色圆形①、蓝色圆形②；蓝色五角星：蓝色五角星①、蓝色五角星②",
+   "explanation": "先看颜色分成两大类，再在每一类里看形状，颜色和形状都对上的筐才是它的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先按一个标准分，再按另一个标准细分",
+    "type": "依据知识点总结自编",
+    "label": "分一分·两个标准",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先按一个标准分，再按另一个标准细分（自编）"
+   },
+   "id": "sorting-023"
+  },
+  {
+   "category": "bins",
+   "mode": "bins",
+   "prompt": "先看颜色，再看形状：把每个图形放进写着它的颜色和形状的筐里。",
+   "items": [
+    {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形①"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形②"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形①"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星①"},
+    {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形③"},
+    {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星②"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形②"},
+    {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形③"}
+   ],
+   "bins": [
+    {"label": "蓝色五角星", "where": {"color": "蓝色", "shape": "五角星"}},
+    {"label": "蓝色圆形", "where": {"color": "蓝色", "shape": "圆形"}},
+    {"label": "黄色五角星", "where": {"color": "黄色", "shape": "五角星"}},
+    {"label": "黄色圆形", "where": {"color": "黄色", "shape": "圆形"}}
+   ],
+   "answer": [0, 3, 3, 1, 2, 3, 2, 1, 1],
+   "answerText": "蓝色五角星：蓝色五角星；蓝色圆形：蓝色圆形①、蓝色圆形②、蓝色圆形③；黄色五角星：黄色五角星①、黄色五角星②；黄色圆形：黄色圆形①、黄色圆形②、黄色圆形③",
+   "explanation": "先看颜色分成两大类，再在每一类里看形状，颜色和形状都对上的筐才是它的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先按一个标准分，再按另一个标准细分",
+    "type": "依据知识点总结自编",
+    "label": "分一分·两个标准",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先按一个标准分，再按另一个标准细分（自编）"
+   },
+   "id": "sorting-024"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些图形已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [
+       {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+       {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+       {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+       {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"}
+      ]
+     },
+     {
+      "label": "②",
+      "items": [
+       {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+       {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+       {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"}
+      ]
+     }
+    ]
+   },
+   "answer": "颜色",
+   "options": ["颜色", "形状", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "每一堆里图形的颜色都一样，不同的堆颜色不同，所以是按颜色分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-025"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些图形已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+       {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"}
+      ]
+     },
+     {
+      "label": "②",
+      "items": [
+       {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+       {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"}
+      ]
+     },
+     {
+      "label": "③",
+      "items": [
+       {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+       {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+       {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"}
+      ]
+     }
+    ]
+   },
+   "answer": "颜色",
+   "options": ["颜色", "形状", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "每一堆里图形的颜色都一样，不同的堆颜色不同，所以是按颜色分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-026"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些图形已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [
+       {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+       {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"}
+      ]
+     },
+     {
+      "label": "②",
+      "items": [
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"}
+      ]
+     }
+    ]
+   },
+   "answer": "形状",
+   "options": ["颜色", "形状", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "每一堆里图形的形状都一样，不同的堆形状不同，所以是按形状分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-027"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些图形已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [{"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"}]
+     },
+     {
+      "label": "②",
+      "items": [
+       {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+       {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+       {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+       {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"}
+      ]
+     },
+     {
+      "label": "③",
+      "items": [
+       {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+       {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"}
+      ]
+     }
+    ]
+   },
+   "answer": "形状",
+   "options": ["颜色", "形状", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "每一堆里图形的形状都一样，不同的堆形状不同，所以是按形状分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-028"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些图形已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [
+       {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色大三角形"},
+       {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色大五角星"},
+       {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色大五角星"},
+       {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色大三角形"},
+       {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色大五角星"}
+      ]
+     },
+     {
+      "label": "②",
+      "items": [
+       {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "小"}, "name": "绿色小三角形"},
+       {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "小"}, "name": "红色小三角形"}
+      ]
+     }
+    ]
+   },
+   "answer": "大小",
+   "options": ["颜色", "形状", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "每一堆里图形的大小都一样，不同的堆大小不同，所以是按大小分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-029"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些图形已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色大正方形"},
+       {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色大正方形"}
+      ]
+     },
+     {
+      "label": "②",
+      "items": [
+       {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "小"}, "name": "蓝色小正方形"},
+       {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "小"}, "name": "蓝色小三角形"},
+       {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "小"}, "name": "绿色小三角形"},
+       {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "小"}, "name": "蓝色小正方形"},
+       {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "小"}, "name": "蓝色小三角形"}
+      ]
+     }
+    ]
+   },
+   "answer": "大小",
+   "options": ["颜色", "形状", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "每一堆里图形的大小都一样，不同的堆大小不同，所以是按大小分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-030"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些东西已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [
+       {"e": "🍎", "name": "苹果", "tags": {"use": "吃的"}},
+       {"e": "🥕", "name": "胡萝卜", "tags": {"use": "吃的"}},
+       {"e": "🍌", "name": "香蕉", "tags": {"use": "吃的"}}
+      ]
+     },
+     {
+      "label": "②",
+      "items": [
+       {"e": "⚽", "name": "足球", "tags": {"use": "玩的"}},
+       {"e": "🏸", "name": "羽毛球", "tags": {"use": "玩的"}},
+       {"e": "🏀", "name": "篮球", "tags": {"use": "玩的"}}
+      ]
+     },
+     {
+      "label": "③",
+      "items": [
+       {"e": "✏️", "name": "铅笔", "tags": {"use": "学习用品"}},
+       {"e": "📏", "name": "尺子", "tags": {"use": "学习用品"}},
+       {"e": "✂️", "name": "剪刀", "tags": {"use": "学习用品"}}
+      ]
+     }
+    ]
+   },
+   "answer": "用途",
+   "options": ["用途", "颜色", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "一堆是吃的，一堆是玩的，一堆是学习用品，是按用途分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-031"
+  },
+  {
+   "category": "rule",
+   "prompt": "这些东西已经分好了。它们是按什么分的？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "①",
+      "items": [{"e": "🍉", "name": "西瓜", "tags": {"use": "吃的"}}, {"e": "🍌", "name": "香蕉", "tags": {"use": "吃的"}}]
+     },
+     {
+      "label": "②",
+      "items": [{"e": "⚽", "name": "足球", "tags": {"use": "玩的"}}, {"e": "🏸", "name": "羽毛球", "tags": {"use": "玩的"}}]
+     },
+     {
+      "label": "③",
+      "items": [{"e": "🖍️", "name": "蜡笔", "tags": {"use": "学习用品"}}, {"e": "✏️", "name": "铅笔", "tags": {"use": "学习用品"}}]
+     }
+    ]
+   },
+   "answer": "用途",
+   "options": ["用途", "颜色", "大小"],
+   "calc": {"kind": "byWhat"},
+   "explanation": "一堆是吃的，一堆是玩的，一堆是学习用品，是按用途分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准：颜色、形状、功能、用途等",
+    "type": "依据知识点总结自编",
+    "label": "按什么分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准：颜色、形状、功能、用途等（自编）"
+   },
+   "id": "sorting-032"
+  },
+  {
+   "category": "rule",
+   "prompt": "按颜色分，哪一个放错了？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "黄色",
+      "where": {"color": "黄色"},
+      "items": [
+       {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+       {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+       {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+       {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"}
+      ]
+     },
+     {
+      "label": "蓝色",
+      "where": {"color": "蓝色"},
+      "items": [
+       {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+       {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"}
+      ]
+     },
+     {
+      "label": "绿色",
+      "where": {"color": "绿色"},
+      "items": [
+       {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+       {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+       {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"}
+      ]
+     }
+    ],
+    "named": true
+   },
+   "answer": "蓝色圆形",
+   "options": ["蓝色圆形", "蓝色三角形", "黄色圆形", "绿色五角星"],
+   "calc": {"kind": "wrongOne"},
+   "explanation": "蓝色圆形应该放在“蓝色”那一类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起就叫分类",
+    "type": "依据知识点总结自编",
+    "label": "哪个放错了",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起就叫分类（自编）"
+   },
+   "id": "sorting-033"
+  },
+  {
+   "category": "rule",
+   "prompt": "按形状分，哪一个放错了？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "五角星",
+      "where": {"shape": "五角星"},
+      "items": [
+       {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+       {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+       {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+       {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"}
+      ]
+     },
+     {
+      "label": "正方形",
+      "where": {"shape": "正方形"},
+      "items": [
+       {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+       {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+       {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"}
+      ]
+     },
+     {
+      "label": "三角形",
+      "where": {"shape": "三角形"},
+      "items": [
+       {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+       {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"}
+      ]
+     }
+    ],
+    "named": true
+   },
+   "answer": "黄色三角形",
+   "options": ["蓝色三角形", "黄色三角形", "红色五角星", "蓝色正方形"],
+   "calc": {"kind": "wrongOne"},
+   "explanation": "黄色三角形应该放在“三角形”那一类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起就叫分类",
+    "type": "依据知识点总结自编",
+    "label": "哪个放错了",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起就叫分类（自编）"
+   },
+   "id": "sorting-034"
+  },
+  {
+   "category": "rule",
+   "prompt": "按大小分，哪一个放错了？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "大的",
+      "where": {"size": "大"},
+      "items": [
+       {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色大圆形"},
+       {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色大正方形"},
+       {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "小"}, "name": "黄色小正方形"},
+       {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色大圆形"},
+       {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色大正方形"}
+      ]
+     },
+     {
+      "label": "小的",
+      "where": {"size": "小"},
+      "items": [
+       {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "小"}, "name": "蓝色小圆形"},
+       {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "小"}, "name": "蓝色小正方形"},
+       {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "小"}, "name": "黄色小圆形"}
+      ]
+     }
+    ],
+    "named": true
+   },
+   "answer": "黄色小正方形",
+   "options": ["蓝色大圆形", "蓝色大正方形", "黄色小正方形", "黄色小圆形"],
+   "calc": {"kind": "wrongOne"},
+   "explanation": "黄色小正方形应该放在“小的”那一类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起就叫分类",
+    "type": "依据知识点总结自编",
+    "label": "哪个放错了",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起就叫分类（自编）"
+   },
+   "id": "sorting-035"
+  },
+  {
+   "category": "rule",
+   "prompt": "按用途分，哪一个放错了？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "吃的",
+      "where": {"use": "吃的"},
+      "items": [
+       {"e": "🍌", "name": "香蕉", "tags": {"use": "吃的"}},
+       {"e": "🍎", "name": "苹果", "tags": {"use": "吃的"}},
+       {"e": "🍞", "name": "面包", "tags": {"use": "吃的"}}
+      ]
+     },
+     {
+      "label": "玩的",
+      "where": {"use": "玩的"},
+      "items": [
+       {"e": "🎈", "name": "气球", "tags": {"use": "玩的"}},
+       {"e": "🏸", "name": "羽毛球", "tags": {"use": "玩的"}},
+       {"e": "📏", "name": "尺子", "tags": {"use": "学习用品"}},
+       {"e": "🏀", "name": "篮球", "tags": {"use": "玩的"}}
+      ]
+     },
+     {
+      "label": "学习用品",
+      "where": {"use": "学习用品"},
+      "items": [{"e": "🖍️", "name": "蜡笔", "tags": {"use": "学习用品"}}, {"e": "✂️", "name": "剪刀", "tags": {"use": "学习用品"}}]
+     }
+    ],
+    "named": true
+   },
+   "answer": "尺子",
+   "options": ["剪刀", "蜡笔", "尺子", "气球"],
+   "calc": {"kind": "wrongOne"},
+   "explanation": "尺子是“学习用品”，放错了地方。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起就叫分类",
+    "type": "依据知识点总结自编",
+    "label": "哪个放错了",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起就叫分类（自编）"
+   },
+   "id": "sorting-036"
+  },
+  {
+   "category": "rule",
+   "prompt": "按会不会飞分，哪一个放错了？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "会飞的",
+      "where": {"fly": "会飞的"},
+      "items": [{"e": "🦅", "name": "老鹰", "tags": {"fly": "会飞的"}}, {"e": "🐝", "name": "蜜蜂", "tags": {"fly": "会飞的"}}]
+     },
+     {
+      "label": "不会飞的",
+      "where": {"fly": "不会飞的"},
+      "items": [
+       {"e": "🐱", "name": "小猫", "tags": {"fly": "不会飞的"}},
+       {"e": "🐦", "name": "小鸟", "tags": {"fly": "会飞的"}},
+       {"e": "🐢", "name": "乌龟", "tags": {"fly": "不会飞的"}},
+       {"e": "🐶", "name": "小狗", "tags": {"fly": "不会飞的"}}
+      ]
+     }
+    ],
+    "named": true
+   },
+   "answer": "小鸟",
+   "options": ["小鸟", "蜜蜂", "小猫", "乌龟"],
+   "calc": {"kind": "wrongOne"},
+   "explanation": "小鸟是“会飞的”，放错了地方。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起就叫分类",
+    "type": "依据知识点总结自编",
+    "label": "哪个放错了",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起就叫分类（自编）"
+   },
+   "id": "sorting-037"
+  },
+  {
+   "category": "rule",
+   "prompt": "分成水果和蔬菜，哪一个放错了？",
+   "figure": "sorting-groups",
+   "fig": {
+    "groups": [
+     {
+      "label": "水果",
+      "where": {"kind": "水果"},
+      "items": [{"e": "🍑", "name": "桃子", "tags": {"kind": "水果"}}, {"e": "🍓", "name": "草莓", "tags": {"kind": "水果"}}]
+     },
+     {
+      "label": "蔬菜",
+      "where": {"kind": "蔬菜"},
+      "items": [
+       {"e": "🌶️", "name": "辣椒", "tags": {"kind": "蔬菜"}},
+       {"e": "🍌", "name": "香蕉", "tags": {"kind": "水果"}},
+       {"e": "🥕", "name": "胡萝卜", "tags": {"kind": "蔬菜"}},
+       {"e": "🍆", "name": "茄子", "tags": {"kind": "蔬菜"}}
+      ]
+     }
+    ],
+    "named": true
+   },
+   "answer": "香蕉",
+   "options": ["辣椒", "桃子", "香蕉", "胡萝卜"],
+   "calc": {"kind": "wrongOne"},
+   "explanation": "香蕉是“水果”，放错了地方。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "把同一类物体放在一起就叫分类",
+    "type": "依据知识点总结自编",
+    "label": "哪个放错了",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：把同一类物体放在一起就叫分类（自编）"
+   },
+   "id": "sorting-038"
+  },
+  {
+   "category": "rule",
+   "prompt": "给这些图形分类，下面哪种分法不对？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色大正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色大正方形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "小"}, "name": "绿色小三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "小"}, "name": "红色小三角形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色大三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色大正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "小"}, "name": "绿色小正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "小"}, "name": "黄色小正方形"}
+    ]
+   },
+   "answer": "分成绿色的、三角形的两类",
+   "options": ["按大小分：大的、小的", "按形状分：三角形、正方形", "按颜色分：绿色、黄色、红色", "分成绿色的、三角形的两类"],
+   "calc": {
+    "kind": "badWay",
+    "ways": {
+     "按颜色分：绿色、黄色、红色": [
+      {"label": "绿色", "where": {"color": "绿色"}},
+      {"label": "黄色", "where": {"color": "黄色"}},
+      {"label": "红色", "where": {"color": "红色"}}
+     ],
+     "按形状分：三角形、正方形": [{"label": "三角形", "where": {"shape": "三角形"}}, {"label": "正方形", "where": {"shape": "正方形"}}],
+     "按大小分：大的、小的": [{"label": "大", "where": {"size": "大"}}, {"label": "小", "where": {"size": "小"}}],
+     "分成绿色的、三角形的两类": [{"label": "绿色", "where": {"color": "绿色"}}, {"label": "三角形", "where": {"shape": "三角形"}}]
+    }
+   },
+   "explanation": "每次分类只用一个标准，分完要不重不漏。“分成绿色的、三角形的两类”不对：绿色的三角形两类都能放，一会儿看颜色、一会儿看形状，标准不统一。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类结果：层级分明，不重不漏",
+    "type": "依据知识点总结自编",
+    "label": "哪种分法不对",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类结果：层级分明，不重不漏（自编）"
+   },
+   "id": "sorting-039"
+  },
+  {
+   "category": "rule",
+   "prompt": "给这些图形分类，下面哪种分法不对？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色大正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "小"}, "name": "绿色小正方形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色大圆形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色大正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色大正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色大圆形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "小"}, "name": "蓝色小正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "小"}, "name": "黄色小正方形"}
+    ]
+   },
+   "answer": "按颜色分：绿色、黄色",
+   "options": ["按形状分：圆形、正方形", "按颜色分：绿色、黄色", "按颜色分：绿色、黄色、蓝色", "按大小分：大的、小的"],
+   "calc": {
+    "kind": "badWay",
+    "ways": {
+     "按颜色分：绿色、黄色、蓝色": [
+      {"label": "绿色", "where": {"color": "绿色"}},
+      {"label": "黄色", "where": {"color": "黄色"}},
+      {"label": "蓝色", "where": {"color": "蓝色"}}
+     ],
+     "按形状分：圆形、正方形": [{"label": "圆形", "where": {"shape": "圆形"}}, {"label": "正方形", "where": {"shape": "正方形"}}],
+     "按大小分：大的、小的": [{"label": "大", "where": {"size": "大"}}, {"label": "小", "where": {"size": "小"}}],
+     "按颜色分：绿色、黄色": [{"label": "绿色", "where": {"color": "绿色"}}, {"label": "黄色", "where": {"color": "黄色"}}]
+    }
+   },
+   "explanation": "每次分类只用一个标准，分完要不重不漏。“按颜色分：绿色、黄色”不对：还有蓝色的图形没地方放，分漏了。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类结果：层级分明，不重不漏",
+    "type": "依据知识点总结自编",
+    "label": "哪种分法不对",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类结果：层级分明，不重不漏（自编）"
+   },
+   "id": "sorting-040"
+  },
+  {
+   "category": "rule",
+   "prompt": "给这些图形分类，下面哪种分法不对？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色大圆形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色大五角星"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色大圆形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色大五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色大圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "小"}, "name": "蓝色小圆形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "小"}, "name": "红色小五角星"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "小"}, "name": "红色小圆形"}
+    ]
+   },
+   "answer": "分成黄色的、圆形的两类",
+   "options": ["按形状分：圆形、五角星", "按大小分：大的、小的", "按颜色分：黄色、红色、蓝色", "分成黄色的、圆形的两类"],
+   "calc": {
+    "kind": "badWay",
+    "ways": {
+     "按颜色分：黄色、红色、蓝色": [
+      {"label": "黄色", "where": {"color": "黄色"}},
+      {"label": "红色", "where": {"color": "红色"}},
+      {"label": "蓝色", "where": {"color": "蓝色"}}
+     ],
+     "按形状分：圆形、五角星": [{"label": "圆形", "where": {"shape": "圆形"}}, {"label": "五角星", "where": {"shape": "五角星"}}],
+     "按大小分：大的、小的": [{"label": "大", "where": {"size": "大"}}, {"label": "小", "where": {"size": "小"}}],
+     "分成黄色的、圆形的两类": [{"label": "黄色", "where": {"color": "黄色"}}, {"label": "圆形", "where": {"shape": "圆形"}}]
+    }
+   },
+   "explanation": "每次分类只用一个标准，分完要不重不漏。“分成黄色的、圆形的两类”不对：黄色的圆形两类都能放，一会儿看颜色、一会儿看形状，标准不统一。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类结果：层级分明，不重不漏",
+    "type": "依据知识点总结自编",
+    "label": "哪种分法不对",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类结果：层级分明，不重不漏（自编）"
+   },
+   "id": "sorting-041"
+  },
+  {
+   "category": "rule",
+   "prompt": "给这些图形分类，下面哪种分法不对？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色大五角星"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色大正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "小"}, "name": "蓝色小正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "小"}, "name": "绿色小正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "小"}, "name": "黄色小正方形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色大五角星"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "小"}, "name": "绿色小五角星"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色大正方形"}
+    ]
+   },
+   "answer": "按颜色分：绿色、蓝色",
+   "options": ["按颜色分：绿色、蓝色、黄色", "按颜色分：绿色、蓝色", "按形状分：五角星、正方形", "按大小分：大的、小的"],
+   "calc": {
+    "kind": "badWay",
+    "ways": {
+     "按颜色分：绿色、蓝色、黄色": [
+      {"label": "绿色", "where": {"color": "绿色"}},
+      {"label": "蓝色", "where": {"color": "蓝色"}},
+      {"label": "黄色", "where": {"color": "黄色"}}
+     ],
+     "按形状分：五角星、正方形": [{"label": "五角星", "where": {"shape": "五角星"}}, {"label": "正方形", "where": {"shape": "正方形"}}],
+     "按大小分：大的、小的": [{"label": "大", "where": {"size": "大"}}, {"label": "小", "where": {"size": "小"}}],
+     "按颜色分：绿色、蓝色": [{"label": "绿色", "where": {"color": "绿色"}}, {"label": "蓝色", "where": {"color": "蓝色"}}]
+    }
+   },
+   "explanation": "每次分类只用一个标准，分完要不重不漏。“按颜色分：绿色、蓝色”不对：还有黄色的图形没地方放，分漏了。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类结果：层级分明，不重不漏",
+    "type": "依据知识点总结自编",
+    "label": "哪种分法不对",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类结果：层级分明，不重不漏（自编）"
+   },
+   "id": "sorting-042"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，黄色的图形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"}
+    ]
+   },
+   "fields": [{"before": "黄色的有", "unit": "个", "answer": "3"}],
+   "calc": {"kind": "count", "where": [{"color": "黄色"}]},
+   "explanation": "把黄色的图形一个一个数出来，有 3 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-043"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，黄色的图形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"}
+    ]
+   },
+   "fields": [{"before": "黄色的有", "unit": "个", "answer": "7"}],
+   "calc": {"kind": "count", "where": [{"color": "黄色"}]},
+   "explanation": "把黄色的图形一个一个数出来，有 7 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-044"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，绿色的图形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"}
+    ]
+   },
+   "fields": [{"before": "绿色的有", "unit": "个", "answer": "6"}],
+   "calc": {"kind": "count", "where": [{"color": "绿色"}]},
+   "explanation": "把绿色的图形一个一个数出来，有 6 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-045"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，蓝色的图形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"}
+    ]
+   },
+   "fields": [{"before": "蓝色的有", "unit": "个", "answer": "3"}],
+   "calc": {"kind": "count", "where": [{"color": "蓝色"}]},
+   "explanation": "把蓝色的图形一个一个数出来，有 3 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按颜色",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-046"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，三角形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"}
+    ]
+   },
+   "fields": [{"before": "三角形有", "unit": "个", "answer": "2"}],
+   "calc": {"kind": "count", "where": [{"shape": "三角形"}]},
+   "explanation": "不管什么颜色，三角形都算，一共 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-047"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，五角星有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"}
+    ]
+   },
+   "fields": [{"before": "五角星有", "unit": "个", "answer": "6"}],
+   "calc": {"kind": "count", "where": [{"shape": "五角星"}]},
+   "explanation": "不管什么颜色，五角星都算，一共 6 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-048"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，圆形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"}
+    ]
+   },
+   "fields": [{"before": "圆形有", "unit": "个", "answer": "2"}],
+   "calc": {"kind": "count", "where": [{"shape": "圆形"}]},
+   "explanation": "不管什么颜色，圆形都算，一共 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-049"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，正方形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"}
+    ]
+   },
+   "fields": [{"before": "正方形有", "unit": "个", "answer": "3"}],
+   "calc": {"kind": "count", "where": [{"shape": "正方形"}]},
+   "explanation": "不管什么颜色，正方形都算，一共 3 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·按形状",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-050"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，每一类各有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"}
+    ]
+   },
+   "fields": [
+    {"before": "三角形", "unit": "个", "answer": "2"},
+    {"before": "圆形", "unit": "个", "answer": "4"},
+    {"before": "正方形", "unit": "个", "answer": "4"}
+   ],
+   "calc": {"kind": "count", "where": [{"shape": "三角形"}, {"shape": "圆形"}, {"shape": "正方形"}]},
+   "explanation": "三角形 2 个，圆形 4 个，正方形 4 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·每类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-051"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，每一类各有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"}
+    ]
+   },
+   "fields": [
+    {"before": "三角形", "unit": "个", "answer": "4"},
+    {"before": "圆形", "unit": "个", "answer": "4"},
+    {"before": "正方形", "unit": "个", "answer": "3"}
+   ],
+   "calc": {"kind": "count", "where": [{"shape": "三角形"}, {"shape": "圆形"}, {"shape": "正方形"}]},
+   "explanation": "三角形 4 个，圆形 4 个，正方形 3 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·每类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-052"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，每一类各有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"}
+    ]
+   },
+   "fields": [
+    {"before": "五角星", "unit": "个", "answer": "10"},
+    {"before": "圆形", "unit": "个", "answer": "2"},
+    {"before": "正方形", "unit": "个", "answer": "3"}
+   ],
+   "calc": {"kind": "count", "where": [{"shape": "五角星"}, {"shape": "圆形"}, {"shape": "正方形"}]},
+   "explanation": "五角星 10 个，圆形 2 个，正方形 3 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·每类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-053"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，每一类各有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"}
+    ]
+   },
+   "fields": [
+    {"before": "三角形", "unit": "个", "answer": "3"},
+    {"before": "五角星", "unit": "个", "answer": "5"},
+    {"before": "圆形", "unit": "个", "answer": "2"}
+   ],
+   "calc": {"kind": "count", "where": [{"shape": "三角形"}, {"shape": "五角星"}, {"shape": "圆形"}]},
+   "explanation": "三角形 3 个，五角星 5 个，圆形 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·每类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-054"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，每一类各有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"}
+    ]
+   },
+   "fields": [
+    {"before": "红色", "unit": "个", "answer": "6"},
+    {"before": "蓝色", "unit": "个", "answer": "3"},
+    {"before": "黄色", "unit": "个", "answer": "2"}
+   ],
+   "calc": {"kind": "count", "where": [{"color": "红色"}, {"color": "蓝色"}, {"color": "黄色"}]},
+   "explanation": "红色 6 个，蓝色 3 个，黄色 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·每类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-055"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，每一类各有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"}
+    ]
+   },
+   "fields": [
+    {"before": "红色", "unit": "个", "answer": "5"},
+    {"before": "蓝色", "unit": "个", "answer": "3"},
+    {"before": "黄色", "unit": "个", "answer": "2"}
+   ],
+   "calc": {"kind": "count", "where": [{"color": "红色"}, {"color": "蓝色"}, {"color": "黄色"}]},
+   "explanation": "红色 5 个，蓝色 3 个，黄色 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·每类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-056"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，每一类各有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"}
+    ]
+   },
+   "fields": [
+    {"before": "红色", "unit": "个", "answer": "2"},
+    {"before": "蓝色", "unit": "个", "answer": "6"},
+    {"before": "黄色", "unit": "个", "answer": "2"}
+   ],
+   "calc": {"kind": "count", "where": [{"color": "红色"}, {"color": "蓝色"}, {"color": "黄色"}]},
+   "explanation": "红色 2 个，蓝色 6 个，黄色 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·每类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-057"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分和按形状分，分别一共有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"}
+    ]
+   },
+   "fields": [{"before": "按颜色分，一共", "unit": "个", "answer": "9"}, {"before": "按形状分，一共", "unit": "个", "answer": "9"}],
+   "calc": {"kind": "count", "where": [{}, {}]},
+   "explanation": "都是 9 个：分类的标准不同，结果不同，但总数不变。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准不同，结果不同，但总数不变",
+    "type": "依据知识点总结自编",
+    "label": "数一数·总数不变",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准不同，结果不同，但总数不变（自编）"
+   },
+   "id": "sorting-058"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分和按形状分，分别一共有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"}
+    ]
+   },
+   "fields": [{"before": "按颜色分，一共", "unit": "个", "answer": "13"}, {"before": "按形状分，一共", "unit": "个", "answer": "13"}],
+   "calc": {"kind": "count", "where": [{}, {}]},
+   "explanation": "都是 13 个：分类的标准不同，结果不同，但总数不变。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的标准不同，结果不同，但总数不变",
+    "type": "依据知识点总结自编",
+    "label": "数一数·总数不变",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的标准不同，结果不同，但总数不变（自编）"
+   },
+   "id": "sorting-059"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，最多的一类比最少的一类多几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"}
+    ]
+   },
+   "fields": [{"before": "多", "answer": "5", "unit": "个"}],
+   "calc": {"kind": "diff", "by": "color"},
+   "explanation": "绿色最多，有 6 个；红色最少，有 1 个。6 − 1 ＝ 5。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·多几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-060"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，最多的一类比最少的一类多几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"}
+    ]
+   },
+   "fields": [{"before": "多", "answer": "3", "unit": "个"}],
+   "calc": {"kind": "diff", "by": "shape"},
+   "explanation": "正方形最多，有 6 个；圆形最少，有 3 个。6 − 3 ＝ 3。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·多几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-061"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，最多的一类比最少的一类多几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"}
+    ]
+   },
+   "fields": [{"before": "多", "answer": "5", "unit": "个"}],
+   "calc": {"kind": "diff", "by": "color"},
+   "explanation": "蓝色最多，有 6 个；绿色最少，有 1 个。6 − 1 ＝ 5。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·多几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-062"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按形状分，最多的一类比最少的一类多几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"}
+    ]
+   },
+   "fields": [{"before": "多", "answer": "6", "unit": "个"}],
+   "calc": {"kind": "diff", "by": "shape"},
+   "explanation": "圆形最多，有 7 个；正方形最少，有 1 个。7 − 1 ＝ 6。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·多几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-063"
+  },
+  {
+   "category": "count",
+   "mode": "fill",
+   "prompt": "按颜色分，最多的一类比最少的一类多几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"}
+    ]
+   },
+   "fields": [{"before": "多", "answer": "4", "unit": "个"}],
+   "calc": {"kind": "diff", "by": "color"},
+   "explanation": "蓝色最多，有 5 个；红色最少，有 1 个。5 − 1 ＝ 4。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类与整理的好处：容易数出每类的数量",
+    "type": "依据知识点总结自编",
+    "label": "数一数·多几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类与整理的好处：容易数出每类的数量（自编）"
+   },
+   "id": "sorting-064"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"}
+    ],
+    "by": ["shape", "color"],
+    "hide": ["正方形"]
+   },
+   "fields": [{"before": "？＝", "answer": "4", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["正方形"]},
+   "explanation": "正方形有 4 个。大类的个数等于它下面小类的个数合起来。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-065"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按颜色分，再按形状分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"}
+    ],
+    "by": ["color", "shape"],
+    "hide": ["绿色", "三角形"]
+   },
+   "fields": [{"before": "？＝", "answer": "1", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["绿色", "三角形"]},
+   "explanation": "绿色里的三角形有 1 个。在大类里再按另一个标准细分，数出这一小类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-066"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"}
+    ],
+    "by": ["shape", "color"],
+    "hide": ["三角形", "红色"]
+   },
+   "fields": [{"before": "？＝", "answer": "3", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["三角形", "红色"]},
+   "explanation": "三角形里的红色有 3 个。在大类里再按另一个标准细分，数出这一小类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-067"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按颜色分，再按形状分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"}
+    ],
+    "by": ["color", "shape"],
+    "hide": ["黄色"]
+   },
+   "fields": [{"before": "？＝", "answer": "3", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["黄色"]},
+   "explanation": "黄色有 3 个。大类的个数等于它下面小类的个数合起来。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-068"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"}
+    ],
+    "by": ["shape", "color"],
+    "hide": ["圆形", "蓝色"]
+   },
+   "fields": [{"before": "？＝", "answer": "2", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["圆形", "蓝色"]},
+   "explanation": "圆形里的蓝色有 2 个。在大类里再按另一个标准细分，数出这一小类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-069"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按颜色分，再按形状分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"}
+    ],
+    "by": ["color", "shape"],
+    "hide": ["绿色", "五角星"]
+   },
+   "fields": [{"before": "？＝", "answer": "2", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["绿色", "五角星"]},
+   "explanation": "绿色里的五角星有 2 个。在大类里再按另一个标准细分，数出这一小类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-070"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"}
+    ],
+    "by": ["shape", "color"],
+    "hide": ["正方形"]
+   },
+   "fields": [{"before": "？＝", "answer": "4", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["正方形"]},
+   "explanation": "正方形有 4 个。大类的个数等于它下面小类的个数合起来。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-071"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按颜色分，再按形状分。图里“？”处应该是几？",
+   "figure": "sorting-tree",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"}
+    ],
+    "by": ["color", "shape"],
+    "hide": ["绿色", "三角形"]
+   },
+   "fields": [{"before": "？＝", "answer": "1", "unit": "个"}],
+   "calc": {"kind": "tree", "path": ["绿色", "三角形"]},
+   "explanation": "绿色里的三角形有 1 个。在大类里再按另一个标准细分，数出这一小类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·树",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-072"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。绿色的三角形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"}
+    ]
+   },
+   "fields": [{"before": "绿色的三角形有", "unit": "个", "answer": "2"}],
+   "calc": {"kind": "count", "where": [{"shape": "三角形", "color": "绿色"}]},
+   "explanation": "先找出所有三角形，再从里面找绿色的，有 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·小类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-073"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。黄色的五角星有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"}
+    ]
+   },
+   "fields": [{"before": "黄色的五角星有", "unit": "个", "answer": "2"}],
+   "calc": {"kind": "count", "where": [{"shape": "五角星", "color": "黄色"}]},
+   "explanation": "先找出所有五角星，再从里面找黄色的，有 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·小类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-074"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。蓝色的五角星有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"}
+    ]
+   },
+   "fields": [{"before": "蓝色的五角星有", "unit": "个", "answer": "1"}],
+   "calc": {"kind": "count", "where": [{"shape": "五角星", "color": "蓝色"}]},
+   "explanation": "先找出所有五角星，再从里面找蓝色的，有 1 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·小类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-075"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。黄色的正方形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "circle", "tags": {"color": "蓝色", "shape": "圆形", "size": "大"}, "name": "蓝色圆形"}
+    ]
+   },
+   "fields": [{"before": "黄色的正方形有", "unit": "个", "answer": "2"}],
+   "calc": {"kind": "count", "where": [{"shape": "正方形", "color": "黄色"}]},
+   "explanation": "先找出所有正方形，再从里面找黄色的，有 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·小类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-076"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。蓝色的正方形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "star", "tags": {"color": "蓝色", "shape": "五角星", "size": "大"}, "name": "蓝色五角星"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "黄色", "shape": "五角星", "size": "大"}, "name": "黄色五角星"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"}
+    ]
+   },
+   "fields": [{"before": "蓝色的正方形有", "unit": "个", "answer": "1"}],
+   "calc": {"kind": "count", "where": [{"shape": "正方形", "color": "蓝色"}]},
+   "explanation": "先找出所有正方形，再从里面找蓝色的，有 1 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·小类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-077"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色分。绿色的三角形有几个？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "circle", "tags": {"color": "黄色", "shape": "圆形", "size": "大"}, "name": "黄色圆形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"}
+    ]
+   },
+   "fields": [{"before": "绿色的三角形有", "unit": "个", "answer": "2"}],
+   "calc": {"kind": "count", "where": [{"shape": "三角形", "color": "绿色"}]},
+   "explanation": "先找出所有三角形，再从里面找绿色的，有 2 个。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·小类几个",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-078"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色细分。最后一共分成了几小类？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "黄色", "shape": "三角形", "size": "大"}, "name": "黄色三角形"},
+     {"shape": "triangle", "tags": {"color": "蓝色", "shape": "三角形", "size": "大"}, "name": "蓝色三角形"},
+     {"shape": "square", "tags": {"color": "蓝色", "shape": "正方形", "size": "大"}, "name": "蓝色正方形"}
+    ]
+   },
+   "fields": [{"before": "一共", "answer": "4", "unit": "小类"}],
+   "calc": {"kind": "classes", "by": ["shape", "color"]},
+   "explanation": "每种形状里再看有几种颜色，合起来一共 4 小类（没有的不算）。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·几小类",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-079"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按颜色分，再按形状细分。最后一共分成了几小类？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"}
+    ]
+   },
+   "fields": [{"before": "一共", "answer": "4", "unit": "小类"}],
+   "calc": {"kind": "classes", "by": ["color", "shape"]},
+   "explanation": "每种颜色里再看有几种形状，合起来一共 4 小类（没有的不算）。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·几小类",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-080"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按形状分，再按颜色细分。最后一共分成了几小类？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "triangle", "tags": {"color": "绿色", "shape": "三角形", "size": "大"}, "name": "绿色三角形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "triangle", "tags": {"color": "红色", "shape": "三角形", "size": "大"}, "name": "红色三角形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"}
+    ]
+   },
+   "fields": [{"before": "一共", "answer": "6", "unit": "小类"}],
+   "calc": {"kind": "classes", "by": ["shape", "color"]},
+   "explanation": "每种形状里再看有几种颜色，合起来一共 6 小类（没有的不算）。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·几小类",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-081"
+  },
+  {
+   "category": "layer",
+   "mode": "fill",
+   "prompt": "先按颜色分，再按形状细分。最后一共分成了几小类？",
+   "figure": "sorting-pile",
+   "fig": {
+    "items": [
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "circle", "tags": {"color": "绿色", "shape": "圆形", "size": "大"}, "name": "绿色圆形"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "star", "tags": {"color": "绿色", "shape": "五角星", "size": "大"}, "name": "绿色五角星"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"},
+     {"shape": "square", "tags": {"color": "绿色", "shape": "正方形", "size": "大"}, "name": "绿色正方形"},
+     {"shape": "star", "tags": {"color": "红色", "shape": "五角星", "size": "大"}, "name": "红色五角星"},
+     {"shape": "square", "tags": {"color": "黄色", "shape": "正方形", "size": "大"}, "name": "黄色正方形"},
+     {"shape": "square", "tags": {"color": "红色", "shape": "正方形", "size": "大"}, "name": "红色正方形"},
+     {"shape": "circle", "tags": {"color": "红色", "shape": "圆形", "size": "大"}, "name": "红色圆形"}
+    ]
+   },
+   "fields": [{"before": "一共", "answer": "7", "unit": "小类"}],
+   "calc": {"kind": "classes", "by": ["color", "shape"]},
+   "explanation": "每种颜色里再看有几种形状，合起来一共 7 小类（没有的不算）。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "逐层分类：先分成大类，再按另一个标准细分成小类",
+    "type": "依据知识点总结自编",
+    "label": "逐层分类·几小类",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：逐层分类：先分成大类，再按另一个标准细分成小类（自编）"
+   },
+   "id": "sorting-082"
+  },
+  {
+   "category": "idea",
+   "prompt": "把同一类的物体放在一起，叫作什么？",
+   "answer": "分类",
+   "options": ["分类", "排队", "比较", "数数"],
+   "calc": {"kind": "idea"},
+   "explanation": "把同一类物体放在一起就叫分类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-083"
+  },
+  {
+   "category": "idea",
+   "prompt": "下面哪一个不能作为分类的标准？",
+   "answer": "东西摆放的先后顺序",
+   "options": ["颜色", "形状", "用途", "东西摆放的先后顺序"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类可以按颜色、形状、功能、用途等来分。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-084"
+  },
+  {
+   "category": "idea",
+   "prompt": "同样一堆东西，按颜色分和按形状分，下面说法对的是？",
+   "answer": "分的结果不同，但总数不变",
+   "options": ["分的结果不同，但总数不变", "分的结果一样", "总数会变多", "总数会变少"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类的标准不同，结果不同，但总数不变。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-085"
+  },
+  {
+   "category": "idea",
+   "prompt": "把书包里的东西分类整理好，有什么好处？",
+   "answer": "东西更容易找到",
+   "options": ["东西更容易找到", "东西会变多", "书包会变轻", "东西会变新"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类整理后，物品更容易找到。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-086"
+  },
+  {
+   "category": "idea",
+   "prompt": "把一盒彩笔按颜色分好，有什么好处？",
+   "answer": "更容易数出每种颜色有几支",
+   "options": ["更容易数出每种颜色有几支", "彩笔会变长", "彩笔会变多", "彩笔就不会用完"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类整理后，更容易数出每类物品的数量。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-087"
+  },
+  {
+   "category": "idea",
+   "prompt": "分类的时候，一次应该用几个标准？",
+   "answer": "一个",
+   "options": ["一个", "两个", "三个", "越多越好"],
+   "calc": {"kind": "idea"},
+   "explanation": "每一次分类都用同一个标准，才不会乱。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-088"
+  },
+  {
+   "category": "idea",
+   "prompt": "小明把文具按颜色分，分完后发现有一支笔没放进任何一类。这次分类出了什么问题？",
+   "answer": "漏了",
+   "options": ["漏了", "重了", "没有问题", "颜色太多"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类结果要不重不漏，每样东西都要分进一类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-089"
+  },
+  {
+   "category": "idea",
+   "prompt": "有一个红色的圆，它既放进了“红色”一类，又放进了“圆形”一类。这样分有什么问题？",
+   "answer": "重了",
+   "options": ["重了", "漏了", "没有问题", "太少了"],
+   "calc": {"kind": "idea"},
+   "explanation": "一会儿看颜色、一会儿看形状，同一个东西放了两次，重了。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-090"
+  },
+  {
+   "category": "idea",
+   "prompt": "先把动物分成“会飞的”和“不会飞的”，再把会飞的分成“鸟”和“虫”。这种分法叫作？",
+   "answer": "逐层分类",
+   "options": ["逐层分类", "按颜色分类", "一次分完", "随便分"],
+   "calc": {"kind": "idea"},
+   "explanation": "先按一个标准分成大类，再按另一个标准细分，叫逐层分类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-091"
+  },
+  {
+   "category": "idea",
+   "prompt": "逐层分类的顺序是？",
+   "answer": "先分大类，再分小类",
+   "options": ["先分大类，再分小类", "先分小类，再分大类", "大类小类一起分", "只分小类"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类的逻辑：从整体到局部，逐步细化。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-092"
+  },
+  {
+   "category": "idea",
+   "prompt": "逐层分类时，每一层用的标准是？",
+   "answer": "可以不同，一层用一个",
+   "options": ["可以不同，一层用一个", "每层都必须一样", "一层用好几个", "不用标准"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类标准：层层使用不同的特征。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-093"
+  },
+  {
+   "category": "idea",
+   "prompt": "超市把苹果、香蕉、葡萄放在一个货架上，是按什么分的？",
+   "answer": "都是水果",
+   "options": ["都是水果", "都是红色的", "都是圆的", "都一样大"],
+   "calc": {"kind": "idea"},
+   "explanation": "苹果、香蕉、葡萄颜色、形状都不同，但都是水果。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-094"
+  },
+  {
+   "category": "idea",
+   "prompt": "把碗、勺子放在“吃饭用的”一类，杯子、水壶放在“喝水用的”一类，是按什么分的？",
+   "answer": "用途",
+   "options": ["用途", "颜色", "大小", "价钱"],
+   "calc": {"kind": "idea"},
+   "explanation": "看它们是拿来做什么的，是按用途分的。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-095"
+  },
+  {
+   "category": "idea",
+   "prompt": "把一堆积木先按颜色分，再按形状分。分好以后，积木的总数？",
+   "answer": "不变",
+   "options": ["不变", "变多了", "变少了", "不知道"],
+   "calc": {"kind": "idea"},
+   "explanation": "怎么分都只是换了地方，总数不变。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-096"
+  },
+  {
+   "category": "idea",
+   "prompt": "图书角的书按“故事书”“科普书”“画册”分类摆放，主要是为了？",
+   "answer": "找书更方便",
+   "options": ["找书更方便", "书变得更多", "书变得更好看", "书不会坏"],
+   "calc": {"kind": "idea"},
+   "explanation": "分类摆放后，物品更容易找到。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-097"
+  },
+  {
+   "category": "idea",
+   "prompt": "一堆图形里有红色和蓝色的圆形、三角形。按颜色分，可以分成几类？",
+   "answer": "2 类",
+   "options": ["2 类", "4 类", "1 类", "3 类"],
+   "calc": {"kind": "idea"},
+   "explanation": "只看颜色：红色一类、蓝色一类，共 2 类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-098"
+  },
+  {
+   "category": "idea",
+   "prompt": "一堆图形里有红色和蓝色的圆形、三角形。先按颜色分，再按形状分，最后能分成几小类？",
+   "answer": "4 小类",
+   "options": ["4 小类", "2 小类", "3 小类", "6 小类"],
+   "calc": {"kind": "idea"},
+   "explanation": "红色里有圆形、三角形，蓝色里也有圆形、三角形，共 4 小类。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-099"
+  },
+  {
+   "category": "idea",
+   "prompt": "整理玩具箱时，把球类放一起、积木放一起、娃娃放一起。这样做叫？",
+   "answer": "分类整理",
+   "options": ["分类整理", "比大小", "排顺序", "数数"],
+   "calc": {"kind": "idea"},
+   "explanation": "把同一类物体放在一起，就是分类整理。",
+   "source": {
+    "book": "二年级上册数学（重点知识必备课课贴）",
+    "unit": "第一单元 分类与整理",
+    "lesson": "分类与整理",
+    "point": "分类的概念、分类与整理的好处、逐层分类",
+    "type": "依据知识点总结自编",
+    "label": "分类的道理",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 分类与整理·分类与整理：分类的概念、分类与整理的好处、逐层分类（自编）"
+   },
+   "id": "sorting-100"
+  }
+ ]
+}
