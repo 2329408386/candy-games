@@ -1,0 +1,8 @@
+/* 面积小测量师 (types/area.js). Sizes in rem, so 投屏 scales them with the page. */
+.area-shape { max-width: 24rem; margin: 0 auto; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.area-shape svg, .area-fig svg { display: block; width: 100%; height: auto; }
+.area-fig { max-width: 24rem; margin: 0 auto 0.5rem; padding: 0.25rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.area-grid { max-width: 26rem; }
+.area-step { margin: 0.625rem 0 0.375rem; font-size: 0.9375rem; font-weight: 700; color: #53635b; }
+.area-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.area-chip { flex: 0 1 auto; min-width: 6.5rem; min-height: 2.75rem; padding: 0 0.625rem; font-size: 0.9375rem; white-space: nowrap; }

@@ -1,0 +1,20 @@
+/* 图形变变变 (types/motion.js). Sizes in rem, so 投屏 scales them with the page. */
+.motion-board { max-width: 26rem; margin: 0 auto; padding: 0.25rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 12px; }
+.motion-board svg { display: block; width: 100%; height: auto; }
+.motion-board.small { max-width: none; padding: 0.125rem; }
+.motion-board.shape { max-width: 12rem; }
+.motion-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: 0.5rem; }
+.motion-note { margin: 0.375rem 0 0; font-size: 0.9375rem; color: #53635b; text-align: center; }
+.motion-bar .motion-note { margin: 0; text-align: left; }
+.motion-key { flex: 0 0 auto; min-height: 2.75rem; padding: 0 0.875rem; font-size: 1rem; }
+.motion-pad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; max-width: 22rem; margin: 0.625rem auto 0; }
+.motion-arrow { min-height: 3.25rem; font-size: 1.5rem; font-weight: 700; }
+.motion-rotate { display: grid; gap: 0.5rem; }
+.motion-turn-main { max-width: 12rem; margin: 0 auto; text-align: center; }
+.motion-cands { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.375rem; }
+.motion-cand { text-align: center; }
+.motion-caption { margin: 0.125rem 0 0; font-size: 0.9375rem; font-weight: 700; color: #53635b; }
+@media (max-width: 420px) {
+  .motion-cands { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .motion-cand .motion-board { max-width: 8.5rem; margin: 0 auto; }
+}

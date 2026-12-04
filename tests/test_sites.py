@@ -425,3 +425,23 @@ def test_sentence_game_moves_to_grammar(db):
     # An archived license's old game list is shown by name in the admin.
     page = a.get("/admin?archived=1")
     assert page.status_code == 200 and "句子小侦探" in page.get_data(as_text=True)
+
+
+def test_new_games_join_their_term_a_group(admin, site, db):
+    from core.app import place_new_games
+
+    games = list(SITES[site].games)
+    fresh, moved = games[0], games[-1]
+    grade = SITES[site].game_grades[moved]
+    admin.post("/admin/groups", {"action": "create", "grade": grade, "name": "新B组" + site, "position": "1"})
+    bid = db.execute("SELECT id FROM game_groups WHERE site=? AND name=?", (site, "新B组" + site)).fetchone()[0]
+    admin.post("/admin/groups", {"action": "move", "grade": grade, "game": moved, "group": bid})
+    db.execute("DELETE FROM game_memberships WHERE site=? AND game=?", (site, fresh))
+    db.commit()
+    place_new_games(db.execute("PRAGMA database_list").fetchone()[2], SITES[site])
+    group = lambda g: db.execute("SELECT group_id FROM game_memberships WHERE site=? AND game=?", (site, g)).fetchone()[0]
+    assert group(fresh) == SITES[site].game_grades[fresh] + "-a", "a game in no group joins its term's A组"
+    assert group(moved) == bid, "a game the admin moved stays put"
+    db.execute("UPDATE game_memberships SET group_id=? WHERE site=? AND game=?", (grade + "-a", site, moved))
+    db.execute("DELETE FROM game_groups WHERE site=? AND id=?", (site, bid))
+    db.commit()  # later test modules expect every game back in its A组

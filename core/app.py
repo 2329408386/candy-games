@@ -520,6 +520,19 @@ def seed_workbench(path):
         d.execute("INSERT OR IGNORE INTO game_memberships(site,game,group_id) VALUES('teacher','essay','g1-t1-a')")
 
 
+def place_new_games(path, site_config):
+    """A game that is in no group yet (a newly released one) joins its term's A组, so it shows up and unlocks
+    without a trip to 游戏组. Games already in a group stay where the admin put them."""
+    with sqlite3.connect(path, timeout=30) as d:
+        for game in site_config.games:
+            gid = site_config.game_grades[game] + "-a"
+            d.execute(
+                "INSERT OR IGNORE INTO game_memberships(site,game,group_id) SELECT ?,?,? "
+                "WHERE EXISTS(SELECT 1 FROM game_groups WHERE site=? AND id=?)",
+                (site_config.key, game, gid, site_config.key, gid),
+            )
+
+
 def create_app(site_config):
     app = Flask(__name__, static_folder=str(site_config.static_root), static_url_path="/static", template_folder=None)
     app.site = site_config
@@ -541,6 +554,8 @@ def create_app(site_config):
     schema.initialize(app.config["DATABASE"])
     if site_config.kind == "workbench":
         seed_workbench(app.config["DATABASE"])
+    else:
+        place_new_games(app.config["DATABASE"], site_config)
     app.jinja_loader = ChoiceLoader(
         [FileSystemLoader(str(site_config.template_root)), FileSystemLoader(str(ROOT / "core" / "templates"))]
     )

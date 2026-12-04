@@ -1,0 +1,18 @@
+/* 摸球可能性 (types/chance.js). Sizes in rem, so 投屏 scales them with the page. */
+.chance-pic { max-width: 16rem; margin: 0 auto; }
+.chance-pic svg { display: block; width: 100%; height: auto; }
+.chance-pic.small { max-width: 9rem; }
+.chance-pic.spinner { max-width: 13rem; }
+.chance-figure { text-align: center; }
+.chance-caption { margin: 0.25rem 0 0; font-size: 0.9375rem; color: #53635b; }
+.chance-bags { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: 0.5rem; }
+.chance-bag-card { display: flex; flex-direction: column; align-items: center; padding: 0.375rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 12px; text-align: center; }
+.chance-bag-name { font-size: 1rem; }
+.chance-keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.75rem, 1fr)); gap: 0.5rem; margin-top: 0.5rem; }
+.chance-key-box { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; padding: 0.375rem 0.25rem; background: #fbf6ea; border: 1px solid #e6dcc3; border-radius: 12px; }
+.chance-name { display: inline-flex; align-items: center; gap: 0.3125rem; font-size: 1rem; font-weight: 700; }
+.chance-dot { display: inline-block; width: 1rem; height: 1rem; border-radius: 50%; border: 1px solid #5b4a35; }
+.chance-row { display: flex; align-items: center; gap: 0.25rem; }
+.chance-key { width: 2.5rem; height: 2.5rem; border: 1px solid #cfdac5; border-radius: 8px; background: white; font-size: 1.25rem; line-height: 1; }
+.chance-count { min-width: 1.5rem; text-align: center; font-size: 1.25rem; }
+.chance-total { margin: 0.5rem 0 0; text-align: center; font-size: 1rem; color: #53635b; }

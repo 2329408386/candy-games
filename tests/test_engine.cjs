@@ -4,8 +4,8 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const G4_GAMES = ['bignum', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册; each has types/<game>.js
-for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...G4_GAMES]) {
+const MODE_GAMES = ['bignum', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {} });
 }
 const bank = (site, game) => JSON.parse(fs.readFileSync(path.join(ROOT, 'sites', site, 'banks', game + '.json'), 'utf8'));
@@ -147,8 +147,129 @@ for (const game of ['outfit', 'angles', 'odometer', 'shop', 'decimals']) {
     if (q.mode === 'pay') assert.ok(!modes.check(q, q.fen + 45), `${q.id} 1.05 read as 1.5 graded right`);
   }
 }
-// 数学四年级上册: per hands-on mode, the stored answer is graded right and each typical slip wrong.
-const G4_MODES = {
+// 数学四年级上册起的游戏: per hands-on mode, the stored answer is graded right and each typical slip wrong.
+const HANDS_ON = {
+  stack: {
+    right: q => q.solution,
+    // an extra cube on the tallest stack, and the leftmost column left empty
+    slips: q => {
+      const h = q.solution, top = Math.max(...h.flat());
+      let done = false;
+      const taller = h.map(row => row.map(v => (!done && v === top && top < 3 ? ((done = true), v + 1) : v)));
+      const out = [h.map(row => row.map((v, x) => (x ? v : 0)))];
+      if (done) out.push(taller);
+      return out;
+    },
+  },
+  viewpick: {
+    right: q => q.answer,
+    slips: q => ['A', 'B', 'C', 'D'].filter(l => l !== q.answer),
+  },
+  pickbase: {
+    right: q => ({ picked: [...q.valid[0]], area: q.area }),
+    // a slanted side used as the height; a base with the other base's height; and, for 三角形/梯形, forgetting ÷2
+    slips: q => {
+      const sides = q.segs.filter(s => s.kind === 'side').map(s => s.id);
+      const out = [];
+      if (q.shape === 'trap') {
+        const leg = sides.find(id => !['AD', 'BC'].includes(id) && !q.valid.some(v => v.includes(id)));
+        if (leg) out.push({ picked: ['AD', 'BC', leg], area: q.area });
+        out.push({ picked: ['AD', 'BC'], area: q.area });
+      } else {
+        const base = q.valid[0].find(id => sides.includes(id));
+        const slant = sides.find(id => id !== base);
+        out.push({ picked: [base, slant], area: q.area });
+        const other = q.valid[1] && q.valid[1].find(id => !sides.includes(id));
+        if (other) out.push({ picked: [base, other], area: q.area });
+      }
+      if (q.shape !== 'para') out.push({ picked: [...q.valid[0]], area: String(Number(q.area) * 2) });
+      return out;
+    },
+  },
+  mirror: {
+    right: q => q.target.map(c => [...c]),
+    // the half copied across without flipping it, one cell left out, and one extra cell
+    slips: q => {
+      const v = q.axis.dir === 'v' ? 0 : 1, lo = Math.min(...q.target.map(c => c[v])), glo = Math.min(...q.given.map(c => c[v]));
+      const copied = q.given.map(c => c.map((n, i) => (i === v ? n + lo - glo : n)));
+      const spare = [...Array(q.cols * q.rows).keys()].map(i => [i % q.cols, Math.floor(i / q.cols)])
+        .find(c => !q.target.some(t => t[0] === c[0] && t[1] === c[1]) && !q.given.some(g => g[0] === c[0] && g[1] === c[1]));
+      return [copied, q.target.slice(1), [...q.target, spare]];
+    },
+  },
+  slide: {
+    right: q => [q.target[0] - q.start[0], q.target[1] - q.start[1]],
+    // one square short, and the empty squares between the two pictures counted instead of the distance moved
+    slips: q => {
+      const dx = q.target[0] - q.start[0], dy = q.target[1] - q.start[1], w = Math.max(...q.shape.map(c => c[0])) + 1;
+      const out = [dx ? [dx - Math.sign(dx), dy] : [dx, dy - Math.sign(dy)], [-dx, -dy]];
+      if (Math.abs(dx) > w) out.push([dx - Math.sign(dx) * w, dy]);
+      return out;
+    },
+  },
+  expr: {
+    right: q => [...q.target],
+    // the bank's typical slips (a + 28 for a − 28, 4 ÷ m for m ÷ 4, 2 × a + b for 2 × (a + b)…), plus the target with
+    // its last card dropped (an unfinished expression is not accepted as an answer either)
+    slips: q => [...q.wrong, q.target.slice(0, -1)],
+  },
+  bag: {
+    right: q => [...q.calc.example],
+    // a ball of a forbidden colour, one ball more than the total, and a tie where one colour must have the most / fewest
+    slips: q => {
+      const ex = q.calc.example, out = [], at = c => q.colors.indexOf(c);
+      const none = q.rules.find(r => r.is === 'none');
+      if (none) out.push(ex.map((n, i) => (i === at(none.color) ? n + 1 : n)));
+      const all = q.rules.find(r => r.is === 'all');
+      if (all) out.push(ex.map((n, i) => (i === at(all.color) ? n - 1 : i === (at(all.color) + 1) % ex.length ? n + 1 : n)));
+      if (q.total) out.push(ex.map((n, i) => (i === ex.findIndex(Boolean) ? n + 1 : n)));
+      const most = q.rules.find(r => r.cmp === 'most' || r.cmp === 'least' || r.cmp === 'gt');
+      if (most) {
+        const other = most.b || q.colors.find(c => c !== most.a && !q.rules.some(r => r.is === 'none' && r.color === c));
+        out.push(ex.map((n, i) => (i === at(other) ? ex[at(most.a)] : n)));
+      }
+      const eq = q.rules.find(r => r.cmp === 'eq');
+      if (eq) out.push(ex.map((n, i) => (i === at(eq.a) ? n + 1 : n)));
+      out.push(ex.map(() => 0));
+      return out;
+    },
+  },
+  dot: {
+    right: q => q.answer,
+    // unsimplified (末尾的 0 没去掉), the point counted from one factor only, and the point one place off
+    slips: q => {
+      const at = k => {
+        const d = q.digits.padStart(k + 1, '0'), s = k ? `${d.slice(0, d.length - k)}.${d.slice(d.length - k)}` : d;
+        return s.includes('.') ? s.replace(/0+$/, '').replace(/\.$/, '') : s;
+      };
+      const one = (q.a.split('.')[1] || '').length;
+      return [q.full, at(one === q.places ? q.places - 1 : one), at(q.places + 1)].filter(v => v !== q.answer);
+    },
+  },
+  plant: {
+    right: q => {
+      const pts = q.shape === 'road' ? q.n + 1 : q.n, all = [...Array(pts).keys()];
+      return { planted: q.rule === 'none' ? all.slice(1, -1) : q.rule === 'one' ? all.slice(0, -1) : all, total: String(q.count) };
+    },
+    // the first end toggled (missed when it should be planted, planted when it should not), the other end chosen too for
+    // "one", and the right trees with a count off by one (e.g. 间隔数 used for 两端都栽)
+    slips: q => {
+      const r = HANDS_ON.plant.right(q), last = q.shape === 'road' ? q.n : q.n - 1;
+      const toggled = r.planted.includes(0) ? r.planted.filter(i => i) : [0, ...r.planted];
+      const out = [{ ...r, planted: toggled }, { ...r, total: String(q.count + 1) }, { ...r, total: String(q.count - 1) }];
+      if (q.rule === 'one') out.push({ ...r, planted: [...r.planted, last] });
+      return out;
+    },
+  },
+  shift: {
+    right: q => ({ moves: q.moves, quotient: q.quotient }),
+    // one place too few, one place too many, and the 商 off by a factor of 10 (point put in the wrong place)
+    slips: q => [
+      { moves: q.moves - 1, quotient: q.quotient },
+      { moves: q.moves + 1, quotient: q.quotient },
+      { moves: q.moves, quotient: String(Number(q.quotient) * 10) },
+    ],
+  },
   grid: {
     right: q => q.sample,
     // P itself; a perpendicular when a parallel was asked (and the other way round); one square off a right point
@@ -212,11 +333,11 @@ const G4_MODES = {
     },
   },
 };
-for (const game of G4_GAMES) {
+for (const game of MODE_GAMES) {
   const b = bank('math', game);
   assert.strictEqual(b.type, 'modes', game);
   for (const q of b.questions) {
-    const m = G4_MODES[q.mode];
+    const m = HANDS_ON[q.mode];
     assert.ok(modes.check(q, m ? m.right(q) : right(q)), `${q.id} right answer graded wrong`);
     assert.ok(modes.solution(q) && modes.describe(q), `${q.id} has no solution or description`);
     if (!q.mode) for (const o of q.options) assert.strictEqual(modes.check(q, o), String(o) === String(q.answer), `${q.id} option ${o}`);
