@@ -284,6 +284,10 @@ def migrate(d):
             (now,),
         )
         d.execute("INSERT INTO migrations VALUES('disable_full_trials',?)", (now,))
+    if "solo_scope_terms" not in done:
+        # The workbench's free essay first recorded only the grade ("3"); it now has a grade and term like 语文小游戏.
+        d.execute("UPDATE ess_solo SET scope='g'||scope||'-t1' WHERE scope NOT LIKE 'g%'")
+        d.execute("INSERT INTO migrations VALUES('solo_scope_terms',?)", (int(time.time()),))
 
 
 BEIJING = 8 * 3600

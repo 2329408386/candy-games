@@ -1298,39 +1298,43 @@ def test_photo_waits_until_ocr_is_configured(models, klass, db):
 
 
 def test_trial_grades_one_essay(models, db):
+    """The workbench's free trial is 语文小游戏's 作文批改 page (core/essay/solo.py): grade, term and unit, one essay."""
     db.execute("DELETE FROM limits")
     db.commit()
     licenses = db.execute("SELECT count(*) FROM licenses WHERE site='teacher'").fetchone()[0]
     c = SiteClient("teacher")
     assert "/teacher/trial/essay" in c.get("/teacher/").get_data(as_text=True)
-    assert "开始批改" in c.get("/teacher/trial/essay").get_data(as_text=True)
-    r = jpost(c, "/api/trial/essay", {"grade": 4, "genre": "记事", "title": "快乐的一天", "text": ESSAY})
+    page = c.get("/teacher/trial/essay?year=3&term=1").get_data(as_text=True)
+    assert "开始批改" in page and "猜猜他是谁" in page and "自己出题目" in page and "免费试批 1 篇" in page
+    r = jpost(c, "/api/essay/submit", {"year": 4, "term": 2, "unit": "", "genre": "记事", "title": "快乐的一天", "text": ESSAY})
     assert r.status_code == 200, r.get_json()
     sid = r.get_json()["id"]
+    assert r.get_json()["url"].endswith(f"/teacher/trial/essay/{sid}")
     solo = db.execute("SELECT * FROM ess_solo WHERE submission_id=?", (sid,)).fetchone()
-    assert (solo["site"], solo["trial"], solo["license_id"]) == ("teacher", 1, None)
+    assert (solo["site"], solo["trial"], solo["license_id"], solo["scope"]) == ("teacher", 1, None, "g4-t2")
     a = db.execute("SELECT a.*,c.license_id,c.archived_at,c.grade FROM ess_assignments a JOIN ess_classes c ON c.id=a.class_id"
                    " JOIN ess_submissions s ON s.assignment_id=a.id WHERE s.id=?", (sid,)).fetchone()
     assert (a["title"], a["genre"], a["auto_publish"], a["license_id"], a["grade"]) == ("快乐的一天", "记事", 1, 0, 4) and a["archived_at"]
-    assert "data-poll" in c.get("/teacher/trial/essay").get_data(as_text=True)
+    assert "data-poll" in c.get(f"/teacher/trial/essay/{sid}").get_data(as_text=True)
     run_worker()
-    page = c.get("/teacher/trial/essay").get_data(as_text=True)
-    assert "window.REDPEN" in page and "觉得好用" in page
+    page = c.get(f"/teacher/trial/essay/{sid}").get_data(as_text=True)
+    assert "window.REDPEN" in page and "觉得好用" in page and "AI" not in page
+    assert "已经免费试批过一篇" in c.get("/teacher/trial/essay").get_data(as_text=True)
     # No teacher account is made, and the browser has had its one essay.
     assert db.execute("SELECT count(*) FROM licenses WHERE site='teacher'").fetchone()[0] == licenses
-    assert "已经免费试批" in jpost(c, "/api/trial/essay", {"grade": 3, "text": ESSAY}).get_json()["error"]
+    assert "已经免费试批" in jpost(c, "/api/essay/submit", {"year": 3, "term": 1, "text": ESSAY}).get_json()["error"]
     # A browser that had the earlier full trial account counts as having tried.
     c2 = SiteClient("teacher")
-    sid2 = jpost(c2, "/api/trial/essay", {"grade": 3, "text": ESSAY}).get_json()["id"]
+    sid2 = jpost(c2, "/api/essay/submit", {"year": 3, "term": 1, "unit": "0", "text": ESSAY}).get_json()["id"]
     device = db.execute("SELECT device_hash FROM ess_solo WHERE submission_id=?", (sid2,)).fetchone()[0]
     db.execute("UPDATE trials SET game='essay-class' WHERE site='teacher' AND device_hash=?", (device,))
     db.commit()
-    assert jpost(c2, "/api/trial/essay", {"grade": 3, "text": ESSAY}).status_code == 403
+    assert jpost(c2, "/api/essay/submit", {"year": 3, "term": 1, "text": ESSAY}).status_code == 403
     # The daily cap across the site.
     db.execute("INSERT OR REPLACE INTO ess_meta VALUES('trial_daily','1')")
     db.execute("DELETE FROM limits")
     db.commit()
-    assert "名额" in jpost(SiteClient("teacher"), "/api/trial/essay", {"grade": 3, "text": ESSAY}).get_json()["error"]
+    assert "名额" in jpost(SiteClient("teacher"), "/api/essay/submit", {"year": 3, "term": 1, "text": ESSAY}).get_json()["error"]
     db.execute("DELETE FROM ess_meta WHERE key='trial_daily'")
     db.commit()
 

@@ -184,7 +184,7 @@ def register(app):
                     if existing:
                         # Old version-check messages were about the old address or key: clear them and check again soon.
                         d.execute("UPDATE ess_steps SET auto_note='',auto_alert=0 WHERE provider_id=? AND auto_note LIKE '检查新版本失败%'", (existing["id"],))
-                    d.execute("INSERT INTO ess_meta VALUES('models_checked','0') ON CONFLICT(key) DO UPDATE SET value='0'")
+                    llm.set_meta(d, "models_checked", 0)
                     details = {"name": name, "base_url": base_url, "key_changed": bool(key), "timeout": timeout, "concurrency": concurrency}
                 elif action == "provider_delete":
                     pid = request.form.get("id")
@@ -211,19 +211,15 @@ def register(app):
                     rate = _float("usd_cny", 1, 20, "美元汇率", models_sync.USD_CNY)
                     trials = int(_float("trial_daily", 0, 10000, "每天试用次数", 50))
                     for key, value in (("daily_budget", budget), ("usd_cny", rate), ("trial_daily", trials)):
-                        d.execute(
-                            "INSERT INTO ess_meta VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", (key, str(value))
-                        )
+                        llm.set_meta(d, key, value)
                     details = {"daily_budget": budget, "usd_cny": rate, "trial_daily": trials}
                 elif action == "check_toggle":
                     on = request.form.get("check_enabled") == "1"
-                    d.execute(
-                        "INSERT INTO ess_meta VALUES('check_enabled',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", ("1" if on else "0",)
-                    )
+                    llm.set_meta(d, "check_enabled", "1" if on else "0")
                     details = {"check_enabled": on}
                 elif action == "models_check":
                     # The worker runs the check within half a minute (model calls do not belong in a web request).
-                    d.execute("INSERT INTO ess_meta VALUES('models_checked','0') ON CONFLICT(key) DO UPDATE SET value='0'")
+                    llm.set_meta(d, "models_checked", 0)
                     details = {}
                 elif action == "revert":
                     step, slot = request.form.get("step"), request.form.get("slot")
@@ -247,12 +243,9 @@ def register(app):
             return redirect(url_for("models_page") + request.form.get("anchor", ""))
         providers = d.execute("SELECT * FROM ess_providers ORDER BY id").fetchall()
         steps = {(r["step"], r["slot"]): r for r in d.execute("SELECT * FROM ess_steps")}
-        budget = d.execute("SELECT value FROM ess_meta WHERE key='daily_budget'").fetchone()
-        rate = d.execute("SELECT value FROM ess_meta WHERE key='usd_cny'").fetchone()
         from . import trial_daily
 
-        checked = d.execute("SELECT value FROM ess_meta WHERE key='models_checked'").fetchone()
-        seen = d.execute("SELECT value FROM ess_meta WHERE key='worker_seen'").fetchone()
+        seen = llm.meta(d, "worker_seen")
         month = month_start()
         usage = {
             "today": spent_today(d),
@@ -285,13 +278,13 @@ def register(app):
             providers=providers,
             steps=steps,
             first_model={step: (llm.step_rows(d, step) or [{}])[0].get("model", "") for step in llm.STEPS},
-            budget=float(budget[0]) if budget else 0,
-            usd_cny=float(rate[0]) if rate else models_sync.USD_CNY,
+            budget=float(llm.meta(d, "daily_budget") or 0),
+            usd_cny=float(llm.meta(d, "usd_cny", models_sync.USD_CNY)),
             trial_daily=trial_daily(),
-            models_checked=int(checked[0]) if checked else 0,
+            models_checked=int(llm.meta(d, "models_checked", 0)),
             check_enabled=llm.check_enabled(d),
             AUTO_MODES=AUTO_MODES,
-            worker_seen=int(seen[0]) if seen else None,
+            worker_seen=int(seen) if seen else None,
             now=int(time.time()),
             usage=usage,
             STEPS=llm.STEPS,

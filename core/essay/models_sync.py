@@ -140,8 +140,7 @@ def _note(d, slot, text, alert):
 
 
 def due(d, now=None):
-    row = d.execute("SELECT value FROM ess_meta WHERE key='models_checked'").fetchone()
-    return not row or int(row[0]) + CHECK_SECONDS <= (now or time.time())
+    return int(llm.meta(d, "models_checked", 0)) + CHECK_SECONDS <= (now or time.time())
 
 
 def sync(d, only=None):
@@ -153,10 +152,9 @@ def sync(d, only=None):
         if not due(d, now):
             d.commit()
             return {}
-        d.execute("INSERT INTO ess_meta VALUES('models_checked',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", (str(now),))
+        llm.set_meta(d, "models_checked", now)
         d.commit()
-    rate = d.execute("SELECT value FROM ess_meta WHERE key='usd_cny'").fetchone()
-    rate = float(rate[0]) if rate else USD_CNY
+    rate = float(llm.meta(d, "usd_cny", USD_CNY))
     sql = (
         "SELECT s.*,p.name provider_name,p.base_url,p.key_enc,coalesce(s.step_timeout,p.timeout) timeout,p.concurrency FROM ess_steps s"
         " JOIN ess_providers p ON p.id=s.provider_id WHERE s.model!='' AND s.auto_mode!='fixed'"

@@ -15,7 +15,7 @@ worker for about a second while Alibaba Cloud answers).
 
 import base64, hashlib, hmac, json, os, re, threading, time, urllib.error, urllib.parse, urllib.request, uuid
 from datetime import datetime, timezone
-from flask import jsonify, request, session
+from flask import jsonify, request
 
 TOKEN_URL = "https://nls-meta.cn-shanghai.aliyuncs.com/"
 ASR_URL = "https://nls-gateway-cn-shanghai.aliyuncs.com/stream/v1/asr"
@@ -175,19 +175,7 @@ def score(sentence, heard):
 
 # ---- endpoint ----
 def register_speech(app):
-    from .app import bank_json, current, db, device_hash, site
-
-    def bump(bucket, window):
-        """Counts one use in the shared limits table and returns the count within the window."""
-        d, now = db(), int(time.time())
-        d.execute("BEGIN IMMEDIATE")
-        d.execute("DELETE FROM limits WHERE until<?", (now,))
-        d.execute(
-            "INSERT INTO limits VALUES(?,1,?) ON CONFLICT(bucket) DO UPDATE SET count=count+1", (bucket, now + window)
-        )
-        count = d.execute("SELECT count FROM limits WHERE bucket=?", (bucket,)).fetchone()[0]
-        d.commit()
-        return count
+    from .app import bank_json, count_use, current, db, device_hash, site
 
     def release(bucket):
         d = db()
@@ -224,12 +212,12 @@ def register_speech(app):
         pcm = request.get_data(cache=False)
         if len(pcm) < MIN_BYTES:
             return jsonify(error="没有录到声音，请靠近一点再读一遍", code="too_short"), 400
-        if bump(f"{s}:speech-gap:{who}", 2) > 1:
+        if count_use(f"{s}:speech-gap:{who}", 2) > 1:
             return jsonify(error="读得太快啦，稍等一下再试", code="too_fast"), 429
-        if bump(f"{s}:speech-day:{who}:{time.strftime('%Y%m%d')}", 86400) > LIMITS[kind]:
+        if count_use(f"{s}:speech-day:{who}:{time.strftime('%Y%m%d')}", 86400) > LIMITS[kind]:
             return jsonify(error="今天的读句子次数用完了，明天再来吧", code="daily_limit"), 429
         busy = "speech:inflight"
-        if bump(busy, 30) > CONCURRENT:
+        if count_use(busy, 30) > CONCURRENT:
             release(busy)
             return jsonify(error="现在读句子的人有点多，请几秒后再试", code="busy"), 503
         try:

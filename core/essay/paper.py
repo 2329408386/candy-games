@@ -19,7 +19,7 @@ from pathlib import Path
 from flask import abort, jsonify, redirect, render_template, url_for
 from core.app import db
 from . import (
-    BEIJING, SUBMISSION_SQL, grading, own_assignment, payload, review_of, student, teacher,
+    BEIJING, SUBMISSION_SQL, class_students, grading, own_assignment, payload, review_of, student, teacher,
     teacher_api, teacher_profile,
 )
 
@@ -150,9 +150,7 @@ def candidates(assignment):
     """Every student of the class with their newest graded essay (as 批量导出 takes it), best first; ungraded
     students last with sid None."""
     d = db()
-    students = d.execute(
-        "SELECT * FROM ess_students WHERE class_id=? AND removed_at IS NULL ORDER BY id", (assignment["class_id"],)
-    ).fetchall()
+    students = class_students(assignment["class_id"])
     rows, waiting = [], []
     for st in students:
         sub = d.execute(

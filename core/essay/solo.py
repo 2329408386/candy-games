@@ -1,22 +1,25 @@
 """单篇批改: one essay graded on its own, outside any class.
 
-Used by the workbench's free trial (试批 1 篇, core/essay/__init__.py register_trial) and by 语文小游戏's 作文批改
-(/essay on the Chinese game site, register_game_essay). Each essay gets its own assignment (published straight away)
+One set of pages (register, templates core/templates/solo*.html) serves 语文小游戏's 作文批改 (/essay) and the
+workbench's free trial (/teacher/trial/essay, 试批 1 篇). Each essay gets its own assignment (published straight away)
 and a hidden student, in a hidden archived class of license 0 per grade (code SOLO<grade>), so the worker grades it
 like any other; ess_solo records whose it is: the site, the license (None for a free trial), the browser and the
 scope (语文小游戏: the grade and term, e.g. g3-t1).
 
-语文小游戏. The page shows the 习作 units of the grade and term picked (units.json) or takes a topic of one's own. A
+The page shows the 习作 units of the grade and term picked (units.json) or takes a topic of one's own. A 语文小游戏
 license may have ESSAYS_PER_GROUP essays graded for every group it holds in that grade and term, for good (not per
-month); one that failed on a photo problem (FAILS) is not counted. A browser with nothing left for that term may have
-one essay graded free (trials, game "essay", as on the workbench). Pages speak as the workbench's student pages do:
-the teacher marks the work, never "AI". The red pen's scripts and styles come from the workbench's static folder.
+month); one that failed on a photo problem (FAILS) is not counted. A browser with nothing left for that term (on the
+workbench: every browser, teacher licenses hold no groups) may have one essay graded free (trials, game "essay"); a
+teacher who has 作文批改 is sent to their own pages. Pages speak as the workbench's student pages do: the teacher
+marks the work, never "AI". The red pen's scripts and styles come from the workbench's static folder.
 """
 
-import hashlib, json, time
-from flask import Response, abort, jsonify, render_template, request, url_for
-from core.app import GRADE_NAMES, GRADES, ROOT, csrf, current, db, device_hash, group_map, license_group_ids, limited, site
+import json, time
+from flask import abort, jsonify, redirect, render_template, request, url_for
+from core.app import GRADES, csrf, current, db, device_hash, file_version, group_map, license_group_ids, limited, picked_term, site
+from sites import TEACHER
 from . import (
+    BEIJING,
     FAILS,
     MAX_PHOTOS,
     NO_TOPIC,
@@ -25,27 +28,27 @@ from . import (
     UNITS,
     create_submission,
     error,
+    features,
     genre_field,
     grading,
-    image_path,
     int_field,
     payload,
+    photo_response,
     record_trial,
     redpen_data,
     review_of,
     state_payload,
     submission_photos,
+    teacher,
     text_field,
     trial_check,
     trial_used,
-    view_path,
 )
 
 ESSAYS_PER_GROUP = 10
 UPLOAD_BYTES = 30 * 1024 * 1024  # as the workbench (nginx allows 30m on /api/essay/)
 TERMS = {1: "上册", 2: "下册"}
-WORKBENCH_STATIC = ROOT / "sites" / "teacher" / "static"
-WORKBENCH_STATIC_URL = "/workspace/chinese/static/"
+PAGES = {"chinese": "/essay", "teacher": "/teacher/trial/essay"}  # the site's page; results at <page>/<id>
 
 
 # ---- the core, shared with the workbench's trial ----
@@ -133,24 +136,10 @@ def own_solo(sid):
     return sub
 
 
-# ---- 语文小游戏 ----
-_versions = {}
-
-
+# ---- the pages ----
 def workbench_asset(name):
-    """The address of a file in the workbench's static folder (nginx serves it), versioned by its content."""
-    path = WORKBENCH_STATIC / name
-    mtime = path.stat().st_mtime
-    cached = _versions.get(path)
-    if not cached or cached[0] != mtime:
-        cached = _versions[path] = (mtime, hashlib.sha256(path.read_bytes()).hexdigest()[:8])
-    return f"{WORKBENCH_STATIC_URL}{name}?v={cached[1]}"
-
-
-def picked_term():
-    year = request.args.get("year", 3, type=int)
-    term = request.args.get("term", 1, type=int)
-    return (year if year in range(1, 7) else 3), (term if term in TERMS else 1)
+    """The address of a file in the workbench's static folder (nginx serves it on every site), versioned by content."""
+    return f"{TEACHER.url}static/{name}?v={file_version(TEACHER.static_root / name)}"
 
 
 def standing(scope):
@@ -165,14 +154,16 @@ def title_of(sub):
     return sub["title"] or (sub["assignment_title"] if sub["assignment_title"] != NO_TOPIC else "我的作文")
 
 
-def register_game_essay(app):
-    from . import BEIJING
-
+def register(app):
+    page = PAGES[app.site.key]
     app.jinja_env.globals["workbench_asset"] = workbench_asset
     app.jinja_env.filters["essay_moment"] = lambda value: time.strftime("%m-%d %H:%M", time.gmtime(value + BEIJING)) if value else ""
 
-    @app.get("/essay")
-    def game_essay():
+    @app.get(page)
+    def solo_page():
+        row = teacher() if app.site.kind == "workbench" else None
+        if row and features.active(db(), row["id"], "essay"):
+            return redirect(url_for("essay_home"))
         csrf()
         year, term = picked_term()
         scope = f"g{year}-t{term}"
@@ -186,7 +177,7 @@ def register_game_essay(app):
             values,
         ).fetchall()
         return render_template(
-            "essay.html",
+            "solo.html",
             year=year,
             term=term,
             scope=scope,
@@ -198,15 +189,13 @@ def register_game_essay(app):
             per_group=ESSAYS_PER_GROUP,
             max_photos=MAX_PHOTOS,
             mine=[dict(r, name=title_of(r), review=json.loads(r["review"]) if r["review"] else None) for r in mine],
-            grades=GRADES,
-            grade_names=GRADE_NAMES,
             genres=grading.CHOICES,
             student_status=STUDENT_STATUS,
             fails=FAILS,
         )
 
     @app.post("/api/essay/submit")
-    def game_essay_submit():
+    def solo_submit():
         request.max_content_length = UPLOAD_BYTES
         if limited("essay_submit", 30, 600):
             return error("提交太频繁了，请稍后再试", 429)
@@ -234,15 +223,15 @@ def register_game_essay(app):
             elif record_trial():
                 sid = create_solo(year, topic, data.get("text"), photos, license_id=None, scope=scope, trial=True)
             else:
-                raise ValueError("免费试批已经用过了。获取授权码后，每买一组可以批改 10 篇")
+                raise ValueError("这台设备已经免费试批过一篇了")
         except ValueError as e:
             d.rollback()
             return error(str(e))
         d.commit()
-        return jsonify(ok=True, id=sid, url=url_for("game_essay_result", sid=sid))
+        return jsonify(ok=True, id=sid, url=url_for("solo_result", sid=sid))
 
-    @app.get("/essay/<int:sid>")
-    def game_essay_result(sid):
+    @app.get(page + "/<int:sid>")
+    def solo_result(sid):
         sub = own_solo(sid)
         final = None
         if sub["status"] == "published":
@@ -250,31 +239,25 @@ def register_game_essay(app):
             final = review["final"] or review["ai"]
         fail = FAILS.get(sub["fail"]) if sub["status"] == "failed" else None
         return render_template(
-            "essay_result.html",
+            "solo_result.html",
             sub=sub,
             name=title_of(sub),
             final=final,
-            redpen=dict(redpen_data(sub, final, image_url=lambda iid: url_for("game_essay_image", iid=iid)), student="")
+            redpen=dict(redpen_data(sub, final, image_url=lambda iid: url_for("solo_image", iid=iid)), student="")
             if final
             else None,
             label=fail[2] if fail else STUDENT_STATUS.get(sub["status"], ""),
-            back=url_for("game_essay", year=sub["grade"], term=int(sub["solo_scope"][-1])),
+            back=url_for("solo_page", year=sub["grade"], term=int(sub["solo_scope"][-1])),
         )
 
     @app.get("/api/essay/<int:sid>/state")
-    def game_essay_state(sid):
+    def solo_state(sid):
         return jsonify(state_payload(own_solo(sid), for_student=True))
 
-    @app.get("/essay/images/<int:iid>.jpg")
-    def game_essay_image(iid):
+    @app.get(page + "/images/<int:iid>.jpg")
+    def solo_image(iid):
         found = db().execute("SELECT submission_id FROM ess_images WHERE id=?", (iid,)).fetchone()
         if not found:
             abort(404)
         own_solo(found[0])
-        if not image_path(iid).exists():
-            abort(404)
-        path = image_path(iid) if request.args.get("full") == "1" else view_path(iid)
-        r = Response(path.read_bytes(), mimetype="image/jpeg")
-        r.headers["Cache-Control"] = "private, max-age=31536000, immutable"
-        r.headers["Content-Security-Policy"] = "default-src 'none'"
-        return r
+        return photo_response(iid)

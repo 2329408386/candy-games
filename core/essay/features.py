@@ -19,10 +19,9 @@ FEATURES = {
         "desc": "学生拍照交作文，AI 用红笔批在原稿上，老师看过再发给学生。",
         "icon": "i-pen",
         "endpoint": "essay_home",
-        "trial": "trial_page",
+        "trial": "solo_page",
     },
 }
-DEFAULT_DAYS = 365
 MAX_DAYS = 3650 * 2
 WARN_DAYS = 30
 

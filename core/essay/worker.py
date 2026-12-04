@@ -48,12 +48,11 @@ def spent_today(d):
 
 
 def daily_budget(d):
-    row = d.execute("SELECT value FROM ess_meta WHERE key='daily_budget'").fetchone()
-    return float(row[0]) if row and row[0] else 0.0
+    return float(llm.meta(d, "daily_budget") or 0)
 
 
 def heartbeat(d):
-    d.execute("INSERT INTO ess_meta VALUES('worker_seen',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", (str(int(time.time())),))
+    llm.set_meta(d, "worker_seen", int(time.time()))
     d.commit()
 
 

@@ -116,10 +116,19 @@ def configured(d, step):
     return bool(step_rows(d, step))
 
 
+def meta(d, key, default=None):
+    """A setting or mark kept in ess_meta (text), or default when it was never set."""
+    row = d.execute("SELECT value FROM ess_meta WHERE key=?", (key,)).fetchone()
+    return row[0] if row else default
+
+
+def set_meta(d, key, value):
+    d.execute("INSERT INTO ess_meta VALUES(?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value", (key, str(value)))
+
+
 def check_enabled(d):
     """批改复核 runs only when switched on in 模型设置 (ess_meta 'check_enabled' = '1'); off by default."""
-    row = d.execute("SELECT value FROM ess_meta WHERE key='check_enabled'").fetchone()
-    return bool(row) and row[0] == "1"
+    return meta(d, "check_enabled") == "1"
 
 
 def in_peak(spec, now=None):

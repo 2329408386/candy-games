@@ -27,11 +27,10 @@ bound browsers (with 最近使用, kept by touch_device) and may unbind them.
 Students never read "AI" or "模型": their pages and the status API they poll speak of the teacher marking the work
 (STUDENT_STATUS); why a job waits (HOLDS) is shown to teachers only.
 
-Trial. Without a license, each browser may have one essay graded (试批 1 篇, /teacher/trial/essay): it is a 单篇批改
-(solo.py, filed under a hidden class of license 0) and its result is shown on the trial page (session["trial_essay"]).
-trial_check() (trials table, game "essay") limits one per browser, a few per network a day and trial_daily() across
-the site; a browser that had the earlier full trial account (game "essay-class", accounts disabled since) counts as
-having tried. The 语文小游戏 site grades single essays the same way (solo.py).
+Trial. Without a license, each browser may have one essay graded (试批 1 篇, /teacher/trial/essay): a 单篇批改 of
+solo.py, the very pages 语文小游戏 uses for its 作文批改. trial_check() (trials table, game "essay") limits one per
+browser, a few per network a day and trial_daily() across the site; a browser that had the earlier full trial
+account (game "essay-class", accounts disabled since) counts as having tried.
 
 Module map: llm.py (configurable OpenAI-compatible models), grading.py (prompts and validation), worker.py,
 features.py, admin.py (模型设置, quotas and feature expiry in the back office); pages are in sites/teacher/templates.
@@ -41,9 +40,9 @@ import calendar, io, json, re, secrets, time
 from urllib.parse import quote
 from flask import Response, abort, g, jsonify, redirect, render_template, request, send_file, session, url_for
 from core import feedback as user_feedback
-from core.app import KEY_ALPHABET, XLSX_MIME, csrf, current, data_dir, db, device_hash, limited, new_xlsx, site, xlsx_download
+from core.app import KEY_ALPHABET, XLSX_MIME, csrf, image_response, current, data_dir, db, device_hash, limited, new_xlsx, site, xlsx_download
 from core import devices
-from . import features, grading
+from . import features, grading, llm
 
 DEFAULT_STUDENTS = 70
 DEFAULT_MONTHLY = 300
@@ -149,8 +148,7 @@ def monthly_used(lid):
 
 
 def trial_daily():
-    row = db().execute("SELECT value FROM ess_meta WHERE key='trial_daily'").fetchone()
-    return int(float(row[0])) if row else TRIAL_DAILY
+    return int(float(llm.meta(db(), "trial_daily", TRIAL_DAILY)))
 
 
 def teacher():
@@ -526,10 +524,7 @@ def create_submission(assignment, student_id, title, text, source, photos=None, 
             raise ValueError("作文太短了，至少写 20 个字")
         if len(text) > grading.MAX_TEXT:
             raise ValueError(f"作文太长了，最多 {grading.MAX_TEXT} 个字")
-    rows = d.execute(
-        "SELECT attempt,status,fail FROM ess_submissions WHERE assignment_id=? AND student_id=? ORDER BY attempt",
-        (assignment["id"], student_id),
-    ).fetchall()
+    rows = attempts_of(assignment["id"], student_id)
     previous = rows[-1] if rows else None
     if previous and previous["status"] not in ("published", "failed"):
         raise ValueError("上一次交的作文还在批改或等老师审核，发布以后才能再交")
@@ -638,7 +633,9 @@ def register_essay(app):
     register_teacher_api(app)
     paper.register(app)
     register_student_api(app)
-    register_trial(app)
+    from . import solo
+
+    solo.register(app)
     register_pdf_links(app)
     admin.register(app)
 
@@ -699,8 +696,6 @@ def serve_link_file(token, ext, mimetype, plain_name):
         return gone
     r = send_file(path, mimetype=mimetype)
     r.headers["Content-Disposition"] = f"attachment; filename=\"{plain_name}\"; filename*=UTF-8''{quote(filename)}"
-    r.headers["Cache-Control"] = "no-store"
-    r.headers["X-Content-Type-Options"] = "nosniff"
     return r
 
 
@@ -741,7 +736,7 @@ def register_pdf_links(app):
 
 def slips_workbook(klass):
     """登录条 as an Excel sheet: the 网址 and 班级码 once at the top, then one bordered row per student to print and cut."""
-    students = db().execute("SELECT * FROM ess_students WHERE class_id=? AND removed_at IS NULL ORDER BY id", (klass["id"],)).fetchall()
+    students = class_students(klass["id"])
     url = request.host_url.rstrip("/") + url_for("student_home")
     out, book = new_xlsx()
     ws = book.add_worksheet("登录条")
@@ -778,26 +773,6 @@ def slips_workbook(klass):
 
 # ---- pages ----
 def register_pages(app):
-    @app.get("/static/shared/<path:filename>")
-    def shared_static(filename):
-        from flask import send_from_directory
-        from core.app import SHARED_STATIC
-
-        return send_from_directory(SHARED_STATIC, filename)
-
-    @app.get("/health")
-    def health():
-        from core.app import ROOT
-
-        db().execute("SELECT count(*) FROM ess_classes").fetchone()
-        seen = db().execute("SELECT value FROM ess_meta WHERE key='worker_seen'").fetchone()
-        revision = ROOT / "REVISION"
-        return jsonify(
-            status="ok",
-            worker_seen=int(seen[0]) if seen else None,
-            **({"revision": revision.read_text().strip()} if revision.exists() else {}),
-        )
-
     @app.get("/")
     def home():
         return render_template("entry.html", signed_teacher=bool(teacher()), signed_student=bool(student()))
@@ -893,7 +868,7 @@ def register_pages(app):
             return redirect(url_for("teacher_home"))
         klass = own_class(cid, row["id"])
         d = db()
-        students = d.execute("SELECT * FROM ess_students WHERE class_id=? AND removed_at IS NULL ORDER BY id", (cid,)).fetchall()
+        students = class_students(cid)
         assignments = d.execute(
             "SELECT a.*,(SELECT count(DISTINCT s.student_id) FROM ess_submissions s WHERE s.assignment_id=a.id) submitted,"
             " (SELECT count(*) FROM ess_submissions s WHERE s.assignment_id=a.id AND s.status='review') pending"
@@ -1008,9 +983,7 @@ def register_pages(app):
         if not row:
             return redirect(url_for("teacher_home"))
         assignment = own_assignment(aid, row["id"])
-        students = db().execute(
-            "SELECT * FROM ess_students WHERE class_id=? AND removed_at IS NULL ORDER BY id", (assignment["class_id"],)
-        ).fetchall()
+        students = class_students(assignment["class_id"])
         latest = latest_submissions(aid)
         used = {}  # student id → attempts counted (a failed photo is not)
         for r in db().execute("SELECT student_id,status,fail FROM ess_submissions WHERE assignment_id=?", (aid,)):
@@ -1044,9 +1017,7 @@ def register_pages(app):
             return error("请先激活老师授权码", 403)
         assignment = own_assignment(aid, row["id"])
         d = db()
-        students = d.execute(
-            "SELECT * FROM ess_students WHERE class_id=? AND removed_at IS NULL ORDER BY id", (assignment["class_id"],)
-        ).fetchall()
+        students = class_students(assignment["class_id"])
         essays = []
         for st in students:
             sub = d.execute(
@@ -1190,18 +1161,9 @@ def register_pages(app):
             (iid,),
         ).fetchone()
         t, me = teacher(), student()
-        allowed = row and (
-            (t and t["id"] == row["license_id"])
-            or (me and me["id"] == row["student_id"])
-            or (row["license_id"] == 0 and session.get("trial_essay") is not None and trial_owns(iid))
-        )
-        if not allowed or not image_path(iid).exists():
+        if not (row and ((t and t["id"] == row["license_id"]) or (me and me["id"] == row["student_id"]))):
             abort(404)
-        path = image_path(iid) if request.args.get("full") == "1" else view_path(iid)
-        r = Response(path.read_bytes(), mimetype="image/jpeg")
-        r.headers["Cache-Control"] = "private, max-age=31536000, immutable"
-        r.headers["Content-Security-Policy"] = "default-src 'none'"
-        return r
+        return photo_response(iid)
 
     @app.get("/avatars/<int:lid>.webp")
     def avatar(lid):
@@ -1211,15 +1173,27 @@ def register_pages(app):
         data = db().execute("SELECT avatar FROM profiles WHERE site='teacher' AND license_id=?", (lid,)).fetchone()
         if not data or not data["avatar"]:
             abort(404)
-        r = Response(data["avatar"], mimetype="image/webp")
-        r.headers["Cache-Control"] = "private, max-age=31536000, immutable"
-        r.headers["Content-Security-Policy"] = "default-src 'none'"
-        return r
+        return image_response(data["avatar"], "image/webp")
 
 
-def trial_owns(iid):
-    sid = session.get("trial_essay")
-    return bool(db().execute("SELECT 1 FROM ess_images WHERE id=? AND submission_id=?", (iid, sid)).fetchone())
+def photo_response(iid):
+    """A photo of an essay the caller may see (?full=1: as uploaded, else the smaller copy for viewing)."""
+    if not image_path(iid).exists():
+        abort(404)
+    path = image_path(iid) if request.args.get("full") == "1" else view_path(iid)
+    return image_response(path.read_bytes(), "image/jpeg")
+
+
+def class_students(cid):
+    """A class's students (not removed), in the order they were added."""
+    return db().execute("SELECT * FROM ess_students WHERE class_id=? AND removed_at IS NULL ORDER BY id", (cid,)).fetchall()
+
+
+def attempts_of(aid, student_id):
+    """A student's submissions of an assignment (attempt, status, fail), first one first."""
+    return db().execute(
+        "SELECT attempt,status,fail FROM ess_submissions WHERE assignment_id=? AND student_id=? ORDER BY attempt", (aid, student_id)
+    ).fetchall()
 
 
 def uncounted(sub):
@@ -1249,9 +1223,7 @@ def may_submit(assignment, attempts):
 
 def resubmit_open(aid, student_id, license_id):
     assignment = db().execute("SELECT * FROM ess_assignments WHERE id=? AND deleted_at IS NULL", (aid,)).fetchone()
-    attempts = db().execute(
-        "SELECT attempt,status,fail FROM ess_submissions WHERE assignment_id=? AND student_id=? ORDER BY attempt", (aid, student_id)
-    ).fetchall()
+    attempts = attempts_of(aid, student_id)
     return bool(assignment and attempts and may_submit(assignment, attempts) and features.active(db(), license_id, "essay"))
 
 
@@ -1588,10 +1560,7 @@ def register_teacher_api(app):
         if sub["status"] != "published":
             raise ValueError("只有已发布的作文可以再次检视")
         d = db()
-        rows = d.execute(
-            "SELECT attempt,status,fail FROM ess_submissions WHERE assignment_id=? AND student_id=? ORDER BY attempt",
-            (sub["assignment_id"], sub["student_id"]),
-        ).fetchall()
+        rows = attempts_of(sub["assignment_id"], sub["student_id"])
         if rows[-1]["attempt"] != sub["attempt"]:
             raise ValueError("这名学生已经有更新的一次了，请在最新的一次上再次检视")
         if not attempts_left(rows):
@@ -1644,9 +1613,7 @@ def register_teacher_api(app):
         if not sub and me:
             sub = db().execute(SUBMISSION_SQL + " WHERE s.id=? AND s.student_id=?", (sid, me["id"])).fetchone()
             as_student = bool(sub)
-        if not sub and session.get("trial_essay") == sid:
-            sub = db().execute(SUBMISSION_SQL + " WHERE s.id=?", (sid,)).fetchone()
-        if not row and not me and not sub:
+        if not row and not me:
             return error("请先登录", 403)
         if not sub:
             abort(404)
@@ -1725,54 +1692,3 @@ def register_student_api(app):
             return error(str(e))
         d.commit()
         return jsonify(ok=True, id=sid, state=url_for("submission_state", sid=sid, **{"as": "student"}))
-
-
-# ---- trial: one essay per browser without a license ----
-def register_trial(app):
-    @app.get("/teacher/trial/essay")
-    def trial_page():
-        row = teacher()
-        if row and features.active(db(), row["id"], "essay"):
-            return redirect(url_for("essay_home"))
-        csrf()
-        sid = session.get("trial_essay")
-        sub = sid and db().execute(SUBMISSION_SQL + " WHERE s.id=?", (sid,)).fetchone()
-        final = None
-        if sub and sub["status"] == "published":
-            review = review_of(sid)
-            final = review["final"] or review["ai"]
-        return render_template(
-            "trial.html",
-            sub=sub or None,
-            final=final,
-            redpen=dict(redpen_data(sub, final), student="") if final else None,
-            used=trial_used(),
-            max_photos=MAX_PHOTOS,
-        )
-
-    @app.post("/api/trial/essay")
-    def trial_submit():
-        from . import solo
-
-        try:
-            data = payload()
-            year = int_field(data, "grade", 1, 6, "年级")
-            topic = solo.topic_fields(data, year)
-            photos = submission_photos()
-        except ValueError as e:
-            return error(str(e))
-        problem = trial_check()
-        if problem:
-            return problem
-        d = db()
-        d.execute("BEGIN IMMEDIATE")
-        try:
-            if not record_trial():
-                raise ValueError("这台设备已经免费试批过一篇了。输入授权码就能继续使用。")
-            sid = solo.create_solo(year, topic, data.get("text"), photos, license_id=None, scope=str(year), trial=True)
-        except ValueError as e:
-            d.rollback()
-            return error(str(e))
-        d.commit()
-        session["trial_essay"] = sid
-        return jsonify(ok=True, id=sid, url=url_for("trial_page"))

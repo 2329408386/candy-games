@@ -17,7 +17,7 @@ plus a placing bonus (PLACE_BONUS). Those points also buy 段位 stars (core/ran
 import json, secrets, time
 from flask import abort, jsonify, request, url_for
 from . import ranks
-from .app import bank_json, current, db, device_hash, limited, site
+from .app import bank_json, current, db, device_hash, json_body, json_fail as fail, limited, site
 from .social import SOLO_PER_DAY, _top_cache, display, ensure_profile, period_start, profile_row, rank_points
 
 MAX_PLAYERS = 10
@@ -218,15 +218,6 @@ def new_seat(code, lid, now):
 
 
 def register_rooms(app):
-    def fail(message, status=400, **extra):
-        if db().in_transaction:
-            db().rollback()
-        return jsonify(error=message, **extra), status
-
-    def body():
-        data = request.get_json(silent=True)
-        return data if isinstance(data, dict) else {}
-
     def player(code):
         """(license row, room) for a licensed user of the room's game, or aborts with 403/404."""
         room = room_row(code) if code.isdigit() else None
@@ -246,7 +237,7 @@ def register_rooms(app):
             abort(403)
         if limited("room_create", 30, 600):
             return fail("开房间太频繁了，请过几分钟再试", 429)
-        seconds = body().get("seconds")
+        seconds = json_body().get("seconds")
         if not isinstance(seconds, int) or not 30 <= seconds <= 1800:
             return fail("本局时长需要在30到1800秒之间")
         lid, s, now = row["id"], site().key, int(time.time())
@@ -331,7 +322,7 @@ def register_rooms(app):
         s, now, mine = site().key, int(time.time()), my_seat(code)
         if not mine or room["host_seat"] != mine["seat"]:
             return fail("只有开房间的那台设备可以开始", 403)
-        ids = body().get("questions")
+        ids = json_body().get("questions")
         if (
             not isinstance(ids, list)
             or not 1 <= len(ids) <= MAX_QUESTIONS
@@ -363,7 +354,7 @@ def register_rooms(app):
     def room_answer(code):
         player(code)
         s, now = site().key, time.time()
-        data = body()
+        data = json_body()
         index, correct = data.get("index"), data.get("correct")
         if not isinstance(index, int) or not isinstance(correct, bool):
             return fail("答题数据不正确")

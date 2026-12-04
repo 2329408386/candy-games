@@ -1,18 +1,24 @@
 {% extends 'base.html' %}
-{% block title %}作文批改 · 语文小游戏{% endblock %}
+{# 单篇批改 (core/essay/solo.py): 语文小游戏's 作文批改 and the workbench's free trial, in either site's frame. #}
+{% macro get_license() %}{% if site.kind == 'workbench' %}<a class="inline-link" href="{{url_for('teacher_home')}}">输入授权码</a>{% else %}<button type="button" class="text-button inline-link" data-contact>获取授权码</button>{% endif %}{% endmacro %}
+{% block title %}{{'免费试批一篇作文 · 语文老师工作台' if site.kind == 'workbench' else '作文批改 · 语文小游戏'}}{% endblock %}
+{% block header_actions %}<a class="header-link" href="{{url_for('teacher_home')}}">老师登录</a>{% endblock %}
 {% block content %}
-  <link rel="stylesheet" href="{{workbench_asset('essay.css')}}">
-  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
-    <defs><symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol></defs>
-  </svg>
+  {% set workbench = site.kind == 'workbench' %}
+  {% include 'solo_assets.html' %}
   <div class="section-heading essay-heading">
     <div>
-      <h1>作文批改</h1>
-      <p>拍下写好的作文，老师用红笔批在原稿上：错别字、好词好句、修改建议，一看就懂。</p>
+      {% if workbench %}
+        <h1>免费试批：作文批改</h1>
+        <p>拍一篇学生作文，看看怎样用红笔批在原稿上：错别字、好词好句、修改建议，一看就懂。每台设备可以免费试批 1 篇。</p>
+      {% else %}
+        <h1>作文批改</h1>
+        <p>拍下写好的作文，老师用红笔批在原稿上：错别字、好词好句、修改建议，一看就懂。</p>
+      {% endif %}
     </div>
-    <a class="button secondary" href="{{url_for('home', year=year, term=term)}}#games-heading">返回游戏</a>
+    {% if not workbench %}<a class="button secondary" href="{{url_for('home', year=year, term=term)}}#games-heading">返回游戏</a>{% endif %}
   </div>
-  <form class="grade-picker" method="get" action="{{url_for('game_essay')}}">
+  <form class="grade-picker" method="get" action="{{url_for('solo_page')}}">
     <div>
       <label for="year">选择年级</label><select id="year" name="year" onchange="this.form.submit()">{% for y in range(1,7) %}
         <option value="{{y}}" {% if y==year %}selected{% endif %}>{{grade_names[y-1]}}年级</option>{% endfor %}</select>
@@ -31,11 +37,13 @@
     {% if left > 0 %}
       {{grades[scope]}}：还可以批改 <strong>{{left}}</strong> 篇（共 {{total}} 篇，每买一组 {{per_group}} 篇）
     {% elif trial_open %}
-      {% if total %}{{grades[scope]}}的 {{total}} 篇已经用完。{% elif license %}你的授权码不包含{{grades[scope]}}。{% endif %}这台设备可以<strong>免费试批 1 篇</strong>。
-      <button type="button" class="text-button inline-link" data-contact>获取授权码</button>
+      {% if total %}{{grades[scope]}}的 {{total}} 篇已经用完。{% elif license and not workbench %}你的授权码不包含{{grades[scope]}}。{% endif %}这台设备可以<strong>免费试批 1 篇</strong>。
+      {% if not workbench %}{{get_license()}}{% endif %}
+    {% elif workbench %}
+      这台设备已经免费试批过一篇了。输入授权码就能继续使用。{{get_license()}}
     {% else %}
       {% if total %}{{grades[scope]}}的 {{total}} 篇作文批改已经用完。{% else %}免费试批已经用过了。{% endif %}买了{{grades[scope]}}的授权码，每买一组可以批改 {{per_group}} 篇。
-      <button type="button" class="text-button inline-link" data-contact>获取授权码</button>
+      {{get_license()}}
     {% endif %}
   </div>
 
@@ -62,42 +70,30 @@
       </div>
       <div class="tabs" role="tablist">
         <button type="button" role="tab" class="tab active" data-tab="photo" aria-selected="true"><svg><use href="#i-camera"/></svg>拍照</button>
-        <button type="button" role="tab" class="tab" data-tab="typed" aria-selected="false"><svg><use href="#i-pen"/></svg>打字</button>
+        <button type="button" role="tab" class="tab" data-tab="typed" aria-selected="false"><svg><use href="#i-pen"/></svg>{{'粘贴文字' if workbench else '打字'}}</button>
       </div>
-      <div data-pane="photo">
-        <div class="photo-picker" data-max="{{max_photos}}">
-          <div class="photo-list"></div>
-          <label class="photo-add">
-            <svg><use href="#i-camera"/></svg>
-            <span>拍照或选照片</span>
-            <small><strong>一页拍一张</strong>（最多 {{max_photos}} 张），按顺序拍。拍正、拍全、光线亮一点。</small>
-            <input type="file" accept="image/*" multiple hidden>
-          </label>
-        </div>
-      </div>
-      <div data-pane="typed" hidden><label>作文正文<textarea name="text" rows="12" placeholder="把作文写在这里，至少 20 个字"></textarea></label></div>
+      <div data-pane="photo">{% set photo_limit = max_photos %}{% include 'photo_picker.html' %}</div>
+      <div data-pane="typed" hidden><label>作文正文<textarea name="text" rows="12" placeholder="把作文{{'粘贴' if workbench else '写'}}在这里，至少 20 个字"></textarea></label></div>
       <p class="wb-error" role="alert"></p>
-      <button>交给老师批改{% if left <= 0 %}（免费试批）{% endif %}</button>
+      <button>{{'开始批改' if workbench else '交给老师批改'}}{% if left <= 0 %}（免费试批）{% endif %}</button>
     </form>
   </section>
   {% endif %}
 
   {% if mine %}
   <section class="essay-mine">
-    <h2>我的作文</h2>
+    <h2>{{'试批的作文' if workbench else '我的作文'}}</h2>
     <ul>
       {% for m in mine %}
-        <li><a href="{{url_for('game_essay_result', sid=m.id)}}"><strong>《{{m.name}}》</strong>
+        <li><a href="{{url_for('solo_result', sid=m.id)}}"><strong>《{{m.name}}》</strong>
           <span class="muted">{{grades.get(m.scope, '')}}{{' · 免费试批' if m.trial}} · {{m.created_at|essay_moment}}</span>
           <span class="essay-state">{% if m.status == 'published' and m.review %}{{m.review.total}} 分 · {{m.review.level}}{% elif m.status == 'failed' %}{{fails[m.fail][0] if m.fail in fails else '没批完'}}{% else %}{{student_status.get(m.status, '')}}{% endif %}</span></a></li>
       {% endfor %}
     </ul>
   </section>
   {% endif %}
-  <script>window.WB_CSRF={{url_for('csrf_token')|tojson}};</script>
-  <script src="{{workbench_asset('essay.js')}}"></script>
   <script>
-    (function () {
+    addEventListener('DOMContentLoaded', () => {
       const form = document.getElementById('essay-form');
       if (!form) return;
       const unit = document.getElementById('essay-unit');
@@ -107,7 +103,7 @@
       };
       unit.addEventListener('change', show);
       show();
-      WB.submitEssay(form, {{url_for('game_essay_submit')|tojson}}, WB.photoPicker(form.querySelector('.photo-picker')), (answer) => location.assign(answer.url));
-    })();
+      WB.submitEssay(form, {{url_for('solo_submit')|tojson}}, WB.photoPicker(form.querySelector('.photo-picker')), (answer) => location.assign(answer.url));
+    });
   </script>
 {% endblock %}

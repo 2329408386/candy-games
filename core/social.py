@@ -8,10 +8,10 @@ counts towards the user's 段位 (core/ranks.py). The site-wide leaderboard (top
 """
 
 import io, secrets, time
-from flask import Response, abort, jsonify, redirect, render_template, request, url_for
+from flask import abort, jsonify, redirect, render_template, request, url_for
 from PIL import Image, ImageOps, UnidentifiedImageError
 from . import devices, feedback, ranks
-from .app import current, db, limited, log_play, site
+from .app import current, db, image_response, json_body, json_fail as fail, limited, log_play, site
 
 AVATAR_SIZE = 96
 NAME_MAX = 8
@@ -261,14 +261,6 @@ def register_social(app):
             db().commit()  # before any BEGIN IMMEDIATE below
         return row["id"]
 
-    def payload():
-        data = request.get_json(silent=True)
-        return data if isinstance(data, dict) else {}
-
-    def fail(message, status=400):
-        db().rollback()
-        return jsonify(error=message), status
-
     def me_payload(lid):
         p = profile_row(lid)
         c = class_row(p["class_id"]) if p["class_id"] else None
@@ -305,11 +297,7 @@ def register_social(app):
         row = db().execute("SELECT avatar FROM profiles WHERE site=? AND license_id=?", (site().key, lid)).fetchone()
         if not row or not row["avatar"]:
             abort(404)
-        r = Response(row["avatar"], mimetype="image/webp")
-        # The URL carries ?v=<avatar_ver>, so a new avatar gets a new URL.
-        r.headers["Cache-Control"] = "private, max-age=31536000, immutable"
-        r.headers["Content-Security-Policy"] = "default-src 'none'"
-        return r
+        return image_response(row["avatar"], "image/webp")  # the URL carries ?v=<avatar_ver>
 
     @app.get("/api/me")
     def me():
@@ -322,7 +310,7 @@ def register_social(app):
         lid = user()
         if limited("nickname", 30, 600):
             return fail("改得太频繁了，请过几分钟再试", 429)
-        name = clean_text(payload().get("nickname"), NAME_MAX + 1)
+        name = clean_text(json_body().get("nickname"), NAME_MAX + 1)
         if not 1 <= len(name) <= NAME_MAX:
             return fail(f"昵称需要1到{NAME_MAX}个字")
         db().execute("UPDATE profiles SET nickname=? WHERE site=? AND license_id=?", (name, site().key, lid))
@@ -359,7 +347,7 @@ def register_social(app):
         d.execute("BEGIN IMMEDIATE")
         if profile_row(lid)["class_id"]:
             return fail("你已经在一个班级里了，先退出才能创建新班级")
-        name = clean_text(payload().get("name"), CLASS_NAME_MAX + 1)
+        name = clean_text(json_body().get("name"), CLASS_NAME_MAX + 1)
         if not 1 <= len(name) <= CLASS_NAME_MAX:
             return fail(f"班级名称需要1到{CLASS_NAME_MAX}个字")
         s = site().key
@@ -385,7 +373,7 @@ def register_social(app):
         d.execute("BEGIN IMMEDIATE")
         if profile_row(lid)["class_id"]:
             return fail("你已经在一个班级里了，先退出才能加入别的班级")
-        code = clean_text(payload().get("code"), 12).replace(" ", "")
+        code = clean_text(json_body().get("code"), 12).replace(" ", "")
         c = d.execute("SELECT * FROM classes WHERE site=? AND code=?", (site().key, code)).fetchone()
         if not c:
             return fail("没有找到这个班级码，请检查后再试", 404)
@@ -418,7 +406,7 @@ def register_social(app):
         if not c or c["owner"] != lid:
             return fail("只有班级创建者可以管理班级", 403)
         if action == "rename":
-            name = clean_text(payload().get("name"), CLASS_NAME_MAX + 1)
+            name = clean_text(json_body().get("name"), CLASS_NAME_MAX + 1)
             if not 1 <= len(name) <= CLASS_NAME_MAX:
                 return fail(f"班级名称需要1到{CLASS_NAME_MAX}个字")
             db().execute("UPDATE classes SET name=? WHERE site=? AND id=?", (name, site().key, c["id"]))
@@ -475,7 +463,7 @@ def register_social(app):
             return jsonify(error="授权已失效"), 403
         d = db()
         now = int(time.time())
-        mode = payload().get("mode")
+        mode = json_body().get("mode")
         mode = mode if mode in ("mistakes", "pk") else "solo"
         log_play(game, mode, row["id"])
         if mode == "pk":  # 同屏双人PK is only counted for 统计; it never scores
@@ -497,7 +485,7 @@ def register_social(app):
         row = current(game)
         if not row:
             return jsonify(error="授权已失效"), 403
-        data = payload()
+        data = json_body()
         marks = data.get("answers")
         if (
             not isinstance(data.get("round"), str)

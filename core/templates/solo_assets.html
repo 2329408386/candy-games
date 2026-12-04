@@ -1,0 +1,6 @@
+{# The workbench's essay styles and script for the 单篇批改 pages; the workbench's own frame already loads them. #}
+{% if site.kind != 'workbench' %}
+  <link rel="stylesheet" href="{{workbench_asset('essay.css')}}">
+  <script>window.WB_CSRF={{url_for('csrf_token')|tojson}};</script>
+  <script src="{{workbench_asset('essay.js')}}" defer></script>
+{% endif %}

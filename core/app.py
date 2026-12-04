@@ -22,7 +22,7 @@ from itsdangerous import URLSafeSerializer, BadSignature
 from urllib.parse import quote
 import xlsxwriter
 from . import schema
-from sites import ALL_SITES, SITES
+from sites import ALL_SITES
 
 ROOT = Path(__file__).resolve().parent.parent
 SHARED_STATIC = ROOT / "shared-static"
@@ -205,10 +205,10 @@ def log_play(game, mode, lid):
     )
 
 
-def limited(kind, maximum, window):
+def count_use(bucket, window):
+    """Counts one use in the limits table and returns the count within the window (seconds)."""
     d = db()
     now = int(time.time())
-    bucket = site().key + ":" + kind + ":" + request.remote_addr
     d.execute("BEGIN IMMEDIATE")
     d.execute("DELETE FROM limits WHERE until<?", (now,))
     d.execute(
@@ -216,7 +216,25 @@ def limited(kind, maximum, window):
     )
     count = d.execute("SELECT count FROM limits WHERE bucket=?", (bucket,)).fetchone()[0]
     d.commit()
-    return count > maximum
+    return count
+
+
+def json_body():
+    """The request's JSON object, or {} for anything else."""
+    data = request.get_json(silent=True)
+    return data if isinstance(data, dict) else {}
+
+
+def json_fail(message, status=400, **extra):
+    """An API error; undoes the request's open transaction first."""
+    if db().in_transaction:
+        db().rollback()
+    return jsonify(error=message, **extra), status
+
+
+def limited(kind, maximum, window):
+    """True once this network has done kind more than maximum times within window seconds."""
+    return count_use(site().key + ":" + kind + ":" + request.remote_addr, window) > maximum
 
 
 # ---- free trial: one round per game per browser (session device token); clearing cookies is not guarded ----
@@ -428,48 +446,58 @@ def licenses_xlsx(rows):
 _asset_versions = {}
 
 
-def asset(name):
-    path = Path(current_app.static_folder) / name
+def file_version(path):
+    """A short hash of a file's content, for ?v= on its address (recomputed when the file changes)."""
     mtime = path.stat().st_mtime
     cached = _asset_versions.get(path)
     if not cached or cached[0] != mtime:
         cached = _asset_versions[path] = (mtime, hashlib.sha256(path.read_bytes()).hexdigest()[:8])
-    return url_for("static", filename=name, v=cached[1])
+    return cached[1]
 
 
-_pages = {}
+def asset(name):
+    return url_for("static", filename=name, v=file_version(Path(current_app.static_folder) / name))
+
+
+def picked_term():
+    """The grade (1–6, default 3) and term (1 上册 / 2 下册, default 1) of ?year=&term=."""
+    year = request.args.get("year", 3, type=int)
+    term = request.args.get("term", 1, type=int)
+    return (year if year in range(1, 7) else 3), (term if term in (1, 2) else 1)
+
+
+_files = {}
+
+
+def file_bytes(path):
+    """A file's content, read again only when the file changes."""
+    mtime = path.stat().st_mtime
+    cached = _files.get(path)
+    if not cached or cached[0] != mtime:
+        cached = _files[path] = (mtime, path.read_bytes())
+    return cached[1]
 
 
 def game_html(game):
-    path = site().game_root / site().files[game]
-    mtime = path.stat().st_mtime
-    cached = _pages.get(path)
-    if not cached or cached[0] != mtime:
-        cached = _pages[path] = (mtime, path.read_text())
-    return cached[1]
-
-
-_banks = {}
+    return file_bytes(site().game_root / site().files[game]).decode()
 
 
 def bank_json(game):
-    path = site().bank_root / f"{game}.json"
-    mtime = path.stat().st_mtime
-    cached = _banks.get(path)
-    if not cached or cached[0] != mtime:
-        cached = _banks[path] = (mtime, path.read_bytes())
-    return cached[1]
+    return file_bytes(site().bank_root / f"{game}.json")
 
 
 def shared_script(name):
     """<script> for a file in shared-static/, versioned by its content like the ?v= references in templates."""
-    path = ROOT / "shared-static" / name
-    mtime = path.stat().st_mtime
-    cached = _banks.get(path)
-    if not cached or cached[0] != mtime:
-        version = hashlib.sha256(path.read_bytes()).hexdigest()[:8]
-        cached = _banks[path] = (mtime, f'<script src="{url_for("home")}static/shared/{name}?v={version}"></script>')
-    return cached[1]
+    version = file_version(SHARED_STATIC / name)
+    return f'<script src="{url_for("home")}static/shared/{name}?v={version}"></script>'
+
+
+def image_response(data, mimetype):
+    """A private picture (photo, avatar): its address changes with it, so browsers keep it for good."""
+    r = Response(data, mimetype=mimetype)
+    r.headers["Cache-Control"] = "private, max-age=31536000, immutable"
+    r.headers["Content-Security-Policy"] = "default-src 'none'"
+    return r
 
 
 GUARD = """<script>(function(){async function check(){const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),5000);try{let r=await fetch('SESSION_URL',{cache:'no-store',signal:controller.signal});if(!r.ok)location.replace('HOME_URL');}catch(e){location.replace('HOME_URL');}finally{clearTimeout(timeout);}}setInterval(check,30000);addEventListener('pageshow',check);document.addEventListener('visibilitychange',()=>{if(!document.hidden)check();});})();</script>"""
@@ -585,7 +613,7 @@ def create_app(site_config):
     @app.after_request
     def headers(r):
         # Static files are fingerprinted, so only dynamic responses must bypass caches.
-        if request.endpoint not in ("static", "shared_static", "shared_audio", "avatar", "essay_image", "game_essay_image"):
+        if request.endpoint not in ("static", "shared_static", "shared_audio", "avatar", "essay_image", "solo_image"):
             r.headers["Cache-Control"] = "no-store"
         r.headers["X-Content-Type-Options"] = "nosniff"
         r.headers["X-Frame-Options"] = "SAMEORIGIN"
@@ -599,6 +627,7 @@ def create_app(site_config):
     from .feedback import register_feedback
 
     register_feedback(app)
+    register_common(app)
     if site_config.kind == "workbench":
         from .essay import register_essay  # 语文老师工作台: its own home, teacher and student pages
 
@@ -611,9 +640,9 @@ def create_app(site_config):
     register_social(app)
     register_rooms(app)
     if site_config.key == "chinese":
-        from .essay.solo import register_game_essay  # 作文批改 on 语文小游戏
+        from .essay import solo  # 作文批改 on 语文小游戏: the pages of the workbench's free trial
 
-        register_game_essay(app)
+        solo.register(app)
     if site_config.key == "english":
         from .speech import register_speech
 
@@ -621,24 +650,39 @@ def create_app(site_config):
     return app
 
 
-def register_public(app):
-    """Game home, game pages, shared media and health check."""
-
-    @app.get("/static/game-audio-v3/<path:filename>")
-    def shared_audio(filename):
-        return send_from_directory(SHARED_STATIC / "game-audio-v3", filename)
+def register_common(app):
+    """Every site's shared files and health check."""
 
     @app.get("/static/shared/<path:filename>")
     def shared_static(filename):
         return send_from_directory(SHARED_STATIC, filename)
 
+    @app.get("/health")
+    def health():
+        d = db()
+        d.execute("SELECT count(*) FROM licenses WHERE site=?", (site().key,)).fetchone()
+        extra = {}
+        if app.site.kind == "workbench":  # when the essay worker last looked for work
+            seen = d.execute("SELECT value FROM ess_meta WHERE key='worker_seen'").fetchone()
+            extra["worker_seen"] = int(seen[0]) if seen else None
+        # Deploys write REVISION into each release; the deploy script waits until every worker reports it.
+        revision = ROOT / "REVISION"
+        if revision.exists():
+            extra["revision"] = revision.read_text().strip()
+        return jsonify(status="ok", **extra)
+
+
+def register_public(app):
+    """Game home, game pages and game audio."""
+
+    @app.get("/static/game-audio-v3/<path:filename>")
+    def shared_audio(filename):
+        return send_from_directory(SHARED_STATIC / "game-audio-v3", filename)
+
     @app.get("/")
     def home():
         row = current()
-        year = request.args.get("year", 3, type=int)
-        year = year if year in range(1, 7) else 3
-        term = request.args.get("term", 1, type=int)
-        term = term if term in (1, 2) else 1
+        year, term = picked_term()
         grade = f"g{year}-t{term}"
         return render_template(
             "home.html",
@@ -715,13 +759,6 @@ def register_public(app):
                 if file == name + ".html":
                     return game_page(game)
             abort(404)
-
-    @app.get("/health")
-    def health():
-        db().execute("SELECT count(*) FROM licenses WHERE site=?", (site().key,)).fetchone()
-        # Deploys write REVISION into each release; the deploy script waits until every worker reports it.
-        revision = ROOT / "REVISION"
-        return jsonify(status="ok", **({"revision": revision.read_text().strip()} if revision.exists() else {}))
 
 
 def register_api(app):
@@ -1138,7 +1175,7 @@ def register_admin(app):
         row = db().execute("SELECT avatar FROM profiles WHERE site=? AND license_id=?", (site().key, lid)).fetchone()
         if not row or not row["avatar"]:
             abort(404)
-        return Response(row["avatar"], mimetype="image/webp", headers={"Content-Security-Policy": "default-src 'none'"})
+        return image_response(row["avatar"], "image/webp")
 
     @app.get("/admin/export")
     @admin_only

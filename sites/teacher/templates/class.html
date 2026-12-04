@@ -25,7 +25,7 @@
       {% if essay.state in ('active', 'soon') %}<a class="button small" href="{{url_for('essay_new', **{'class': klass.id})}}">＋ 给这个班布置作文</a>{% endif %}
     </div>
     {% if essay.state == 'expired' %}<p class="notice error">作文批改已经到期，不能再布置新作文，学生也不能再交。请联系管理员续期。</p>
-    {% elif essay.state == 'none' %}<p class="notice">还没有开通作文批改。可以先<a href="{{url_for('trial_page')}}">免费试批 1 篇</a>，或联系管理员开通。</p>{% endif %}
+    {% elif essay.state == 'none' %}<p class="notice">还没有开通作文批改。可以先<a href="{{url_for('solo_page')}}">免费试批 1 篇</a>，或联系管理员开通。</p>{% endif %}
     {% if assignments %}
       <table class="wb-table">
         <thead><tr><th>主题</th><th>文体</th><th>截止</th><th>已交</th><th>等审核</th><th></th></tr></thead>
