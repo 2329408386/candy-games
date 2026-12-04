@@ -32,7 +32,9 @@ def _seed():
         d.executemany(
             "INSERT INTO game_groups VALUES(?,?,?,?,0)", [(key, grade + "-a", grade, "A组") for grade in GRADES]
         )
-        d.executemany("INSERT INTO game_memberships VALUES(?,?,?)", [(key, game, "g3-t1-a") for game in site.games])
+        d.executemany(
+            "INSERT INTO game_memberships VALUES(?,?,?)", [(key, game, site.game_grades[game] + "-a") for game in site.games]
+        )
         d.execute(
             "INSERT INTO generation_batches VALUES(?,?,?,?,?,?,?)",
             (key, "historical-batch", "[]", 2, 3, 1, '["g3-t1"]'),

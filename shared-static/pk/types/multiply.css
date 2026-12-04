@@ -1,0 +1,31 @@
+/* 竖式乘法工坊 (types/multiply.js). Sizes in rem, so 投屏 scales them with the page. Every row of the 竖式 is the
+   same grid of --cols cells, so digits line up column by column; answer rows are buttons with a 2px border, and the
+   static rows get a transparent 2px border to keep the same offset. */
+.mul-sheet { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: center; column-gap: 0.375rem; row-gap: 0.25rem; margin: 0.25rem auto 0.5rem; padding: 0.625rem 0.5rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; background-image: linear-gradient(#eef2e8 1px, transparent 1px); background-size: 100% 0.5rem; }
+.mul-factors, .mul-rule, .mul-answer, .mul-sheet .mul-static { grid-column: 1; }
+.mul-factors { display: grid; row-gap: 0.125rem; }
+.mul-line { display: contents; }
+.mul-cells { display: grid; grid-template-columns: repeat(var(--cols), 2rem); border: 2px solid transparent; border-radius: 10px; }
+.mul-cell { display: flex; align-items: center; justify-content: center; height: 2.375rem; font: 700 1.5rem/1 ui-monospace, Menlo, Consolas, monospace; color: #2e3d36; }
+.mul-sign { color: #a2542a; }
+.mul-rule { height: 0; border-top: 2px solid #3c4f47; margin: 0.125rem 0; }
+.mul-answer { padding: 0; border: none; background: none; border-radius: 10px; }
+.mul-answer .mul-cells { border-color: #cfdac5; background: white; }
+.mul-answer .mul-cells.empty { background: repeating-linear-gradient(90deg, white 0 calc(2rem - 1px), #eef2e8 calc(2rem - 1px) 2rem); }
+.mul-answer .mul-cell { color: #1f4f7a; }
+.mul-answer.active .mul-cells { border-color: var(--green); background-color: #f7faf2; box-shadow: 0 0 0 2px #dbe9cf; }
+.mul-answer.right .mul-cells { border-color: var(--right-line); background: var(--right); }
+.mul-answer.wrong .mul-cells { border-color: var(--wrong-line); background: var(--wrong); }
+.mul-answer:disabled { opacity: 1; }
+.mul-note { grid-column: 2; font-size: 0.875rem; color: #6a776f; white-space: nowrap; }
+.mul-figure { grid-template-columns: auto; }
+.mul-fix { border-color: var(--right-line); }
+.mul-fix-title { grid-column: 1 / -1; margin: 0 0 0.25rem; font-size: 0.9375rem; font-weight: 700; color: #3d6b3a; }
+.mul-hint { margin: 0 0 0.375rem; font-size: 0.9375rem; text-align: center; color: #53635b; }
+
+@media (max-width: 420px) {
+  .mul-cells { grid-template-columns: repeat(var(--cols), 1.75rem); }
+  .mul-cell { height: 2.125rem; font-size: 1.3125rem; }
+  .mul-answer .mul-cells.empty { background: repeating-linear-gradient(90deg, white 0 calc(1.75rem - 1px), #eef2e8 calc(1.75rem - 1px) 1.75rem); }
+  .mul-note { font-size: 0.75rem; }
+}

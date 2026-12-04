@@ -2,7 +2,8 @@
 // picture choice use type "modes": q.mode names an entry of PK.modes (same contract as a renderer), and a question
 // without mode is an ordinary choice question (types/choice.js, with PK.figures[q.figure] above the options).
 // Also here: mode "fill", number boxes with an on-screen keypad (q.fields: [{before, answer, unit}], q.decimal adds the
-// point key), which other modes reuse through PK.numberFields.
+// point key, q.digits allows longer numbers than the usual 7 digits, for 万以上的数), which other modes reuse through
+// PK.numberFields.
 (() => {
   'use strict';
   const { el, button } = PK;
@@ -22,7 +23,7 @@
 
   // Number boxes and keypad over a.parts / a.active. fields: [{before, unit, answer}]; result colours each box.
   const MAX_DIGITS = 7;
-  PK.numberFields = (fields, a, ctx, { decimal } = {}) => {
+  PK.numberFields = (fields, a, ctx, { decimal, digits = MAX_DIGITS } = {}) => {
     const box = el('div', 'fill-area');
     const row = el('div', 'fill-row');
     fields.forEach((field, i) => {
@@ -47,7 +48,7 @@
         if (key === '清空') s.parts[s.active] = '';
         else if (key === '⌫') s.parts[s.active] = now.slice(0, -1);
         else if (key === '.') { if (now && !now.includes('.')) s.parts[s.active] = now + '.'; }
-        else if (now.length < MAX_DIGITS) s.parts[s.active] = now + key;
+        else if (now.length < digits) s.parts[s.active] = now + key;
       }), 'key'));
     }
     box.append(pad);
@@ -65,7 +66,7 @@
       const wrap = el('div', 'q-fill');
       wrap.append(el('p', 'prompt', q.prompt));
       if (q.figure) wrap.append(PK.figures[q.figure](q, ctx));
-      wrap.append(PK.numberFields(q.fields, a, ctx, { decimal: q.decimal }));
+      wrap.append(PK.numberFields(q.fields, a, ctx, { decimal: q.decimal, digits: q.digits }));
       return wrap;
     },
     value: (q, a) => (a.parts.some(v => !v) ? { incomplete: '请把每个空都填上，再提交。' } : { value: [...a.parts] }),

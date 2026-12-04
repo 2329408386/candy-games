@@ -4,7 +4,8 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'outfit', 'angles', 'odometer', 'shop', 'decimals']) {
+const G4_GAMES = ['bignum', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册; each has types/<game>.js
+for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...G4_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {} });
 }
 const bank = (site, game) => JSON.parse(fs.readFileSync(path.join(ROOT, 'sites', site, 'banks', game + '.json'), 'utf8'));
@@ -146,6 +147,84 @@ for (const game of ['outfit', 'angles', 'odometer', 'shop', 'decimals']) {
     if (q.mode === 'pay') assert.ok(!modes.check(q, q.fen + 45), `${q.id} 1.05 read as 1.5 graded right`);
   }
 }
+// 数学四年级上册: per hands-on mode, the stored answer is graded right and each typical slip wrong.
+const G4_MODES = {
+  grid: {
+    right: q => q.sample,
+    // P itself; a perpendicular when a parallel was asked (and the other way round); one square off a right point
+    slips: q => {
+      const ab = [q.b[0] - q.a[0], q.b[1] - q.a[1]], p = q.p;
+      const other = q.kind === 'parallel' ? [-ab[1], ab[0]] : ab;
+      const near = q.kind === 'parallel' ? (ab[1] ? [ab[0] + 1, ab[1]] : [ab[0], 1]) : (ab[0] ? [-ab[1] + 1, ab[0]] : [-ab[1], ab[0] + 1]);
+      return [[...p], [p[0] + other[0], p[1] + other[1]], [p[0] + near[0], p[1] + near[1]]];
+    },
+  },
+  quads: {
+    right: q => q.answer,
+    // one shape missed; one extra shape picked
+    slips: q => [q.answer.slice(1), [...q.answer, q.shapes.findIndex((_, i) => !q.answer.includes(i))]],
+  },
+  gauge: {
+    right: q => String(q.deg),
+    // the other scale (180−x), one degree off, and the reading of the next big mark
+    slips: q => [String(180 - q.deg), String(q.deg + 1), String(q.deg + 10)],
+  },
+  drawangle: {
+    right: q => q.deg,
+    // drawn on the other scale, one degree short, ten degrees too far
+    slips: q => [180 - q.deg, q.deg - 1, q.deg + 10],
+  },
+  relation: {
+    right: q => ({ relation: q.relation, answer: q.fields[0].answer }),
+    // a wrong relation with the right number, and the right relation with a miscalculated number
+    slips: q => [
+      { relation: q.relations.find(r => r !== q.relation), answer: q.fields[0].answer },
+      { relation: q.relation, answer: String(Number(q.fields[0].answer) + 10) },
+    ],
+  },
+  column: {
+    right: q => [...q.rows],
+    // 十位乘得的积 not shifted (246 for 2460), the final sum off by 10, and 个位乘得的积 off by one
+    slips: q => [
+      [q.rows[0], String(Number(q.rows[1]) / 10), q.rows[2]],
+      [q.rows[0], q.rows[1], String(Number(q.rows[2]) + 10)],
+      [String(Number(q.rows[0]) + 1), q.rows[1], q.rows[2]],
+    ],
+  },
+  drawbar: {
+    right: q => q.chart.items.map(it => it.value / q.chart.scale),
+    // the first bar one 格 off; each value drawn as its number of units (capped at the top); 每格 read as half of what it is
+    slips: q => {
+      const c = q.chart, h = c.items.map(it => it.value / c.scale);
+      return [
+        h.map((v, i) => (i ? v : v === c.cells ? v - 1 : v + 1)),
+        c.items.map(it => Math.min(c.cells, it.value)),
+        h.map(v => Math.min(c.cells, v * 2)),
+      ];
+    },
+  },
+  beads: {
+    right: q => String(q.number).padStart(9, '0').split('').map(Number),
+    // one bead too many on the 个位 rod, and the digits pushed one rod to the left (a 0 left out)
+    slips: q => {
+      const d = String(q.number).padStart(9, '0').split('').map(Number);
+      return [d.map((v, i) => (i === 8 ? (v + 1) % 10 : v)), [...d.slice(1), 0]];
+    },
+  },
+};
+for (const game of G4_GAMES) {
+  const b = bank('math', game);
+  assert.strictEqual(b.type, 'modes', game);
+  for (const q of b.questions) {
+    const m = G4_MODES[q.mode];
+    assert.ok(modes.check(q, m ? m.right(q) : right(q)), `${q.id} right answer graded wrong`);
+    assert.ok(modes.solution(q) && modes.describe(q), `${q.id} has no solution or description`);
+    if (!q.mode) for (const o of q.options) assert.strictEqual(modes.check(q, o), String(o) === String(q.answer), `${q.id} option ${o}`);
+    if (q.mode === 'fill') assert.ok(!modes.check(q, q.fields.map(f => String(Number(f.answer) + 1))), `${q.id} off by one graded right`);
+    if (m) for (const slip of m.slips(q)) assert.ok(!modes.check(q, slip), `${q.id} slip ${JSON.stringify(slip)} graded right`);
+  }
+}
+
 // Typed decimals compare as numbers: 1.30 is 1.3, but 1.05 is not 1.5 and half-typed numbers are wrong.
 const decimalQ = { mode: 'fill', fields: [{ answer: '1.3' }] };
 assert.ok(modes.check(decimalQ, ['1.30']));

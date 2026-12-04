@@ -15,8 +15,17 @@ def reset_state(db):
     db.executemany(
         "INSERT INTO license_groups VALUES(?,?,?)", [(s, lid, "g3-t1-a") for s in SITES for lid in (1, 2)]
     )
-    db.execute("UPDATE game_memberships SET group_id='g3-t1-a'")
+    db.execute("DELETE FROM game_memberships")
+    db.executemany(
+        "INSERT INTO game_memberships VALUES(?,?,?)",
+        [(s, game, site.game_grades[game] + "-a") for s, site in SITES.items() for game in site.games],
+    )
     db.commit()
+
+
+def term_games(site, grade="g3-t1"):
+    """The games of one term (the home page shows one term at a time; licenses here hold 三年级上册 A组)."""
+    return [g for g in SITES[site].games if SITES[site].game_grades[g] == grade]
 
 
 def licensed(client, game):
@@ -29,8 +38,13 @@ def test_home_lists_all_games_and_prefixed_urls(client, site):
     r = client.get("/")
     assert r.status_code == 200
     html = r.get_data(as_text=True)
-    for name in SITES[site].games.values():
-        assert name in html
+    for game in term_games(site):
+        assert SITES[site].games[game] in html
+    other_terms = sorted({g for g in SITES[site].game_grades.values() if g != "g3-t1"})
+    for grade in other_terms:
+        year, term = grade[1], grade[-1]
+        later = client.get(f"/?year={year}&term={term}").get_data(as_text=True)
+        assert all(SITES[site].games[g] in later for g in term_games(site, grade)), grade
     if site != "chinese":
         prefix = PREFIX[site]
         assert not re.search(r'(?:href|action)="/(?:admin|api|games|static)', html)
@@ -51,7 +65,7 @@ def test_activation_unlocks_games_and_guard_uses_site_urls(client, site):
     r = client.activate(KEYS[site].lower()[:4] + "-" + KEYS[site][4:])
     assert r.status_code == 200, r.get_data(as_text=True)
     body = r.get_json()
-    assert body["games"] == list(SITES[site].games) and body["group_scopes"] == [
+    assert body["games"] == term_games(site) and body["group_scopes"] == [
         {"id": "g3-t1-a", "grade": "g3-t1", "name": "A组"}
     ]
     page = client.get("/games/" + game)
@@ -129,7 +143,7 @@ def test_admin_pages(admin, site):
 def test_group_permissions_follow_moves(admin, site, db):
     user = SiteClient(site)
     assert user.activate().status_code == 200
-    games = list(SITES[site].games)
+    games = term_games(site)
     moved = games[-1]
     assert (
         admin.post(
@@ -289,7 +303,7 @@ def start_trial(client, game):
 
 
 def test_free_trial_is_one_round_per_game(client, site):
-    games = list(SITES[site].games)
+    games = term_games(site)
     game = games[0]
     html = client.get("/").get_data(as_text=True)
     assert html.count("trial-link") == len(games) and "试玩已结束" not in html

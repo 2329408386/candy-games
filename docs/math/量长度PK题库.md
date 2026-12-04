@@ -4,7 +4,7 @@
 
 共 100 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：single-mm/zero×1、single-mm/offset×1、single-cm/zero×1、single-cm/offset×1、single-dm/zero×1、single-dm/offset×1、cm-mm/zero×3、cm-mm/offset×3、dm-cm/zero×2、dm-cm/offset×2、cm-mm-long/zero×2、cm-mm-long/offset×2。
 
-- 题目依据北师大版三年级上册知识点总结自编，非教材原题。
+- 题目依据三年级上册知识点总结自编，非教材原题。
 - 10类彩色SVG实物插画（shared-static/pk/measure-objects.js），按真实长度匹配；物品描边限定在测量端点内。
 - 物品合理长度（毫米）：橡皮17—80、铅笔60—200、钢笔110—180、蜡笔35—100、粉笔40—100、回形针17—55、胶棒50—120、画笔180—300、鞋带400—1000、丝带300—1000。
 

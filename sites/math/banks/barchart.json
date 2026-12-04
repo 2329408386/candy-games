@@ -1,0 +1,2957 @@
+{
+ "type": "modes",
+ "meta": {"notes": ["题目依据四年级上册重点知识点（第六单元 条形统计图）自编，非教材原题；统计数据是虚构的。", "画直条题的数据都是每格代表数的整数倍；读数题里每格代表 10 或 20 时，直条可能停在半格。"]},
+ "draw": {"by": ["category"], "counts": {"drawbar": 5, "read": 6, "double": 4, "concept": 5}},
+ "ui": {},
+ "questions": [
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 2 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "items": [{"name": "篮球", "value": 6}, {"name": "跳绳", "value": 16}, {"name": "游泳", "value": 10}]
+   },
+   "answerText": "篮球 3 格、跳绳 8 格、游泳 5 格（每格 2 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。篮球 6÷2＝3 格；跳绳 16÷2＝8 格；游泳 10÷2＝5 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-001"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 本，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "漫画书", "value": 20},
+     {"name": "字典", "value": 35},
+     {"name": "诗歌", "value": 15},
+     {"name": "故事书", "value": 25}
+    ]
+   },
+   "answerText": "漫画书 4 格、字典 7 格、诗歌 3 格、故事书 5 格（每格 5 本）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。漫画书 20÷5＝4 格；字典 35÷5＝7 格；诗歌 15÷5＝3 格；故事书 25÷5＝5 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-002"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 10 棵，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "六年级", "value": 80},
+     {"name": "五年级", "value": 50},
+     {"name": "三年级", "value": 30},
+     {"name": "四年级", "value": 40}
+    ]
+   },
+   "answerText": "六年级 8 格、五年级 5 格、三年级 3 格、四年级 4 格（每格 10 棵）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。六年级 80÷10＝8 格；五年级 50÷10＝5 格；三年级 30÷10＝3 格；四年级 40÷10＝4 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-003"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "苹果", "value": 35},
+     {"name": "西瓜", "value": 40},
+     {"name": "橘子", "value": 30},
+     {"name": "葡萄", "value": 25},
+     {"name": "香蕉", "value": 20}
+    ]
+   },
+   "answerText": "苹果 7 格、西瓜 8 格、橘子 6 格、葡萄 5 格、香蕉 4 格（每格 5 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。苹果 35÷5＝7 格；西瓜 40÷5＝8 格；橘子 30÷5＝6 格；葡萄 25÷5＝5 格；香蕉 20÷5＝4 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-004"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 2 杯，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 2,
+    "cells": 8,
+    "items": [{"name": "柠檬水", "value": 4}, {"name": "奶茶", "value": 8}, {"name": "豆浆", "value": 16}]
+   },
+   "answerText": "柠檬水 2 格、奶茶 4 格、豆浆 8 格（每格 2 杯）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。柠檬水 4÷2＝2 格；奶茶 8÷2＝4 格；豆浆 16÷2＝8 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-005"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 10 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "科技组", "value": 40},
+     {"name": "美术组", "value": 60},
+     {"name": "合唱组", "value": 70},
+     {"name": "书法组", "value": 50}
+    ]
+   },
+   "answerText": "科技组 4 格、美术组 6 格、合唱组 7 格、书法组 5 格（每格 10 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。科技组 40÷10＝4 格；美术组 60÷10＝6 格；合唱组 70÷10＝7 格；书法组 50÷10＝5 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-006"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 20 件，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 20,
+    "cells": 8,
+    "items": [
+     {"name": "尺子", "value": 160},
+     {"name": "铅笔", "value": 60},
+     {"name": "胶棒", "value": 120},
+     {"name": "本子", "value": 140}
+    ]
+   },
+   "answerText": "尺子 8 格、铅笔 3 格、胶棒 6 格、本子 7 格（每格 20 件）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。尺子 160÷20＝8 格；铅笔 60÷20＝3 格；胶棒 120÷20＝6 格；本子 140÷20＝7 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-007"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 只，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "小猫", "value": 35},
+     {"name": "金鱼", "value": 25},
+     {"name": "小狗", "value": 30},
+     {"name": "小鸟", "value": 40}
+    ]
+   },
+   "answerText": "小猫 7 格、金鱼 5 格、小狗 6 格、小鸟 8 格（每格 5 只）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。小猫 35÷5＝7 格；金鱼 25÷5＝5 格；小狗 30÷5＝6 格；小鸟 40÷5＝8 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-008"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 2 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "items": [{"name": "乒乓球", "value": 14}, {"name": "足球", "value": 16}, {"name": "篮球", "value": 4}]
+   },
+   "answerText": "乒乓球 7 格、足球 8 格、篮球 2 格（每格 2 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。乒乓球 14÷2＝7 格；足球 16÷2＝8 格；篮球 4÷2＝2 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-009"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 本，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "诗歌", "value": 20},
+     {"name": "故事书", "value": 15},
+     {"name": "字典", "value": 30},
+     {"name": "科普书", "value": 10}
+    ]
+   },
+   "answerText": "诗歌 4 格、故事书 3 格、字典 6 格、科普书 2 格（每格 5 本）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。诗歌 20÷5＝4 格；故事书 15÷5＝3 格；字典 30÷5＝6 格；科普书 10÷5＝2 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-010"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 10 棵，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "五年级", "value": 50},
+     {"name": "四年级", "value": 20},
+     {"name": "三年级", "value": 40},
+     {"name": "六年级", "value": 80}
+    ]
+   },
+   "answerText": "五年级 5 格、四年级 2 格、三年级 4 格、六年级 8 格（每格 10 棵）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。五年级 50÷10＝5 格；四年级 20÷10＝2 格；三年级 40÷10＝4 格；六年级 80÷10＝8 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-011"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "香蕉", "value": 15},
+     {"name": "葡萄", "value": 30},
+     {"name": "苹果", "value": 40},
+     {"name": "橘子", "value": 20},
+     {"name": "西瓜", "value": 35}
+    ]
+   },
+   "answerText": "香蕉 3 格、葡萄 6 格、苹果 8 格、橘子 4 格、西瓜 7 格（每格 5 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。香蕉 15÷5＝3 格；葡萄 30÷5＝6 格；苹果 40÷5＝8 格；橘子 20÷5＝4 格；西瓜 35÷5＝7 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-012"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 2 杯，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 2,
+    "cells": 8,
+    "items": [{"name": "柠檬水", "value": 14}, {"name": "奶茶", "value": 16}, {"name": "果汁", "value": 4}]
+   },
+   "answerText": "柠檬水 7 格、奶茶 8 格、果汁 2 格（每格 2 杯）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。柠檬水 14÷2＝7 格；奶茶 16÷2＝8 格；果汁 4÷2＝2 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-013"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 10 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "科技组", "value": 70},
+     {"name": "书法组", "value": 40},
+     {"name": "合唱组", "value": 60},
+     {"name": "舞蹈组", "value": 80}
+    ]
+   },
+   "answerText": "科技组 7 格、书法组 4 格、合唱组 6 格、舞蹈组 8 格（每格 10 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。科技组 70÷10＝7 格；书法组 40÷10＝4 格；合唱组 60÷10＝6 格；舞蹈组 80÷10＝8 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-014"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 20 件，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 20,
+    "cells": 8,
+    "items": [
+     {"name": "铅笔", "value": 140},
+     {"name": "橡皮", "value": 160},
+     {"name": "胶棒", "value": 100},
+     {"name": "尺子", "value": 120}
+    ]
+   },
+   "answerText": "铅笔 7 格、橡皮 8 格、胶棒 5 格、尺子 6 格（每格 20 件）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。铅笔 140÷20＝7 格；橡皮 160÷20＝8 格；胶棒 100÷20＝5 格；尺子 120÷20＝6 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-015"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 只，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "金鱼", "value": 15},
+     {"name": "小猫", "value": 35},
+     {"name": "小狗", "value": 40},
+     {"name": "小鸟", "value": 10}
+    ]
+   },
+   "answerText": "金鱼 3 格、小猫 7 格、小狗 8 格、小鸟 2 格（每格 5 只）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。金鱼 15÷5＝3 格；小猫 35÷5＝7 格；小狗 40÷5＝8 格；小鸟 10÷5＝2 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-016"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 2 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "items": [{"name": "游泳", "value": 12}, {"name": "篮球", "value": 6}, {"name": "跳绳", "value": 16}]
+   },
+   "answerText": "游泳 6 格、篮球 3 格、跳绳 8 格（每格 2 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。游泳 12÷2＝6 格；篮球 6÷2＝3 格；跳绳 16÷2＝8 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-017"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 本，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "字典", "value": 20},
+     {"name": "漫画书", "value": 10},
+     {"name": "诗歌", "value": 40},
+     {"name": "故事书", "value": 25}
+    ]
+   },
+   "answerText": "字典 4 格、漫画书 2 格、诗歌 8 格、故事书 5 格（每格 5 本）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。字典 20÷5＝4 格；漫画书 10÷5＝2 格；诗歌 40÷5＝8 格；故事书 25÷5＝5 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-018"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 10 棵，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "六年级", "value": 60},
+     {"name": "四年级", "value": 50},
+     {"name": "五年级", "value": 70},
+     {"name": "三年级", "value": 20}
+    ]
+   },
+   "answerText": "六年级 6 格、四年级 5 格、五年级 7 格、三年级 2 格（每格 10 棵）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。六年级 60÷10＝6 格；四年级 50÷10＝5 格；五年级 70÷10＝7 格；三年级 20÷10＝2 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-019"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "西瓜", "value": 30},
+     {"name": "苹果", "value": 15},
+     {"name": "葡萄", "value": 40},
+     {"name": "香蕉", "value": 35},
+     {"name": "橘子", "value": 10}
+    ]
+   },
+   "answerText": "西瓜 6 格、苹果 3 格、葡萄 8 格、香蕉 7 格、橘子 2 格（每格 5 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。西瓜 30÷5＝6 格；苹果 15÷5＝3 格；葡萄 40÷5＝8 格；香蕉 35÷5＝7 格；橘子 10÷5＝2 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-020"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 2 杯，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 2,
+    "cells": 8,
+    "items": [{"name": "豆浆", "value": 14}, {"name": "果汁", "value": 8}, {"name": "奶茶", "value": 12}]
+   },
+   "answerText": "豆浆 7 格、果汁 4 格、奶茶 6 格（每格 2 杯）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。豆浆 14÷2＝7 格；果汁 8÷2＝4 格；奶茶 12÷2＝6 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-021"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 10 人，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "合唱组", "value": 30},
+     {"name": "科技组", "value": 70},
+     {"name": "舞蹈组", "value": 60},
+     {"name": "书法组", "value": 80}
+    ]
+   },
+   "answerText": "合唱组 3 格、科技组 7 格、舞蹈组 6 格、书法组 8 格（每格 10 人）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。合唱组 30÷10＝3 格；科技组 70÷10＝7 格；舞蹈组 60÷10＝6 格；书法组 80÷10＝8 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-022"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 20 件，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 20,
+    "cells": 8,
+    "items": [
+     {"name": "胶棒", "value": 40},
+     {"name": "铅笔", "value": 80},
+     {"name": "尺子", "value": 140},
+     {"name": "本子", "value": 60}
+    ]
+   },
+   "answerText": "胶棒 2 格、铅笔 4 格、尺子 7 格、本子 3 格（每格 20 件）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。胶棒 40÷20＝2 格；铅笔 80÷20＝4 格；尺子 140÷20＝7 格；本子 60÷20＝3 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-023"
+  },
+  {
+   "category": "drawbar",
+   "mode": "drawbar",
+   "prompt": "按统计表画出条形统计图：纵轴每格代表 5 只，点格子或按＋／－把每个直条画到正确的高度。",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "小猫", "value": 20},
+     {"name": "小狗", "value": 40},
+     {"name": "金鱼", "value": 30},
+     {"name": "小鸟", "value": 15}
+    ]
+   },
+   "answerText": "小猫 4 格、小狗 8 格、金鱼 6 格、小鸟 3 格（每格 5 只）",
+   "explanation": "直条的格数 ＝ 数量 ÷ 每格代表的数。小猫 20÷5＝4 格；小狗 40÷5＝8 格；金鱼 30÷5＝6 格；小鸟 15÷5＝3 格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "按每格代表的数量画直条",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·画一画",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：按每格代表的数量画直条（自编）"
+   },
+   "id": "barchart-024"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "看图读数：香蕉有多少人？（纵轴每格代表 5 人）",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "橘子", "value": 30},
+     {"name": "葡萄", "value": 15},
+     {"name": "苹果", "value": 10},
+     {"name": "香蕉", "value": 35}
+    ],
+    "show": false
+   },
+   "fields": [{"answer": "35", "unit": "人"}],
+   "calc": {"kind": "value", "item": 3},
+   "explanation": "香蕉的直条高 7 格，7×5＝35（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "读出直条表示的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：读出直条表示的数量（自编）"
+   },
+   "id": "barchart-025"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "豆浆", "value": 40},
+     {"name": "柠檬水", "value": 60},
+     {"name": "果汁", "value": 50},
+     {"name": "奶茶", "value": 30}
+    ],
+    "show": false
+   },
+   "prompt": "饮料店周末卖出的饮料，哪一项最多？",
+   "answer": "柠檬水",
+   "options": ["豆浆", "柠檬水", "果汁", "奶茶"],
+   "calc": {"kind": "most"},
+   "explanation": "直条最长的就是最多的：柠檬水，60 杯。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-026"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "舞蹈组", "value": 4},
+     {"name": "合唱组", "value": 8},
+     {"name": "科技组", "value": 10},
+     {"name": "美术组", "value": 12}
+    ],
+    "show": false
+   },
+   "prompt": "全校兴趣小组的人数，哪一项最少？",
+   "answer": "舞蹈组",
+   "options": ["舞蹈组", "合唱组", "科技组", "美术组"],
+   "calc": {"kind": "least"},
+   "explanation": "直条最短的就是最少的：舞蹈组，4 人。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-027"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "最多的一项比最少的一项多多少件？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 20,
+    "cells": 8,
+    "items": [
+     {"name": "铅笔", "value": 160},
+     {"name": "本子", "value": 80},
+     {"name": "橡皮", "value": 40},
+     {"name": "胶棒", "value": 120}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "120", "unit": "件"}],
+   "calc": {"kind": "diff"},
+   "explanation": "最多的是 160 件，最少的是 40 件，相差 160－40＝120（件）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求相差多少",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求相差多少（自编）"
+   },
+   "id": "barchart-028"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "这 4 项一共有多少只？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "金鱼", "value": 30},
+     {"name": "小狗", "value": 50},
+     {"name": "小鸟", "value": 70},
+     {"name": "小猫", "value": 40}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "190", "unit": "只"}],
+   "calc": {"kind": "sum"},
+   "explanation": "总和：30＋50＋70＋40＝190（只）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求总和",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求总和（自编）"
+   },
+   "id": "barchart-029"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "乒乓球和羽毛球一共有多少人？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "跳绳", "value": 15},
+     {"name": "羽毛球", "value": 25},
+     {"name": "篮球", "value": 10},
+     {"name": "乒乓球", "value": 35}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "60", "unit": "人"}],
+   "calc": {"kind": "two", "items": [3, 1]},
+   "explanation": "35＋25＝60（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "根据统计图提出并解答问题",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：根据统计图提出并解答问题（自编）"
+   },
+   "id": "barchart-030"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "平均每项有多少本？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "诗歌", "value": 8},
+     {"name": "漫画书", "value": 4},
+     {"name": "科普书", "value": 10},
+     {"name": "故事书", "value": 12}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "8.5", "unit": "本"}],
+   "calc": {"kind": "avg"},
+   "explanation": "平均数 ＝ 总和 ÷ 项数：（8＋4＋10＋12）÷4＝34÷4＝8.5（本）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求平均数",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求平均数（自编）"
+   },
+   "decimal": true,
+   "id": "barchart-031"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "看图读数：四年级有多少棵？（纵轴每格代表 10 棵）",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "四年级", "value": 40},
+     {"name": "三年级", "value": 20},
+     {"name": "五年级", "value": 70},
+     {"name": "六年级", "value": 60}
+    ],
+    "show": false
+   },
+   "fields": [{"answer": "40", "unit": "棵"}],
+   "calc": {"kind": "value", "item": 0},
+   "explanation": "四年级的直条高 4 格，4×10＝40（棵）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "读出直条表示的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：读出直条表示的数量（自编）"
+   },
+   "id": "barchart-032"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "葡萄", "value": 16},
+     {"name": "橘子", "value": 14},
+     {"name": "西瓜", "value": 10},
+     {"name": "香蕉", "value": 6}
+    ],
+    "show": false
+   },
+   "prompt": "同学们最喜欢的水果，哪一项最多？",
+   "answer": "葡萄",
+   "options": ["葡萄", "橘子", "西瓜", "香蕉"],
+   "calc": {"kind": "most"},
+   "explanation": "直条最长的就是最多的：葡萄，16 人。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-033"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 20,
+    "cells": 8,
+    "items": [
+     {"name": "柠檬水", "value": 100},
+     {"name": "果汁", "value": 140},
+     {"name": "奶茶", "value": 160},
+     {"name": "豆浆", "value": 80}
+    ],
+    "show": false
+   },
+   "prompt": "饮料店周末卖出的饮料，哪一项最少？",
+   "answer": "豆浆",
+   "options": ["柠檬水", "果汁", "奶茶", "豆浆"],
+   "calc": {"kind": "least"},
+   "explanation": "直条最短的就是最少的：豆浆，80 杯。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-034"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "最多的一项比最少的一项多多少人？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "书法组", "value": 30},
+     {"name": "美术组", "value": 80},
+     {"name": "合唱组", "value": 50},
+     {"name": "舞蹈组", "value": 70},
+     {"name": "科技组", "value": 60}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "50", "unit": "人"}],
+   "calc": {"kind": "diff"},
+   "explanation": "最多的是 80 人，最少的是 30 人，相差 80－30＝50（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求相差多少",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求相差多少（自编）"
+   },
+   "id": "barchart-035"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "这 4 项一共有多少件？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "胶棒", "value": 40},
+     {"name": "橡皮", "value": 30},
+     {"name": "铅笔", "value": 10},
+     {"name": "尺子", "value": 25}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "105", "unit": "件"}],
+   "calc": {"kind": "sum"},
+   "explanation": "总和：40＋30＋10＋25＝105（件）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求总和",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求总和（自编）"
+   },
+   "id": "barchart-036"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "金鱼和小鸟一共有多少只？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "小猫", "value": 10},
+     {"name": "金鱼", "value": 12},
+     {"name": "小鸟", "value": 14},
+     {"name": "小狗", "value": 8}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "26", "unit": "只"}],
+   "calc": {"kind": "two", "items": [1, 2]},
+   "explanation": "12＋14＝26（只）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "根据统计图提出并解答问题",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：根据统计图提出并解答问题（自编）"
+   },
+   "id": "barchart-037"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "平均每项有多少人？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "跳绳", "value": 15},
+     {"name": "羽毛球", "value": 25},
+     {"name": "足球", "value": 20},
+     {"name": "篮球", "value": 30}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "22.5", "unit": "人"}],
+   "calc": {"kind": "avg"},
+   "explanation": "平均数 ＝ 总和 ÷ 项数：（15＋25＋20＋30）÷4＝90÷4＝22.5（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求平均数",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求平均数（自编）"
+   },
+   "decimal": true,
+   "id": "barchart-038"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "看图读数：故事书有多少本？（纵轴每格代表 2 本）",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "字典", "value": 12},
+     {"name": "故事书", "value": 6},
+     {"name": "科普书", "value": 16},
+     {"name": "漫画书", "value": 4}
+    ],
+    "show": false
+   },
+   "fields": [{"answer": "6", "unit": "本"}],
+   "calc": {"kind": "value", "item": 1},
+   "explanation": "故事书的直条高 3 格，3×2＝6（本）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "读出直条表示的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：读出直条表示的数量（自编）"
+   },
+   "id": "barchart-039"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 20,
+    "cells": 8,
+    "items": [
+     {"name": "六年级", "value": 80},
+     {"name": "三年级", "value": 160},
+     {"name": "四年级", "value": 100},
+     {"name": "五年级", "value": 60}
+    ],
+    "show": false
+   },
+   "prompt": "植树节各年级种树的棵数，哪一项最多？",
+   "answer": "三年级",
+   "options": ["六年级", "三年级", "四年级", "五年级"],
+   "calc": {"kind": "most"},
+   "explanation": "直条最长的就是最多的：三年级，160 棵。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-040"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "西瓜", "value": 80},
+     {"name": "橘子", "value": 40},
+     {"name": "葡萄", "value": 60},
+     {"name": "香蕉", "value": 50},
+     {"name": "苹果", "value": 70}
+    ],
+    "show": false
+   },
+   "prompt": "同学们最喜欢的水果，哪一项最少？",
+   "answer": "橘子",
+   "options": ["西瓜", "橘子", "葡萄", "香蕉", "苹果"],
+   "calc": {"kind": "least"},
+   "explanation": "直条最短的就是最少的：橘子，40 人。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-041"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "最多的一项比最少的一项多多少杯？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "果汁", "value": 15},
+     {"name": "柠檬水", "value": 40},
+     {"name": "奶茶", "value": 35},
+     {"name": "豆浆", "value": 20}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "25", "unit": "杯"}],
+   "calc": {"kind": "diff"},
+   "explanation": "最多的是 40 杯，最少的是 15 杯，相差 40－15＝25（杯）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求相差多少",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求相差多少（自编）"
+   },
+   "id": "barchart-042"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "这 4 项一共有多少人？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "舞蹈组", "value": 14},
+     {"name": "合唱组", "value": 4},
+     {"name": "书法组", "value": 6},
+     {"name": "美术组", "value": 8}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "32", "unit": "人"}],
+   "calc": {"kind": "sum"},
+   "explanation": "总和：14＋4＋6＋8＝32（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求总和",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求总和（自编）"
+   },
+   "id": "barchart-043"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "本子和胶棒一共有多少件？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "尺子", "value": 20},
+     {"name": "本子", "value": 30},
+     {"name": "橡皮", "value": 40},
+     {"name": "胶棒", "value": 35}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "65", "unit": "件"}],
+   "calc": {"kind": "two", "items": [1, 3]},
+   "explanation": "30＋35＝65（件）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "根据统计图提出并解答问题",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：根据统计图提出并解答问题（自编）"
+   },
+   "id": "barchart-044"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "平均每项有多少只？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "金鱼", "value": 20},
+     {"name": "小鸟", "value": 40},
+     {"name": "小猫", "value": 60},
+     {"name": "小狗", "value": 50}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "42.5", "unit": "只"}],
+   "calc": {"kind": "avg"},
+   "explanation": "平均数 ＝ 总和 ÷ 项数：（20＋40＋60＋50）÷4＝170÷4＝42.5（只）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求平均数",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求平均数（自编）"
+   },
+   "decimal": true,
+   "id": "barchart-045"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "看图读数：足球有多少人？（纵轴每格代表 20 人）",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 20,
+    "cells": 8,
+    "items": [
+     {"name": "篮球", "value": 160},
+     {"name": "乒乓球", "value": 70},
+     {"name": "足球", "value": 90},
+     {"name": "游泳", "value": 130},
+     {"name": "跳绳", "value": 60}
+    ],
+    "show": false
+   },
+   "fields": [{"answer": "90", "unit": "人"}],
+   "calc": {"kind": "value", "item": 2},
+   "explanation": "足球的直条高 4.5 格，4.5×20＝90（人）。直条停在两格中间，就是半格。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "读出直条表示的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：读出直条表示的数量（自编）"
+   },
+   "id": "barchart-046"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "字典", "value": 80},
+     {"name": "漫画书", "value": 50},
+     {"name": "故事书", "value": 20},
+     {"name": "诗歌", "value": 70}
+    ],
+    "show": false
+   },
+   "prompt": "图书角各类图书的数量，哪一项最多？",
+   "answer": "字典",
+   "options": ["字典", "漫画书", "故事书", "诗歌"],
+   "calc": {"kind": "most"},
+   "explanation": "直条最长的就是最多的：字典，80 本。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-047"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "五年级", "value": 40},
+     {"name": "六年级", "value": 10},
+     {"name": "三年级", "value": 15},
+     {"name": "四年级", "value": 30}
+    ],
+    "show": false
+   },
+   "prompt": "植树节各年级种树的棵数，哪一项最少？",
+   "answer": "六年级",
+   "options": ["五年级", "六年级", "三年级", "四年级"],
+   "calc": {"kind": "least"},
+   "explanation": "直条最短的就是最少的：六年级，10 棵。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-048"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "最多的一项比最少的一项多多少人？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "葡萄", "value": 4},
+     {"name": "香蕉", "value": 8},
+     {"name": "橘子", "value": 6},
+     {"name": "苹果", "value": 10},
+     {"name": "西瓜", "value": 14}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "10", "unit": "人"}],
+   "calc": {"kind": "diff"},
+   "explanation": "最多的是 14 人，最少的是 4 人，相差 14－4＝10（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求相差多少",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求相差多少（自编）"
+   },
+   "id": "barchart-049"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "这 4 项一共有多少杯？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "果汁", "value": 35},
+     {"name": "柠檬水", "value": 30},
+     {"name": "豆浆", "value": 15},
+     {"name": "奶茶", "value": 25}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "105", "unit": "杯"}],
+   "calc": {"kind": "sum"},
+   "explanation": "总和：35＋30＋15＋25＝105（杯）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求总和",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求总和（自编）"
+   },
+   "id": "barchart-050"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "舞蹈组和书法组一共有多少人？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "合唱组", "value": 20},
+     {"name": "书法组", "value": 50},
+     {"name": "科技组", "value": 70},
+     {"name": "舞蹈组", "value": 30}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "80", "unit": "人"}],
+   "calc": {"kind": "two", "items": [3, 1]},
+   "explanation": "30＋50＝80（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "根据统计图提出并解答问题",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：根据统计图提出并解答问题（自编）"
+   },
+   "id": "barchart-051"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "平均每项有多少件？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 2,
+    "cells": 8,
+    "items": [{"name": "铅笔", "value": 10}, {"name": "胶棒", "value": 12}, {"name": "橡皮", "value": 8}, {"name": "本子", "value": 6}],
+    "show": true
+   },
+   "fields": [{"answer": "9", "unit": "件"}],
+   "calc": {"kind": "avg"},
+   "explanation": "平均数 ＝ 总和 ÷ 项数：（10＋12＋8＋6）÷4＝36÷4＝9（件）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求平均数",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求平均数（自编）"
+   },
+   "id": "barchart-052"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "看图读数：小鸟有多少只？（纵轴每格代表 10 只）",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "小鸟", "value": 30},
+     {"name": "金鱼", "value": 60},
+     {"name": "小狗", "value": 40},
+     {"name": "小猫", "value": 15}
+    ],
+    "show": false
+   },
+   "fields": [{"answer": "30", "unit": "只"}],
+   "calc": {"kind": "value", "item": 0},
+   "explanation": "小鸟的直条高 3 格，3×10＝30（只）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "读出直条表示的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：读出直条表示的数量（自编）"
+   },
+   "id": "barchart-053"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "羽毛球", "value": 15},
+     {"name": "跳绳", "value": 20},
+     {"name": "乒乓球", "value": 40},
+     {"name": "足球", "value": 35},
+     {"name": "篮球", "value": 25}
+    ],
+    "show": false
+   },
+   "prompt": "四年级同学最喜欢的运动项目，哪一项最多？",
+   "answer": "乒乓球",
+   "options": ["羽毛球", "跳绳", "乒乓球", "足球", "篮球"],
+   "calc": {"kind": "most"},
+   "explanation": "直条最长的就是最多的：乒乓球，40 人。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-054"
+  },
+  {
+   "category": "read",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "故事书", "value": 6},
+     {"name": "漫画书", "value": 12},
+     {"name": "科普书", "value": 16},
+     {"name": "诗歌", "value": 14}
+    ],
+    "show": false
+   },
+   "prompt": "图书角各类图书的数量，哪一项最少？",
+   "answer": "故事书",
+   "options": ["故事书", "漫画书", "科普书", "诗歌"],
+   "calc": {"kind": "least"},
+   "explanation": "直条最短的就是最少的：故事书，6 本。条形统计图一眼就能比出多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "比较数据大小",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：比较数据大小（自编）"
+   },
+   "id": "barchart-055"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "最多的一项比最少的一项多多少棵？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 5,
+    "cells": 8,
+    "items": [
+     {"name": "四年级", "value": 25},
+     {"name": "六年级", "value": 20},
+     {"name": "五年级", "value": 35},
+     {"name": "三年级", "value": 30}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "15", "unit": "棵"}],
+   "calc": {"kind": "diff"},
+   "explanation": "最多的是 35 棵，最少的是 20 棵，相差 35－20＝15（棵）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求相差多少",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求相差多少（自编）"
+   },
+   "id": "barchart-056"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "这 4 项一共有多少人？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "items": [
+     {"name": "橘子", "value": 20},
+     {"name": "葡萄", "value": 60},
+     {"name": "西瓜", "value": 50},
+     {"name": "香蕉", "value": 40}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "170", "unit": "人"}],
+   "calc": {"kind": "sum"},
+   "explanation": "总和：20＋60＋50＋40＝170（人）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "求总和",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：求总和（自编）"
+   },
+   "id": "barchart-057"
+  },
+  {
+   "category": "read",
+   "mode": "fill",
+   "prompt": "果汁和柠檬水一共有多少杯？",
+   "figure": "barchart-single",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 2,
+    "cells": 8,
+    "items": [
+     {"name": "果汁", "value": 6},
+     {"name": "柠檬水", "value": 16},
+     {"name": "奶茶", "value": 14},
+     {"name": "豆浆", "value": 4}
+    ],
+    "show": true
+   },
+   "fields": [{"answer": "22", "unit": "杯"}],
+   "calc": {"kind": "two", "items": [0, 1]},
+   "explanation": "6＋16＝22（杯）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "读图与数据分析",
+    "point": "根据统计图提出并解答问题",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·读一读",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·读图与数据分析：根据统计图提出并解答问题（自编）"
+   },
+   "id": "barchart-058"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "series": ["男生", "女生"],
+    "items": [{"name": "美术组", "a": 12, "b": 6}, {"name": "舞蹈组", "a": 4, "b": 6}, {"name": "合唱组", "a": 8, "b": 6}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "女生一共有多少人？（看图例找女生的直条）",
+   "fields": [{"answer": "18", "unit": "人"}],
+   "calc": {"kind": "total", "series": 1},
+   "explanation": "先看图例，找出表示女生的直条：6＋6＋6＝18（人）。",
+   "id": "barchart-059"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["上午", "下午"],
+    "items": [
+     {"name": "尺子", "a": 15, "b": 20},
+     {"name": "铅笔", "a": 35, "b": 25},
+     {"name": "本子", "a": 10, "b": 35},
+     {"name": "橡皮", "a": 40, "b": 10}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "哪一项上午和下午相差最多？",
+   "answer": "橡皮",
+   "options": ["尺子", "铅笔", "本子", "橡皮"],
+   "calc": {"kind": "maxdiff"},
+   "explanation": "每一项的两根直条比一比：尺子相差 5，铅笔相差 10，本子相差 25，橡皮相差 30。橡皮相差最多。",
+   "id": "barchart-060"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 10,
+    "cells": 8,
+    "series": ["一号楼", "二号楼"],
+    "items": [{"name": "小鸟", "a": 60, "b": 50}, {"name": "小狗", "a": 60, "b": 50}, {"name": "金鱼", "a": 20, "b": 80}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "金鱼这一项，一号楼和二号楼谁多？多多少只？",
+   "answer": "二号楼多 60 只",
+   "options": ["二号楼多 60 只", "一号楼多 60 只", "二号楼多 100 只", "二号楼多 70 只"],
+   "calc": {"kind": "who", "item": 2},
+   "explanation": "金鱼：一号楼 20 只，二号楼 80 只，二号楼多 60 只。",
+   "id": "barchart-061"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["男生", "女生"],
+    "items": [
+     {"name": "足球", "a": 40, "b": 10},
+     {"name": "跳绳", "a": 35, "b": 15},
+     {"name": "羽毛球", "a": 40, "b": 25},
+     {"name": "篮球", "a": 35, "b": 40}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "图中橙色的直条表示什么？",
+   "answer": "女生",
+   "options": ["男生", "女生", "人数", "每格代表的数量"],
+   "calc": {"kind": "legend", "series": 1},
+   "explanation": "复式条形统计图要看图例：深蓝色直条表示男生，橙色直条表示女生。",
+   "id": "barchart-062"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 2,
+    "cells": 8,
+    "series": ["上学期", "本学期"],
+    "items": [
+     {"name": "诗歌", "a": 12, "b": 16},
+     {"name": "科普书", "a": 14, "b": 4},
+     {"name": "字典", "a": 16, "b": 12},
+     {"name": "故事书", "a": 4, "b": 12}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "字典这一项，上学期和本学期一共有多少本？",
+   "fields": [{"answer": "28", "unit": "本"}],
+   "calc": {"kind": "item", "item": 2},
+   "explanation": "16＋12＝28（本）。",
+   "id": "barchart-063"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["杨树", "柳树"],
+    "items": [
+     {"name": "四年级", "a": 15, "b": 30},
+     {"name": "三年级", "a": 40, "b": 15},
+     {"name": "六年级", "a": 10, "b": 20},
+     {"name": "五年级", "a": 35, "b": 15}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "杨树一共有多少棵？（看图例找杨树的直条）",
+   "fields": [{"answer": "100", "unit": "棵"}],
+   "calc": {"kind": "total", "series": 0},
+   "explanation": "先看图例，找出表示杨树的直条：15＋40＋10＋35＝100（棵）。",
+   "id": "barchart-064"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "series": ["一班", "二班"],
+    "items": [{"name": "橘子", "a": 20, "b": 30}, {"name": "西瓜", "a": 70, "b": 20}, {"name": "苹果", "a": 50, "b": 20}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "哪一项一班和二班相差最多？",
+   "answer": "西瓜",
+   "options": ["橘子", "西瓜", "苹果"],
+   "calc": {"kind": "maxdiff"},
+   "explanation": "每一项的两根直条比一比：橘子相差 10，西瓜相差 50，苹果相差 30。西瓜相差最多。",
+   "id": "barchart-065"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["周六", "周日"],
+    "items": [
+     {"name": "奶茶", "a": 35, "b": 15},
+     {"name": "柠檬水", "a": 25, "b": 40},
+     {"name": "果汁", "a": 30, "b": 10},
+     {"name": "豆浆", "a": 35, "b": 10}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "奶茶这一项，周六和周日谁多？多多少杯？",
+   "answer": "周六多 20 杯",
+   "options": ["周六多 25 杯", "周六多 50 杯", "周六多 20 杯", "周日多 20 杯"],
+   "calc": {"kind": "who", "item": 0},
+   "explanation": "奶茶：周六 35 杯，周日 15 杯，周六多 20 杯。",
+   "id": "barchart-066"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "series": ["男生", "女生"],
+    "items": [{"name": "书法组", "a": 4, "b": 8}, {"name": "舞蹈组", "a": 10, "b": 4}, {"name": "合唱组", "a": 14, "b": 10}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "图中深蓝色的直条表示什么？",
+   "answer": "男生",
+   "options": ["男生", "女生", "人数", "每格代表的数量"],
+   "calc": {"kind": "legend", "series": 0},
+   "explanation": "复式条形统计图要看图例：深蓝色直条表示男生，橙色直条表示女生。",
+   "id": "barchart-067"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["上午", "下午"],
+    "items": [
+     {"name": "本子", "a": 35, "b": 25},
+     {"name": "尺子", "a": 10, "b": 25},
+     {"name": "铅笔", "a": 20, "b": 25},
+     {"name": "橡皮", "a": 30, "b": 35}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "本子这一项，上午和下午一共有多少件？",
+   "fields": [{"answer": "60", "unit": "件"}],
+   "calc": {"kind": "item", "item": 0},
+   "explanation": "35＋25＝60（件）。",
+   "id": "barchart-068"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 10,
+    "cells": 8,
+    "series": ["一号楼", "二号楼"],
+    "items": [
+     {"name": "小鸟", "a": 50, "b": 80},
+     {"name": "金鱼", "a": 50, "b": 70},
+     {"name": "小猫", "a": 60, "b": 20},
+     {"name": "小狗", "a": 70, "b": 40}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "一号楼一共有多少只？（看图例找一号楼的直条）",
+   "fields": [{"answer": "230", "unit": "只"}],
+   "calc": {"kind": "total", "series": 0},
+   "explanation": "先看图例，找出表示一号楼的直条：50＋50＋60＋70＝230（只）。",
+   "id": "barchart-069"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["男生", "女生"],
+    "items": [{"name": "足球", "a": 15, "b": 30}, {"name": "跳绳", "a": 10, "b": 35}, {"name": "篮球", "a": 20, "b": 40}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "哪一项男生和女生相差最多？",
+   "answer": "跳绳",
+   "options": ["足球", "跳绳", "篮球"],
+   "calc": {"kind": "maxdiff"},
+   "explanation": "每一项的两根直条比一比：足球相差 15，跳绳相差 25，篮球相差 20。跳绳相差最多。",
+   "id": "barchart-070"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 2,
+    "cells": 8,
+    "series": ["上学期", "本学期"],
+    "items": [{"name": "诗歌", "a": 12, "b": 6}, {"name": "故事书", "a": 4, "b": 12}, {"name": "科普书", "a": 12, "b": 16}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "诗歌这一项，上学期和本学期谁多？多多少本？",
+   "answer": "上学期多 6 本",
+   "options": ["上学期多 18 本", "本学期多 6 本", "上学期多 8 本", "上学期多 6 本"],
+   "calc": {"kind": "who", "item": 0},
+   "explanation": "诗歌：上学期 12 本，本学期 6 本，上学期多 6 本。",
+   "id": "barchart-071"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["杨树", "柳树"],
+    "items": [{"name": "三年级", "a": 30, "b": 35}, {"name": "六年级", "a": 35, "b": 25}, {"name": "五年级", "a": 15, "b": 30}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "图中橙色的直条表示什么？",
+   "answer": "柳树",
+   "options": ["杨树", "柳树", "棵数", "每格代表的数量"],
+   "calc": {"kind": "legend", "series": 1},
+   "explanation": "复式条形统计图要看图例：深蓝色直条表示杨树，橙色直条表示柳树。",
+   "id": "barchart-072"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "同学们最喜欢的水果",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 10,
+    "cells": 8,
+    "series": ["一班", "二班"],
+    "items": [
+     {"name": "橘子", "a": 80, "b": 50},
+     {"name": "香蕉", "a": 80, "b": 50},
+     {"name": "苹果", "a": 70, "b": 30},
+     {"name": "葡萄", "a": 50, "b": 70}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "苹果这一项，一班和二班一共有多少人？",
+   "fields": [{"answer": "100", "unit": "人"}],
+   "calc": {"kind": "item", "item": 2},
+   "explanation": "70＋30＝100（人）。",
+   "id": "barchart-073"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "饮料店周末卖出的饮料",
+    "unit": "杯",
+    "axis": "杯数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["周六", "周日"],
+    "items": [{"name": "豆浆", "a": 30, "b": 10}, {"name": "果汁", "a": 10, "b": 25}, {"name": "奶茶", "a": 35, "b": 30}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "周日一共有多少杯？（看图例找周日的直条）",
+   "fields": [{"answer": "65", "unit": "杯"}],
+   "calc": {"kind": "total", "series": 1},
+   "explanation": "先看图例，找出表示周日的直条：10＋25＋30＝65（杯）。",
+   "id": "barchart-074"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "全校兴趣小组的人数",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 2,
+    "cells": 8,
+    "series": ["男生", "女生"],
+    "items": [
+     {"name": "书法组", "a": 10, "b": 6},
+     {"name": "合唱组", "a": 10, "b": 4},
+     {"name": "美术组", "a": 8, "b": 16},
+     {"name": "科技组", "a": 6, "b": 10}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "哪一项男生和女生相差最多？",
+   "answer": "美术组",
+   "options": ["书法组", "合唱组", "美术组", "科技组"],
+   "calc": {"kind": "maxdiff"},
+   "explanation": "每一项的两根直条比一比：书法组相差 4，合唱组相差 6，美术组相差 8，科技组相差 4。美术组相差最多。",
+   "id": "barchart-075"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "文具店一天卖出的文具",
+    "unit": "件",
+    "axis": "件数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["上午", "下午"],
+    "items": [{"name": "胶棒", "a": 40, "b": 25}, {"name": "尺子", "a": 30, "b": 10}, {"name": "本子", "a": 30, "b": 40}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "本子这一项，上午和下午谁多？多多少件？",
+   "answer": "下午多 10 件",
+   "options": ["下午多 10 件", "下午多 15 件", "上午多 10 件", "下午多 70 件"],
+   "calc": {"kind": "who", "item": 2},
+   "explanation": "本子：上午 30 件，下午 40 件，下午多 10 件。",
+   "id": "barchart-076"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "小区里各种小动物的只数",
+    "unit": "只",
+    "axis": "只数",
+    "scale": 10,
+    "cells": 8,
+    "series": ["一号楼", "二号楼"],
+    "items": [
+     {"name": "金鱼", "a": 40, "b": 60},
+     {"name": "小狗", "a": 70, "b": 20},
+     {"name": "小鸟", "a": 50, "b": 40},
+     {"name": "小猫", "a": 40, "b": 60}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "图中深蓝色的直条表示什么？",
+   "answer": "一号楼",
+   "options": ["一号楼", "二号楼", "只数", "每格代表的数量"],
+   "calc": {"kind": "legend", "series": 0},
+   "explanation": "复式条形统计图要看图例：深蓝色直条表示一号楼，橙色直条表示二号楼。",
+   "id": "barchart-077"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "四年级同学最喜欢的运动项目",
+    "unit": "人",
+    "axis": "人数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["男生", "女生"],
+    "items": [
+     {"name": "篮球", "a": 25, "b": 15},
+     {"name": "跳绳", "a": 40, "b": 20},
+     {"name": "足球", "a": 20, "b": 15},
+     {"name": "羽毛球", "a": 20, "b": 30}
+    ]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "跳绳这一项，男生和女生一共有多少人？",
+   "fields": [{"answer": "60", "unit": "人"}],
+   "calc": {"kind": "item", "item": 1},
+   "explanation": "40＋20＝60（人）。",
+   "id": "barchart-078"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "图书角各类图书的数量",
+    "unit": "本",
+    "axis": "数量",
+    "scale": 2,
+    "cells": 8,
+    "series": ["上学期", "本学期"],
+    "items": [{"name": "漫画书", "a": 8, "b": 12}, {"name": "诗歌", "a": 8, "b": 6}, {"name": "科普书", "a": 16, "b": 6}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "mode": "fill",
+   "prompt": "本学期一共有多少本？（看图例找本学期的直条）",
+   "fields": [{"answer": "24", "unit": "本"}],
+   "calc": {"kind": "total", "series": 1},
+   "explanation": "先看图例，找出表示本学期的直条：12＋6＋6＝24（本）。",
+   "id": "barchart-079"
+  },
+  {
+   "category": "double",
+   "figure": "barchart-double",
+   "chart": {
+    "title": "植树节各年级种树的棵数",
+    "unit": "棵",
+    "axis": "棵数",
+    "scale": 5,
+    "cells": 8,
+    "series": ["杨树", "柳树"],
+    "items": [{"name": "三年级", "a": 10, "b": 25}, {"name": "六年级", "a": 40, "b": 30}, {"name": "五年级", "a": 10, "b": 15}]
+   },
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "复式条形统计图与图例",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·复式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：复式条形统计图与图例（自编）"
+   },
+   "prompt": "哪一项杨树和柳树相差最多？",
+   "answer": "三年级",
+   "options": ["三年级", "六年级", "五年级"],
+   "calc": {"kind": "maxdiff"},
+   "explanation": "每一项的两根直条比一比：三年级相差 15，六年级相差 10，五年级相差 5。三年级相差最多。",
+   "id": "barchart-080"
+  },
+  {
+   "category": "concept",
+   "prompt": "想一眼看出哪种数据多、哪种少，便于比较，用什么最合适？",
+   "answer": "条形统计图",
+   "options": ["文字记录", "条形统计图", "都一样", "统计表"],
+   "calc": {"kind": "fact"},
+   "explanation": "条形统计图能清楚、直观地表示出数据的大小，便于比较。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-081"
+  },
+  {
+   "category": "concept",
+   "prompt": "想清楚地看出各种数据具体是多少，便于分析，用什么最合适？",
+   "answer": "统计表",
+   "options": ["条形统计图", "画直条", "统计表", "图例"],
+   "calc": {"kind": "fact"},
+   "explanation": "统计表能清楚地看出各种数据的多少，便于分析。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-082"
+  },
+  {
+   "category": "concept",
+   "prompt": "同时表示两组数据（比如男生和女生）的条形统计图叫什么？",
+   "answer": "复式条形统计图",
+   "options": ["统计表", "折线统计图", "复式条形统计图", "单式条形统计图"],
+   "calc": {"kind": "fact"},
+   "explanation": "能同时表示两组（或多组）数据的是复式条形统计图。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-083"
+  },
+  {
+   "category": "concept",
+   "prompt": "复式条形统计图一定要有什么，才能分清每种直条表示哪一组？",
+   "answer": "图例",
+   "options": ["统计表", "图例", "格子", "标题"],
+   "calc": {"kind": "fact"},
+   "explanation": "复式条形统计图要标明图例，看图例才知道每种颜色的直条表示哪一组。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-084"
+  },
+  {
+   "category": "concept",
+   "prompt": "单式条形统计图需要画图例吗？",
+   "answer": "不需要",
+   "options": ["不需要", "需要", "有时需要两个", "要画在横轴上"],
+   "calc": {"kind": "fact"},
+   "explanation": "单式条形统计图只表示一组数据，不需要图例。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-085"
+  },
+  {
+   "category": "concept",
+   "prompt": "画条形统计图，第一步要做什么？",
+   "answer": "确定横轴（类别）和纵轴（数量）",
+   "options": ["确定横轴（类别）和纵轴（数量）", "写图例", "标上数据", "画直条"],
+   "calc": {"kind": "fact"},
+   "explanation": "绘制步骤：①确定横轴和纵轴；②确定纵轴每格代表的数量；③画直条，标数据、图例、标题。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-086"
+  },
+  {
+   "category": "concept",
+   "prompt": "确定好横轴和纵轴以后，下一步做什么？",
+   "answer": "确定纵轴每格代表多少",
+   "options": ["直接画直条", "写标题", "算平均数", "确定纵轴每格代表多少"],
+   "calc": {"kind": "fact"},
+   "explanation": "第二步要根据数据大小，确定纵轴每格代表 1、2、5、10……",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-087"
+  },
+  {
+   "category": "concept",
+   "prompt": "画好直条以后，还要做什么？",
+   "answer": "标上数据、图例和标题",
+   "options": ["标上数据、图例和标题", "什么也不用做", "把直条涂成一样长", "擦掉纵轴"],
+   "calc": {"kind": "fact"},
+   "explanation": "第三步：根据数据画出直条，再标注数据、图例和标题。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-088"
+  },
+  {
+   "category": "concept",
+   "prompt": "条形统计图的纵轴应该从几开始？",
+   "answer": "0",
+   "options": ["0", "每格代表的数", "最小的数据", "1"],
+   "calc": {"kind": "fact"},
+   "explanation": "纵轴从 0 开始，直条的长短才能正确表示数量的多少。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-089"
+  },
+  {
+   "category": "concept",
+   "prompt": "条形统计图里，直条越长表示什么？",
+   "answer": "数量越多",
+   "options": ["数量越少", "每格代表的数越大", "项目越重要", "数量越多"],
+   "calc": {"kind": "fact"},
+   "explanation": "直条的长短表示数量的多少，直条越长数量越多。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-090"
+  },
+  {
+   "category": "concept",
+   "prompt": "纵轴每格代表 5 人，一个直条画了 6 格，表示多少人？",
+   "answer": "30 人",
+   "options": ["30 人", "6 人", "65 人", "11 人"],
+   "calc": {"kind": "fact"},
+   "explanation": "6 格×5 人＝30 人。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-091"
+  },
+  {
+   "category": "concept",
+   "prompt": "纵轴每格代表 10 本，直条停在第 4 格和第 5 格正中间，表示多少本？",
+   "answer": "45 本",
+   "options": ["50 本", "4 本", "40 本", "45 本"],
+   "calc": {"kind": "fact"},
+   "explanation": "4 格半，4×10＋5＝45（本）。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "条形统计图和统计表的特点",
+    "point": "统计图与统计表、单式与复式、绘制步骤",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·条形统计图和统计表的特点：统计图与统计表、单式与复式、绘制步骤（自编）"
+   },
+   "id": "barchart-092"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 31、44、67、85，纵轴画 10 格，每格代表几最合适？",
+   "answer": "10",
+   "options": ["5", "20", "50", "10"],
+   "calc": {"kind": "scale", "data": [31, 44, 67, 85], "cells": 10},
+   "explanation": "最大的数据是 85，10 格要能画下它：每格代表 5，10 格只到 50，画不下；每格代表 10，10 格到 100，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-093"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 179、187、191、113，纵轴画 10 格，每格代表几最合适？",
+   "answer": "20",
+   "options": ["20", "50", "10", "100"],
+   "calc": {"kind": "scale", "data": [179, 187, 191, 113], "cells": 10},
+   "explanation": "最大的数据是 191，10 格要能画下它：每格代表 10，10 格只到 100，画不下；每格代表 20，10 格到 200，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-094"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 15、12、13、19，纵轴画 10 格，每格代表几最合适？",
+   "answer": "2",
+   "options": ["2", "1", "5", "10"],
+   "calc": {"kind": "scale", "data": [15, 12, 13, 19], "cells": 10},
+   "explanation": "最大的数据是 19，10 格要能画下它：每格代表 1，10 格只到 10，画不下；每格代表 2，10 格到 20，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-095"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 74、98、43、80，纵轴画 10 格，每格代表几最合适？",
+   "answer": "10",
+   "options": ["50", "10", "5", "20"],
+   "calc": {"kind": "scale", "data": [74, 98, 43, 80], "cells": 10},
+   "explanation": "最大的数据是 98，10 格要能画下它：每格代表 5，10 格只到 50，画不下；每格代表 10，10 格到 100，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-096"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 70、103、93、130，纵轴画 8 格，每格代表几最合适？",
+   "answer": "20",
+   "options": ["50", "20", "100", "10"],
+   "calc": {"kind": "scale", "data": [70, 103, 93, 130], "cells": 8},
+   "explanation": "最大的数据是 130，8 格要能画下它：每格代表 10，8 格只到 80，画不下；每格代表 20，8 格到 160，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-097"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 12、6、16、4，纵轴画 8 格，每格代表几最合适？",
+   "answer": "2",
+   "options": ["1", "10", "5", "2"],
+   "calc": {"kind": "scale", "data": [12, 6, 16, 4], "cells": 8},
+   "explanation": "最大的数据是 16，8 格要能画下它：每格代表 1，8 格只到 8，画不下；每格代表 2，8 格到 16，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-098"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 87、57、179、104，纵轴画 10 格，每格代表几最合适？",
+   "answer": "20",
+   "options": ["20", "50", "10", "100"],
+   "calc": {"kind": "scale", "data": [87, 57, 179, 104], "cells": 10},
+   "explanation": "最大的数据是 179，10 格要能画下它：每格代表 10，10 格只到 100，画不下；每格代表 20，10 格到 200，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-099"
+  },
+  {
+   "category": "concept",
+   "prompt": "数据是 67、60、84、44，纵轴画 10 格，每格代表几最合适？",
+   "answer": "10",
+   "options": ["50", "5", "20", "10"],
+   "calc": {"kind": "scale", "data": [67, 60, 84, 44], "cells": 10},
+   "explanation": "最大的数据是 84，10 格要能画下它：每格代表 5，10 格只到 50，画不下；每格代表 10，10 格到 100，正好画得下，直条又不会太短。",
+   "source": {
+    "book": "四年级上册数学（重点知识点总结）",
+    "unit": "第六单元·条形统计图",
+    "lesson": "分类及绘制",
+    "point": "根据数据大小选每格代表的数量",
+    "type": "依据知识点总结自编",
+    "label": "条形统计图·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "第六单元·条形统计图·分类及绘制：根据数据大小选每格代表的数量（自编）"
+   },
+   "id": "barchart-100"
+  }
+ ]
+}

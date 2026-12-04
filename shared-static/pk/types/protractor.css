@@ -1,0 +1,12 @@
+/* 量角小能手 (types/protractor.js). Sizes in rem, so 投屏 scales them with the page. */
+.gauge-pic { max-width: 32rem; margin: 0 auto; padding: 0.25rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.gauge-pic svg, .fig-pic svg { display: block; width: 100%; height: auto; }
+.draw-bar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin-top: 0.625rem; }
+.draw-key { min-height: 3rem; font-size: 1.0625rem; }
+.draw-read { margin: 0.5rem 0 0; font-size: 1.125rem; font-weight: 700; text-align: center; color: #1f4f7a; }
+.fig-pic { max-width: 16rem; margin: 0 auto; }
+.fig-pic.wide { max-width: 22rem; }
+.fig-pic.small { max-width: none; }
+.fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; max-width: 26rem; margin: 0 auto; }
+.fig-card { background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 12px; padding: 0.25rem; text-align: center; }
+.fig-title { margin: 0.25rem 0; font-size: 0.9375rem; font-weight: 700; color: #53635b; }

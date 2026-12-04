@@ -1,0 +1,12 @@
+/* 条形统计图 (types/barchart.js). Sizes in rem, so 投屏 scales them with the page. */
+.bc-pic { max-width: 30rem; margin: 0 auto; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.bc-pic svg { display: block; width: 100%; height: auto; }
+.bc-table-wrap { max-width: 30rem; margin: 0 auto 0.5rem; overflow-x: auto; }
+.bc-caption { margin: 0 0 0.25rem; font-size: 0.875rem; font-weight: 700; text-align: center; color: #53635b; }
+.bc-table { width: 100%; border-collapse: collapse; background: white; font-size: 0.9375rem; }
+.bc-table th, .bc-table td { padding: 0.25rem 0.375rem; border: 1px solid #d4dec9; text-align: center; white-space: nowrap; }
+.bc-table th { background: #fff4d6; font-weight: 600; }
+.bc-keys { display: flex; gap: 0.25rem; max-width: 30rem; margin: 0.375rem auto 0; box-sizing: border-box; }
+.bc-key-group { display: flex; flex: 1 1 0; flex-direction: column; align-items: center; gap: 0.25rem; min-width: 0; }
+.bc-key { width: 100%; max-width: 3rem; height: 2.125rem; padding: 0; border: 1px solid #cfdac5; border-radius: 8px; background: white; font-size: 1.125rem; line-height: 1; }
+.bc-key:disabled { opacity: 0.4; }

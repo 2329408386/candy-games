@@ -1,0 +1,23 @@
+/* 数量关系小达人 (types/models.js). Sizes in rem, so 投屏 scales them with the page. */
+.models-pic { max-width: 26rem; margin: 0 auto; padding: 0.25rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.models-pic svg { display: block; width: 100%; height: auto; }
+.models-shop { display: flex; align-items: stretch; gap: 0.5rem; max-width: 28rem; margin: 0 auto; padding: 0.5rem; background: #f5ecd8; border-radius: 14px; }
+.models-goods { display: flex; flex-direction: column; align-items: center; justify-content: center; flex: 0 0 5rem; padding: 0.25rem; background: white; border-radius: 10px; }
+.models-emoji { font-size: 2.25rem; line-height: 1.2; }
+.models-name { font-size: 0.9375rem; font-weight: 600; text-align: center; }
+.models-tags { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.375rem; flex: 1 1 0; min-width: 0; }
+.models-tag { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0.375rem 0.25rem; background: white; border: 1px solid #e0d6b8; border-radius: 10px; text-align: center; }
+.models-tag b { font-size: 1.0625rem; color: #7f4d10; overflow-wrap: anywhere; }
+.models-tag.ask { border: 2px dashed #c9792f; background: #fff6e8; }
+.models-tag.ask b { color: #c9792f; }
+.models-tag-name { font-size: 0.875rem; color: #53635b; }
+.models-step { margin: 0.75rem 0 0.375rem; font-size: 1rem; font-weight: 700; color: #53635b; }
+.models-chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 0.5rem; }
+.models-chip { min-height: 3rem; font-size: 1.125rem; }
+.q-relation .fill-area { margin-top: 0.25rem; }
+@media (max-width: 420px) {
+  .models-chips { grid-template-columns: 1fr; }
+  .models-chip { min-height: 2.75rem; }
+  .models-goods { flex-basis: 4rem; }
+  .models-tag b { font-size: 0.9375rem; }
+}
