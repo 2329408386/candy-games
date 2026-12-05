@@ -1,0 +1,12 @@
+/* 圆的测量 (types/circle.js) */
+.circle-tool svg, .circle-paper svg { display: block; width: 100%; max-width: 26rem; margin: 0 auto; }
+.circle-tool { margin: 0.25rem 0 0; }
+.circle-paper { margin: 0.5rem 0 0; border: 1px solid #dfe6dc; border-radius: 10px; overflow: hidden; max-width: 26rem; margin-left: auto; margin-right: auto; }
+.circle-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem; margin: 0.4rem 0 0; }
+.circle-btn { min-height: 2.75rem; padding: 0.4rem 0.9rem; border: 1px solid #c9d6c4; border-radius: 10px; background: #f3f7ef; color: #2f4a36; font-size: 1rem; font-weight: 700; }
+.circle-btn:disabled { opacity: 0.45; }
+.circle-draw { background: #2f6fb0; border-color: #2f6fb0; color: #fff; }
+.circle-open { min-width: 7.5rem; text-align: center; font-weight: 700; color: #2f6fb0; }
+.circle-hint { margin: 0.5rem 0 0; text-align: center; color: #6c7a70; font-size: 0.9375rem; }
+.circle-fig svg { display: block; width: 100%; max-width: 15rem; margin: 0 auto 0.5rem; }
+.circle-fig-track svg { max-width: 22rem; }

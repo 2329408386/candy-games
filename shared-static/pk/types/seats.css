@@ -1,0 +1,34 @@
+/* 数对找座位 (types/seats.js). Sizes in rem, so 投屏 scales them with the page. */
+.seats-board { max-width: 24rem; margin: 0.25rem auto 0; padding: 0.5rem 0.5rem 0.375rem; background: #f4f8ee; border: 2px solid #c9d6bd; border-radius: 14px; }
+.seats-plane { background: #f6f8fb; border-color: #c6d2df; }
+.seats-cap { margin: 0 0 0.375rem; font-size: 0.8125rem; color: #53635b; text-align: center; }
+.seats-grid { display: grid; gap: 0.25rem; align-items: center; }
+.seats-rowno, .seats-colno { text-align: center; font-weight: 700; font-size: 0.9375rem; color: #44535f; }
+.seats-corner { font-size: 0.6875rem; color: #6c7a70; text-align: center; white-space: nowrap; }
+.seats-foot { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-top: 0.25rem; }
+.seats-desk-front { flex: 1; text-align: center; padding: 0.125rem 0; border-radius: 6px; background: #d9c39a; color: #4d3b17; font-size: 0.8125rem; font-weight: 700; }
+.seats-colcap { margin-left: auto; font-size: 0.75rem; color: #6c7a70; white-space: nowrap; }
+.seats-cell { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; aspect-ratio: 1; min-width: 0; padding: 0; border: 1.5px solid #c3cfb8; border-radius: 8px; background: #fbfcf8; font: inherit; color: inherit; line-height: 1.05; }
+.seats-seat .seats-cell { border-radius: 8px 8px 4px 4px; background: #fffaf0; border-color: #d7c49c; }
+.seats-plane .seats-cell { border-radius: 3px; border-color: #cfd8e3; background: #ffffff; }
+button.seats-cell { cursor: pointer; }
+button.seats-cell:disabled { cursor: default; }
+.seats-cell.shape { background: #ffe1a8; border-color: #d99a2b; }
+.seats-cell.starred { background: #fff2c2; border-color: #d9a400; }
+.seats-cell.picked { background: #dcebfd; border: 2.5px solid #2f6fc4; box-shadow: inset 0 0 0 2px #fff; }
+.seats-cell.picked::after { content: '✓'; position: absolute; right: 0.125rem; bottom: 0; font-size: 0.75rem; font-weight: 700; color: #2f6fc4; }
+.seats-cell.right { background: #e3f4e6; border-color: #3c8d5a; }
+.seats-cell.right::after { color: #3c8d5a; }
+.seats-cell.wrong { background: #fde6e1; border-color: #c94a36; }
+.seats-cell.wrong::after { content: '✗'; color: #c94a36; }
+.seats-cell.ghost { border: 2.5px dashed #3c8d5a; }
+.seats-icon { font-size: 1.25rem; line-height: 1; }
+.seats-label { font-size: 0.6875rem; font-weight: 700; color: #34424a; white-space: nowrap; overflow: hidden; max-width: 100%; }
+.seats-mark { font-weight: 800; font-size: 1.125rem; color: #a3460c; }
+.seats-star { font-size: 1.125rem; color: #d18b00; }
+.seats-hint { margin: 0.5rem 0 0; text-align: center; font-size: 0.9375rem; color: #53635b; }
+.seats-figure { text-align: center; }
+.seats-map { max-width: 22rem; margin: 0 auto; }
+.seats-map svg { display: block; width: 100%; height: auto; }
+.seats-scale { margin: 0.125rem 0 0; font-size: 0.875rem; color: #44535f; }
+button.seats-cell:disabled { opacity: 1; }

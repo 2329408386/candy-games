@@ -3430,6 +3430,979 @@ def check_solids(q):
     return errors
 
 
+PERCENT_ZHE = {"九": 90, "八": 80, "七": 70, "六": 60, "五": 50, "八五": 85, "七五": 75, "九五": 95, "六五": 65}
+
+
+PERCENT_CONCEPT = {
+    "下面哪个分数不能写成百分数？": "一根绳子长 47/100 米",
+    "关于百分数，下面说法正确的是哪一个？": "百分数可以大于 100%",
+    "写百分数“百分之四十点五”，正确的是：": "40.5%",
+    "下面哪一个百分率有可能超过 100%？": "今年产量比去年的增长率",
+    "“六（2）班的出勤率是 96%”，表示什么？": "出勤人数占全班人数的 96%",
+    "求发芽率时，单位“1”（总量）是哪个量？": "试验的种子总粒数",
+    "求利息，正确的公式是哪一个？": "利息＝本金×利率×存期",
+    "存款到期，一共能取出的钱可以怎样算？": "本金×（1＋利率×存期）",
+    "1000 元存 2 年，按年利率 2% 计算。小明列式 1000×2%，他算出的是什么？": "1 年的利息",
+}
+
+
+def percent_fmt(x):
+    from decimal import Decimal
+
+    return format(Decimal(x).normalize(), "f")
+
+
+def percent_num(s):
+    """'0.6' | '62%' | '3/5' → Decimal."""
+    from decimal import Decimal
+    from fractions import Fraction
+
+    s = str(s)
+    if s.endswith("%"):
+        return Decimal(s[:-1]) / 100
+    if "/" in s:
+        f = Fraction(s)
+        return Decimal(f.numerator) / Decimal(f.denominator)
+    return Decimal(s)
+
+
+def percent_frac_text(f):
+    return str(f.numerator) if f.denominator == 1 else f"{f.numerator}/{f.denominator}"
+
+
+def check_percent(q):
+    """百分数小店: every answer is recomputed from q.calc with Decimal / Fraction."""
+    from decimal import Decimal
+    from fractions import Fraction
+
+    errors = []
+    c = q.get("calc") or {}
+    kind = c.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    fmt = percent_fmt
+
+    def want_field(v):
+        if fields != [fmt(v)]:
+            errors.append(f"答案应为 {fmt(v)}，现在是 {fields}")
+        if "." in fmt(v) and not q.get("decimal"):
+            errors.append("小数答案要有小数点键")
+
+    if q.get("mode") == "hundred":
+        t = q.get("target")
+        if not (isinstance(t, int) and 1 <= t <= 99) or q.get("answer") != str(t) or q.get("kind") not in ("shade", "read"):
+            errors.append("百格图题的 target/answer/kind 不对")
+        if q.get("kind") == "read" and not q.get("ask"):
+            errors.append("看百格图的题要填百分数")
+        if kind == "shade" and (f"{t}%" not in q["prompt"] or q.get("ask")):
+            errors.append("题干里的百分数和要涂的格数不一致")
+        if kind == "shadefrom":
+            if percent_num(c["value"]) * 100 != t or c["value"] not in q["prompt"] or not q.get("ask"):
+                errors.append(f"{c['value']} 应涂 {percent_num(c['value']) * 100} 格")
+        if not q.get("answerText", "").startswith((f"涂 {t} 格", f"{t}%")):
+            errors.append("answerText 和格数不一致")
+    elif kind == "d2p":
+        want_field(Decimal(c["x"]) * 100)
+        if f"{c['x']} ＝" not in q["prompt"]:
+            errors.append("题干里没有这个小数")
+    elif kind == "p2d":
+        want_field(Decimal(c["p"]) / 100)
+    elif kind == "f2p":
+        f = Fraction(c["f"])
+        v = Decimal(f.numerator) / Decimal(f.denominator) * 100
+        if v != v.quantize(Decimal("0.1")):
+            errors.append("分数化成的百分数应是有限的")
+        want_field(v)
+    elif kind == "p2f":
+        f = Fraction(int(c["p"]), 100)
+        if q.get("mode") != "fracfill" or [x.get("frac") for x in q["fields"]] != [True] or fields != [percent_frac_text(f)]:
+            errors.append(f"应为最简分数 {percent_frac_text(f)}")
+        if q.get("answerText") != percent_frac_text(f) or f.denominator == 1:
+            errors.append("answerText 应为最简分数")
+    elif kind == "readp":
+        cn = "零一二三四五六七八九"
+        p = c["p"]
+        a, _, b = p.partition(".")
+        n = int(a)
+
+        def ri(n):
+            if n < 10:
+                return cn[n]
+            if n < 20:
+                return "十" + (cn[n % 10] if n % 10 else "")
+            if n < 100:
+                return cn[n // 10] + "十" + (cn[n % 10] if n % 10 else "")
+            h, r = divmod(n, 100)
+            return cn[h] + "百" + ("" if r == 0 else "零" + cn[r] if r < 10 else ri(r) if r >= 20 else "一" + ri(r))
+
+        want = "百分之" + ri(n) + ("点" + "".join(cn[int(d)] for d in b) if b else "")
+        if q.get("answer") != want:
+            errors.append(f"读法应为 {want}")
+    elif kind == "extreme":
+        vals = {o: percent_num(o) for o in q["options"]}
+        if len(set(vals.values())) != len(vals):
+            errors.append("比大小的选项里有相等的数")
+        pick = max if c["ask"] == "最大" else min
+        if q.get("answer") != pick(vals, key=vals.get):
+            errors.append(f"{c['ask']}的应是 {pick(vals, key=vals.get)}")
+    elif kind == "rate":
+        v = Decimal(c["part"]) / Decimal(c["total"]) * 100
+        if v != v.quantize(Decimal("0.1")):
+            errors.append("百分率除不尽")
+        want_field(v)
+        if str(c["total"]) not in q["prompt"]:
+            errors.append("题干里没有总量")
+    elif kind == "table":
+        scores, line = q["table"]["scores"], q["table"]["line"]
+        if line != c["line"] or f"{line} 分" not in q["prompt"]:
+            errors.append("达标线和题干不一致")
+        ok = sum(s >= line for s in scores)
+        want_field(Decimal(ok) / len(scores) * 100)
+        if not (0 < ok < len(scores)):
+            errors.append("达标人数不能是 0 或全部")
+    elif kind == "now":
+        want_field(Decimal(c["orig"]) * PERCENT_ZHE[c["zhe"]] / 100)
+        if q.get("tag") and (q["tag"]["orig"] != c["orig"] or q["tag"]["zhe"] != c["zhe"]):
+            errors.append("价签和题干不一致")
+    elif kind == "orig":
+        want_field(Decimal(c["now"]) / PERCENT_ZHE[c["zhe"]] * 100)
+    elif kind == "cheap":
+        want_field(Decimal(c["orig"]) * (100 - PERCENT_ZHE[c["zhe"]]) / 100)
+    elif kind == "zhe":
+        r = Decimal(c["now"]) / Decimal(c["orig"]) * 100
+        names = [k for k, v in PERCENT_ZHE.items() if v == r]
+        if not names or q.get("answer") != names[0] + "折":
+            errors.append(f"应为 {r}% 对应的折扣")
+    elif kind == "compare":
+        pa = Decimal(c["orig"]) * PERCENT_ZHE[c["zhe"]] / 100
+        pb = Decimal(c["orig"]) - c["off"]
+        want = "甲店" if pa < pb else "乙店" if pb < pa else "一样便宜"
+        if q.get("answer") != want:
+            errors.append(f"应为 {want}")
+    elif kind in ("interest", "total"):
+        i = Decimal(c["p"]) * Decimal(c["r"]) / 100 * c["y"]
+        want_field(i if kind == "interest" else Decimal(c["p"]) + i)
+        if f"年利率 {c['r']}%" not in q["prompt"]:
+            errors.append("题干要写“按年利率 x% 计算”")
+    elif kind == "role":
+        if q.get("answer") != c["role"]:
+            errors.append("名称不对")
+    elif kind == "concept":
+        if q.get("mode") is not None:
+            errors.append("概念题应是选择题")
+        elif PERCENT_CONCEPT.get(q["prompt"]) != q.get("answer"):
+            errors.append(f"概念题答案应为 {PERCENT_CONCEPT.get(q['prompt'])}")
+    else:
+        errors.append(f"未知的 calc.kind：{kind}")
+    if q.get("mode") in ("fill", "fracfill") and not fields:
+        errors.append("缺少填空")
+    return errors
+
+
+# 圆的测量: recompute every answer from q["calc"] with π = 3.14 (Decimal); key questions from CIRCLE_KEYS.
+from decimal import Decimal as _CircleD
+from fractions import Fraction as _CircleF
+
+CIRCLE_PI = _CircleD("3.14")
+CIRCLE_KEYS = {
+    "parts_true1": "同一个圆里，所有的半径都相等", "axes": "无数条", "decide": "半径", "compass": "圆心",
+    "derive": "πr 和 r", "scale": "4 倍",
+    "sdef": "一条弧和经过这条弧两端的两条半径", "sbig": "圆心角的大小", "svertex": "圆心角",
+    "tparts": "两条直道和两个半圆形跑道", "tstart": "外道的半圆部分更长", "twidth": "每条跑道的宽度都相等",
+}
+
+
+def circle_num(x):
+    return _CircleD(str(x))
+
+
+def circle_fill_value(q):
+    c, P = q["calc"], CIRCLE_PI
+    k = c["kind"]
+    g = lambda name: circle_num(c[name])
+    if k == "d":
+        return 2 * g("r")
+    if k == "r":
+        return g("d") / 2
+    if k == "C_d":
+        return P * g("d")
+    if k == "C_r":
+        return 2 * P * g("r")
+    if k == "d_C":
+        return g("C") / P
+    if k == "r_C":
+        return g("C") / P / 2
+    if k == "semiC":
+        return P * g("d") / 2 + g("d")
+    if k == "wheel":
+        return P * g("d") * c["n"]
+    if k == "S_r":
+        return P * g("r") ** 2
+    if k == "S_d":
+        return P * (g("d") / 2) ** 2
+    if k == "S_C":
+        return P * (g("C") / P / 2) ** 2
+    if k == "semiS":
+        return P * g("r") ** 2 / 2
+    if k == "ring":
+        return P * (g("R") ** 2 - g("r") ** 2)
+    if k == "sectorS":
+        return P * g("r") ** 2 * c["angle"] / 360
+    if k == "lap":
+        return 2 * circle_num(c["L"]) + P * c["d"]
+    if k == "field":
+        return circle_num(c["L"]) * c["d"] + P * (circle_num(c["d"]) / 2) ** 2
+    if k == "gap":
+        return 2 * P * g("w")
+    return None
+
+
+def check_circle(q):
+    errors = []
+    c = q.get("calc", {})
+    k = c.get("kind")
+    mode = q.get("mode")
+    if mode == "scribe":
+        r = circle_num(q["r"])
+        if not (_CircleD("0.5") <= r <= 6 and (r * 2) == int(r * 2)):
+            errors.append("半径要在 0.5—6 厘米之间，是 0.5 的倍数（圆规一格 0.5 厘米）")
+        want = {"r": r, "d": 2 * r, "C": 2 * CIRCLE_PI * r, "S": CIRCLE_PI * r * r}.get(q.get("given"))
+        if want is None or circle_num(q["value"]) != want:
+            errors.append(f"已知条件 {q.get('given')}＝{q.get('value')} 与半径 {r} 不符（应为 {want}）")
+        elif format(want.normalize(), "f") not in q["prompt"]:
+            errors.append("题干里没有写出已知的数")
+        if q.get("points"):
+            names = [p["name"] for p in q["points"]]
+            if q.get("centre") not in names or f"以点 {q['centre']} 为圆心" not in q["prompt"]:
+                errors.append("圆心要是方格纸上的一个点，并写进题干")
+            for p in q["points"]:  # grid paper 24 × 13 cm; every point can hold a circle up to r = 6
+                if not (6 <= p["x"] <= 18 and 6 <= p["y"] <= 7):
+                    errors.append(f"点 {p['name']} 太靠边，半径 6 厘米的圆会超出方格纸")
+        if f"张开 {format(r.normalize(), 'f')} 厘米" not in q["answerText"] or (q.get("points") and q["centre"] not in q["answerText"]):
+            errors.append("answerText 应写出两脚张开的距离（和圆心）")
+        return errors
+    if mode == "fracfill":
+        fr = _CircleF(c["angle"], 360)
+        want = f"{fr.numerator}/{fr.denominator}"
+        f = q["fields"][0]
+        if not f.get("frac") or f["answer"] != want or q.get("answerText") != want:
+            errors.append(f"扇形占圆面积的 {want}")
+        if fr.denominator == 1:
+            errors.append("分数填空的答案不能是整数")
+        return errors
+    if mode == "fill":
+        v = circle_fill_value(q)
+        if v is None:
+            return ["未知的计算类型"]
+        if -v.normalize().as_tuple().exponent > 2:
+            errors.append(f"得数 {v} 超过两位小数")
+        got = circle_num(q["fields"][0]["answer"])
+        if got != v:
+            errors.append(f"答案应为 {v.normalize()}，题库里是 {got}")
+        if not q.get("decimal"):
+            errors.append("圆的计算题都开小数点键（整数答案也开，免得键盘泄露答案）")
+        if format(v.normalize(), "f") not in q["explanation"]:
+            errors.append("解析里没有得数")
+        return errors
+    if k == "seg":
+        segs = {s["kind"]: s["name"] for s in q["fig"]["segs"]}
+        if sorted(segs) != ["chord", "diameter", "inner", "radius"]:
+            errors.append("图里要有直径、半径、不过圆心的弦和端点在圆内的线段各一条")
+        if q["answer"] != "线段 " + segs.get(c["want"], "?"):
+            errors.append(f"答案应为线段 {segs.get(c['want'])}")
+        return errors
+    if k == "key":
+        if CIRCLE_KEYS.get(c["key"]) != q["answer"]:
+            errors.append(f"答案应为 {CIRCLE_KEYS.get(c['key'])}")
+        return errors
+    return [f"未知的题型 {k}"]
+
+
+from fractions import Fraction as fracmul_F
+
+FRACMUL_TOKEN = re.compile(r"\s*(?:(\d+)又(\d+)/(\d+)|(\d+)/(\d+)|(\d+\.\d+)|(\d+)|([+−×÷()]))")
+
+
+def fracmul_num(text):
+    """'3/4' | '2又1/3' | '0.6' | '5' → Fraction (None if not a number)."""
+    m = re.fullmatch(r"(?:(\d+)又)?(\d+)/(\d+)", str(text).strip())
+    if m:
+        return fracmul_F(int(m.group(1) or 0)) + fracmul_F(int(m.group(2)), int(m.group(3)))
+    if re.fullmatch(r"\d+(\.\d+)?", str(text).strip()):
+        return fracmul_F(str(text).strip())
+    return None
+
+
+def fracmul_eval(expr):
+    """Evaluate the bank's expression syntax (fractions a/b and 2又1/3, decimals, + − × ÷, parentheses)."""
+    toks, pos = [], 0
+    expr = expr.strip()
+    while pos < len(expr):
+        m = FRACMUL_TOKEN.match(expr, pos)
+        if not m or m.end() == pos:
+            raise ValueError(f"看不懂的算式：{expr}")
+        g = m.groups()
+        if g[0]:
+            toks.append(fracmul_F(int(g[0])) + fracmul_F(int(g[1]), int(g[2])))
+        elif g[3]:
+            toks.append(fracmul_F(int(g[3]), int(g[4])))
+        elif g[5]:
+            toks.append(fracmul_F(g[5]))
+        elif g[6]:
+            toks.append(fracmul_F(int(g[6])))
+        else:
+            toks.append(g[7])
+        pos = m.end()
+    i = 0
+
+    def expr_():
+        nonlocal i
+        v = term()
+        while i < len(toks) and toks[i] in ("+", "−"):
+            op = toks[i]
+            i += 1
+            w = term()
+            v = v + w if op == "+" else v - w
+        return v
+
+    def term():
+        nonlocal i
+        v = atom()
+        while i < len(toks) and toks[i] in ("×", "÷"):
+            op = toks[i]
+            i += 1
+            w = atom()
+            v = v * w if op == "×" else v / w
+        return v
+
+    def atom():
+        nonlocal i
+        t = toks[i]
+        i += 1
+        if t == "(":
+            v = expr_()
+            if toks[i] != ")":
+                raise ValueError("括号不配对")
+            i += 1
+            return v
+        if isinstance(t, str):
+            raise ValueError(f"算式格式不对：{expr}")
+        return t
+
+    v = expr_()
+    if i != len(toks):
+        raise ValueError(f"算式没有算完：{expr}")
+    return v
+
+
+def fracmul_text(x):
+    x = fracmul_F(x)
+    return str(x.numerator) if x.denominator == 1 else f"{x.numerator}/{x.denominator}"
+
+
+def fracmul_field_ok(f, value):
+    """A fracfill field must hold exactly fracmul_text(value): frac fields lowest-terms fractions, plain fields integers."""
+    want = fracmul_text(value)
+    if f.get("answer") != want:
+        return f"答案应为 {want}"
+    if bool(f.get("frac")) != ("/" in want):
+        return "分数答案要用分数框，整数答案用普通框"
+    return ""
+
+
+def check_fracmul(q):
+    """分数乘法涂一涂: every answer is recomputed with Fraction from the structured fields."""
+    errors = []
+    mode, calc = q.get("mode"), q.get("calc", {})
+    if mode == "shade":
+        a, b = q["a"], q["b"]
+        if not (1 <= a < b <= 8):
+            errors.append("a/b 应是分母不超过 8 的真分数")
+        if q["kind"] == "of":
+            c, d = q["c"], q["d"]
+            if not (1 <= c < d <= 8):
+                errors.append("c/d 应是分母不超过 8 的真分数")
+            want = fracmul_text(fracmul_F(a * c, b * d))
+            if q["answer"] != want or q["answerText"] != f"{a}/{b} × {c}/{d} ＝ {want}":
+                errors.append(f"积应为 {want}")
+            if f"{a}/{b}" not in q["prompt"] or f"{c}/{d}" not in q["prompt"]:
+                errors.append("题干里没有两个分数")
+        elif q["kind"] == "times":
+            n = q["n"]
+            want = fracmul_text(fracmul_F(a * n, b))
+            if q["answer"] != want or q["answerText"] != f"{a}/{b} × {n} ＝ {want}":
+                errors.append(f"积应为 {want}")
+            if f"{n} 个 {a}/{b}" not in q["prompt"]:
+                errors.append("题干和图不一致")
+        else:
+            errors.append("未知的涂一涂类型")
+        return errors
+    if mode == "fracfill":
+        for f in q["fields"]:
+            if f.get("frac"):
+                v = fracmul_num(f["answer"])
+                if v is None or v.denominator == 1 or fracmul_text(v) != f["answer"]:
+                    errors.append(f"分数答案不是最简分数：{f['answer']}")
+            elif not re.fullmatch(r"\d+", str(f.get("answer"))):
+                errors.append(f"整数框的答案不是整数：{f.get('answer')}")
+    kind = calc.get("kind")
+    if kind == "expr":
+        expr = calc["expr"]
+        if expr not in q["prompt"]:
+            errors.append("题干里没有算式")
+        val = fracmul_eval(expr)
+        e = fracmul_field_ok(q["fields"][0], val)
+        if e:
+            errors.append(e)
+        if q.get("answerText") != f"{expr} ＝ {fracmul_text(val)}":
+            errors.append("answerText 和得数不一致")
+    elif kind == "of":
+        n, f = calc["n"], calc["f"]
+        val = fracmul_F(n) * fracmul_num(f)
+        if str(n) not in q["prompt"] or f not in q["prompt"]:
+            errors.append("题干里没有这两个数")
+        e = fracmul_field_ok(q["fields"][0], val)
+        if e:
+            errors.append(e)
+    elif kind == "mean-times":
+        want = f"{calc['n']} 个 {calc['a']}/{calc['b']} 相加的和是多少"
+        if q["answer"] != want or f"{calc['a']}/{calc['b']} × {calc['n']}" not in q["prompt"]:
+            errors.append(f"应为 {want}")
+    elif kind == "mean-of":
+        want = f"求 {calc['n']} 的 {calc['a']}/{calc['b']} 是多少"
+        if q["answer"] != want or f"{calc['n']} × {calc['a']}/{calc['b']}" not in q["prompt"]:
+            errors.append(f"应为 {want}")
+    elif kind == "size":
+        base, m = fracmul_num(calc["base"]), fracmul_num(calc["m"])
+        prod = base * m
+        want = "＞" if prod > base else "＜" if prod < base else "＝"
+        if q["answer"] != want or f"{calc['base']} × {calc['m']} ○ {calc['base']}" not in q["prompt"]:
+            errors.append(f"应为 {want}")
+    elif kind == "law":
+        left, right = calc["eq"].split("＝")
+        if fracmul_eval(left) != fracmul_eval(right):
+            errors.append("等式两边不相等")
+        has_paren = "(" in calc["eq"]
+        plus = "+" in calc["eq"]
+        want = "乘法分配律" if plus else "乘法结合律" if has_paren else "乘法交换律"
+        if q["answer"] != want or calc["law"] != want:
+            errors.append(f"应为 {want}")
+    else:
+        errors.append(f"未知的题型：{kind}")
+    return errors
+
+
+NEGATIVE_CN = "零一二三四五六七八九"
+
+
+def negative_show(n):
+    """Display form: −3 (U+2212), 0, 5; decimals keep their digits."""
+    if isinstance(n, float) and n.is_integer():
+        n = int(n)
+    return ("−" + str(abs(n))) if n < 0 else str(n)
+
+
+def negative_cn(n):
+    """读法 of an integer −99…99: −5 → 负五, 12 → 十二, 20 → 二十, 35 → 三十五."""
+    a = abs(n)
+    if a < 10:
+        s = NEGATIVE_CN[a]
+    else:
+        t, o = divmod(a, 10)
+        s = ("" if t == 1 else NEGATIVE_CN[t]) + "十" + (NEGATIVE_CN[o] if o else "")
+    return ("负" if n < 0 else "") + s
+
+
+# Concept statements: key → (the true statement, false statements). A "fact" question's answer must be the true one
+# and every other option one of the false ones.
+NEGATIVE_FACTS = {
+    "zero": ("0 既不是正数，也不是负数", ["0 是正数", "0 是负数", "0 既是正数，也是负数"]),
+    "plus": ("正数前面的“+”号可以省略不写", ["负数前面的“−”号可以省略不写", "正数前面一定要写“+”号", "带“−”号的数都比 0 大"]),
+    "opposite": ("正数和负数可以表示相反意义的量", ["正数和负数表示的意义相同", "负数只能用来表示温度", "正数和负数不能表示钱数"]),
+    "line": ("在数轴上，0 左边的数是负数，0 右边的数是正数", ["在数轴上，0 左边的数是正数", "在数轴上，负数都在 0 的右边", "在数轴上，越往左数越大"]),
+    "farther": ("两个负数比较，离 0 越远的数越小", ["两个负数比较，离 0 越远的数越大", "负数都比 0 大", "−5 比 −3 大"]),
+    "allneg": ("所有的负数都比 0 小", ["有的负数比 0 大", "所有的负数都比正数大", "负数一定比正数大"]),
+    "biggestneg": ("最大的负整数是 −1", ["最大的负整数是 0", "最小的负整数是 −1", "最大的负整数是 −9"]),
+    "smallestpos": ("最小的正整数是 1", ["最小的正整数是 0", "最小的正整数是 −1", "没有最小的正整数"]),
+}
+
+NEGATIVE_RANGE = {"line": (-10, 10), "thermo": (-20, 20)}
+
+
+def check_negative(q):
+    """负数温度计: every answer is recomputed from q.calc."""
+    errors, calc = [], q.get("calc") or {}
+    kind, mode = calc.get("kind"), q.get("mode")
+    if not kind:
+        return ["缺少 calc.kind"]
+    if mode == "numline":
+        lo, hi = q.get("min"), q.get("max")
+        if q.get("kind") == "line":
+            if not (NEGATIVE_RANGE["line"][0] <= lo < 0 < hi <= NEGATIVE_RANGE["line"][1]):
+                errors.append(f"数轴范围不对：{lo}…{hi}")
+            want = {
+                "point": lambda: [calc["v"]],
+                "shift": lambda: [calc["from"] + calc["d"]],
+                "maxneg": lambda: [-1],
+                "minpos": lambda: [1],
+                "between": lambda: list(range(calc["a"] + 1, calc["b"])),
+                "dist": lambda: [-calc["d"], calc["d"]],
+                "negs": lambda: list(range(lo, 0)),
+            }.get(kind)
+            if not want:
+                return errors + [f"未知的数轴题 {kind}"]
+            ans = want()
+            if sorted(q.get("answer") or []) != ans:
+                errors.append(f"答案应为 {ans}，现为 {q.get('answer')}")
+            if not ans or not all(lo <= v <= hi for v in ans):
+                errors.append("答案的点不在数轴上")
+            if bool(q.get("multi")) != (kind in ("between", "dist", "negs")):
+                errors.append("能点几个点（multi）和题型不符")
+            if kind == "shift" and (not q.get("dir") or q.get("from") != calc["from"]):
+                errors.append("平移题要有 dir 和 from")
+            if kind == "point" and negative_show(calc["v"]) not in q["prompt"]:
+                errors.append("题干里没有要点的数")
+            text = "点出 " + "、".join(negative_show(v) for v in ans)
+        elif q.get("kind") == "thermo":
+            if (lo, hi) != NEGATIVE_RANGE["thermo"]:
+                errors.append("温度计应为 −20℃…20℃")
+            if kind == "point":
+                ans, start = calc["v"], 0
+            elif kind == "change":
+                ans, start = calc["start"] + calc["d"], calc["start"]
+            else:
+                return errors + [f"未知的温度计题 {kind}"]
+            if q.get("answer") != ans or q.get("start") != start or ans == start:
+                errors.append(f"温度计答案应为 {ans}、起点 {start}（且不能相同），现为 {q.get('answer')}、{q.get('start')}")
+            if not lo <= ans <= hi:
+                errors.append("答案超出温度计")
+            text = f"调到 {negative_show(ans)}℃"
+        else:
+            return ["numline 的 kind 应为 line 或 thermo"]
+        if q.get("answerText") != text:
+            errors.append(f"answerText 应为 {text}")
+        return errors
+    if mode == "signfill":
+        if kind == "opp":
+            ans = calc["sign"] * calc["amount"]
+            if str(calc["amount"]) not in q["prompt"] or str(calc["base"]) not in q["prompt"]:
+                errors.append("题干里没有题目给的数")
+        elif kind == "change":
+            ans = calc["start"] + calc["d"]
+        elif kind == "balance":
+            ans = sum(calc["items"])
+        else:
+            return [f"未知的 signfill 题 {kind}"]
+        f = (q.get("fields") or [{}])[0]
+        if str(f.get("answer")) != str(ans):
+            errors.append(f"答案应为 {ans}，现为 {f.get('answer')}")
+        if q.get("answerText") != negative_show(ans) + f.get("unit", ""):
+            errors.append("answerText 和答案不一致")
+        return errors
+    if mode == "fill":
+        if kind == "diff":
+            ans = calc["hi"] - calc["lo"]
+        elif kind == "count":
+            ans = sum(1 for v in calc["nums"] if (v < 0 if calc["want"] == "neg" else v > 0))
+        elif kind == "alt":
+            ans = calc["a"] - calc["b"]
+        else:
+            return [f"未知的填空题 {kind}"]
+        if ans <= 0 or [f["answer"] for f in q["fields"]] != [str(ans)]:
+            errors.append(f"填空答案应为 {ans}")
+        return errors
+    if mode is None:
+        a, opts = q.get("answer"), q.get("options") or []
+        if kind == "fact":
+            true, false = NEGATIVE_FACTS[calc["key"]]
+            if a != true or any(o != true and o not in false for o in opts):
+                errors.append("概念题的答案或选项不对")
+            return errors
+        if kind == "cmp":
+            want = ">" if calc["a"] > calc["b"] else "<" if calc["a"] < calc["b"] else "="
+            if set(opts) != {">", "<", "="}:
+                errors.append("比大小的选项应为 > < =")
+            if f"{negative_show(calc['a'])} ○ {negative_show(calc['b'])}" not in q["prompt"]:
+                errors.append("题干里的两个数和 calc 不一致")
+        elif kind == "order":
+            nums = calc["nums"]
+            asc = sorted(nums)
+            want = " < ".join(map(negative_show, asc)) if calc["dir"] == "asc" else " > ".join(map(negative_show, asc[::-1]))
+            if len(set(nums)) != len(nums):
+                errors.append("排序的数有重复")
+            for o in opts:
+                parts = [x.strip() for x in o.replace(">", "<").split("<")]
+                if sorted(parts) != sorted(map(negative_show, nums)):
+                    errors.append(f"排序选项 {o} 用的数不对")
+        elif kind == "read":
+            want = negative_cn(calc["v"]) + calc.get("unitRead", "")
+        elif kind == "write":
+            want = negative_show(calc["v"]) + calc.get("unit", "")
+        elif kind == "coldest":
+            rows = q["table"]["rows"]
+            temps = {r[0]: calc["temps"][i] for i, r in enumerate(rows)}
+            pick = min if calc["want"] == "min" else max
+            want = pick(temps, key=temps.get)
+            if list(temps.values()).count(temps[want]) > 1:
+                errors.append("最冷/最热的城市不唯一")
+            if [r[1] for r in rows] != [negative_show(t) + "℃" for t in calc["temps"]]:
+                errors.append("表格里的气温和 calc 不一致")
+        elif kind == "side":
+            want = "左" if calc["a"] < calc["b"] else "右"
+        elif kind == "thermo":
+            want = negative_show(calc["v"]) + "℃"
+            if (q.get("thermo") or {}).get("value") != calc["v"]:
+                errors.append("温度计图和答案不一致")
+        elif kind == "quality":
+            ok = [v for v in calc["vals"] if abs(v - calc["std"]) <= calc["tol"]]
+            if len(ok) != 1:
+                errors.append("合格的应该正好一个")
+            want = f"{ok[0]} 克" if ok else None
+        elif kind == "pick":
+            pool = [v for v in calc["nums"] if (v < 0 if calc["want"] == "neg" else v > 0)]
+            if len(pool) != 1:
+                errors.append("选数题只能有一个符合")
+            want = negative_show(pool[0]) if pool else None
+        else:
+            return [f"未知的选择题 {kind}"]
+        if a != want:
+            errors.append(f"答案应为 {want}，现为 {a}")
+        return errors
+    return [f"未知的 mode {mode}"]
+
+
+# ---- 数对找座位 (seats, 六年级上册 第一单元 位置确定) ----
+# Grids: 列 c = 1..cols left→right, 行 r = 1..rows bottom→top (front→back in a classroom). 数对 (c, r): 先列后行.
+# Every question carries q.calc; the answer is recomputed from it.
+
+
+def seats_pair(c, r):
+    return f"({c},{r})"
+
+
+def seats_dir(deg):
+    """Bearing name of a ray deg clockwise from 北 (never on an axis): ('北偏东', 30)."""
+    if deg < 90:
+        return "北偏东", deg
+    if deg < 180:
+        return "南偏东", 180 - deg
+    if deg < 270:
+        return "南偏西", deg - 180
+    return "北偏西", 360 - deg
+
+
+def seats_dir_text(deg):
+    name, a = seats_dir(deg)
+    return f"{name}{a}°"
+
+
+SEATS_FACTS = {
+    "order": "先列后行",
+    "col_same": "第一个数相同",
+    "row_same": "第二个数相同",
+    "swap": "不是同一个位置",
+    "lr": "行数不变，列数变",
+    "ud": "列数不变，行数变",
+    "need": "2 个",
+    "colword": "竖排叫列",
+    "rowword": "横排叫行",
+    "steps": "先定观测点，再定方向，最后定距离",
+    "both": "方向和距离",
+}
+
+
+def seats_in(grid, c, r):
+    return 1 <= c <= grid["cols"] and 1 <= r <= grid["rows"]
+
+
+def seats_answer(q):
+    """Recompute the cells of a mode "seat" question."""
+    k, g = q["kind"], q["grid"]
+    if k == "find":
+        return [list(q["target"])]
+    if k == "near":
+        c, r = q["star"]
+        return [[c, r + (1 if q["side"] == "后" else -1)]]
+    if k == "move":
+        c, r = q["mark"]
+        return [[c + q["shift"]["dx"], r + q["shift"]["dy"]]]
+    if k == "set":
+        n = q["n"]
+        if q["line"] == "col":
+            return [[n, r] for r in range(1, g["rows"] + 1)]
+        return [[c, n] for c in range(1, g["cols"] + 1)]
+    raise ValueError(k)
+
+
+def seats_move_text(dx, dy):
+    if dx:
+        return f"向{'右' if dx > 0 else '左'}平移 {abs(dx)} 格"
+    return f"向{'上' if dy > 0 else '下'}平移 {abs(dy)} 格"
+
+
+def check_seats(q):
+    errs = []
+    mode = q.get("mode")
+    calc = q.get("calc") or {}
+    if mode == "seat":
+        g = q["grid"]
+        if g.get("style") not in ("seat", "plane") or not (2 <= g["cols"] <= 7 and 2 <= g["rows"] <= 6):
+            errs.append(f"网格不合适：{g}")
+        want = seats_answer(q)
+        if sorted(map(tuple, q["answer"])) != sorted(map(tuple, want)):
+            errs.append(f"答案应为 {want}，题里是 {q['answer']}")
+        for c, r in want:
+            if not seats_in(g, c, r):
+                errs.append(f"答案 {(c, r)} 不在网格里")
+        k = q["kind"]
+        if k == "find" and seats_pair(*q["target"]) not in q["prompt"]:
+            errs.append("题干里没有目标数对")
+        if k == "find" and q["target"][0] == q["target"][1]:
+            errs.append("目标数对两个数相同，看不出先列后行")
+        if k == "near":
+            if seats_pair(*q["star"]) not in q["prompt"] or q["side"] + "面" not in q["prompt"]:
+                errs.append("题干里没有★的数对或前后")
+        if k == "move":
+            dx, dy = q["shift"]["dx"], q["shift"]["dy"]
+            if bool(dx) == bool(dy):
+                errs.append("平移只沿一个方向")
+            if seats_move_text(dx, dy) not in q["prompt"]:
+                errs.append("题干里没有平移的说法")
+            for c, r in q["shape"]:
+                if not seats_in(g, c, r) or not seats_in(g, c + dx, r + dy):
+                    errs.append("图形平移后出界")
+                    break
+            if list(q["mark"]) not in [list(p) for p in q["shape"]]:
+                errs.append("A 点不在图形上")
+            back = [q["mark"][0] - dx, q["mark"][1] - dy]
+            if seats_in(g, *back) and back == want[0]:
+                errs.append("反方向和正确答案重合")
+        if k == "set":
+            word = f"第 {q['n']} {'列' if q['line'] == 'col' else '行'}" if calc.get("say") == "line" else None
+            if word and word not in q["prompt"]:
+                errs.append("题干里没有第几列/行")
+            limit = g["cols"] if q["line"] == "col" else g["rows"]
+            if not 1 <= q["n"] <= limit:
+                errs.append("第几列/行超出网格")
+        if not q.get("answerText") or seats_pair(*want[0]) not in q["answerText"]:
+            errs.append("answerText 里没有答案数对")
+        return errs
+    kind = calc.get("kind")
+    if mode == "fill":
+        nums = [f["answer"] for f in q["fields"]]
+        if kind == "read":
+            it = next((it for it in q.get("items", []) if it.get("label") == calc["label"]), None)
+            if not it:
+                errs.append("图中没有这个物体")
+            elif nums != [str(it["c"]), str(it["r"])]:
+                errs.append(f"{calc['label']} 在 {seats_pair(it['c'], it['r'])}，答案是 {nums}")
+            if calc["label"] not in q["prompt"]:
+                errs.append("题干里没有物体名")
+        elif kind == "shift":
+            c, r, dx, dy = calc["c"], calc["r"], calc["dx"], calc["dy"]
+            if nums != [str(c + dx), str(r + dy)]:
+                errs.append(f"平移后应为 {seats_pair(c + dx, r + dy)}")
+            if c + dx < 1 or r + dy < 1:
+                errs.append("平移后出界")
+            if seats_pair(c, r) not in q["prompt"] or seats_move_text(dx, dy) not in q["prompt"]:
+                errs.append("题干里缺数对或平移")
+        elif kind == "dist":
+            want = calc["cm"] * calc["per"]
+            if nums != [str(want)]:
+                errs.append(f"实际距离应为 {want}")
+        elif kind == "mapcm":
+            if calc["m"] % calc["per"] or nums != [str(calc["m"] // calc["per"])]:
+                errs.append("图上距离算错")
+        else:
+            errs.append(f"未知 calc：{calc}")
+        return errs
+    if mode is None:
+        a = q["answer"]
+        if len(q["options"]) < 3:
+            errs.append("选项少于 3 个")
+        if kind == "find":
+            it = next((it for it in q.get("items", []) if [it["c"], it["r"]] == [calc["c"], calc["r"]]), None)
+            if not it or a != it["label"]:
+                errs.append("数对处的物体不是答案")
+            if seats_pair(calc["c"], calc["r"]) not in q["prompt"]:
+                errs.append("题干里没有数对")
+            labels = [it["label"] for it in q.get("items", [])]
+            if any(o not in labels for o in q["options"]):
+                errs.append("选项里有图中没有的物体")
+        elif kind == "pairof":
+            it = next((it for it in q.get("items", []) if it.get("label") == calc["label"]), None)
+            if not it or a != seats_pair(it["c"], it["r"]):
+                errs.append("物体的数对不是答案")
+        elif kind == "howmove":
+            (c0, r0), (c1, r1) = calc["from"], calc["to"]
+            dx, dy = c1 - c0, r1 - r0
+            if bool(dx) == bool(dy) or a != seats_move_text(dx, dy):
+                errs.append(f"应为 {seats_move_text(dx, dy) if bool(dx) != bool(dy) else '只沿一个方向'}")
+        elif kind == "shiftpick":
+            c, r, dx, dy = calc["c"], calc["r"], calc["dx"], calc["dy"]
+            if a != seats_pair(c + dx, r + dy):
+                errs.append("平移后的数对不对")
+        elif kind == "fact":
+            if a != SEATS_FACTS[calc["key"]]:
+                errs.append(f"答案应为 {SEATS_FACTS[calc['key']]}")
+        elif kind == "rowof":
+            if a != f"第 {calc['n']} 行" or q["options"].count(f"第 {calc['n']} 列") != 1:
+                errs.append("应为第几行，且干扰项含同数的列")
+        elif kind == "colof":
+            if a != f"第 {calc['n']} 列":
+                errs.append("应为第几列")
+        elif kind == "line":
+            if a != calc["want"] or calc["want"] != ("竖着的一列" if calc["fixed"] == "c" else "横着的一行"):
+                errs.append("一列/一行判断错")
+        elif kind == "sameline":
+            pts = calc["pts"]
+            same_c = len({p[0] for p in pts}) == 1
+            same_r = len({p[1] for p in pts}) == 1
+            want = "同一列" if same_c else "同一行" if same_r else "不在同一列也不在同一行"
+            if a != want:
+                errs.append(f"应为 {want}")
+        elif kind == "dir":
+            ray = next((r for r in q["map"]["rays"] if r["name"] == calc["name"]), None)
+            if not ray:
+                errs.append("图中没有这个地点")
+            elif a != seats_dir_text(ray["deg"]):
+                errs.append(f"方向应为 {seats_dir_text(ray['deg'])}")
+        elif kind == "where":
+            ray = next((r for r in q["map"]["rays"] if r["name"] == a), None)
+            if not ray or seats_dir_text(ray["deg"]) not in q["prompt"] or ray["cm"] * calc["per"] != calc["m"]:
+                errs.append("按方向和距离找到的地点不对")
+            hits = [] if not ray else [r for r in q["map"]["rays"] if seats_dir_text(r["deg"]) == seats_dir_text(ray["deg"]) and r["cm"] * calc["per"] == calc["m"]]
+            if ray and len(hits) != 1:
+                errs.append("满足条件的地点不唯一")
+        elif kind == "back":
+            name, ang = seats_dir(calc["deg"])
+            opp = {"北偏东": "南偏西", "南偏西": "北偏东", "北偏西": "南偏东", "南偏东": "北偏西"}[name]
+            want = f"{opp}{ang}°"
+            if a != want + calc.get("tail", ""):
+                errs.append(f"应为 {want}")
+        elif kind == "distpick":
+            if a != f"{calc['cm'] * calc['per']} 米" and a != f"{calc['cm'] * calc['per'] // 1000} 千米":
+                errs.append("实际距离不对")
+        else:
+            errs.append(f"未知 calc：{calc}")
+        return errs
+    errs.append(f"未知 mode {mode}")
+    return errs
+
+
+from fractions import Fraction as fracdiv_F
+
+
+def fracdiv_parse(s):
+    """'3/8' | '2又1/3' | '5' | '0.25' → Fraction"""
+    s = str(s).strip()
+    if "又" in s:
+        w, rest = s.split("又")
+        return int(w) + fracdiv_F(rest)
+    return fracdiv_F(s)
+
+
+def fracdiv_fmt(x):
+    x = fracdiv_F(x)
+    return str(x.numerator) if x.denominator == 1 else f"{x.numerator}/{x.denominator}"
+
+
+def fracdiv_chain(text):
+    """'a ÷ b × c' (left to right, no brackets) → Fraction"""
+    toks = text.split()
+    v = fracdiv_parse(toks[0])
+    for op, t in zip(toks[1::2], toks[2::2]):
+        v = v * fracdiv_parse(t) if op == "×" else v / fracdiv_parse(t)
+    return v
+
+
+FRACDIV_FACTS = {"zero": "没有倒数", "one": "1", "pair": "3/5 和 5/3", "def": "对", "nat": "错",
+                 "proper": "大于", "improper": "小于或等于"}
+
+
+def check_fracdiv(q):
+    """分数除法变乘法: every answer is recomputed with Fraction from q.calc (flip: from q.a and q.b)."""
+    errors = []
+    F = fracdiv_F
+    for f in q.get("fields", []):
+        ans = str(f["answer"])
+        if f.get("frac"):
+            v = fracdiv_parse(ans)
+            if "又" in ans or v.denominator == 1 or fracdiv_fmt(v) != ans:
+                errors.append(f"分数答案 {ans} 不是最简的非整数分数")
+        elif not ans.isdigit():
+            errors.append(f"整数空的答案 {ans} 不是整数")
+    if q.get("mode") == "fracfill" and not any(f.get("frac") for f in q["fields"]):
+        errors.append("fracfill 题没有分数空，应改用 fill")
+    want = None
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    if q.get("mode") == "flip":
+        a, b = fracdiv_parse(q["a"]), fracdiv_parse(q["b"])
+        v = a / b
+        if q["answer"] != fracdiv_fmt(v):
+            errors.append(f"得数应为 {fracdiv_fmt(v)}")
+        if f"{q['a']} ÷ {q['b']}" not in q["prompt"]:
+            errors.append("题干里没有这道除法")
+        if q["answerText"] != f"{q['a']} ÷ {q['b']} ＝ {q['a']} × {fracdiv_fmt(1 / b)} ＝ {fracdiv_fmt(v)}":
+            errors.append("answerText 和计算过程不一致")
+        if v == a * b or v == (1 / a) / b:
+            errors.append("没翻除数或翻了被除数也能得到同样的数，题目分不出对错")
+        return errors
+    if kind == "recip":
+        want = fracdiv_fmt(1 / fracdiv_parse(calc["x"]))
+        if calc["x"] not in q["prompt"]:
+            errors.append("题干里没有这个数")
+    elif kind == "expr":
+        want = fracdiv_fmt(fracdiv_chain(calc["expr"]))
+        if calc["expr"] not in q["prompt"]:
+            errors.append("题干里没有算式")
+    elif kind == "whole":
+        v = F(calc["k"]) / fracdiv_parse(calc["f"])
+        want = fracdiv_fmt(v)
+        if not (str(calc["k"]) in q["prompt"] and calc["f"] in q["prompt"]):
+            errors.append("题干里没有已知量和分率")
+    elif kind == "work":
+        want = fracdiv_fmt(1 / (F(1, calc["a"]) + F(1, calc["b"])))
+    elif kind == "rest":
+        r = 1 - calc["k"] * (F(1, calc["a"]) + F(1, calc["b"]))
+        if r <= 0:
+            errors.append("合作后已经做完，不能问还剩几分之几")
+        want = fracdiv_fmt(r)
+    if want is not None:
+        got = q["fields"][0]["answer"]
+        if got != want:
+            errors.append(f"答案应为 {want}，题库写的是 {got}")
+        if want not in q.get("answerText", ""):
+            errors.append("answerText 里没有正确答案")
+        return errors
+    if kind == "cmp":
+        a, b = fracdiv_parse(calc["a"]), fracdiv_parse(calc["b"])
+        sign = "＞" if a / b > a else "＜" if a / b < a else "＝"
+        if q["answer"] != sign:
+            errors.append(f"应选 {sign}")
+        if f"{calc['a']} ÷ {calc['b']} ○ {calc['a']}" not in q["prompt"]:
+            errors.append("比大小的算式和 calc 不一致")
+    elif kind == "cmp2":
+        a, b = fracdiv_parse(calc["a"]), fracdiv_parse(calc["b"])
+        sign = "＞" if a / b > a * b else "＜" if a / b < a * b else "＝"
+        if f"{calc['a']} ÷ {calc['b']} ○ {calc['a']} × {calc['b']}" not in q["prompt"]:
+            errors.append("比大小的算式和 calc 不一致")
+        if q["answer"] != sign:
+            errors.append(f"应选 {sign}")
+    elif kind == "lie":
+        right = f"{calc['n']} × {calc['f']}" if calc["how"] == "mul" else f"{calc['n']} ÷ {calc['f']}"
+        if q["answer"] != right:
+            errors.append(f"列式应为 {right}")
+        if not (str(calc["n"]) in q["prompt"] and calc["f"] in q["prompt"]):
+            errors.append("题干里没有已知数")
+    elif kind == "fact":
+        if q["answer"] != FRACDIV_FACTS.get(calc["fact"]):
+            errors.append(f"应选 {FRACDIV_FACTS.get(calc['fact'])}")
+    else:
+        errors.append(f"未知的 calc.kind：{kind}")
+    return errors
+
+
 MODE_CHECKS = {
     "outfit": check_outfit,
     "angles": check_angles,
@@ -3437,6 +4410,12 @@ MODE_CHECKS = {
     "shop": check_shop,
     "decimals": check_decimals,
     "bignum": check_bignum,
+    "fracdiv": check_fracdiv,
+    "seats": check_seats,
+    "negative": check_negative,
+    "fracmul": check_fracmul,
+    "circle": check_circle,
+    "percent": check_percent,
     "solids": check_solids,
     "maketen": check_maketen,
     "teens": check_teens,

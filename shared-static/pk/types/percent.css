@@ -1,0 +1,20 @@
+/* 百分数小店 (types/percent.js) */
+.percent-grid { display: grid; gap: 2px; width: fit-content; max-width: 100%; margin: 0.25rem auto 0.5rem; padding: 6px; border-radius: 12px; background: #f3efe2; }
+.percent-row { display: flex; align-items: center; gap: 2px; }
+.percent-cell { width: clamp(1.35rem, 6.6vw, 2rem); aspect-ratio: 1; padding: 0; border: 1px solid #c9c0a6; border-radius: 3px; background: #fffdf6; }
+button.percent-cell { cursor: pointer; }
+.percent-cell.on { background: #e8833a; border-color: #c2621f; }
+.percent-cell.off.on { background: #e8a07a; }
+.percent-rowbtn { flex: 0 0 auto; width: 2.6rem; height: clamp(1.35rem, 6.6vw, 2rem); margin-right: 4px; padding: 0; border: 1px solid #c9c0a6; border-radius: 6px; background: #fff; color: #6b5a33; font-size: 0.8rem; font-weight: 700; }
+.percent-count { margin: 0 0 0.5rem; text-align: center; color: #6c7a70; font-size: 0.9375rem; }
+
+.percent-table { margin: 0.25rem auto 0.75rem; padding: 0.6rem 0.75rem; max-width: 26rem; border-radius: 12px; background: #f4f7f2; }
+.percent-table-head { margin-bottom: 0.4rem; font-weight: 700; color: #33463a; text-align: center; }
+.percent-scores { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.percent-score { padding: 0.25rem 0; border-radius: 6px; background: #fff; border: 1px solid #d5dccf; text-align: center; font-variant-numeric: tabular-nums; font-size: 1.05rem; }
+
+.percent-tag { position: relative; width: 12rem; margin: 0.25rem auto 0.75rem; padding: 0.75rem 1rem 0.75rem 1.6rem; border: 2px solid #c2621f; border-radius: 10px 24px 24px 10px; background: #fff6ea; text-align: center; }
+.percent-tag::before { content: ''; position: absolute; left: 0.55rem; top: 50%; width: 0.6rem; height: 0.6rem; margin-top: -0.3rem; border-radius: 50%; background: #fff; border: 2px solid #c2621f; }
+.percent-tag-name { font-weight: 700; color: #33463a; }
+.percent-tag-orig { margin-top: 0.2rem; color: #6c7a70; }
+.percent-tag-zhe { margin-top: 0.3rem; font-size: 1.6rem; font-weight: 800; color: #c0392b; }

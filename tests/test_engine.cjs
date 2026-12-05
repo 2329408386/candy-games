@@ -4,9 +4,9 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
-for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
-  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {} });
+const MODE_GAMES = ['bignum', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
 const bank = (site, game) => JSON.parse(fs.readFileSync(path.join(ROOT, 'sites', site, 'banks', game + '.json'), 'utf8'));
 const apply = (q, e) => renderers.edit.value(q, e).value;
@@ -149,6 +149,141 @@ for (const game of ['outfit', 'angles', 'odometer', 'shop', 'decimals']) {
 }
 // 数学四年级上册起的游戏: per hands-on mode, the stored answer is graded right and each typical slip wrong.
 const HANDS_ON = {
+  flip: {
+    // ÷ turned into ×, only the divisor flipped, the result typed in lowest terms
+    right: q => ({ op: true, fa: false, fb: true, parts: q.answer.split('/') }),
+    // dividend flipped too, ÷ left as ÷, divisor not flipped, result unreduced, a × b typed (no flip)
+    slips: q => {
+      const parts = q.answer.split('/');
+      const p = s => { const [n, d = '1'] = s.split('/'); return [Number(n), Number(d)]; };
+      const [an, ad] = p(q.a), [bn, bd] = p(q.b);
+      const g = (x, y) => (y ? g(y, x % y) : x), N = an * bn, D = ad * bd, k = g(N, D);
+      const noflip = D / k === 1 ? [String(N / k)] : [String(N / k), String(D / k)];
+      const out = [
+        { op: true, fa: true, fb: true, parts },
+        { op: false, fa: false, fb: true, parts },
+        { op: true, fa: false, fb: false, parts },
+      ];
+      if (parts.length === 2) out.push({ op: true, fa: false, fb: true, parts: parts.map(x => String(2 * x)) });
+      if (noflip.length === parts.length) out.push({ op: true, fa: false, fb: true, parts: noflip });
+      return out;
+    },
+  },
+  seat: {
+    right: q => q.answer.map(([c, r]) => `${c},${r}`).sort(),
+    // swapped 列/行, one cell off, opposite direction (near/move), a row instead of a column (set), one cell missing (set)
+    slips: q => {
+      const k = (c, r) => `${c},${r}`, g = q.grid, out = [];
+      const inside = (c, r) => c >= 1 && r >= 1 && c <= g.cols && r <= g.rows;
+      const [ac, ar] = q.answer[0];
+      if (q.kind === 'set') {
+        const all = q.answer.map(([c, r]) => k(c, r));
+        out.push(all.slice(1).sort());
+        const n = q.n, other = [];
+        if (q.line === 'col') { for (let c = 1; c <= g.cols; c++) if (n <= g.rows) other.push(k(c, n)); }
+        else { for (let r = 1; r <= g.rows; r++) if (n <= g.cols) other.push(k(n, r)); }
+        if (other.length) out.push(other.sort());
+        return out;
+      }
+      if (q.kind === 'find' && inside(ar, ac)) out.push([k(ar, ac)]);
+      if (q.kind === 'near') out.push([k(q.star[0], 2 * q.star[1] - ar)]);
+      if (q.kind === 'move') {
+        const [mc, mr] = q.mark, b = [mc - q.shift.dx, mr - q.shift.dy];
+        if (inside(...b)) out.push([k(...b)]);
+      }
+      out.push([k(ac === g.cols ? ac - 1 : ac + 1, ar)]);
+      return out;
+    },
+  },
+  numline: {
+    right: q => (q.kind === 'thermo' ? q.answer : [...q.answer]),
+    // thermometer: sign flipped (零下 read as 零上), one tick off either way; number line: sign flipped, one tick off,
+    // and for several points one left out, one too many (also 0 counted as a negative)
+    slips: q => {
+      if (q.kind === 'thermo') return [q.answer + 1, q.answer - 1, ...(q.answer ? [-q.answer] : [])];
+      const a = q.answer;
+      if (!q.multi) return [[a[0] + 1], [a[0] - 1], ...(a[0] ? [[-a[0]]] : [])];
+      const extra = [q.min, q.max, 0].find(v => !a.includes(v));
+      return [a.slice(0, -1), [...a, extra].sort((x, y) => x - y)];
+    },
+  },
+  signfill: {
+    right: q => q.fields[0].answer,
+    // the sign forgotten or flipped, and one off
+    slips: q => {
+      const n = Number(q.fields[0].answer);
+      return [String(n + 1), ...(n ? [String(-n)] : [])];
+    },
+  },
+  shade: {
+    // the right columns/rows (or a cells in every bar) and the product in lowest terms
+    right: q => {
+      const [n, d] = String(q.answer).split('/');
+      const parts = d ? [n, d] : [n];
+      return q.kind === 'of'
+        ? { cols: [...Array(q.a).keys()], rows: [...Array(q.c).keys()], parts }
+        : { bars: Array.from({ length: q.n }, () => [...Array(q.a).keys()]), parts };
+    },
+    // one column / one row too many, the product unreduced (×2), added instead of multiplied, one bar one cell short
+    slips: q => {
+      const ok = HANDS_ON.shade.right(q);
+      const [n, d] = String(q.answer).split('/');
+      const out = [{ ...ok, parts: d ? [String(n * 2), String(d * 2)] : [String(Number(n) + 1)] }];
+      if (q.kind === 'of') {
+        out.push({ ...ok, cols: [...Array(q.a + 1).keys()] }, { ...ok, rows: [...Array(q.c === 1 ? 2 : q.c - 1).keys()] });
+        if (`${q.a + q.c}/${q.b + q.d}` !== q.answer) out.push({ ...ok, parts: [String(q.a + q.c), String(q.b + q.d)] });
+      } else {
+        out.push({ ...ok, bars: ok.bars.map((b, i) => (i ? b : b.slice(1))) });
+      }
+      return out;
+    },
+  },
+  scribe: {
+    // the opening set to the radius (and the centre on the named point)
+    right: q => (q.points ? { r: q.r, centre: q.centre } : { r: q.r }),
+    // the opening set to the diameter (also C÷3.14), half a centimetre off, r² for an area, and the wrong centre
+    slips: q => {
+      const c = q.points ? { centre: q.centre } : {};
+      const out = [{ r: 2 * q.r, ...c }, { r: q.r === 6 ? 5.5 : q.r + 0.5, ...c }];
+      if (q.given === 'S' && q.r !== 1) out.push({ r: q.r * q.r, ...c });
+      if (q.points) out.push({ r: q.r, centre: q.points.find(p => p.name !== q.centre).name });
+      return out;
+    },
+  },
+  hundred: {
+    // exactly q.target cells shaded (a "read" question has them pre-shaded) and, when asked, the percentage typed
+    right: q => ({ count: q.target, typed: q.ask ? q.answer : '' }),
+    // a cell or a row too many/few, and (when asked) the unshaded part or a number one off typed
+    slips: q => {
+      const t = q.target, typed = q.ask ? q.answer : '';
+      const out = q.kind === 'read' ? [] : [{ count: t + 1, typed }, { count: t - 1, typed }, { count: t > 10 ? t - 10 : t + 10, typed }];
+      if (q.ask) out.push({ count: t, typed: String(100 - t) }, { count: t, typed: String(t + 1) });
+      return out;
+    },
+  },
+  // generic for types/frac.js "fracfill": one box per plain field, numerator/denominator (and whole) per fraction field
+  fracfill: {
+    right: q => q.fields.flatMap(f => {
+      if (!f.frac) return [String(f.answer)];
+      const m = String(f.answer).match(/^(?:(\d+)又)?(\d+)\/(\d+)$/);
+      return m[1] ? [m[1], m[2], m[3]] : [m[2], m[3]];
+    }),
+    // the same value unreduced (×2), and the numerator one off
+    slips: q => {
+      const r = HANDS_ON.fracfill.right(q);
+      let i = 0;
+      const unreduced = [], off = [];
+      for (const f of q.fields) {
+        if (!f.frac) { unreduced.push(r[i]); off.push(String(Number(r[i]) + 1)); i += 1; continue; }
+        const mixed = /又/.test(f.answer);
+        if (mixed) { unreduced.push(r[i]); off.push(r[i]); i += 1; }
+        unreduced.push(String(2 * r[i]), String(2 * r[i + 1]));
+        off.push(String(Number(r[i]) + 1), r[i + 1]);
+        i += 2;
+      }
+      return [unreduced, off].filter(x => x.join() !== r.join());
+    },
+  },
   solid: {
     right: q => [...q.answer],
     // one left out, one extra circled (a 正方体 for 长方体 and the other way round when there is one), and everything circled
@@ -504,5 +639,14 @@ const decimalQ = { mode: 'fill', fields: [{ answer: '1.3' }] };
 assert.ok(modes.check(decimalQ, ['1.30']));
 assert.ok(!modes.check({ mode: 'fill', fields: [{ answer: '1.05' }] }, ['1.5']));
 assert.ok(!modes.check(decimalQ, ['1.']) && !modes.check(decimalQ, ['.3']));
+
+// fracfill (types/frac.js): a fraction box is right only in lowest terms; mixed numbers need a proper fraction part.
+const fq = { mode: 'fracfill', fields: [{ frac: true, answer: '1/2' }] };
+assert.ok(modes.check(fq, ['1', '2']) && !modes.check(fq, ['2', '4']) && !modes.check(fq, ['1', '3']) && !modes.check(fq, ['1', '0']));
+assert.ok(/约分/.test(modes.diagnose(fq, ['2', '4'])));
+const mq = { mode: 'fracfill', fields: [{ frac: true, answer: '2又1/3' }, { answer: '5' }] };
+assert.ok(modes.check(mq, ['2', '1', '3', '5']) && !modes.check(mq, ['1', '4', '3', '5']) && !modes.check(mq, ['2', '2', '6', '5']) && !modes.check(mq, ['2', '1', '3', '4']));
+const iq = { mode: 'fracfill', fields: [{ frac: true, answer: '7/3' }] };
+assert.ok(modes.check(iq, ['7', '3']) && !modes.check(iq, ['14', '6']));
 
 console.log('engine ok');

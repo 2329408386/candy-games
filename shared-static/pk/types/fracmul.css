@@ -1,0 +1,22 @@
+/* 分数乘法涂一涂 (types/fracmul.js) */
+.q-fracmul .prompt { margin-bottom: 0.5rem; }
+.fracmul-model { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; margin: 0.25rem 0 0.5rem; }
+.fracmul-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; width: 100%; max-width: 26rem; }
+.fracmul-step { min-height: 2.75rem; padding: 0.35rem 0.5rem; border: 2px solid #cfd9cf; border-radius: 10px; background: #f6f8f3; color: #2f4a37; font-size: 0.95rem; font-weight: 700; cursor: pointer; }
+.fracmul-step.on { border-color: #e2a72e; background: #fff4d6; color: #7a4f00; }
+.fracmul-grid { display: grid; grid-auto-rows: 1fr; width: 100%; max-width: 22rem; border: 3px solid #33463a; border-radius: 6px; overflow: hidden; background: #fff; }
+.fracmul-cell { min-width: 0; min-height: 2rem; padding: 0; border: 1px solid #b9c6bb; border-radius: 0; background: #fff; cursor: pointer; }
+.fracmul-cell.col { background: #ffd56b; }
+.fracmul-cell.row { background: #cfe3ff; }
+.fracmul-cell.both { background: #3f8f56; }
+.fracmul-cell:disabled { cursor: default; }
+.fracmul-count { margin: 0; color: #5b6b60; font-size: 0.9rem; text-align: center; }
+.fracmul-why { margin: 0; padding: 0.4rem 0.6rem; border-radius: 8px; background: #fff4d6; color: #6b4a00; font-size: 0.9rem; }
+.fracmul-bars, .fracmul-figure { display: flex; flex-direction: column; gap: 0.45rem; width: 100%; max-width: 24rem; }
+.fracmul-figure { margin: 0.25rem auto 0.75rem; }
+.fracmul-barline { display: flex; align-items: center; gap: 0.5rem; }
+.fracmul-bar { flex: 1; display: grid; height: 2.6rem; border: 3px solid #33463a; border-radius: 6px; overflow: hidden; background: #fff; }
+.fracmul-bar.still { height: 2rem; }
+.fracmul-bar .fracmul-cell { min-height: 0; }
+.fracmul-barnote { min-width: 2.2rem; color: #4a5a4f; font-weight: 700; text-align: center; }
+@media (min-width: 700px) { .fracmul-cell { min-height: 2.4rem; } }
