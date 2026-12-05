@@ -127,6 +127,13 @@ MATH = Site(
         "negative": "负数温度计",
         "circle": "圆的测量",
         "percent": "百分数小店",
+        "tangram": "七巧板拼拼看",
+        "breakten": "破十小能手",
+        "chart100": "百数图寻宝",
+        "oral100": "口算小火车",
+        "vertical": "竖式小工匠",
+        "partwhole": "数量关系图",
+        "rmb": "欢乐购物街",
     },
     files={
         "conversion": "unit-conversion.html",
@@ -170,9 +177,17 @@ MATH = Site(
         "negative": "negative-numbers.html",
         "circle": "circle-measure.html",
         "percent": "percent-shop.html",
+        "tangram": "tangram-shapes.html",
+        "breakten": "break-ten.html",
+        "chart100": "hundred-chart.html",
+        "oral100": "oral-100.html",
+        "vertical": "vertical-calc.html",
+        "partwhole": "part-whole.html",
+        "rmb": "rmb-shop.html",
     },
-    # Grouped by term (一上, 二上, 三上, 四上, 五上, 六上): the home page shows one term at a time.
+    # Grouped by term (一上, 一下, 二上, 三上, 四上, 五上, 六上): the home page shows one term at a time.
     game_grades={
+        **{g: "g1-t2" for g in ("tangram", "breakten", "chart100", "oral100", "vertical", "partwhole", "rmb")},
         **{g: "g1-t1" for g in ("lineup", "bonds", "solids", "teens", "maketen")},
         **{g: "g2-t1" for g in ("sorting", "times", "share", "compass", "cm", "nines")},
         **{g: "g3-t1" for g in ("conversion", "mental", "measure", "units", "directions", "outfit", "angles", "odometer", "shop", "decimals")},

@@ -1,0 +1,54 @@
+/* 欢乐购物街 (types/rmb.js). Simple drawn money: face value only, no banknote artwork. Sizes in rem for 投屏. */
+.rmb-piece { display: inline-grid; place-items: center; flex: none; border: 0; padding: 0; color: white; font: inherit; line-height: 1; }
+button.rmb-piece { cursor: pointer; }
+button.rmb-piece:disabled { cursor: default; }
+.rmb-face { display: inline-flex; align-items: baseline; gap: 0.1rem; pointer-events: none; }
+.rmb-num { font-size: 1.5rem; font-weight: 800; }
+.rmb-unit { font-size: 0.875rem; font-weight: 700; }
+
+/* notes: rounded rectangle, an inner dashed frame */
+.rmb-note { position: relative; width: 4.75rem; height: 2.75rem; border-radius: 8px; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18); }
+.rmb-note::before { content: ''; position: absolute; inset: 4px; border: 1.5px dashed rgba(255, 255, 255, 0.65); border-radius: 5px; pointer-events: none; }
+.rmb-v10000 { background: #d2453d; }
+.rmb-v5000 { background: #2e8b57; }
+.rmb-v2000 { background: #9a6233; }
+.rmb-v1000 { background: #2f6fbf; }
+.rmb-v500 { background: #8455b8; }
+.rmb-v100 { background: #7c8f2a; }
+
+/* coins: circles with a rim */
+.rmb-coin { width: 3rem; height: 3rem; border-radius: 50%; box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.45), 0 2px 0 rgba(0, 0, 0, 0.2); }
+.rmb-coin .rmb-num { font-size: 1.25rem; }
+.rmb-coin .rmb-unit { font-size: 0.75rem; }
+.rmb-v50 { background: #d9a520; }
+.rmb-v10 { background: #9aa3ab; }
+.rmb-v5, .rmb-v2, .rmb-v1 { width: 2.5rem; height: 2.5rem; background: #b9c0c6; color: #3b4650; }
+
+/* price tag */
+.rmb-tag { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem 0.875rem; width: fit-content; max-width: 100%;
+  margin: 0 auto 0.625rem; padding: 0.5rem 1rem; border-radius: 14px; border: 2px dashed #e9b949; background: #fffaf0; }
+.rmb-tag-emoji { font-size: 2.25rem; line-height: 1; }
+.rmb-tag-info { display: flex; flex-direction: column; align-items: flex-start; }
+.rmb-tag-name { font-size: 1rem; color: #5d6a61; }
+.rmb-tag-price { font-size: 1.5rem; color: #c0392b; }
+.rmb-tag-paid { display: inline-flex; align-items: center; gap: 0.375rem; font-size: 1rem; color: #34433a; }
+
+/* wallet and 收银台 */
+.rmb-wallet, .rmb-desk { max-width: 26rem; margin: 0 auto 0.625rem; padding: 0.5rem 0.625rem 0.625rem; border-radius: 14px; border: 2px solid #dfe6d8; background: white; }
+.rmb-wallet { background: #f6f1e7; border-color: #e4d6bb; }
+.rmb-label { display: flex; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.5rem; font-size: 0.9375rem; color: #5d6a61; }
+.rmb-count { font-weight: 700; color: #34433a; }
+.rmb-tiles { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.625rem; }
+.rmb-tiles .rmb-note { width: 5.25rem; height: 3.125rem; }
+.rmb-tiles .rmb-coin { width: 3.25rem; height: 3.25rem; }
+.rmb-tiles button.rmb-piece:not(:disabled):active { transform: translateY(2px); }
+.rmb-tray { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.375rem; min-height: 3.25rem; padding: 0.375rem;
+  border-radius: 10px; background: #eef3ea; }
+.rmb-empty { color: #8a968f; font-size: 0.9375rem; }
+.rmb-desk.right { border-color: #3c8a4f; background: #e6f4e8; }
+.rmb-desk.wrong { border-color: #c0392b; background: #fbe9e7; }
+.rmb-total { margin-top: 0.5rem; text-align: center; font-size: 1.125rem; font-weight: 700; color: #34433a; }
+
+/* rmb-money: a pile to count */
+.rmb-money { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; max-width: 24rem; margin: 0.25rem auto 0.75rem; }
+.rmb-tray button.rmb-piece:disabled { opacity: 1; }

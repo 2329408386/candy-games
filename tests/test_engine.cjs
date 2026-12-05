@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
@@ -148,7 +148,114 @@ for (const game of ['outfit', 'angles', 'odometer', 'shop', 'decimals']) {
   }
 }
 // 数学四年级上册起的游戏: per hands-on mode, the stored answer is graded right and each typical slip wrong.
+function greedyRmb(fen, denoms) {
+  const out = [];
+  for (const d of [...denoms].sort((a, b) => b - a)) while (fen >= d) { out.push(d); fen -= d; }
+  return fen === 0 ? out : null;
+}
+
 const HANDS_ON = {
+  pieces: {
+    right: q => [...q.answer],
+    slips: q => {
+      const out = [q.answer.slice(1)];  // one missing (q.answer.slice(1) is empty when one piece is wanted: then mark a wrong one)
+      if (!out[0].length) out[0] = [q.shapes.findIndex((_, i) => !q.answer.includes(i))];
+      // one extra, the most confusable shape first (正方形/长方形, 平行四边形/长方形, the next size of 七巧板 piece)
+      const near = { sq: ['rect'], rect: ['sq', 'para'], para: ['rect', 'sq'], tri: ['para', 'sq'], circle: ['sq'] };
+      const wantS = q.target.kind === 'shape' ? q.target.shape : null;
+      const free = q.shapes.map((_, i) => i).filter(i => !q.answer.includes(i));
+      const extra = free.find(i => wantS && (near[wantS] || []).includes(q.shapes[i].s)) ?? free.find(i => q.shapes[i].tan === 'mid' || q.shapes[i].tan === 'sq') ?? free[0];
+      out.push([...q.answer, extra].sort((a, b) => a - b));
+      out.push(q.shapes.map((_, i) => i));  // everything
+      return out;
+    },
+  },
+  wallet: {
+    // the fewest pieces from the wallet that make q.target (always right, also for kind fewest)
+    right: q => ({ pieces: greedyRmb(q.target, q.wallet) }),
+    // one 1 角 too many, the smallest piece missing, and (fewest) the biggest piece broken into smaller ones
+    slips: q => {
+      const best = greedyRmb(q.target, q.wallet);
+      const out = [{ pieces: [...best, 10] }, { pieces: best.slice(0, -1) }];
+      if (q.kind === 'fewest') {
+        const brk = greedyRmb(best[0], q.wallet.filter(d => d < best[0]));  // e.g. 5 元 paid as five 1 元
+        if (brk) out.push({ pieces: [...brk, ...best.slice(1)] });
+      }
+      return out;
+    },
+  },
+  chart: {
+    right: q => [...q.answer],
+    // one answer: the cell next to it (±1 in the same row) or above/below it (±10), inside the shown rows;
+    // a set: one member left out, and one cell too many (the next number after the set, or the one before it)
+    slips: q => {
+      const lo = q.rows[0] * 10 + 1, hi = q.rows[1] * 10 + 10, a = q.answer, row = n => Math.floor((n - 1) / 10);
+      if (a.length === 1) {
+        const n = a[0];
+        return [n - 1, n + 1, n - 10, n + 10].filter(x => x >= lo && x <= hi && (Math.abs(x - n) === 10 || row(x) === row(n))).map(x => [x]);
+      }
+      const extra = [a[a.length - 1] + 1, a[0] - 1, a[a.length - 1] + 10].find(x => x >= lo && x <= hi && !a.includes(x));
+      return [a.slice(1), [...a, extra].sort((x, y) => x - y)];
+    },
+  },
+  vertical: {
+    // both digits of the answer, plus the carry 1 / borrow dot exactly when the question needs it
+    right: q => ({ t: String(Math.floor(q.answer / 10)), o: String(q.answer % 10), mark: !!q.mark }),
+    // mark missing or extra, ones digit one off; with a carry: forgot to add it in the tens;
+    // with a borrow: forgot to take it off the tens, and big-minus-small in the ones; one-digit b put under the tens
+    slips: q => {
+      const d = n => ({ t: String(Math.floor(n / 10)), o: String(n % 10), mark: !!q.mark });
+      const a1 = Math.floor(q.a / 10), a0 = q.a % 10, b1 = Math.floor(q.b / 10), b0 = q.b % 10;
+      const out = [{ ...d(q.answer), mark: !q.mark }, d(q.answer % 10 === 9 ? q.answer - 1 : q.answer + 1)];
+      if (q.op === '+' && q.mark) out.push({ ...d(q.answer - 10), mark: false });
+      if (q.op === '-' && q.mark) out.push(d(q.answer + 10), { ...d((a1 - b1) * 10 + (b0 - a0)), mark: false });
+      if (q.b < 10) { const n = q.op === '+' ? q.a + 10 * q.b : q.a - 10 * q.b; if (n >= 10 && n <= 99) out.push(d(n)); }
+      return out;
+    },
+  },
+    tenbreak: {
+      right: q => (q.way === 'po' ? { ten: q.y, ones: 0, typed: String(q.answer) }
+        : { ten: q.y - (q.m - 10), ones: q.m - 10, typed: String(q.answer) }),
+      slips: q => {
+        const x = q.m - 10, ok = q.way === 'po' ? { ten: q.y, ones: 0 } : { ten: q.y - x, ones: x };
+        const t = String(q.answer);
+        const out = [
+          { ...ok, ten: ok.ten - 1, typed: t },
+          { ...ok, ten: ok.ten + 1, typed: t },
+          { ...ok, typed: String(q.answer + 1) },
+          { ...ok, typed: String(q.y - x) },
+        ];
+        out.push(q.way === 'po' ? { ten: q.y - x, ones: x, typed: t } : { ten: q.y, ones: 0, typed: t });
+        // typing y − x is a slip only when it is not the answer (13 − 8: 8 − 3 = 5)
+        return out.filter(s => !(s.ten === ok.ten && s.ones === ok.ones && s.typed === t));
+      },
+    },
+  partbar: {
+    // every slot as in q.place, the right op and the answer typed
+    right: q => ({ slots: { ...q.place }, op: q.op, typed: String(q.answer) }),
+    // wrong op; ？ in another slot (its number moved to the ？ slot); the two known numbers swapped; the answer one off
+    slips: q => {
+      const keys = q.slots.map(s => s.key), ask = keys.find(k => q.place[k] === '?');
+      const known = keys.filter(k => k !== ask), ok = { ...q.place };
+      return [
+        { slots: ok, op: q.op === '+' ? '-' : '+', typed: String(q.answer) },
+        { slots: { ...ok, [ask]: ok[known[0]], [known[0]]: '?' }, op: q.op, typed: String(q.answer) },
+        { slots: { ...ok, [known[0]]: ok[known[1]], [known[1]]: ok[known[0]] }, op: q.op, typed: String(q.answer) },
+        { slots: ok, op: q.op, typed: String(q.answer + 1) },
+      ];
+    },
+  },
+  regroup: {
+    right: q => ({ tens: Math.floor(q.answer / 10), ones: q.answer % 10, typed: String(q.answer) }),
+    // ten loose sticks left unbundled, the mat left as it started, and the typed number one ten off (forgot the carry,
+    // forgot to take the borrowed ten away) with the mat right
+    slips: q => {
+      const t = Math.floor(q.answer / 10), o = q.answer % 10, n = String(q.answer);
+      const out = [{ tens: Math.floor(q.a / 10), ones: q.a % 10, typed: n }, { tens: t, ones: o, typed: String(q.answer + 10) }];
+      if (t >= 1) out.push({ tens: t - 1, ones: o + 10, typed: n }, { tens: t, ones: o, typed: String(q.answer - 10) });
+      return out;
+    },
+  },
   flip: {
     // ÷ turned into ×, only the divisor flipped, the result typed in lowest terms
     right: q => ({ op: true, fa: false, fb: true, parts: q.answer.split('/') }),

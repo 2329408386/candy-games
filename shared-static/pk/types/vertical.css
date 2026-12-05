@@ -1,0 +1,33 @@
+/* 竖式小工匠 (types/vertical.js). Sizes in rem, so 投屏 scales them with the page. */
+.vertical-sheet { width: fit-content; margin: 0.25rem auto 0.5rem; padding: 0.5rem 1.25rem 0.75rem 0.75rem; border-radius: 14px;
+  border: 1px solid #dfe6d8; background: white; }
+.vertical-row { display: grid; grid-template-columns: 2.25rem 3.5rem 3.5rem; justify-items: center; align-items: center; }
+.vertical-cell { display: inline-grid; place-items: center; width: 3rem; height: 3.25rem; font-size: 2.25rem; font-weight: 700;
+  color: #34433a; font-variant-numeric: tabular-nums; }
+.vertical-cell.op { width: 2rem; color: #5d6a61; }
+.vertical-cell.tag { height: 1.75rem; font-size: 0.875rem; font-weight: 400; color: #8a968f; }
+.vertical-cell.small { height: 1.75rem; }
+.vertical-cell.blank { width: 2.75rem; height: 2.75rem; border: 2px dashed #e9a23b; border-radius: 50%; background: #fff8ea;
+  color: #c27a10; font-size: 1.5rem; }
+.vertical-head { border-bottom: 1px dashed #dfe6d8; margin-bottom: 0.125rem; }
+.vertical-line { height: 3px; margin: 0.125rem 0 0.25rem 0.25rem; border-radius: 2px; background: #34433a; }
+
+.vertical-mark { display: inline-grid; place-items: center; width: 1.875rem; height: 1.75rem; padding: 0; border-radius: 8px;
+  border: 2px dashed #9bb8e0; background: #f4f8fd; color: #d0492f; font-size: 1.25rem; font-weight: 700; line-height: 1; cursor: pointer; }
+.vertical-mark.carry { justify-self: start; margin-left: 0.125rem; }
+.vertical-mark.borrow { font-size: 1.75rem; }
+.vertical-mark.on { border-style: solid; border-color: #e9b949; background: #fffaf0; }
+.vertical-mark:disabled { cursor: default; opacity: 1; color: #d0492f; }
+.vertical-mark.right { border: 2px solid #3c8a4f; background: #e6f4e8; }
+.vertical-mark.wrong { border: 2px solid #c0392b; background: #fbe9e7; }
+
+.vertical-ans { display: inline-grid; place-items: center; width: 3rem; height: 3.25rem; padding: 0; border-radius: 10px;
+  border: 2px solid #d5deca; background: #fbfcf8; color: #34433a; font-size: 2.25rem; font-weight: 700; cursor: pointer; }
+.vertical-ans.active { border-color: #e9b949; box-shadow: 0 0 0 3px #f7e3a8; background: #fffaf0; }
+.vertical-ans:disabled { cursor: default; opacity: 1; color: #34433a; }
+.vertical-ans.right { border-color: #3c8a4f; background: #e6f4e8; }
+.vertical-ans.wrong { border-color: #c0392b; background: #fbe9e7; }
+
+.vertical-tip { margin: 0 auto 0.625rem; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+.vertical-pad { margin-top: 0.25rem; }
+.q-fill .vertical-sheet, .q-choice .vertical-sheet { margin-bottom: 0.75rem; }
