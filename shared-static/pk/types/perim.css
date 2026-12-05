@@ -1,0 +1,11 @@
+/* 周长小卫士 (types/perim.js). Sizes in rem, so 投屏 scales them with the page. */
+.perim-walk { max-width: 26rem; margin: 0.5rem auto 0; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.perim-walk svg, .perim-fig svg, .perim-shape-pic svg { display: block; width: 100%; height: auto; }
+.perim-hit { cursor: pointer; }
+.perim-step { margin: 0.5rem 0 0; text-align: center; font-size: 0.9375rem; font-weight: 700; color: #53635b; }
+.perim-fig { max-width: 20rem; margin: 0 auto 0.5rem; padding: 0.25rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.perim-poly { max-width: 12rem; }
+.perim-shapes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; max-width: 28rem; margin: 0 auto 0.5rem; }
+.perim-shape { display: flex; flex-direction: column; align-items: center; gap: 0.15rem; }
+.perim-shape-pic { width: 100%; }
+.perim-letter { font-size: 1.125rem; color: #33463a; }

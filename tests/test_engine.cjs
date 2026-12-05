@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
@@ -155,6 +155,166 @@ function greedyRmb(fen, denoms) {
 }
 
 const HANDS_ON = {
+  foldaxis: {
+    right: q => [...q.answer],
+    // one axis left out (or "没有对称轴" when there is one), one line too many, and every line
+    slips: q => {
+      const extra = q.lines.map((_, i) => i).find(i => !q.answer.includes(i));
+      const out = [q.answer.length ? q.answer.slice(1) : [extra]];
+      if (extra !== undefined && q.answer.length) out.push([...q.answer, extra].sort((x, y) => x - y));
+      if (q.lines.length !== q.answer.length) out.push(q.lines.map((_, i) => i));
+      return out;
+    },
+  },
+  movesort: {
+    right: q => [...q.answer],
+    // the first card in the other box, everything as 平移, everything as 旋转
+    slips: q => [q.answer.map((k, i) => (i ? k : k === 'p' ? 'r' : 'p')), q.answer.map(() => 'p'), q.answer.map(() => 'r')],
+  },
+  edgewalk: {
+    // the boundary: unit edges of the figure squares that belong to one square only
+    right: q => {
+      const n = new Map();
+      for (const [x, y] of q.cells) for (const e of [`h:${x},${y}`, `h:${x},${y + 1}`, `v:${x},${y}`, `v:${x + 1},${y}`]) n.set(e, (n.get(e) || 0) + 1);
+      return { edges: [...n].filter(([, k]) => k === 1).map(([e]) => e).sort(), typed: String(q.answer) };
+    },
+    // an inner edge too, one edge missing, the square count typed (area), one too many typed
+    slips: q => {
+      const n = new Map();
+      for (const [x, y] of q.cells) for (const e of [`h:${x},${y}`, `h:${x},${y + 1}`, `v:${x},${y}`, `v:${x + 1},${y}`]) n.set(e, (n.get(e) || 0) + 1);
+      const edge = [...n].filter(([, k]) => k === 1).map(([e]) => e).sort(), inner = [...n].filter(([, k]) => k === 2).map(([e]) => e);
+      const t = String(q.answer), out = [{ edges: edge.slice(1), typed: t }, { edges: edge, typed: String(q.answer + 1) }];
+      if (inner.length) out.push({ edges: [...edge, inner[0]].sort(), typed: t });
+      if (q.cells.length !== q.answer) out.push({ edges: edge, typed: String(q.cells.length) });
+      return out;
+    },
+  },
+    divsteps: {
+      // every box as the bank's layout says: no 商 before qstart, quotient digits, products, next rows
+      right: q => {
+        const cols = String(q.dividend).length;
+        return {
+          q: Array.from({ length: cols }, (_, c) => (c < q.qstart ? '' : String(q.quot[c - q.qstart]))),
+          p: q.steps.map(s => String(s.prod)),
+          n: q.steps.map(s => String(s.next)),
+        };
+      },
+      // 商 over the first column although it is too small, middle/tail 0 left out, first 商 one too small,
+      // product off by one, forgot to bring the next digit down, remainder off by one
+      slips: q => {
+        const cols = String(q.dividend).length;
+        const base = () => ({
+          q: Array.from({ length: cols }, (_, c) => (c < q.qstart ? '' : String(q.quot[c - q.qstart]))),
+          p: q.steps.map(s => String(s.prod)),
+          n: q.steps.map(s => String(s.next)),
+        });
+        const out = [];
+        if (q.qstart > 0) { const v = base(); v.q[0] = '0'; out.push(v); const w = base(); w.q[0] = '1'; out.push(w); }
+        q.quot.forEach((d, i) => { if (d === 0) { const v = base(); v.q[q.qstart + i] = ''; out.push(v); } });
+        const first = q.steps[0], qd = first.prod / q.divisor;
+        if (qd > 1) { const v = base(); v.q[first.at] = String(qd - 1); v.p[0] = String(first.prod - q.divisor); out.push(v); }
+        { const v = base(); v.p[0] = String(first.prod + 1); out.push(v); }
+        q.steps.forEach((s, i) => {
+          if (s.end > s.at) { const v = base(); v.n[i] = String(s.part - s.prod); if (v.n[i] !== String(s.next)) out.push(v); }
+        });
+        { const v = base(), last = q.steps.length - 1; v.n[last] = String(q.steps[last].next + 1); out.push(v); }
+        return out;
+      },
+    },
+  tally: {
+    // the cards recorded in order, then the asked counts typed
+    right: q => ({ log: [...q.votes], typed: q.fields.map(f => f.answer) }),
+    // one card skipped, one card recorded twice, one card put in the wrong row, a 正 counted as 1, a typed count off by one
+    slips: q => {
+      const t = q.fields.map(f => f.answer), k = q.cats.length;
+      const moved = [...q.votes];
+      moved[0] = (moved[0] + 1) % k;
+      const zhengAsOne = q.fields.map(f => String(Math.floor(f.answer / 5) + (f.answer % 5)));
+      const out = [
+        { log: q.votes.slice(1), typed: t },
+        { log: [...q.votes, q.votes[0]], typed: t },
+        { log: moved, typed: t },
+        { log: [...q.votes], typed: t.map((v, i) => (i ? v : String(Number(v) + 1))) },
+      ];
+      if (zhengAsOne.some((v, i) => v !== t[i])) out.push({ log: [...q.votes], typed: zhengAsOne });
+      return out;
+    },
+  },
+  placecard: {
+    // exactly the cells the question needs
+    right: q => ({ c: [...q.cells] }),
+    // 0 placeholder left out (5.8 for 5.08), 十分位/百分位 swapped, a leading 0 in 十位, 个位 left empty for 0.xx,
+    // the last digit one off, a 百分位 digit added to a one-place decimal
+    slips: q => {
+      const w = q.cells, out = [];
+      if (w[2] === '0' && w[3]) out.push({ c: [w[0], w[1], w[3], ''] });
+      if (w[3] && w[2] !== w[3]) out.push({ c: [w[0], w[1], w[3], w[2]] });
+      if (!w[0]) out.push({ c: ['0', w[1], w[2], w[3]] });
+      if (w[1] === '0' && !w[0]) out.push({ c: ['', '', w[2], w[3]] });
+      const k = w[3] ? 3 : 2;
+      const one = [...w]; one[k] = String((Number(w[k]) + 1) % 10); out.push({ c: one });
+      if (!w[3]) out.push({ c: [w[0], w[1], w[2], '5'] });
+      return out;
+    },
+  },
+  calpick: {
+    right: q => ({ days: [...q.answer], typed: q.count != null ? String(q.count) : null }),
+    // weekday: one day missed, the next column; after: off by one both ways; last/span: the count off by one
+    slips: q => {
+      const t = q.count != null ? String(q.count) : null;
+      if (q.kind === 'weekday') {
+        const next = [];
+        for (let d = 1; d <= q.cal.len; d++) if ((q.cal.first + d - 1) % 7 === (q.wd + 1) % 7) next.push(d);
+        return [{ days: q.answer.slice(1), typed: t }, { days: next, typed: t }];
+      }
+      if (q.kind === 'after') return [{ days: [q.answer[0] - 1], typed: t }, { days: [q.answer[0] + 1], typed: t }].filter(s => s.days[0] >= 1 && s.days[0] <= q.cal.len);
+      if (q.kind === 'last') {
+        const out = [{ days: [...q.answer], typed: String(q.count === 31 ? 30 : q.count === 30 ? 31 : 59 - q.count) }];
+        if (q.cal.len > 1) out.push({ days: [q.cal.len - 1], typed: t });
+        return out;
+      }
+      return [{ days: [...q.answer], typed: String(q.count - 1) }, { days: [q.answer[0]], typed: t }, { days: [...q.answer], typed: String(q.count + 1) }];
+    },
+  },
+  monthsort: {
+    right: q => ({ put: Object.fromEntries(q.months.map(m => [m, [1, 3, 5, 7, 8, 10, 12].includes(m) ? 'big' : m === 2 ? 'feb' : 'small'])) }),
+    // 2 月 put with the 小月; one 大月 put with the 小月
+    slips: q => {
+      const right = Object.fromEntries(q.months.map(m => [m, [1, 3, 5, 7, 8, 10, 12].includes(m) ? 'big' : m === 2 ? 'feb' : 'small']));
+      const out = [];
+      if (q.months.includes(2)) out.push({ put: { ...right, 2: 'small' } });
+      const big = q.months.find(m => right[m] === 'big');
+      if (big) out.push({ put: { ...right, [big]: 'small' } });
+      const small = q.months.find(m => right[m] === 'small');
+      if (small) out.push({ put: { ...right, [small]: 'big' } });
+      return out;
+    },
+  },
+  cover: {
+    // full: every cell of the rectangle and the area; rowcol: row 0 plus column 0, then 每行 w 个 × h 行 ＝ 面积
+    right: q => {
+      const tiles = [];
+      for (let r = 0; r < q.h; r++) for (let c = 0; c < q.w; c++) if (q.kind === 'full' || r === 0 || c === 0) tiles.push(r * 10 + c);
+      const A = String(q.w * q.h);
+      return { tiles, typed: q.kind === 'full' ? [A] : [String(q.w), String(q.h), A] };
+    },
+    // one tile missing, one tile outside the rectangle, the perimeter typed as the area, the two sides added;
+    // rowcol also: the whole rectangle covered, and a row that stops one short
+    slips: q => {
+      const all = [], rc = [];
+      for (let r = 0; r < q.h; r++) for (let c = 0; c < q.w; c++) { all.push(r * 10 + c); if (r === 0 || c === 0) rc.push(r * 10 + c); }
+      const tiles = q.kind === 'full' ? all : rc, A = q.w * q.h;
+      const typed = n => (q.kind === 'full' ? [String(n)] : [String(q.w), String(q.h), String(n)]);
+      const out = [
+        { tiles: tiles.slice(0, -1), typed: typed(A) },
+        { tiles: [...tiles, q.h * 10 + q.w], typed: typed(A) },
+        ...(2 * (q.w + q.h) === A ? [] : [{ tiles, typed: typed(2 * (q.w + q.h)) }]),  // 4×4, 6×3: same number
+        { tiles, typed: typed(q.w + q.h) },
+      ];
+      if (q.kind === 'rowcol') out.push({ tiles: all, typed: typed(A) }, { tiles: rc.filter(k => k !== q.w - 1), typed: typed(A) });
+      return out;
+    },
+  },
   colcalc: {
     // every digit of the answer (千位 empty below 1000) and exactly the marks the question needs
     right: q => {

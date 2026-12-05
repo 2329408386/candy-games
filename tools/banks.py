@@ -6343,6 +6343,1209 @@ def check_add10k(q):
     return errors
 
 
+COVER_LEN = {"平方厘米": "厘米", "平方分米": "分米", "平方米": "米"}
+COVER_RATE = {"平方厘米": 1, "平方分米": 100, "平方米": 10000}
+COVER_NEAR1 = {"小骰子的一个面": "平方厘米", "电脑键盘上一个小按键": "平方厘米", "成人手掌": "平方分米",
+               "魔方的一个面": "平方分米", "小方桌桌面": "平方米", "四个小朋友手拉手围成的正方形": "平方米"}
+COVER_SUIT = {"一张邮票": "平方厘米", "课桌桌面": "平方分米", "教室地面": "平方米", "数学书封面": "平方分米",
+              "一块黑板": "平方米", "橡皮的一个面": "平方厘米", "一个篮球场": "平方米", "一片树叶": "平方厘米"}
+COVER_FACTS = {"meaning": "面积", "cm2": "1 平方厘米", "cannot": ("不能比，意义和单位都不同", "不对，周长和面积不能比")}
+COVER_TASKS = {"给相框四周镶一圈金边，求金边有多长": "周长", "给桌面铺一块桌布，求桌布有多大": "面积",
+               "沿着操场跑一圈，求跑了多少米": "周长", "给教室地面铺地砖，求地面有多大": "面积",
+               "给菜地围一圈篱笆，求篱笆有多长": "周长", "给墙面刷油漆，求要刷的墙面有多大": "面积"}
+
+
+def cover_bigger(na, nb):
+    return "A 大" if na > nb else "B 大" if nb > na else "一样大"
+
+
+def check_cover(q):
+    """面积铺一铺: every answer is recomputed from the sizes, units and cells stored in the question."""
+    errors = []
+    mode = q.get("mode")
+    if mode == "cover":
+        w, h, unit, kind = q.get("w"), q.get("h"), q.get("unit"), q.get("kind")
+        if not (isinstance(w, int) and isinstance(h, int) and 2 <= w <= 7 and 2 <= h <= 6):
+            return ["铺一铺的长方形要在 2—7 格宽、2—6 格高之间"]
+        if unit not in ("平方厘米", "平方分米") or kind not in ("full", "rowcol"):
+            return ["铺一铺的单位或 kind 不对"]
+        a = w * h
+        if kind == "full":
+            want = f"铺满要 {a} 个 1 {unit}的小正方形，面积是 {a} {unit}"
+            if a == 2 * (w + h):
+                errors.append("面积和周长的数相同，看不出是不是数成了周长")
+        else:
+            want = f"每行 {w} 个，{h} 行：{w}×{h}＝{a}（{unit}）"
+        if q.get("answerText") != want:
+            errors.append(f"answerText 应为 {want}")
+        if f"1 {unit}" not in q.get("prompt", "") or f"{a} {unit}" not in q.get("explanation", ""):
+            errors.append("题干或解析的单位、面积不对")
+        return errors
+    if mode not in (None, "fill"):
+        return [f"未知 mode {mode}"]
+    calc = q.get("calc", {})
+    k = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    got = q.get("answer")
+    if k == "near1":
+        if got != COVER_NEAR1.get(calc["item"]) or calc["item"] not in q["prompt"]:
+            errors.append(f"{calc['item']}大约是 1 {COVER_NEAR1.get(calc['item'])}")
+    elif k == "suit":
+        if got != COVER_SUIT.get(calc["item"]) or f"{calc['item']}的面积大约是 {calc['n']}（" not in q["prompt"]:
+            errors.append(f"{calc['item']}应选 {COVER_SUIT.get(calc['item'])}")
+    elif k == "fact":
+        want = COVER_FACTS.get(calc.get("key"))
+        if got not in (want if isinstance(want, tuple) else (want,)):
+            errors.append(f"答案应为 {want}")
+    elif k == "count":
+        shapes = q.get("grid", {}).get("shapes", [])
+        if q.get("figure") != "cover-grid" or len(shapes) != 2:
+            return ["比一比要有 A、B 两个图形的方格图"]
+        cells = [tuple(c) for s in shapes for c in s["cells"]]
+        if len(cells) != len(set(cells)):
+            errors.append("两个图形的方格重叠了")
+        if got != cover_bigger(len(shapes[0]["cells"]), len(shapes[1]["cells"])):
+            errors.append("比一比的答案和格数不一致")
+    elif k == "rect":
+        w, h, unit = calc["w"], calc["h"], calc["unit"]
+        if fields != [str(w * h)] or q["fields"][0].get("unit") != unit:
+            errors.append(f"面积应为 {w * h} {unit}")
+        if f"{w} {COVER_LEN[unit]}" not in q["prompt"] or f"{h} {COVER_LEN[unit]}" not in q["prompt"]:
+            errors.append("题干里的长、宽和算式不一致")
+        if "rect" in q and q["rect"] != {"w": w, "h": h, "unit": COVER_LEN[unit]}:
+            errors.append("配图的长、宽和题干不一致")
+    elif k == "square":
+        s, unit = calc["s"], calc["unit"]
+        if fields != [str(s * s)] or q["fields"][0].get("unit") != unit or f"边长是 {s} {COVER_LEN[unit]}" not in q["prompt"]:
+            errors.append(f"正方形面积应为 {s * s} {unit}")
+        if q.get("rect") != {"w": s, "h": s, "unit": COVER_LEN[unit], "square": True}:
+            errors.append("配图和边长不一致")
+    elif k == "width":
+        area, w, unit = calc["area"], calc["w"], calc["unit"]
+        if area % w or fields != [str(area // w)] or f"面积是 {area} {unit}，长是 {w} {COVER_LEN[unit]}" not in q["prompt"]:
+            errors.append(f"宽应为 {area / w}")
+    elif k == "side":
+        area, unit = calc["area"], calc["unit"]
+        s = round(area ** 0.5)
+        if s * s != area or fields != [str(s)] or f"面积是 {area} {unit}" not in q["prompt"]:
+            errors.append("边长不对")
+    elif k == "tiles":
+        w, h = calc["w"], calc["h"]
+        if fields != [str(w * h)] or f"长 {w} 分米、宽 {h} 分米" not in q["prompt"]:
+            errors.append(f"应要 {w * h} 块")
+    elif k == "conv":
+        n, a, b = calc["n"], calc["from"], calc["to"]
+        want = n * COVER_RATE[a] / COVER_RATE[b]
+        if want != int(want) or fields != [str(int(want))] or q["fields"][0].get("unit") != b or f"{n} {a}＝" not in q["prompt"]:
+            errors.append(f"{n} {a} 应是 {want} {b}")
+        if max(COVER_RATE[a], COVER_RATE[b]) != 100 * min(COVER_RATE[a], COVER_RATE[b]):
+            errors.append("只换相邻的两个面积单位")
+    elif k == "cmp":
+        (x, ux), (y, uy) = calc["a"], calc["b"]
+        sa, sb = x * COVER_RATE[ux], y * COVER_RATE[uy]
+        want = ">" if sa > sb else "<" if sa < sb else "="
+        if got != want or f"{x} {ux} ○ {y} {uy}" not in q["prompt"]:
+            errors.append(f"应填 {want}")
+    elif k == "both":
+        w, h, unit = calc["w"], calc["h"], calc["unit"]
+        L = COVER_LEN[unit]
+        if fields != [str(2 * (w + h)), str(w * h)] or [f.get("unit") for f in q["fields"]] != [L, unit]:
+            errors.append(f"周长应为 {2 * (w + h)} {L}，面积应为 {w * h} {unit}")
+        if q.get("rect") != {"w": w, "h": h, "unit": L} or f"长 {w} {L}，宽 {h} {L}" not in q["prompt"]:
+            errors.append("题干、配图和长宽不一致")
+    elif k == "task":
+        want = COVER_TASKS.get(calc["task"])
+        if got != want or calc["task"] not in q["prompt"]:
+            errors.append(f"应是求{want}")
+    elif k == "sameper":
+        (w1, h1), (w2, h2) = calc["a"], calc["b"]
+        if w1 + h1 != w2 + h2 or f"周长都是 {2 * (w1 + h1)} 厘米" not in q["prompt"]:
+            errors.append("两个长方形的周长不相等")
+        shapes = q.get("grid", {}).get("shapes", [])
+        if [len(s["cells"]) for s in shapes] != [w1 * h1, w2 * h2]:
+            errors.append("方格图和长方形的长宽不一致")
+        if got != cover_bigger(w1 * h1, w2 * h2):
+            errors.append("哪个面积大答错了")
+    else:
+        errors.append(f"未知 calc.kind {k}")
+    if mode == "fill" and q.get("answerText") and not all(a in q["answerText"] for a in fields):
+        errors.append("answerText 和填空答案不一致")
+    return errors
+
+
+CALENDAR_WD = "日一二三四五六"
+CALENDAR_BIG = (1, 3, 5, 7, 8, 10, 12)
+CALENDAR_SMALL = (4, 6, 9, 11)
+
+
+def calendar_leap(y):
+    return y % 4 == 0 and (y % 100 != 0 or y % 400 == 0)
+
+
+def calendar_len(y, m):
+    return 31 if m in CALENDAR_BIG else 30 if m in CALENDAR_SMALL else 29 if calendar_leap(y) else 28
+
+
+def calendar_wd(y, m, d):
+    """weekday, Sunday = 0 (from the real calendar)"""
+    import datetime
+    return (datetime.date(y, m, d).weekday() + 1) % 7
+
+
+def calendar_kind(m):
+    return "大月" if m in CALENDAR_BIG else "小月" if m in CALENDAR_SMALL else "二月"
+
+
+def check_calendar(q):
+    """年月日的秘密: every answer is recomputed from the dates, years and times stored in the question."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    mode = q.get("mode")
+    c = q.get("cal")
+    if c is not None:
+        y, m = c.get("year"), c.get("month")
+        if not (isinstance(y, int) and isinstance(m, int) and 1 <= m <= 12):
+            return ["日历的年月不对"]
+        if c.get("first") != calendar_wd(y, m, 1) or c.get("len") != calendar_len(y, m):
+            errors.append("日历的 1 日星期几或天数和真实日历不一致")
+        if f"{m} 月" not in q["prompt"]:
+            errors.append("题干里没有日历的月份")
+    if mode == "calpick":
+        if c is None:
+            return ["翻日历题缺少 cal"]
+        y, m, L = c["year"], c["month"], c["len"]
+        k = q.get("kind")
+        if k == "weekday":
+            want = [d for d in range(1, L + 1) if calendar_wd(y, m, d) == q.get("wd")]
+            if f"星期{CALENDAR_WD[q['wd']]}" not in q["prompt"]:
+                errors.append("题干里的星期和 wd 不一致")
+            if not q.get("answerText", "").startswith("、".join(map(str, want)) + " 日"):
+                errors.append("answerText 和答案不一致")
+        elif k == "after":
+            d, n = q.get("day"), q.get("n")
+            want = [d + n]
+            if not (1 <= d <= L and 1 <= d + n <= L and 3 <= abs(n) <= 10):
+                errors.append("日期超出这个月或天数不合理")
+            if f"{m} 月 {d} 日" not in q["prompt"] or f"{abs(n)} 天" not in q["prompt"] or (("前" in q["prompt"]) != (n < 0)):
+                errors.append("题干和 day、n 不一致")
+            if not q.get("answerText", "").startswith(f"{m} 月 {d + n} 日（星期{CALENDAR_WD[calendar_wd(y, m, d + n)] if 1 <= d + n <= L else ''}）"):
+                errors.append("answerText 和答案不一致")
+        elif k == "last":
+            want = [L]
+            if q.get("count") != L or q.get("answerText") != f"{m} 月 {L} 日；这个月有 {L} 天":
+                errors.append(f"这个月有 {L} 天")
+        elif k == "span":
+            want = sorted(q.get("answer", []))
+            if len(want) != 2 or want[0] >= want[1] or want[1] > L:
+                return errors + ["开始和结束的日子不对"]
+            a, b = want
+            if f"{m} 月 {a} 日到 {m} 月 {b} 日" not in q["prompt"] or "两头都算" not in q["prompt"]:
+                errors.append("题干和开始、结束的日子不一致")
+            if q.get("count") != b - a + 1 or not q.get("answerText", "").endswith(f"{b}－{a}＋1＝{b - a + 1}（天）"):
+                errors.append(f"两头都算应是 {b - a + 1} 天")
+        else:
+            return errors + [f"未知翻日历题型 {k}"]
+        if q.get("answer") != want:
+            errors.append(f"应点 {want}")
+        if q.get("count") is not None and not q.get("countBefore"):
+            errors.append("要填天数的题缺少 countBefore")
+        return errors
+    if mode == "monthsort":
+        ms = q.get("months", [])
+        if not ms or len(set(ms)) != len(ms) or not all(1 <= x <= 12 for x in ms):
+            return ["月份不对"]
+        groups = {g: [x for x in ms if calendar_kind(x) == g] for g in ("大月", "小月", "二月")}
+        want = "；".join(f"{g}：{'、'.join(f'{x} 月' for x in v)}" for g, v in groups.items() if v)
+        if q.get("answerText") != want:
+            errors.append(f"answerText 应为 {want}")
+        return errors
+    if mode not in (None, "fill"):
+        return [f"未知 mode {mode}"]
+    got = fields if mode == "fill" else q.get("answer")
+
+    def want(x):
+        if got != x:
+            errors.append(f"答案应为 {x}")
+
+    if kind == "kind":
+        want({"大月": "大月", "小月": "小月", "二月": "既不是大月也不是小月"}[calendar_kind(calc["m"])])
+    elif kind == "mlen":
+        want([str(calendar_len(2025, calc["m"]))])
+    elif kind == "fact":
+        want([str({"months": 12, "big": 7, "small": 4, "plain": 365, "leapyear": 366, "laps": 2, "day": 24}[calc["key"]])])
+    elif kind == "pair":
+        a, b = calc["a"], calc["b"]
+        if not (a in CALENDAR_BIG and b in CALENDAR_BIG and b == a % 12 + 1):
+            errors.append("这两个月不都是大月")
+        want(f"{a} 月和 {b} 月")
+        for o in q.get("options", []):
+            x, z = (int(s) for s in o.replace(" 月", "").split("和"))
+            if o != q["answer"] and x in CALENDAR_BIG and z in CALENDAR_BIG:
+                errors.append(f"干扰项 {o} 也都是大月")
+    elif kind == "fist":
+        want("大月")
+    elif kind == "two":
+        want([str(calendar_len(2025, calc["a"]) + calendar_len(2025, calc["b"]))])
+    elif kind == "group":
+        if not all(x in CALENDAR_SMALL for x in calc["ms"]):
+            errors.append("答案里有不是小月的月份")
+        want("、".join(f"{x} 月" for x in calc["ms"]))
+        for o in q.get("options", []):
+            xs = [int(s.replace(" 月", "")) for s in o.split("、")]
+            if o != q["answer"] and all(x in CALENDAR_SMALL for x in xs):
+                errors.append(f"干扰项 {o} 也全是小月")
+    elif kind == "year":
+        want("闰年" if calendar_leap(calc["y"]) else "平年")
+        if f"{calc['y']} 年" not in q["prompt"]:
+            errors.append("题干年份不对")
+    elif kind == "which":
+        leaps = [y for y in calc["years"] if calendar_leap(y)]
+        if len(leaps) != 1:
+            errors.append("选项里闰年不止一个")
+        else:
+            want(f"{leaps[0]} 年")
+        if sorted(q.get("options", [])) != sorted(f"{y} 年" for y in calc["years"]):
+            errors.append("选项和年份不一致")
+    elif kind == "feb":
+        want([str(calendar_len(calc["y"], 2))])
+    elif kind == "feb29":
+        want("闰年")
+    elif kind == "rule":
+        want("400")
+    elif kind == "to24":
+        h = calc["h"]
+        word = calc["word"]
+        base = int(word.split()[1].replace("时", ""))
+        exp = base + 12 if word.startswith(("下午", "晚上")) and base < 12 else base
+        if h != exp or word not in q["prompt"]:
+            errors.append(f"{word} 应是 {exp} 时")
+        want([str(exp)])
+    elif kind == "to24m":
+        word = calc["word"]
+        hh, mm = (int(s) for s in word.split()[1].split(":"))
+        exp = hh + 12 if word.startswith(("下午", "晚上")) else hh
+        if word not in q["prompt"]:
+            errors.append("题干时刻不对")
+        want([str(exp), str(mm)])
+    elif kind == "from24":
+        h, mm = calc["h"], calc["m"]
+        t = f"{h - 12}:{mm:02d}" if mm else f"{h - 12} 时"
+        want(f"{'晚上' if h >= 19 else '下午'} {t}")
+        if not q["prompt"].startswith(f"{h}:{mm:02d}"):
+            errors.append("题干时刻不对")
+        for o in q.get("options", []):
+            if o != q["answer"] and o.split()[1] == t and o.split()[0] in ("下午", "晚上"):
+                errors.append(f"干扰项 {o} 也对")
+    elif kind == "midnight":
+        want("0 时")
+    elif kind == "elapsed":
+        (h1, m1), (h2, m2) = calc["from"], calc["to"]
+        mins = h2 * 60 + m2 - h1 * 60 - m1
+        hh, mm = divmod(mins, 60)
+        want([str(hh)] + ([str(mm)] if mm else []))
+        if f"{h1}:{m1:02d}" not in q["prompt"] or f"{h2}:{m2:02d}" not in q["prompt"]:
+            errors.append("题干时刻不对")
+    elif kind == "strip":
+        h, mm = calc["h"], calc["m"]
+        if q.get("strip") != {"h": h, "m": mm} or q.get("figure") != "calendar-day":
+            errors.append("时间尺配图不一致")
+        want(f"{h}:{mm:02d}")
+    elif kind == "after":
+        s, n = calc["start"], calc["n"]
+        want(f"星期{CALENDAR_WD[(s + n) % 7]}")
+        if f"星期{CALENDAR_WD[s]}" not in q["prompt"] or f"{n} 天" not in q["prompt"]:
+            errors.append("题干和星期、天数不一致")
+    elif kind == "weeks":
+        n = calc["n"]
+        want([str(n // 7), str(n % 7)])
+        if f"{n} 天" not in q["prompt"]:
+            errors.append("题干天数不对")
+    elif kind == "span":
+        want([str(sum(calendar_len(calc["y"], x) for x in calc["ms"]))])
+        if ("闰年" in q["prompt"]) != calendar_leap(calc["y"]) or (("平年" in q["prompt"]) and calendar_leap(calc["y"])):
+            if 2 in calc["ms"]:
+                errors.append("题干的平年闰年和年份不一致")
+    elif kind == "cal":
+        y, m = c["year"], c["month"]
+        d0, d1 = calc["d0"], calc["d1"]
+        want(f"星期{CALENDAR_WD[calendar_wd(y, m, d1)]}")
+        if f"{m} 月 {d0} 日是星期{CALENDAR_WD[calendar_wd(y, m, d0)]}" not in q["prompt"] or f"{m} 月 {d1} 日" not in q["prompt"]:
+            errors.append("题干里的日期和星期不对")
+    elif kind == "first":
+        want(f"星期{CALENDAR_WD[c['first']]}")
+    else:
+        errors.append(f"未知题型 {kind}")
+    if mode is None and kind in ("after", "cal", "first") and len(set(q.get("options", []))) != len(q.get("options", [])):
+        errors.append("选项重复")
+    return errors
+
+
+DECIMAL3_CN = "零一二三四五六七八九"
+DECIMAL3_SIGN = {"+": "＋", "-": "－"}
+DECIMAL3_FACTS = {"小数由整数部分、小数点和（　）组成。": "小数部分", "3.45 中间的“.”叫作（　）。": "小数点",
+                  "小数加减法列竖式时，先要把（　）对齐。": "小数点", "算完小数加减法，得数里的小数点要（　）。": "和横线上的小数点对齐"}
+DECIMAL3_PLACES = ["一位小数", "两位小数", "三位小数"]
+
+
+def decimal3_int_read(n):
+    if n < 10:
+        return DECIMAL3_CN[n]
+    t, o = divmod(n, 10)
+    return ("" if t == 1 else DECIMAL3_CN[t]) + "十" + (DECIMAL3_CN[o] if o else "")
+
+
+def decimal3_read(s):
+    i, f = s.split(".")
+    return decimal3_int_read(int(i)) + "点" + "".join(DECIMAL3_CN[int(c)] for c in f)
+
+
+def decimal3_ok(s):
+    """a decimal string with 1–2 places below 100"""
+    return bool(re.fullmatch(r"\d{1,2}\.\d{1,2}", str(s))) and (len(s.split(".")[0]) == 1 or s[0] != "0")
+
+
+def decimal3_fmt(d, places):
+    return f"{d:.{places}f}"
+
+
+def decimal3_unit_text(vals, names):
+    return " ".join(f"{v} {n}" for v, n in zip(vals, names) if v)
+
+
+def check_decimal3(q):
+    from decimal import Decimal as D
+    errors = []
+    mode, cat, c = q.get("mode"), q.get("category"), q.get("calc") or {}
+    if cat not in ("placecard", "readwrite", "convert", "compare", "addsub"):
+        return [f"未知分类 {cat}"]
+    if mode == "placecard":
+        kind, (a, b, f) = q.get("kind"), q.get("parts", [None] * 3)
+        if kind == "money":
+            given, i, d1, d2, unit = decimal3_unit_text((a, b, f), ("元", "角", "分")), a, b, (f or None), "元"
+        elif kind == "length":
+            given, i, d1, d2, unit = decimal3_unit_text((a, b, f), ("米", "分米", "厘米")), a, b, (f or None), "米"
+        elif kind == "plain":
+            given = f"整数部分 {a}，小数点后第一位 {b}" + (f"，第二位 {f}" if f is not None else "")
+            i, d1, d2, unit = a, b, f, ""
+        else:
+            return [f"数位表题 kind 不对：{kind}"]
+        if not (0 <= i < 100 and 0 <= d1 <= 9 and (d2 is None or 0 <= d2 <= 9)):
+            return ["数位表题的数超出范围"]
+        if kind != "plain" and not (b or f):
+            errors.append("改写的数要有小数部分")
+        cells = ["" if i < 10 else str(i // 10), str(i % 10), str(d1), "" if d2 is None else str(d2)]
+        x = f"{i}.{d1}" + ("" if d2 is None else str(d2))
+        if q.get("cells") != cells:
+            errors.append(f"数位表应是 {cells}")
+        if q.get("answer") != x:
+            errors.append(f"答案应是 {x}")
+        if q.get("given") != given or q.get("unit") != unit:
+            errors.append(f"卡片应写“{given}”，单位“{unit}”")
+        want = f"{given}＝{x}{(' ' + unit) if unit else ''}" if kind != "plain" else x
+        if q.get("answerText") != want:
+            errors.append(f"answerText 应是“{want}”")
+        if given not in q.get("prompt", "") + q.get("given", ""):
+            errors.append("题干和卡片对不上")
+        if x not in q.get("explanation", ""):
+            errors.append("解析里要写出得数")
+        return errors
+    kind = c.get("kind")
+    ans = q.get("answer")
+    fields = q.get("fields") or []
+    if kind == "read":
+        x = c["x"]
+        if not decimal3_ok(x) or ans != decimal3_read(x) or f"{x} 读作" not in q["prompt"]:
+            errors.append(f"{x} 应读作 {decimal3_read(x)}")
+    elif kind == "write":
+        x = c["x"]
+        if not decimal3_ok(x) or x.endswith("0") or fields[0]["answer"] != x or decimal3_read(x) not in q["prompt"]:
+            errors.append(f"“{decimal3_read(x)}”应写作 {x}（不出末尾是 0 的写数题）")
+    elif kind == "places":
+        x = c["x"]
+        if ans != DECIMAL3_PLACES[len(x.split(".")[1]) - 1] or x not in q["prompt"]:
+            errors.append(f"{x} 是{DECIMAL3_PLACES[len(x.split('.')[1]) - 1]}")
+    elif kind == "int":
+        x = c["x"]
+        if fields[0]["answer"] != x.split(".")[0] or x not in q["prompt"]:
+            errors.append(f"{x} 的整数部分是 {x.split('.')[0]}")
+    elif kind in ("fact", "rule"):
+        if DECIMAL3_FACTS.get(q.get("prompt")) != ans:
+            errors.append("知识题的答案和表里不一致")
+    elif kind in ("d2money", "d2len"):
+        x = c["x"]
+        names = ("元", "角", "分") if kind == "d2money" else ("米", "分米", "厘米")
+        want = [x.split(".")[0], x[-2], x[-1]]
+        if not decimal3_ok(x) or len(x.split(".")[1]) != 2 or [f["answer"] for f in fields] != want \
+                or [f.get("unit") for f in fields] != list(names) or not q["prompt"].startswith(f"{x} {names[0]}＝"):
+            errors.append(f"{x} {names[0]} 应改写成 {want}")
+    elif kind in ("money2d", "len2d"):
+        vals = (c["y"], c["j"], c["f"]) if kind == "money2d" else (c["m"], c["dm"], c["cm"])
+        names = ("元", "角", "分") if kind == "money2d" else ("米", "分米", "厘米")
+        x = decimal3_fmt(D(vals[0]) + D(vals[1]) / 10 + D(vals[2]) / 100, 2 if vals[2] else 1)
+        if fields[0]["answer"] != x or not q["prompt"].startswith(decimal3_unit_text(vals, names) + "＝"):
+            errors.append(f"应改写成 {x} {names[0]}")
+    elif kind == "cmp":
+        a, b = D(c["a"]), D(c["b"])
+        want = "＞" if a > b else "＜" if a < b else "＝"
+        if ans != want or f"{c['a']} ○ {c['b']}" not in q["prompt"]:
+            errors.append(f"{c['a']} ○ {c['b']} 应填 {want}")
+    elif kind in ("max", "min"):
+        nums = c["nums"]
+        vals = [D(n) for n in nums]
+        if len(set(vals)) != len(vals) or q.get("options") != nums:
+            errors.append("排一排的数要互不相等，且就是选项")
+        want = nums[vals.index(max(vals) if kind == "max" else min(vals))]
+        if ans != want or ("最大" if kind == "max" else "最小") not in q["prompt"]:
+            errors.append(f"应选 {want}")
+    elif kind in ("expr", "story"):
+        a, op, b = c["a"], c["op"], c["b"]
+        places = max(len(a.split(".")[1]), len(b.split(".")[1]))
+        r = D(a) + D(b) if op == "+" else D(a) - D(b)
+        rs = decimal3_fmt(r, places)
+        if r <= 0 or rs.endswith("0") or fields[0]["answer"] != rs:
+            errors.append(f"{a}{DECIMAL3_SIGN[op]}{b} 应得 {rs}（得数末尾不出 0）")
+        if not q.get("answerText", "").startswith(f"{a}{DECIMAL3_SIGN[op]}{b}＝{rs}"):
+            errors.append("answerText 和算式对不上")
+        if kind == "expr" and f"{a}{DECIMAL3_SIGN[op]}{b}＝" not in q["prompt"]:
+            errors.append("题干和算式对不上")
+        if kind == "story":
+            for n in (a, b):
+                shown = n[:-3] if n.endswith(".00") else n
+                if shown not in q["prompt"]:
+                    errors.append(f"题干里没有 {shown}")
+        if q.get("figure") == "decimal3-column" and q.get("column") != {"a": a, "b": b, "op": op}:
+            errors.append("竖式配图和算式对不上")
+    else:
+        errors.append(f"未知题目 kind {kind}")
+    if mode is None and ans not in (q.get("options") or []):
+        errors.append("答案不在选项里")
+    return errors
+
+
+TALLY_SURVEY = ["明确调查问题", "确定调查对象", "设计调查表", "选择调查方法和调查形式", "展开调查", "整理调查结果", "得出结论"]
+
+
+# 概念题的答案（题干 → 答案），和生成脚本里的知识点一一对应
+TALLY_FACTS = {
+    "把两个有联系的单式统计表合并成一个统计表，这样的统计表叫作什么？": "复式统计表",
+    "制作复式统计表，第一步要做什么？": "确定名称",
+    "制作复式统计表，确定名称以后，下一步做什么？": "确定行数、列数及表头",
+    "制作复式统计表，最后一步做什么？": "把数据填入相应栏中",
+    "把“三(1)班最喜欢的水果统计表”和“三(2)班最喜欢的水果统计表”合并，复式统计表的名称最好是：": "三(1)班和三(2)班最喜欢的水果统计表",
+    "要比较三(1)班和三(2)班喜欢各种水果的人数，用哪种表最方便？": "复式统计表",
+    "下面哪两个单式统计表可以合并成一个复式统计表？": "男生、女生最喜欢的运动统计表",
+    "复式统计表里“合计”一栏表示什么？": "把这一行（或这一列）的数加起来的和",
+    "调查同学们最喜欢的季节，“确定调查对象”指的是：": "确定要问哪些同学",
+    "下面哪个调查顺序是对的？": "明确问题→设计调查表→展开调查→整理结果",
+    "要记录 23 个数据，用哪种方法记、数起来最方便？": "画“正”字",
+}
+
+
+def tally_zheng(n):
+    """n written with 正 strokes: every 5 is 正, the rest 一 丅 下 止."""
+    return "正" * (n // 5) + ["", "一", "丅", "下", "止"][n % 5]
+
+
+def tally_grid(t):
+    """复式统计表 numbers with the 合计 column and the 合计 row."""
+    grid = [list(r) + [sum(r)] for r in t["cells"]]
+    grid.append([sum(r[c] for r in grid) for c in range(len(t["cols"]) + 1)])
+    return grid
+
+
+def check_tally(q):
+    """统计小调查: tallies, table blanks, segment counts and table readings are recomputed from the question data."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    if q.get("mode") == "tally":
+        cats, votes, ask = q.get("cats", []), q.get("votes", []), q.get("ask", [])
+        if not 3 <= len(cats) <= 4:
+            errors.append("类别应有 3—4 种")
+        if not 12 <= len(votes) <= 25:
+            errors.append("投票卡片应有 12—25 张")
+        if any(not isinstance(v, int) or not 0 <= v < len(cats) for v in votes):
+            return errors + ["投票卡片指向不存在的类别"]
+        counts = [votes.count(i) for i in range(len(cats))]
+        if min(counts) < 1:
+            errors.append("每一种至少要有 1 票")
+        if len(ask) != len(fields) or any(not 0 <= k < len(cats) for k in ask):
+            return errors + ["ask 和填空对不上"]
+        if fields != [str(counts[k]) for k in ask]:
+            errors.append(f"填空应为 {[counts[k] for k in ask]}")
+        for f, k in zip(q["fields"], ask):
+            if f.get("before") != cats[k]["name"]:
+                errors.append("填空前的名称和类别对不上")
+            if cats[k]["name"] not in q["prompt"] and len(ask) == 1:
+                errors.append("题干没有说要填哪一种")
+        text = "，".join(f"{c['name']} {tally_zheng(n)}（{n} {q.get('unit')}）" for c, n in zip(cats, counts))
+        if q.get("answerText") != text:
+            errors.append(f"answerText 应为 {text}")
+        return errors
+    if q.get("figure") == "tally-table":
+        t = q.get("table", {})
+        if len(t.get("cols", [])) != 2 or not 3 <= len(t.get("rows", [])) <= 4 or len(t.get("cells", [])) != len(t.get("rows", [])):
+            return errors + ["统计表的行列不对"]
+        grid = tally_grid(t)
+    if kind == "blank":
+        blanks = [tuple(b) for b in q["table"].get("blanks", [])]
+        if blanks != [tuple(b) for b in calc.get("blanks", [])] or len(blanks) != 2:
+            errors.append("配图的空和题目不一致")
+        R, C = len(grid), len(grid[0])
+        if len({b[0] for b in blanks}) != 2 or len({b[1] for b in blanks}) != 2 or (R - 1, C - 1) in blanks:
+            errors.append("两个空要在不同的行和列，且不能是右下角，才都能算出来")
+        if fields != [str(grid[r][c]) for r, c in blanks]:
+            errors.append(f"填空应为 {[grid[r][c] for r, c in blanks]}")
+        if len(fields) != 2 or q.get("answerText") != f"①{fields[0]}，②{fields[1]}":
+            errors.append("answerText 和填空不一致")
+    elif kind in ("most", "least", "advice"):
+        tot = [r[-1] for r in grid[:-1]]
+        want = q["table"]["rows"][tot.index(max(tot) if kind != "least" else min(tot))]
+        if tot.count(max(tot) if kind != "least" else min(tot)) != 1:
+            errors.append("合计有并列，答案不唯一")
+        if q.get("answer") != want:
+            errors.append(f"应为 {want}")
+        if q["table"].get("blanks"):
+            errors.append("读表题的统计表不应有空")
+    elif kind == "diff":
+        r = calc["row"]
+        a, b = grid[r][0], grid[r][1]
+        if fields != [str(abs(a - b))] or a == b:
+            errors.append(f"应为 {abs(a - b)}")
+        if q["table"]["rows"][r] not in q["prompt"]:
+            errors.append("题干和统计表的行对不上")
+        big, small = (q["table"]["cols"][0], q["table"]["cols"][1]) if a > b else (q["table"]["cols"][1], q["table"]["cols"][0])
+        if f"{big}比{small}多" not in q["prompt"]:
+            errors.append("题干里多和少说反了")
+    elif kind == "col":
+        c = calc["col"]
+        if fields != [str(grid[-1][c])]:
+            errors.append(f"应为 {grid[-1][c]}")
+        if q["table"]["cols"][c] not in q["prompt"]:
+            errors.append("题干和统计表的列对不上")
+    elif kind == "count":
+        vals = q.get("data", {}).get("values", [])
+        lo, hi = calc["cuts"]
+        want = [sum(v < lo for v in vals), sum(lo <= v < hi for v in vals), sum(v >= hi for v in vals)]
+        if fields != [str(n) for n in want]:
+            errors.append(f"每段人数应为 {want}")
+        if sum(want) != len(vals) or not 10 <= len(vals) <= 14:
+            errors.append("数据个数不对")
+        if not (str(lo) in q["fields"][1]["before"] and str(hi - 1) in q["fields"][1]["before"] and str(hi) in q["fields"][2]["before"]):
+            errors.append("分段的名称和分界对不上")
+    elif kind == "read":
+        n = calc["n"]
+        if fields != [str(n)] or q.get("strokes") != n or f"“{tally_zheng(n)}”" not in q["prompt"]:
+            errors.append(f"正字记录应为 {n}")
+    elif kind == "first":
+        if q.get("answer") != TALLY_SURVEY[0]:
+            errors.append(f"应为 {TALLY_SURVEY[0]}")
+    elif kind == "last":
+        if q.get("answer") != TALLY_SURVEY[-1]:
+            errors.append(f"应为 {TALLY_SURVEY[-1]}")
+    elif kind == "next":
+        j = calc["step"]
+        if q.get("answer") != TALLY_SURVEY[j + 1] or f"“{TALLY_SURVEY[j]}”的下一步" not in q["prompt"]:
+            errors.append(f"应为 {TALLY_SURVEY[j + 1]}")
+        if any(TALLY_SURVEY.index(o) == j for o in q["options"] if o in TALLY_SURVEY):
+            errors.append("选项里不能有题目里的这一步")
+    elif kind == "five":
+        if q.get("answer") != "5":
+            errors.append("一个正字是 5")
+    elif kind == "steps":
+        facts = {"数据的分段整理，第一步是什么？": "收集数据", "分段整理数据时，“分段整理”的下一步是什么？": "制作统计表",
+                 "数据的分段整理，最后一步是什么？": "分析数据，解决问题"}
+        if q["prompt"] in facts and q.get("answer") != facts[q["prompt"]]:
+            errors.append(f"应为 {facts[q['prompt']]}")
+        if "顺序" in q["prompt"] and q.get("answer") != "收集数据→分段整理→制作统计表→分析数据":
+            errors.append("顺序应为 收集数据→分段整理→制作统计表→分析数据")
+        import re as _re
+        m = _re.search(r"(\d+) (下|厘米)应该?分在哪一段", q["prompt"]) or _re.search(r"身高 (\d+) (厘米)分在哪一段", q["prompt"])
+        if m:
+            v = int(m.group(1))
+            segs = _re.findall(r"“(\d+)—(\d+) ?(?:下|厘米)”", q["prompt"])
+            lo, hi = map(int, segs[0])
+            if lo <= v <= hi and not q["answer"].startswith(f"{lo}—{hi}"):
+                errors.append(f"{v} 应在 {lo}—{hi} 这一段")
+    elif kind in ("concept", "object", "order", "best"):
+        if q["prompt"] not in TALLY_FACTS:
+            errors.append("概念题不在 TALLY_FACTS 里")
+        elif q.get("answer") != TALLY_FACTS[q["prompt"]]:
+            errors.append(f"应为 {TALLY_FACTS[q['prompt']]}")
+    else:
+        errors.append(f"未知的题型 {kind}")
+    return errors
+
+
+def div1_layout(n, k):
+    """The written long division of n ÷ k (k one digit), as a 竖式 is laid out in class.
+
+    Returns (qstart, quot, steps): quot holds one quotient digit per dividend column from qstart on; each step is a
+    non-zero partial division {part, prod, at, next, end}: prod = digit × k is written under the dividend ending at
+    column `at`, and `next` (the difference with the following digits brought down, or the final remainder) ends at
+    column `end`. A brought-down number still smaller than k gets a quotient 0 and the next digit comes down too."""
+    d = [int(c) for c in str(n)]
+    pos, part = 0, d[0]
+    while part < k and pos < len(d) - 1:
+        pos += 1
+        part = part * 10 + d[pos]
+    qstart, quot, steps = pos, [], []
+    while True:
+        qd = part // k
+        quot.append(qd)
+        prod, at = qd * k, pos
+        nxt, done = part - prod, False
+        while True:
+            if pos == len(d) - 1:
+                done = True
+                break
+            pos += 1
+            nxt = nxt * 10 + d[pos]
+            if nxt >= k:
+                break
+            quot.append(0)
+        steps.append({"part": part, "prod": prod, "at": at, "next": nxt, "end": pos})
+        if done:
+            return qstart, quot, steps
+        part = nxt
+
+
+def div1_text(n, k):
+    q, r = divmod(n, k)
+    return f"{n}÷{k}＝{q}" + (f"……{r}" if r else "")
+
+
+def div1_kind(n, k):
+    """two | three (商三位) | short (三位数, 商两位) | mid0 (商中间有 0) | tail0 (商末尾有 0)."""
+    qs = str(n // k)
+    if n < 100:
+        return "two"
+    if len(qs) == 3 and qs[1] == "0":
+        return "mid0"
+    if qs.endswith("0"):
+        return "tail0"
+    return "three" if len(qs) == 3 else "short"
+
+
+def check_div1(q):
+    """除法小竖式: every answer recomputed from the numbers in q.calc (and the 竖式 layout from dividend/divisor)."""
+    import re as _re
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    prompt = q.get("prompt", "")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    if q.get("mode") == "divsteps":
+        n, k = q.get("dividend"), q.get("divisor")
+        if not (isinstance(n, int) and isinstance(k, int) and 10 <= n <= 999 and 2 <= k <= 9 and n // k >= 10):
+            return [f"{n}÷{k} 不是商至少两位的两、三位数除以一位数"]
+        qstart, quot, steps = div1_layout(n, k)
+        if q.get("qstart") != qstart or q.get("quot") != quot or q.get("steps") != steps:
+            errors.append("竖式布局和重算的不一致")
+        if int("".join(map(str, quot))) != n // k or steps[-1]["next"] != n % k:
+            errors.append("竖式里的商或余数不对")
+        if calc != {"kind": div1_kind(n, k), "n": n, "k": k}:
+            errors.append("calc 不对")
+        if prompt != f"用竖式计算：{n}÷{k}＝？" or q.get("answerText") != div1_text(n, k):
+            errors.append(f"题干或 answerText 应为 {div1_text(n, k)}")
+        if any(s["next"] >= k for s in steps[-1:]) or len(steps) > 3:
+            errors.append("余数不比除数小，或步骤太多")
+        return errors
+    if kind == "tail":  # 整十、整百、整千数 (和几百几十) 除以一位数: a÷k，再添 z 个 0
+        a, z, k = calc.get("a"), calc.get("z"), calc.get("k")
+        if not (a % k == 0 and a % 10 and 1 <= z <= 3 and 2 <= k <= 9):
+            return ["口算题的数不对"]
+        n = a * 10 ** z
+        if f"{n}÷{k}＝" not in prompt or fields != [str(a // k * 10 ** z)]:
+            errors.append(f"应为 {a // k * 10 ** z}")
+    elif kind == "split":  # 几十几 ÷ k, every digit divisible
+        n, k = calc.get("n"), calc.get("k")
+        t, o = divmod(n, 10)
+        if not (10 <= n <= 99 and t % k == 0 and o % k == 0 and o):
+            return ["几十几除以一位数的数不对"]
+        if f"{n}÷{k}" not in prompt or fields != [str(t * 10 // k), str(o // k), str(n // k)]:
+            errors.append(f"应为 {[t * 10 // k, o // k, n // k]}")
+    elif kind == "estimate":
+        n, k = calc.get("n"), calc.get("k")
+        m = round(n / 10) * 10
+        if not (100 <= n <= 999 and k in (3, 4, 6, 7, 8, 9) and m % k == 0 and n % 10 and abs(n - m) <= 4):
+            return ["估算题的数不对"]
+        if f"{n}÷{k}" not in prompt or fields != [str(m), str(m // k)]:
+            errors.append(f"应为 {[m, m // k]}")
+    elif kind == "zerofact":
+        want = {"divisor": "0 不能做除数", "zerodiv": None}[calc.get("fact")]
+        if calc.get("fact") == "divisor" and q.get("answer") != want:
+            errors.append(f"应为 {want}")
+        if calc.get("fact") == "zerodiv":
+            k = calc.get("k")
+            if f"0÷{k}" not in prompt or fields != ["0"]:
+                errors.append("0 除以非 0 的数得 0")
+    elif kind == "digits":
+        n, k = calc.get("n"), calc.get("k")
+        want = "三位数" if len(str(n // k)) == 3 else "两位数"
+        if not (100 <= n <= 999 and 2 <= k <= 9) or q.get("answer") != want or f"{n}÷{k}" not in prompt:
+            errors.append(f"应为 {want}")
+    elif kind in ("mid0", "tail0"):
+        items = calc.get("items", [])
+        hits = [f"{n}÷{k}" for n, k in items if div1_kind(n, k) == kind]
+        if len(items) != 4 or len(hits) != 1 or q.get("answer") != hits[0]:
+            errors.append(f"应该正好有一道{'商中间' if kind == 'mid0' else '商末尾'}有 0：{hits}")
+        if sorted(map(str, q.get("options", []))) != sorted(f"{n}÷{k}" for n, k in items):
+            errors.append("选项和 calc 不一致")
+    elif kind == "box":  # □ab÷k: smallest digit for a 3-digit quotient is k, largest for a 2-digit quotient is k-1
+        k, rest, want = calc.get("k"), calc.get("rest"), calc.get("want")
+        ans = k if want == "three" else k - 1
+        if not (3 <= k <= 9 and 10 <= rest <= 99) or f"□{rest}÷{k}" not in prompt or fields != [str(ans)]:
+            errors.append(f"应为 {ans}")
+        if ("最小" in prompt) != (want == "three"):
+            errors.append("题干的最大最小和要求不一致")
+    elif kind in ("verify_q", "verify_n"):
+        n, k = calc.get("n"), calc.get("k")
+        t, r = divmod(n, k)
+        want = [str(t)] if kind == "verify_q" else [str(n)]
+        if not (100 <= n <= 999 and 2 <= k <= 9) or fields != want or div1_text(n, k) not in prompt:
+            errors.append(f"应为 {want}")
+    elif kind == "verify_pick":
+        n, k = calc.get("n"), calc.get("k")
+        t, r = divmod(n, k)
+        want = f"{t}×{k}＋{r}" if r else f"{t}×{k}"
+        if q.get("answer") != want or div1_text(n, k) not in prompt:
+            errors.append(f"应为 {want}")
+        for o in q.get("options", []):
+            if o == want:
+                continue
+            m = _re.fullmatch(r"(\d+)×(\d+)(?:([＋－])(\d+))?", str(o))
+            if not m:
+                errors.append(f"选项 {o} 格式不对")
+                continue
+            a, b, s, c = int(m[1]), int(m[2]), m[3], int(m[4] or 0)
+            if a * b + (c if s == "＋" else -c) == n and {a, b} == {t, k}:
+                errors.append(f"选项 {o} 也是对的验算")
+    elif kind == "judge":
+        n, k, t, r = calc.get("n"), calc.get("k"), calc.get("t"), calc.get("r")
+        ok = (t, r) == divmod(n, k)
+        want = "对" if ok else "不对"
+        if q.get("answer") != want or f"{n}÷{k}＝{t}" not in prompt:
+            errors.append(f"应为 {want}")
+    elif kind == "unit":  # a 份 共 total, 求 b 份: total ÷ a × b
+        total, a, b = calc.get("total"), calc.get("a"), calc.get("b")
+        if total % a or not (2 <= a <= 9) or not all(str(x) in prompt for x in (total, a, b)):
+            return ["两步题的数不对"]
+        if fields != [str(total // a * b)]:
+            errors.append(f"应为 {total // a * b}")
+    elif kind == "twice":  # total ÷ a ÷ b
+        total, a, b = calc.get("total"), calc.get("a"), calc.get("b")
+        if total % (a * b) or not (2 <= a <= 9 and 2 <= b <= 9) or not all(str(x) in prompt for x in (total, a, b)):
+            return ["连除题的数不对"]
+        if fields != [str(total // a // b)]:
+            errors.append(f"应为 {total // a // b}")
+    elif kind == "times_then":  # each × a, then ÷ b
+        each, a, b = calc.get("each"), calc.get("a"), calc.get("b")
+        if (each * a) % b or not all(str(x) in prompt for x in (each, a, b)):
+            return ["先乘后除的数不对"]
+        if fields != [str(each * a // b)]:
+            errors.append(f"应为 {each * a // b}")
+    elif kind == "formula":
+        total, a, b = calc.get("total"), calc.get("a"), calc.get("b")
+        want = f"{total}÷{a}×{b}"
+        if q.get("answer") != want:
+            errors.append(f"应为 {want}")
+        from fractions import Fraction as _F
+        ops = {"×": lambda x, y: x * y, "÷": lambda x, y: x / y, "＋": lambda x, y: x + y, "－": lambda x, y: x - y}
+        for o in q.get("options", []):
+            m = _re.fullmatch(r"(\d+)([×÷＋－])(\d+)([×÷＋－])(\d+)", str(o))
+            if not m:
+                errors.append(f"选项 {o} 格式不对")
+                continue
+            x, y, z = _F(int(m[1])), _F(int(m[3])), _F(int(m[5]))
+            first = ops[m[2]](x, y) if m[4] in "×÷" or m[2] in "×÷" else ops[m[2]](x, y)
+            val = ops[m[4]](first, z) if m[2] in "×÷" or m[4] in "＋－" else ops[m[2]](x, ops[m[4]](y, z))
+            if o != want and val == _F(total, a) * b:
+                errors.append(f"选项 {o} 也能算出得数")
+    elif kind == "first":
+        if q.get("answer") != calc.get("want"):
+            errors.append(f"应为 {calc.get('want')}")
+    else:
+        errors.append(f"未知题型 {kind}")
+    return errors
+
+
+PERIM_POLY = {"tri", "quad", "rect", "pent", "hex", "trap"}
+PERIM_NOT = {"circle", "open", "curve"}
+PERIM_CN = "零一二三四五六七八九十"
+PERIM_FACTS = {
+    "polygon_name": "多边形",
+    "nine_sides": "九边形",
+    "polygon_parts": "线段",
+    "rect_feature": "对边相等，4 个角都是直角",
+    "square_feature": "4 条边都相等，4 个角都是直角",
+    "rect_angles": "4 个",
+    "square_sides": "4 条",
+    "meaning": "周长",
+    "near": "短",
+    "equal": "不一定相等",
+    "pair_less": "少",
+    "square16": "正方形（每排 4 个，摆 4 排）",
+}
+PERIM_JUDGE = {
+    "长方形的 4 个角都是直角。": True,
+    "长方形的 4 条边都相等。": False,
+    "正方形的 4 条边都相等。": True,
+    "图形里面的线也要算进周长。": False,
+    "正方形的 4 个角都是直角。": True,
+}
+PERIM_MEASURE = {"一片树叶": "绕绳法", "数学书封面": "直接测量法"}
+
+
+def perim_boundary(cells):
+    """Unit edges of the figure squares that belong to exactly one square."""
+    n = Counter()
+    for x, y in cells:
+        for e in (("h", x, y), ("h", x, y + 1), ("v", x, y), ("v", x + 1, y)):
+            n[e] += 1
+    return {e for e, k in n.items() if k == 1}
+
+
+def perim_simple(cells, cols, rows):
+    """Figure squares are connected, inside the grid, and leave no hole (the outside is connected)."""
+    cells = {tuple(c) for c in cells}
+    if not cells or any(not (0 <= x < cols and 0 <= y < rows) for x, y in cells):
+        return False
+
+    def spread(start, pool):
+        seen, todo = {start}, [start]
+        while todo:
+            x, y = todo.pop()
+            for nb in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+                if nb in pool and nb not in seen:
+                    seen.add(nb)
+                    todo.append(nb)
+        return seen
+
+    if spread(next(iter(cells)), cells) != cells:
+        return False
+    outside = {(x, y) for x in range(-1, cols + 1) for y in range(-1, rows + 1)} - cells
+    return spread((-1, -1), outside) == outside
+
+
+def perim_lay(a, b):
+    return f"摆 {b} 排，每排 {a} 个"
+
+
+def check_perim(q):
+    """周长小卫士: answers are recomputed from the figure squares or q.calc."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    ans = q.get("answer")
+    if q.get("mode") == "edgewalk":
+        cells = q.get("cells") or []
+        if not perim_simple(cells, q.get("cols", 0), q.get("rows", 0)):
+            return ["图形的小方格要连在一起、在方格纸里、中间没有洞"]
+        if q.get("cols", 0) > 8 or q.get("rows", 0) > 7:
+            errors.append("方格纸太大，手机上点不准")
+        p = len(perim_boundary(cells))
+        if ans != p:
+            errors.append(f"周长应为 {p}")
+        if q.get("answerText") != f"描出一周 {p} 条边线，周长 {p} 厘米":
+            errors.append("answerText 和周长不一致")
+        if f"{p} 厘米" not in q.get("explanation", "") and f"{p}（厘米）" not in q.get("explanation", ""):
+            errors.append("解析里没有周长")
+        shape = q.get("shape")
+        xs, ys = [c[0] for c in cells], [c[1] for c in cells]
+        w, h = max(xs) - min(xs) + 1, max(ys) - min(ys) + 1
+        full = len(cells) == w * h
+        if (shape == "square" and w != h) or (shape == "rect" and w == h):
+            errors.append("图形和题干说的形状不一致")
+        if (shape in ("rect", "square")) != full:
+            errors.append("只有长方形、正方形是填满的")
+        if shape == "rect" and "长方形" not in q["prompt"] or shape == "square" and "正方形" not in q["prompt"]:
+            errors.append("题干和图形不一致")
+        return errors
+    if kind == "pickpoly":
+        shapes = q.get("shapes", [])
+        target = [i for i, t in enumerate(shapes) if (t in PERIM_POLY) == calc.get("want")]
+        if len(shapes) != 4 or not set(shapes) <= PERIM_POLY | PERIM_NOT or len(target) != 1:
+            return ["四个图形里要正好有一个符合题意"]
+        if ans != "ABCD"[target[0]]:
+            errors.append(f"应为 {'ABCD'[target[0]]}")
+        if ("不是" in q["prompt"]) == calc.get("want"):
+            errors.append("题干和要找的图形不一致")
+    elif kind == "sides":
+        n = calc.get("n")
+        if len(q.get("poly", [])) != n:
+            errors.append("配图的边数和题目不一致")
+        if ans != f"{PERIM_CN[n]}边形":
+            errors.append(f"应为 {PERIM_CN[n]}边形")
+    elif kind == "fact":
+        if ans != PERIM_FACTS.get(calc.get("key")):
+            errors.append(f"应为 {PERIM_FACTS.get(calc.get('key'))}")
+    elif kind == "concept":
+        if ans != PERIM_FACTS.get(calc.get("key")):
+            errors.append(f"应为 {PERIM_FACTS.get(calc.get('key'))}")
+    elif kind == "judge":
+        text = calc.get("text")
+        if text not in PERIM_JUDGE or f"判断：{text}" != q["prompt"]:
+            return ["判断题不在表里"]
+        if ans != ("对" if PERIM_JUDGE[text] else "错"):
+            errors.append("判断答案不对")
+    elif kind == "measure":
+        want = PERIM_MEASURE.get(calc.get("thing"))
+        if not want or not str(ans).startswith(want) or calc["thing"] not in q["prompt"]:
+            errors.append(f"应选 {want}")
+    elif kind == "opposite":
+        if ans != f"{calc['long']} {calc['unit']}" or f"一条长边是 {calc['long']} {calc['unit']}" not in q["prompt"]:
+            errors.append("长方形对边相等")
+    elif kind == "square_side":
+        if ans != f"都是 {calc['a']} {calc['unit']}" or f"一条边长 {calc['a']} {calc['unit']}" not in q["prompt"]:
+            errors.append("正方形每条边都相等")
+    elif kind in ("rect", "square"):
+        p = (calc["l"] + calc["w"]) * 2 if kind == "rect" else calc["a"] * 4
+        if fields != [str(p)]:
+            errors.append(f"应为 {p}")
+        if q.get("fields", [{}])[0].get("unit") != calc.get("unit"):
+            errors.append("单位不一致")
+        nums = [calc["l"], calc["w"]] if kind == "rect" else [calc["a"]]
+        if "rect" in q:
+            if q["rect"] != {"l": nums[0], "w": nums[-1], "unit": calc["unit"]}:
+                errors.append("配图和题目不一致")
+        elif not all(f"{n} {calc['unit']}" in q["prompt"] for n in nums):
+            errors.append("题干里没有这些数")
+    elif kind == "square_back":
+        if calc["p"] % 4 or fields != [str(calc["p"] // 4)] or f"周长是 {calc['p']} {calc['unit']}" not in q["prompt"]:
+            errors.append(f"应为 {calc['p'] // 4}")
+    elif kind == "rect_back":
+        w = calc["p"] // 2 - calc["l"]
+        if calc["p"] % 2 or not 0 < w < calc["l"] or fields != [str(w)]:
+            errors.append(f"应为 {w}")
+        if f"周长是 {calc['p']} {calc['unit']}，长是 {calc['l']} {calc['unit']}" not in q["prompt"]:
+            errors.append("题干和数不一致")
+    elif kind == "wall":
+        f = calc["l"] + 2 * calc["w"]
+        if fields != [str(f)] or f"长 {calc['l']} 米、宽 {calc['w']} 米，一条长边靠墙" not in q["prompt"]:
+            errors.append(f"应为 {f}")
+    elif kind in ("short", "long"):
+        n = calc["n"]
+        ps = [(n // b, b) for b in range(1, int(n ** 0.5) + 1) if n % b == 0]
+        best = min(ps, key=lambda p: p[0] - p[1]) if kind == "short" else max(ps, key=lambda p: p[0] - p[1])
+        if ans != perim_lay(*best):
+            errors.append(f"应为 {perim_lay(*best)}")
+        if not set(q.get("options", [])) <= {perim_lay(a, b) for a, b in ps}:
+            errors.append(f"选项里有 {n} 个摆不出的拼法")
+        if f"用 {n} 个" not in q["prompt"] or ("最短" if kind == "short" else "最长") not in q["prompt"]:
+            errors.append("题干和问题不一致")
+    elif kind == "grid":
+        a, b = calc["a"], calc["b"]
+        if fields != [str(2 * (a + b))] or q.get("join") != {"kind": "grid", "a": a, "b": b}:
+            errors.append(f"应为 {2 * (a + b)}")
+        if f"{a * b} 个" not in q["prompt"] or perim_lay(a, b) not in q["prompt"]:
+            errors.append("题干和拼法不一致")
+    elif kind == "pair":
+        l, w = calc["l"], calc["w"]
+        want = 2 * (l + 2 * w) if calc["ask"] == "perim" else 2 * l
+        if fields != [str(want)] or q.get("join") != {"kind": "pair", "l": l, "w": w}:
+            errors.append(f"应为 {want}")
+        if f"长 {l} 厘米、宽 {w} 厘米" not in q["prompt"] or l <= w:
+            errors.append("题干和配图不一致")
+    else:
+        errors.append(f"未知题型 {kind}")
+    return errors
+
+
+# ---- symmove / 对称平移旋转 (三年级下册 第一单元 生活中的运动现象) ----
+# foldaxis: q.shape.pts (a polygon in a 100 box) and q.lines (segments [x1, y1, x2, y2]); the answer is recomputed by
+# reflecting the polygon across every line, and every real 对称轴 of the polygon must be among the lines.
+# movesort: q.items texts looked up in SYMMOVE_MOTION. Choice questions are recomputed from their figure or tables.
+SYMMOVE_CIRC = "①②③④⑤⑥⑦⑧"
+SYMMOVE_MOTION = {
+    "电梯上下运动": "p", "拉开抽屉": "p", "升国旗": "p", "缆车沿着钢索运动": "p", "火车在笔直的铁轨上行驶": "p",
+    "传送带上的箱子": "p", "小朋友从滑梯上滑下来": "p", "推着购物车往前走": "p",
+    "摩天轮的运动": "r", "钟表的指针走动": "r", "直升机螺旋桨的运动": "r", "汽车方向盘的运动": "r", "电风扇扇叶的运动": "r",
+    "齿轮的运动": "r", "拧开水龙头": "r", "推开教室的门": "r",
+}
+SYMMOVE_KIND = {"p": "平移", "r": "旋转"}
+SYMMOVE_CHAR = {
+    "中": True, "田": True, "山": True, "土": True, "王": True, "工": True, "日": True, "目": True, "大": True, "天": True,
+    "木": True, "米": True, "品": True, "十": True,
+    "我": False, "的": False, "你": False, "他": False, "好": False, "学": False, "飞": False, "认": False, "长": False, "乐": False,
+}
+SYMMOVE_LETTER = {"A": True, "H": True, "M": True, "T": True, "U": True, "V": True, "W": True, "X": True, "O": True, "E": True,
+                  "F": False, "G": False, "J": False, "L": False, "N": False, "P": False, "Q": False, "R": False, "S": False, "Z": False}
+SYMMOVE_DIGIT = {"0": True, "3": True, "8": True, "2": False, "4": False, "5": False, "6": False, "7": False, "9": False}
+SYMMOVE_FACTS = {
+    "s-def": ("轴对称图形", ["平移图形", "旋转图形", "封闭图形"]),
+    "s-axis": ("对称轴", ["中心线", "边线", "平行线"]),
+    "s-tf-para": ("不对", ["对"]),
+    "s-tf-rectdiag": ("不对", ["对"]),
+    "s-rect-n": ("2 条", ["1 条", "4 条", "没有"]),
+    "s-sq-n": ("4 条", ["2 条", "1 条", "8 条"]),
+    "t-def": ("平移", ["旋转", "对称", "翻转"]),
+    "t-what": ("位置", ["形状", "大小", "方向"]),
+    "t-tf-shape": ("对", ["不对"]),
+    "t-tf-dir": ("不对", ["对"]),
+    "t-count": ("找一个对应点，数它移动了几格", ["数两个图形中间空了几格", "数图形占了几格", "数图形有几条边"]),
+    "t-line": ("沿直线运动", ["绕着一个点转动", "对折", "原地不动"]),
+    "r-def": ("旋转", ["平移", "对称", "滑动"]),
+    "r-change": ("方向和位置", ["形状", "大小", "形状和大小"]),
+    "r-tf-size": ("对", ["不对"]),
+    "r-tf-dir": ("不对", ["对"]),
+    "r-same": ("形状和大小都不变", ["方向都不变", "位置都不变", "都是沿直线运动"]),
+    "r-diff": ("平移沿直线运动，旋转绕一个点或轴转动", ["平移会改变形状，旋转不会", "旋转沿直线运动，平移绕点转动", "没有不同"]),
+}
+SYMMOVE_FACT_CAT = {"s": "symmetric", "t": "translate", "r": "rotate"}
+
+
+def symmove_reflect(p, a, b):
+    import math
+    (x, y), (x1, y1), (x2, y2) = p, a, b
+    dx, dy = x2 - x1, y2 - y1
+    t = ((x - x1) * dx + (y - y1) * dy) / (dx * dx + dy * dy)
+    return (2 * (x1 + t * dx) - x, 2 * (y1 + t * dy) - y)
+
+
+def symmove_is_axis(pts, a, b, tol=0.8):
+    import math
+    return all(min(math.hypot(r[0] - q[0], r[1] - q[1]) for q in pts) <= tol for r in (symmove_reflect(p, a, b) for p in pts))
+
+
+def symmove_same_line(l1, l2):
+    import math
+    (a, b), (c, d) = l1, l2
+    ux, uy, vx, vy = b[0] - a[0], b[1] - a[1], d[0] - c[0], d[1] - c[1]
+    lu, lv = math.hypot(ux, uy), math.hypot(vx, vy)
+    if abs(ux * vy - uy * vx) > 0.03 * lu * lv:
+        return False
+    return abs((c[0] - a[0]) * uy - (c[1] - a[1]) * ux) / lu < 1.5
+
+
+def symmove_axes(pts):
+    """every 对称轴 of the polygon: an axis passes through the vertex centre and a vertex or an edge midpoint."""
+    import math
+    n = len(pts)
+    g = (sum(p[0] for p in pts) / n, sum(p[1] for p in pts) / n)
+    cands = [tuple(p) for p in pts] + [((pts[i][0] + pts[(i + 1) % n][0]) / 2, (pts[i][1] + pts[(i + 1) % n][1]) / 2) for i in range(n)]
+    out = []
+    for c in cands:
+        if math.hypot(c[0] - g[0], c[1] - g[1]) >= 1 and symmove_is_axis(pts, g, c) and not any(symmove_same_line((g, c), o) for o in out):
+            out.append((g, c))
+    return out
+
+
+def symmove_seg(s):
+    return ((s[0], s[1]), (s[2], s[3]))
+
+
+def symmove_symmetric(pts):
+    return bool(symmove_axes(pts))
+
+
+def check_symmove(q):
+    errors = []
+    cat, mode, calc = q.get("category"), q.get("mode"), q.get("calc", {})
+    if mode == "foldaxis":
+        pts, lines = q["shape"]["pts"], q["lines"]
+        if not 4 <= len(lines) <= 8:
+            errors.append("找对称轴要画 4—8 条线")
+        segs = [symmove_seg(s) for s in lines]
+        want = [i for i, s in enumerate(segs) if symmove_is_axis(pts, *s)]
+        if q.get("answer") != want:
+            errors.append(f"对称轴应是 {want}，题里是 {q.get('answer')}")
+        for ax in symmove_axes(pts):
+            if not any(symmove_same_line(ax, s) for s in segs):
+                errors.append("图形有一条对称轴没有画出来")
+        for i in range(len(segs)):
+            for j in range(i):
+                if symmove_same_line(segs[i], segs[j]):
+                    errors.append("有两条线重合")
+        text = f"对称轴是 {'、'.join(SYMMOVE_CIRC[i] for i in want)}，共 {len(want)} 条" if want else "没有对称轴"
+        if q.get("answerText") != text:
+            errors.append(f"answerText 应为“{text}”")
+    elif mode == "movesort":
+        items = q.get("items", [])
+        if not 4 <= len(items) <= 6:
+            errors.append("分一分要 4—6 张卡片")
+        want = [SYMMOVE_MOTION.get(it["t"]) for it in items]
+        if None in want:
+            errors.append("有卡片不在平移/旋转表里")
+        elif q.get("answer") != want or len(set(want)) != 2:
+            errors.append(f"分类答案应为 {want}（两类都要有）")
+        else:
+            text = "；".join(f"{SYMMOVE_KIND[k]}：" + "、".join(it["t"] for it, w in zip(items, want) if w == k) for k in "pr")
+            if q.get("answerText") != text:
+                errors.append(f"answerText 应为“{text}”")
+    elif mode == "fill":
+        if calc.get("kind") != "grid":
+            errors.append("未知的填空题")
+        else:
+            errors += symmove_grid(q)
+            if q["fields"][0]["answer"] != str(calc.get("n")):
+                errors.append("平移格数答案不对")
+    else:
+        kind = calc.get("kind")
+        if kind in ("row", "foldrow"):
+            items = q["fig"]["items"]
+            if kind == "row":
+                flags = [symmove_symmetric(it["pts"]) for it in items]
+                good = [i for i, f in enumerate(flags) if f == (calc.get("ask") == "is")]
+            else:
+                good = [i for i, it in enumerate(items) if symmove_is_axis(it["pts"], *symmove_seg(it["seg"]))]
+            if len(good) != 1:
+                errors.append(f"图里符合要求的应恰好 1 个，现在 {len(good)} 个")
+            elif q.get("answer") != "ABCD"[good[0]]:
+                errors.append(f"答案应为 {'ABCD'[good[0]]}")
+        elif kind in ("char", "letter", "digit"):
+            table = {"char": SYMMOVE_CHAR, "letter": SYMMOVE_LETTER, "digit": SYMMOVE_DIGIT}[kind]
+            want = calc.get("ask") == "is"
+            good = [o for o in q["options"] if table.get(o) == want]
+            if any(o not in table for o in q["options"]) or good != [q.get("answer")]:
+                errors.append("轴对称字符题的答案不唯一或不对")
+        elif kind == "fact":
+            fid = calc.get("fact")
+            if fid not in SYMMOVE_FACTS:
+                errors.append("未知的知识点题")
+            else:
+                ans, ds = SYMMOVE_FACTS[fid]
+                if q.get("answer") != ans or set(q["options"]) - {ans} - set(ds):
+                    errors.append("知识点题答案或选项不对")
+                if cat != SYMMOVE_FACT_CAT[fid[0]]:
+                    errors.append("知识点题分类不对")
+        elif kind == "life":
+            w = calc.get("want")
+            good = [o for o in q["options"] if SYMMOVE_MOTION.get(o) == w]
+            if any(o not in SYMMOVE_MOTION for o in q["options"]) or good != [q.get("answer")]:
+                errors.append("平移/旋转现象题答案不唯一或不对")
+            if q.get("prompt") != f"下面哪个是{SYMMOVE_KIND.get(w)}现象？":
+                errors.append("题干和要找的运动不一致")
+        elif kind == "grid":
+            errors += symmove_grid(q)
+            want = f"向{calc['dir']}平移 {calc['n']} 格"
+            if q.get("answer") != want:
+                errors.append(f"答案应为“{want}”")
+        else:
+            errors.append(f"未知题型 {kind}")
+    return errors
+
+
+def symmove_grid(q):
+    errors = []
+    f, calc = q["fig"], q["calc"]
+    ux, uy = {"右": (1, 0), "左": (-1, 0), "上": (0, -1), "下": (0, 1)}[calc["dir"]]
+    n = calc["n"]
+    if len(f["from"]) != len(f["to"]) or any(t != [a + ux * n, b + uy * n] for (a, b), t in zip(f["from"], f["to"])):
+        errors.append("图形②不是图形①按题里的方向和格数平移得到的")
+    allp = f["from"] + f["to"]
+    if min(p[0] for p in allp) < 0 or min(p[1] for p in allp) < 0 or max(p[0] for p in allp) > f["cols"] or max(p[1] for p in allp) > f["rows"]:
+        errors.append("图形超出方格纸")
+    span = (max(p[0] for p in f["from"]) - min(p[0] for p in f["from"])) if ux else (max(p[1] for p in f["from"]) - min(p[1] for p in f["from"]))
+    if n <= span:
+        errors.append("两个图形重叠了，平移格数要大于图形的宽")
+    return errors
+
+
 MODE_CHECKS = {
     "outfit": check_outfit,
     "angles": check_angles,
@@ -6350,6 +7553,13 @@ MODE_CHECKS = {
     "shop": check_shop,
     "decimals": check_decimals,
     "bignum": check_bignum,
+    "symmove": check_symmove,
+    "perim": check_perim,
+    "div1": check_div1,
+    "tally": check_tally,
+    "decimal3": check_decimal3,
+    "calendar": check_calendar,
+    "cover": check_cover,
     "add10k": check_add10k,
     "approx": check_approx,
     "multdiv": check_multdiv,

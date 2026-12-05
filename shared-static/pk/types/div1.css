@@ -1,0 +1,11 @@
+/* 除法小竖式 (types/div1.js). Sizes in rem, so 投屏 scales them with the page. */
+.q-div1 { --div1-col: 2.75rem; }
+.div1-sheet { display: grid; grid-auto-rows: auto; column-gap: 0; row-gap: 0.25rem; align-items: center; width: fit-content; margin: 0.25rem auto 0.5rem; padding: 0.625rem 1.25rem 0.75rem 0.75rem; background: white; border: 1px solid #dfe6d8; border-radius: 14px; font-size: 1.625rem; font-weight: 700; color: #34433a; }
+.div1-divisor { justify-self: end; padding-right: 0.375rem; }
+.div1-dividend { display: flex; border-top: 3px solid #34433a; border-left: 3px solid #34433a; border-top-left-radius: 0.75rem 0.5rem; padding-top: 0.125rem; }
+.div1-digit { display: inline-block; width: var(--div1-col); text-align: center; }
+.div1-box { display: flex; justify-content: space-around; align-items: center; min-width: 0; width: calc(100% - 0.25rem); margin: 0 0.125rem; min-height: 2.5rem; padding: 0; font-size: 1.5rem; }
+.div1-slot { flex: 1 1 0; text-align: center; min-width: 0; }
+.div1-line { display: block; height: 3px; margin: 0 0.125rem; background: #34433a; border-radius: 2px; }
+.div1-step { margin: 0 0 0.5rem; text-align: center; color: #8a5a00; font-size: 0.9375rem; font-weight: 700; }
+@media (max-width: 380px) { .q-div1 { --div1-col: 2.5rem; } }
