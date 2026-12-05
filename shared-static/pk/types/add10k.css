@@ -1,0 +1,32 @@
+/* 万以内加减法 (types/add10k.js). Sizes in rem, so 投屏 scales them with the page. */
+.add10k-sheet { width: fit-content; margin: 0.25rem auto 0.5rem; padding: 0.5rem 1rem 0.75rem 0.5rem; border-radius: 14px;
+  border: 1px solid #dfe6d8; background: white; }
+.add10k-row { display: grid; grid-template-columns: 2.25rem repeat(3, 3.25rem); justify-items: center; align-items: center; }
+.add10k-cell { display: inline-grid; place-items: center; width: 2.75rem; height: 3.125rem; font-size: 2.125rem; font-weight: 700;
+  color: #34433a; font-variant-numeric: tabular-nums; }
+.add10k-cell.op { width: 2rem; color: #5d6a61; }
+.add10k-cell.tag { height: 1.75rem; font-size: 0.8125rem; font-weight: 400; color: #8a968f; }
+.add10k-cell.small { height: 1.75rem; }
+.add10k-row:first-child { border-bottom: 1px dashed #dfe6d8; margin-bottom: 0.125rem; }
+.add10k-line { height: 3px; margin: 0.125rem 0 0.25rem 0.25rem; border-radius: 2px; background: #34433a; }
+
+.add10k-mark { display: inline-grid; place-items: center; width: 1.875rem; height: 1.75rem; padding: 0; border-radius: 8px;
+  border: 2px dashed #9bb8e0; background: #f4f8fd; color: #d0492f; font-size: 1.25rem; font-weight: 700; line-height: 1; cursor: pointer; }
+.add10k-mark.carry { justify-self: start; margin-left: 0.125rem; }
+.add10k-mark.borrow { font-size: 1.75rem; }
+.add10k-mark.on { border-style: solid; border-color: #e9b949; background: #fffaf0; }
+.add10k-mark:disabled { cursor: default; opacity: 1; color: #d0492f; }
+.add10k-mark.right { border: 2px solid #3c8a4f; background: #e6f4e8; }
+.add10k-mark.wrong { border: 2px solid #c0392b; background: #fbe9e7; }
+
+.add10k-ans { display: inline-grid; place-items: center; width: 2.875rem; height: 3.25rem; padding: 0; border-radius: 10px;
+  border: 2px solid #d5deca; background: #fbfcf8; color: #34433a; font-size: 2.125rem; font-weight: 700; cursor: pointer; }
+.add10k-ans.thousand { border-style: dashed; }
+.add10k-ans.active { border-color: #e9b949; border-style: solid; box-shadow: 0 0 0 3px #f7e3a8; background: #fffaf0; }
+.add10k-ans:disabled { cursor: default; opacity: 1; color: #34433a; }
+.add10k-ans.right { border-color: #3c8a4f; background: #e6f4e8; }
+.add10k-ans.wrong { border-color: #c0392b; background: #fbe9e7; }
+
+.add10k-tip { margin: 0 auto 0.625rem; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+.add10k-pad { margin-top: 0.25rem; }
+.q-fill .add10k-sheet, .q-choice .add10k-sheet { margin-bottom: 0.75rem; }

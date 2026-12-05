@@ -5431,6 +5431,918 @@ def check_tangram(q):
     return errors
 
 
+CLOCK_SEC = {"时": 3600, "分": 60, "秒": 1}
+CLOCK_FACTS = {"big": 12, "small": 5, "all": 60, "hands": 3, "fastest": "秒针", "short": "时针"}
+CLOCK_MOVE = {("时针", "大格"): 1, ("时针", "圈"): 12, ("分针", "小格"): 1, ("分针", "大格"): 5, ("分针", "圈"): 60,
+              ("秒针", "小格"): 1, ("秒针", "大格"): 5, ("秒针", "圈"): 60}
+CLOCK_HAND_UNIT = {"时针": "时", "分针": "分", "秒针": "秒"}
+
+
+def clock_text(h, m):
+    return f"{h} 时 {m} 分" if m else f"{h} 时"
+
+
+def clock_where(h, m):
+    if m == 0:
+        return f"时针指着 {h}，分针指着 12"
+    hour = f"时针刚过 {h}，在 {h} 和 {h % 12 + 1} 之间"
+    if m % 5 == 0:
+        return f"{hour}，分针指着 {m // 5}（{m} 分）"
+    return f"{hour}，分针指着 {m // 5 or 12} 后面第 {m % 5} 小格（{m} 分）"
+
+
+def check_clock(q):
+    """钟表小管家: every answer is recomputed from the times and quantities stored in the question."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+
+    def ok_time(h, m):
+        return isinstance(h, int) and isinstance(m, int) and 1 <= h <= 12 and 0 <= m <= 59
+
+    if q.get("mode") == "hands":
+        h, m = q.get("h"), q.get("m")
+        if not ok_time(h, m) or (h, m) == (12, 0):
+            return ["拨钟的时间要在 1—12 时、0—59 分之间，而且不能是开始的 12 时"]
+        if clock_text(h, m) not in q["prompt"] and f"{h}:{m:02d}" not in q["prompt"]:
+            errors.append("题干里没有要拨的时间")
+        if q.get("answerText") != f"{clock_text(h, m)}：{clock_where(h, m)}":
+            errors.append("answerText 和要拨的时间不一致")
+        return errors
+    if q.get("mode") not in (None, "fill"):
+        return [f"未知 mode {q.get('mode')}"]
+    if kind == "read":
+        h, m = calc.get("h"), calc.get("m")
+        if not ok_time(h, m):
+            return ["时间不合理"]
+        if q.get("figure") != "clock-face" or q.get("clock") != {"h": h, "m": m}:
+            errors.append("钟面配图和时间不一致")
+        if q.get("mode") == "fill":
+            if fields != [str(h), str(m)]:
+                errors.append(f"应填 {h} 时 {m} 分")
+        elif q.get("answer") != clock_text(h, m):
+            errors.append(f"答案应为 {clock_text(h, m)}")
+    elif kind == "digital":
+        h, m = calc["h"], calc["m"]
+        if f"{h}:{m:02d}" not in q["prompt"] or q.get("answer") != clock_text(h, m):
+            errors.append(f"{h}:{m:02d} 应是 {clock_text(h, m)}")
+    elif kind == "fact":
+        want = CLOCK_FACTS.get(calc.get("key"))
+        got = fields[0] if q.get("mode") == "fill" else q.get("answer")
+        if want is None or str(got) != str(want):
+            errors.append(f"钟面知识答案应为 {want}")
+    elif kind == "unit":
+        if q.get("answer") != calc.get("unit") or sorted(q.get("options", [])) != sorted(CLOCK_SEC):
+            errors.append("时间单位答案或选项不对")
+    elif kind == "conv":
+        n, a, b = calc["n"], calc["from"], calc["to"]
+        want = n * CLOCK_SEC[a] / CLOCK_SEC[b]
+        if want != int(want) or fields != [str(int(want))] or f"{n} {a}＝" not in q["prompt"]:
+            errors.append(f"{n} {a} 应是 {want} {b}")
+    elif kind == "move":
+        hand, step, n = calc["hand"], calc["step"], calc["n"]
+        per = CLOCK_MOVE.get((hand, step))
+        if per is None or fields != [str(per * n)] or q["fields"][0].get("unit") != CLOCK_HAND_UNIT[hand]:
+            errors.append(f"{hand}走 {n} {step}的答案不对")
+        if hand not in q["prompt"]:
+            errors.append("题干和指针不一致")
+    elif kind == "cmp":
+        (x, ux), (y, uy) = calc["a"], calc["b"]
+        sa, sb = x * CLOCK_SEC[ux], y * CLOCK_SEC[uy]
+        want = ">" if sa > sb else "<" if sa < sb else "="
+        if q.get("answer") != want or not q["prompt"].startswith(f"{x} {ux} ○ {y} {uy}"):
+            errors.append(f"比较应为 {want}")
+    elif kind == "elapsed":
+        (h1, m1), (h2, m2) = calc["from"], calc["to"]
+        want = (h2 * 60 + m2) - (h1 * 60 + m1)
+        if not 0 < want <= 60 or fields != [str(want)]:
+            errors.append(f"经过时间应为 {want} 分")
+        if f"{h1}:{m1:02d}" not in q["prompt"] or f"{h2}:{m2:02d}" not in q["prompt"]:
+            errors.append("题干里的时间和算式不一致")
+    elif kind == "sweep":
+        a, b = calc["a"], calc["b"]
+        if fields != [str(((b - a) % 12) * 5)] or f"从 {a} 走到 {b}" not in q["prompt"]:
+            errors.append("分针走过的时间不对")
+    elif kind == "hours":
+        a, b = calc["a"], calc["b"]
+        if fields != [str(b - a)] or not (f"{a} 时" in q["prompt"] and f"{b} 时" in q["prompt"]):
+            errors.append("经过几时不对")
+    elif kind == "end":
+        (h, m0), add = calc["from"], calc["add"]
+        e = m0 + add
+        if e > 59 or q.get("answer") != clock_text(h, e) or clock_text(h, m0) not in q["prompt"] or f"{add} 分" not in q["prompt"]:
+            errors.append(f"结束时间应为 {clock_text(h, e)}")
+    else:
+        errors.append(f"未知题型 {kind}")
+    return errors
+
+
+def remain_ok(n, k):
+    """表内有余数的除法: divisor 2–9, quotient 1–9, remainder 1..k-1."""
+    return isinstance(n, int) and isinstance(k, int) and 2 <= k <= 9 and 1 <= n // k <= 9 and n % k >= 1
+
+
+REMAIN_STEPS = ["商：试商", "乘：除数和商相乘", "减：被除数减去积", "比：余数和除数比一比"]
+
+
+def check_remain(q):
+    """余数小管家: every division is a 表内 division with a remainder; answers recomputed from q.calc / q fields."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    prompt = q.get("prompt", "")
+    mode = q.get("mode")
+    if mode in ("remain", "longdiv"):
+        n, k = q.get("total"), q.get("n")
+        if not remain_ok(n, k):
+            return [f"{n}÷{k} 不是表内有余数的除法"]
+        t, r = n // k, n % k
+        if calc.get("n") != n or calc.get("k") != k:
+            errors.append("calc 和题目里的数不一致")
+        if mode == "remain":
+            if q.get("kind") not in ("plates", "groups") or kind != q.get("kind"):
+                errors.append("kind 应为 plates 或 groups")
+            if not (n <= 32 and k <= 6):
+                errors.append("分一分的东西太多，屏幕放不下")
+            if q.get("kind") == "plates" and q.get("holder") not in ("plate", "kid", "box"):
+                errors.append("holder 不对")
+            want = f"{n}÷{k}＝{t}……{r}"
+            if not str(q.get("answerText", "")).endswith(want):
+                errors.append(f"answerText 应以“{want}”结尾")
+            lead = f"平均分给 {k} " if q.get("kind") == "plates" else f"每 {k} "
+            if not prompt.startswith(f"{n} ") or lead not in prompt:
+                errors.append("题干和算式对不上")
+        else:
+            want = f"商 {t}，{k}×{t}＝{k * t}，{n}－{k * t}＝{r}：{n}÷{k}＝{t}……{r}"
+            if q.get("answerText") != want:
+                errors.append(f"answerText 应为 {want}")
+            if f"{n}÷{k}" not in prompt or n < 10:
+                errors.append("题干和算式对不上")
+        return errors
+    if kind in ("div", "up", "down", "share"):
+        n, k = calc.get("n"), calc.get("k")
+        if not remain_ok(n, k):
+            return [f"{n}÷{k} 不是表内有余数的除法"]
+        t, r = n // k, n % k
+        want = {"div": [t, r], "up": [t + 1], "down": [t], "share": [t, r]}[kind]
+        if fields != [str(x) for x in want]:
+            errors.append(f"应为 {want}")
+        if kind == "div" and f"{n}÷{k}＝（　）……（　）" not in prompt:
+            errors.append("题干和算式对不上")
+        if kind != "div" and not (str(n) in prompt and str(k) in prompt):
+            errors.append("题干里没有这两个数")
+        if kind == "up" and "至少" not in prompt or kind == "down" and "最多" not in prompt:
+            errors.append("题干没有说“至少”或“最多”")
+        if f"{n}÷{k}＝{t}……{r}" not in q.get("answerText", ""):
+            errors.append("answerText 和算式不一致")
+    elif kind == "maxrem":
+        k = calc.get("k")
+        if fields != [str(k - 1)] or f"除数是 {k}，" not in prompt:
+            errors.append(f"应为 {k - 1}")
+    elif kind in ("maxdividend", "mindividend"):
+        k, t = calc.get("k"), calc.get("t")
+        if f"（　）÷{k}＝{t}……（　）" not in prompt or not (2 <= k <= 9 and 1 <= t <= 9):
+            errors.append("题干和算式对不上")
+        want = [str(k - 1), str(k * t + k - 1)] if kind == "maxdividend" else [str(k * t + 1)]
+        if fields != want:
+            errors.append(f"应为 {want}")
+    elif kind == "minrem":
+        if fields != ["1"]:
+            errors.append("最小的余数是 1")
+    elif kind == "fact":
+        if q.get("answer") != "余数一定比除数小":
+            errors.append("应为 余数一定比除数小")
+    elif kind == "wrong":
+        k, t, r = calc.get("k"), calc.get("t"), calc.get("r")
+        want = f"{k * t + r}÷{k}＝{t}……{r}"
+        if r < k or q.get("answer") != want:
+            errors.append(f"写错的算式应为 {want}")
+        for o in q.get("options", []):
+            if o == want:
+                continue
+            import re as _re
+            m = _re.fullmatch(r"(\d+)÷(\d+)＝(\d+)……(\d+)", str(o))
+            if not m:
+                errors.append(f"选项 {o} 格式不对")
+                continue
+            a, b, c, d = map(int, m.groups())
+            if not (b * c + d == a and 0 < d < b):
+                errors.append(f"选项 {o} 也是错的")
+    elif kind == "step":
+        i = calc.get("i")
+        if q.get("answer") != REMAIN_STEPS[i] or f"第{'一二三四'[i]}步" not in prompt:
+            errors.append(f"应为 {REMAIN_STEPS[i]}")
+    elif kind == "cmprem":
+        (n1, k1), (n2, k2) = calc.get("a"), calc.get("b")
+        if not (remain_ok(n1, k1) and remain_ok(n2, k2)):
+            return ["不是表内有余数的除法"]
+        r1, r2 = n1 % k1, n2 % k2
+        want = "＞" if r1 > r2 else "＜" if r1 < r2 else "＝"
+        if q.get("answer") != want:
+            errors.append(f"应为 {want}")
+        if f"{n1}÷{k1} 的余数 ○ {n2}÷{k2} 的余数" not in prompt:
+            errors.append("题干和算式对不上")
+    elif kind == "pattern":
+        n, names = calc.get("n"), calc.get("names", [])
+        k = len(names)
+        if not remain_ok(n, k) or len(q.get("pattern", {}).get("items", [])) != k:
+            return ["规律题的数不对"]
+        if q.get("answer") != names[n % k - 1]:
+            errors.append(f"应为 {names[n % k - 1]}")
+        if f"第 {n} 个" not in prompt:
+            errors.append("题干和算式对不上")
+    else:
+        errors.append(f"未知题型 {kind}")
+    return errors
+
+
+ABACUS_D = "零一二三四五六七八九"
+ABACUS_PL = ["千", "百", "十", ""]
+ABACUS_NAMES = ["千位", "百位", "十位", "个位"]
+ABACUS_CNT = ["千", "百", "十", "一"]
+
+
+def abacus_digits(n):
+    return [n // 1000 % 10, n // 100 % 10, n // 10 % 10, n % 10]
+
+
+def abacus_read(n):
+    """万以内数的读法: from the highest place; one 零 for one or more middle zeros; trailing zeros not read."""
+    if n == 10000:
+        return "一万"
+    if n == 0:
+        return "零"
+    ds = abacus_digits(n)
+    i = next(k for k, d in enumerate(ds) if d)
+    if i == 2 and ds[2] == 1:
+        return "十" + (ABACUS_D[ds[3]] if ds[3] else "")
+    out, zero = "", False
+    for k in range(i, 4):
+        if ds[k] == 0:
+            zero = True
+        else:
+            out += ("零" if zero else "") + ABACUS_D[ds[k]] + ABACUS_PL[k]
+            zero = False
+    return out
+
+
+def abacus_made_of(n):
+    parts = [f"{d} 个{ABACUS_CNT[k]}" for k, d in enumerate(abacus_digits(n)) if d]
+    return parts[0] if len(parts) == 1 else "、".join(parts[:-1]) + "和 " + parts[-1]
+
+
+def abacus_rods(n):
+    out = []
+    for k, d in enumerate(abacus_digits(n)):
+        how = "不拨" if d == 0 else f"拨 {d} 颗下珠" if d < 5 else "拨 1 颗上珠" if d == 5 else f"拨 1 颗上珠和 {d - 5} 颗下珠"
+        out.append(ABACUS_NAMES[k] + how)
+    return "，".join(out)
+
+
+def abacus_nice(n):
+    """numbers whose reading is asked or given never have 2 in 千位/百位 (二千 / 两千 both heard)"""
+    s = str(n)
+    return not (len(s) >= 3 and "2" in s[: len(s) - 2])
+
+
+ABACUS_FACTS = {"最小的两位数是几？": 10, "最大的两位数是几？": 99, "最小的三位数是几？": 100, "最大的三位数是几？": 999,
+                "最小的四位数是几？": 1000, "最大的四位数是几？": 9999, "最小的五位数是几？": 10000, "最大的五位数是几？": 99999,
+                "最大的三位数添上 1 是几？": 1000, "最大的四位数添上 1 是几？": 10000, "最小的四位数和最大的三位数相差几？": 1,
+                "10 个一百是多少？": 1000, "10 个一千是多少？": 10000, "多少个一百是一千？": 10, "4 个千是多少？": 4000}
+ABACUS_CHOICES = {"算盘中间把上珠和下珠隔开的横木叫什么？": "梁", "算盘上穿珠子的一根一根竖杆叫什么？": "档",
+                  "算盘上，一颗上珠表示几？": "5", "算盘上，一颗下珠表示几？": "1", "算盘由框、梁、档、上珠和什么组成？": "下珠",
+                  "从右边起，第三位是什么位？": "百位", "从右边起，第五位是什么位？": "万位"}
+
+
+def check_abacus(q):
+    """算盘数万千: every answer is recomputed from q.calc (readings by abacus_read)."""
+    errors, calc, mode = [], q.get("calc") or {}, q.get("mode")
+    kind, p, n = calc.get("kind"), q.get("prompt", ""), calc.get("n")
+    nums = lambda: [f["answer"] for f in q.get("fields", [])]
+    want = lambda *xs: nums() == [str(x) for x in xs] or errors.append(f"填空答案应为 {xs}，现为 {nums()}")
+    if mode == "abacus":
+        if not isinstance(n, int) or not 1 <= n <= 9999 or q.get("target") != n:
+            return [f"算盘题的数不对：{n} / {q.get('target')}"]
+        if kind == "digits":
+            ok = p == f"在算盘上拨出 {n}。"
+        elif kind == "words":
+            ok = p == f"在算盘上拨出“{abacus_read(n)}”。" and abacus_nice(n)
+        elif kind == "makeup":
+            ok = p == f"拨出由 {abacus_made_of(n)}组成的数。"
+        else:
+            return [f"未知的算盘题：{kind}"]
+        if not ok:
+            errors.append("题干和要拨的数对不上")
+        if q.get("answerText") != f"拨出 {n}：{abacus_rods(n)}":
+            errors.append("answerText 不对")
+        return errors
+    if mode == "fill":
+        if kind == "frame":
+            if q.get("figure") != "abacus-frame" or q.get("abacus") != abacus_digits(n) or not 1 <= n <= 9999:
+                errors.append("算盘图和数对不上")
+            want(n)
+        elif kind == "write":
+            if p != f"“{abacus_read(n)}”写作几？" or not abacus_nice(n):
+                errors.append("题干读法不对")
+            want(n)
+        elif kind == "make":
+            if p != f"{abacus_made_of(n)}组成的数是几？":
+                errors.append("题干的组成不对")
+            want(n)
+        elif kind == "split":
+            if not p.startswith(f"{n} 由"):
+                errors.append("题干的数不对")
+            ds = abacus_digits(n)
+            ks = [k for k in range(4) if ds[k]]
+            want(*[ds[k] for k in ks])
+            if [f.get("unit") for f in q.get("fields", [])] != [f"个{ABACUS_CNT[k]}" for k in ks]:
+                errors.append("计数单位不对")
+        elif kind in ("unit", "fact"):
+            if ABACUS_FACTS.get(p) != calc.get("value"):
+                errors.append("事实不对")
+            want(calc.get("value"))
+        else:
+            errors.append(f"未知的填空题：{kind}")
+        return errors
+    # choice
+    ans = str(q.get("answer"))
+    opts = [str(o) for o in q.get("options", [])]
+    if len(opts) < 3 or len(set(opts)) != len(opts) or ans not in opts:
+        errors.append("选项不对")
+    if kind == "read":
+        exp = abacus_read(n)
+        if p != f"{n} 读作什么？" or not abacus_nice(n):
+            errors.append("题干的数不对")
+        if len({o for o in opts}) != len(opts):
+            errors.append("读法选项重复")
+    elif kind == "write_choice":
+        exp = str(n)
+        if p != f"“{abacus_read(n)}”写作哪个数？" or not abacus_nice(n):
+            errors.append("题干读法不对")
+        if sum(1 for o in opts if o.isdigit() and abacus_read(int(o)) == abacus_read(n)) != 1:
+            errors.append("有别的选项读法一样")
+    elif kind in ("nozero", "onezero"):
+        ns = calc.get("ns") or []
+        if sorted(opts) != sorted(map(str, ns)):
+            errors.append("选项和数对不上")
+        hit = [x for x in ns if ("零" in abacus_read(x)) == (kind == "onezero")]
+        if len(hit) != 1:
+            return errors + [f"符合的数不唯一：{hit}"]
+        exp = str(hit[0])
+    elif kind == "digit":
+        k = calc.get("k")
+        d = abacus_digits(n)[k]
+        if str(n).count(str(d)) != 1 or p != f"{n} 里的“{d}”表示什么？":
+            errors.append("数字在这个数里不唯一或题干不对")
+        exp = f"{d} 个{ABACUS_CNT[k]}"
+    elif kind == "fact":
+        exp = ABACUS_CHOICES.get(p)
+        if exp is None:
+            return errors + ["未知的算盘／数位题"]
+    else:
+        return errors + [f"未知的选择题：{kind}"]
+    if ans != exp:
+        errors.append(f"答案应为 {exp}，现为 {ans}")
+    return errors
+
+
+MULTDIV_WHICH = {"each_total": "乘法", "times": "乘法", "share": "除法", "contain": "除法", "ratio": "除法", "base": "除法"}
+MULTDIV_MEANS = {"n": "相同加数的个数", "b": "相同的加数"}
+MULTDIV_RULES = {"记忆口诀：求“多少”用乘法，求“几倍”用（　）。": "除法", "题目里有“平均分成……份”，一般用什么方法？": "除法",
+                 "“每……一共……”、“几个几”的问题，一般用什么方法？": "乘法"}
+MULTDIV_FACTS = {"0 乘任何数，得数是多少？": "0", "1 乘任何数，得数是多少？": "这个数本身",
+                 "任何数除以 1，得数是多少？": "这个数本身", "0 除以任何不是 0 的数，得数是多少？": "0"}
+
+
+def multdiv_nums(text):
+    import re
+    return [int(n) for n in re.findall(r"\d+", text)]
+
+
+def multdiv_value(expr):
+    """a×b or a÷b (exact) → int, else None"""
+    import re
+    m = re.fullmatch(r"(\d+)([×÷＋－])(\d+)", expr)
+    if not m:
+        return None
+    a, s, b = int(m.group(1)), m.group(2), int(m.group(3))
+    if s == "×":
+        return a * b
+    if s == "÷":
+        return a // b if b and a % b == 0 else None
+    return a + b if s == "＋" else a - b
+
+
+def multdiv_solve(expr):
+    """values 0..81 for □ that make expr (like □×7＝0) true"""
+    left, right = expr.split("＝")
+    out = []
+    for v in range(82):
+        sides = []
+        for side in (left, right):
+            side = side.replace("□", str(v))
+            sides.append(int(side) if side.isdigit() else multdiv_value(side))
+        if None not in sides and sides[0] == sides[1] and not ("÷0" in left.replace("□", str(v))):
+            out.append(v)
+    return out
+
+
+def multdiv_table(*nums):
+    """表内乘除法: factors 1–9"""
+    return all(1 <= n <= 9 for n in nums)
+
+
+def multdiv_groups(q):
+    errors = []
+    a, n, t, kind = q.get("a"), q.get("n"), q.get("t"), q.get("kind")
+    A, B = q.get("names", ["", ""])
+    u = q.get("unit", "")
+    if t != a * n:
+        errors.append(f"t 应为 {a}×{n}＝{a * n}")
+    if not (2 <= a <= 9 and 2 <= n <= 9 and t <= 30):
+        errors.append("动手题的数太大了（每份 2—9，份数 2—9，总数不超过 30）")
+    if not q.get("item") or not u:
+        errors.append("缺少图案或单位")
+    if kind == "times":
+        nums, sent = [a, n], f"{a}×{n}＝{t}（{u}）"
+        text = f"摆 {n} 份，每份 {a} {u}；{sent}"
+        want = f"{A}有 {a} {u}"
+        ask = f"{B}的"
+    elif kind == "ratio":
+        nums, sent = [a, t], f"{t}÷{a}＝{n}"
+        text = f"每 {a} {u}圈一份，圈了 {n} 份；{sent}，{B}的是{A}的 {n} 倍"
+        want = f"{A}有 {a} {u}"
+        ask = f"{B}有 {t} {u}"
+    elif kind == "base":
+        nums, sent = [t, n], f"{t}÷{n}＝{a}（{u}）"
+        text = f"平均分成 {n} 份，每份 {a} {u}；{sent}"
+        want = f"{A}有 {t} {u}"
+        ask = f"是{B}的 {n} 倍"
+    else:
+        return errors + [f"未知的 kind {kind}"]
+    if multdiv_nums(q["prompt"]) != nums:
+        errors.append(f"题干里的数应为 {nums}")
+    if want not in q["prompt"] or ask not in q["prompt"]:
+        errors.append("题干和图里的名字、数对不上")
+    if q.get("sentence") != sent:
+        errors.append(f"算式应为 {sent}")
+    if q.get("answerText") != text:
+        errors.append(f"answerText 应为 {text}")
+    return errors
+
+
+def check_multdiv(q):
+    """乘除小侦探: 表内乘除法; every answer is recomputed from q.calc (groups from a, n, t)."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    nums = multdiv_nums(q["prompt"])
+    if any(x > 81 for x in nums):
+        errors.append("数超过了 81")
+    if q.get("mode") == "groups":
+        errors += multdiv_groups(q)
+    elif kind == "count":
+        b, n = calc["b"], calc["n"]
+        if q["prompt"] != f"{'＋'.join([str(b)] * n)} 表示几个 {b} 相加？" or fields != [str(n)]:
+            errors.append(f"应为 {n} 个 {b}")
+    elif kind == "product":
+        b, n = calc["b"], calc["n"]
+        if not multdiv_table(b, n) or fields != [str(b * n)] or nums[:2] != [n, b]:
+            errors.append(f"应为 {b * n}")
+    elif kind == "means":
+        b, n, ask = calc["b"], calc["n"], calc["ask"]
+        x = n if ask == "n" else b
+        if b == n or q["answer"] != MULTDIV_MEANS[ask] or f"这里的 {x} 表示" not in q["prompt"] \
+                or not q["prompt"].startswith("＋".join([str(b)] * n) + f" 可以写成 {n}×{b}"):
+            errors.append(f"应为 {MULTDIV_MEANS[ask]}")
+    elif kind == "div":
+        t, d = calc["t"], calc["d"]
+        if t % d or not multdiv_table(d, t // d):
+            errors.append("要能用表内除法除尽")
+        elif fields != [str(t // d)]:
+            errors.append(f"应为 {t // d}")
+        if nums[:2] != [t, d]:
+            errors.append("题干里的数和算式不一致")
+        if "pic" in q and (q["pic"]["groups"] * q["pic"]["each"] != t or q["pic"]["groups"] != d):
+            errors.append("图和题干不一致")
+    elif kind == "pic":
+        g, e = calc["groups"], calc["each"]
+        if fields != [str(g), str(g * e)] or q.get("pic", {}).get("groups") != g or q["pic"].get("each") != e:
+            errors.append(f"应为 {g} 个 {e}，一共 {g * e}")
+    elif kind == "mul":
+        a, n = calc["a"], calc["n"]
+        if not multdiv_table(a, n) or fields != [str(a * n)] or nums != [a, n]:
+            errors.append(f"应为 {a}×{n}＝{a * n}")
+    elif kind == "ratio":
+        t, a = calc["t"], calc["a"]
+        if t % a or not multdiv_table(a, t // a) or fields != [str(t // a)] or nums != [a, t]:
+            errors.append(f"应为 {t}÷{a}")
+    elif kind == "base":
+        t, n = calc["t"], calc["n"]
+        if t % n or not multdiv_table(n, t // n) or fields != [str(t // n)] or nums != [t, n]:
+            errors.append(f"应为 {t}÷{n}")
+    elif kind == "which":
+        typ = calc["type"]
+        if q["answer"] != MULTDIV_WHICH.get(typ):
+            errors.append(f"应为 {MULTDIV_WHICH.get(typ)}")
+        if calc["t"] != calc["a"] * calc["n"]:
+            errors.append("数不成立")
+    elif kind == "pick":
+        typ, a, n, t = calc["type"], calc["a"], calc["n"], calc["t"]
+        want = {"each_total": f"{a}×{n}", "times": f"{a}×{n}", "share": f"{t}÷{n}", "contain": f"{t}÷{a}",
+                "ratio": f"{t}÷{a}", "base": f"{t}÷{n}"}.get(typ)
+        if t != a * n or q["answer"] != want:
+            errors.append(f"应为 {want}")
+        if q["answer"] in [o for o in q["options"] if o != q["answer"]]:
+            errors.append("选项重复")
+    elif kind == "rule":
+        if q["answer"] != MULTDIV_RULES.get(q["prompt"]):
+            errors.append(f"应为 {MULTDIV_RULES.get(q['prompt'])}")
+    elif kind == "fact":
+        if q["answer"] != MULTDIV_FACTS.get(q["prompt"]):
+            errors.append(f"应为 {MULTDIV_FACTS.get(q['prompt'])}")
+    elif kind == "zero_of":
+        zeros = [o for o in q["options"] if multdiv_value(o) == 0]
+        if zeros != [q["answer"]]:
+            errors.append("要恰好有一个选项得 0")
+    elif kind == "blank":
+        expr = calc["expr"]
+        sol = multdiv_solve(expr)
+        if len(sol) != 1:
+            errors.append(f"□ 的答案不唯一：{sol}")
+        elif fields != [str(sol[0])]:
+            errors.append(f"应为 {sol[0]}")
+        if q["prompt"] != f"填一填：{expr}":
+            errors.append("题干和算式不一致")
+    else:
+        errors.append(f"未知的 calc.kind {kind}")
+    return errors
+
+
+APPROX_ROUND = {1: "几十", 10: "几百", 100: "几千"}
+APPROX_EXACTNESS = {"超市营业员要收顾客多少钱": "精确计算", "春游前想知道大约要带多少钱": "估算",
+                    "收银台要算出该找回多少钱": "精确计算"}
+APPROX_CUES = ("大约", "可能", "差不多", "大概", "越", "接近")
+
+
+def approx_round(n, unit):
+    return (n + unit // 2) // unit * unit
+
+
+def approx_val(text):
+    """value of "3000＋500" / "1200" / "900－400" """
+    text = str(text).replace("＋", "+").replace("－", "-")
+    if "+" in text:
+        a, b = text.split("+")
+        return int(a) + int(b)
+    if "-" in text:
+        a, b = text.split("-")
+        return int(a) - int(b)
+    return int(text)
+
+
+def approx_up(n):
+    return -(-n // 100) * 100
+
+
+def approx_down(n):
+    return n // 100 * 100
+
+
+def check_approx(q):
+    """估一估比一比: every answer is recomputed from the question's numbers (q.calc, or n/lo/step, cards)."""
+    errors, mode, p = [], q.get("mode"), q.get("prompt", "")
+    calc = q.get("calc") or {}
+    kind = calc.get("kind")
+    nums = lambda: [f["answer"] for f in q.get("fields", [])]
+    want = lambda *xs: nums() == [str(x) for x in xs] or errors.append(f"填空答案应为 {list(xs)}，现为 {nums()}")
+    if mode == "nearline":
+        n, lo, hi, step = q.get("n"), q.get("lo"), q.get("hi"), q.get("step")
+        if step not in (1, 10, 100) or hi != lo + 10 * step or lo % (10 * step) or not lo < n < hi or n >= 10000:
+            return [f"数线不对：{lo}—{hi}，每格 {step}，数 {n}"]
+        if step > 1 and n % step * 2 == step:
+            errors.append("数正好在两个刻度中间，最近的刻度不唯一")
+        tick = approx_round(n, step) if step > 1 else n
+        end = approx_round(n, 10 * step)
+        if q.get("answer") != {"tick": tick, "end": end}:
+            errors.append(f"答案应为刻度 {tick}、约是 {end}，现为 {q.get('answer')}")
+        if f"{n} 大约在数线上" not in p or f"约是{APPROX_ROUND[step]}" not in p:
+            errors.append("题干和数线对不上")
+        if q.get("answerText") != f"离 {n} 最近的刻度是 {tick}；{n} 约是 {end}":
+            errors.append("answerText 不对")
+    elif mode == "order":
+        cards, d = q.get("cards") or [], q.get("dir")
+        if len(cards) < 3 or len(set(cards)) != len(cards) or any(not 0 < c < 10000 for c in cards):
+            errors.append(f"数卡不对：{cards}")
+        exp = sorted(cards, reverse=d == "down")
+        if d not in ("up", "down") or q.get("answer") != exp:
+            errors.append(f"顺序应为 {exp}")
+        word = "从小到大" if d == "up" else "从大到小"
+        if word not in p:
+            errors.append("题干的顺序方向不对")
+        sign = " ＜ " if d == "up" else " ＞ "
+        if q.get("answerText") != sign.join(map(str, exp)):
+            errors.append("answerText 不对")
+    elif kind == "sign":
+        a, b = approx_val(calc["left"]), approx_val(calc["right"])
+        exp = ">" if a > b else "<" if a < b else "="
+        if q.get("answer") != exp or q.get("options") != [">", "<", "="]:
+            errors.append(f"答案应为 {exp}")
+        if f"{calc['left']} ○ {calc['right']}" not in p:
+            errors.append("题干和算式对不上")
+    elif kind == "box":
+        tpl, sign, other = calc["tpl"], calc["sign"], calc["other"]
+        sols = [d for d in range(10) if tpl.replace("□", str(d))[0] != "0"
+                and ((sign == "<" and int(tpl.replace("□", str(d))) < other) or (sign == ">" and int(tpl.replace("□", str(d))) > other))]
+        if not sols or tpl.count("□") != 1:
+            return ["□ 里没有能填的数"]
+        want(max(sols) if calc["want"] == "max" else min(sols))
+        shown = "＜" if sign == "<" else "＞"
+        if f"{tpl} {shown} {other}" not in p or ("最大" if calc["want"] == "max" else "最小") not in p:
+            errors.append("题干和式子对不上")
+    elif kind == "most":
+        ns = calc["nums"]
+        exp = max(ns) if calc["want"] == "max" else min(ns)
+        if q.get("answer") != exp or sorted(q.get("options", [])) != sorted(ns):
+            errors.append(f"答案应为 {exp}，选项应为 {ns}")
+    elif kind == "digits":
+        ds = calc["digits"]
+        import itertools
+        made = [int("".join(map(str, p_))) for p_ in itertools.permutations(ds) if p_[0] != 0]
+        want(max(made) if calc["want"] == "max" else min(made))
+        if "、".join(map(str, ds)) not in p:
+            errors.append("题干数字卡片不对")
+    elif kind == "exact":
+        cue = any(c in p for c in APPROX_CUES)
+        if cue != calc["approx"]:
+            errors.append("题里有没有“大约”“可能”这类词，和准确数/近似数对不上")
+        if q.get("answer") != ("近似数" if calc["approx"] else "准确数") or str(calc["n"]) not in p:
+            errors.append("准确数/近似数答案不对")
+    elif kind == "round":
+        n, unit = calc["n"], calc["to"]
+        want(approx_round(n, unit))
+        if f"{n} 约是{ {1000: '几千', 100: '几百', 10: '几十'}[unit]}" not in p:
+            errors.append("题干和近似到的数位对不上")
+    elif kind == "which":
+        t, unit = calc["target"], calc["to"]
+        good = [o for o in q.get("options", []) if approx_round(o, unit) == t]
+        if good != [q.get("answer")]:
+            errors.append(f"约是 {t} 的选项应只有答案一个，现为 {good}")
+    elif kind == "calc":
+        a, op, b = calc["a"], calc["op"], calc["b"]
+        if a % 100 or b % 100:
+            errors.append("不是整百、整千数")
+        want(a + b if op == "+" else a - b)
+        if f"{a}{'＋' if op == '+' else '－'}{b}" not in p:
+            errors.append("题干和算式对不上")
+    elif kind == "split":
+        a, op, b, unit = calc["a"], calc["op"], calc["b"], calc["unit"]
+        want(a // unit, b // unit, a + b if op == "+" else a - b)
+        if a % unit or b % unit:
+            errors.append("不是整百、整千数")
+    elif kind == "enough":
+        money, (a, b) = calc["money"], calc["prices"]
+        exact_ok = a + b <= money
+        if exact_ok and approx_up(a) + approx_up(b) > money:
+            errors.append("往大估说明不了够")
+        if not exact_ok and approx_down(a) + approx_down(b) <= money:
+            errors.append("往小估说明不了不够")
+        if q.get("answer") != ("够" if exact_ok else "不够") or f"带了 {money} 元" not in p or f"{a} 元" not in p or f"{b} 元" not in p:
+            errors.append("够不够答案或题干不对")
+    elif kind == "way":
+        money, (a, b) = calc["money"], calc["prices"]
+        ok = a + b <= money
+        if ok != calc["enough"] or (ok and approx_up(a) + approx_up(b) > money) or (not ok and approx_down(a) + approx_down(b) <= money):
+            errors.append("够不够和估法对不上")
+        if q.get("answer") != ("往大估" if ok else "往小估"):
+            errors.append("估大估小答案不对")
+    elif kind == "prepare":
+        a, b = calc["prices"]
+        exp = approx_up(a) + approx_up(b)
+        if q.get("answer") != exp:
+            errors.append(f"答案应为 {exp}")
+        if any(o != exp and o >= a + b for o in q.get("options", [])):
+            errors.append("有别的选项也够，答案不唯一")
+    elif kind == "exactness":
+        if q.get("answer") != APPROX_EXACTNESS.get(calc["ask"]) or calc["ask"] not in p:
+            errors.append("估算/精确计算答案不对")
+    else:
+        errors.append(f"未知题目类型 {mode or kind}")
+    return errors
+
+
+ADD10K_SIGN = {"+": "＋", "-": "－"}
+ADD10K_FIX = {"carry": "忘了加进位的 1", "borrow": "忘了减去退位的 1", "bigsmall": "不够减时倒过来减了",
+              "align": "数位没有对齐", "right": "没有错，算对了"}
+ADD10K_PLACE = ["个位", "十位", "百位", "千位"]
+ADD10K_FACTS = {"加数＝（　）": "和－另一个加数", "减数＝（　）": "被减数－差", "被减数＝（　）": "减数＋差",
+                "差＝（　）": "被减数－减数"}
+
+
+def add10k_calc(a, op, b):
+    return a + b if op == "+" else a - b
+
+
+def add10k_dig(n, i):
+    return n // 10 ** i % 10
+
+
+def add10k_marks(a, op, b):
+    """Columns (1 = 十位, 2 = 百位) that get a carry 1 (a carry comes into them) or a borrow dot (they lend 1)."""
+    out, c = [], 0
+    for i in range(3):
+        if op == "+":
+            c = 1 if add10k_dig(a, i) + add10k_dig(b, i) + c >= 10 else 0
+        else:
+            c = 1 if add10k_dig(a, i) - c < add10k_dig(b, i) else 0
+        if c and i < 2:
+            out.append(i + 1)
+    return out
+
+
+def add10k_expr(a, op, b):
+    return f"{a}{ADD10K_SIGN[op]}{b}"
+
+
+def add10k_range(a, op, b, two_digit_b=False):
+    """三位数加减三位数 (找错的数位没对齐题 b 是两位数); 加法的和最多 1998, 减法的差至少 100."""
+    errors = []
+    lo_b = 10 if two_digit_b else 100
+    if not (100 <= a <= 999 and lo_b <= b <= 999):
+        errors.append(f"{add10k_expr(a, op, b)} 不是三位数加减三位数")
+    r = add10k_calc(a, op, b)
+    if op == "-" and not 100 <= r <= 899:
+        errors.append(f"{add10k_expr(a, op, b)} 的差应在 100—899")
+    return errors
+
+
+def add10k_shown(a, op, b, kind):
+    r = add10k_calc(a, op, b)
+    m = add10k_marks(a, op, b)
+    if kind == "right":
+        return r
+    if kind == "carry":
+        return r - 10 ** m[0] if m else None
+    if kind == "borrow":
+        return r + 10 ** m[0] if m else None
+    if kind == "bigsmall":
+        return sum(abs(add10k_dig(a, i) - add10k_dig(b, i)) * 10 ** i for i in range(3))
+    if kind == "align":
+        return add10k_calc(a, op, b * 10)
+
+
+def add10k_fix_kinds(a, op, b):
+    m, kinds = add10k_marks(a, op, b), ["right"]
+    if op == "+" and m:
+        kinds.append("carry")
+    if op == "-" and m:
+        kinds += ["borrow", "bigsmall"]
+    if b < 100:
+        kinds.append("align")
+    return kinds
+
+
+def add10k_up(n):
+    return -(-n // 100) * 100
+
+
+def add10k_down(n):
+    return n // 100 * 100
+
+
+def check_add10k(q):
+    """万以内加减法: every answer is recomputed from the numbers in q / q.calc / q.sheet."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    if q.get("mode") == "colcalc":
+        a, op, b = q["a"], q["op"], q["b"]
+        errors += add10k_range(a, op, b)
+        r = add10k_calc(a, op, b)
+        if q["answer"] != r:
+            errors.append(f"得数应为 {r}")
+        if q.get("marks") != add10k_marks(a, op, b):
+            errors.append(f"进位/退位标记应为 {add10k_marks(a, op, b)}")
+        if add10k_expr(a, op, b) not in q["prompt"]:
+            errors.append("题干里没有这道算式")
+        if not q.get("answerText", "").startswith(f"{add10k_expr(a, op, b)}＝{r}"):
+            errors.append("answerText 和得数不一致")
+        for i in add10k_marks(a, op, b):
+            if ADD10K_PLACE[i] not in q.get("answerText", ""):
+                errors.append(f"answerText 没说{ADD10K_PLACE[i]}的标记")
+        if f"得 {r}。" not in q["explanation"]:
+            errors.append("讲解里的得数不对")
+    elif kind == "how":
+        a, op, b = calc["a"], calc["op"], calc["b"]
+        errors += add10k_range(a, op, b)
+        c = add10k_calc(a, op, b)
+        if f"{add10k_expr(a, op, b)}＝{c}" not in q["prompt"]:
+            errors.append("题干里的算式不对")
+        S = ADD10K_SIGN
+        good = ({f"{c}{S['-']}{a}", f"{c}{S['-']}{b}", f"{b}{S['+']}{a}"} if op == "+"
+                else {f"{c}{S['+']}{b}", f"{a}{S['-']}{c}"})
+        ok = [o for o in q["options"] if o in good]
+        if ok != [q["answer"]]:
+            errors.append(f"能用来验算的选项应只有答案，实际 {ok}")
+    elif kind == "verify":
+        e = calc["expr"]
+        x, sign, y = (e.partition("－") if "－" in e else e.partition("＋"))
+        val = int(x) - int(y) if sign == "－" else int(x) + int(y)
+        if str(val) != q["fields"][0]["answer"]:
+            errors.append(f"答案应为 {val}")
+        if e not in q["prompt"]:
+            errors.append("题干里没有验算的算式")
+        import re
+        m = re.search(r"验算 (\d+)([＋－])(\d+)＝(\d+)", q["prompt"])
+        if not m:
+            errors.append("题干里没有原算式")
+        else:
+            a, op, b, c = int(m[1]), "+" if m[2] == "＋" else "-", int(m[3]), int(m[4])
+            if add10k_calc(a, op, b) != c:
+                errors.append("原算式本身算错了")
+            if val != (b if op == "+" else a):
+                errors.append("验算结果应是另一个加数 / 被减数")
+    elif kind == "judge":
+        a, op, b, s = calc["a"], calc["op"], calc["b"], calc["shown"]
+        errors += add10k_range(a, op, b)
+        want = "算对了" if add10k_calc(a, op, b) == s else "算错了"
+        if q["answer"] != want:
+            errors.append(f"答案应为 {want}")
+        if f"{add10k_expr(a, op, b)}＝{s}" not in q["prompt"]:
+            errors.append("题干里的算式不对")
+    elif kind == "box":
+        form, a, op, b = calc["form"], calc["a"], calc["op"], calc["b"]
+        errors += add10k_range(a, op, b)
+        c = add10k_calc(a, op, b)
+        S = ADD10K_SIGN[op]
+        shown = {"p+b": f"□{S}{b}＝{c}", "a+p": f"{a}{S}□＝{c}", "p-b": f"□{S}{b}＝{c}", "a-p": f"{a}{S}□＝{c}"}[form]
+        ans = a if form in ("p+b", "p-b") else b
+        if shown not in q["prompt"]:
+            errors.append(f"题干应为 {shown}")
+        if q["fields"][0]["answer"] != str(ans):
+            errors.append(f"□ 应为 {ans}")
+        if op != ("+" if form in ("p+b", "a+p") else "-"):
+            errors.append("form 和加减号不一致")
+    elif kind == "fix":
+        a, op, b, err = calc["a"], calc["op"], calc["b"], calc["error"]
+        errors += add10k_range(a, op, b, two_digit_b=(err == "align"))
+        kinds = add10k_fix_kinds(a, op, b)
+        if err not in kinds:
+            errors.append(f"{add10k_expr(a, op, b)} 不会出现“{ADD10K_FIX.get(err)}”这种错")
+            return errors
+        s = add10k_shown(a, op, b, err)
+        want_b = (f"{b} " if err == "align" else f"{b}").rjust(4)
+        if q["sheet"]["rows"] != [f"{a:>4}", want_b, f"{s:>4}"] or not 100 <= s <= 999:
+            errors.append(f"竖式图应写 {a}/{want_b.strip()}/{s}")
+        if q["answer"] != ADD10K_FIX[err]:
+            errors.append(f"答案应为 {ADD10K_FIX[err]}")
+        clash = [k for k in kinds if k not in (err, "align") and add10k_shown(a, op, b, k) == s]
+        if clash:
+            errors.append(f"写出的得数也像“{ADD10K_FIX[clash[0]]}”")
+        if add10k_expr(a, op, b) not in q["prompt"]:
+            errors.append("题干里没有这道算式")
+    elif kind == "up":
+        a, b = calc["a"], calc["b"]
+        want = f"{add10k_up(a) + add10k_up(b)} 元"
+        if q["answer"] != want:
+            errors.append(f"答案应为 {want}")
+        if f"{a} 元" not in q["prompt"] or f"{b} 元" not in q["prompt"]:
+            errors.append("题干里没有两个价钱")
+    elif kind == "enough":
+        a, b, money = calc["a"], calc["b"], calc["money"]
+        want = "够" if a + b <= money else "不够"
+        if q["answer"] != want:
+            errors.append(f"答案应为 {want}")
+        # the estimate must decide it: 往高处估 still fits, or 往低处估 already too much
+        if not (add10k_up(a) + add10k_up(b) <= money or add10k_down(a) + add10k_down(b) >= money):
+            errors.append("这道够不够用估算判断不出来")
+        if f"带了 {money} 元" not in q["prompt"]:
+            errors.append("题干里没有带的钱")
+    elif kind in ("total", "change", "left", "diff"):
+        a, op, b = calc["a"], calc["op"], calc["b"]
+        if {"total": "+", "change": "-", "left": "-", "diff": "-"}[kind] != op:
+            errors.append("加减法用错了")
+        r = add10k_calc(a, op, b)
+        if not 1 <= r <= 999:
+            errors.append("得数应在 1—999")
+        if q["fields"][0]["answer"] != str(r):
+            errors.append(f"答案应为 {r}")
+        if f"{a}" not in q["prompt"] or f"{b}" not in q["prompt"]:
+            errors.append("题干里没有两个数")
+    elif kind == "rule":
+        fact = next((v for k, v in ADD10K_FACTS.items() if q["prompt"].endswith("：" + k)), None)
+        if fact is None:
+            errors.append("不认识的关系题")
+        elif q["answer"] != fact:
+            errors.append(f"答案应为 {fact}")
+    else:
+        errors.append(f"未知的题型 {kind}")
+    return errors
+
+
 MODE_CHECKS = {
     "outfit": check_outfit,
     "angles": check_angles,
@@ -5438,6 +6350,12 @@ MODE_CHECKS = {
     "shop": check_shop,
     "decimals": check_decimals,
     "bignum": check_bignum,
+    "add10k": check_add10k,
+    "approx": check_approx,
+    "multdiv": check_multdiv,
+    "abacus": check_abacus,
+    "remain": check_remain,
+    "clock": check_clock,
     "tangram": check_tangram,
     "rmb": check_rmb,
     "chart100": check_chart100,

@@ -134,6 +134,12 @@ MATH = Site(
         "vertical": "竖式小工匠",
         "partwhole": "数量关系图",
         "rmb": "欢乐购物街",
+        "clock": "钟表小管家",
+        "remain": "余数小管家",
+        "multdiv": "乘除小侦探",
+        "abacus": "算盘数万千",
+        "approx": "估一估比一比",
+        "add10k": "万以内加减法",
     },
     files={
         "conversion": "unit-conversion.html",
@@ -184,11 +190,18 @@ MATH = Site(
         "vertical": "vertical-calc.html",
         "partwhole": "part-whole.html",
         "rmb": "rmb-shop.html",
+        "clock": "clock-time.html",
+        "remain": "remainder-divide.html",
+        "multdiv": "times-divide.html",
+        "abacus": "abacus-numbers.html",
+        "approx": "estimate-compare.html",
+        "add10k": "add-sub-10000.html",
     },
-    # Grouped by term (一上, 一下, 二上, 三上, 四上, 五上, 六上): the home page shows one term at a time.
+    # Grouped by term (一上, 一下, 二上, 二下, 三上, 四上, 五上, 六上): the home page shows one term at a time.
     game_grades={
         **{g: "g1-t2" for g in ("tangram", "breakten", "chart100", "oral100", "vertical", "partwhole", "rmb")},
         **{g: "g1-t1" for g in ("lineup", "bonds", "solids", "teens", "maketen")},
+        **{g: "g2-t2" for g in ("clock", "remain", "multdiv", "abacus", "approx", "add10k")},
         **{g: "g2-t1" for g in ("sorting", "times", "share", "compass", "cm", "nines")},
         **{g: "g3-t1" for g in ("conversion", "mental", "measure", "units", "directions", "outfit", "angles", "odometer", "shop", "decimals")},
         **{g: "g4-t1" for g in ("bignum", "protractor", "multiply", "models", "lines", "barchart")},

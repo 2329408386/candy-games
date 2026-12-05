@@ -1,0 +1,32 @@
+/* 乘除小侦探 (types/multdiv.js). Sizes in rem, so 投屏 scales them with the page. */
+.multdiv-task { margin: 0.25rem 0 0.5rem; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+.multdiv-board { max-width: 28rem; margin: 0.25rem auto 0.5rem; padding: 0.625rem 0.75rem; border-radius: 14px; border: 2px solid #dfe6d8; background: white; }
+.multdiv-board.right { border-color: #3c8a4f; background: #f3faf4; }
+.multdiv-board.wrong { border-color: #c0392b; background: #fdf3f2; }
+.multdiv-row { display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.375rem 0; }
+.multdiv-row + .multdiv-row { border-top: 1px dashed #dfe6d8; }
+.multdiv-name { flex: none; width: 3.75rem; display: flex; flex-direction: column; align-items: center; padding-top: 0.25rem; }
+.multdiv-name b { font-size: 1rem; color: #34433a; white-space: nowrap; }
+.multdiv-note { font-size: 0.875rem; color: #c27a10; font-weight: 700; }
+.multdiv-items { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; min-height: 2.5rem; min-width: 0; }
+.multdiv-items.center { justify-content: center; }
+.multdiv-group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.0625rem; padding: 0.125rem 0.25rem; border-radius: 0.75rem; }
+.multdiv-group.ring { border: 2px solid #e9a23b; background: #fff8ea; }
+.multdiv-group.given { border: 2px solid #3f7fd1; background: #e8f1fb; }
+.multdiv-group.loose { border: 2px dashed transparent; }
+.multdiv-item { font-size: 1.375rem; line-height: 1.2; }
+.multdiv-empty { color: #9aa79e; font-size: 0.9375rem; }
+.multdiv-count { margin: 0.375rem 0 0; text-align: center; font-size: 0.9375rem; color: #34433a; }
+.multdiv-tools, .multdiv-step { display: flex; justify-content: center; align-items: center; gap: 0.625rem; margin-top: 0.5rem; }
+.multdiv-step-text { min-width: 8rem; text-align: center; font-size: 1.0625rem; font-weight: 700; color: #34433a; }
+.multdiv-btn { min-width: 3rem; min-height: 3rem; padding: 0.25rem 0.75rem; border: 2px solid #e9b949; border-radius: 12px; background: #fff4d6; color: #34433a; font: inherit; font-size: 1.375rem; font-weight: 700; cursor: pointer; }
+.multdiv-btn.wide { font-size: 1.0625rem; }
+.multdiv-btn:disabled { opacity: 0.45; cursor: default; }
+.multdiv-ops { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; margin: 0.5rem 0; }
+.multdiv-hint { font-size: 0.9375rem; color: #5d6a61; }
+.multdiv-op { min-width: 6rem; min-height: 3rem; padding: 0.25rem 0.875rem; border: 2px solid #dfe6d8; border-radius: 12px; background: white; color: #34433a; font: inherit; font-size: 1.25rem; font-weight: 700; cursor: pointer; }
+.multdiv-op.on { border-color: #3f7fd1; background: #e8f1fb; }
+.multdiv-op.right { border-color: #3c8a4f; background: #e6f4e8; }
+.multdiv-op.wrong { border-color: #c0392b; background: #fbe9e7; }
+.multdiv-op:disabled { cursor: default; opacity: 1; }
+.multdiv-pic { max-width: 26rem; margin: 0.25rem auto 0.5rem; padding: 0.625rem; border-radius: 14px; border: 1px solid #dfe6d8; background: white; }

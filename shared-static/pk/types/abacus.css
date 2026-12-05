@@ -1,0 +1,25 @@
+/* 算盘数万千 (types/abacus.js). Sizes in rem, so 投屏 scales them with the page. */
+.abacus-frame { width: 100%; max-width: 22rem; box-sizing: border-box; margin: 0.75rem auto 0.25rem; }
+.abacus-rods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 0.4rem 0; background: #f6ead8; border: 0.5rem solid #9c6b3c; border-radius: 12px; }
+.abacus-rod { display: flex; flex-direction: column; align-items: center; background: linear-gradient(to right, transparent calc(50% - 2px), #7b5a3a calc(50% - 2px), #7b5a3a calc(50% + 2px), transparent calc(50% + 2px)); }
+.abacus-top { display: flex; flex-direction: column; align-items: center; height: 4.4rem; width: 100%; }
+.abacus-bottom { display: flex; flex-direction: column; align-items: center; height: 11rem; width: 100%; }
+.abacus-gap { flex: 1; }
+.abacus-beam { display: block; width: 100%; height: 0.65rem; margin: 0.1rem 0; background: #8a5a30; }
+.abacus-bead { display: block; flex: none; width: 82%; max-width: 3.8rem; height: 2.1rem; margin: 0; padding: 0; border: 2px solid rgba(255, 255, 255, 0.85); border-radius: 50%; box-sizing: border-box; }
+button.abacus-bead { cursor: pointer; }
+.abacus-bead:disabled { opacity: 1; }
+.abacus-bead.upper { background: radial-gradient(ellipse at 40% 35%, #f08a7f, #c8382f 70%); }
+.abacus-bead.lower { background: radial-gradient(ellipse at 40% 35%, #8fd39d, #2f8c4e 70%); }
+.abacus-bead:not(.on) { filter: saturate(0.45) brightness(1.12); }
+.abacus-bead.on { box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(59, 125, 216, 0.55); }
+.abacus-labels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0.3rem; text-align: center; color: #33404a; font-size: 1rem; font-weight: 700; }
+.abacus-frame.right .abacus-rods { border-color: var(--right-line); }
+.abacus-frame.wrong .abacus-rods { border-color: var(--wrong-line); }
+.abacus-frame.still .abacus-bead { height: 1.7rem; }
+.abacus-frame.still .abacus-top { height: 3.6rem; }
+.abacus-frame.still .abacus-bottom { height: 9rem; }
+.abacus-frame.still.answer { max-width: 16rem; }
+.abacus-frame.still.answer .abacus-rods { border-color: var(--right-line); }
+.abacus-hint { margin: 0.5rem 0 0; text-align: center; color: #6c7a70; font-size: 0.9375rem; }
+.abacus-reset { display: block; margin: 0.5rem auto 0; padding: 0.45rem 1rem; border: 2px solid #d5e0cf; border-radius: 10px; background: #fff; color: #4a5a4f; font-size: 0.9375rem; font-weight: 700; cursor: pointer; }

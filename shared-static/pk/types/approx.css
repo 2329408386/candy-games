@@ -1,0 +1,37 @@
+/* 估一估比一比 (types/approx.js). Sizes in rem, so 投屏 scales them with the page. */
+.approx-line { position: relative; width: 100%; max-width: 34rem; box-sizing: border-box; margin: 0.75rem auto 0.25rem; padding: 0.5rem 0.25rem 0.25rem; background: #eef3ea; border: 1px solid #d5e0cf; border-radius: 12px; }
+.approx-ticks { position: relative; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); }
+.approx-ticks::before { content: ""; position: absolute; left: 4.5%; right: 4.5%; top: 1.6rem; height: 4px; border-radius: 2px; background: #33463a; }
+.approx-tick { position: relative; display: flex; flex-direction: column; align-items: center; min-width: 0; height: 4.6rem; padding: 0; border: 0; border-radius: 8px; background: transparent; cursor: pointer; }
+.approx-tick:disabled { cursor: default; opacity: 1; }
+.approx-mark { display: block; width: 4px; height: 1.6rem; margin-top: 0.75rem; border-radius: 2px; background: #6c7a70; }
+.approx-tick.mid .approx-mark { height: 2rem; margin-top: 0.55rem; }
+.approx-tick.end .approx-mark { height: 2.4rem; margin-top: 0.35rem; background: #33463a; }
+.approx-label { margin-top: 0.3rem; font-size: 0.8125rem; font-weight: 700; color: #2f3b33; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.approx-label.hidden { visibility: hidden; }
+.approx-tick.picked { background: #ffe3df; }
+.approx-tick.picked .approx-mark { background: #d9534f; width: 6px; }
+.approx-tick.picked .approx-label { color: #a8322c; }
+.approx-tick.right { background: var(--right); }
+.approx-tick.right .approx-mark { background: var(--right-line); width: 6px; }
+.approx-tick.wrong { background: var(--wrong); }
+.approx-tick.wrong .approx-mark { background: var(--wrong-line); width: 6px; }
+.approx-tick.missed { outline: 3px dashed var(--right-line); outline-offset: -3px; }
+.approx-hint { margin: 0.5rem 0 0; text-align: center; color: #6c7a70; font-size: 0.9375rem; }
+.approx-ends { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; max-width: 26rem; margin: 0.5rem auto 0; }
+.approx-end, .approx-card { min-height: 3.25rem; padding: 0.35rem 0.5rem; border: 2px solid #d9e2d4; border-radius: 12px; background: #fff; color: #2f3b33; font-size: 1.125rem; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; }
+.approx-end:disabled, .approx-card:disabled { cursor: default; opacity: 1; }
+.approx-end.picked { border-color: #d9534f; background: #ffe3df; color: #a8322c; }
+.approx-end.right, .approx-card.right { border-color: var(--right-line); background: var(--right); }
+.approx-end.wrong, .approx-card.wrong { border-color: var(--wrong-line); background: var(--wrong); }
+.approx-end.missed { border: 3px dashed var(--right-line); }
+.approx-seq { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 0.2rem; max-width: 30rem; margin: 0.75rem auto 0.25rem; padding: 0.5rem; min-height: 3.5rem; background: #eef3ea; border: 1px solid #d5e0cf; border-radius: 12px; }
+.approx-slot { flex: 1 1 0; min-width: 0; max-width: 4.6rem; height: 2.75rem; border: 2px dashed #b9c7b3; border-radius: 10px; background: #f8faf6; }
+.approx-sign { flex: none; font-size: 1.125rem; font-weight: 700; color: #33463a; }
+.approx-seq .approx-card { flex: 1 1 0; min-width: 0; max-width: 4.6rem; min-height: 2.75rem; padding: 0.2rem 0.1rem; font-size: 1rem; white-space: nowrap; border-color: #e0b44a; background: #fff4d6; }
+.approx-seq .approx-card.right { border-color: var(--right-line); background: var(--right); }
+.approx-seq .approx-card.wrong { border-color: var(--wrong-line); background: var(--wrong); }
+.approx-pool { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 0.75rem auto 0; }
+.approx-pool .approx-card { min-width: 4.6rem; }
+.approx-pool .approx-card.used { visibility: hidden; }
+@media (max-width: 380px) { .approx-label { font-size: 0.6875rem; } .approx-seq .approx-card { font-size: 0.875rem; } }

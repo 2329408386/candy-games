@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
@@ -155,6 +155,133 @@ function greedyRmb(fen, denoms) {
 }
 
 const HANDS_ON = {
+  colcalc: {
+    // every digit of the answer (千位 empty below 1000) and exactly the marks the question needs
+    right: q => {
+      const s = String(q.answer), n = q.op === '+' ? 4 : 3;
+      return { d: Array.from({ length: n }, (_, i) => (i < s.length ? s[s.length - 1 - i] : '')), m: [q.marks.includes(1), q.marks.includes(2)] };
+    },
+    // marks missing or extra, a digit one off, forgot the carry / borrowed 1 in each column, big-minus-small,
+    // 千位 written as 0
+    slips: q => {
+      const n = q.op === '+' ? 4 : 3, dig = (x, i) => Math.floor(x / 10 ** i) % 10;
+      const asD = x => { const s = String(x); return Array.from({ length: n }, (_, i) => (i < s.length ? s[s.length - 1 - i] : '')); };
+      const m = [q.marks.includes(1), q.marks.includes(2)];
+      const out = [{ d: asD(q.answer), m: [!m[0], m[1]] }, { d: asD(q.answer % 10 === 9 ? q.answer - 1 : q.answer + 1), m }];
+      if (q.op === '+' && q.answer < 1000) out.push({ d: [...asD(q.answer).slice(0, 3), '0'], m });
+      let c = 0;
+      for (let i = 0; i < 3; i++) {
+        c = q.op === '+' ? (dig(q.a, i) + dig(q.b, i) + c >= 10 ? 1 : 0) : (dig(q.a, i) - c < dig(q.b, i) ? 1 : 0);
+        if (!c) continue;
+        const wrong = q.op === '+' ? q.answer - 10 ** (i + 1) : q.answer + 10 ** (i + 1);
+        if (wrong >= 100) out.push({ d: asD(wrong), m });
+      }
+      if (q.op === '-' && q.marks.length) {
+        let back = 0;
+        for (let i = 0; i < 3; i++) back += Math.abs(dig(q.a, i) - dig(q.b, i)) * 10 ** i;
+        out.push({ d: asD(back), m: [false, false] });
+      }
+      return out;
+    },
+  },
+  nearline: {
+    right: q => ({ ...q.answer }),
+    // a tick one step off, the wrong end (rounded the other way), and both wrong
+    slips: q => {
+      const other = q.answer.end === q.lo ? q.hi : q.lo;
+      const near = q.answer.tick + (q.answer.tick < q.hi ? q.step : -q.step);
+      return [{ tick: near, end: q.answer.end }, { tick: q.answer.tick, end: other }, { tick: near, end: other }];
+    },
+  },
+  order: {
+    right: q => [...q.answer],
+    // the reverse order, and the first two swapped
+    slips: q => [[...q.answer].reverse(), [q.answer[1], q.answer[0], ...q.answer.slice(2)]],
+  },
+  groups: {
+    // the right model (copies laid for times, circle / part size otherwise), the right operator, the answer typed
+    right: q => {
+      const model = q.kind === 'times' ? q.n : q.a;
+      const ans = q.kind === 'times' ? q.t : q.kind === 'ratio' ? q.n : q.a;
+      return { model, op: q.kind === 'times' ? '×' : '÷', typed: String(ans) };
+    },
+    // one copy / one per group too few, the other operator, the answer one off, (ratio) circled by the multiple
+    slips: q => {
+      const model = q.kind === 'times' ? q.n : q.a;
+      const op = q.kind === 'times' ? '×' : '÷';
+      const ans = String(q.kind === 'times' ? q.t : q.kind === 'ratio' ? q.n : q.a);
+      const out = [
+        { model: model - 1, op, typed: ans },
+        { model, op: op === '×' ? '÷' : '×', typed: ans },
+        { model, op, typed: String(Number(ans) + 1) },
+      ];
+      if (q.kind !== 'times') out.push({ model: q.n, op, typed: ans });  // circled / split by the 倍数 instead
+      return out.filter(s => !(s.model === model && s.op === op && s.typed === ans));
+    },
+  },
+  abacus: {
+    // beads for q.target: 千 百 十 个, 上珠 for 5
+    right: q => {
+      const ds = [1000, 100, 10, 1].map(p => Math.floor(q.target / p) % 10);
+      return { up: ds.map(d => (d >= 5 ? 1 : 0)), down: ds.map(d => d % 5) };
+    },
+    // 上珠 counted as 1, the number one 档 off, one 下珠 too many / too few on 个位, a 档 left out
+    slips: q => {
+      const beads = n => { const ds = [1000, 100, 10, 1].map(p => Math.floor(n / p) % 10); return { up: ds.map(d => (d >= 5 ? 1 : 0)), down: ds.map(d => d % 5) }; };
+      const r = beads(q.target), out = [];
+      const ds = r.up.map((u, i) => u * 5 + r.down[i]);
+      const i = ds.findIndex(d => d >= 2 && d <= 5);
+      if (i >= 0) { const s = beads(q.target); s.up[i] = 1; s.down[i] = ds[i] - 1; out.push(s); }
+      if (q.target < 1000) out.push(beads(q.target * 10));
+      else if (q.target % 10 === 0) out.push(beads(q.target / 10));
+      const s = beads(q.target); s.down[3] = s.down[3] < 4 ? s.down[3] + 1 : 3; out.push(s);
+      const k = ds.findIndex(d => d > 0), t = beads(q.target); t.up[k] = 0; t.down[k] = 0;
+      if (t.up.some(Boolean) || t.down.some(Boolean)) out.push(t);
+      return out;
+    },
+  },
+    remain: {
+      // plates: every plate holds the quotient; groups: quotient groups of q.n; the remainder is left over
+      right: q => {
+        const t = Math.floor(q.total / q.n), r = q.total % q.n;
+        return { held: q.kind === 'plates' ? Array(q.n).fill(t) : Array(t).fill(q.n), typed: [String(t), String(r)] };
+      },
+      // one round short (left ≥ divisor), plates not even, 商/余数 swapped, divisor typed as 商, 余数 off by one
+      slips: q => {
+        const t = Math.floor(q.total / q.n), r = q.total % q.n, ok = [String(t), String(r)];
+        const full = q.kind === 'plates' ? Array(q.n).fill(t) : Array(t).fill(q.n);
+        const short = q.kind === 'plates' ? Array(q.n).fill(t - 1) : Array(t - 1).fill(q.n);
+        const out = [{ held: short, typed: [String(t - 1), String(r + q.n)] }, { held: full, typed: [String(t), String(r + 1)] }];
+        if (q.kind === 'plates' && r) out.push({ held: full.map((n, i) => (i === 0 ? n + 1 : n)), typed: ok });
+        if (t !== r) out.push({ held: full, typed: [String(r), String(t)] });
+        if (q.n !== t) out.push({ held: full, typed: [String(q.n), String(r)] });
+        return out;
+      },
+    },
+    longdiv: {
+      right: q => {
+        const t = Math.floor(q.total / q.n);
+        return [String(t), String(t * q.n), String(q.total % q.n)];
+      },
+      // 商小了 (remainder ≥ divisor), 商大了, product wrong, subtraction wrong
+      slips: q => {
+        const t = Math.floor(q.total / q.n), r = q.total % q.n;
+        const out = [[String(t), String(t * q.n), String(r + 1 < q.n ? r + 1 : r - 1)], [String(t), String(t * q.n + 1), String(r)]];
+        if (t > 1) out.push([String(t - 1), String((t - 1) * q.n), String(r + q.n)]);
+        if (t < 9) out.push([String(t + 1), String((t + 1) * q.n), '0']);
+        return out;
+      },
+    },
+  hands: {
+    right: q => ({ h: q.h, m: q.m }),
+    // hands swapped, the minute number read as minutes, one small tick off, the hour one off
+    slips: q => {
+      const out = [{ h: q.h, m: (q.m + 1) % 60 }, { h: q.h % 12 + 1, m: q.m }];
+      if (q.m % 5 === 0 && (q.m / 5 || 12) !== q.h) out.push({ h: q.m / 5 || 12, m: (q.h % 12) * 5 });
+      if (q.m > 0 && q.m < 12) out.push({ h: q.h, m: q.m * 5 });
+      return out;
+    },
+  },
   pieces: {
     right: q => [...q.answer],
     slips: q => {

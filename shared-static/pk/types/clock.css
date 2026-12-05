@@ -1,0 +1,24 @@
+/* 钟表小管家 (types/clock.js). Sizes in rem, so 投屏 scales them with the page. */
+.clock-box { width: min(17rem, 78vw); margin: 0.25rem auto 0.5rem; }
+.clock-box.small { width: min(15rem, 68vw); }
+.clock-svg { display: block; width: 100%; height: auto; }
+.clock-rim { fill: #f2b84b; stroke: #c98a1f; stroke-width: 3; }
+.clock-dial { fill: #fffdf6; }
+.clock-tick { stroke: #8a968f; stroke-width: 1.4; }
+.clock-tick.big { stroke: #34433a; stroke-width: 3; }
+.clock-num { font-size: 17px; font-weight: 700; fill: #34433a; font-family: inherit; }
+.clock-hour { stroke: #2f5d8a; stroke-width: 8; stroke-linecap: round; }
+.clock-minute { stroke: #e05a4f; stroke-width: 4.5; stroke-linecap: round; }
+.clock-second { stroke: #d6a10f; stroke-width: 1.8; stroke-linecap: round; }
+.clock-pin { fill: #34433a; }
+
+.clock-pad { display: grid; gap: 0.5rem; max-width: 24rem; margin: 0 auto; }
+.clock-row { display: flex; align-items: center; gap: 0.375rem; }
+.clock-label { flex: 0 0 3.25rem; padding: 0.375rem 0; border-radius: 10px; text-align: center; font-weight: 700; color: white; }
+.clock-label.minute { background: #e05a4f; }
+.clock-label.hour { background: #2f5d8a; }
+.clock-key { flex: 1; min-height: 3rem; border-radius: 12px; border: 2px solid #dfe6d8; background: white; font-size: 1.25rem; font-weight: 700; color: #34433a; cursor: pointer; }
+.clock-key:active { background: #eef4ea; }
+.clock-key:disabled { cursor: default; opacity: 0.6; }
+.clock-hint { margin-top: 0.5rem; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+.clock-readout { width: fit-content; margin: 0.25rem auto 0; padding: 0.375rem 1rem; border-radius: 999px; background: #fff4d6; color: #8a5a00; font-size: 1.125rem; font-weight: 700; }
