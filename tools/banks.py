@@ -2797,6 +2797,639 @@ def check_sorting(q):
     return errors
 
 
+BONDS_OPS = str.maketrans({"＋": "+", "－": "-", "−": "-", "＝": "="})
+
+
+def bonds_run(expr):
+    """Value of a + / − chain read left to right, and whether every step stays in 0..10 (一年级上册：10 以内)."""
+    expr = expr.translate(BONDS_OPS).replace(" ", "")
+    if not re.fullmatch(r"\d+([+-]\d+)*", expr):
+        return None, False
+    nums = [int(x) for x in re.split(r"[+-]", expr)]
+    v, ok = nums[0], 0 <= nums[0] <= 10
+    for op, x in zip(re.findall(r"[+-]", expr), nums[1:]):
+        v = v + x if op == "+" else v - x
+        ok = ok and 0 <= x <= 10 and 0 <= v <= 10
+    return v, ok
+
+
+def bonds_solve(lhs, rhs):
+    """All x in 0..10 that make lhs = rhs true, one side holding a single "?"."""
+    out = []
+    for x in range(11):
+        a, ok_a = bonds_run(lhs.replace("?", str(x)))
+        b, ok_b = bonds_run(rhs.replace("?", str(x)))
+        if a is not None and a == b and ok_a and ok_b:
+            out.append(x)
+    return out
+
+
+def bonds_equation(text):
+    """'3＋4＝7' -> (lhs, rhs, true?)."""
+    lhs, _, rhs = text.translate(BONDS_OPS).replace(" ", "").partition("=")
+    a, _ = bonds_run(lhs)
+    b, _ = bonds_run(rhs)
+    return lhs, rhs, a is not None and a == b
+
+
+def check_bonds(q):
+    errors = []
+    calc = q.get("calc") or {}
+    kind = calc.get("kind")
+    for n in re.findall(r"\d+", q.get("prompt", "")):
+        if int(n) > 10:
+            errors.append(f"题干里的数超过 10：{n}")
+    if q.get("mode") == "split":
+        n, given = q.get("n"), q.get("given")
+        if not (isinstance(n, int) and 2 <= n <= 10):
+            errors.append(f"分一分的总数应为 2—10：{n}")
+            return errors
+        if f"{n} " not in q["prompt"]:
+            errors.append("题干里没有总数")
+        if given:
+            v = given.get("value")
+            if given.get("side") not in ("left", "right") or not (isinstance(v, int) and 1 <= v <= n - 1):
+                errors.append(f"给出的一份不对：{given}")
+            else:
+                left, right = (v, n - v) if given["side"] == "left" else (n - v, v)
+                if q.get("answerText") != f"{n} 分成 {left} 和 {right}":
+                    errors.append(f"answerText 应为“{n} 分成 {left} 和 {right}”：{q.get('answerText')}")
+                want = f"{n} 分成 {v} 和几" if given["side"] == "left" else f"{n} 分成几和 {v}"
+                if want not in q["prompt"]:
+                    errors.append(f"题干应问“{want}”")
+        else:
+            ways = "、".join(f"{k} 和 {n - k}" for k in range(1, n))
+            if ways not in q.get("answerText", ""):
+                errors.append("answerText 应列出全部分法")
+        return errors
+    if q.get("mode") == "fill":
+        if kind != "eq" or len(q["fields"]) != 1:
+            return errors + ["填空题应为一个空，calc.kind 为 eq"]
+        sols = bonds_solve(calc["lhs"], calc["rhs"])
+        if sols != [int(q["fields"][0]["answer"])]:
+            errors.append(f"{calc['lhs']}＝{calc['rhs']} 的解是 {sols}，答案写的是 {q['fields'][0]['answer']}")
+        fig = q.get("fig")
+        if q.get("figure") == "bonds-tree":
+            top, left, right = fig["top"], fig["left"], fig["right"]
+            known = [x for x in (top, left, right) if x != "?"]
+            if [top, left, right].count("?") != 1:
+                errors.append("分合图应有且只有一个“？”")
+            elif top == "?" and left + right != int(q["fields"][0]["answer"]):
+                errors.append("分合图：上面应是两数之和")
+            elif top != "?" and top - known[1] != int(q["fields"][0]["answer"]):
+                errors.append("分合图：？应是上面减去另一个数")
+        if q.get("figure") == "bonds-brace":
+            if fig["a"] + fig["b"] != fig["total"]:
+                errors.append("大括号图的总数不对")
+            want = fig["total"] if fig["ask"] == "total" else fig[fig["ask"]]
+            if int(q["fields"][0]["answer"]) != want:
+                errors.append(f"大括号图问的是 {fig['ask']}，答案应为 {want}")
+        if q.get("figure") == "bonds-scene":
+            steps = fig["steps"]
+            v = steps[0]["n"]
+            for s, op in zip(steps[1:], [c for c in calc["lhs"] if c in "+-"]):
+                if s.get("gone", False) != (op == "-"):
+                    errors.append("图里划掉的应该正好是减去的那步")
+                v = v + s["n"] if op == "+" else v - s["n"]
+            if v != int(q["fields"][0]["answer"]):
+                errors.append("图里的数算出来和答案不一样")
+        return errors
+    # choice questions
+    ans, opts = q.get("answer"), q.get("options") or []
+    if kind == "cmp":
+        a, _ = bonds_run(calc["a"])
+        b, _ = bonds_run(calc["b"])
+        want = ">" if a > b else "<" if a < b else "="
+        if ans != want:
+            errors.append(f"{calc['a']} 和 {calc['b']} 比，应填 {want}")
+    elif kind == "notbond":
+        n = calc["n"]
+        sums = {o: sum(int(x) for x in re.findall(r"\d+", o)) for o in opts}
+        bad = [o for o, s in sums.items() if s != n]
+        if bad != [ans]:
+            errors.append(f"不能组成 {n} 的应只有答案一组：{bad}")
+    elif kind == "nosplit":
+        if ans not in (0, 1) or any(o in (0, 1) for o in opts if o != ans):
+            errors.append("只有 0 和 1 不能分成两个比它小的数，选项里应只有一个")
+    elif kind == "brace":
+        a, b, ask = calc["a"], calc["b"], calc["ask"]
+        T = a + b
+        fig = q.get("fig") or {}
+        if (fig.get("a"), fig.get("b"), fig.get("total"), fig.get("ask")) != (a, b, T, ask):
+            errors.append("大括号图和 calc 不一致")
+        for o in opts:
+            lhs, rhs, true = bonds_equation(o)
+            if ask == "total":
+                ok = true and re.fullmatch(rf"({a}\+{b}|{b}\+{a})", lhs) and rhs == str(T)
+            else:
+                known, want = (b, a) if ask == "a" else (a, b)
+                ok = true and lhs == f"{T}-{known}" and rhs == str(want)
+            if bool(ok) != (o == ans):
+                errors.append(f"算式 {o} {'应该是对的' if ok else '不该是答案'}")
+    else:
+        errors.append(f"未知的 calc：{calc}")
+    return errors
+
+
+LINEUP_SIDE = {"left": "左", "right": "右"}
+
+
+def lineup_wanted(q, side=None):
+    side = side or q["side"]
+    size = len(q["animals"])
+    order = list(range(size)) if side == "left" else list(range(size - 1, -1, -1))
+    return sorted([order[q["n"] - 1]] if q["kind"] == "nth" else order[: q["n"]])
+
+
+def lineup_nums(q):
+    import re as _re
+    return [int(x) for x in _re.findall(r"\d+", q.get("prompt", ""))]
+
+
+def check_lineup(q):
+    errors = []
+    calc = q.get("calc") or {}
+    kind = calc.get("kind")
+    ans = q["fields"][0]["answer"] if q.get("mode") == "fill" else q.get("answer")
+    if any(n > 10 for n in lineup_nums(q)):
+        errors.append("一年级上册这款只用 0—10 的数")
+    if q.get("mode") == "queue":
+        a = q["animals"]
+        if not 5 <= len(a) <= 10 or len(set(a)) != len(a):
+            errors.append("小动物要 5—10 只且各不相同")
+        if q["side"] not in LINEUP_SIDE or q["kind"] not in ("nth", "first") or not 1 <= q["n"] <= len(a):
+            errors.append("圈一圈的方向、种类或数不对")
+            return errors
+        if q["answer"] != lineup_wanted(q):
+            errors.append(f"圈一圈答案应为 {lineup_wanted(q)}")
+        s = LINEUP_SIDE[q["side"]]
+        want_prompt = f"从{s}边数，第 {q['n']} 只是谁？圈出它。" if q["kind"] == "nth" else f"圈出{s}边的 {q['n']} 只。"
+        if q["prompt"] != want_prompt:
+            errors.append("题干和方向、数不一致")
+        if q["kind"] == "nth" and lineup_wanted(q, "left") == lineup_wanted(q, "right"):
+            errors.append("两边数到同一只，看不出方向错")
+        if not q.get("answerText"):
+            errors.append("缺少 answerText")
+        return errors
+    if kind == "count":
+        r = q["fig"]["rows"][0]
+        if str(r["n"]) != ans:
+            errors.append("数一数答案和图不一致")
+    elif kind == "zero":
+        if ans != "0" or not q["fig"]["rows"][0].get("empty"):
+            errors.append("一个也没有应填 0")
+    elif kind == "seq":
+        seq, gap = calc["seq"], calc["gap"]
+        step = seq[1] - seq[0]
+        if step not in (1, -1) or any(seq[i + 1] - seq[i] != step for i in range(len(seq) - 1)) or min(seq) < 0:
+            errors.append("数的顺序不是连续的数")
+        if str(seq[gap]) != ans:
+            errors.append("顺序填空答案不对")
+        shown = "、".join("（ ）" if i == gap else str(v) for i, v in enumerate(seq))
+        if q.get("fig", {}).get("text") != shown:
+            errors.append("题干里的数列和 calc 不一致")
+    elif kind == "sym":
+        x, y = calc["a"], calc["b"]
+        if ans != (">" if x > y else "<" if x < y else "=") or q.get("fig", {}).get("text") != f"{x} ○ {y}":
+            errors.append("比大小符号不对")
+    elif kind == "more":
+        r1, r2 = q["fig"]["rows"]
+        x, y = r1["n"], r2["n"]
+        if (x, y) != (calc["a"], calc["b"]):
+            errors.append("比多少的图和 calc 不一致")
+        if (x == y) != (ans == "一样多"):
+            errors.append("比多少答案不对")
+        names = q["prompt"].split("，")[0].split("和")
+        if x != y and ans != (names[0] if x > y else names[1]) + "多":
+            errors.append("多的那种东西不对")
+    elif kind == "than":
+        ref, bigger = calc["ref"], calc["bigger"]
+        ok = [o for o in q["options"] if (int(o) > ref if bigger else int(o) < ref)]
+        if ok != [ans]:
+            errors.append(f"比 {ref} {'大' if bigger else '小'} 的选项应只有一个：{ok}")
+    elif kind == "mouth":
+        if ans != str(max(calc["a"], calc["b"])):
+            errors.append("开口应对着大数")
+        sym = ">" if calc["a"] > calc["b"] else "<"
+        if f"{calc['a']} {sym} {calc['b']}" not in q["prompt"]:
+            errors.append("开口题的算式不对")
+    elif kind == "ahead":
+        if ans != str(calc["n"] - 1):
+            errors.append("排第 n，前面有 n－1 人")
+    elif kind == "both":
+        if ans != str(calc["f"] + calc["b"] - 1):
+            errors.append("从两头数，一共是两个名次相加减 1")
+    elif kind == "around":
+        if ans != str(calc["f"] + calc["b"] + 1):
+            errors.append("前面、后面的人加上自己")
+    elif kind == "place":
+        a, i = q["fig"]["animals"], calc["i"]
+        pos = i + 1 if calc["side"] == "left" else len(a) - i
+        if ans != str(pos) or a[i] not in q["prompt"] or len(set(a)) != len(a):
+            errors.append(f"排第几应为 {pos}")
+    elif kind == "howmany":
+        if ans != (f"1 只" if calc["nth"] else f"{calc['n']} 只"):
+            errors.append("“第几只”圈 1 只，“几只”圈几只")
+    elif kind in ("add", "sub"):
+        x, y = calc["a"], calc["b"]
+        val = x + y if kind == "add" else x - y
+        if ans != str(val) or not 0 <= val <= 10:
+            errors.append(f"算一算答案应为 {val}")
+        rows = q["fig"]["rows"]
+        pics = sum(r["n"] for r in rows) - sum(r.get("gone", 0) for r in rows)
+        if pics != val:
+            errors.append("图里剩下的个数和答案不一致")
+    else:
+        errors.append(f"未知 calc：{kind}")
+    return errors
+
+
+TEENS_D = "零一二三四五六七八九"
+
+
+def teens_read(n):
+    return "二十" if n == 20 else "十" if n == 10 else "十" + TEENS_D[n - 10] if n > 10 else TEENS_D[n]
+
+
+def teens_made_of(n):
+    return f"{n // 10} 个十" + (f"和 {n % 10} 个一" if n % 10 else "")
+
+
+def check_teens(q):
+    """小棒数一数: every answer is recomputed from q.calc (and q.n for 摆小棒)."""
+    errors, calc = [], q.get("calc") or {}
+    kind, mode = calc.get("kind"), q.get("mode")
+    nums = lambda: [f["answer"] for f in q.get("fields", [])]
+    want = lambda *xs: nums() == [str(x) for x in xs] or errors.append(f"填空答案应为 {xs}，现为 {nums()}")
+    if mode == "rods":
+        n = q.get("n")
+        if not isinstance(n, int) or not 10 <= n <= 20:
+            return [f"摆小棒的数应在 10—20：{n}"]
+        t, o = n // 10, n % 10
+        if q.get("ask") not in ("show", "write"):
+            errors.append("ask 应为 show 或 write")
+        text = f"十位放 {t} 捆，个位放 {o} 根" + (f"，是 {n}" if q.get("ask") == "write" else "")
+        if q.get("answerText") != text:
+            errors.append(f"answerText 应为 {text}")
+        form, p = q.get("form"), q["prompt"]
+        given = {"digits": f"摆出 {n}。", "reading": f"“{teens_read(n)}”", "compose": teens_made_of(n),
+                 "next": f"比 {n - 1} 大 1", "prev": f"比 {n + 1} 小 1"}.get(form)
+        if not given or given not in p:
+            errors.append(f"题干和 n={n}、form={form} 对不上")
+        if (form in ("compose", "next", "prev")) != (q.get("ask") == "write"):
+            errors.append("说出组成或大小关系的题要填数（ask=write），直接给数的不用")
+        return errors
+    if mode == "fill":
+        if kind == "count":
+            r = q.get("rods") or {}
+            if q.get("figure") != "teens-rods" or r.get("tens", 0) * 10 + r.get("ones", 0) != calc["n"] or r.get("ones", 0) > 9:
+                errors.append("小棒图和数对不上")
+            want(calc["n"])
+        elif kind == "digits":
+            want(calc["n"] // 10, calc["n"] % 10)
+        elif kind == "compose":
+            want(calc["n"] // 10, calc["n"] % 10)
+        elif kind == "make":
+            if teens_made_of(calc["n"]) not in q["prompt"]:
+                errors.append("题干的组成不对")
+            want(calc["n"])
+        elif kind == "tens":
+            want(calc["n"] // 10)
+        elif kind == "seq":
+            seq, k = calc["seq"], calc["k"]
+            if any(abs(b - a) != 1 or (b - a) != (seq[1] - seq[0]) for a, b in zip(seq, seq[1:])) or not all(0 <= x <= 20 for x in seq):
+                errors.append(f"数列不是连续的数：{seq}")
+            f = q["fields"][0]
+            shown = f.get("before", "") + "（）" + f.get("unit", "")
+            if shown != "、".join(map(str, seq[:k])) + "、（）" + ("、" + "、".join(map(str, seq[k + 1:])) if seq[k + 1:] else ""):
+                errors.append("数列显示不对")
+            want(seq[k])
+        elif kind == "near":
+            want(calc["n"] - 1, calc["n"] + 1)
+        elif kind == "expr":
+            a, op, b = calc["a"], calc["op"], calc["b"]
+            r = a + b if op == "+" else a - b
+            if not (0 <= r <= 20) or (op == "+" and a % 10 + b % 10 >= 10 and 10 not in (a, b)) or (op == "-" and b != 10 and b > a % 10):
+                errors.append("超出范围或要进位/退位")
+            if f"{a} {'＋' if op == '+' else '－'} {b}" not in q["prompt"]:
+                errors.append("题干算式不对")
+            want(r)
+        elif kind == "between":
+            a, b = calc["a"], calc["b"]
+            if q.get("line") != [a, b] or f"{a} 和 {b} 之间" not in q["prompt"]:
+                errors.append("数轴或题干不对")
+            want(b - a - 1)
+        elif kind == "queue":
+            if f"前面有 {calc['front']} 人，后面有 {calc['back']} 人" not in q["prompt"]:
+                errors.append("题干人数不对")
+            want(calc["front"] + calc["back"] + 1)
+        elif kind == "through":
+            want(calc["b"] - calc["a"] + 1)
+        else:
+            errors.append(f"未知填空类型 {kind}")
+        return errors
+    if mode is None:
+        if kind == "read":
+            want_ans = teens_read(calc["n"])
+        elif kind == "write":
+            want_ans = str(calc["n"])
+            if f"“{teens_read(calc['n'])}”" not in q["prompt"]:
+                errors.append("题干读法不对")
+        elif kind == "first":
+            want_ans = "个位"
+        elif kind == "cmp":
+            a, b = calc["a"], calc["b"]
+            want_ans = ">" if a > b else "<" if a < b else "="
+        elif kind == "most":
+            want_ans = str(max(calc["group"]) if calc["big"] else min(calc["group"]))
+            if sorted(map(str, calc["group"])) != sorted(q["options"]):
+                errors.append("选项应是这几个数")
+        elif kind == "name":
+            a, op, b, num = calc["a"], calc["op"], calc["b"], calc["num"]
+            r = a + b if op == "+" else a - b
+            if op == "+":
+                if num == r == a or num == r == b:
+                    errors.append("数字有歧义")
+                want_ans = "和" if num == r else "加数" if num in (a, b) else None
+            else:
+                roles = [name for name, x in (("被减数", a), ("减数", b), ("差", r)) if x == num]
+                want_ans = roles[0] if len(roles) == 1 else None
+            if want_ans is None:
+                errors.append(f"{num} 在算式里不是唯一的角色")
+        elif kind == "method":
+            want_ans = f"{calc['b']}－{calc['a']}－1"
+        else:
+            return [f"未知选择题类型 {kind}"]
+        if q.get("answer") != want_ans:
+            errors.append(f"答案应为 {want_ans}，现为 {q.get('answer')}")
+        return errors
+    return [f"未知 mode {mode}"]
+
+
+def maketen_plan(a, b, target):
+    """凑十: the addend at index target is filled up to 10; the other is split into (10 − it) and the rest."""
+    t, s = (a, b)[target], (a, b)[1 - target]
+    return t, s, 10 - t, s - (10 - t)
+
+
+def maketen_way(a, b, target):
+    t, s = (a, b)[target], (a, b)[1 - target]
+    return "拆小数凑大数" if t >= s else "拆大数凑小数"
+
+
+def check_maketen(q):
+    """凑十小能手: every sum is a 进位加法 of two addends 1–9 (11–18); answers are recomputed from q.calc / q fields."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    a, b = (q["a"], q["b"]) if q.get("mode") == "tenframe" else (calc.get("a"), calc.get("b"))
+    if a is not None and b is not None:
+        if not (1 <= a <= 9 and 1 <= b <= 9 and 11 <= a + b <= 18):
+            errors.append(f"{a}＋{b} 不是 20 以内两个一位数的进位加法")
+            return errors
+        if not (str(a) in q["prompt"] and str(b) in q["prompt"]) and kind not in ("brace", "missing", "way"):
+            errors.append("题干里没有两个加数")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    if q.get("mode") == "tenframe":
+        t, s, need, rest = maketen_plan(a, b, q["target"])
+        if q["answer"] != a + b:
+            errors.append(f"和应为 {a + b}")
+        if not (1 <= need < s):
+            errors.append("拆出的数不对")
+        if q["answerText"] != f"{s} 分成 {need} 和 {rest}，{t}＋{need}＝10，10＋{rest}＝{a + b}":
+            errors.append("answerText 和凑十过程不一致")
+        if q.get("way") != maketen_way(a, b, q["target"]):
+            errors.append(f"方法应为 {maketen_way(a, b, q['target'])}")
+        colors = ("红", "蓝")
+        if f"把{colors[1 - q['target']]}点移到{colors[q['target']]}框里" not in q["prompt"]:
+            errors.append("题干的颜色和要凑满的框不一致")
+    elif kind == "split":
+        t, s, need, rest = maketen_plan(a, b, calc["target"])
+        vals = {"1": need, "2": rest, "3": a + b}
+        want = [str(vals[c]) for c in calc["blanks"]]
+        if fields != want:
+            errors.append(f"填空应为 {want}")
+        if q.get("bond") != {"a": a, "b": b, "target": calc["target"], "blanks": calc["blanks"]}:
+            errors.append("配图和题目不一致")
+        if not q["prompt"].startswith(maketen_way(a, b, calc["target"])):
+            errors.append("题干的方法不对")
+    elif kind == "add":
+        if fields != [str(a + b)]:
+            errors.append(f"应为 {a + b}")
+    elif kind == "compare":
+        n = calc["n"]
+        want = "＞" if a + b > n else "＜" if a + b < n else "＝"
+        if q["answer"] != want or f"{a}＋{b} ○ {n}" not in q["prompt"]:
+            errors.append(f"应为 {want}")
+    elif kind == "missing":
+        if fields != [str(a)] or f"（　）＋{b}＝{a + b}" not in q["prompt"]:
+            errors.append(f"括号里应填 {a}")
+    elif kind == "which":
+        need = 10 - a
+        if q["answer"] != f"先把 {a} 凑成 10，再加 {b - need}":
+            errors.append("凑十法的说法不对")
+    elif kind == "need":
+        if q["answer"] != 10 - calc["a"]:
+            errors.append(f"应为 {10 - calc['a']}")
+    elif kind == "way":
+        if q["answer"] != maketen_way(a, b, calc["target"]):
+            errors.append(f"应为 {maketen_way(a, b, calc['target'])}")
+        if q.get("bond") != {"a": a, "b": b, "target": calc["target"], "blanks": ""}:
+            errors.append("配图和题目不一致")
+    elif kind in ("total", "brace"):
+        p = q.get("pics", {})
+        if fields != [str(a + b)] or (p.get("left"), p.get("right")) != (a, b):
+            errors.append(f"一共应为 {a + b}，配图要画 {a} 和 {b}")
+        if kind == "brace" and not p.get("brace"):
+            errors.append("看图题要画大括号")
+    elif kind == "swap":
+        p = q.get("pics", {})
+        if q["answer"] != f"{b}＋{a}＝{a + b}" or (p.get("left"), p.get("right")) != (a, b):
+            errors.append(f"应为 {b}＋{a}＝{a + b}")
+        for o in q["options"]:
+            if o != q["answer"]:
+                left, right = o.split("＝")
+                x, op, y = re.match(r"(\d+)([＋－])(\d+)", left).groups()
+                if (int(x) + int(y) if op == "＋" else int(x) - int(y)) != int(right):
+                    errors.append(f"干扰项算式算错了：{o}")
+                if op == "＋" and sorted((int(x), int(y))) == sorted((a, b)):
+                    errors.append(f"干扰项也是对的：{o}")
+    else:
+        errors.append(f"未知题型 {kind}")
+    return errors
+
+
+SOLIDS_NAME = {"cuboid": "长方体", "cube": "正方体", "cyl": "圆柱", "ball": "球"}
+SOLIDS_KIND = {v: k for k, v in SOLIDS_NAME.items()}
+# Everyday objects: name -> (solid, drawing variant, decoration). types/solids.js draws q items from k/v/deco/c.
+SOLIDS_OBJECTS = {
+    "牙膏盒": ("cuboid", "long", "label"),
+    "粉笔盒": ("cuboid", "box", "label"),
+    "书": ("cuboid", "flat", "book"),
+    "砖": ("cuboid", "brick", ""),
+    "牛奶盒": ("cuboid", "tall", "label"),
+    "文具盒": ("cuboid", "long", ""),
+    "鞋盒": ("cuboid", "box", ""),
+    "橡皮": ("cuboid", "flat", ""),
+    "魔方": ("cube", "cube", "grid"),
+    "骰子": ("cube", "cube", "dice"),
+    "礼物盒": ("cube", "cube", "ribbon"),
+    "易拉罐": ("cyl", "can", "band"),
+    "茶叶罐": ("cyl", "can", "label"),
+    "薯片筒": ("cyl", "tube", "band"),
+    "电池": ("cyl", "small", "cap"),
+    "圆木": ("cyl", "lie", "wood"),
+    "蜡烛": ("cyl", "tube", "flame"),
+    "皮球": ("ball", "big", "stripe"),
+    "篮球": ("ball", "big", "lines"),
+    "乒乓球": ("ball", "small", ""),
+    "玻璃球": ("ball", "small", "shine"),
+}
+SOLIDS_VARIANTS = {
+    "cuboid": {"long", "box", "flat", "brick", "tall"},
+    "cube": {"cube"},
+    "cyl": {"can", "tube", "small", "lie", "short"},
+    "ball": {"big", "mid", "small"},
+}
+# What a 圈一圈 rule takes: the set of solids it accepts.
+SOLIDS_RULES = {
+    "roll": {"cyl", "ball"},
+    "noroll": {"cuboid", "cube"},
+    "anyroll": {"ball"},
+    "flat6": {"cuboid", "cube"},
+}
+# 说特征 facts: id -> (prompt, answer, distractors)
+SOLIDS_FACTS = {
+    "f-cuboid": ("长长方方的，有 6 个平平的面，面有大有小。它是什么图形？", "长方体", ["正方体", "圆柱", "球"]),
+    "f-cube": ("四四方方的，有 6 个平平的面，面的大小都一样。它是什么图形？", "正方体", ["长方体", "圆柱", "球"]),
+    "f-cyl": ("直直的，上下一样粗，上下两个面是一样大的圆。它是什么图形？", "圆柱", ["长方体", "正方体", "球"]),
+    "f-ball": ("圆圆的，很光滑，放在桌上能向任意方向滚。它是什么图形？", "球", ["圆柱", "正方体", "长方体"]),
+    "n-cuboid": ("长方体有几个平平的面？", "6", ["4", "5", "8"]),
+    "n-cube": ("正方体有几个平平的面？", "6", ["4", "5", "8"]),
+    "n-cyl": ("圆柱上下有几个圆圆的面？", "2", ["1", "3", "6"]),
+    "face-cube": ("正方体的 6 个面，大小怎么样？", "都一样大", ["有大有小", "上面最大", "下面最大"]),
+    "face-cuboid": ("长方体的面，大小怎么样？", "有大有小", ["都一样大", "都是圆的", "没有平平的面"]),
+    "face-cyl": ("圆柱上下两个圆面，大小怎么样？", "一样大", ["上面大", "下面大", "不是圆的"]),
+    "thick-cyl": ("圆柱的上面和下面，粗细怎么样？", "一样粗", ["上面粗", "下面粗", "中间粗"]),
+    "skin-ball": ("球的表面是什么样的？", "弯弯的、光滑的", ["平平的", "有 6 个面", "有尖尖的角"]),
+    "flat-ball": ("下面哪个图形一个平平的面也没有？", "球", ["长方体", "正方体", "圆柱"]),
+    "same-face": ("哪个图形 6 个面都一样大？", "正方体", ["长方体", "圆柱", "球"]),
+    "two-circle": ("哪个图形有两个一样大的圆面？", "圆柱", ["球", "正方体", "长方体"]),
+    "long-face": ("哪个图形有 6 个平平的面，但面有大有小？", "长方体", ["正方体", "圆柱", "球"]),
+    "cube-vs-cuboid": ("长方体和正方体，都有几个平平的面？", "6", ["4", "2", "8"]),
+    "tf-cube": ("魔方的 6 个面一样大，它是正方体。说得对吗？", "对", ["错"]),
+    "tf-ball": ("球有平平的面。说得对吗？", "错", ["对"]),
+    "tf-cyl": ("圆柱上面粗、下面细。说得对吗？", "错", ["对"]),
+    "tf-cuboid": ("长方体的面有大有小。说得对吗？", "对", ["错"]),
+    # 滚一滚 and 拼一拼
+    "r-any": ("哪个图形能向任意方向滚动？", "球", ["圆柱", "正方体", "长方体"]),
+    "r-cylway": ("圆柱怎样放，推一下就能滚起来？", "平放（躺着）", ["立着放", "怎么放都不能滚"]),
+    "r-stand": ("易拉罐立在桌上，轻轻推一下，它会滚起来吗？", "不会滚起来", ["会向任意方向滚", "会一直滚个不停"]),
+    "r-lie": ("把易拉罐躺着放在桌上，轻轻推一下，会怎样？", "滚起来", ["一动不动", "立起来"]),
+    "r-slope": ("把皮球放在斜坡上，会怎样？", "滚下去", ["停着不动", "立起来"]),
+    "r-stack": ("哪个图形最不容易一个一个堆高？", "球", ["正方体", "长方体", "立着的圆柱"]),
+    "r-stack2": ("要搭得又高又稳，最好用哪种积木？", "正方体", ["球", "躺着的圆柱", "乒乓球"]),
+    "r-two-cubes": ("把两个一样大的正方体拼在一起，拼成的是什么图形？", "长方体", ["正方体", "圆柱", "球"]),
+    "r-cyls": ("用几个一样的小圆柱一个一个摞起来，能拼成什么？", "更高的圆柱", ["球", "正方体", "长方体"]),
+    "r-hide": ("用积木搭好一个东西，只从前面看，能看到它的全部吗？", "不能，要换几个方向看", ["能，看一眼就全看到了"]),
+    "r-hide2": ("从前面看一个正方体，最多能看到它的几个面？", "3", ["6", "1", "4"]),
+}
+
+
+def solids_item_errors(it):
+    errors = []
+    k = it.get("k")
+    if k not in SOLIDS_NAME:
+        return [f"物体的图形不对：{it}"]
+    if it.get("v") not in SOLIDS_VARIANTS[k]:
+        errors.append(f"{it.get('name')} 的画法 {it.get('v')} 不是 {SOLIDS_NAME[k]}")
+    name = it.get("name", "")
+    if name in SOLIDS_OBJECTS and SOLIDS_OBJECTS[name][0] != k:
+        errors.append(f"{name} 应是 {SOLIDS_NAME[SOLIDS_OBJECTS[name][0]]}")
+    if not name:
+        errors.append("物体缺少名字")
+    return errors
+
+
+def solids_takes(target, k):
+    if target["kind"] == "shape":
+        return k == target["shape"]
+    return k in SOLIDS_RULES[target["kind"]]
+
+
+def solids_mark_answer(q):
+    return [i for i, it in enumerate(q["items"]) if solids_takes(q["target"], it["k"])]
+
+
+def solids_text(q, answer):
+    return "要圈：" + "、".join(q["items"][i]["name"] for i in answer)
+
+
+def solids_tower_items(fig):
+    return [it for col in fig.get("cols", []) for it in col]
+
+
+def check_solids(q):
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fig = q.get("fig", {})
+    items = q.get("items", []) + fig.get("items", []) + solids_tower_items(fig) + ([fig["item"]] if "item" in fig else [])
+    for it in items:
+        errors += solids_item_errors(it)
+    answer = q["fields"][0]["answer"] if q.get("mode") == "fill" else q.get("answer")
+    if q.get("mode") == "solid":
+        want = solids_mark_answer(q)
+        if want != q.get("answer"):
+            errors.append(f"answer 应是 {want}")
+        if not want or len(want) == len(q["items"]):
+            errors.append("要圈的不能是零个或全部")
+        if not 6 <= len(q["items"]) <= 9:
+            errors.append("物体应有 6—9 个")
+        if len({it["name"] for it in q["items"]}) != len(q["items"]):
+            errors.append("物体名字重复")
+        if q.get("answerText") != solids_text(q, want):
+            errors.append("answerText 应写出要圈的物体")
+    elif kind == "name":
+        if answer != SOLIDS_NAME[fig["item"]["k"]]:
+            errors.append(f"答案应是 {SOLIDS_NAME[fig['item']['k']]}")
+        if sorted(q["options"]) != sorted(SOLIDS_NAME.values()):
+            errors.append("选项应是四种图形")
+    elif kind == "which":
+        hits = [i for i, it in enumerate(fig["items"]) if it["k"] == SOLIDS_KIND[calc["shape"]]]
+        if len(hits) != 1 or answer != "ABCD"[hits[0]]:
+            errors.append(f"只能有一个 {calc['shape']}，答案应是它的字母")
+        if q["options"] != list("ABCD"[: len(fig["items"])]):
+            errors.append("选项应是图下的字母")
+    elif kind == "object":
+        k = SOLIDS_OBJECTS[calc["name"]][0]
+        if answer != SOLIDS_NAME[k]:
+            errors.append(f"{calc['name']} 应是 {SOLIDS_NAME[k]}")
+        if fig.get("item", {}).get("name") != calc["name"]:
+            errors.append("配图不是题里的物体")
+    elif kind == "fact":
+        prompt, right, wrong = SOLIDS_FACTS[calc["fact"]]
+        if answer != right or q["prompt"] != prompt:
+            errors.append(f"特征题 {calc['fact']} 的题干或答案不对")
+        if any(o != right and o not in wrong for o in q["options"]):
+            errors.append("选项不在这道特征题的选项表里")
+    elif kind in ("count", "towercount"):
+        pool = fig["items"] if kind == "count" else solids_tower_items(fig)
+        n = len(pool) if calc.get("shape") == "all" else sum(1 for it in pool if it["k"] == SOLIDS_KIND[calc["shape"]])
+        if str(n) != str(answer):
+            errors.append(f"数出来应是 {n}")
+        if not 1 <= n <= 10:
+            errors.append("个数应在 1—10")
+    elif kind == "pickobj":
+        # 哪个能滚／不能滚: exactly one option obeys the rule
+        hits = [o for o in q["options"] if SOLIDS_OBJECTS[o][0] in SOLIDS_RULES[calc["rule"]]]
+        if hits != [answer]:
+            errors.append(f"符合 {calc['rule']} 的选项应只有答案：{hits}")
+    else:
+        errors.append(f"未知题型 {kind}")
+    return errors
+
+
 MODE_CHECKS = {
     "outfit": check_outfit,
     "angles": check_angles,
@@ -2804,6 +3437,11 @@ MODE_CHECKS = {
     "shop": check_shop,
     "decimals": check_decimals,
     "bignum": check_bignum,
+    "solids": check_solids,
+    "maketen": check_maketen,
+    "teens": check_teens,
+    "lineup": check_lineup,
+    "bonds": check_bonds,
     "sorting": check_sorting,
     "compass": check_compass,
     "share": check_share,

@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {} });
 }
@@ -149,6 +149,80 @@ for (const game of ['outfit', 'angles', 'odometer', 'shop', 'decimals']) {
 }
 // 数学四年级上册起的游戏: per hands-on mode, the stored answer is graded right and each typical slip wrong.
 const HANDS_ON = {
+  solid: {
+    right: q => [...q.answer],
+    // one left out, one extra circled (a 正方体 for 长方体 and the other way round when there is one), and everything circled
+    slips: q => {
+      const out = [q.answer.slice(1)];
+      const others = q.items.map((_, i) => i).filter(i => !q.answer.includes(i));
+      const swap = { cube: 'cuboid', cuboid: 'cube' }[q.target.shape];
+      const extra = others.find(i => q.items[i].k === swap) ?? others[0];
+      out.push([...q.answer, extra].sort((a, b) => a - b));
+      out.push(q.items.map((_, i) => i));
+      return out;
+    },
+  },
+  tenframe: {
+    // the target frame filled to 10 and the sum typed
+    right: q => ({ moved: 10 - [q.a, q.b][q.target], typed: String(q.answer) }),
+    // one short of ten, one past ten, the sum one off, and 10 plus the whole other addend (forgot what was moved)
+    slips: q => {
+      const need = 10 - [q.a, q.b][q.target], s = [q.a, q.b][1 - q.target];
+      return [
+        { moved: need - 1, typed: String(q.answer) },
+        { moved: need + 1, typed: String(q.answer) },
+        { moved: need, typed: String(q.answer - 1) },
+        { moved: need, typed: String(10 + s) },
+      ];
+    },
+  },
+  rods: {
+    right: q => Object.assign({ tens: Math.floor(q.n / 10), ones: q.n % 10 }, q.ask === 'write' ? { number: String(q.n) } : {}),
+    // one single too many / too few, a bundle missing (20 as 1 捆), tens and ones swapped, and for "write" the digits
+    // written the wrong way round (14 → 41) or one off
+    slips: q => {
+      const t = Math.floor(q.n / 10), o = q.n % 10, w = q.ask === 'write' ? { number: String(q.n) } : {};
+      const out = [Object.assign({ tens: t, ones: (o + 1) % 10 }, w), Object.assign({ tens: t - 1, ones: o }, w)];
+      if (o <= 2 && o !== t) out.push(Object.assign({ tens: o, ones: t }, w));
+      if (q.ask === 'write') {
+        out.push({ tens: t, ones: o, number: String(q.n + 1) });
+        if (o && o !== t) out.push({ tens: t, ones: o, number: `${o}${t}` });
+      }
+      return out;
+    },
+  },
+  queue: {
+    right: q => [...q.answer],
+    // 第几 circled as 几只 (and the reverse), counted from the other side, one too many / too few
+    slips: q => {
+      const size = q.animals.length, other = q.side === 'left' ? 'right' : 'left';
+      const order = side => q.animals.map((_, i) => (side === 'left' ? i : size - 1 - i));
+      const out = [];
+      if (q.kind === 'nth') {
+        out.push(order(q.side).slice(0, q.n).sort((x, y) => x - y));
+        out.push([order(other)[q.n - 1]]);
+        out.push([order(q.side)[q.n - 2]]);
+      } else {
+        out.push([order(q.side)[q.n - 1]]);
+        out.push(order(other).slice(0, q.n).sort((x, y) => x - y));
+        out.push(order(q.side).slice(0, q.n + 1).sort((x, y) => x - y));
+      }
+      return out;
+    },
+  },
+  split: {
+    // the value is k: the first k things are one part, the rest the other
+    right: q => (q.given ? (q.given.side === 'left' ? q.given.value : q.n - q.given.value) : Math.ceil(q.n / 2)),
+    // all in one part (the other has 0), and when one part is given: one too many / too few on that side, or the sides swapped
+    slips: q => {
+      const out = [q.n];
+      if (q.given) {
+        const k = q.given.side === 'left' ? q.given.value : q.n - q.given.value;
+        for (const s of [k - 1, k + 1, q.n - k]) if (s >= 1 && s <= q.n - 1 && s !== k && !out.includes(s)) out.push(s);
+      }
+      return out;
+    },
+  },
   bins: {
     right: q => [...q.answer],
     // one thing in the next basket, one left unsorted, and everything in the first basket

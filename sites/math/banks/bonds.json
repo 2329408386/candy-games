@@ -1,0 +1,2066 @@
+{
+ "type": "modes",
+ "meta": {
+  "notes": [
+   "题目依据一年级上册重点知识（10 以内数的组成、加减法、连加连减）自编，非教材原题；情境是虚构的。",
+   "数都在 0—10 以内；连加连减每一步的得数也在 0—10 以内。",
+   "分一分（split）：点第 k 个，前 k 个是一份、后面的是另一份；每份至少 1 个；给出一份时，那一份必须在题目说的那一边。"
+  ]
+ },
+ "draw": {"by": ["category"], "counts": {"split": 6, "compose": 4, "calc": 4, "chain": 3, "story": 3}},
+ "ui": {},
+ "questions": [
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 10,
+   "icon": "🌸",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "10 可以分成几和几？点一点，分一种。",
+   "answerText": "10 可以分成 1 和 9、2 和 8、3 和 7、4 和 6、5 和 5、6 和 4、7 和 3、8 和 2、9 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 10，哪一种都对。",
+   "id": "bonds-001"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 10,
+   "icon": "🍎",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 6},
+   "prompt": "10 分成几和 6？点一点，分成两份。",
+   "answerText": "10 分成 4 和 6",
+   "explanation": "4 和 6 合起来是 10，所以 10 分成 4 和 6。",
+   "id": "bonds-002"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 9,
+   "icon": "🍊",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 8},
+   "prompt": "9 分成 8 和几？点一点，分成两份。",
+   "answerText": "9 分成 8 和 1",
+   "explanation": "8 和 1 合起来是 9，所以 9 分成 8 和 1。",
+   "id": "bonds-003"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 5,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "5 可以分成几和几？点一点，分一种。",
+   "answerText": "5 可以分成 1 和 4、2 和 3、3 和 2、4 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 5，哪一种都对。",
+   "id": "bonds-004"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 3,
+   "icon": "🍓",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 2},
+   "prompt": "3 分成几和 2？点一点，分成两份。",
+   "answerText": "3 分成 1 和 2",
+   "explanation": "1 和 2 合起来是 3，所以 3 分成 1 和 2。",
+   "id": "bonds-005"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 8,
+   "icon": "⭐",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 3},
+   "prompt": "8 分成几和 3？点一点，分成两份。",
+   "answerText": "8 分成 5 和 3",
+   "explanation": "5 和 3 合起来是 8，所以 8 分成 5 和 3。",
+   "id": "bonds-006"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 6,
+   "icon": "🍬",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 4},
+   "prompt": "6 分成 4 和几？点一点，分成两份。",
+   "answerText": "6 分成 4 和 2",
+   "explanation": "4 和 2 合起来是 6，所以 6 分成 4 和 2。",
+   "id": "bonds-007"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 8,
+   "icon": "🍓",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "8 可以分成几和几？点一点，分一种。",
+   "answerText": "8 可以分成 1 和 7、2 和 6、3 和 5、4 和 4、5 和 3、6 和 2、7 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 8，哪一种都对。",
+   "id": "bonds-008"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 9,
+   "icon": "⭐",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 5},
+   "prompt": "9 分成几和 5？点一点，分成两份。",
+   "answerText": "9 分成 4 和 5",
+   "explanation": "4 和 5 合起来是 9，所以 9 分成 4 和 5。",
+   "id": "bonds-009"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 4,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 2},
+   "prompt": "4 分成 2 和几？点一点，分成两份。",
+   "answerText": "4 分成 2 和 2",
+   "explanation": "2 和 2 合起来是 4，所以 4 分成 2 和 2。",
+   "id": "bonds-010"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 7,
+   "icon": "🌸",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "7 可以分成几和几？点一点，分一种。",
+   "answerText": "7 可以分成 1 和 6、2 和 5、3 和 4、4 和 3、5 和 2、6 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 7，哪一种都对。",
+   "id": "bonds-011"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 6,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 3},
+   "prompt": "6 分成几和 3？点一点，分成两份。",
+   "answerText": "6 分成 3 和 3",
+   "explanation": "3 和 3 合起来是 6，所以 6 分成 3 和 3。",
+   "id": "bonds-012"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 7,
+   "icon": "🌸",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 2},
+   "prompt": "7 分成 2 和几？点一点，分成两份。",
+   "answerText": "7 分成 2 和 5",
+   "explanation": "2 和 5 合起来是 7，所以 7 分成 2 和 5。",
+   "id": "bonds-013"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 2,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 1},
+   "prompt": "2 分成 1 和几？点一点，分成两份。",
+   "answerText": "2 分成 1 和 1",
+   "explanation": "1 和 1 合起来是 2，所以 2 分成 1 和 1。",
+   "id": "bonds-014"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 9,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "9 可以分成几和几？点一点，分一种。",
+   "answerText": "9 可以分成 1 和 8、2 和 7、3 和 6、4 和 5、5 和 4、6 和 3、7 和 2、8 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 9，哪一种都对。",
+   "id": "bonds-015"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 4,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "4 可以分成几和几？点一点，分一种。",
+   "answerText": "4 可以分成 1 和 3、2 和 2、3 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 4，哪一种都对。",
+   "id": "bonds-016"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 10,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "10 可以分成几和几？点一点，分一种。",
+   "answerText": "10 可以分成 1 和 9、2 和 8、3 和 7、4 和 6、5 和 5、6 和 4、7 和 3、8 和 2、9 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 10，哪一种都对。",
+   "id": "bonds-017"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 7,
+   "icon": "🌸",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 1},
+   "prompt": "7 分成几和 1？点一点，分成两份。",
+   "answerText": "7 分成 6 和 1",
+   "explanation": "6 和 1 合起来是 7，所以 7 分成 6 和 1。",
+   "id": "bonds-018"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 5,
+   "icon": "🐟",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 2},
+   "prompt": "5 分成几和 2？点一点，分成两份。",
+   "answerText": "5 分成 3 和 2",
+   "explanation": "3 和 2 合起来是 5，所以 5 分成 3 和 2。",
+   "id": "bonds-019"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 10,
+   "icon": "🐟",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "right", "value": 2},
+   "prompt": "10 分成几和 2？点一点，分成两份。",
+   "answerText": "10 分成 8 和 2",
+   "explanation": "8 和 2 合起来是 10，所以 10 分成 8 和 2。",
+   "id": "bonds-020"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 10,
+   "icon": "🍬",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 8},
+   "prompt": "10 分成 8 和几？点一点，分成两份。",
+   "answerText": "10 分成 8 和 2",
+   "explanation": "8 和 2 合起来是 10，所以 10 分成 8 和 2。",
+   "id": "bonds-021"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 5,
+   "icon": "🎈",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 3},
+   "prompt": "5 分成 3 和几？点一点，分成两份。",
+   "answerText": "5 分成 3 和 2",
+   "explanation": "3 和 2 合起来是 5，所以 5 分成 3 和 2。",
+   "id": "bonds-022"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 8,
+   "icon": "🌸",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "given": {"side": "left", "value": 3},
+   "prompt": "8 分成 3 和几？点一点，分成两份。",
+   "answerText": "8 分成 3 和 5",
+   "explanation": "3 和 5 合起来是 8，所以 8 分成 3 和 5。",
+   "id": "bonds-023"
+  },
+  {
+   "category": "split",
+   "mode": "split",
+   "n": 6,
+   "icon": "🐞",
+   "calc": {"kind": "split"},
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "一个数（0、1 除外）可以由两个比它小的数组成",
+    "type": "依据知识点总结自编",
+    "label": "分与合·分一分",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：一个数（0、1 除外）可以由两个比它小的数组成（自编）"
+   },
+   "prompt": "6 可以分成几和几？点一点，分一种。",
+   "answerText": "6 可以分成 1 和 5、2 和 4、3 和 3、4 和 2、5 和 1，分对一种就行",
+   "explanation": "每份至少 1 个，两份合起来是 6，哪一种都对。",
+   "id": "bonds-024"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：7 可以分成 2 和几？",
+   "fields": [{"before": "？是", "answer": "5"}],
+   "calc": {"kind": "eq", "lhs": "2+?", "rhs": "7"},
+   "explanation": "2 和 5 合起来是 7，所以？是 5。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": 7, "left": 2, "right": "?"},
+   "id": "bonds-025"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：9 可以分成 1 和几？",
+   "fields": [{"before": "？是", "answer": "8"}],
+   "calc": {"kind": "eq", "lhs": "1+?", "rhs": "9"},
+   "explanation": "1 和 8 合起来是 9，所以？是 8。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": 9, "left": 1, "right": "?"},
+   "id": "bonds-026"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：7 可以分成 4 和几？",
+   "fields": [{"before": "？是", "answer": "3"}],
+   "calc": {"kind": "eq", "lhs": "4+?", "rhs": "7"},
+   "explanation": "4 和 3 合起来是 7，所以？是 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": 7, "left": 4, "right": "?"},
+   "id": "bonds-027"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：4 可以分成 1 和几？",
+   "fields": [{"before": "？是", "answer": "3"}],
+   "calc": {"kind": "eq", "lhs": "1+?", "rhs": "4"},
+   "explanation": "1 和 3 合起来是 4，所以？是 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": 4, "left": 1, "right": "?"},
+   "id": "bonds-028"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：6 可以分成几和 4？",
+   "fields": [{"before": "？是", "answer": "2"}],
+   "calc": {"kind": "eq", "lhs": "4+?", "rhs": "6"},
+   "explanation": "4 和 2 合起来是 6，所以？是 2。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": 6, "left": "?", "right": 4},
+   "id": "bonds-029"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：7 可以分成几和 6？",
+   "fields": [{"before": "？是", "answer": "1"}],
+   "calc": {"kind": "eq", "lhs": "6+?", "rhs": "7"},
+   "explanation": "6 和 1 合起来是 7，所以？是 1。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": 7, "left": "?", "right": 6},
+   "id": "bonds-030"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：4 和 6 合起来是几？",
+   "fields": [{"before": "？是", "answer": "10"}],
+   "calc": {"kind": "eq", "lhs": "4+6", "rhs": "?"},
+   "explanation": "4 和 6 合起来是 10。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": "?", "left": 4, "right": 6},
+   "id": "bonds-031"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "看图填数：1 和 9 合起来是几？",
+   "fields": [{"before": "？是", "answer": "10"}],
+   "calc": {"kind": "eq", "lhs": "1+9", "rhs": "?"},
+   "explanation": "1 和 9 合起来是 10。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "figure": "bonds-tree",
+   "fig": {"top": "?", "left": 1, "right": 9},
+   "id": "bonds-032"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "2 和 4 组成 6，4 和（　）也组成 6。",
+   "fields": [{"before": "（　）里填", "answer": "2"}],
+   "calc": {"kind": "eq", "lhs": "4+?", "rhs": "6"},
+   "explanation": "调换位置：2 和 4 组成 6，4 和 2 也组成 6。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-033"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "7 和 3 组成 10，3 和（　）也组成 10。",
+   "fields": [{"before": "（　）里填", "answer": "7"}],
+   "calc": {"kind": "eq", "lhs": "3+?", "rhs": "10"},
+   "explanation": "调换位置：7 和 3 组成 10，3 和 7 也组成 10。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-034"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "2 和 8 组成 10，8 和（　）也组成 10。",
+   "fields": [{"before": "（　）里填", "answer": "2"}],
+   "calc": {"kind": "eq", "lhs": "8+?", "rhs": "10"},
+   "explanation": "调换位置：2 和 8 组成 10，8 和 2 也组成 10。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-035"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "1 和 4 组成 5，4 和（　）也组成 5。",
+   "fields": [{"before": "（　）里填", "answer": "1"}],
+   "calc": {"kind": "eq", "lhs": "4+?", "rhs": "5"},
+   "explanation": "调换位置：1 和 4 组成 5，4 和 1 也组成 5。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-036"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "（　）和 5 组成 9。",
+   "fields": [{"before": "（　）里填", "answer": "4"}],
+   "calc": {"kind": "eq", "lhs": "?+5", "rhs": "9"},
+   "explanation": "4 和 5 合起来是 9。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-037"
+  },
+  {
+   "category": "compose",
+   "mode": "fill",
+   "prompt": "（　）和 2 组成 3。",
+   "fields": [{"before": "（　）里填", "answer": "1"}],
+   "calc": {"kind": "eq", "lhs": "?+2", "rhs": "3"},
+   "explanation": "1 和 2 合起来是 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-038"
+  },
+  {
+   "category": "compose",
+   "prompt": "哪一组不能组成 9？",
+   "options": ["8 和 1", "3 和 6", "5 和 5", "4 和 5"],
+   "answer": "5 和 5",
+   "calc": {"kind": "notbond", "n": 9},
+   "explanation": "5 和 5 合起来是 10，不是 9。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-039"
+  },
+  {
+   "category": "compose",
+   "prompt": "哪一组不能组成 10？",
+   "options": ["5 和 4", "9 和 1", "5 和 5", "7 和 3"],
+   "answer": "5 和 4",
+   "calc": {"kind": "notbond", "n": 10},
+   "explanation": "5 和 4 合起来是 9，不是 10。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-040"
+  },
+  {
+   "category": "compose",
+   "prompt": "哪一组不能组成 7？",
+   "options": ["5 和 3", "3 和 4", "2 和 5", "1 和 6"],
+   "answer": "5 和 3",
+   "calc": {"kind": "notbond", "n": 7},
+   "explanation": "5 和 3 合起来是 8，不是 7。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-041"
+  },
+  {
+   "category": "compose",
+   "prompt": "哪一组不能组成 6？",
+   "options": ["3 和 3", "1 和 5", "4 和 1", "4 和 2"],
+   "answer": "4 和 1",
+   "calc": {"kind": "notbond", "n": 6},
+   "explanation": "4 和 1 合起来是 5，不是 6。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-042"
+  },
+  {
+   "category": "compose",
+   "prompt": "哪个数不能分成两个比它小的数？",
+   "options": [6, 9, 10, 1],
+   "answer": 1,
+   "calc": {"kind": "nosplit"},
+   "explanation": "1 不能分成两个比它小的数。0 和 1 以外的数都可以，比如 5 可以分成 2 和 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-043"
+  },
+  {
+   "category": "compose",
+   "prompt": "哪个数不能分成两个比它小的数？",
+   "options": [5, 6, 10, 0],
+   "answer": 0,
+   "calc": {"kind": "nosplit"},
+   "explanation": "0 不能分成两个比它小的数。0 和 1 以外的数都可以，比如 5 可以分成 2 和 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "数的组成",
+    "point": "由一组数想到调换位置的另一组",
+    "type": "依据知识点总结自编",
+    "label": "分与合·组成",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·数的组成：由一组数想到调换位置的另一组（自编）"
+   },
+   "id": "bonds-044"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "5＋4＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "9"}],
+   "calc": {"kind": "eq", "lhs": "5+4", "rhs": "?"},
+   "explanation": "5 和 4 合起来是 9。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-045"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "7＋3＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "10"}],
+   "calc": {"kind": "eq", "lhs": "7+3", "rhs": "?"},
+   "explanation": "7 和 3 合起来是 10。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-046"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "1＋2＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "3"}],
+   "calc": {"kind": "eq", "lhs": "1+2", "rhs": "?"},
+   "explanation": "1 和 2 合起来是 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-047"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "4＋4＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "8"}],
+   "calc": {"kind": "eq", "lhs": "4+4", "rhs": "?"},
+   "explanation": "4 和 4 合起来是 8。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-048"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "3＋1＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "4"}],
+   "calc": {"kind": "eq", "lhs": "3+1", "rhs": "?"},
+   "explanation": "3 和 1 合起来是 4。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-049"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "0＋9＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "9"}],
+   "calc": {"kind": "eq", "lhs": "0+9", "rhs": "?"},
+   "explanation": "0 和 9 合起来是 9。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-050"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "9－7＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "2"}],
+   "calc": {"kind": "eq", "lhs": "9-7", "rhs": "?"},
+   "explanation": "9 可以分成 7 和 2，所以 9－7＝2。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-051"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "10－3＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "7"}],
+   "calc": {"kind": "eq", "lhs": "10-3", "rhs": "?"},
+   "explanation": "10 可以分成 3 和 7，所以 10－3＝7。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-052"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "5－4＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "1"}],
+   "calc": {"kind": "eq", "lhs": "5-4", "rhs": "?"},
+   "explanation": "5 可以分成 4 和 1，所以 5－4＝1。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-053"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "2－0＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "2"}],
+   "calc": {"kind": "eq", "lhs": "2-0", "rhs": "?"},
+   "explanation": "2 可以分成 0 和 2，所以 2－0＝2。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-054"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "（　）＋1＝5",
+   "fields": [{"before": "（　）里填", "answer": "4"}],
+   "calc": {"kind": "eq", "lhs": "?+1", "rhs": "5"},
+   "explanation": "5 可以分成 4 和 1，所以填 4。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-055"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "（　）＋4＝7",
+   "fields": [{"before": "（　）里填", "answer": "3"}],
+   "calc": {"kind": "eq", "lhs": "?+4", "rhs": "7"},
+   "explanation": "7 可以分成 3 和 4，所以填 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-056"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "（　）＋4＝8",
+   "fields": [{"before": "（　）里填", "answer": "4"}],
+   "calc": {"kind": "eq", "lhs": "?+4", "rhs": "8"},
+   "explanation": "8 可以分成 4 和 4，所以填 4。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-057"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "3－（　）＝2",
+   "fields": [{"before": "（　）里填", "answer": "1"}],
+   "calc": {"kind": "eq", "lhs": "3-?", "rhs": "2"},
+   "explanation": "3 可以分成 2 和 1，所以填 1。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-058"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "7－（　）＝1",
+   "fields": [{"before": "（　）里填", "answer": "6"}],
+   "calc": {"kind": "eq", "lhs": "7-?", "rhs": "1"},
+   "explanation": "7 可以分成 1 和 6，所以填 6。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-059"
+  },
+  {
+   "category": "calc",
+   "mode": "fill",
+   "prompt": "5－（　）＝2",
+   "fields": [{"before": "（　）里填", "answer": "3"}],
+   "calc": {"kind": "eq", "lhs": "5-?", "rhs": "2"},
+   "explanation": "5 可以分成 2 和 3，所以填 3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "10 以内的加减法",
+    "point": "用数的分与合算加减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·算一算",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·10 以内的加减法：用数的分与合算加减法（自编）"
+   },
+   "id": "bonds-060"
+  },
+  {
+   "category": "calc",
+   "prompt": "5＋3 ○ 9，○ 里填什么？",
+   "options": [">", "=", "<"],
+   "answer": "<",
+   "calc": {"kind": "cmp", "a": "5+3", "b": "9"},
+   "explanation": "5＋3＝8，8 小于 9。开口对大数，尖角对小数。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第一单元 5 以内的认识和加、减法",
+    "lesson": "比大小",
+    "point": "用 >、<、= 比较大小",
+    "type": "依据知识点总结自编",
+    "label": "分与合·比一比",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 5 以内的认识和加、减法·比大小：用 >、<、= 比较大小（自编）"
+   },
+   "id": "bonds-061"
+  },
+  {
+   "category": "calc",
+   "prompt": "3＋6 ○ 9，○ 里填什么？",
+   "options": ["=", ">", "<"],
+   "answer": "=",
+   "calc": {"kind": "cmp", "a": "3+6", "b": "9"},
+   "explanation": "3＋6＝9，9 等于 9。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第一单元 5 以内的认识和加、减法",
+    "lesson": "比大小",
+    "point": "用 >、<、= 比较大小",
+    "type": "依据知识点总结自编",
+    "label": "分与合·比一比",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 5 以内的认识和加、减法·比大小：用 >、<、= 比较大小（自编）"
+   },
+   "id": "bonds-062"
+  },
+  {
+   "category": "calc",
+   "prompt": "2＋2 ○ 3，○ 里填什么？",
+   "options": [">", "<", "="],
+   "answer": ">",
+   "calc": {"kind": "cmp", "a": "2+2", "b": "3"},
+   "explanation": "2＋2＝4，4 大于 3。开口对大数，尖角对小数。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第一单元 5 以内的认识和加、减法",
+    "lesson": "比大小",
+    "point": "用 >、<、= 比较大小",
+    "type": "依据知识点总结自编",
+    "label": "分与合·比一比",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 5 以内的认识和加、减法·比大小：用 >、<、= 比较大小（自编）"
+   },
+   "id": "bonds-063"
+  },
+  {
+   "category": "calc",
+   "prompt": "5＋4 ○ 8，○ 里填什么？",
+   "options": ["=", ">", "<"],
+   "answer": ">",
+   "calc": {"kind": "cmp", "a": "5+4", "b": "8"},
+   "explanation": "5＋4＝9，9 大于 8。开口对大数，尖角对小数。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第一单元 5 以内的认识和加、减法",
+    "lesson": "比大小",
+    "point": "用 >、<、= 比较大小",
+    "type": "依据知识点总结自编",
+    "label": "分与合·比一比",
+    "detailTitle": "查看知识点来源",
+    "detail": "第一单元 5 以内的认识和加、减法·比大小：用 >、<、= 比较大小（自编）"
+   },
+   "id": "bonds-064"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "4＋2＋2＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "8"}],
+   "calc": {"kind": "eq", "lhs": "4+2+2", "rhs": "?"},
+   "explanation": "从左往右算：先算 4＋2＝6，再算 6＋2＝8。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-065"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "5＋4＋1＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "10"}],
+   "calc": {"kind": "eq", "lhs": "5+4+1", "rhs": "?"},
+   "explanation": "从左往右算：先算 5＋4＝9，再算 9＋1＝10。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-066"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "4＋1＋2＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "7"}],
+   "calc": {"kind": "eq", "lhs": "4+1+2", "rhs": "?"},
+   "explanation": "从左往右算：先算 4＋1＝5，再算 5＋2＝7。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-067"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "1＋5＋2＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "8"}],
+   "calc": {"kind": "eq", "lhs": "1+5+2", "rhs": "?"},
+   "explanation": "从左往右算：先算 1＋5＝6，再算 6＋2＝8。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-068"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "9－2－3＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "4"}],
+   "calc": {"kind": "eq", "lhs": "9-2-3", "rhs": "?"},
+   "explanation": "从左往右算：先算 9－2＝7，再算 7－3＝4。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-069"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "9－1－1＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "7"}],
+   "calc": {"kind": "eq", "lhs": "9-1-1", "rhs": "?"},
+   "explanation": "从左往右算：先算 9－1＝8，再算 8－1＝7。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-070"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "7－1－4＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "2"}],
+   "calc": {"kind": "eq", "lhs": "7-1-4", "rhs": "?"},
+   "explanation": "从左往右算：先算 7－1＝6，再算 6－4＝2。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-071"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "9－3－5＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "1"}],
+   "calc": {"kind": "eq", "lhs": "9-3-5", "rhs": "?"},
+   "explanation": "从左往右算：先算 9－3＝6，再算 6－5＝1。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-072"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "8＋2－6＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "4"}],
+   "calc": {"kind": "eq", "lhs": "8+2-6", "rhs": "?"},
+   "explanation": "从左往右算：先算 8＋2＝10，再算 10－6＝4。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-073"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "8－3＋1＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "6"}],
+   "calc": {"kind": "eq", "lhs": "8-3+1", "rhs": "?"},
+   "explanation": "从左往右算：先算 8－3＝5，再算 5＋1＝6。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-074"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "8－6＋4＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "6"}],
+   "calc": {"kind": "eq", "lhs": "8-6+4", "rhs": "?"},
+   "explanation": "从左往右算：先算 8－6＝2，再算 2＋4＝6。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-075"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "6＋3－6＝（　）",
+   "fields": [{"before": "（　）里填", "answer": "3"}],
+   "calc": {"kind": "eq", "lhs": "6+3-6", "rhs": "?"},
+   "explanation": "从左往右算：先算 6＋3＝9，再算 9－6＝3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "id": "bonds-076"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "原来有 10 只鸭，游走 3 只，又游走 3 只。现在有几只？",
+   "fields": [{"before": "现在有", "answer": "4", "unit": "只"}],
+   "calc": {"kind": "eq", "lhs": "10-3-3", "rhs": "?"},
+   "explanation": "列式 10－3－3，从左往右算：10－3＝7，7－3＝4。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "figure": "bonds-scene",
+   "fig": {
+    "steps": [
+     {"text": "原来", "icon": "🦆", "n": 10},
+     {"text": "游走", "icon": "🦆", "n": 3, "gone": true},
+     {"text": "又游走", "icon": "🦆", "n": 3, "gone": true}
+    ]
+   },
+   "answerText": "10－3－3＝4（只）",
+   "id": "bonds-077"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "原来有 5 只鸟，飞走 3 只，又飞走 1 只。现在有几只？",
+   "fields": [{"before": "现在有", "answer": "1", "unit": "只"}],
+   "calc": {"kind": "eq", "lhs": "5-3-1", "rhs": "?"},
+   "explanation": "列式 5－3－1，从左往右算：5－3＝2，2－1＝1。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "figure": "bonds-scene",
+   "fig": {
+    "steps": [
+     {"text": "原来", "icon": "🐦", "n": 5},
+     {"text": "飞走", "icon": "🐦", "n": 3, "gone": true},
+     {"text": "又飞走", "icon": "🐦", "n": 1, "gone": true}
+    ]
+   },
+   "answerText": "5－3－1＝1（只）",
+   "id": "bonds-078"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "原来有 10 个苹果，吃掉 4 个，又放上 1 个。现在有几个？",
+   "fields": [{"before": "现在有", "answer": "7", "unit": "个"}],
+   "calc": {"kind": "eq", "lhs": "10-4+1", "rhs": "?"},
+   "explanation": "列式 10－4＋1，从左往右算：10－4＝6，6＋1＝7。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "figure": "bonds-scene",
+   "fig": {
+    "steps": [
+     {"text": "原来", "icon": "🍎", "n": 10},
+     {"text": "吃掉", "icon": "🍎", "n": 4, "gone": true},
+     {"text": "又放上", "icon": "🍎", "n": 1, "gone": false}
+    ]
+   },
+   "answerText": "10－4＋1＝7（个）",
+   "id": "bonds-079"
+  },
+  {
+   "category": "chain",
+   "mode": "fill",
+   "prompt": "原来有 7 条鱼，游走 1 条，又游来 2 条。现在有几条？",
+   "fields": [{"before": "现在有", "answer": "8", "unit": "条"}],
+   "calc": {"kind": "eq", "lhs": "7-1+2", "rhs": "?"},
+   "explanation": "列式 7－1＋2，从左往右算：7－1＝6，6＋2＝8。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "连加连减",
+    "point": "按从左到右的顺序计算",
+    "type": "依据知识点总结自编",
+    "label": "分与合·连加连减",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·连加连减：按从左到右的顺序计算（自编）"
+   },
+   "figure": "bonds-scene",
+   "fig": {
+    "steps": [
+     {"text": "原来", "icon": "🐟", "n": 7},
+     {"text": "游走", "icon": "🐟", "n": 1, "gone": true},
+     {"text": "又游来", "icon": "🐟", "n": 2, "gone": false}
+    ]
+   },
+   "answerText": "7－1＋2＝8（条）",
+   "id": "bonds-080"
+  },
+  {
+   "category": "story",
+   "prompt": "一共有几个？选对的算式。",
+   "options": ["6－4＝2", "4－2＝2", "2＋4＝6", "6－2＝4"],
+   "answer": "2＋4＝6",
+   "calc": {"kind": "brace", "a": 2, "b": 4, "ask": "total"},
+   "explanation": "求一共有几个，把两部分合起来，用加法：2＋4＝6。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🍓", "a": 2, "b": 4, "total": 6, "ask": "total"},
+   "id": "bonds-081"
+  },
+  {
+   "category": "story",
+   "prompt": "一共有几个？选对的算式。",
+   "options": ["6－3＝3", "9－6＝3", "9－3＝6", "3＋6＝9"],
+   "answer": "3＋6＝9",
+   "calc": {"kind": "brace", "a": 3, "b": 6, "ask": "total"},
+   "explanation": "求一共有几个，把两部分合起来，用加法：3＋6＝9。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🍎", "a": 3, "b": 6, "total": 9, "ask": "total"},
+   "id": "bonds-082"
+  },
+  {
+   "category": "story",
+   "prompt": "一共有几个？选对的算式。",
+   "options": ["2＋3＝5", "5－3＝2", "3－2＝1", "5－2＝3"],
+   "answer": "2＋3＝5",
+   "calc": {"kind": "brace", "a": 2, "b": 3, "ask": "total"},
+   "explanation": "求一共有几个，把两部分合起来，用加法：2＋3＝5。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🐟", "a": 2, "b": 3, "total": 5, "ask": "total"},
+   "id": "bonds-083"
+  },
+  {
+   "category": "story",
+   "prompt": "一共有几个？选对的算式。",
+   "options": ["5＋4＝9", "9－4＝5", "9－5＝4", "5－4＝1"],
+   "answer": "5＋4＝9",
+   "calc": {"kind": "brace", "a": 5, "b": 4, "ask": "total"},
+   "explanation": "求一共有几个，把两部分合起来，用加法：5＋4＝9。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🌸", "a": 5, "b": 4, "total": 9, "ask": "total"},
+   "id": "bonds-084"
+  },
+  {
+   "category": "story",
+   "prompt": "藏起来的有几个？选对的算式。",
+   "options": ["7－3＝4", "4＋3＝7", "4－3＝1", "7－4＝3"],
+   "answer": "7－4＝3",
+   "calc": {"kind": "brace", "a": 4, "b": 3, "ask": "b"},
+   "explanation": "一共 7 个，看得见 4 个，求藏起来的用减法：7－4＝3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "⭐", "a": 4, "b": 3, "total": 7, "ask": "b"},
+   "id": "bonds-085"
+  },
+  {
+   "category": "story",
+   "prompt": "藏起来的有几个？选对的算式。",
+   "options": ["2＋5＝7", "7＋2＝9", "7－5＝2", "7－2＝5"],
+   "answer": "7－2＝5",
+   "calc": {"kind": "brace", "a": 2, "b": 5, "ask": "b"},
+   "explanation": "一共 7 个，看得见 2 个，求藏起来的用减法：7－2＝5。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🍬", "a": 2, "b": 5, "total": 7, "ask": "b"},
+   "id": "bonds-086"
+  },
+  {
+   "category": "story",
+   "prompt": "藏起来的有几个？选对的算式。",
+   "options": ["9－6＝3", "6－3＝3", "9－3＝6", "6＋3＝9"],
+   "answer": "9－6＝3",
+   "calc": {"kind": "brace", "a": 6, "b": 3, "ask": "b"},
+   "explanation": "一共 9 个，看得见 6 个，求藏起来的用减法：9－6＝3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🐥", "a": 6, "b": 3, "total": 9, "ask": "b"},
+   "id": "bonds-087"
+  },
+  {
+   "category": "story",
+   "prompt": "藏起来的有几个？选对的算式。",
+   "options": ["1＋3＝4", "4＋1＝5", "4－1＝3", "4－3＝1"],
+   "answer": "4－1＝3",
+   "calc": {"kind": "brace", "a": 3, "b": 1, "ask": "a"},
+   "explanation": "一共 4 个，看得见 1 个，求藏起来的用减法：4－1＝3。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🎈", "a": 3, "b": 1, "total": 4, "ask": "a"},
+   "id": "bonds-088"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "看图：一共有几个？",
+   "fields": [{"before": "一共", "answer": "6", "unit": "个"}],
+   "calc": {"kind": "eq", "lhs": "4+2", "rhs": "?"},
+   "explanation": "4＋2＝6（个）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🍬", "a": 4, "b": 2, "total": 6, "ask": "total"},
+   "answerText": "4＋2＝6（个）",
+   "id": "bonds-089"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "看图：藏起来的有几个？",
+   "fields": [{"before": "藏起来", "answer": "1", "unit": "个"}],
+   "calc": {"kind": "eq", "lhs": "6-5", "rhs": "?"},
+   "explanation": "6－5＝1（个）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🐥", "a": 5, "b": 1, "total": 6, "ask": "b"},
+   "answerText": "6－5＝1（个）",
+   "id": "bonds-090"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "看图：一共有几个？",
+   "fields": [{"before": "一共", "answer": "10", "unit": "个"}],
+   "calc": {"kind": "eq", "lhs": "4+6", "rhs": "?"},
+   "explanation": "4＋6＝10（个）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🎈", "a": 4, "b": 6, "total": 10, "ask": "total"},
+   "answerText": "4＋6＝10（个）",
+   "id": "bonds-091"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "看图：藏起来的有几个？",
+   "fields": [{"before": "藏起来", "answer": "2", "unit": "个"}],
+   "calc": {"kind": "eq", "lhs": "3-1", "rhs": "?"},
+   "explanation": "3－1＝2（个）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "figure": "bonds-brace",
+   "fig": {"icon": "🍊", "a": 1, "b": 2, "total": 3, "ask": "b"},
+   "answerText": "3－1＝2（个）",
+   "id": "bonds-092"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "树上有 2 只鸟，又飞来 3 只。现在有几只？",
+   "fields": [{"before": "得数是", "answer": "5", "unit": "只"}],
+   "calc": {"kind": "eq", "lhs": "2+3", "rhs": "?"},
+   "explanation": "求一共、现在有几个，用加法：2＋3＝5（只）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "2＋3＝5（只）",
+   "id": "bonds-093"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "盘里有 8 个桃，又放进 1 个。现在有几个？",
+   "fields": [{"before": "得数是", "answer": "9", "unit": "个"}],
+   "calc": {"kind": "eq", "lhs": "8+1", "rhs": "?"},
+   "explanation": "求一共、现在有几个，用加法：8＋1＝9（个）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "8＋1＝9（个）",
+   "id": "bonds-094"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "小红有 5 朵花，小明有 4 朵。一共有几朵？",
+   "fields": [{"before": "得数是", "answer": "9", "unit": "朵"}],
+   "calc": {"kind": "eq", "lhs": "5+4", "rhs": "?"},
+   "explanation": "求一共、现在有几个，用加法：5＋4＝9（朵）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "5＋4＝9（朵）",
+   "id": "bonds-095"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "池里有 6 条鱼，又游来 2 条。现在有几条？",
+   "fields": [{"before": "得数是", "answer": "8", "unit": "条"}],
+   "calc": {"kind": "eq", "lhs": "6+2", "rhs": "?"},
+   "explanation": "求一共、现在有几个，用加法：6＋2＝8（条）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "6＋2＝8（条）",
+   "id": "bonds-096"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "有 9 个气球，飞走了 1 个。还剩几个？",
+   "fields": [{"before": "得数是", "answer": "8", "unit": "个"}],
+   "calc": {"kind": "eq", "lhs": "9-1", "rhs": "?"},
+   "explanation": "求还剩几个，用减法：9－1＝8（个）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "9－1＝8（个）",
+   "id": "bonds-097"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "有 7 块饼，吃了 5 块。还剩几块？",
+   "fields": [{"before": "得数是", "answer": "2", "unit": "块"}],
+   "calc": {"kind": "eq", "lhs": "7-5", "rhs": "?"},
+   "explanation": "求还剩几个，用减法：7－5＝2（块）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "7－5＝2（块）",
+   "id": "bonds-098"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "车上有 6 人，下车 3 人。车上还有几人？",
+   "fields": [{"before": "得数是", "answer": "3", "unit": "人"}],
+   "calc": {"kind": "eq", "lhs": "6-3", "rhs": "?"},
+   "explanation": "求还剩几个，用减法：6－3＝3（人）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "6－3＝3（人）",
+   "id": "bonds-099"
+  },
+  {
+   "category": "story",
+   "mode": "fill",
+   "prompt": "有 3 支笔，送给同学 1 支。还剩几支？",
+   "fields": [{"before": "得数是", "answer": "2", "unit": "支"}],
+   "calc": {"kind": "eq", "lhs": "3-1", "rhs": "?"},
+   "explanation": "求还剩几个，用减法：3－1＝2（支）。",
+   "source": {
+    "book": "一年级上册数学（必背笔记）",
+    "unit": "第二单元 6—10 的认识和加、减",
+    "lesson": "解决问题",
+    "point": "求一共用加法，求部分用减法",
+    "type": "依据知识点总结自编",
+    "label": "分与合·看图列式",
+    "detailTitle": "查看知识点来源",
+    "detail": "第二单元 6—10 的认识和加、减·解决问题：求一共用加法，求部分用减法（自编）"
+   },
+   "answerText": "3－1＝2（支）",
+   "id": "bonds-100"
+  }
+ ]
+}

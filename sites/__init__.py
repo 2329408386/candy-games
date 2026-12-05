@@ -116,6 +116,11 @@ MATH = Site(
         "compass": "方向小向导",
         "cm": "厘米和米",
         "nines": "七八九口诀",
+        "lineup": "排队数一数",
+        "bonds": "数的分与合",
+        "solids": "认识立体图形",
+        "teens": "小棒数一数",
+        "maketen": "凑十小能手",
     },
     files={
         "conversion": "unit-conversion.html",
@@ -148,9 +153,15 @@ MATH = Site(
         "compass": "compass-guide.html",
         "cm": "cm-and-m.html",
         "nines": "table-nines.html",
+        "lineup": "line-up.html",
+        "bonds": "number-bonds.html",
+        "solids": "solid-shapes.html",
+        "teens": "teen-numbers.html",
+        "maketen": "make-ten.html",
     },
-    # Grouped by term (二上, 三上, 四上, 五上): the home page shows one term at a time.
+    # Grouped by term (一上, 二上, 三上, 四上, 五上): the home page shows one term at a time.
     game_grades={
+        **{g: "g1-t1" for g in ("lineup", "bonds", "solids", "teens", "maketen")},
         **{g: "g2-t1" for g in ("sorting", "times", "share", "compass", "cm", "nines")},
         **{g: "g3-t1" for g in ("conversion", "mental", "measure", "units", "directions", "outfit", "angles", "odometer", "shop", "decimals")},
         **{g: "g4-t1" for g in ("bignum", "protractor", "multiply", "models", "lines", "barchart")},
