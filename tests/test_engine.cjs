@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'triangle', 'viewmove', 'decadd', 'order4', 'average', 'decsense', 'laws', 'chicken', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
@@ -155,6 +155,226 @@ function greedyRmb(fen, denoms) {
 }
 
 const HANDS_ON = {
+  trisides: {
+    // pick3: the example set; third: every possible length
+    right: q => [...q.answer],
+    // pick3: every set that can't make a triangle (a+b=c and a+b<c); third: one left out, a too-long and a too-short one
+    slips: q => {
+      if (q.kind === 'pick3') {
+        const n = q.sticks.length, out = [];
+        for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) for (let k = j + 1; k < n; k++) {
+          const s = [q.sticks[i], q.sticks[j], q.sticks[k]].sort((x, y) => x - y);
+          if (s[0] + s[1] <= s[2]) out.push([i, j, k]);
+        }
+        return out.slice(0, 3);
+      }
+      const [a, b] = q.given, idx = x => q.sticks.indexOf(x);
+      const out = [q.answer.slice(1)];
+      if (idx(a + b) >= 0) out.push([...q.answer, idx(a + b)].sort((x, y) => x - y));
+      if (idx(b - a) >= 0) out.push([idx(b - a), ...q.answer].sort((x, y) => x - y));
+      return out;
+    },
+  },
+  trisort: {
+    right: q => [...q.answer],
+    // the first triangle in the next bin, and everything in one bin
+    slips: q => {
+      const keys = q.by === 'angle' ? ['a', 'r', 'o'] : ['e', 'i', 's'];
+      const next = k => keys[(keys.indexOf(k) + 1) % 3];
+      return [q.answer.map((k, i) => (i ? k : next(k))), q.answer.map(() => keys[1])];
+    },
+  },
+  symdots: {
+    right: q => [...q.answer],
+    // one point left out, one extra point one square further from the axis, a point on the given side, and nothing
+    // but the given half's own points (no mirroring)
+    slips: q => {
+      const ax = q.axis, v = ax.dir === 'v';
+      const P = k => k.split(',').map(Number), K = p => `${p[0]},${p[1]}`;
+      const first = P(q.answer[0]);
+      const far = v ? [first[0] + 1, first[1]] : [first[0], first[1] + 1];
+      const out = [q.answer.slice(1)];
+      out.push([...q.answer.slice(1), K(far)].sort());
+      out.push([...q.answer, K(q.half[1])].sort());
+      out.push(q.half.slice(1, -1).map(K).sort());
+      return out;
+    },
+  },
+  slidecount: {
+    right: q => q.moves.map(m => ({ ...m })),
+    // direction reversed, the empty gap counted instead of the move, one square off, and two moves in the same direction
+    slips: q => {
+      const opp = { 上: '下', 下: '上', 左: '右', 右: '左' };
+      const m = q.moves;
+      const out = [m.map((x, i) => (i ? { ...x } : { dir: opp[x.dir], n: x.n }))];
+      out.push(m.map((x, i) => (i ? { ...x } : { dir: x.dir, n: x.n + 1 })));
+      const xs = q.fig.from.map(p => (m[0].dir === '左' || m[0].dir === '右' ? p[0] : p[1]));
+      const gap = m[0].n - (Math.max(...xs) - Math.min(...xs));
+      if (gap > 0 && gap !== m[0].n) out.push(m.map((x, i) => (i ? { ...x } : { dir: x.dir, n: gap })));
+      if (m.length === 2) out.push([{ ...m[0] }, { dir: m[0].dir, n: m[1].n }]);
+      else out.push([{ ...m[0] }, { dir: m[0].dir === '上' || m[0].dir === '下' ? '右' : '上', n: 1 }]);
+      return out;
+    },
+  },
+  vmpick: {
+    right: q => q.answer,
+    slips: q => ['A', 'B', 'C', 'D'].filter(l => l !== q.answer),
+  },
+  deccol: {
+    // aligned (d = 0), padded, every result cell from the answer (leading cells empty)
+    right: q => {
+      const dp = s => (s.includes('.') ? s.split('.')[1].length : 0), il = s => s.split('.')[0].length;
+      const m = Math.max(dp(q.a), dp(q.b)), hi = Math.max(il(q.a), il(q.b), il(q.answer)) - 1;
+      const [ip, fp = ''] = q.answer.split('.');
+      const r = [];
+      for (let p = -m; p <= hi; p++) r.push(p < 0 ? fp[-p - 1] : (p < ip.length ? ip[ip.length - 1 - p] : ''));
+      return { d: 0, pad: true, r };
+    },
+    // 末尾对齐 (not moved), not padded when the minuend needs 0s, the lowest digit one off, a carry / borrow forgotten,
+    // a 0 written in front of the highest place
+    slips: q => {
+      const dp = s => (s.includes('.') ? s.split('.')[1].length : 0), il = s => s.split('.')[0].length;
+      const m = Math.max(dp(q.a), dp(q.b)), hi = Math.max(il(q.a), il(q.b), il(q.answer)) - 1;
+      const cells = ans => {
+        const [ip, fp = ''] = ans.split('.');
+        const r = [];
+        for (let p = -m; p <= hi; p++) r.push(p < 0 ? (fp[-p - 1] || '0') : (p < ip.length ? ip[ip.length - 1 - p] : ''));
+        return r;
+      };
+      const asStr = n => { const s = String(n).padStart(m + 1, '0'); return m ? s.slice(0, -m) + '.' + s.slice(-m) : s; };
+      const R = Math.round(Number(q.answer) * 10 ** m), A = Math.round(Number(q.a) * 10 ** m), B = Math.round(Number(q.b) * 10 ** m);
+      const good = cells(q.answer);
+      const out = [{ d: dp(q.a) - dp(q.b), pad: true, r: good }];
+      if (q.op === '-' && dp(q.a) < dp(q.b)) out.push({ d: 0, pad: false, r: good });
+      const low = [...good];
+      low[0] = String((Number(low[0]) + 1) % 10);
+      out.push({ d: 0, pad: true, r: low });
+      const dig = (x, i) => Math.floor(x / 10 ** i) % 10;
+      let c = 0;
+      for (let i = 0; i < String(Math.max(A, B)).length; i++) {
+        c = q.op === '+' ? (dig(A, i) + dig(B, i) + c >= 10 ? 1 : 0) : (dig(A, i) - c < dig(B, i) ? 1 : 0);
+        if (!c) continue;
+        const wrong = q.op === '+' ? R - 10 ** (i + 1) : R + 10 ** (i + 1);
+        if (wrong > 0 && String(wrong).length <= hi + m + 1) out.push({ d: 0, pad: true, r: cells(asStr(wrong)) });
+        break;
+      }
+      const lead = good.findIndex(x => x === '');
+      if (lead >= 0) { const z = [...good]; z[lead] = '0'; out.push({ d: 0, pad: true, r: z }); }
+      return out;
+    },
+  },
+  calcorder: {
+    // the steps of q.answerText (每一步“＝”后的那一行): which operator collapsed, and its result
+    right: q => {
+      const SYM = { '＋': '+', '－': '-', '×': '*', '÷': '/' };
+      const tok = s => (s.match(/\d+|[＋－×÷()]/g) || []).map(x => (/\d/.test(x) ? Number(x) : SYM[x] || x));
+      const show = t => t.join(',');
+      const lines = q.answerText.split('＝').map(tok), out = [];
+      for (let n = 0; n + 1 < lines.length; n++) {
+        const t = lines[n], ops = t.map((x, k) => ('+-*/'.includes(x) && typeof x === 'string' ? k : -1)).filter(k => k >= 0);
+        const i = ops.findIndex(k => {
+          if (typeof t[k - 1] !== 'number' || typeof t[k + 1] !== 'number') return false;
+          const v = lines[n + 1].find((_, j) => j === k - 1 || (t[k - 2] === '(' && t[k + 2] === ')' && j === k - 2));
+          let c = [...t.slice(0, k - 1), v, ...t.slice(k + 2)];
+          if (c[k - 2] === '(' && c[k] === ')') c = [...c.slice(0, k - 2), v, ...c.slice(k + 1)];
+          return show(c) === show(lines[n + 1]);
+        });
+        const k = ops[i];
+        const v = { '+': t[k - 1] + t[k + 1], '-': t[k - 1] - t[k + 1], '*': t[k - 1] * t[k + 1], '/': t[k - 1] / t[k + 1] }[t[k]];
+        out.push({ i, t: String(v) });
+      }
+      return out;
+    },
+    // first step done in the wrong order (outside the brackets / 加减 before 乘除 / 同级 not from the left), first and
+    // last results off by one
+    slips: q => {
+      const right = HANDS_ON.calcorder.right(q);
+      const SYM = { '＋': '+', '－': '-', '×': '*', '÷': '/' };
+      const t = (q.expr.match(/\d+|[＋－×÷()]/g) || []).map(x => (/\d/.test(x) ? Number(x) : SYM[x] || x));
+      const ops = t.map((x, k) => (typeof x === 'string' && '+-*/'.includes(x) ? k : -1)).filter(k => k >= 0);
+      const ok = k => typeof t[k - 1] === 'number' && typeof t[k + 1] === 'number';
+      const open = t.indexOf('('), close = t.indexOf(')');
+      let wrong;
+      if (open >= 0) wrong = ops.findIndex(k => (k < open || k > close) && ok(k));
+      else if (ops.some(k => '*/'.includes(t[k])) && ops.some(k => '+-'.includes(t[k]))) wrong = ops.findIndex(k => '+-'.includes(t[k]) && ok(k));
+      else wrong = 1;
+      const out = [];
+      if (wrong >= 0) {
+        const k = ops[wrong], v = { '+': t[k - 1] + t[k + 1], '-': t[k - 1] - t[k + 1], '*': t[k - 1] * t[k + 1], '/': t[k - 1] / t[k + 1] }[t[k]];
+        out.push([{ i: wrong, t: String(Math.max(0, Math.round(v))) }, ...right.slice(1).map(() => ({ i: 0, t: '1' }))]);
+      }
+      const bump = (j, d) => right.map((s, n) => (n === j ? { i: s.i, t: String(Number(s.t) + d) } : s));
+      out.push(bump(0, 1), bump(right.length - 1, -1));
+      return out;
+    },
+  },
+  levelup: {
+    // every column at the average, the average typed
+    right: q => ({ cols: q.values.map(() => q.answer), typed: String(q.answer) }),
+    // not moved at all; one block still out of place; level but the total typed; level but one off
+    slips: q => {
+      const n = q.values.length, sum = q.values.reduce((s, v) => s + v, 0);
+      const lop = q.values.map(() => q.answer);
+      lop[0]++;
+      lop[n - 1]--;
+      return [
+        { cols: [...q.values], typed: String(q.answer) },
+        { cols: lop, typed: String(q.answer) },
+        { cols: q.values.map(() => q.answer), typed: String(sum) },
+        { cols: q.values.map(() => q.answer), typed: String(q.answer + 1) },
+      ];
+    },
+  },
+  decgrid: {
+    // exactly q.target parts shaded (and the decimal typed when asked)
+    right: q => ({ count: q.target, typed: q.ask ? q.answer : '' }),
+    // one part more or less; 0.3 shaded as 3 格 on the 百格图 (or 0.07 as 70 格); the right count with a wrong decimal typed
+    slips: q => {
+      const out = [{ count: q.target + 1, typed: q.ask ? q.answer : '' }, { count: q.target - 1, typed: q.ask ? q.answer : '' }];
+      if (q.kind === 'hundred' && q.target % 10 === 0) out.push({ count: q.target / 10, typed: q.ask ? q.answer : '' });
+      if (q.kind === 'hundred' && q.target < 10) out.push({ count: q.target * 10, typed: q.ask ? q.answer : '' });
+      if (q.ask) out.push({ count: q.target, typed: String(q.target) });
+      return out.filter(v => v.count > 0);
+    },
+  },
+  movedot: {
+    right: q => ({ k: q.shift }),
+    // moved the wrong way; one place too few or too many; not moved
+    slips: q => [{ k: -q.shift }, { k: q.shift - Math.sign(q.shift) }, { k: q.shift + Math.sign(q.shift) }].filter(v => v.k !== q.shift),
+  },
+  pairup: {
+    right: q => ({ pick: [...q.pair], typed: [String(q.inner), String(q.answer)] }),
+    // a pair that is not the round one, the bracket off by one, the result off by ten; for 连减 the slip a − (b − c)
+    slips: q => {
+      const n = q.nums.length, out = [];
+      const other = [];
+      for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) if (i !== q.pair[0] || j !== q.pair[1]) other.push([i, j]);
+      out.push({ pick: other[0], typed: [String(q.inner), String(q.answer)] });
+      out.push({ pick: [...q.pair], typed: [String(q.inner + 1), String(q.answer)] });
+      out.push({ pick: [...q.pair], typed: [String(q.inner), String(q.answer + 10)] });
+      if (q.op === '-') out.push({ pick: [...q.pair], typed: [String(q.inner), String(q.nums[0] - (q.nums[1] - q.nums[2]))] });
+      return out;
+    },
+  },
+  assume: {
+    // the cage set to the right number of rabbits, both counts typed
+    right: q => {
+      const r = (q.legs - 2 * q.heads) / 2;
+      return { rabbits: r, typed: [String(q.heads - r), String(r)] };
+    },
+    // one swap too few / too many, counts typed the wrong way round, one count off by one
+    slips: q => {
+      const r = (q.legs - 2 * q.heads) / 2, c = q.heads - r;
+      const out = [
+        { rabbits: r - 1, typed: [String(c + 1), String(r - 1)] },
+        { rabbits: r + 1, typed: [String(c - 1), String(r + 1)] },
+        { rabbits: r, typed: [String(c), String(r + 1)] },
+        { rabbits: r, typed: [String(c + 1), String(r)] },
+      ];
+      if (c !== r) out.push({ rabbits: r, typed: [String(r), String(c)] });
+      return out.filter(s => s.rabbits >= 0 && s.rabbits <= q.heads);
+    },
+  },
   foldaxis: {
     right: q => [...q.answer],
     // one axis left out (or "没有对称轴" when there is one), one line too many, and every line

@@ -1,0 +1,23 @@
+/* 鸡兔同笼 (types/chicken.js). Sizes in rem, so 投屏 scales them with the page. */
+.chicken-cage { max-width: 28rem; margin: 0.25rem auto 0.5rem; padding: 0.625rem 0.75rem; border-radius: 14px; border: 2px solid #dfe6d8; background: #fffdf6; }
+.chicken-cage.right { border-color: #3c8a4f; background: #f3faf4; }
+.chicken-cage.wrong { border-color: #c0392b; background: #fdf3f2; }
+.chicken-head { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 0.375rem; }
+.chicken-tag { padding: 0.125rem 0.625rem; border-radius: 999px; background: #fff4d6; border: 1px solid #e9b949; font-size: 0.9375rem; font-weight: 700; color: #6b4a10; }
+.chicken-pen { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.3rem; padding: 0.5rem; border-radius: 10px;
+  background: repeating-linear-gradient(90deg, transparent 0 1.6rem, rgba(140, 110, 60, 0.18) 1.6rem 1.75rem), #fbf3df; }
+.chicken-animal { display: flex; flex-direction: column; align-items: center; padding: 0.125rem 0; border-radius: 10px; background: white; border: 2px solid #eadfc4; }
+.chicken-animal.rabbit { border-color: #b9a6e6; background: #f5f0ff; }
+.chicken-emoji { font-size: 1.75rem; line-height: 1.15; }
+.chicken-legs { font-size: 0.75rem; color: #6a756d; white-space: nowrap; }
+.chicken-now { margin: 0.5rem 0 0; text-align: center; font-size: 1.0625rem; color: #34433a; }
+.chicken-now b { font-size: 1.1875rem; }
+.chicken-now b.less { color: #c27a10; }
+.chicken-now b.more { color: #c0392b; }
+.chicken-now b.ok { color: #3c8a4f; }
+.chicken-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 0.5rem; }
+.chicken-btn { min-height: 3rem; padding: 0.25rem 0.875rem; border: 2px solid #e9b949; border-radius: 12px; background: #fff4d6; color: #34433a; font: inherit; font-size: 1.0625rem; font-weight: 700; cursor: pointer; }
+.chicken-btn:disabled { opacity: 0.45; cursor: default; }
+.chicken-reset { display: block; margin: 0.375rem auto 0; padding: 0.25rem 0.75rem; border: 1px solid #dfe6d8; border-radius: 10px; background: white; color: #5d6a61; font: inherit; font-size: 0.875rem; cursor: pointer; }
+.chicken-tip { margin: 0.25rem 0 0; text-align: center; font-size: 0.875rem; color: #6a756d; }
+@media (min-width: 700px) { .chicken-pen { grid-template-columns: repeat(6, 3.75rem); justify-content: center; } }

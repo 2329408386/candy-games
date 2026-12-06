@@ -1,0 +1,34 @@
+/* 运算顺序闯关 (types/order4.js). Sizes in rem, so 投屏 scales them with the page. */
+.order4-sheet { width: fit-content; max-width: 100%; margin: 0.25rem auto 0.5rem; padding: 0.625rem 0.875rem; border-radius: 14px;
+  border: 1px solid #dfe6d8; background: white; }
+.order4-line { display: flex; align-items: center; flex-wrap: nowrap; gap: 0.0625rem; min-height: 2.75rem; font-size: 1.5rem;
+  font-weight: 700; color: #34433a; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.order4-line + .order4-line { border-top: 1px dashed #e5eadc; }
+.order4-eq { margin-right: 0.25rem; color: #5d6a61; }
+.order4-sym { padding: 0 0.0625rem; color: #5d6a61; }
+.order4-num { padding: 0 0.0625rem; border-radius: 6px; }
+.order4-num.hl { background: #fdeec4; }
+.order4-line.right { color: #2f7a43; }
+.order4-line.wrong { color: #b0392b; background: #fbe9e7; border-radius: 8px; }
+.order4-op { display: inline-grid; place-items: center; width: 2.25rem; height: 2.375rem; margin: 0 0.0625rem; padding: 0;
+  border-radius: 10px; border: 2px solid #9bb8e0; background: #f4f8fd; color: #2d5d9a; font-size: 1.375rem; font-weight: 700; cursor: pointer; }
+.order4-op.picked { border-color: #e9b949; background: #fff3cf; color: #8a5a00; box-shadow: 0 0 0 3px #f7e3a8; }
+.order4-tip { margin: 0.25rem auto 0.5rem; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+.order4-tip.ok { color: #2f7a43; font-weight: 600; }
+.order4-entry { display: flex; align-items: center; justify-content: center; gap: 0.25rem; margin: 0.25rem 0 0.5rem;
+  font-size: 1.5rem; font-weight: 700; color: #34433a; }
+.order4-box { display: inline-grid; place-items: center; min-width: 4.5rem; height: 3rem; padding: 0 0.5rem; border-radius: 10px;
+  border: 2px solid #e9b949; background: #fffaf0; box-shadow: 0 0 0 3px #f7e3a8; }
+.order4-box.empty { color: transparent; }
+.order4-pad .order4-ok { background: #4a7856; color: white; font-weight: 700; }
+.order4-tools { display: flex; justify-content: center; gap: 0.5rem; margin-top: 0.5rem; }
+.order4-tool { min-height: 2.5rem; padding: 0 0.875rem; border-radius: 999px; border: 1px solid #d5deca; background: #f6f8f2;
+  color: #53635b; font-size: 0.9375rem; cursor: pointer; }
+@media (max-width: 420px) {
+  .order4-line { font-size: 1.3125rem; }
+  .order4-op { width: 2.0625rem; height: 2.25rem; font-size: 1.25rem; }
+  .order4-sheet { padding: 0.5rem 0.5rem; }
+}
+/* choice options here are often whole expressions: keep each on one line (one column on phones) */
+.options button { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 420px) { .options:not(.options-list) { grid-template-columns: 1fr; } }
