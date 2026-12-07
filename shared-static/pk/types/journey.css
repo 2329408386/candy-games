@@ -1,0 +1,27 @@
+/* 相遇与追及 (types/journey.js). Sizes in rem, so 投屏 scales them with the page. */
+.journey-board { max-width: 30rem; margin: 0.25rem auto 0.5rem; padding: 0.5rem 0.625rem 0.625rem; border-radius: 14px; border: 2px solid #dfe6d8; background: #fffdf6; }
+.journey-still { max-width: 24rem; }
+.journey-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.375rem 0.625rem; margin: 0.25rem 0; }
+.journey-chip { padding: 0.125rem 0.625rem; border-radius: 999px; font-size: 0.9375rem; font-weight: 700; }
+.journey-chip.a { background: #e8f1fd; border: 1px solid #8fb0d6; color: #2c4f78; }
+.journey-chip.b { background: #fff4d6; border: 1px solid #e9b949; color: #6b4a10; }
+.journey-fig svg { display: block; width: 100%; max-width: 26rem; height: auto; margin: 0 auto; }
+.journey-road { stroke: #c9bfa6; stroke-width: 12; stroke-linecap: round; }
+.journey-dash { stroke: white; stroke-width: 1.6; stroke-dasharray: 6 6; }
+.journey-end { stroke: #5d6a61; stroke-width: 2.4; }
+.journey-place { font-size: 15px; font-weight: 700; text-anchor: middle; fill: #34433a; }
+.journey-span { stroke: #7a8a7f; stroke-width: 1.4; }
+.journey-len { font-size: 14px; text-anchor: middle; fill: #34433a; font-weight: 700; }
+.journey-emoji { font-size: 24px; text-anchor: middle; }
+.journey-arrow { font-size: 14px; text-anchor: middle; fill: #c0392b; font-weight: 700; }
+.journey-pin { stroke: #9aa59d; stroke-width: 1; stroke-dasharray: 2 2; }
+.journey-meet { fill: none; stroke: #3c8a4f; stroke-width: 3; }
+.journey-clock { display: flex; justify-content: center; align-items: center; gap: 0.5rem; margin-top: 0.375rem; }
+.journey-step { min-width: 3.5rem; min-height: 3rem; padding: 0 0.5rem; border: 2px solid #e9b949; border-radius: 12px; background: #fff4d6; color: #34433a; font: inherit; font-size: 1.125rem; font-weight: 700; cursor: pointer; }
+.journey-step:disabled { opacity: 0.45; cursor: default; }
+.journey-time { min-width: 5.5rem; padding: 0.375rem 0.5rem; border-radius: 12px; border: 2px solid #8fb0d6; background: #eef4fb; text-align: center; font-size: 1.25rem; font-weight: 800; color: #2c4f78; }
+.journey-time.right { border-color: #3c8a4f; background: #e6f4ea; color: #24603a; }
+.journey-time.wrong { border-color: #c0392b; background: #fdecea; color: #a3332a; }
+.journey-status { margin: 0.375rem 0 0; text-align: center; font-size: 1rem; font-weight: 700; color: #34433a; }
+.journey-status.right { color: #24603a; }
+.journey-tip { margin: 0.25rem 0; text-align: center; font-size: 0.875rem; color: #6a756d; }

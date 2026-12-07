@@ -1,0 +1,17 @@
+/* 圆柱小工厂 (types/cylinder.js). Sizes in rem, so 投屏 scales them with the page. */
+.cylinder-fig { max-width: 24rem; margin: 0 auto 0.5rem; padding: 0.375rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.cylinder-fig-small { max-width: 12rem; }
+.cylinder-fig svg { display: block; width: 100%; height: auto; max-height: 17rem; }
+.cylinder-caption { margin: 0.125rem 0 0; text-align: center; font-size: 0.8125rem; color: #6c7a70; }
+.cylinder-side { fill: #fbe4ad; stroke: #6b4f24; stroke-width: 2; stroke-linejoin: round; }
+.cylinder-top { fill: #fdf0cf; stroke: #6b4f24; stroke-width: 2; }
+.cylinder-hidden { fill: none; stroke: #8a7a5a; stroke-width: 1.5; stroke-dasharray: 5 4; }
+.cylinder-dot { fill: #2f5d8a; }
+.cylinder-measure { stroke: #2f5d8a; stroke-width: 2; }
+.cylinder-cut { stroke: #c0392b; stroke-width: 2.6; stroke-dasharray: 6 4; }
+.cylinder-label { font-size: 16px; font-weight: 800; fill: #2f5d8a; }
+.cylinder-small { font-size: 14px; font-weight: 700; fill: #53635b; }
+.cylinder-net { fill: #fbe4ad; stroke: #6b4f24; stroke-width: 2; }
+.cylinder-base { fill: #d6eaf8; stroke: #2f5d8a; stroke-width: 2; }
+.cylinder-row { display: flex; justify-content: center; margin: 0.375rem 0; }
+.cylinder-cutbtn { min-height: 3rem; padding: 0.5rem 1.5rem; font-size: 1.125rem; font-weight: 800; }

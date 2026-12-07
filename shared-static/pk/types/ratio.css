@@ -1,0 +1,26 @@
+/* 比例配对 (types/ratio.js). Sizes in rem, so 投屏 scales them with the page. */
+.ratio-board { max-width: 30rem; margin: 0.5rem auto; padding: 0.75rem; border-radius: 14px; border: 2px solid #dfe6d8; background: white; }
+.ratio-eq, .ratio-labels { display: grid; grid-template-columns: 1fr 1.25rem 1fr 1.5rem 1fr 1.25rem 1fr; align-items: center; justify-items: center; max-width: 22rem; margin: 0 auto; }
+.ratio-sep { font-size: 1.5rem; font-weight: 700; color: #34433a; }
+.ratio-slot { width: 100%; max-width: 4.25rem; min-height: 3.25rem; display: flex; align-items: center; justify-content: center; border: 2px solid #e9a23b; border-radius: 12px; background: #fff1d1; color: #8a5a0a; font: inherit; font-size: 1.5rem; font-weight: 800; font-variant-numeric: tabular-nums; cursor: pointer; }
+.ratio-slot.empty { border: 2px dashed #b8c5b3; background: #f8faf6; color: #b8c5b3; cursor: default; }
+.ratio-slot.fixed { border-color: #d9e2d4; background: #f8faf6; color: #2f3b33; cursor: default; }
+.ratio-slot.fixed.x { border: 2px solid #4a8fd6; background: #e6f0fb; color: #1f5ea8; font-style: italic; }
+.ratio-slot:disabled { opacity: 1; }
+.ratio-labels { margin-top: 0.25rem; font-size: 0.8125rem; color: #6c7a70; }
+.ratio-labels .out { color: #b5651d; }
+.ratio-labels .in { color: #2f7a52; }
+.ratio-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 0.875rem; padding-top: 0.75rem; border-top: 1px dashed #dfe6d8; }
+.ratio-card { min-width: 3.5rem; min-height: 3.5rem; padding: 0.125rem 0.5rem; border: 2px solid #c9d6c3; border-bottom-width: 4px; border-radius: 12px; background: #fdfdf8; color: #2f3b33; font: inherit; font-size: 1.375rem; font-weight: 800; font-variant-numeric: tabular-nums; cursor: pointer; }
+.ratio-card.used { opacity: 0.3; cursor: default; }
+.ratio-card:disabled:not(.used) { cursor: default; opacity: 1; }
+.ratio-note { margin: 0.5rem 0 0; text-align: center; font-size: 0.9375rem; color: #1f5ea8; }
+.ratio-prod { margin: 0.625rem 0 0; text-align: center; font-size: 1rem; font-weight: 700; }
+.ratio-prod.good { color: #2f7a52; }
+.ratio-prod.bad { color: #b3412e; }
+.ratio-tip { margin: 0.25rem 0; text-align: center; font-size: 0.9375rem; color: #6c7a70; }
+.ratio-table-wrap { overflow-x: auto; margin: 0.5rem auto; max-width: 100%; }
+.ratio-table { margin: 0 auto; border-collapse: collapse; background: white; font-size: 1.0625rem; font-variant-numeric: tabular-nums; }
+.ratio-table th, .ratio-table td { border: 2px solid #cfdac9; padding: 0.375rem 0.625rem; text-align: center; }
+.ratio-table th { background: #eef4ea; font-weight: 700; color: #34433a; white-space: nowrap; font-size: 0.9375rem; }
+.ratio-table td.ratio-more { color: #9aa79e; border-left-style: dashed; }

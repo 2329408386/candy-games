@@ -1,0 +1,40 @@
+/* 鸽巢问题 (types/pigeon.js). Sizes in rem, so 投屏 scales them with the page. */
+.pigeon-board { max-width: 32rem; margin: 0.25rem auto 0.5rem; padding: 0.625rem 0.75rem; border-radius: 14px; border: 2px solid #dfe6d8; background: #fffdf6; }
+.pigeon-tray { text-align: center; padding: 0.375rem 0.5rem; border-radius: 12px; background: #f4f8ef; border: 1px dashed #b9cba8; }
+.pigeon-tray-label { display: block; font-size: 0.9375rem; font-weight: 700; color: #3e5a2f; }
+.pigeon-tray-row { font-size: 1.375rem; line-height: 1.5; letter-spacing: 0.0625rem; word-break: break-all; min-height: 2rem; }
+
+.pigeon-boxes { display: grid; gap: 0.5rem; margin-top: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pigeon-boxes.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pigeon-boxes.n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pigeon-boxes.n5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.pigeon-cell { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+.pigeon-box { display: flex; flex-direction: column; align-items: center; justify-content: space-between; min-height: 7.5rem; padding: 0.25rem 0.125rem 0.375rem; border: 2px solid #c9a46a; border-top: 6px solid #a8803f; border-radius: 6px 6px 12px 12px; background: #fbf1dd; font: inherit; cursor: pointer; }
+.pigeon-box:disabled { cursor: default; opacity: 1; color: inherit; }
+.pigeon-box.top-ok { border-color: #3c8a4f; background: #e8f5ea; }
+.pigeon-box.top-bad { border-color: #c0392b; background: #fdecea; }
+.pigeon-box-name { font-size: 0.8125rem; font-weight: 700; color: #6a5a3a; }
+.pigeon-inside { flex: 1; display: flex; flex-wrap: wrap; align-content: flex-end; justify-content: center; font-size: 1.125rem; line-height: 1.25; word-break: break-all; padding: 0.125rem 0; }
+.pigeon-count { font-size: 0.9375rem; font-weight: 700; color: #34433a; }
+.pigeon-out { min-height: 2.25rem; border: 1px solid #dfe6d8; border-radius: 10px; background: white; color: #5d6a61; font: inherit; font-size: 0.8125rem; cursor: pointer; padding: 0 0.125rem; }
+.pigeon-out:disabled { opacity: 0.4; cursor: default; }
+
+.pigeon-bag { text-align: center; padding: 0.5rem; border-radius: 1.5rem 1.5rem 14px 14px; background: #f3ecfa; border: 2px solid #c6b2e0; }
+.pigeon-bag-label { display: block; font-size: 0.875rem; font-weight: 700; color: #5a3f80; margin-bottom: 0.375rem; }
+.pigeon-keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: 0.375rem; }
+.pigeon-key { display: flex; align-items: center; justify-content: center; gap: 0.25rem; min-height: 3rem; border: 2px solid #c6b2e0; border-radius: 12px; background: white; font: inherit; font-size: 1rem; font-weight: 700; color: #34433a; cursor: pointer; }
+.pigeon-key:disabled { opacity: 0.45; cursor: default; }
+.pigeon-dot { font-size: 1.25rem; }
+.pigeon-hand { margin-top: 0.625rem; display: grid; gap: 0.25rem; }
+.pigeon-line { display: grid; grid-template-columns: 3.25rem 1fr 3rem; align-items: center; gap: 0.375rem; padding: 0.25rem 0.5rem; border-radius: 10px; background: #f7f7f2; border: 1px solid #e3e6dc; }
+.pigeon-line.full { background: #fff4d6; border-color: #e9b949; }
+.pigeon-line-name { font-size: 0.9375rem; font-weight: 700; color: #4a564e; }
+.pigeon-balls { font-size: 1.125rem; letter-spacing: 0.0625rem; word-break: break-all; }
+.pigeon-line .pigeon-count { text-align: right; }
+
+.pigeon-tip { margin: 0.5rem 0 0; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+.pigeon-tip.done { color: #8a5a00; font-weight: 700; }
+.pigeon-tools { display: flex; justify-content: center; gap: 0.5rem; }
+.pigeon-reset { display: block; margin: 0.375rem auto 0; min-height: 2.25rem; padding: 0.25rem 0.75rem; border: 1px solid #dfe6d8; border-radius: 10px; background: white; color: #5d6a61; font: inherit; font-size: 0.875rem; cursor: pointer; }
+.pigeon-tools .pigeon-reset { margin: 0.375rem 0 0; }
+@media (min-width: 700px) { .pigeon-box { min-height: 8.5rem; } .pigeon-inside { font-size: 1.375rem; } }

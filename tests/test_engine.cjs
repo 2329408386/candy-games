@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'fracadd', 'cuboid', 'fracmean', 'volume', 'oddcoin', 'gcdlcm', 'factors', 'triangle', 'viewmove', 'decadd', 'order4', 'average', 'decsense', 'laws', 'chicken', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'cone', 'scale', 'discount', 'pigeon', 'journey', 'cylinder', 'ratio', 'fracadd', 'cuboid', 'fracmean', 'volume', 'oddcoin', 'gcdlcm', 'factors', 'triangle', 'viewmove', 'decadd', 'order4', 'average', 'decsense', 'laws', 'chicken', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
@@ -155,6 +155,138 @@ function greedyRmb(fen, denoms) {
 }
 
 const HANDS_ON = {
+  pour: {
+    // poured exactly q.n times, and the 容积 when asked
+    right: q => (q.kind === 'fill' ? { pours: q.n } : { pours: q.n, typed: String(q.kind === 'cone' ? q.vcyl / q.n : q.vcone * q.n) }),
+    // one pour short, one too many, always 3 pours, ×/÷ swapped, 3 used instead of n, the other container's 容积
+    slips: q => {
+      const typed = q.kind === 'cone' ? q.vcyl / q.n : q.vcone * q.n;
+      const t = x => (q.kind === 'fill' ? {} : { typed: String(x) });
+      const out = [{ pours: q.n + 1, ...t(typed) }];
+      if (q.n > 1) out.push({ pours: q.n - 1, ...t(typed) });
+      if (q.n !== 3) out.push({ pours: 3, ...t(typed) });
+      if (q.kind === 'cone' && q.n > 1) out.push({ pours: q.n, typed: String(q.vcyl * q.n) }, { pours: q.n, typed: String(q.vcyl) });
+      if (q.kind === 'cone' && q.n !== 3 && q.vcyl % 3 === 0) out.push({ pours: q.n, typed: String(q.vcyl / 3) });
+      if (q.kind === 'cyl' && q.n > 1) out.push({ pours: q.n, typed: String(q.vcone) });
+      if (q.kind === 'cyl') out.push({ pours: q.n, typed: String(q.vcone * q.n + 1) });
+      if (q.kind === 'cyl' && q.n !== 3) out.push({ pours: q.n, typed: String(q.vcone * 3) });
+      return out;
+    },
+  },
+  mapruler: {
+    // measure: the 图上距离 read from the right zero and the 实际距离 in q.unit; draw: the line q.len cm long
+    right: q => (q.kind === 'measure' ? { cm: String(q.len), real: String(q.real) } : { cm: q.len }),
+    // measure: read from the ruler's 0 when the place sits on q.start, the centimetre number not converted, the unit
+    // conversion off by 10, half a centimetre off; draw: half a centimetre off and the conversion off by 10
+    slips: q => {
+      const n = x => String(Math.round(x * 100) / 100);
+      if (q.kind === 'draw') return [{ cm: q.len === 10 ? 9.5 : q.len + 0.5 }, { cm: q.len * 10 }];
+      const out = [{ cm: n(q.len), real: n(q.len * q.n) }, { cm: n(q.len), real: n(q.real * 10) }, { cm: n(q.len + 0.5), real: n(q.real) }];
+      if (q.start) out.push({ cm: n(q.start + q.len), real: n(q.real) });
+      return out;
+    },
+  },
+  pricetag: {
+    // 改价签: the discount q.zhe and the price; 成数条: q.count cells and this year's amount
+    right: q => (q.kind === 'tag' ? { zhe: q.zhe, typed: q.answer } : { count: q.count, typed: q.answer }),
+    // tag: 便宜的部分当折扣、half a 折 off, 八折 read as 8%, the amount saved typed as the price;
+    // 成数: direction reversed, only the change drawn, only the change typed, 二成 read as 2
+    slips: q => {
+      const r = x => String(Math.round(x * 100) / 100);
+      if (q.kind === 'tag') return [
+        { zhe: 100 - q.zhe, typed: q.answer }, { zhe: q.zhe - 5, typed: q.answer },
+        { zhe: q.zhe, typed: r(q.orig * q.zhe / 1000) }, { zhe: q.zhe, typed: r(q.orig * (100 - q.zhe) / 100) },
+      ];
+      const d = q.count - 10, n = Math.abs(d);
+      return [
+        { count: 10 - d, typed: q.answer }, { count: n, typed: q.answer },
+        { count: q.count, typed: r(q.base * n / 10) }, { count: q.count, typed: String(q.base + d) },
+      ];
+    },
+  },
+  worstcase: {
+    // box: the most even placement (first m%n boxes get one extra) and ⌈m÷n⌉; draw: every colour k−1, the first k
+    right: q => {
+      if (q.kind === 'draw') return { counts: q.colors.map((c, i) => (i === 0 ? q.k : q.k - 1)), typed: String(q.answer) };
+      const base = Math.floor(q.m / q.n), r = q.m % q.n;
+      return { counts: [...Array(q.n).keys()].map(i => base + (i < r ? 1 : 0)), typed: String(q.answer) };
+    },
+    // box: uneven placement with the right number; 商 without +1; 余数＋1; 商＋1 when there is no remainder; all of m.
+    // draw: lucky early stop; colours×(k−1) without +1; colours＋1 for k > 2; just k.
+    slips: q => {
+      const ok = HANDS_ON.worstcase.right(q);
+      const out = [];
+      if (q.kind === 'draw') {
+        const c = q.colors.length;
+        out.push({ counts: q.colors.map((x, i) => (i === 0 ? q.k : 0)), typed: String(q.answer) });
+        out.push({ counts: ok.counts, typed: String(c * (q.k - 1)) });
+        if (q.k > 2) out.push({ counts: ok.counts, typed: String(c + 1) });
+        if (q.k !== q.answer) out.push({ counts: ok.counts, typed: String(q.k) });
+        return out;
+      }
+      const uneven = ok.counts.map((x, i) => (i === 0 ? x + 1 : x));
+      const j = uneven.findIndex((x, i) => i > 0 && x > 0);
+      uneven[j] -= 1;
+      if (Math.max(...uneven) !== q.answer) out.push({ counts: uneven, typed: String(q.answer) });
+      const base = Math.floor(q.m / q.n), r = q.m % q.n;
+      if (r) out.push({ counts: ok.counts, typed: String(base) });
+      if (r && r + 1 !== q.answer) out.push({ counts: ok.counts, typed: String(r + 1) });
+      if (!r) out.push({ counts: ok.counts, typed: String(base + 1) });
+      out.push({ counts: ok.counts, typed: String(q.m) });
+      return out;
+    },
+  },
+  meettrack: {
+    // stop at the meeting / catch-up time, fill the closing speed (速度和 or 速度差) and, when asked, 甲's distance from A
+    right: q => {
+      const c = q.kind === 'meet' ? q.va + q.vb : q.va - q.vb;
+      return { t: q.t, parts: q.ask ? [String(c), String(q.va * q.t)] : [String(c)] };
+    },
+    // stopped one step early; one step too late; 速度差 for 相遇 / 速度和 for 追及; distance from B (or 乙's distance)
+    slips: q => {
+      const ok = HANDS_ON.meettrack.right(q);
+      const wrongC = String(q.kind === 'meet' ? Math.abs(q.va - q.vb) : q.va + q.vb);
+      const out = [{ ...ok, t: q.t - 1 }, { ...ok, t: q.t + 1 }, { t: q.t, parts: [wrongC, ...ok.parts.slice(1)] }];
+      if (q.ask) out.push({ t: q.t, parts: [ok.parts[0], String(q.vb * q.t)] });
+      return out;
+    },
+  },
+  unroll: {
+    // 长＝底面周长, 宽＝高, and the area asked for (长 and 宽 the other way round is right too)
+    right: q => [q.C, String(q.h), q.area],
+    // radius or diameter as 长, wrong 宽, 长宽 swapped with a wrong area, and the base(s) counted wrongly
+    slips: q => {
+      const r = q.given === 'd' ? q.value / 2 : q.value, r2 = n => String(Math.round(n * 100) / 100);
+      const side = Math.round(Number(q.C) * q.h * 100) / 100, base = Math.round(3.14 * r * r * 100) / 100;
+      const out = [
+        [String(r), String(q.h), q.area],
+        [r2(2 * r), String(q.h), q.area],
+        [q.C, String(q.h + 1), q.area],
+        [String(q.h), q.C, r2(Number(q.area) + 1)],
+      ];
+      if (q.ask === 'total') out.push([q.C, String(q.h), r2(side)], [q.C, String(q.h), r2(side + base)]);
+      if (q.ask === 'open') out.push([q.C, String(q.h), r2(side + 2 * base)], [q.C, String(q.h), r2(side)]);
+      if (q.ask === 'side') out.push([q.C, String(q.h), r2(side + 2 * base)]);
+      return out;
+    },
+  },
+  propcards: {
+    // cards: the reference proportion q.sol; solve: x
+    right: q => (q.kind === 'solve' ? { typed: q.answer } : { slots: [...q.sol] }),
+    // cards: second ratio reversed, outer/inner pairs mixed, a card used twice; solve: wrong pairing, one off
+    slips: q => {
+      if (q.kind === 'solve') {
+        const t = q.terms.map(Number), xi = q.x, pair = t[3 - xi];
+        const js = xi === 0 || xi === 3 ? [1, 2] : [0, 3];
+        const wrong = (pair * t[js[0]]) / t[js[1]];
+        const out = [{ typed: String(Number(q.answer) + 1) }];
+        if (wrong !== Number(q.answer) && Number.isInteger(wrong)) out.push({ typed: String(wrong) });
+        return out;
+      }
+      const [a, b, c, d] = q.sol;
+      return [{ slots: [a, b, d, c] }, { slots: [a, c, d, b] }, { slots: [a, b, c, c] }];
+    },
+  },
   fracsum: {
     // the least common multiple, both numerators scaled to it, the result in lowest terms
     right: q => {

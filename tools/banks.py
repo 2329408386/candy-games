@@ -10335,6 +10335,1132 @@ def check_fracadd(q):
     return errors
 
 
+from fractions import Fraction as ratio_F
+
+RATIO_SIGN = "∶"
+RATIO_REL = ["成正比例", "成反比例", "不成比例"]
+RATIO_FACTS = {
+    "表示两个比相等的式子叫做（　）。": "比例",
+    "比有两项，比例有（　）项。": "四",
+    "比的基本性质可以用来（　）。": "化简比",
+    "比例的基本性质可以用来（　）。": "解比例",
+    "比例的基本性质是（　）。": "两个外项的积等于两个内项的积",
+    "比表示两个数（　）的关系。": "相除",
+}
+RATIO_LIFE = {
+    "速度一定，路程和时间": 0, "路程一定，速度和时间": 1, "单价一定，总价和数量": 0, "总价一定，单价和数量": 1,
+    "工作总量一定，工作效率和工作时间": 1, "工作效率一定，工作总量和工作时间": 0, "圆的周长和它的直径": 0,
+    "正方形的面积和它的边长": 2, "长方形的面积一定，它的长和宽": 1, "一个人的年龄和身高": 2,
+    "全班人数一定，出勤人数和缺勤人数": 2, "正方形的周长和它的边长": 0, "y＝5x，y 和 x": 0, "x×y＝18，x 和 y": 1,
+    "y＝x＋3，y 和 x": 2, "圆的面积和它的半径": 2,
+}
+
+
+def ratio_text(t):
+    return f"{t[0]}{RATIO_SIGN}{t[1]}＝{t[2]}{RATIO_SIGN}{t[3]}"
+
+
+def ratio_num(x):
+    x = ratio_F(x)
+    if x.denominator == 1:
+        return str(x.numerator)
+    s = f"{float(x):.6f}".rstrip("0")
+    return s if ratio_F(s) == x else None
+
+
+def ratio_solve(terms):
+    """terms: 4 strings, one "x"; returns x as Fraction."""
+    xi = terms.index("x")
+    f = [ratio_F(t) if t != "x" else None for t in terms]
+    js = (1, 2) if xi in (0, 3) else (0, 3)
+    return f[js[0]] * f[js[1]] / f[3 - xi]
+
+
+def ratio_pairs(text):
+    m = re.fullmatch(rf"(\d+){RATIO_SIGN}(\d+) 和 (\d+){RATIO_SIGN}(\d+)", str(text))
+    return [int(v) for v in m.groups()] if m else None
+
+
+def ratio_cards(q):
+    errors = []
+    if q.get("kind") == "cards":
+        cards, sol = q.get("cards"), q.get("sol")
+        if not (isinstance(cards, list) and 4 <= len(cards) <= 6 and all(isinstance(c, int) and c > 0 for c in cards)):
+            return ["cards 要是 4—6 个正整数"]
+        if len(set(cards)) != len(cards):
+            errors.append("卡片上的数不能重复")
+        if not (isinstance(sol, list) and len(sol) == 4 and len(set(sol)) == 4 and all(0 <= i < len(cards) for i in sol)):
+            return errors + ["sol 要是 4 个不同的卡片序号"]
+        a, b, c, d = (cards[i] for i in sol)
+        if a * d != b * c:
+            errors.append("sol 组成的不是比例")
+        text = f"例如 {ratio_text((a, b, c, d))}（{a}×{d}＝{b}×{c}＝{a * d}）"
+        if q.get("answerText") != text:
+            errors.append(f"answerText 应为 {text}")
+        n = len(cards)
+        if (f"这 {n} 张卡片" not in q["prompt"]):
+            errors.append("题干里卡片张数不对")
+    elif q.get("kind") == "solve":
+        terms, xi = q.get("terms"), q.get("x")
+        if not (isinstance(terms, list) and len(terms) == 4 and terms.count("x") == 1 and terms.index("x") == xi):
+            return ["terms 要有 4 项，其中正好一项是 x（下标 x）"]
+        if not all(t == "x" or re.fullmatch(r"\d+", t) for t in terms):
+            errors.append("动手解比例只用整数项")
+        ans = ratio_solve(terms)
+        if ans.denominator != 1 or str(ans) != q.get("answer"):
+            errors.append(f"答案应为 {ans}（要是整数）")
+        if q.get("answerText") != f"x＝{ans}":
+            errors.append("answerText 不对")
+        if ratio_text(terms) not in q["prompt"]:
+            errors.append("题干和 terms 对不上")
+    else:
+        errors.append(f"未知的 kind {q.get('kind')}")
+    return errors
+
+
+def check_ratio(q):
+    """比例配对: every answer is recomputed from the terms in the question."""
+    if q.get("mode") == "propcards":
+        return ratio_cards(q)
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    p = q.get("prompt", "")
+    if kind == "canform":
+        good = [o for o in q["options"] if (lambda v: v and v[0] * v[3] == v[1] * v[2])(ratio_pairs(o))]
+        if any(ratio_pairs(o) is None for o in q["options"]):
+            errors.append("选项格式不对")
+        if good != [q["answer"]]:
+            errors.append(f"能组成比例的选项应正好一个，现在是 {good}")
+    elif kind == "terms":
+        a, b, c, d = calc["t"]
+        if a * d != b * c or ratio_text((a, b, c, d)) not in p:
+            errors.append("题干里的比例不对")
+        want = f"{a} 和 {d}" if calc["which"] == "外项" else f"{b} 和 {c}"
+        if q["answer"] != want or calc["which"] not in p:
+            errors.append(f"答案应为 {want}")
+        if len(set(q["options"])) != len(q["options"]):
+            errors.append("选项重复")
+    elif kind == "fromprod":
+        a, b, c, d = calc["t"]
+        if a * d != b * c:
+            errors.append("乘法等式不成立")
+        if f"{a}×{d}＝{b}×{c}" not in p or fields != [str(d)]:
+            errors.append(f"答案应为 {d}")
+    elif kind == "fact":
+        if RATIO_FACTS.get(p) != q["answer"]:
+            errors.append("概念题答案和 RATIO_FACTS 对不上")
+    elif kind == "solve":
+        terms = calc["terms"]
+        ans = ratio_solve(terms)
+        s = ratio_num(ans)
+        if s is None or fields != [s]:
+            errors.append(f"x 应为 {ans}")
+        if f"解比例：{ratio_text(terms)}" != p:
+            errors.append("题干和 terms 对不上")
+        if not q.get("decimal"):
+            errors.append("解比例题要开小数点键")
+    elif kind == "table":
+        xs, ys = calc["xs"], calc["ys"]
+        tb = q.get("table", {})
+        if tb.get("xs") != xs or tb.get("ys") != ys or q.get("figure") != "ratio-table":
+            errors.append("配图表格和 calc 对不上")
+        quot = {ratio_F(y, x) for x, y in zip(xs, ys)}
+        prod = {x * y for x, y in zip(xs, ys)}
+        rel = 0 if len(quot) == 1 else 1 if len(prod) == 1 else 2
+        if q["answer"] != RATIO_REL[rel]:
+            errors.append(f"答案应为 {RATIO_REL[rel]}")
+    elif kind == "life":
+        key = p.removesuffix("（　）。")
+        if key not in RATIO_LIFE or q["answer"] != RATIO_REL[RATIO_LIFE[key]]:
+            errors.append("生活中的量答案和 RATIO_LIFE 对不上")
+    elif kind == "direct":
+        a1, b1, a2 = calc["a1"], calc["b1"], calc["a2"]
+        want = ratio_F(b1, a1) * a2
+        if want.denominator != 1 or fields != [str(want)]:
+            errors.append(f"答案应为 {want}")
+        if not all(str(v) in p for v in (a1, b1, a2)):
+            errors.append("题干里的数和 calc 对不上")
+    elif kind == "inverse":
+        a1, b1, a2 = calc["a1"], calc["b1"], calc["a2"]
+        want = ratio_F(a1 * b1, a2)
+        if want.denominator != 1 or fields != [str(want)]:
+            errors.append(f"答案应为 {want}")
+        if not all(str(v) in p for v in (a1, b1, a2)):
+            errors.append("题干里的数和 calc 对不上")
+    elif kind == "gear":
+        fr, bk, t = calc["front"], calc["back"], calc["turns"]
+        want = ratio_F(fr * t, bk)
+        if want.denominator != 1 or fields != [str(want)]:
+            errors.append(f"答案应为 {want}")
+        if f"{fr} 个齿" not in p or f"{bk} 个齿" not in p or (t > 1 and f"转 {t} 圈" not in p):
+            errors.append("题干里的数和 calc 对不上")
+    elif kind == "ride":
+        fr, bk, w = calc["front"], calc["back"], calc["wheel"]
+        want = ratio_num(ratio_F(w) * ratio_F(fr, bk))
+        if fields != [want]:
+            errors.append(f"答案应为 {want}")
+        if f"周长是 {w} 米" not in p or f"{fr} 个齿" not in p or f"{bk} 个齿" not in p:
+            errors.append("题干里的数和 calc 对不上")
+    else:
+        errors.append(f"未知的 calc.kind {kind}")
+    return errors
+
+
+CYLINDER_PI = Decimal("3.14")
+CYLINDER_FACTS = {"faces": "3", "bases": "完全相同的两个圆", "curved": "曲面", "heights": "无数", "equal": "所有的高长度都相等",
+                  "height": "两个底面", "along": "长方形（或正方形）", "slant": "平行四边形", "square": "底面周长和高相等",
+                  "length": "底面周长", "width": "高"}
+CYLINDER_WHICH = {"pipe": "只算侧面积", "chimney": "只算侧面积", "bucket": "侧面积＋1 个底面积", "can": "侧面积＋2 个底面积"}
+
+
+def cylinder_num(x):
+    x = Decimal(str(x))
+    if x == x.to_integral_value():
+        return str(int(x))
+    return format(x.normalize(), "f")
+
+
+def cylinder_given(g, v):
+    return f"底面半径 {v} 厘米" if g == "r" else f"底面直径 {v} 厘米"
+
+
+def check_cylinder(q):
+    """圆柱小工厂: every answer is recomputed with π＝3.14 (Decimal) from the sizes stored in the question."""
+    errors = []
+    P = CYLINDER_PI
+    mode = q.get("mode")
+    p = q.get("prompt", "")
+    if mode == "unroll":
+        ask, g, v, h = q.get("ask"), q.get("given"), q.get("value"), q.get("h")
+        if ask not in ("side", "total", "open") or g not in ("r", "d") or not isinstance(v, int) or not isinstance(h, int):
+            return ["unroll 的 ask/given/value/h 不对"]
+        r = Decimal(v) if g == "r" else Decimal(v) / 2
+        C = 2 * P * r
+        side, base = C * h, P * r * r
+        area = side + (2 * base if ask == "total" else base if ask == "open" else 0)
+        if q.get("C") != cylinder_num(C):
+            errors.append(f"C 应为 {cylinder_num(C)}")
+        if q.get("area") != cylinder_num(area):
+            errors.append(f"area 应为 {cylinder_num(area)}")
+        if area != area.quantize(Decimal("0.01")):
+            errors.append("面积超过两位小数")
+        if C == h:
+            errors.append("长和宽相同，看不出长宽")
+        if f"{cylinder_given(g, v)}，高 {h} 厘米" not in p:
+            errors.append("题干和半径/直径、高不一致")
+        if (ask == "side") != ("侧面积" in p) or (ask == "total") != ("表面积" in p) or (ask == "open") != ("材料" in p):
+            errors.append("题干问的和 ask 不一致")
+        text = q.get("answerText", "")
+        if not text.startswith(f"长＝底面周长 ") or f"＝{cylinder_num(C)} 厘米，宽＝高 {h} 厘米" not in text or not text.endswith(f"{cylinder_num(area)} 平方厘米"):
+            errors.append("answerText 和长、宽、面积不一致")
+        # wrong answers the diagnosis relies on must not coincide with the right one
+        if ask != "side" and len({side, side + base, side + 2 * base}) < 3:
+            errors.append("侧面积、加 1 个底、加 2 个底有相同的")
+        return errors
+    if mode not in (None, "fill"):
+        return [f"未知 mode {mode}"]
+    calc = q.get("calc", {})
+    k = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    funits = [f.get("unit") for f in q.get("fields", [])]
+    got = q.get("answer")
+
+    def want_fill(value, unit):
+        value = Decimal(value)
+        if value != value.quantize(Decimal("0.01")):
+            errors.append("答案超过两位小数")
+        if fields != [cylinder_num(value)] or funits != [unit]:
+            errors.append(f"答案应为 {cylinder_num(value)} {unit}")
+
+    def rad(g, v):
+        return Decimal(v) if g == "r" else Decimal(v) / 2
+
+    if k in ("side", "total", "vol"):
+        g, v, h = calc["given"], calc["value"], calc["h"]
+        r = rad(g, v)
+        if k == "side":
+            want_fill(2 * P * r * h, "平方厘米")
+        elif k == "total":
+            want_fill(2 * P * r * h + 2 * P * r * r, "平方厘米")
+        else:
+            want_fill(P * r * r * h, "立方厘米")
+        if f"{cylinder_given(g, v)}，高 {h} 厘米" not in p:
+            errors.append("题干和数据不一致")
+        if q.get("shape") != {"given": g, "value": v, "h": h} or q.get("figure") != "cylinder-shape":
+            errors.append("配图数据和题目不一致")
+    elif k == "sidec":
+        C, h = Decimal(calc["C"]), calc["h"]
+        want_fill(C * h, "平方厘米")
+        if f"底面周长是 {calc['C']} 厘米，高 {h} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "findc":
+        side, h = Decimal(calc["side"]), calc["h"]
+        want_fill(side / h, "厘米")
+        if f"侧面积是 {calc['side']} 平方厘米，高 {h} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "findh":
+        side, C = Decimal(calc["side"]), Decimal(calc["C"])
+        want_fill(side / C, "厘米")
+        if side % C:
+            errors.append("高不是整数")
+        if f"侧面积是 {calc['side']} 平方厘米，底面周长 {calc['C']} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "square":
+        g, v = calc["given"], calc["value"]
+        want_fill(2 * P * rad(g, v), "厘米")
+        if cylinder_given(g, v) not in p or "正方形" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "roll":
+        L, W = Decimal(calc["L"]), calc["W"]
+        want_fill(L / P / 2, "厘米")
+        if f"长 {calc['L']} 厘米、宽 {W} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "match":
+        L, r = Decimal(calc["L"]), calc["r"]
+        if L / P / 2 != r or got != f"半径 {r} 厘米的圆" or f"长 {calc['L']} 厘米" not in p:
+            errors.append(f"应选半径 {cylinder_num(L / P / 2)} 厘米的圆")
+        if any(o != got and Decimal(o.split(" ")[1]) == L / P / 2 for o in q.get("options", [])):
+            errors.append("选项里有两个对的")
+    elif k == "open":
+        g, v, h, unit = calc["given"], calc["value"], calc["h"], calc["unit"]
+        r = rad(g, v)
+        want_fill(2 * P * r * h + P * r * r, "平方" + unit)
+        if f"{cylinder_given(g, v).replace('厘米', unit)}，高 {h} {unit}" not in p or "无盖" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "pipe":
+        d, ln = calc["d"], calc["len"]
+        want_fill(P * d * ln, "平方分米")
+        if f"底面直径 {d} 分米，长 {ln} 分米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "roller":
+        d, w, n = calc["d"], calc["w"], calc["n"]
+        want_fill(P * d * w * n, "平方米")
+        turn = "滚动一周" if n == 1 else f"滚动 {n} 周"
+        if f"直径 {d} 米，宽 {w} 米。前轮{turn}" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "label":
+        d, h = calc["d"], calc["h"]
+        want_fill(P * d * h, "平方厘米")
+        if f"底面直径 {d} 厘米、高 {h} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "paint":
+        r, h, n = calc["r"], calc["h"], calc["n"]
+        want_fill(2 * P * r * h * n, "平方分米")
+        if f"{n} 根圆柱形柱子，底面半径 {r} 分米，高 {h} 分米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "which":
+        if got != CYLINDER_WHICH.get(calc.get("key")):
+            errors.append(f"答案应为 {CYLINDER_WHICH.get(calc.get('key'))}")
+    elif k == "sh":
+        s, h = Decimal(calc["s"]), calc["h"]
+        want_fill(s * h, "立方厘米")
+        if f"底面积是 {calc['s']} 平方厘米，高 {h} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "volc":
+        C, h = Decimal(calc["C"]), calc["h"]
+        r = C / P / 2
+        want_fill(P * r * r * h, "立方厘米")
+        if r != r.to_integral_value() or f"底面周长是 {calc['C']} 厘米，高 {h} 厘米" not in p:
+            errors.append("题干和数据不一致（半径要是整数）")
+    elif k == "litre":
+        r, h = calc["r"], calc["h"]
+        want_fill(P * r * r * h, "升")
+        if f"底面半径 {r} 分米、高 {h} 分米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "fact":
+        if got != CYLINDER_FACTS.get(calc.get("key")):
+            errors.append(f"答案应为 {CYLINDER_FACTS.get(calc.get('key'))}")
+    else:
+        errors.append(f"未知 calc.kind {k}")
+    if mode is None and got not in q.get("options", []):
+        errors.append("答案不在选项里")
+    if mode == "fill" and q.get("answerText") and not all(a in q["answerText"] for a in fields):
+        errors.append("answerText 和填空答案不一致")
+    if mode == "fill" and not q.get("decimal"):
+        errors.append("计算题都要打开小数点键（decimal），免得键盘泄露答案")
+    return errors
+
+
+JOURNEY_FACTS = {
+    "两人从两地同时出发，相向而行，最后碰面。这是什么问题？": "相遇问题",
+    "两人同向而行，慢的在前面，快的在后面，过一会儿快的赶上了慢的。这是什么问题？": "追及问题",
+    "相遇路程等于什么？": "速度和×相遇时间",
+    "追及距离等于什么？": "速度差×追及时间",
+    "相遇时间等于什么？": "相遇路程÷速度和",
+    "追及时间等于什么？": "追及距离÷速度差",
+    "顺水速度等于什么？": "静水速度＋水流速度",
+    "逆水速度等于什么？": "静水速度－水流速度",
+    "已知顺水速度和逆水速度，怎样求静水速度？": "（顺水速度＋逆水速度）÷2",
+    "已知顺水速度和逆水速度，怎样求水流速度？": "（顺水速度－逆水速度）÷2",
+}
+JOURNEY_UNITS = {"分钟": ("米/分", "米"), "小时": ("千米/时", "千米")}
+
+
+def journey_nums(text):
+    return [int(x) for x in re.findall(r"\d+", text)]
+
+
+def journey_track_text(q):
+    kind, va, vb, t, D, tu, du = q["kind"], q["va"], q["vb"], q["t"], q["D"], q["tu"], q["du"]
+    sign, c = ("＋", va + vb) if kind == "meet" else ("－", va - vb)
+    word, tname = ("相遇", "相遇时间") if kind == "meet" else ("追上", "追及时间")
+    text = (f"过 {t} {tu}{word}。每 1 {tu}{q['who']}的距离缩短 {va}{sign}{vb}＝{c}（{du}），"
+            f"{tname}＝{D}÷{c}＝{t}（{tu}）")
+    if q["ask"]:
+        text += f"；{word}的地方离 A 点 {va}×{t}＝{va * t}（{du}）"
+    return text + "。"
+
+
+def check_journey(q):
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    nums = journey_nums(q["prompt"])
+    if q.get("mode") == "meettrack":
+        va, vb, t, D = q.get("va"), q.get("vb"), q.get("t"), q.get("D")
+        if not all(isinstance(x, int) and x > 0 for x in (va, vb, t, D)):
+            return errors + ["va、vb、t、D 要是正整数"]
+        if q.get("kind") not in ("meet", "chase"):
+            return errors + ["kind 要是 meet 或 chase"]
+        if q.get("tu") not in JOURNEY_UNITS or JOURNEY_UNITS[q["tu"]] != (q.get("vu"), q.get("du")):
+            errors.append("时间、速度、路程单位不配套")
+        c = va + vb if q["kind"] == "meet" else va - vb
+        if c <= 0:
+            errors.append("追及时快的要在后面（va > vb）")
+        elif c * t != D:
+            errors.append(f"D 应为 {c * t}")
+        if not 2 <= t <= 9:
+            errors.append("时间要在 2—9 之间（按钮按得过来）")
+        if q["kind"] == "meet":
+            if nums != [D, va, vb]:
+                errors.append("题干里的数和题目数据不一致")
+            if "相向" not in q["prompt"]:
+                errors.append("相遇题要写相向而行")
+        else:
+            if nums != [D, va, vb] or "追上" not in q["prompt"]:
+                errors.append("题干里的数和题目数据不一致")
+        if not isinstance(q.get("ask"), bool):
+            errors.append("ask 应为 true/false")
+        elif q.get("answerText") != journey_track_text(q):
+            errors.append(f"answerText 应为 {journey_track_text(q)}")
+        for key in ("a", "b", "ae", "be", "who", "v"):
+            if not q.get(key):
+                errors.append(f"缺少 {key}")
+        return errors
+    if kind == "meet_time":
+        want, given = calc["D"] // (calc["va"] + calc["vb"]), [calc["D"], calc["va"], calc["vb"]]
+        if calc["D"] % (calc["va"] + calc["vb"]):
+            errors.append("除不尽")
+    elif kind == "meet_dist":
+        want, given = (calc["va"] + calc["vb"]) * calc["t"], [calc["va"], calc["vb"], calc["t"]]
+    elif kind == "meet_speed":
+        want, given = calc["D"] // calc["t"] - calc["va"], [calc["D"], calc["t"], calc["va"]]
+        if calc["D"] % calc["t"] or want <= 0:
+            errors.append("速度和不是整数或另一人速度不为正")
+    elif kind == "meet_left":
+        want, given = calc["D"] - (calc["va"] + calc["vb"]) * calc["t"], [calc["D"], calc["va"], calc["vb"], calc["t"]]
+        if want <= 0:
+            errors.append("这时已经相遇了")
+    elif kind == "chase_time":
+        c = calc["va"] - calc["vb"]
+        want, given = calc["D"] // c, [calc["D"], calc["va"], calc["vb"]]
+        if c <= 0 or calc["D"] % c:
+            errors.append("速度差不为正或除不尽")
+    elif kind == "chase_gap":
+        want, given = (calc["va"] - calc["vb"]) * calc["t"], [calc["va"], calc["vb"], calc["t"]]
+    elif kind == "chase_speed":
+        want, given = calc["vb"] + calc["D"] // calc["t"], [calc["D"], calc["t"], calc["vb"]]
+        if calc["D"] % calc["t"]:
+            errors.append("除不尽")
+    elif kind == "ring":
+        c = calc["va"] - calc["vb"]
+        want, given = calc["L"] // c, [calc["L"], calc["va"], calc["vb"]]
+        if c <= 0 or calc["L"] % c:
+            errors.append("速度差不为正或除不尽")
+    elif kind in ("down", "up", "down_time"):
+        s, w = calc["still"], calc["cur"]
+        if not 0 < w < s:
+            errors.append("水流速度要比静水速度小")
+        if kind == "down":
+            want, given = s + w, [s, w]
+        elif kind == "up":
+            want, given = s - w, [s, w]
+        else:
+            want, given = calc["dist"] // (s + w), [s, w, calc["dist"]]
+            if calc["dist"] % (s + w):
+                errors.append("除不尽")
+    elif kind in ("still", "cur"):
+        d, u = calc["down"], calc["up"]
+        if (d + u) % 2 or not d > u > 0:
+            errors.append("顺水、逆水速度不合理")
+        want, given = ((d + u) // 2 if kind == "still" else (d - u) // 2), [d, u]
+    elif kind == "expr":
+        kd, ask, D, va, vb, t = calc["type"], calc["ask"], calc["D"], calc["va"], calc["vb"], calc["t"]
+        sign, c = ("＋", va + vb) if kd == "meet" else ("－", va - vb)
+        if c * t != D or c <= 0:
+            errors.append("题目数据不一致")
+        right = f"{D}÷（{va}{sign}{vb}）" if ask == "time" else f"（{va}{sign}{vb}）×{t}"
+        if q["answer"] != right:
+            errors.append(f"应为 {right}")
+        if len(set(q["options"])) != len(q["options"]):
+            errors.append("选项重复")
+        if ("相向" in q["prompt"]) != (kd == "meet"):
+            errors.append("题干的方向和类型不一致")
+        if ask == "time" and nums[:3] != [D, va, vb] or ask == "dist" and nums[:3] != [va, vb, t]:
+            errors.append("题干里的数和题目数据不一致")
+        return errors
+    elif kind == "fact":
+        if q["answer"] != JOURNEY_FACTS.get(q["prompt"]):
+            errors.append(f"应为 {JOURNEY_FACTS.get(q['prompt'])}")
+        return errors
+    else:
+        return errors + [f"未知的 calc.kind {kind}"]
+    if fields != [str(want)]:
+        errors.append(f"应为 {want}")
+    if nums[:len(given)] != given and sorted(nums) != sorted(given):
+        errors.append("题干里的数和题目数据不一致")
+    if want <= 0:
+        errors.append("答案要是正整数")
+    s = q.get("scene")
+    if s is not None:
+        if q.get("figure") != "journey-map":
+            errors.append("有 scene 却没有配图")
+        if s.get("va") != calc.get("va") or s.get("vb") != calc.get("vb") or s.get("D") != calc.get("D"):
+            errors.append("配图的数和题目数据不一致")
+    return errors
+
+
+PIGEON_FACTS = {
+    "“总有一个抽屉至少放 2 个”是什么意思？": "放得最多的那个抽屉，不少于 2 个",
+    "求“总有一个抽屉至少放几个”，为什么要先平均分？": "平均分时最多的抽屉放得最少，这是最不利的情况",
+    "物体个数÷抽屉个数＝商……余数（余数不是 0），至少数是多少？": "商＋1",
+    "物体个数正好是抽屉个数的倍数时，至少数是多少？": "商",
+    "平均分后余下的物体，为什么要放进不同的抽屉？": "这样最多的抽屉放得最少",
+    "“保证摸出 2 个同色的球”，要按哪种情况来想？": "运气最差的情况",
+    "红、黄两种颜色的球，为什么摸 3 个就能保证有 2 个同色？": "前 2 个可能一红一黄，第 3 个不管什么颜色都能和其中一个同色",
+    "把 10 本书放进 3 个抽屉，这里的“鸽巢”指的是什么？": "抽屉",
+    "13 名同学中，为什么至少有 2 名同学在同一个月出生？": "一年只有 12 个月，13÷12＝1……1，1＋1＝2",
+    "把 7 个苹果放进 3 个抽屉，哪种放法是最不利的（最多的抽屉放得最少）？": "3、2、2",
+    "要保证摸出 3 个同色的球，运气最差时，每种颜色会先摸出几个？": "2 个",
+    "把 5 只鸽子放进 5 个鸽巢，能保证有一个鸽巢至少有 2 只鸽子吗？": "不能，可能每个鸽巢正好 1 只",
+}
+PIGEON_COLORS = {"红": "🔴", "黄": "🟡", "蓝": "🔵", "绿": "🟢", "白": "⚪", "黑": "⚫", "紫": "🟣"}
+
+
+def pigeon_ceil(m, n):
+    return -(-m // n)
+
+
+def pigeon_least_text(m, n, box, unit="个"):
+    q, r = divmod(m, n)
+    if r == 0:
+        return f"{m}÷{n}＝{q}，正好平均分完，每个{box}放 {q} {unit}，总有一个{box}至少放 {q} {unit}。"
+    return (f"{m}÷{n}＝{q}……{r}，先每个{box}放 {q} {unit}，余下的 {r} {unit}再放进不同的{box}，"
+            f"总有一个{box}至少放 {q}＋1＝{q + 1} {unit}。")
+
+
+def pigeon_draw_text(c, k):
+    return (f"运气最差时，{c} 种颜色各摸出 {k - 1} 个，一共 {c * (k - 1)} 个，还没有 {k} 个同色；"
+            f"再摸 1 个，不管是什么颜色，都有 {k} 个同色。至少摸 {c}×{k - 1}＋1＝{c * (k - 1) + 1} 个。")
+
+
+def check_pigeon(q):
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    nums = [int(x) for x in re.findall(r"\d+", q["prompt"])]
+    if q.get("mode") == "worstcase":
+        if q.get("kind") == "box":
+            m, n = q.get("m"), q.get("n")
+            if not (isinstance(n, int) and 2 <= n <= 5 and isinstance(m, int) and n < m <= 15):
+                return errors + ["抽屉要 2—5 个、物体比抽屉多且不超过 15 个（一屏放得下）"]
+            want = pigeon_ceil(m, n)
+            if q.get("answer") != want or calc.get("kind") != "box":
+                errors.append(f"answer 应为 {want}")
+            if q.get("answerText") != pigeon_least_text(m, n, q.get("box", ""), q.get("unit", "")):
+                errors.append("answerText 和平均分的算式不一致")
+            if nums[:2] != [m, n]:
+                errors.append("题干里的物体数、抽屉数和题目数据不一致")
+            if not all(q.get(k) for k in ("emoji", "item", "unit", "box")) or q["box"] not in q["prompt"]:
+                errors.append("缺少 emoji/item/unit/box 或题干没写出容器")
+        elif q.get("kind") == "draw":
+            cols, dots, k = q.get("colors") or [], q.get("dots") or [], q.get("k")
+            c = len(cols)
+            if not (2 <= c <= 5 and isinstance(k, int) and 2 <= k <= 5 and c * (k - 1) + 1 <= 13):
+                return errors + ["颜色 2—5 种、同色 2—5 个、至少数不超过 13"]
+            if dots != [PIGEON_COLORS.get(x) for x in cols] or len(set(cols)) != c:
+                errors.append("颜色和彩球图标对不上")
+            want = c * (k - 1) + 1
+            if q.get("answer") != want or calc.get("kind") != "draw":
+                errors.append(f"answer 应为 {want}")
+            if q.get("answerText") != pigeon_draw_text(c, k):
+                errors.append("answerText 和公式不一致")
+            if nums[:2] != [c, k] or "、".join(cols) not in q["prompt"]:
+                errors.append("题干里的颜色、同色个数和题目数据不一致")
+        else:
+            errors.append("worstcase 的 kind 应为 box 或 draw")
+    elif kind in ("least", "leastpick", "group"):
+        m, n = calc["m"], calc["n"]
+        want = str(pigeon_ceil(m, n))
+        got = fields if kind != "leastpick" else [q["answer"]]
+        if got != [want]:
+            errors.append(f"应为 {want}")
+        if (nums[:1] != [m]) if kind == "group" else (nums[:2] != [m, n]):
+            errors.append("题干里的数和题目数据不一致")
+        if kind == "group":
+            ok = {12: ("月" in q["prompt"] or "属相" in q["prompt"]), 7: "星期" in q["prompt"]}.get(n, False)
+            if not ok:
+                errors.append("鸽巢个数和情境（月份 12、属相 12、星期 7）不一致")
+        if kind == "leastpick" and len(set(q["options"])) != len(q["options"]):
+            errors.append("选项重复")
+    elif kind == "objects":
+        n, t = calc["n"], calc["t"]
+        if fields != [str(n * (t - 1) + 1)] or nums[:2] != [n, t]:
+            errors.append(f"应为 {n * (t - 1) + 1}")
+    elif kind == "boxes":
+        m, t = calc["m"], calc["t"]
+        b = (m - 1) // (t - 1)
+        if fields != [str(b)] or nums[:2] != [m, t]:
+            errors.append(f"应为 {b}")
+        if not (pigeon_ceil(m, b) >= t and pigeon_ceil(m, b + 1) < t):
+            errors.append("鸽巢数不是刚好能保证的最大数")
+    elif kind == "colors":
+        c, k = calc["c"], calc["k"]
+        if fields != [str(c * (k - 1) + 1)]:
+            errors.append(f"应为 {c * (k - 1) + 1}")
+        each = int(re.search(r"各 (\d+)", q["prompt"]).group(1))
+        if nums[0] != c or each < k or f"保证有 {k} " not in q["prompt"]:
+            errors.append("题干里的颜色数、每种个数、同色个数和题目数据不一致")
+        if "、".join(list(PIGEON_COLORS)[:c]) not in q["prompt"]:
+            errors.append("题干列出的颜色个数不对")
+    elif kind == "limited":
+        counts, k = calc["counts"], calc["k"]
+        want = sum(min(x, k - 1) for x in counts) + 1
+        if fields != [str(want)] or max(counts) < k:
+            errors.append(f"应为 {want}")
+        if nums != counts + [k]:
+            errors.append("题干里的数和题目数据不一致")
+    elif kind == "poker":
+        k, joker = calc["k"], calc["joker"]
+        want = 4 * (k - 1) + 1 + (2 if joker else 0)
+        if fields != [str(want)]:
+            errors.append(f"应为 {want}")
+        if ("54 张" in q["prompt"]) != joker or nums[-1] != k:
+            errors.append("题干的牌数或同花色张数和题目数据不一致")
+    elif kind == "fact":
+        if q["answer"] != PIGEON_FACTS.get(q["prompt"]):
+            errors.append(f"应为 {PIGEON_FACTS.get(q['prompt'])}")
+    elif kind == "say":
+        m, n = calc["m"], calc["n"]
+        want = f"总有一个鸽巢至少有 {pigeon_ceil(m, n)} 只"
+        if q["answer"] != want or nums[:2] != [m, n]:
+            errors.append(f"应为 {want}")
+        for o in q["options"]:
+            if o != want and o.startswith("总有一个鸽巢至少有") and int(re.findall(r"\d+", o)[0]) <= pigeon_ceil(m, n):
+                errors.append(f"选项 {o} 也一定对")
+    else:
+        errors.append(f"未知的 calc.kind {kind}")
+    if not q.get("mode") and q.get("answer") not in q.get("options", []):
+        errors.append("答案不在选项里")
+    return errors
+
+
+DISCOUNT_CN = "零一二三四五六七八九"
+
+
+def discount_fmt(x):
+    from decimal import Decimal
+
+    return format(Decimal(x).normalize(), "f")
+
+
+def discount_zhe(p):
+    """85 → 八五折 (p: percentage, multiple of 5, 10..95)."""
+    return DISCOUNT_CN[p // 10] + ("五" if p % 10 else "") + "折"
+
+
+def discount_cheng(p):
+    """35 → 三成五 (p: percentage, multiple of 5)."""
+    return (DISCOUNT_CN[p // 10] if p >= 10 else "零") + "成" + ("五" if p % 10 else "")
+
+
+DISCOUNT_FACTS = {
+    "“打八折”和下面哪种说法意思一样？": "比原价便宜 20%",
+    "“今年的产量比去年增产三成”，是把哪个量看作单位“1”？": "去年的产量",
+    "下面说法正确的是哪一个？": "降价三成就是打七折",
+    "“出口额比去年增长了两成”，下面哪种理解是对的？": "增长的部分是去年的 20%",
+    "税率指的是什么？": "应纳税额与各种收入的比率",
+    "已知应纳税额和税率，求收入额，正确的是哪一个？": "收入额＝应纳税额÷税率",
+    "下面哪一种的利息不用纳税？": "国债",
+    "下面哪一种的利息也不用纳税？": "教育储蓄",
+    "要缴利息税时，求税后利息，正确的是哪一个？": "本金×利率×存期×（1－利息税率）",
+    "已知利息、本金和利率，求存期，正确的是哪一个？": "存期＝利息÷本金÷利率",
+    "存款时，利息的多少和下面哪一项无关？": "存款人的年龄",
+    "求利润率时，是把哪个量看作单位“1”？": "成本",
+    "把 25 克盐放进 100 克水里，盐水的浓度是多少？": "20%",
+    "往一杯糖水里再加一些水（糖不变），糖水的浓度会怎样？": "变低",
+    "往一杯糖水里再加一些糖并完全溶解，糖水的浓度会怎样？": "变高",
+    "溶质、溶剂和溶液的关系，正确的是哪一个？": "溶液＝溶质＋溶剂",
+    "一件商品成本 100 元，按 120 元卖出。下面说法正确的是哪一个？": "利润率是 20%",
+}
+
+
+def check_discount(q):
+    """折扣成数小账本: every answer is recomputed from q.calc with Decimal."""
+    from decimal import Decimal as D
+    from fractions import Fraction
+
+    errors = []
+    c = q.get("calc") or {}
+    kind = c.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    fmt = discount_fmt
+    prompt = q.get("prompt", "")
+
+    def want_field(v, *must):
+        v = D(v)
+        if v != v.quantize(D("0.01")):
+            errors.append(f"答案 {v} 超过两位小数")
+        if fields != [fmt(v)]:
+            errors.append(f"答案应为 {fmt(v)}，现在是 {fields}")
+        if q.get("mode") == "fill" and not q.get("decimal"):
+            errors.append("计算题要开小数点键（免得键盘泄露答案）")
+        for m in must:
+            if str(m) not in prompt:
+                errors.append(f"题干里没有 {m}")
+
+    def want_choice(a):
+        if q.get("answer") != a:
+            errors.append(f"答案应为 {a}")
+        if a not in q.get("options", []):
+            errors.append("选项里没有答案")
+
+    if q.get("mode") == "pricetag":
+        if kind == "tag" and q.get("kind") == "tag":
+            orig, zhe, ask, g = q["orig"], q["zhe"], c["ask"], c["given"]
+            if c.get("orig") != orig or f"原价 {orig} 元" not in prompt:
+                errors.append("原价和题干不一致")
+            if ask in ("off", "cheng"):
+                want = 100 - g
+                text = f"便宜 {g}%" if ask == "off" else f"降价{discount_cheng(g)}"
+            elif ask == "pct":
+                want, text = g, f"原价的 {g}%"
+            elif ask == "cheap":
+                want = (D(orig) - D(g)) / orig * 100
+                text = f"便宜 {g} 元"
+            elif ask == "frac":
+                want = Fraction(g) * 100
+                text = f"原价的 {g}"
+            else:
+                want, text = None, "?"
+                errors.append(f"未知的改价签要求：{ask}")
+            if want is not None and (want != zhe or text not in prompt):
+                errors.append(f"要求“{text}”应打 {want}% 的折扣")
+            if not (isinstance(zhe, int) and 10 <= zhe <= 95 and zhe % 5 == 0):
+                errors.append("折扣要是 10—95 之间 5 的倍数")
+            now = D(orig) * zhe / 100
+            if q.get("answer") != fmt(now) or now != now.quantize(D("0.01")):
+                errors.append(f"现价应为 {fmt(now)}")
+            if q.get("answerText") != f"{discount_zhe(zhe)}，现价 {fmt(now)} 元":
+                errors.append("answerText 和折扣、现价不一致")
+        elif kind == "cheng" and q.get("kind") == "cheng":
+            n, base = c["delta"], q["base"]
+            up = c["verb"] in ("增产", "增加")
+            if (n > 0) != up or not (1 <= abs(n) <= 5):
+                errors.append("增减方向和题干不一致")
+            if f"{c['verb']}{discount_cheng(abs(n) * 10)}" not in prompt or f"是 {base} {q['unit']}" not in prompt:
+                errors.append("题干里的成数或去年的数量不对")
+            if q.get("count") != 10 + n:
+                errors.append(f"今年应是 {10 + n} 格")
+            now = D(base) * (10 + n) / 10
+            if q.get("answer") != fmt(now) or now != now.quantize(D("0.01")):
+                errors.append(f"今年应是 {fmt(now)}")
+            if q.get("answerText") != f"今年是 {10 + n} 格（去年的 {(10 + n) * 10}%），{fmt(now)} {q['unit']}":
+                errors.append("answerText 和格数不一致")
+        else:
+            errors.append("pricetag 题的 kind 和 calc 不一致")
+    elif kind == "zhe2p":
+        want_field(c["p"], discount_zhe(c["p"]))
+    elif kind == "zhe2d":
+        want_field(D(c["p"]) / 100, discount_zhe(c["p"]))
+    elif kind == "cheng2p":
+        want_field(c["p"], discount_cheng(c["p"]))
+    elif kind == "chg2p":
+        want_field(100 + c["p"], discount_cheng(abs(c["p"])))
+        if ("减产" in prompt) != (c["p"] < 0):
+            errors.append("增减方向和题干不一致")
+    elif kind == "d2zhe":
+        want_choice(discount_zhe(int(D(c["x"]) * 100)))
+        if c["x"] not in prompt:
+            errors.append("题干里没有这个小数")
+    elif kind == "zhe2pc":
+        want_choice(f"{c['p']}%")
+    elif kind == "cheng2dc":
+        want_choice(fmt(D(c["p"]) / 100))
+    elif kind == "tax":
+        want_field(D(c["income"]) * D(c["rate"]) / 100, c["income"], f"{c['rate']}%")
+    elif kind == "taxinc":
+        want_field(D(c["tax"]) / D(c["rate"]) * 100, c["tax"], f"{c['rate']}%")
+    elif kind == "taxleft":
+        want_field(D(c["income"]) * (100 - D(c["rate"])) / 100, c["income"], f"{c['rate']}%")
+    elif kind == "taxover":
+        want_field((D(c["income"]) - c["free"]) * D(c["rate"]) / 100, c["income"], f"超过 {c['free']} 元的部分", f"{c['rate']}%")
+    elif kind == "taxcmp":
+        ta, tb = [D(x) * D(r) / 100 for x, r in (c["a"], c["b"])]
+        want_choice("甲店" if ta > tb else "乙店" if tb > ta else "一样多")
+        if f"甲店收入 {c['a'][0]} 元，按 {c['a'][1]}%" not in prompt or f"乙店收入 {c['b'][0]} 元，按 {c['b'][1]}%" not in prompt:
+            errors.append("题干和 calc 不一致")
+    elif kind == "int":
+        want_field(D(c["p"]) * D(c["r"]) / 100 * c["y"], c["p"], f"年利率 {c['r']}%", f"{c['y']} 年")
+        if "利息税" in prompt and "不纳税" not in prompt:
+            errors.append("要缴利息税的题不能用税前利息")
+    elif kind == "aftertax":
+        want_field(D(c["p"]) * D(c["r"]) / 100 * c["y"] * (100 - D(c["t"])) / 100, c["p"], f"年利率 {c['r']}%", f"{c['t']}% 缴纳利息税")
+    elif kind == "takeall":
+        i = D(c["p"]) * D(c["r"]) / 100 * c["y"] * (100 - D(c["t"])) / 100
+        want_field(D(c["p"]) + i, c["p"], f"年利率 {c['r']}%", f"{c['t']}% 缴纳利息税")
+    elif kind == "rate":
+        want_field(D(c["i"]) / c["p"] / c["y"] * 100, c["p"], f"利息 {c['i']} 元", f"存期 {c['y']} 年")
+    elif kind == "intcmp":
+        (pa, ra, ya), (pb, rb, yb) = c["a"], c["b"]
+        ia, ib = D(pa) * D(ra) / 100 * ya, D(pb) * D(rb) / 100 * yb
+        want_choice(f"存 {ya} 年的" if ia > ib else f"存 {yb} 年的" if ib > ia else "一样多")
+        if f"存 {ya} 年，年利率 {ra}%" not in prompt or f"存 {yb} 年，年利率 {rb}%" not in prompt:
+            errors.append("题干和 calc 不一致")
+    elif kind == "profit":
+        want_field(c["sell"] - c["cost"], f"成本是 {c['cost']} 元", f"售价是 {c['sell']} 元")
+    elif kind == "prate":
+        want_field(D(c["sell"] - c["cost"]) / c["cost"] * 100, f"成本是 {c['cost']} 元", f"售价是 {c['sell']} 元")
+    elif kind == "sellp":
+        want_field(D(c["cost"]) * (100 + c["r"]) / 100, f"成本是 {c['cost']} 元", f"{c['r']}% 的利润率")
+    elif kind == "conc":
+        want_field(D(c["solute"]) / (c["solute"] + c["solvent"]) * 100, f"{c['solute']} 克", f"{c['solvent']} 克水")
+    elif kind == "solute":
+        want_field(D(c["total"]) * c["c"] / 100, f"{c['c']}%", f"{c['total']} 克")
+    elif kind == "dilute":
+        want_field(D(c["total"]) * c["c"] / 100 / (c["total"] + c["water"]) * 100, f"{c['c']}%", f"{c['total']} 克", f"加入 {c['water']} 克水")
+    elif kind == "updown":
+        after = D(c["orig"]) * (100 + c["up"]) / 100 * (100 - c["down"]) / 100
+        want_choice("比原价低" if after < c["orig"] else "比原价高" if after > c["orig"] else "和原价一样")
+        if f"涨价 {c['up']}%，再降价 {c['down']}%" not in prompt:
+            errors.append("题干和 calc 不一致")
+    elif kind == "fact":
+        if q.get("mode") is not None:
+            errors.append("概念题应是选择题")
+        elif prompt not in DISCOUNT_FACTS:
+            errors.append("概念题不在 DISCOUNT_FACTS 表里")
+        else:
+            want_choice(DISCOUNT_FACTS[prompt])
+    else:
+        errors.append(f"未知的 calc.kind：{kind}")
+    if q.get("mode") is None and len(set(map(str, q.get("options", [])))) != len(q.get("options", [])):
+        errors.append("选项有重复")
+    if q.get("mode") == "fill" and not fields:
+        errors.append("缺少填空")
+    return errors
+
+
+# 地图比例尺: recompute every answer from the question's own numbers (Decimal); concept questions from SCALE_KEYS.
+from decimal import Decimal as _ScaleD
+
+SCALE_CONV = {"千米": 100000, "米": 100}
+SCALE_KEYS = {
+    "def": "图上距离和实际距离", "nounit": "比例尺是一个比，没有单位", "unify": "把单位统一", "longer": "越长",
+    "part": "放大比例尺", "linekind": "数值比例尺和线段比例尺",
+    "perim": "3 倍", "same": "形状相同，大小不同", "shrinkarea": "四分之一",
+}
+
+
+def scale_d(x):
+    return _ScaleD(str(x))
+
+
+def scale_f(x):
+    return format(scale_d(x).normalize(), "f")
+
+
+def scale_fill_value(q):
+    c = q["calc"]
+    k = c["kind"]
+    if k == "real":
+        return scale_d(c["map"]) * c["n"] / SCALE_CONV[c["unit"]]
+    if k == "map":
+        return scale_d(c["real"]) * SCALE_CONV[c["unit"]] / c["n"]
+    if k == "ratio":
+        return scale_d(c["real"]) * SCALE_CONV[c["unit"]] / scale_d(c["map"])
+    if k == "enlarge":
+        return scale_d(c["map"]) * 10 / scale_d(c["real"])
+    if k == "partreal":
+        return scale_d(c["map"]) * 10 / c["k"]
+    if k == "side":
+        kn, kd = c["k"]
+        return scale_d(c["a"]) * kn / kd
+    if k == "areak":
+        return scale_d(c["k"]) ** 2
+    if k == "line2num":
+        return scale_d(c["step"]) * SCALE_CONV[c["unit"]]
+    if k == "linereal":
+        return scale_d(c["map"]) * scale_d(c["step"])
+    return None
+
+
+def check_scale(q):
+    errors = []
+    c = q.get("calc", {})
+    k = c.get("kind")
+    mode = q.get("mode")
+    if mode == "mapruler":
+        ln, n, unit = scale_d(q["len"]), q["n"], q.get("unit")
+        if unit not in SCALE_CONV:
+            return ["单位只能是千米或米"]
+        if ln * 2 != int(ln * 2) or not (_ScaleD("0.5") <= ln):
+            errors.append("图上距离要是 0.5 厘米的倍数")
+        if q.get("start", 0) + ln > 10:
+            errors.append("线段超出了 10 厘米的尺子")
+        real = ln * n / SCALE_CONV[unit]
+        if scale_d(q["real"]) != real:
+            errors.append(f"实际距离应为 {scale_f(real)} {unit}（{scale_f(ln)} 厘米×{n}）")
+        if q.get("kind") == "measure":
+            if q.get("start") not in (0, 1, 2):
+                errors.append("起点刻度只用 0、1、2")
+            if f"图上距离 {scale_f(ln)} 厘米" not in q["answerText"] or f"实际距离 {scale_f(real)} {unit}" not in q["answerText"]:
+                errors.append("answerText 应写出图上距离和实际距离")
+            if unit not in q["prompt"]:
+                errors.append("题干要说明实际距离用什么单位")
+        elif q.get("kind") == "draw":
+            if q.get("start") != 0:
+                errors.append("画一画从 0 刻度画起")
+            if f"{scale_f(real)} {unit}" not in q["prompt"] or f"1∶{n}" not in q["prompt"]:
+                errors.append("题干要写出实际距离和比例尺")
+            if q["answerText"] != f"画 {scale_f(ln)} 厘米":
+                errors.append("answerText 应为“画 … 厘米”")
+        else:
+            errors.append("mapruler 的 kind 只能是 measure 或 draw")
+        if scale_f(real) not in q.get("explanation", ""):
+            errors.append("解析里没有得数")
+        return errors
+    if mode == "fill":
+        v = scale_fill_value(q)
+        if v is None:
+            return [f"未知的计算类型 {k}"]
+        if v <= 0 or -v.normalize().as_tuple().exponent > 2:
+            errors.append(f"得数 {v} 不合适（要大于 0、最多两位小数）")
+        f = q["fields"][0]
+        if scale_d(f["answer"]) != v:
+            errors.append(f"答案应为 {scale_f(v)}，题库里是 {f['answer']}")
+        if scale_f(v) not in q["explanation"]:
+            errors.append("解析里没有得数")
+        is_ratio = k in ("ratio", "line2num", "enlarge")
+        if is_ratio and "∶" not in f.get("before", "") + f.get("unit", ""):
+            errors.append("求比例尺的空要写成 1∶□ 或 □∶1")
+        if not is_ratio and not q.get("decimal"):
+            errors.append("长度计算题开小数点键（免得键盘泄露答案）")
+        for key in ("map", "real", "n", "step"):
+            if key in c and k not in ("line2num", "linereal") and scale_f(c[key]) not in q["prompt"]:
+                errors.append(f"题干里没有 {c[key]}")
+        if k in ("line2num", "linereal") and (q.get("figure") != "scale-line" or scale_d(q["fig"]["step"]) != scale_d(c["step"])):
+            errors.append("线段比例尺题要配 scale-line 图，且每段长度一致")
+        return errors
+    ans = q.get("answer")
+    if k == "meaning":
+        x = scale_d(c["n"]) / SCALE_CONV[c["unit"]]
+        want = f"图上 1 厘米表示实际 {scale_f(x)} {c['unit']}"
+    elif k == "times":
+        want = f"{c['n']} 倍"
+    elif k == "bigger":
+        if not c["big"] < c["small"]:
+            errors.append("后项小的比例尺才大")
+        want = f"1∶{c['big']}"
+    elif k == "which":
+        hits = [s for s, kind in c["list"] if kind == c["want"]]
+        if len(hits) != 1:
+            errors.append("选项里应只有一个符合要求的比例尺")
+        for s, kind in c["list"]:
+            a, b = (int(x) for x in s.split("∶"))
+            if (kind == "up") != (a > b) or s not in q["options"]:
+                errors.append(f"{s} 的分类不对")
+        want = hits[0] if hits else None
+    elif k == "key":
+        want = SCALE_KEYS.get(c["key"])
+    elif k == "line2num":
+        want = f"1∶{scale_f(scale_d(c['step']) * SCALE_CONV[c['unit']])}"
+    elif k == "pickzoom":
+        kn, kd = c["k"]
+        shapes = q["fig"]["shapes"]
+        o = shapes[0]
+        hits = [s["label"] for s in shapes[1:] if s["kind"] == o["kind"] and s["w"] * kd == o["w"] * kn and s["h"] * kd == o["h"] * kn]
+        for s in shapes[1:]:
+            if s["w"] * o["h"] == s["h"] * o["w"] and s["label"] not in hits:
+                errors.append(f"图形 {s['label']} 和原图形状相同，会有两个答案")
+        if len(hits) != 1:
+            errors.append("应正好有一个图形是按比放大或缩小的")
+        want = f"图形 {hits[0]}" if hits else None
+    else:
+        return [f"未知的题型 {k}"]
+    if want is None or ans != want:
+        errors.append(f"答案应为 {want}")
+    return errors
+
+
+# 圆锥倒沙子: every answer recomputed from the stored sizes (π = 3.14, Decimal); fact questions from CONE_FACTS.
+from decimal import Decimal as _ConeD
+
+CONE_PI = _ConeD("3.14")
+CONE_FACTS = {
+    "h1": "1", "hcyl": "无数", "hdef": "从顶点到底面圆心的距离", "base": "一个圆", "side": "曲面", "unfold": "扇形",
+    "tri": "圆锥", "rect": "圆柱", "cutv": "三角形", "cuth": "圆",
+    "eqh_s": "3 倍", "eqs_h": "3 倍", "cyl3": "3 倍", "less": "圆柱体积的⅔", "judge": "不对，要等底等高才对",
+}
+
+
+def cone_num(x):
+    return format(_ConeD(str(x)).normalize(), "f")
+
+
+def cone_base(s):
+    return _ConeD(s["S"]) if "S" in s else CONE_PI * s["r"] ** 2
+
+
+def cone_fill_value(c):
+    D, P = _ConeD, CONE_PI
+    k = c["kind"]
+    if k == "rh":
+        return [P * c["r"] ** 2 * c["h"] / 3]
+    if k == "dh":
+        return [P * (D(c["d"]) / 2) ** 2 * c["h"] / 3]
+    if k == "ch":
+        r = D(c["C"]) / P / 2
+        return [P * r * r * c["h"] / 3]
+    if k == "sh":
+        return [D(c["s"]) * c["h"] / 3]
+    if k == "height":
+        return [3 * D(c["v"]) / c["s"]]
+    if k == "pile":
+        return [P * c["r"] ** 2 * D(c["h"]) / 3 * D(c["w"])]
+    if k == "spin":
+        return [c["other"], c["axis"]]
+    if k == "cone_of":
+        return [D(c["v"]) / 3]
+    if k == "cyl_of":
+        return [D(c["v"]) * 3]
+    if k == "sum":
+        return [D(c["t"]) / 4, D(c["t"]) * 3 / 4]
+    if k == "diff":
+        return [D(c["d"]) / 2, D(c["d"]) * 3 / 2]
+    if k == "eqv_h":
+        return [D(c["h"]) * 3]
+    if k == "eqv_s":
+        return [D(c["s"]) * 3]
+    if k == "sink_v":
+        return [P * c["R"] ** 2 * D(c["x"])]
+    if k == "sink_rise":
+        return [D(c["sc"]) * c["hc"] / 3 / c["s"]]
+    if k == "melt":
+        return [3 * D(c["s1"]) * c["h"] / c["s2"]]
+    if k == "pourcyl":
+        return [D(c["sc"]) * c["hc"] / 3 / c["sy"]]
+    if k == "road":
+        return [D(c["s"]) * D(c["h"]) / 3 / D(c["w"]) / D(c["t"])]
+    raise KeyError(k)
+
+
+def check_cone(q):
+    errors = []
+    mode = q.get("mode")
+    p = q.get("prompt", "")
+    if mode == "pour":
+        cone, cyl, n, kind = q.get("cone", {}), q.get("cyl", {}), q.get("n"), q.get("kind")
+        try:
+            ratio = 3 * cone_base(cyl) * cyl["h"] / (cone_base(cone) * cone["h"])
+        except (KeyError, TypeError, ZeroDivisionError):
+            return ["pour 题缺圆锥或圆柱的尺寸"]
+        if ratio != ratio.to_integral_value() or not 1 <= ratio <= 9:
+            return [f"倒满的次数不是 1—9 的整数（{ratio}）"]
+        if n != int(ratio):
+            errors.append(f"n 应为 {int(ratio)}")
+            n = int(ratio)
+        if ("r" in cone) != ("r" in cyl):
+            errors.append("圆锥和圆柱要用同一种底面标注（都用半径或都用底面积）")
+        if q.get("stuff") not in ("沙子", "水", "米"):
+            errors.append("stuff 只能是沙子、水或米")
+        if max(cone["h"], cyl["h"]) > 16:
+            errors.append("高太大，画不下")
+        if kind == "fill":
+            want = f"倒 {n} 次正好倒满"
+        elif kind == "cone":
+            V = q.get("vcyl")
+            if "S" not in cyl or V != cyl["S"] * cyl["h"] or V % n:
+                return errors + ["vcyl 应等于圆柱的底面积×高，且能被倒的次数整除"]
+            want = f"倒 {n} 次正好倒满，圆锥形容器的容积是 {V}÷{n}＝{V // n} 立方厘米"
+            if f"{V} 立方厘米" not in p:
+                errors.append("题干里没有圆柱的容积")
+        elif kind == "cyl":
+            Vc = q.get("vcone")
+            if "S" not in cone or 3 * Vc != cone["S"] * cone["h"]:
+                return errors + ["vcone 应等于⅓×圆锥底面积×高"]
+            want = f"倒 {n} 次正好倒满，圆柱形容器的容积是 {Vc}×{n}＝{Vc * n} 立方厘米"
+            if f"{Vc} 立方厘米" not in p:
+                errors.append("题干里没有圆锥的容积")
+        else:
+            return errors + [f"未知 kind {kind}"]
+        if q.get("answerText") != want:
+            errors.append(f"answerText 应为 {want}")
+        if f"{n} 次" not in q.get("explanation", ""):
+            errors.append("解析里没有倒的次数")
+        return errors
+    if mode == "fill":
+        c = q.get("calc", {})
+        try:
+            want = [cone_num(v) for v in cone_fill_value(c)]
+        except (KeyError, TypeError, ZeroDivisionError) as e:
+            return [f"calc 不完整：{e}"]
+        got = [f.get("answer") for f in q.get("fields", [])]
+        if got != want:
+            errors.append(f"答案应为 {want}")
+        for v in want:
+            d = _ConeD(v)
+            if d != d.quantize(_ConeD("0.01")) or d <= 0:
+                errors.append(f"答案 {v} 超过两位小数或不是正数")
+        if any("." in v for v in want) and not q.get("decimal"):
+            errors.append("小数答案要开小数点键")
+        k = c.get("kind")
+        need = {"rh": [c.get("r"), c.get("h")], "dh": [c.get("d"), c.get("h")], "ch": [c.get("C"), c.get("h")],
+                "sh": [c.get("s"), c.get("h")], "height": [c.get("v"), c.get("s")], "pile": [c.get("r"), c.get("h"), c.get("w")],
+                "spin": [c.get("axis"), c.get("other")], "cone_of": [c.get("v")], "cyl_of": [c.get("v")], "sum": [c.get("t")],
+                "diff": [c.get("d")], "eqv_h": [c.get("h")], "eqv_s": [c.get("s")], "sink_v": [c.get("R"), c.get("x")],
+                "sink_rise": [c.get("s"), c.get("sc"), c.get("hc")], "melt": [c.get("s1"), c.get("h"), c.get("s2")],
+                "pourcyl": [c.get("sc"), c.get("hc"), c.get("sy")], "road": [c.get("s"), c.get("h"), c.get("w"), c.get("t")]}.get(k, [])
+        for x in need:
+            if f"{cone_num(x)} " not in p:
+                errors.append(f"题干里没有数据 {x}")
+        if k == "spin":
+            if q.get("figure") != "cone-tri" or q.get("legs") != [c["axis"], c["other"]] or q.get("lay") not in ("v", "h"):
+                errors.append("旋转题要配 cone-tri 图，legs＝[轴, 另一条直角边]")
+            if f"以 {c['axis']} 厘米的直角边" not in p:
+                errors.append("题干要说明绕哪条直角边旋转")
+        text = "，".join(f"{f.get('before', '')} {f['answer']} {f.get('unit', '')}".strip() for f in q.get("fields", []))
+        if q.get("answerText") != text:
+            errors.append("answerText 和答案不一致")
+        if want and want[-1] not in q.get("explanation", ""):
+            errors.append("解析里没有答案")
+        return errors
+    if mode is not None:
+        return [f"未知 mode {mode}"]
+    c = q.get("calc", {})
+    key = c.get("key")
+    if c.get("kind") != "fact" or key not in CONE_FACTS:
+        return ["选择题要有 calc.kind＝fact 和已知的 key"]
+    if q.get("answer") != CONE_FACTS[key]:
+        errors.append(f"答案应为 {CONE_FACTS[key]}")
+    if len(set(map(str, q.get("options", [])))) != len(q.get("options", [])):
+        errors.append("选项重复")
+    return errors
+
+
 MODE_CHECKS = {
     "outfit": check_outfit,
     "angles": check_angles,
@@ -10342,6 +11468,13 @@ MODE_CHECKS = {
     "shop": check_shop,
     "decimals": check_decimals,
     "bignum": check_bignum,
+    "cone": check_cone,
+    "scale": check_scale,
+    "discount": check_discount,
+    "pigeon": check_pigeon,
+    "journey": check_journey,
+    "cylinder": check_cylinder,
+    "ratio": check_ratio,
     "fracadd": check_fracadd,
     "cuboid": check_cuboid,
     "fracmean": check_fracmean,

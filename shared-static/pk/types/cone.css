@@ -1,0 +1,34 @@
+/* 圆锥倒沙子 (types/cone.js). Sizes in rem, so 投屏 scales them with the page. */
+.cone-fig { max-width: 24rem; margin: 0 auto 0.5rem; padding: 0.375rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.cone-fig svg { display: block; width: 100%; height: auto; max-height: 16rem; }
+.cone-trifig svg { max-height: 12rem; }
+.cone-edge { stroke: #33463a; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.cone-edge.done { stroke: #3c8a4f; }
+.cone-dim { stroke: #6b7a71; stroke-width: 1.3; stroke-dasharray: 4 3; }
+.cone-tick { stroke: #6b7a71; stroke-width: 1.6; }
+.cone-letter { font-size: 13px; font-weight: 700; font-style: italic; fill: #2f5d8a; }
+.cone-captions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.25rem; text-align: center; }
+.cone-cap { display: flex; flex-direction: column; font-size: 0.875rem; color: #53635b; line-height: 1.35; }
+.cone-cap b { color: #33463a; font-size: 0.9375rem; }
+.cone-controls { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 0.5rem; max-width: 24rem; margin: 0.25rem auto; }
+.cone-btn { min-height: 3rem; padding: 0 0.5rem; font-size: 1.0625rem; font-weight: 800; }
+.cone-pour { background: #fff4dc; border-color: #e0b866; }
+.cone-count { font-size: 1.125rem; font-weight: 800; color: #2f5d8a; white-space: nowrap; }
+.cone-count.right { color: #3c8a4f; }
+.cone-count.wrong { color: #c0392b; }
+.cone-note { margin: 0.25rem 0; text-align: center; font-size: 0.9375rem; font-weight: 700; color: #5d6a61; }
+.cone-warn { color: #c0392b; }
+.cone-grow { transform-box: fill-box; transform-origin: 50% 100%; animation: cone-grow 0.5s ease-out; }
+.cone-rise { animation: cone-rise 0.5s ease-out; }
+.cone-stream { fill: none; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 6 5; opacity: 0; animation: cone-stream 0.6s ease-out; }
+@keyframes cone-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes cone-rise { from { transform: translateY(var(--dy)); } to { transform: translateY(0); } }
+@keyframes cone-stream { 0% { opacity: 0.9; stroke-dashoffset: 30; } 100% { opacity: 0; stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .cone-grow, .cone-rise, .cone-stream { animation: none; } }
+.cone-axis { stroke: #c0392b; stroke-width: 1.8; stroke-dasharray: 7 5; }
+.cone-tri { fill: #fbe4ad; stroke: #33463a; stroke-width: 2.2; stroke-linejoin: round; }
+.cone-right { stroke: #33463a; stroke-width: 1.4; }
+.cone-len { font-size: 15px; font-weight: 700; fill: #33463a; }
+.cone-turn { fill: none; stroke: #c0392b; stroke-width: 1.8; }
+.cone-turnhead { fill: #c0392b; }
+.cone-caption { margin: 0.25rem 0 0; text-align: center; font-size: 0.875rem; font-weight: 700; color: #53635b; }
