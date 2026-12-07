@@ -155,6 +155,13 @@ MATH = Site(
         "viewmove": "观察与运动",
         "average": "平均数和条形图",
         "chicken": "鸡兔同笼",
+        "factors": "因数倍数筛一筛",
+        "cuboid": "长方体表面积",
+        "volume": "体积和容积",
+        "fracmean": "分数的意义",
+        "gcdlcm": "公因数公倍数",
+        "fracadd": "分数加减法",
+        "oddcoin": "找次品",
     },
     files={
         "conversion": "unit-conversion.html",
@@ -226,8 +233,15 @@ MATH = Site(
         "viewmove": "view-move.html",
         "average": "average-bars.html",
         "chicken": "chicken-rabbit.html",
+        "factors": "factors-multiples.html",
+        "cuboid": "cuboid-surface.html",
+        "volume": "volume-capacity.html",
+        "fracmean": "fraction-meaning.html",
+        "gcdlcm": "gcd-lcm.html",
+        "fracadd": "fraction-add-sub.html",
+        "oddcoin": "odd-coin.html",
     },
-    # Grouped by term (一上, 一下, 二上, 二下, 三上, 三下, 四上, 四下, 五上, 六上): the home page shows one term at a time.
+    # Grouped by term (一上, 一下, 二上, 二下, 三上, 三下, 四上, 四下, 五上, 五下, 六上): the home page shows one term at a time.
     game_grades={
         **{g: "g1-t2" for g in ("tangram", "breakten", "chart100", "oral100", "vertical", "partwhole", "rmb")},
         **{g: "g1-t1" for g in ("lineup", "bonds", "solids", "teens", "maketen")},
@@ -237,6 +251,7 @@ MATH = Site(
         **{g: "g3-t1" for g in ("conversion", "mental", "measure", "units", "directions", "outfit", "angles", "odometer", "shop", "decimals")},
         **{g: "g4-t2" for g in ("order4", "laws", "decsense", "triangle", "decadd", "viewmove", "average", "chicken")},
         **{g: "g4-t1" for g in ("bignum", "protractor", "multiply", "models", "lines", "barchart")},
+        **{g: "g5-t2" for g in ("factors", "cuboid", "volume", "fracmean", "gcdlcm", "fracadd", "oddcoin")},
         **{g: "g6-t1" for g in ("seats", "fracmul", "fracdiv", "negative", "circle", "percent")},
         **{g: "g5-t1" for g in ("views", "decimul", "decidiv", "motion", "letters", "area", "chance", "trees")},
     },

@@ -1,0 +1,52 @@
+/* 找次品 (types/oddcoin.js). Sizes in rem, so 投屏 scales them with the page. */
+.oddcoin-board { max-width: 30rem; margin: 0.25rem auto 0.5rem; padding: 0.625rem 0.75rem; border-radius: 14px; border: 2px solid #dfe6d8; background: #fffdf6; }
+.oddcoin-goal { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 0.25rem; }
+.oddcoin-tag { padding: 0.125rem 0.625rem; border-radius: 999px; background: #fff4d6; border: 1px solid #e9b949; font-size: 0.9375rem; font-weight: 700; color: #6b4a10; }
+.oddcoin-tag.used { background: #eef4fb; border-color: #8fb0d6; color: #2c4f78; }
+.oddcoin-tag.over { background: #fdecea; border-color: #d98b82; color: #a3332a; }
+
+.oddcoin-scale { position: relative; height: 3.25rem; margin: 0.25rem auto 0; width: 70%; }
+.oddcoin-beam { position: absolute; left: 0; right: 0; top: 0.75rem; height: 0.4rem; border-radius: 0.2rem; background: #8a6a3a; transition: transform 0.35s; transform-origin: 50% 50%; }
+.oddcoin-scale.down-l .oddcoin-beam { transform: rotate(-9deg); }
+.oddcoin-scale.down-r .oddcoin-beam { transform: rotate(9deg); }
+.oddcoin-hook { position: absolute; top: 0.2rem; width: 0.15rem; height: 1rem; background: #8a6a3a; }
+.oddcoin-hook.l { left: 0.5rem; }
+.oddcoin-hook.r { right: 0.5rem; }
+.oddcoin-post { position: absolute; left: calc(50% - 0.2rem); top: 0.75rem; width: 0.4rem; height: 2.1rem; background: #8a6a3a; }
+.oddcoin-base { position: absolute; left: calc(50% - 1.75rem); bottom: 0; width: 3.5rem; height: 0.4rem; border-radius: 0.2rem; background: #8a6a3a; }
+.oddcoin-scale.down-l .oddcoin-hook.l, .oddcoin-scale.down-r .oddcoin-hook.r { height: 1.1rem; }
+
+.oddcoin-pans { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: -0.25rem; }
+.oddcoin-pan { min-height: 4.25rem; padding: 0.25rem 0.375rem 0.375rem; border-radius: 0 0 2rem 2rem; border: 2px solid #c9b48a; border-top-width: 4px; background: #fbf3df; text-align: center; transition: transform 0.35s; }
+.oddcoin-pans.down-l .oddcoin-pan:first-child, .oddcoin-pans.down-r .oddcoin-pan:last-child { transform: translateY(0.75rem); }
+.oddcoin-pans.down-l .oddcoin-pan:last-child, .oddcoin-pans.down-r .oddcoin-pan:first-child { transform: translateY(-0.5rem); }
+.oddcoin-pan-title { display: block; font-size: 0.8125rem; color: #6a5a3a; font-weight: 700; }
+.oddcoin-pan-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem; margin-top: 0.125rem; font-size: 1.25rem; }
+.oddcoin-empty { font-size: 0.875rem; color: #a99a7a; line-height: 2.25rem; }
+.oddcoin-chip { min-height: 2.5rem; padding: 0 0.375rem; border: 2px solid #e2cf9f; border-radius: 10px; background: white; font: inherit; font-size: 1rem; cursor: pointer; }
+.oddcoin-result { margin: 0.875rem 0 0; text-align: center; font-weight: 700; font-size: 1.0625rem; color: #2c4f78; }
+.oddcoin-rest { margin: 0.75rem 0 0; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+
+.oddcoin-shelf { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.375rem; margin-top: 0.875rem; }
+.oddcoin-item { position: relative; display: flex; flex-direction: column; align-items: center; min-height: 3.5rem; padding: 0.125rem 0; border: 2px solid #e2cf9f; border-radius: 12px; background: white; font: inherit; cursor: pointer; }
+.oddcoin-item.sel { border-color: #2f7bd8; background: #e8f1fd; box-shadow: 0 0 0 2px rgba(47, 123, 216, 0.25); }
+.oddcoin-item.good { opacity: 0.5; background: #f1f3ef; border-style: dashed; }
+.oddcoin-item.good.sel { opacity: 0.8; }
+.oddcoin-item.pick { border-color: #c0392b; box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.3); }
+.oddcoin-item.bad { border-color: #c0392b; background: #fdecea; opacity: 1; }
+.oddcoin-emoji { font-size: 1.5rem; line-height: 1.2; }
+.oddcoin-num { font-size: 0.875rem; font-weight: 700; color: #34433a; }
+.oddcoin-ok { position: absolute; top: -0.5rem; right: -0.25rem; padding: 0 0.25rem; border-radius: 6px; background: #3c8a4f; color: white; font-size: 0.625rem; }
+.oddcoin-badtag { position: absolute; top: -0.5rem; right: -0.25rem; padding: 0 0.25rem; border-radius: 6px; background: #c0392b; color: white; font-size: 0.6875rem; }
+
+.oddcoin-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.75rem; }
+.oddcoin-btn { min-height: 3rem; padding: 0.25rem 0.5rem; border: 2px solid #e9b949; border-radius: 12px; background: #fff4d6; color: #34433a; font: inherit; font-size: 1.0625rem; font-weight: 700; cursor: pointer; }
+.oddcoin-btn.weigh { border-color: #8fb0d6; background: #eef4fb; color: #2c4f78; }
+.oddcoin-btn.pickbtn { border-color: #d98b82; background: #fdecea; color: #a3332a; }
+.oddcoin-btn:disabled { opacity: 0.45; cursor: default; }
+.oddcoin-tip { margin: 0.375rem 0 0; text-align: center; font-size: 0.875rem; color: #6a756d; }
+.oddcoin-reset { display: block; margin: 0.375rem auto 0; padding: 0.25rem 0.75rem; border: 1px solid #dfe6d8; border-radius: 10px; background: white; color: #5d6a61; font: inherit; font-size: 0.875rem; cursor: pointer; }
+.oddcoin-log { margin: 0.5rem 0 0; padding-left: 1.5rem; font-size: 0.9375rem; color: #34433a; }
+.oddcoin-log li { margin: 0.125rem 0; }
+.oddcoin-fig { max-width: 22rem; }
+@media (min-width: 700px) { .oddcoin-shelf { grid-template-columns: repeat(6, 4rem); justify-content: center; } }

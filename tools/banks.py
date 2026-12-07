@@ -9144,6 +9144,1197 @@ def check_triangle(q):
     return errors
 
 
+def factors_is_prime(n):
+    return n >= 2 and all(n % d for d in range(2, int(n ** 0.5) + 1))
+
+
+def factors_divisors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
+
+
+def factors_split(n):
+    """smallest factorisation a×b of a composite n, as text"""
+    d = next(d for d in range(2, n) if n % d == 0)
+    return f"{d}×{n // d}"
+
+
+FACTORS_RULE_WORD = {2: "2 的倍数", 3: "3 的倍数", 5: "5 的倍数"}
+
+# fixed facts: prompt -> (answer, explanation, distractors for choice questions)
+FACTORS_FACTS = {
+    "最小的质数是几？": ("2", "只有 1 和它本身两个因数的数是质数，最小的是 2。", []),
+    "最小的合数是几？": ("4", "4 的因数有 1、2、4，是最小的合数（2、3 是质数，1 既不是质数也不是合数）。", []),
+    "100 以内的质数一共有几个？": ("25", "100 以内的质数有 25 个：2、3、5、7、11、13、17、19、23、29、31、37、41、43、47、53、59、61、67、71、73、79、83、89、97。", []),
+    "既是质数又是偶数的数是几？": ("2", "2 只有 1 和 2 两个因数，是质数；它又是 2 的倍数，是偶数。唯一的偶质数是 2。", []),
+    "0 是奇数还是偶数？": ("偶数", "0 是 2 的倍数（0÷2＝0），所以 0 是偶数，最小的偶数是 0。", []),
+    "最小的奇数是几？": ("1", "不是 2 的倍数的数是奇数，最小的奇数是 1。", []),
+    "一个数的因数的个数是怎样的？": ("有限的", "一个数的因数最小是 1，最大是它本身，个数是有限的。", ["无限的", "只有两个", "没有因数"]),
+    "一个数的倍数的个数是怎样的？": ("无限的", "一个数的最小倍数是它本身，没有最大的倍数，个数是无限的。", ["有限的", "只有一个", "和因数一样多"]),
+    "一个数的最小因数是几？": ("1", "任何一个数都能被 1 整除，最小因数是 1。", []),
+}
+
+
+def factors_ok(n, ds):
+    return all(n % d == 0 for d in ds)
+
+
+def factors_sieve_set(calc, board):
+    lo, hi = board
+    k = calc.get("kind")
+    cells = range(lo, hi + 1)
+    if k == "mult":
+        return [n for n in cells if factors_ok(n, calc["ds"])]
+    if k == "odd":
+        return [n for n in cells if n % 2]
+    if k == "prime":
+        return [n for n in cells if factors_is_prime(n)]
+    if k == "composite":
+        return [n for n in cells if n > 1 and not factors_is_prime(n)]
+    if k == "factor":
+        return [n for n in cells if calc["n"] % n == 0]
+    raise ValueError(k)
+
+
+def factors_sieve_prompt(calc, board):
+    k = calc["kind"]
+    where = f"在 {board[0]}～{board[1]} 里"
+    if k == "mult":
+        ds = calc["ds"]
+        what = FACTORS_RULE_WORD[ds[0]] if len(ds) == 1 else "同时是 " + "、".join(map(str, ds)) + " 的倍数的数"
+        return f"{where}，点出所有{' ' if len(ds) == 1 else ''}{what}。"
+    if k == "odd":
+        return f"{where}，点出所有的奇数。"
+    if k == "prime":
+        return f"{where}，点出所有的质数。"
+    if k == "composite":
+        return f"{where}，点出所有的合数。"
+    return f"点出 {calc['n']} 的所有因数。"
+
+
+def factors_sieve_answer_text(ans):
+    return "点出 " + "、".join(map(str, ans))
+
+
+def factors_compose_all(digits, ds):
+    from itertools import permutations
+    out = sorted({int("".join(map(str, p))) for p in permutations(digits) if p[0] != 0})
+    return [n for n in out if factors_ok(n, ds)]
+
+
+def factors_solve(calc, prompt):
+    """the answer of a non-sieve question: a string (choice) or a number (fill)"""
+    k = calc.get("kind")
+    if k == "fact":
+        return FACTORS_FACTS[prompt][0]
+    if k == "blank":
+        pat, d = calc["pattern"], calc["d"]
+        digs = [x for x in range(10) if not (pat.startswith("□") and x == 0) and int(pat.replace("□", str(x))) % d == 0]
+        return "、".join(map(str, digs))
+    if k == "pick":
+        good = [n for n in calc["nums"] if factors_ok(n, calc["ds"])]
+        return str(good[0]) if len(good) == 1 else None
+    if k == "extreme":
+        lo, hi = 10 ** (calc["digits"] - 1), 10 ** calc["digits"] - 1
+        rng = range(lo, hi + 1) if calc["which"] == "min" else range(hi, lo - 1, -1)
+        return next(n for n in rng if factors_ok(n, calc["ds"]))
+    if k == "compose":
+        ns = factors_compose_all(calc["digits"], calc["ds"])
+        return (max if calc["which"] == "max" else min)(ns)
+    if k == "countprimes":
+        return sum(1 for n in range(2, calc["n"] + 1) if factors_is_prime(n))
+    if k == "maxprime":
+        return next(n for n in range(calc["n"], 1, -1) if factors_is_prime(n))
+    if k == "classify":
+        n = calc["n"]
+        return "既不是质数也不是合数" if n == 1 else "质数" if factors_is_prime(n) else "合数"
+    if k == "sum2primes":
+        s = calc["s"]
+        pairs = [(p, s - p) for p in range(2, s // 2 + 1) if factors_is_prime(p) and factors_is_prime(s - p)]
+        return pairs[0][0] * pairs[0][1] if len(pairs) == 1 else None
+    if k == "parop":
+        odd = lambda w: w == "奇数"
+        return "奇数" if odd(calc["a"]) != odd(calc["b"]) else "偶数"
+    if k == "parsum":
+        return "奇数" if sum(calc["nums"]) % 2 else "偶数"
+    if k == "parseries":
+        return "奇数" if (calc["n"] * (calc["n"] + 1) // 2) % 2 else "偶数"
+    if k == "parconsec":
+        sums = {sum(range(m, m + calc["k"])) % 2 for m in range(0, 4)}
+        return "不一定" if len(sums) > 1 else ("奇数" if sums.pop() else "偶数")
+    if k == "nfactors":
+        return len(factors_divisors(calc["n"]))
+    if k == "countmult":
+        return calc["n"] // calc["d"]
+    if k in ("maxfactor", "minmult"):
+        return calc["n"]
+    if k == "pair":
+        a, b = calc["a"], calc["b"]
+        return f"{a} 和 {b} 是 {a * b} 的因数"
+    raise ValueError(k)
+
+
+def factors_pair_true(text, a, b):
+    """is a statement about a×b=c among the forms the generator writes true?"""
+    c = a * b
+    return text in (f"{a} 和 {b} 是 {c} 的因数", f"{c} 是 {a} 的倍数", f"{c} 是 {a} 和 {b} 的倍数")
+
+
+def check_factors(q):
+    """因数倍数筛一筛: every answer is recomputed from q.calc (and q.board for 筛一筛)."""
+    errors, calc, mode = [], q.get("calc") or {}, q.get("mode")
+    kind, p = calc.get("kind"), q.get("prompt", "")
+    if mode == "sieve":
+        board = q.get("board") or []
+        if len(board) != 2 or board[0] % 10 != 1 or board[1] % 10 or not 1 <= board[0] < board[1] <= 100:
+            return [f"数表范围不对：{board}"]
+        if (board[1] - board[0] + 1) // 10 > 10:
+            return ["数表最多 10 行"]
+        try:
+            exp = factors_sieve_set(calc, board)
+        except (KeyError, ValueError):
+            return [f"未知的筛一筛题：{calc}"]
+        if kind == "factor" and not board[0] <= calc["n"] <= board[1]:
+            errors.append("要找因数的数不在数表里")
+        if not exp:
+            errors.append("这一题没有要点的格子")
+        if q.get("answer") != exp:
+            errors.append(f"答案应为 {exp}，现为 {q.get('answer')}")
+        if p != factors_sieve_prompt(calc, board):
+            errors.append("题干和性质、范围对不上")
+        if q.get("answerText") != factors_sieve_answer_text(exp):
+            errors.append("answerText 不对")
+        return errors
+    try:
+        want = factors_solve(calc, p)
+    except (KeyError, ValueError, StopIteration):
+        return [f"未知的题：{calc}"]
+    if want is None:
+        return ["答案不唯一"]
+    nums = [f.get("answer") for f in q.get("fields", [])]
+    if mode == "fill":
+        if nums != [str(want)]:
+            errors.append(f"填空答案应为 {want}，现为 {nums}")
+    elif mode is None:
+        if q.get("answer") != str(want):
+            errors.append(f"答案应为 {want}，现为 {q.get('answer')}")
+        opts = [str(o) for o in q.get("options", [])]
+        if str(want) not in opts:
+            errors.append("正确答案不在选项里")
+        if len(set(opts)) != len(opts):
+            errors.append("选项重复")
+        if kind == "pick" and sum(1 for o in q["options"] if factors_ok(int(o), calc["ds"])) != 1:
+            errors.append("符合的选项不是正好一个")
+        if kind == "pair" and sum(1 for o in opts if factors_pair_true(o, calc["a"], calc["b"])) != 1:
+            errors.append("正确的说法不是正好一个")
+        if kind == "blank" and calc["d"] != 3:
+            errors.append("□ 里填几只出 3 的倍数")
+    else:
+        errors.append(f"未知的 mode：{mode}")
+    # the numbers in the calc must be the ones the prompt talks about
+    keys = {"blank": ["pattern"], "countprimes": ["n"], "maxprime": ["n"], "classify": ["n"], "sum2primes": ["s"],
+            "nfactors": ["n"], "countmult": ["d", "n"], "maxfactor": ["n"], "minmult": ["n"]}
+    for key in keys.get(kind, []):
+        if str(calc[key]) not in p:
+            errors.append(f"题干里没有 {calc[key]}")
+    if kind == "parsum" and "＋".join(map(str, calc["nums"])) not in p:
+        errors.append("题干里的加数和 calc 对不上")
+    if kind == "parop" and f"{calc['a']}{calc['op']}{calc['b']}" not in p:
+        errors.append("题干里的算式和 calc 对不上")
+    if kind == "parseries" and f"…＋{calc['n']} " not in p:
+        errors.append("题干里的 n 和 calc 对不上")
+    if kind == "pair" and f"{calc['a']}×{calc['b']}＝{calc['a'] * calc['b']}" not in p:
+        errors.append("题干里的乘法算式不对")
+    if kind in ("extreme", "compose"):
+        words = "、".join(map(str, calc["ds"]))
+        if words not in p or ("最大" if calc["which"] == "max" else "最小") not in p:
+            errors.append("题干和 calc 对不上")
+        if kind == "compose" and "、".join(map(str, calc["digits"])) not in p:
+            errors.append("题干里的数字卡片不对")
+    return errors
+
+
+GCDLCM_RULES = {
+    "所有的公因数都是最大公因数的（　）。": "因数",
+    "a 是 b 的倍数（a、b 都是不为 0 的自然数），a 和 b 的最大公因数是（　）。": "b",
+    "两个数是互质数，它们的最大公因数是（　）。": "1",
+    "两个数互质，它们的最小公倍数是（　）。": "它们的乘积",
+    "a 是 b 的倍数（a、b 都是不为 0 的自然数），a 和 b 的最小公倍数是（　）。": "a",
+    "两个数的公倍数有（　）个。": "无数",
+    "通分时，用什么作公分母最简便？": "原来几个分母的最小公倍数",
+}
+GCDLCM_JUDGE = {
+    "相邻的两个自然数（0 除外）一定是互质数。": "对", "两个合数一定不是互质数。": "错",
+    "互质的两个数一定都是质数。": "错", "1 和任何大于 1 的自然数都是互质数。": "对",
+    "两个不同的质数一定是互质数。": "对", "两个奇数一定是互质数。": "错",
+    "2 和任何奇数都是互质数。": "对", "相邻的两个奇数一定是互质数。": "对",
+}
+
+
+def gcdlcm_g(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+
+
+def gcdlcm_l(a, b):
+    return a * b // gcdlcm_g(a, b)
+
+
+def gcdlcm_factors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
+
+
+def gcdlcm_nums(text):
+    return [int(x) for x in re.findall(r"\d+", text)]
+
+
+def gcdlcm_pick(q):
+    errors = []
+    a, b, kind = q.get("a"), q.get("b"), q.get("kind")
+    if not (isinstance(a, int) and isinstance(b, int) and 1 < a < b):
+        return ["a、b 要是大于 1 的整数，且 a＜b"]
+    if kind == "factor":
+        rows = (gcdlcm_factors(a), gcdlcm_factors(b))
+        ans = gcdlcm_g(a, b)
+        common = [d for d in rows[0] if d in rows[1]]
+        text = f"公因数：{'、'.join(map(str, common))}；最大公因数是 {ans}"
+        if f"{a} 和 {b} 的全部因数" not in q["prompt"]:
+            errors.append("题干里的两个数不对")
+    elif kind == "multiple":
+        L = gcdlcm_l(a, b)
+        top = 2 * L
+        if q.get("top") != top:
+            errors.append(f"top 应为 2×最小公倍数＝{top}")
+        rows = (list(range(a, top + 1, a)), list(range(b, top + 1, b)))
+        ans = L
+        common = [m for m in rows[0] if m in rows[1]]
+        text = f"公倍数：{'、'.join(map(str, common))}；最小公倍数是 {ans}"
+        if f"{a} 和 {b} 在 {top} 以内的倍数" not in q["prompt"]:
+            errors.append("题干里的数不对")
+    else:
+        return [f"未知的 kind {kind}"]
+    if q.get("rowA") != rows[0] or q.get("rowB") != rows[1]:
+        errors.append("两行数和 a、b 对不上")
+    if max(len(rows[0]), len(rows[1])) > 12:
+        errors.append("一行最多 12 个数")
+    if q.get("answerText") != text:
+        errors.append(f"answerText 应为 {text}")
+    return errors
+
+
+def check_gcdlcm(q):
+    """公因数公倍数: every answer is recomputed from q.calc (and from a, b for commonpick)."""
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    if q.get("mode") == "commonpick":
+        return gcdlcm_pick(q)
+    if kind in ("gcd", "lcm"):
+        a, b = calc["a"], calc["b"]
+        want = gcdlcm_g(a, b) if kind == "gcd" else gcdlcm_l(a, b)
+        if fields != [str(want)]:
+            errors.append(f"应为 {want}")
+        nums = gcdlcm_nums(q["prompt"])
+        if a not in nums or b not in nums or nums.index(a) > nums.index(b):
+            errors.append("题干里的数和 calc 不一致")
+    elif kind == "tile":
+        a, b = calc["a"], calc["b"]
+        g = gcdlcm_g(a, b)
+        if fields != [str(g), str((a // g) * (b // g))]:
+            errors.append(f"应为边长 {g}、{(a // g) * (b // g)} 块")
+        if gcdlcm_nums(q["prompt"])[:2] != [a, b]:
+            errors.append("题干里的数不对")
+    elif kind == "brick":
+        a, b = calc["a"], calc["b"]
+        L = gcdlcm_l(a, b)
+        if fields != [str(L), str((L // a) * (L // b))]:
+            errors.append(f"应为边长 {L}、{(L // a) * (L // b)} 张")
+        if gcdlcm_nums(q["prompt"])[:2] != [a, b]:
+            errors.append("题干里的数不对")
+    elif kind == "rule":
+        if q.get("answer") != GCDLCM_RULES.get(q["prompt"]):
+            errors.append(f"应为 {GCDLCM_RULES.get(q['prompt'])}")
+    elif kind == "judge":
+        stmt = q["prompt"].removeprefix("判断：")
+        if q.get("answer") != GCDLCM_JUDGE.get(stmt):
+            errors.append(f"应为 {GCDLCM_JUDGE.get(stmt)}")
+    elif kind == "common_in":
+        a, b, of = calc["a"], calc["b"], calc["of"]
+        ok = (lambda x: a % x == 0 and b % x == 0) if of == "factor" else (lambda x: x % a == 0 and x % b == 0)
+        hits = [o for o in q["options"] if ok(int(o))]
+        if hits != [q["answer"]]:
+            errors.append(f"要恰好有一个选项是公{'因' if of == 'factor' else '倍'}数")
+        if gcdlcm_nums(q["prompt"])[:2] != [a, b]:
+            errors.append("题干里的数不对")
+    elif kind == "pickpair":
+        coprime = calc["want"] == "coprime"
+        hits = [o for o in q["options"] if (gcdlcm_g(*gcdlcm_nums(o)) == 1) == coprime]
+        if hits != [q["answer"]]:
+            errors.append("要恰好有一组符合")
+    elif kind in ("tf_num", "tf_den", "tf_cmp"):
+        n1, d1, n2, d2 = calc["n1"], calc["d1"], calc["n2"], calc["d2"]
+        D = gcdlcm_l(d1, d2)
+        if f"{n1}/{d1}" not in q["prompt"] or f"{n2}/{d2}" not in q["prompt"]:
+            errors.append("题干里的分数和 calc 不一致")
+        if gcdlcm_g(n1, d1) != 1 or gcdlcm_g(n2, d2) != 1 or n1 >= d1 or n2 >= d2:
+            errors.append("要用最简真分数")
+        if kind == "tf_num":
+            if fields != [str(n1 * D // d1), str(n2 * D // d2)]:
+                errors.append(f"应为 {n1 * D // d1}/{D} 和 {n2 * D // d2}/{D}")
+            if [f["unit"] for f in q["fields"]] != [f"/{D}", f"/{D}"] or f"用最小公倍数 {D} 作公分母" not in q["prompt"]:
+                errors.append(f"公分母应为 {D}")
+            if D in (d1, d2):
+                errors.append("填分子的通分题，两个分母要互不整除（否则有一个空不用算）")
+        elif kind == "tf_den":
+            if fields != [str(D)]:
+                errors.append(f"应为 {D}")
+        else:
+            x, y = n1 * D // d1, n2 * D // d2
+            want = "＞" if x > y else "＜" if x < y else "＝"
+            if q.get("answer") != want:
+                errors.append(f"应为 {want}")
+    else:
+        errors.append(f"未知的 calc.kind {kind}")
+    return errors
+
+
+ODDCOIN_MARK = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫"
+ODDCOIN_FACTS = {
+    "找次品时，为什么把物品分成 3 份最好？": "称一次就能知道次品在 3 份中的哪一份",
+    "天平平衡，说明次品在哪里？": "在没放上天平的那一份里",
+    "次品比正品轻，天平一边上翘，次品在哪里？": "在上翘的那一边",
+    "次品比正品重，天平一边下沉，次品在哪里？": "在下沉的那一边",
+    "把物品分成 3 份时，怎样分称的次数最少？": "尽量平均分",
+    "不能平均分成 3 份时，怎样分比较好？": "让多的一份只比少的多 1 个",
+    "天平两边放的物品个数为什么要一样多？": "个数一样才能从轻重比出谁有次品",
+    "“保证找出次品”是什么意思？": "不管次品是哪一个，都能在这么多次里找出",
+    "9 个物品，1 个对 1 个地称，第一次正好就找到了次品。能说“9 个只要称 1 次就能保证找出”吗？": "不能，这是运气好",
+    "27 个物品里有 1 个次品，每次都分成 3 份、尽量平均，最少称几次能保证找出？": "3 次",
+    "第一次称完，次品可能在的范围变成原来的大约几分之几？": "三分之一",
+    "只有 2 个物品，其中 1 个是次品（轻一些），称一次能找出吗？": "能，轻的那个就是次品",
+}
+
+
+def oddcoin_need(n):
+    """least number of weighings that always finds one odd item among n: 3^k ≥ n"""
+    k, c = 0, 1
+    while c < n:
+        c *= 3
+        k += 1
+    return k
+
+
+def oddcoin_split(n):
+    p = max(1, (n + 1) // 3)
+    return p, n - 2 * p
+
+
+def oddcoin_say(heavy, out):
+    if out == "=":
+        return "天平平衡"
+    if heavy:
+        return "左边下沉" if out == "L" else "右边下沉"
+    return "右边上翘" if out == "L" else "左边上翘"
+
+
+def oddcoin_plan(n, bad, heavy):
+    """replay the 分成 3 份、尽量平均 strategy for this 次品; returns (text, weighings used)"""
+    cand, parts, i = list(range(n)), [], 0
+    while len(cand) > 1:
+        i += 1
+        p, _ = oddcoin_split(len(cand))
+        L, R, rest = cand[:p], cand[p:2 * p], cand[2 * p:]
+        out = ("L" if heavy else "R") if bad in L else ("R" if heavy else "L") if bad in R else "="
+        cand = rest if out == "=" else (L if bad in L else R)
+        where = f"次品是 {ODDCOIN_MARK[cand[0]]}" if len(cand) == 1 else "次品在 " + "".join(ODDCOIN_MARK[c] for c in cand) + " 里"
+        parts.append(f"第 {i} 次 {''.join(ODDCOIN_MARK[c] for c in L)} 对 {''.join(ODDCOIN_MARK[c] for c in R)}，{oddcoin_say(heavy, out)}，{where}")
+    return "；".join(parts) + f"。一共称 {i} 次（{n} 个最多称 {oddcoin_need(n)} 次就能保证找出）。", i
+
+
+def check_oddcoin(q):
+    """找次品: the balance strategy replayed, every split / count / range recomputed from q.calc."""
+    import re
+    errors = []
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    nums = [int(x) for x in re.findall(r"\d+", q["prompt"])]
+    if q.get("mode") == "balance":
+        n, k, bad, heavy = q.get("n"), q.get("k"), q.get("bad"), q.get("heavy")
+        if not (isinstance(n, int) and 3 <= n <= 12):
+            return errors + ["物品数要在 3—12 之间（一排放得下）"]
+        if k != oddcoin_need(n):
+            errors.append(f"k 应为 {oddcoin_need(n)}")
+        if not (isinstance(bad, int) and 0 <= bad < n):
+            errors.append("bad 不在范围内")
+            return errors
+        if not isinstance(heavy, bool):
+            errors.append("heavy 应为 true/false")
+        if nums[:3] != [n, 1, oddcoin_need(n)]:
+            errors.append("题干里的物品数、称的次数和题目数据不一致")
+        if ("重一些" in q["prompt"]) != bool(heavy):
+            errors.append("题干的轻重和 heavy 不一致")
+        text, used = oddcoin_plan(n, bad, heavy)
+        if used > oddcoin_need(n):
+            errors.append("参考方法超过了最少次数")
+        if q.get("answerText") != text:
+            errors.append(f"answerText 应为 {text}")
+        if not q.get("emoji") or not q.get("item"):
+            errors.append("缺少 emoji/item")
+    elif kind == "split":
+        p, r = oddcoin_split(calc["n"])
+        if fields != [str(p), str(r)]:
+            errors.append(f"应为两边各 {p}、剩 {r}")
+        if nums[:1] != [calc["n"]]:
+            errors.append("题干里的数和题目数据不一致")
+        if abs(p - r) > 1:
+            errors.append("不是尽量平均的分法")
+    elif kind == "where":
+        n, heavy, out = calc["n"], calc["heavy"], calc["out"]
+        p, r = oddcoin_split(n)
+        if q.get("scene") != {"left": p, "right": p, "rest": r, "out": out}:
+            errors.append("配图和题目数据不一致")
+        idx = 2 if out == "=" else 0 if (out == "L") == heavy else 1
+        if q["options"][:4] and q["answer"] != q["options"][idx]:
+            errors.append(f"应为 {q['options'][idx]}")
+        if oddcoin_say(heavy, out) not in q["prompt"] or nums[:1] != [n]:
+            errors.append("题干没有写出天平的样子")
+        if f"各放 {p}" not in q["prompt"] or ("重" in q["prompt"].split("。")[0]) != heavy:
+            errors.append("题干的分法或轻重和数据不一致")
+    elif kind == "canfit":
+        n, ask = calc["n"], calc["ask"]
+        cap = 3 ** (oddcoin_need(n) - 1)
+        good = []
+        for o in q["options"]:
+            a, b, c = (int(x) for x in o.split("、"))
+            if a != b or a + b + c != n:
+                errors.append(f"选项 {o} 不是 {n} 个分成的 3 份")
+            good.append(max(a, c) <= cap)
+        want = [o for o, g in zip(q["options"], good) if g == (ask == "can")]
+        if want != [q["answer"]]:
+            errors.append(f"符合要求的选项应恰好一个且是答案：{want}")
+        if nums[:2] != [n, 1] or nums[2] != oddcoin_need(n):
+            errors.append("题干里的数和题目数据不一致")
+    elif kind == "times":
+        if fields != [str(oddcoin_need(calc["n"]))] or nums[0] != calc["n"]:
+            errors.append(f"应为 {oddcoin_need(calc['n'])} 次")
+    elif kind == "max":
+        if fields != [str(3 ** calc["k"])] or nums[0] != calc["k"]:
+            errors.append(f"应为 {3 ** calc['k']} 个")
+    elif kind == "which_n":
+        k = calc["k"]
+        right = [o for o in q["options"] if oddcoin_need(int(o)) == k]
+        if right != [q["answer"]]:
+            errors.append(f"至少称 {k} 次的选项应恰好一个且是答案：{right}")
+        if k not in nums:
+            errors.append("题干里的次数和题目数据不一致")
+    elif kind == "fact":
+        if q["answer"] != ODDCOIN_FACTS.get(q["prompt"]):
+            errors.append(f"应为 {ODDCOIN_FACTS.get(q['prompt'])}")
+    elif kind == "guarantee":
+        n, p = calc["n"], calc["p"]
+        k = oddcoin_need(n)
+        r = n - 2 * p
+        want = "能保证" if r >= 0 and max(p, r) <= 3 ** (k - 1) else "不能保证"
+        if q["answer"] != want:
+            errors.append(f"应为 {want}")
+        if nums != [n, 1, p, r, k]:
+            errors.append("题干里的数和题目数据不一致")
+    else:
+        errors.append(f"未知的 calc.kind {kind}")
+    return errors
+
+
+VOLUME_LEN = {"立方厘米": "厘米", "立方分米": "分米", "立方米": "米"}
+VOLUME_AREA = {"立方厘米": "平方厘米", "立方分米": "平方分米", "立方米": "平方米"}
+VOLUME_RATE = {"立方米": 1000000, "立方分米": 1000, "升": 1000, "立方厘米": 1, "毫升": 1}
+VOLUME_EQUIV = {"毫升": "立方厘米", "立方厘米": "毫升", "升": "立方分米", "立方分米": "升"}
+VOLUME_SUIT = {"一瓶墨水": ("50", "毫升"), "一桶色拉油": ("5", "升"), "一台冰箱的容积": ("260", "升"),
+               "一台冰箱的体积": ("1.5", "立方米"), "一个游泳池的容积": ("1200", "立方米"), "一块橡皮的体积": ("8", "立方厘米"),
+               "一个集装箱的体积": ("40", "立方米"), "一杯牛奶": ("250", "毫升"), "一个粉笔盒的体积": ("1", "立方分米"),
+               "一瓶矿泉水": ("550", "毫升"), "一个热水瓶的容积": ("2", "升"), "一个文具盒的体积": ("500", "立方厘米")}
+VOLUME_FACTS = {"pool": "不对，应该是 1200 立方米", "meaning": "体积", "unit1": "1 立方厘米", "ml": "1 毫升",
+                "inside": "从里面", "fridge": "体积大", "same": "不一定相等"}
+
+
+def volume_num(x):
+    return format(Decimal(str(x)).normalize(), "f")
+
+
+def check_volume(q):
+    """体积和容积: every answer is recomputed from the sizes, water levels and units stored in the question."""
+    errors = []
+    mode = q.get("mode")
+    if mode == "cubefill":
+        a, b, c, unit = q.get("a"), q.get("b"), q.get("c"), q.get("unit")
+        if not all(isinstance(x, int) for x in (a, b, c)) or not (2 <= a <= 5 and 2 <= b <= 4 and 1 <= c <= 4):
+            return ["盒子要在长 2—5、宽 2—4、高 1—4 个小正方体之间（按钮最多到 6）"]
+        if unit not in ("立方厘米", "立方分米"):
+            return ["摆一摆的单位只用立方厘米或立方分米"]
+        V = a * b * c
+        if V == 2 * (a * b + a * c + b * c) or V == a + b + c:
+            errors.append("体积和表面积（或长宽高的和）相同，看不出错在哪里")
+        want = f"每行 {a} 个，摆 {b} 行，摆 {c} 层：{a}×{b}×{c}＝{V}（{unit}）"
+        if q.get("answerText") != want:
+            errors.append(f"answerText 应为 {want}")
+        if f"棱长 1 {VOLUME_LEN[unit]}" not in q.get("prompt", "") or f"{V} {unit}" not in q.get("explanation", ""):
+            errors.append("题干或解析的单位、体积不对")
+        return errors
+    if mode == "waterrise":
+        l, w, h0, h1, H, unit, kind, obj = (q.get(k) for k in ("l", "w", "h0", "h1", "H", "unit", "kind", "obj"))
+        h0d, h1d = Decimal(str(h0)), Decimal(str(h1))
+        if kind not in ("up", "down") or unit not in ("立方厘米", "毫升"):
+            return ["waterrise 的 kind 或单位不对"]
+        if (kind == "up") != (h1d > h0d) or h0d == h1d:
+            errors.append("放入后水面应上升、取出后应下降")
+        if max(h0d, h1d) >= H:
+            errors.append("水会溢出：水深要低于水槽高")
+        r = abs(h1d - h0d)
+        V = l * w * r
+        if V != V.to_integral_value():
+            errors.append("物体的体积不是整数")
+        word = "下降" if kind == "down" else "上升"
+        want = f"水面{word}了 {volume_num(r)} 厘米，{obj}的体积是 {l}×{w}×{volume_num(r)}＝{volume_num(V)} {unit}"
+        if q.get("answerText") != want:
+            errors.append(f"answerText 应为 {want}")
+        p = q.get("prompt", "")
+        if f"长 {l} 厘米、宽 {w} 厘米" not in p or f"水深 {volume_num(h0d)} 厘米" not in p or f"{volume_num(h1d)} 厘米" not in p or obj not in p:
+            errors.append("题干里的长、宽、水深和数据不一致")
+        if (unit == "毫升") != ("毫升" in p):
+            errors.append("问毫升的题干要写毫升")
+        return errors
+    if mode not in (None, "fill"):
+        return [f"未知 mode {mode}"]
+    calc = q.get("calc", {})
+    k = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    funits = [f.get("unit") for f in q.get("fields", [])]
+    got = q.get("answer")
+    p = q.get("prompt", "")
+
+    def want_fill(value, unit):
+        if fields != [volume_num(value)] or funits != [unit]:
+            errors.append(f"答案应为 {volume_num(value)} {unit}")
+
+    if k == "cuboid":
+        a, b, c, unit = calc["a"], calc["b"], calc["c"], calc["unit"]
+        u = VOLUME_LEN[unit]
+        want_fill(a * b * c, unit)
+        if f"长 {a} {u}、宽 {b} {u}、高 {c} {u}" not in p:
+            errors.append("题干和长宽高不一致")
+    elif k == "cube":
+        a, unit = calc["a"], calc["unit"]
+        want_fill(a ** 3, unit)
+        if f"棱长是 {a} {VOLUME_LEN[unit]}" not in p:
+            errors.append("题干和棱长不一致")
+    elif k == "sh":
+        s, h, unit = calc["s"], calc["h"], calc["unit"]
+        want_fill(s * h, unit)
+        if f"底面积是 {s} {VOLUME_AREA[unit]}，高 {h} {VOLUME_LEN[unit]}" not in p:
+            errors.append("题干和底面积、高不一致")
+    elif k == "height":
+        v, a, b, unit = calc["v"], calc["a"], calc["b"], calc["unit"]
+        if v % (a * b) or a <= b:
+            errors.append("高要是整数，长要大于宽")
+        want_fill(v // (a * b), VOLUME_LEN[unit])
+        if f"体积是 {v} {unit}，长 {a} {VOLUME_LEN[unit]}、宽 {b}" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "lying":
+        s, ln = calc["s"], calc["l"]
+        want_fill(s * ln, "立方厘米")
+        if f"横截面的面积是 {s} 平方厘米，长 {ln} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "capacity":
+        a, b, c = calc["a"], calc["b"], calc["c"]
+        want_fill(Decimal(a * b * c) / 1000, "升")
+        if f"从里面量长 {a} 厘米、宽 {b} 厘米、高 {c} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "sqbase":
+        s, h = calc["s"], calc["h"]
+        want_fill(s * s * h, "立方厘米")
+        if f"边长 {s} 厘米的正方形，高 {h} 厘米" not in p:
+            errors.append("题干和数据不一致")
+    elif k == "conv":
+        n, a, b = calc["n"], calc["from"], calc["to"]
+        want_fill(Decimal(n) * VOLUME_RATE[a] / VOLUME_RATE[b], b)
+        if p != f"{n} {a}＝（　）{b}":
+            errors.append("题干和换算不一致")
+        hi, lo = max(VOLUME_RATE[a], VOLUME_RATE[b]), min(VOLUME_RATE[a], VOLUME_RATE[b])
+        if hi // lo not in (1, 1000):
+            errors.append("只换进率是 1000（或 1）的两个单位")
+    elif k == "cmp":
+        (x, ux), (y, uy) = calc["a"], calc["b"]
+        sa, sb = Decimal(x) * VOLUME_RATE[ux], Decimal(y) * VOLUME_RATE[uy]
+        want = ">" if sa > sb else "<" if sa < sb else "="
+        if got != want or f"{x} {ux} ○ {y} {uy}" not in p:
+            errors.append(f"应填 {want}")
+    elif k == "suit":
+        item, n = calc["item"], calc["n"]
+        want = VOLUME_SUIT.get(item)
+        if not want or got != want[1] or want[0] != n or f"{item}大约是 {n}（" not in p:
+            errors.append(f"{item}应选 {want and want[1]}")
+        if VOLUME_EQUIV.get(got) in q.get("options", []):
+            errors.append("选项里有和答案相等的单位（毫升/立方厘米、升/立方分米）")
+    elif k == "fact":
+        if got != VOLUME_FACTS.get(calc.get("key")):
+            errors.append(f"答案应为 {VOLUME_FACTS.get(calc.get('key'))}")
+    elif k == "scale":
+        kk = calc["k"]
+        if got != str(kk ** 3) or f"扩大到原来的 {kk} 倍" not in p:
+            errors.append(f"体积扩大 {kk ** 3} 倍")
+    else:
+        errors.append(f"未知 calc.kind {k}")
+    if mode == "fill" and q.get("answerText") and not all(a in q["answerText"] for a in fields):
+        errors.append("answerText 和填空答案不一致")
+    if mode == "fill" and any("." in a for a in fields) and not q.get("decimal"):
+        errors.append("答案有小数，要打开小数点键（decimal）")
+    return errors
+
+
+from fractions import Fraction as fracmean_F
+from math import gcd as fracmean_gcd
+
+
+def fracmean_text(x):
+    """Fraction -> bank text: whole numbers plain, otherwise a/b."""
+    x = fracmean_F(x)
+    return str(x.numerator) if x.denominator == 1 else f"{x.numerator}/{x.denominator}"
+
+
+def fracmean_mixed(x):
+    x = fracmean_F(x)
+    w, r = divmod(x.numerator, x.denominator)
+    if r == 0:
+        return str(w)
+    return f"{w}又{r}/{x.denominator}" if w else f"{r}/{x.denominator}"
+
+
+def fracmean_dec(x):
+    """Fraction -> its finite decimal text, or None."""
+    x = fracmean_F(x)
+    for places in range(0, 5):
+        v = x * 10 ** places
+        if v.denominator == 1:
+            s = f"{x.numerator / x.denominator:.{places}f}"
+            return s
+    return None
+
+
+def fracmean_only25(b):
+    while b % 2 == 0:
+        b //= 2
+    while b % 5 == 0:
+        b //= 5
+    return b == 1
+
+
+def fracmean_field(f, want, frac_kind="frac"):
+    """f is a fill/fracfill field; want a Fraction (or int)."""
+    want = fracmean_F(want)
+    if f.get("frac"):
+        text = fracmean_mixed(want) if frac_kind == "mixed" else fracmean_text(want)
+        if "/" not in text:
+            return f"分数框的答案应是分数，得数却是整数 {text}"
+        if f["answer"] != text:
+            return f"答案应为 {text}（最简）"
+    elif want.denominator != 1 or str(f.get("answer")) != str(want.numerator):
+        return f"答案应为 {fracmean_text(want)}"
+    return None
+
+
+def check_fracmean(q):
+    """分数的意义: every answer is recomputed from the structured fields."""
+    errors = []
+    mode, calc, cat = q.get("mode"), q.get("calc", {}), q.get("category")
+    if mode == "fracshade":
+        a, b, parts, t = q["a"], q["b"], q["parts"], q["target"]
+        if not (1 <= a < b) or fracmean_gcd(a, b) != 1:
+            errors.append("a/b 应是最简真分数")
+        if q["kind"] in ("frac", "unit"):
+            if parts != b or t != a:
+                errors.append(f"平均分成 {b} 份，应涂 {a} 份")
+            want = f"{a}/{b}" if q["kind"] == "frac" else f"{a} 个 1/{b}"
+            if want not in q["prompt"] or f"{b} 份" not in q["prompt"]:
+                errors.append("题干和图不一致")
+            if not q["answerText"].startswith(f"涂 {a} 份"):
+                errors.append("answerText 不对")
+        elif q["kind"] == "group":
+            if parts % b or t != parts * a // b or q["shape"] != "group":
+                errors.append(f"{parts} 个的 {a}/{b} 应是 {parts * a // b} 个")
+            if f"{parts} 个" not in q["prompt"] or f"{a}/{b}" not in q["prompt"]:
+                errors.append("题干和图不一致")
+            if not q["answerText"].startswith(f"涂 {parts * a // b} 个"):
+                errors.append("answerText 不对")
+            if t in (a, b):
+                errors.append("涂的个数和分子或分母相同，分不出会不会")
+        else:
+            errors.append("未知的涂一涂类型")
+        if not (1 <= t < parts):
+            errors.append("涂的份数不对")
+        return errors
+    if mode == "reduce":
+        n, d = q["n"], q["d"]
+        v = fracmean_F(n, d)
+        if q["answer"] != fracmean_text(v) or "/" not in q["answer"]:
+            errors.append(f"最简分数应为 {fracmean_text(v)}")
+        g = fracmean_gcd(n, d)
+        if g == 1:
+            errors.append("原分数已经是最简分数")
+        rest = g
+        for p in (2, 3, 5, 7):
+            while rest % p == 0:
+                rest //= p
+        if rest != 1 or not {2, 3, 5, 7} <= set(q["divisors"]):
+            errors.append("用给出的除数约不到最简")
+        if f"{n}/{d}" not in q["prompt"] or not q["answerText"].startswith(f"{n}/{d} ＝ {q['answer']}") or f"最大公因数 {g}" not in q["answerText"]:
+            errors.append("题干或 answerText 不对")
+        return errors
+    if mode == "fracfill":
+        for f in q["fields"]:
+            if f.get("frac") and "/" not in f["answer"]:
+                errors.append("分数框的答案不是分数")
+    kind = calc.get("kind")
+    p = q["prompt"]
+    if kind == "unit":
+        a, b = calc["a"], calc["b"]
+        if q["answer"] != f"1/{b}" or f"{a}/{b}" not in p:
+            errors.append(f"分数单位应为 1/{b}")
+    elif kind == "count":
+        a, b = calc["a"], calc["b"]
+        if q["fields"][0]["answer"] != str(a) or f"{a}/{b}" not in p or f"1/{b}" not in p:
+            errors.append(f"应有 {a} 个")
+    elif kind == "prime":
+        a, b = calc["a"], calc["b"]
+        if q["fields"][0]["answer"] != str(2 * b - a) or f"{a}/{b}" not in p or "最小的质数" not in p:
+            errors.append(f"应添上 {2 * b - a} 个")
+    elif kind == "div":
+        a, b = calc["a"], calc["b"]
+        e = fracmean_field(q["fields"][0], fracmean_F(a, b))
+        if e or f"{a} ÷ {b}" not in p:
+            errors.append(e or "题干里没有算式")
+    elif kind == "share":
+        m, k = calc["m"], calc["k"]
+        for f, want in zip(q["fields"], (fracmean_F(1, k), fracmean_F(m, k))):
+            e = fracmean_field(f, want)
+            if e:
+                errors.append(e)
+        if f"{m} " not in p or f"{k} " not in p:
+            errors.append("题干里没有这两个数")
+    elif kind == "pens":
+        n, k = calc["n"], calc["k"]
+        for f, want in zip(q["fields"], (fracmean_F(1, k), fracmean_F(n, k))):
+            e = fracmean_field(f, want)
+            if e:
+                errors.append(e)
+        if f"{n} " not in p or f"{k} " not in p:
+            errors.append("题干里没有这两个数")
+    elif kind in ("proper", "improper"):
+        def is_kind(o):
+            a_, b_ = map(int, o.split("/"))
+            return (a_ < b_) == (kind == "proper")
+        if not is_kind(q["answer"]) or sum(is_kind(o) for o in q["options"]) != 1:
+            errors.append("真分数/假分数的答案不唯一或不对")
+    elif kind == "toint":
+        a, b = calc["a"], calc["b"]
+        if a % b or q["fields"][0]["answer"] != str(a // b) or f"{a}/{b}" not in p:
+            errors.append(f"应为 {fracmean_text(fracmean_F(a, b))}")
+    elif kind == "tomixed":
+        a, b = calc["a"], calc["b"]
+        e = fracmean_field(q["fields"][0], fracmean_F(a, b), "mixed")
+        if e or f"{a}/{b}" not in p:
+            errors.append(e or "题干里没有分数")
+    elif kind == "eqnum":
+        a, b, k = calc["a"], calc["b"], calc["k"]
+        if q["fields"][0]["answer"] != str(a * k) or f"{a}/{b} ＝ □/{b * k}" not in p:
+            errors.append(f"□ 应为 {a * k}")
+    elif kind == "eqden":
+        a, b, k = calc["a"], calc["b"], calc["k"]
+        if q["fields"][0]["answer"] != str(b) or f"{a * k}/{b * k} ＝ {a}/□" not in p:
+            errors.append(f"□ 应为 {b}")
+    elif kind == "addden":
+        a, b, add = calc["a"], calc["b"], calc["add"]
+        if (b + add) % b:
+            errors.append("分母加的数不是分母的倍数")
+        want = a * (b + add) // b - a
+        if q["fields"][0]["answer"] != str(want) or f"{a}/{b}" not in p or f"加上 {add}" not in p:
+            errors.append(f"分子应加上 {want}")
+    elif kind == "simplest":
+        def simp(o):
+            a_, b_ = map(int, o.split("/"))
+            return fracmean_gcd(a_, b_) == 1
+        if not simp(q["answer"]) or sum(simp(o) for o in q["options"]) != 1:
+            errors.append("最简分数的答案不唯一或不对")
+    elif kind == "fdec":
+        f = calc["f"]
+        want = fracmean_dec(fracmean_F(f))
+        if want is None or fracmean_F(q["fields"][0]["answer"]) != fracmean_F(f) or q["fields"][0]["answer"] != want.rstrip("0").rstrip(".") or f not in p:
+            errors.append(f"{f} 应等于 {want}")
+        if not q.get("decimal"):
+            errors.append("小数答案需要小数点键")
+    elif kind == "dfrac":
+        d = calc["d"]
+        e = fracmean_field(q["fields"][0], fracmean_F(d))
+        if e or d not in p:
+            errors.append(e or "题干里没有小数")
+    elif kind == "approx":
+        f, places = calc["f"], calc["places"]
+        v = fracmean_F(f)
+        want = f"{round(v.numerator / v.denominator + 1e-12, places):.{places}f}"
+        if q["answer"] != want or f not in p:
+            errors.append(f"{f} 约是 {want}")
+    elif kind == "finite":
+        def fin(o):
+            a_, b_ = map(int, o.split("/"))
+            return fracmean_gcd(a_, b_) == 1 and fracmean_only25(b_)
+        if not fin(q["answer"]) or sum(fin(o) for o in q["options"]) != 1:
+            errors.append("能化成有限小数的答案不唯一或不对")
+        if any(fracmean_gcd(*map(int, o.split("/"))) != 1 for o in q["options"]):
+            errors.append("选项里有不是最简分数的")
+    elif kind == "cmp":
+        fv, dv = fracmean_F(calc["f"]), fracmean_F(calc["d"])
+        want = "＞" if dv > fv else "＜" if dv < fv else "＝"
+        if q["answer"] != want or f"{calc['d']} ○ {calc['f']}" not in p:
+            errors.append(f"应为 {want}")
+    else:
+        errors.append(f"未知的题目类型 {kind}")
+    if not q.get("mode") and q.get("answer") not in q.get("options", []):
+        errors.append("答案不在选项里")
+    return errors
+
+
+CUBOID_FACES = ["up", "down", "front", "back", "left", "right"]
+CUBOID_NAME = {"up": "上面", "down": "下面", "front": "前面", "back": "后面", "left": "左面", "right": "右面"}
+# situation -> the faces it needs and the unit
+CUBOID_NEED = {
+    "tank": ({"down", "front", "back", "left", "right"}, "分米", "无盖"),
+    "pool": ({"down", "front", "back", "left", "right"}, "米", "四周和底面"),
+    "drawer": ({"down", "front", "back", "left", "right"}, "分米", "上面是空的"),
+    "box5": ({"down", "front", "back", "left", "right"}, "厘米", "无盖"),
+    "room": ({"up", "front", "back", "left", "right"}, "米", "四面墙壁和天花板"),
+    "pipe": ({"front", "back", "left", "right"}, "分米", "通风管"),
+    "chimney": ({"front", "back", "left", "right"}, "分米", "烟囱"),
+    "label": ({"front", "back", "left", "right"}, "厘米", "四周"),
+    "gift": (set(CUBOID_FACES), "厘米", "包装"),
+    "oil": (set(CUBOID_FACES), "分米", "封闭"),
+}
+CUBOID_FACTS = {
+    "faces6": "6 个", "edges12": "12 条", "verts8": "8 个", "oppface": "完全相同", "oppedge": "长度相等", "long4": "4 条",
+    "meet": "长、宽、高", "cube": "长、宽、高都相等的长方体", "square2": "2 个", "cubefaces": "完全相同的正方形",
+    "cubeedges": "长度都相等", "surface": "表面积", "judge_rect": "错", "judge_cube": "对", "judge_opp": "对",
+    "foot": "底面（长×宽）", "equal_sum": "错", "cut_more": "对",
+}
+
+
+def cuboid_dims(box, f):
+    return (box["l"], box["w"]) if f in ("up", "down") else (box["l"], box["h"]) if f in ("front", "back") else (box["w"], box["h"])
+
+
+def check_cuboid(q):
+    """长方体表面积: every answer is recomputed from the box sizes or q.calc."""
+    errors = []
+    if q.get("mode") == "faces":
+        sit = CUBOID_NEED.get(q.get("situation"))
+        box = q.get("box") or {}
+        if not sit:
+            return ["未知情境"]
+        need, unit, word = sit
+        if set(q.get("need", [])) != need or len(q.get("need", [])) != len(need):
+            errors.append(f"要算的面应为 {sorted(need)}")
+        if box.get("unit") != unit:
+            errors.append("单位和情境不一致")
+        l, w, h = box.get("l"), box.get("w"), box.get("h")
+        if not all(isinstance(v, int) and v > 0 for v in (l, w, h)) or len({l, w, h}) < 3:
+            return errors + ["长、宽、高要是不同的正整数"]
+        a = sum(cuboid_dims(box, f)[0] * cuboid_dims(box, f)[1] for f in need)
+        if q.get("answer") != a:
+            errors.append(f"面积应为 {a}")
+        if not str(q.get("answerText", "")).endswith(f"＝{a}（平方{unit}）"):
+            errors.append("answerText 和面积不一致")
+        if word not in q["prompt"] or not all(f"{v} {unit}" in q["prompt"] for v in (l, w, h)):
+            errors.append("题干和长方体不一致")
+        if not q.get("why"):
+            errors.append("缺少 why（判错提示用）")
+        return errors
+    calc = q.get("calc", {})
+    kind = calc.get("kind")
+    fields = [f["answer"] for f in q.get("fields", [])]
+    ans = q.get("answer")
+    u = calc.get("unit")
+    if kind in ("fact", "judge"):
+        want = CUBOID_FACTS.get(calc.get("key"))
+        if want is None or ans != want:
+            errors.append(f"应为 {want}")
+        if ans not in q.get("options", []):
+            errors.append("答案不在选项里")
+        return errors
+    if kind == "scale":
+        k = calc["k"]
+        want = {"surface": k * k, "volume": k ** 3, "edges": k}[calc["what"]]
+        if ans != f"{want} 倍" or f"扩大到原来的 {k} 倍" not in q["prompt"]:
+            errors.append(f"应为 {want} 倍")
+        if len(set(q.get("options", []))) != len(q.get("options", [])) or ans not in q.get("options", []):
+            errors.append("选项有重复或缺答案")
+        return errors
+    box = None
+    if kind in ("sum", "back_h", "rect", "foot", "one", "cut", "joinc"):
+        l, w = calc["l"], calc["w"]
+        h = calc.get("h")
+        if kind == "back_h":
+            h = calc["s"] // 4 - l - w
+            if calc["s"] % 4 or h <= 0:
+                return ["棱长总和不能整除或高不是正数"]
+        box = {"l": l, "w": w, "h": h}
+        want = {
+            "sum": (l + w + h) * 4, "back_h": h, "rect": (l * w + l * h + w * h) * 2, "foot": l * w,
+            "one": l * h if calc.get("face") == "front" else w * h,
+            "cut": 2 * {"left": w * h, "up": l * w, "front": l * h}.get(calc.get("face"), 0),
+            "joinc": 2 * (max(l * w, l * h, w * h) if calc.get("most") else min(l * w, l * h, w * h)),
+        }[kind]
+    elif kind in ("cube_sum", "cube"):
+        a = calc["a"]
+        want = a * 12 if kind == "cube_sum" else a * a * 6
+    elif kind == "cube_back":
+        want = calc["s"] // 12
+        if calc["s"] % 12:
+            return ["棱长总和不能被 12 整除"]
+    elif kind in ("face_from", "edge_from"):
+        face = calc["s"] // 6
+        a = round(face ** 0.5)
+        if calc["s"] % 6 or a * a != face:
+            return ["表面积不是某个正方体的表面积"]
+        want = face if kind == "face_from" else a
+    elif kind in ("join2_less", "join2_new"):
+        a = calc["a"]
+        want = 2 * a * a if kind == "join2_less" else 10 * a * a
+    else:
+        return [f"未知题型 {kind}"]
+    if fields != [str(want)]:
+        errors.append(f"应为 {want}")
+    unit = q.get("fields", [{}])[0].get("unit", "")
+    area = kind not in ("sum", "back_h", "cube_sum", "cube_back", "edge_from")
+    if unit != (f"平方{u}" if area else u):
+        errors.append("单位不一致")
+    if q.get("figure") == "cuboid-box":
+        b = q.get("box", {})
+        if kind == "cube":
+            if (b.get("l"), b.get("w"), b.get("h")) != (calc["a"],) * 3 or not b.get("cube"):
+                errors.append("配图和正方体不一致")
+        elif box is None or (b.get("l"), b.get("w"), b.get("h")) != (box["l"], box["w"], box["h"]) or b.get("unit") != u:
+            errors.append("配图和长方体不一致")
+    elif kind not in ("join2_less", "join2_new", "face_from", "edge_from", "cube_back", "cube_sum") and box:
+        nums = [box["l"], box["w"]] + ([] if kind == "back_h" else [box["h"]])
+        if not all(f"{v} {u}" in q["prompt"] for v in nums):
+            errors.append("题干里没有长、宽、高")
+    if str(want) not in q.get("explanation", ""):
+        errors.append("解析里没有答案")
+    return errors
+
+
+from fractions import Fraction as fracadd_F
+from math import gcd as fracadd_gcd
+
+FRACADD_TOKEN = re.compile(r"\s*(?:(\d+)又(\d+)/(\d+)|(\d+)/(\d+)|(\d+\.\d+)|(\d+)|([+−()]))")
+FRACADD_LAWS = {"comm": "加法交换律", "assoc": "加法结合律", "sub2": "连减的性质"}
+
+
+def fracadd_eval(expr):
+    """Evaluate the bank's expression syntax: fractions a/b and 2又1/3, decimals, integers, + −, parentheses."""
+    toks, pos = [], 0
+    expr = expr.strip()
+    while pos < len(expr):
+        m = FRACADD_TOKEN.match(expr, pos)
+        if not m or m.end() == pos:
+            raise ValueError(f"看不懂的算式：{expr}")
+        g = m.groups()
+        if g[0]:
+            toks.append(fracadd_F(int(g[0])) + fracadd_F(int(g[1]), int(g[2])))
+        elif g[3]:
+            toks.append(fracadd_F(int(g[3]), int(g[4])))
+        elif g[5]:
+            toks.append(fracadd_F(g[5]))
+        elif g[6]:
+            toks.append(fracadd_F(int(g[6])))
+        else:
+            toks.append(g[7])
+        pos = m.end()
+    i = 0
+
+    def sum_():
+        nonlocal i
+        v = atom()
+        while i < len(toks) and toks[i] in ("+", "−"):
+            op = toks[i]
+            i += 1
+            w = atom()
+            v = v + w if op == "+" else v - w
+        return v
+
+    def atom():
+        nonlocal i
+        t = toks[i]
+        i += 1
+        if t == "(":
+            v = sum_()
+            if toks[i] != ")":
+                raise ValueError("括号不配对")
+            i += 1
+            return v
+        if isinstance(t, str):
+            raise ValueError(f"算式格式不对：{expr}")
+        return t
+
+    v = sum_()
+    if i != len(toks):
+        raise ValueError(f"算式没有算完：{expr}")
+    return v
+
+
+def fracadd_text(x):
+    """Fraction → '5' | '3/4' | '1又2/7' (the bank's answer spelling)."""
+    x = fracadd_F(x)
+    if x.denominator == 1:
+        return str(x.numerator)
+    w, r = divmod(x.numerator, x.denominator)
+    return f"{w}又{r}/{x.denominator}" if w else f"{r}/{x.denominator}"
+
+
+def fracadd_field_ok(f, value):
+    want = fracadd_text(value)
+    if f.get("answer") != want:
+        return f"答案应为 {want}"
+    if bool(f.get("frac")) != ("/" in want):
+        return "分数答案要用分数框，整数答案用普通框"
+    return ""
+
+
+def fracadd_terms(expr):
+    return re.findall(r"\d+/\d+|\d+\.\d+", expr)
+
+
+def check_fracadd(q):
+    """分数加减法: every answer is recomputed with Fraction from the structured fields."""
+    errors = []
+    mode, calc = q.get("mode"), q.get("calc", {})
+    if mode == "fracsum":
+        a, b, op, c, d = q["a"], q["b"], q["op"], q["c"], q["d"]
+        if op not in ("+", "−") or b == d or not (0 < a < b <= 24 and 0 < c < d <= 24):
+            errors.append("通分题要两个分母不同、分母不超过 24 的真分数")
+        if fracadd_gcd(a, b) > 1 or fracadd_gcd(c, d) > 1:
+            errors.append("题里的分数要是最简分数")
+        L = b * d // fracadd_gcd(b, d)
+        n1, n2 = a * L // b, c * L // d
+        raw = n1 + n2 if op == "+" else n1 - n2
+        v = fracadd_F(raw, L)
+        if not (0 < v < 1):
+            errors.append("得数应是真分数")
+        chips = q["chips"]
+        if L not in chips or len(set(chips)) != len(chips) or not (3 <= len(chips) <= 4):
+            errors.append(f"公分母选项要有 3～4 个不同的数，并含最小公倍数 {L}")
+        if any(x == L for x in chips if x % b == 0 and x % d == 0 and x < L):
+            errors.append("选项里有比最小公倍数还小的公倍数")
+        expr = f"{a}/{b} {op} {c}/{d}"
+        if q["answer"] != fracadd_text(v):
+            errors.append(f"得数应为 {fracadd_text(v)}")
+        want = f"{expr} ＝ {n1}/{L} {op} {n2}/{L} ＝ {raw}/{L}" + (f" ＝ {fracadd_text(v)}" if v.denominator != L else "")
+        if q.get("answerText") != want:
+            errors.append(f"answerText 应为 {want}")
+        if expr not in q["prompt"]:
+            errors.append("题干里没有算式")
+        return errors
+    if mode in ("fracfill", "fill"):
+        for f in q["fields"]:
+            if f.get("frac"):
+                v = fracadd_eval(f["answer"]) if re.fullmatch(r"(\d+又)?\d+/\d+", str(f["answer"])) else None
+                if v is None or v.denominator == 1 or fracadd_text(v) != f["answer"]:
+                    errors.append(f"分数答案不是最简分数：{f['answer']}")
+            elif not re.fullmatch(r"\d+(\.\d+)?", str(f.get("answer"))):
+                errors.append(f"答案不是数：{f.get('answer')}")
+    kind = calc.get("kind")
+    if kind in ("expr", "story"):
+        expr = calc["expr"]
+        val = fracadd_eval(expr)
+        unit = q["fields"][0].get("unit", "")
+        e = fracadd_field_ok(q["fields"][0], val)
+        if e:
+            errors.append(e)
+        if q.get("answerText") != f"{expr} ＝ {fracadd_text(val)}{unit}":
+            errors.append("answerText 和得数不一致")
+        if val <= 0:
+            errors.append("得数应大于 0")
+        dens = [fracadd_F(t).denominator for t in fracadd_terms(expr) if "/" in t]
+        if any(x > 24 for x in dens):
+            errors.append("分母不超过 24")
+        if kind == "expr":
+            if expr not in q["prompt"]:
+                errors.append("题干里没有算式")
+            pair = calc.get("pair")
+            if pair:
+                together = f"{pair[0]} − {pair[1]}" if "− (" in expr else f"{pair[0]} + {pair[1]}"
+                if fracadd_F(pair[0]).denominator != fracadd_F(pair[1]).denominator or any(p not in expr for p in pair):
+                    errors.append("简便计算要先算的两个分数应同分母")
+                elif "− (" not in expr and fracadd_eval(together).denominator != 1:
+                    errors.append("简便计算的两个分数要能凑成整数")
+            if q["category"] == "same" and len(set(dens)) != 1:
+                errors.append("同分母题的分母要相同")
+        else:
+            nums = calc["nums"]
+            if sorted(fracadd_terms(expr)) != sorted(nums) or any(n not in q["prompt"] for n in nums):
+                errors.append("应用题的数和题干不一致")
+    elif kind == "todec":
+        fr = calc["frac"]
+        if fr not in q["prompt"] or fracadd_F(q["fields"][0]["answer"]) != fracadd_eval(fr):
+            errors.append(f"{fr} 化成小数算错了")
+        if q.get("answerText") != f"{fr} ＝ {q['fields'][0]['answer']}":
+            errors.append("answerText 和得数不一致")
+    elif kind == "tofrac":
+        dec = calc["dec"]
+        e = fracadd_field_ok(q["fields"][0], fracadd_F(dec))
+        if e or dec not in q["prompt"]:
+            errors.append(e or "题干里没有小数")
+        if q.get("answerText") != f"{dec} ＝ {fracadd_text(fracadd_F(dec))}":
+            errors.append("answerText 和得数不一致")
+    elif kind == "law":
+        eq = calc["eq"]
+        left, right = eq.split(" ＝ ")
+        if fracadd_eval(left) != fracadd_eval(right):
+            errors.append("等式两边不相等")
+        if q["answer"] != FRACADD_LAWS.get(calc["pattern"]):
+            errors.append(f"用的是{FRACADD_LAWS.get(calc['pattern'])}")
+        pat = calc["pattern"]
+        lt, rt = fracadd_terms(left), fracadd_terms(right)
+        if pat == "comm" and not (sorted(lt) == sorted(rt) and lt != rt and "(" not in eq):
+            errors.append("交换律应是只换加数位置")
+        if pat == "assoc" and not (lt == rt and "(" in left and "(" in right):
+            errors.append("结合律应是加数位置不变、改变括号")
+        if pat == "sub2" and not (lt == rt and "(" in right and "+" in right):
+            errors.append("连减的性质应是 a − b − c ＝ a − (b + c)")
+        if eq not in q["prompt"]:
+            errors.append("题干里没有等式")
+    elif kind == "easier":
+        expr = calc["expr"]
+        val = fracadd_eval(expr)
+        if any(fracadd_eval(o) != val for o in q["options"]):
+            errors.append("每个选项都应和原式相等")
+        good = [o for o in q["options"]
+                if (m := re.search(r"\(([^()]*)\)", o)) and fracadd_eval(m.group(1)).denominator == 1]
+        if good != [q["answer"]]:
+            errors.append("应正好有一个选项先把能凑成整数的两个分数加在一起")
+        if expr not in q["prompt"]:
+            errors.append("题干里没有算式")
+    elif kind == "rate":
+        L, f = calc["L"], fracadd_F(calc["f"])
+        part = L * f
+        want = "一样多" if part == f else ("第二根" if part > f else "第一根")
+        if q["answer"] != want:
+            errors.append(f"答案应为 {want}")
+        if f"都长 {L} 米" not in q["prompt"] or q["prompt"].count(calc["f"]) != 2:
+            errors.append("题干和数据不一致")
+    elif mode is None:
+        errors.append("选择题缺少 calc")
+    return errors
+
+
 MODE_CHECKS = {
     "outfit": check_outfit,
     "angles": check_angles,
@@ -9151,6 +10342,13 @@ MODE_CHECKS = {
     "shop": check_shop,
     "decimals": check_decimals,
     "bignum": check_bignum,
+    "fracadd": check_fracadd,
+    "cuboid": check_cuboid,
+    "fracmean": check_fracmean,
+    "volume": check_volume,
+    "oddcoin": check_oddcoin,
+    "gcdlcm": check_gcdlcm,
+    "factors": check_factors,
     "triangle": check_triangle,
     "viewmove": check_viewmove,
     "decadd": check_decadd,

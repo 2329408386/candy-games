@@ -1,0 +1,23 @@
+/* 分数加减法·通分再算 (types/fracadd.js) */
+.q-fracadd .prompt { margin-bottom: 0.5rem; }
+.fracadd-step { margin: 0.25rem 0 0.6rem; }
+.fracadd-label { margin: 0 0 0.4rem; color: #4a5a4f; font-size: 0.92rem; font-weight: 700; }
+.fracadd-chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; max-width: 24rem; }
+.fracadd-chip { min-height: 2.75rem; border: 2px solid #cfd9cf; border-radius: 10px; background: #f6f8f3; color: #2f4a37; font-size: 1.15rem; font-weight: 700; cursor: pointer; }
+.fracadd-chip.on { border-color: #e2a72e; background: #fff4d6; color: #7a4f00; }
+.fracadd-chip.right { border-color: #3c8a4f; background: #e6f4e8; color: #22603a; }
+.fracadd-chip.wrong { border-color: #c0392b; background: #fbe9e7; color: #8e2a1f; }
+.fracadd-chip:disabled { cursor: default; }
+.fracadd-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.35rem 0.45rem; font-size: 1.2rem; }
+.fracadd-line .frac { font-size: 1em; }
+.fracadd-eq, .fracadd-op { font-weight: 700; }
+.fracadd-den { display: block; min-width: 3rem; min-height: 2.6rem; line-height: 2.6rem; text-align: center; font-weight: 700; color: #2f4a37; }
+.fracadd-den.empty { color: #a7b3aa; }
+.fracadd-line .fill-box.right { border-color: #3c8a4f; background: #e6f4e8; }
+.fracadd-line .fill-box.wrong { border-color: #c0392b; background: #fbe9e7; }
+/* "(5/12 + 7/12) + 3/5" options are too wide for two columns on a phone */
+@media (max-width: 520px) { .options { grid-template-columns: 1fr; } }
+@media (max-width: 420px) {
+  .fracadd-line { font-size: 1.05rem; gap: 0.3rem; }
+  .fracadd-line .fill-box.frac-box, .fracadd-den { min-width: 2.5rem; }
+}

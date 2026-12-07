@@ -1,0 +1,11 @@
+/* 因数倍数筛一筛 (types/factors.js). Sizes in rem, so 投屏 scales them with the page. */
+.factors-board { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 3px; width: 100%; box-sizing: border-box; max-width: 32rem; margin: 0.75rem auto 0.25rem; padding: 0.375rem; background: #eef1f7; border: 1px solid #d3dae8; border-radius: 12px; }
+.factors-cell { display: grid; place-items: center; min-width: 0; aspect-ratio: 1; min-height: 2rem; padding: 0; border: 2px solid #d6dde9; border-radius: 7px; background: #fff; color: #2f3a4a; font-size: 1rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; cursor: pointer; }
+.factors-cell:disabled { opacity: 1; color: #2f3a4a; cursor: default; }
+.factors-cell.picked { border-color: #3b6fd8; background: #e1ebff; color: #1f4fae; }
+.factors-cell.right { border-color: var(--right-line); background: var(--right); }
+.factors-cell.wrong { border-color: var(--wrong-line); background: var(--wrong); }
+.factors-cell.missed { border: 3px dashed var(--right-line); }
+.factors-hint { margin: 0.5rem 0 0; text-align: center; color: #6c7480; font-size: 0.9375rem; }
+.factors-cell.wide { font-size: 0.8125rem; letter-spacing: -0.02em; }
+@media (max-width: 380px) { .factors-cell { font-size: 0.875rem; } }

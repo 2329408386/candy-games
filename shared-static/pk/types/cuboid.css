@@ -1,0 +1,15 @@
+/* 长方体表面积 (types/cuboid.js). Sizes in rem, so 投屏 scales them with the page. */
+.cuboid-pic { max-width: 22rem; margin: 0.5rem auto 0; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.cuboid-pic svg { display: block; width: 100%; height: auto; }
+.cuboid-fig { max-width: 19rem; margin-bottom: 0.5rem; }
+.cuboid-faces { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; max-width: 24rem; margin: 0.6rem auto 0; }
+.cuboid-face { display: flex; flex-direction: column; align-items: center; gap: 0.1rem; min-height: 3.4rem; padding: 0.35rem 0.25rem;
+  border: 2px solid #d9e2cf; border-radius: 12px; background: #fff; color: #33463a; font-size: 1rem; cursor: pointer; }
+.cuboid-face b { font-size: 1.0625rem; }
+.cuboid-face span { font-size: 0.9375rem; color: #5b6b62; }
+.cuboid-face.on { border-color: #e08a2c; background: #fdebd2; }
+.cuboid-face.right { border-color: #3f8f4f; background: #e3f2e2; }
+.cuboid-face.wrong { border-color: #c4553f; background: #fbe4df; }
+.cuboid-face.missed { border-color: #3f8f4f; border-style: dashed; }
+.cuboid-face:disabled { cursor: default; opacity: 1; }
+.cuboid-step { margin: 0.5rem 0 0; text-align: center; font-size: 0.9375rem; font-weight: 700; color: #53635b; }

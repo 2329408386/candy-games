@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'triangle', 'viewmove', 'decadd', 'order4', 'average', 'decsense', 'laws', 'chicken', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['bignum', 'fracadd', 'cuboid', 'fracmean', 'volume', 'oddcoin', 'gcdlcm', 'factors', 'triangle', 'viewmove', 'decadd', 'order4', 'average', 'decsense', 'laws', 'chicken', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
@@ -155,6 +155,168 @@ function greedyRmb(fen, denoms) {
 }
 
 const HANDS_ON = {
+  fracsum: {
+    // the least common multiple, both numerators scaled to it, the result in lowest terms
+    right: q => {
+      const g = (x, y) => (y ? g(y, x % y) : x), L = q.b * q.d / g(q.b, q.d);
+      const [n, d] = String(q.answer).split('/');
+      return { den: L, parts: [String(q.a * L / q.b), String(q.c * L / q.d), n, d] };
+    },
+    // b×d as the common denominator, a numerator not scaled, the result unreduced, denominators added, numerator off by one
+    slips: q => {
+      const ok = HANDS_ON.fracsum.right(q), L = ok.den, [n1, n2] = ok.parts.map(Number);
+      const raw = q.op === '+' ? n1 + n2 : n1 - n2;
+      const out = [
+        { ...ok, parts: [...ok.parts.slice(0, 2), String(Number(ok.parts[2]) + 1), ok.parts[3]] },
+        { ...ok, parts: [ok.parts[0], ok.parts[1], String(q.op === '+' ? q.a + q.c : Math.abs(q.a - q.c)), String(q.op === '+' ? q.b + q.d : Math.abs(q.b - q.d))] },
+      ];
+      if (q.b * q.d !== L) out.push({ ...ok, den: q.b * q.d });
+      if (L !== q.b) out.push({ ...ok, parts: [String(q.a), ...ok.parts.slice(1)] });
+      if (String(raw) !== ok.parts[2]) out.push({ ...ok, parts: [...ok.parts.slice(0, 2), String(raw), String(L)] });
+      return out.filter(s => JSON.stringify(s) !== JSON.stringify(ok));
+    },
+  },
+  faces: {
+    // exactly the faces the situation needs, and their total area
+    right: q => ({ faces: ['up', 'down', 'front', 'back', 'left', 'right'].filter(f => q.need.includes(f)), typed: String(q.answer) }),
+    // one face missing, the top (or bottom) added when it is not needed, all six faces, right faces but a wrong total
+    slips: q => {
+      const all = ['up', 'down', 'front', 'back', 'left', 'right'];
+      const need = all.filter(f => q.need.includes(f)), t = String(q.answer);
+      const out = [{ faces: need.slice(1), typed: t }, { faces: need, typed: String(q.answer + 1) }];
+      const extra = all.find(f => !need.includes(f));
+      if (extra) out.push({ faces: all.filter(f => need.includes(f) || f === extra), typed: t }, { faces: all, typed: t });
+      return out;
+    },
+  },
+  fracshade: {
+    // shade the first q.target parts (any parts count)
+    right: q => ({ on: [...Array(q.target).keys()] }),
+    // one too many, one too few; for 一组物体 also shading a or b of them
+    slips: q => {
+      const n = k => ({ on: [...Array(k).keys()] });
+      const out = [n(q.target - 1)];
+      if (q.target + 1 <= q.parts) out.push(n(q.target + 1));
+      if (q.shape === 'group') for (const k of [q.a, q.b]) if (k !== q.target && k <= q.parts) out.push(n(k));
+      return out.filter(v => v.on.length);
+    },
+  },
+  reduce: {
+    // divide by the smallest prime factor of the gcd until lowest terms
+    right: q => {
+      const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+      const chain = [[q.n, q.d]];
+      for (;;) {
+        const [n, d] = chain[chain.length - 1], g = gcd(n, d);
+        if (g === 1) return { chain };
+        const p = [2, 3, 5, 7].find(k => g % k === 0);
+        chain.push([n / p, d / p]);
+      }
+    },
+    // stopping one step early (when more than one step), a wrong last fraction, a step that divides by 1
+    slips: q => {
+      const chain = HANDS_ON.reduce.right(q).chain, out = [];
+      if (chain.length > 2) out.push({ chain: chain.slice(0, -1) });
+      const [a, b] = chain[chain.length - 1];
+      out.push({ chain: [...chain.slice(0, -1), [a, b + 1]] });
+      out.push({ chain: [[q.n, q.d], [q.n, q.d]] });
+      return out;
+    },
+  },
+  cubefill: {
+    // the box filled exactly, and its volume
+    right: q => ({ size: [q.a, q.b, q.c], typed: String(q.a * q.b * q.c) }),
+    // one layer short, one cube too many in a row, the surface area typed, 长＋宽＋高 typed, only one layer counted
+    slips: q => {
+      const V = q.a * q.b * q.c, size = [q.a, q.b, q.c], S = 2 * (q.a * q.b + q.a * q.c + q.b * q.c);
+      const out = [
+        { size: [q.a, q.b, q.c + 1], typed: String(V) },
+        { size: [q.a + 1, q.b, q.c], typed: String(V) },
+        { size: [q.a, q.b - 1, q.c], typed: String(V) },
+        { size, typed: String(S) },
+        { size, typed: String(q.a + q.b + q.c) },
+      ];
+      if (q.c > 1) out.push({ size, typed: String(q.a * q.b) });
+      return out;
+    },
+  },
+  waterrise: {
+    right: q => {
+      const r = Math.round(Math.abs(q.h1 - q.h0) * 100) / 100;
+      return [String(r), String(Math.round(q.l * q.w * r * 100) / 100)];
+    },
+    // the new water level taken as the rise, the water's volume taken as the object's, 长＋宽 instead of 长×宽
+    slips: q => {
+      const r = Math.round(Math.abs(q.h1 - q.h0) * 100) / 100, hi = Math.max(q.h0, q.h1), V = q.l * q.w * r;
+      return [
+        [String(hi), String(q.l * q.w * hi)],
+        [String(r), String(q.l * q.w * hi)],
+        [String(r), String((q.l + q.w) * r)],
+        [String(r + 1), String(V)],
+      ];
+    },
+  },
+  balance: {
+    // the 分成 3 份、尽量平均 strategy replayed against q.bad (lighter, or heavier when q.heavy), then the 次品 picked
+    right: q => {
+      let cand = [...Array(q.n).keys()];
+      const weighs = [];
+      while (cand.length > 1) {
+        const p = Math.max(1, Math.floor((cand.length + 1) / 3));
+        const L = cand.slice(0, p), R = cand.slice(p, 2 * p), rest = cand.slice(2 * p);
+        weighs.push({ L, R });
+        cand = L.includes(q.bad) ? L : R.includes(q.bad) ? R : rest;
+      }
+      return { weighs, pick: q.bad };
+    },
+    // wrong pick; picked before narrowing to one; one extra weighing (too many); a lucky 1 对 1 that is not safe;
+    // unequal pans
+    slips: q => {
+      const ok = HANDS_ON.balance.right(q);
+      const other = (q.bad + 1) % q.n;
+      const out = [{ weighs: ok.weighs, pick: other }];
+      const w0 = ok.weighs[0];
+      const after = w0.L.includes(q.bad) ? w0.L : w0.R.includes(q.bad) ? w0.R : [...Array(q.n).keys()].filter(i => !w0.L.includes(i) && !w0.R.includes(i));
+      if (after.length > 1) out.push({ weighs: [w0], pick: q.bad });
+      const extra = [...ok.weighs];
+      while (extra.length <= q.k) extra.push({ L: [other], R: [(q.bad + 2) % q.n] });
+      out.push({ weighs: extra, pick: q.bad });
+      if (q.n - 2 > 3 ** (q.k - 1)) out.push({ weighs: [{ L: [q.bad], R: [other] }], pick: q.bad });
+      if (q.n >= 3) out.push({ weighs: [{ L: [0, 1], R: [2] }], pick: q.bad });
+      return out;
+    },
+  },
+  commonpick: {
+    // the common factors (or multiples) of the two rows and the GCD / LCM
+    right: q => {
+      const g = (a, b) => (b ? g(b, a % b) : a);
+      const t = q.kind === 'factor' ? g(q.a, q.b) : (q.a * q.b) / g(q.a, q.b);
+      return { picked: q.rowA.filter(x => q.rowB.includes(x)), typed: String(t) };
+    },
+    // one common number missing, one number of only one row added, the wrong 最大/最小 (or the product)
+    slips: q => {
+      const g = (a, b) => (b ? g(b, a % b) : a);
+      const t = q.kind === 'factor' ? g(q.a, q.b) : (q.a * q.b) / g(q.a, q.b);
+      const common = q.rowA.filter(x => q.rowB.includes(x));
+      const extra = q.rowA.find(x => !q.rowB.includes(x));
+      const out = [
+        { picked: common.slice(1), typed: String(t) },
+        { picked: [...common, extra].sort((x, y) => x - y), typed: String(t) },
+        { picked: common, typed: String(q.kind === 'factor' ? (t === 1 ? q.a : 1) : (t === q.a * q.b ? 2 * t : q.a * q.b)) },
+        { picked: common, typed: String(t + 1) },
+      ];
+      return out;
+    },
+  },
+  sieve: {
+    right: q => [...q.answer],
+    // one number left out, and one number too many (the first board number that does not belong, e.g. 1 for primes)
+    slips: q => {
+      const extra = [];
+      for (let n = q.board[0]; n <= q.board[1] && !extra.length; n++) if (!q.answer.includes(n)) extra.push(n);
+      return [q.answer.slice(1), [...q.answer, ...extra].sort((a, b) => a - b)].filter(s => s.length);
+    },
+  },
   trisides: {
     // pick3: the example set; third: every possible length
     right: q => [...q.answer],

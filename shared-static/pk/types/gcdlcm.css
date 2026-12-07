@@ -1,0 +1,17 @@
+/* 公因数公倍数 (types/gcdlcm.js). Sizes in rem, so 投屏 scales them with the page. */
+.gcdlcm-board { max-width: 32rem; margin: 0.5rem auto; padding: 0.5rem 0.75rem; border-radius: 14px; border: 2px solid #dfe6d8; background: white; }
+.gcdlcm-row { padding: 0.375rem 0; }
+.gcdlcm-row + .gcdlcm-row { border-top: 1px dashed #dfe6d8; }
+.gcdlcm-head { display: flex; align-items: baseline; gap: 0.25rem; margin-bottom: 0.375rem; }
+.gcdlcm-head b { font-size: 1rem; color: #34433a; }
+.gcdlcm-note { font-size: 0.875rem; color: #6c7a70; }
+.gcdlcm-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.375rem; }
+.gcdlcm-chip { min-width: 2.875rem; min-height: 2.75rem; padding: 0.125rem 0.375rem; border: 2px solid #d9e2d4; border-radius: 10px; background: #f8faf6; color: #2f3b33; font: inherit; font-size: 1.125rem; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; }
+.gcdlcm-chip.on { border-color: #e9a23b; background: #fff1d1; color: #8a5a0a; }
+.gcdlcm-chip.right { border-color: var(--right-line); background: var(--right); color: #2f3b33; }
+.gcdlcm-chip.wrong { border-color: var(--wrong-line); background: var(--wrong); color: #2f3b33; }
+.gcdlcm-chip.missed { border: 3px dashed var(--right-line); }
+.gcdlcm-chip:disabled { cursor: default; opacity: 1; }
+.gcdlcm-more { color: #9aa79e; font-size: 1rem; }
+.gcdlcm-picked { margin: 0.25rem 0 0; text-align: center; font-size: 1rem; font-weight: 700; color: #34433a; }
+.gcdlcm-tip { margin: 0.25rem 0 0.25rem; text-align: center; font-size: 0.9375rem; color: #6c7a70; }
