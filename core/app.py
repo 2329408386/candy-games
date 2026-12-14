@@ -583,6 +583,7 @@ def create_app(site_config):
         games_for_grades=games_for_grades,
         decode=json.loads,
         asset=asset,
+        shared_version=lambda name: file_version(SHARED_STATIC / name),
         game_group_id=game_group_id,
         group_map=group_map,
         groups_for_grade=groups_for_grade,

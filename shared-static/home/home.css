@@ -1,0 +1,107 @@
+/* The home page of the three game sites, loaded after each site's site.css. Everything sits under .home and takes
+   its colours from the site's own --green / --ink, so the English site turns blue by itself. */
+.home{--tint:#edf2e6;--tint:color-mix(in srgb,var(--green) 11%,var(--white));--tint-strong:#dfe8d6;--tint-strong:color-mix(in srgb,var(--green) 20%,var(--white));--sun:#f6d98a}
+
+/* hero: one soft panel, picture on the left, words and the activation card on the right */
+.home .hero{position:relative;isolation:isolate;overflow:hidden;max-width:none;min-height:0;margin:4px 0 0;padding:40px 56px;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:48px;border:1px solid #fff;border-radius:36px;background:linear-gradient(120deg,#fff7e2 0%,#fdf9ee 42%,var(--tint) 100%);box-shadow:0 20px 60px #344b3814}
+.home .hero::before,.home .hero::after{content:'';position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
+.home .hero::before{width:420px;height:420px;left:-150px;bottom:-210px;background:var(--sun);opacity:.28}
+.home .hero::after{width:300px;height:300px;right:-90px;top:-130px;background:var(--tint-strong);opacity:.8}
+.home .hero-art{height:430px;padding-top:46px}
+/* a photo with its own paper background is shown as a picture pinned on the panel, the caption on its top edge */
+.home .hero-art.photo{width:min(100%,430px);height:auto;aspect-ratio:1;margin:14px auto 0;padding:0;border:8px solid #fff;border-radius:32px;background-size:cover;background-position:center;background-origin:border-box;background-clip:border-box;box-shadow:0 18px 44px #344b3824;transform:rotate(-2deg)}
+.home .hero-art.photo .art-note{position:absolute;top:-24px;left:50%;margin:0;transform:translateX(-50%) rotate(2deg)}
+.home .art-note{width:fit-content;height:auto;margin:-46px auto 0;padding:6px 18px;border-radius:999px;background:#fff;color:var(--green-dark);font-size:14px;font-weight:650;letter-spacing:2px;line-height:1.6;box-shadow:0 6px 18px #344b3814}
+.home .hero-copy{padding:0}
+.home .eyebrow{padding:5px 16px;border-radius:999px;background:#ffffffb3;font-weight:650;margin-bottom:18px}
+.home .eyebrow::before{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.home h1{font-size:clamp(34px,3.7vw,54px);line-height:1.32;letter-spacing:.5px;font-weight:800;margin-bottom:16px}
+.home .hero-copy h1 em{color:var(--green);background:linear-gradient(transparent 66%,var(--sun) 0) no-repeat 0 0/100% 92%;padding:0 4px;margin-left:-4px;border-radius:4px}
+.home .intro{max-width:34em;margin-bottom:26px}
+.home .activate-panel{border-radius:24px;padding:26px;background:#fffefa;box-shadow:0 16px 44px #344b3818}
+.home .activate-row input{border-radius:12px;min-height:48px}
+.home .activate-row button{border-radius:12px;min-height:48px;font-weight:650}
+.home .license-links .button{border-radius:12px}
+
+/* heading and the grade / term switch */
+.home .section-heading{margin:44px 0 18px;align-items:flex-end}
+.home #games-heading{font-size:28px;font-weight:800;letter-spacing:.5px;margin-bottom:2px;scroll-margin-top:20px}
+.home .section-heading .count-label{padding:6px 16px;border-radius:999px;background:var(--tint);color:var(--green-dark);font-weight:650;white-space:nowrap}
+.home .grade-tabs{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;margin:0 0 24px}
+.home .year-tabs,.home .term-tabs{display:flex;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:var(--white)}
+.home .grade-tabs a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 20px;border-radius:999px;color:var(--muted);font-size:15px;font-weight:650;white-space:nowrap;transition:background .15s,color .15s}
+.home .grade-tabs a:hover{background:var(--tint);color:var(--green-dark)}
+.home .grade-tabs a.on{background:var(--green);color:#fff;box-shadow:0 6px 14px #344b3826}
+
+/* essay marking: the one feature that is not a game gets its own warm banner */
+.home .essay-entry{border-color:#f3e4bc;border-radius:24px;padding:22px 26px;background:linear-gradient(100deg,#fff5dc 0%,#fffefa 70%);transition:transform .18s,box-shadow .18s}
+.home .essay-entry:hover{transform:translateY(-3px)}
+.home .essay-entry .game-icon{flex-shrink:0;width:56px;height:56px;border-radius:18px;background:#fbe2d9;color:#c05a43}
+.home .essay-entry h3{font-size:20px}
+.home .essay-entry .game-link{gap:8px;padding:10px 20px;border-radius:999px;background:var(--green);color:#fff}
+.home .essay-entry:hover .game-link{background:var(--green-dark)}
+
+/* group title with a rule running to the edge */
+.home section[aria-labelledby]>h3{display:flex;align-items:center;gap:14px;margin:30px 0 16px;font-size:16px;color:var(--muted);letter-spacing:1px}
+.home section[aria-labelledby]>h3::before{content:'';width:6px;height:18px;border-radius:3px;background:var(--green)}
+.home section[aria-labelledby]>h3::after{content:'';flex:1;height:1px;background:var(--line)}
+.home section[aria-labelledby]>.hint{margin:0 0 4px}
+
+/* game cards: six icon colours in turn, the bottom link is a full-width button */
+.home .game-card{--c-bg:#e8f0df;--c-fg:#5f7f4f;overflow:hidden;border-color:var(--line);border-radius:24px;padding:22px 20px 20px;box-shadow:0 2px 0 #344b380a;transition:transform .18s,box-shadow .18s,border-color .18s}
+.home .game-card:nth-child(6n+2){--c-bg:#fcefd2;--c-fg:#a67c1f}
+.home .game-card:nth-child(6n+3){--c-bg:#e1ecf6;--c-fg:#4f7c9d}
+.home .game-card:nth-child(6n+4){--c-bg:#fbe5dc;--c-fg:#b9674b}
+.home .game-card:nth-child(6n+5){--c-bg:#ece4f5;--c-fg:#8562a3}
+.home .game-card:nth-child(6n){--c-bg:#dcf0ec;--c-fg:#3f8478}
+.home .game-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #344b381f}
+.home .game-top{margin-bottom:18px}
+.home .game-card .game-icon{width:56px;height:56px;border-radius:18px;background:var(--c-bg);color:var(--c-fg)}
+.home .game-card .game-icon svg{width:32px;height:32px}
+.home .game-number{padding:2px 10px;border-radius:999px;background:var(--c-bg);color:var(--c-fg);font-size:12px;font-weight:700;letter-spacing:1px}
+.home .game-card h3{font-size:20px;margin-bottom:8px}
+.home .game-card p{margin-bottom:18px}
+.home .card-bottom{border-top:0;padding-top:0}
+.home .game-card .game-link{padding:10px 14px;border-radius:14px;background:var(--tint);color:var(--green-dark);transition:background .15s,color .15s}
+.home .game-card:hover .game-link{background:var(--green);color:#fff}
+.home .game-card .trial-link{background:#fdf0cf;color:#85590a}
+.home .game-card:hover .trial-link{background:#f2c555;color:#4a3202}
+.home .grade-empty{border-radius:24px;padding:56px 24px}
+
+@media(max-width:950px){
+.home .hero{padding:28px;gap:24px}
+.home .hero-art{height:360px}
+.home .hero-art.photo{height:auto}
+}
+@media(max-width:600px){
+.home .hero{padding:14px 18px 20px;border-radius:26px;gap:0}
+.home .hero-art{height:250px;padding-top:40px}
+.home .art-note{margin-top:-40px;font-size:13px;padding:4px 14px}
+.home .hero-art.photo{width:min(100%,250px);height:auto;margin:26px auto 6px;border-width:6px;border-radius:26px}
+.home .hero-art.photo .art-note{top:-20px}
+.home .hero::before{width:260px;height:260px;left:-110px;bottom:-130px}
+.home .hero::after{width:200px;height:200px;right:-80px;top:-90px}
+.home .hero-copy{padding:10px 0 0}
+.home .eyebrow{margin-bottom:10px}
+.home h1{font-size:31px;margin-bottom:10px}
+.home .activate-panel{padding:18px;border-radius:20px}
+.home .section-heading{margin:32px 0 14px;align-items:flex-start;flex-direction:column;gap:10px}
+.home #games-heading{font-size:24px}
+.home .grade-tabs{margin-bottom:20px}
+.home .year-tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%;border-radius:24px}
+.home .term-tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}
+.home .grade-tabs a{padding:6px 8px}
+.home .essay-entry{padding:18px;gap:12px 14px;border-radius:20px}
+.home .essay-entry>div{flex:1;min-width:0}
+.home .essay-entry .game-link{width:100%;justify-content:center}
+/* compact cards: icon beside the words, so a dozen games do not take a dozen screens */
+.home .game-grid{gap:12px}
+.home .game-card{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px;padding:16px;border-radius:20px}
+.home .game-top{display:contents}
+.home .game-card .game-icon{grid-row:1/3;grid-column:1;width:52px;height:52px;border-radius:16px}
+.home .game-number{position:absolute;top:16px;right:16px}
+.home .game-card h3{grid-row:1;grid-column:2;margin:1px 48px 4px 0;font-size:18px}
+.home .game-card p{grid-row:2;grid-column:2;margin-bottom:14px;line-height:1.65}
+.home .card-bottom{grid-row:3;grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){.home .game-card:hover,.home .essay-entry:hover{transform:none}}

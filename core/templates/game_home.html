@@ -1,9 +1,11 @@
 {# The home page of the three game sites. Each site's home.html sets `home` (words, game icons and descriptions,
    games opened over https: secure) and may fill before_games. #}
 {% extends 'base.html' %}
+{% block head %}<link rel="stylesheet" href="{{url_for('home')}}static/shared/home/home.css?v={{shared_version('home/home.css')}}">{% endblock %}
 {% block content %}
+  <div class="home">
   <section class="hero">
-    <div class="hero-art" role="img" aria-label="{{home.art}}"><span class="art-note">小伙伴们，准备出发！</span></div>
+    <div class="hero-art{{home.art_class}}" role="img" aria-label="{{home.art}}"><span class="art-note">小伙伴们，准备出发！</span></div>
     <div class="hero-copy">
       <span class="eyebrow">{{home.eyebrow}}</span>
       <h1>
@@ -59,20 +61,14 @@
       </div>
       <span class="count-label">{{grades[selected_grade]}} · {{grade_games|length}} 个游戏</span>
     </div>
-    <form class="grade-picker" method="get" action="{{url_for('home')}}#games-heading">
-      <div>
-        <label for="year">选择年级</label><select id="year" name="year" onchange="this.form.submit()">{% for year in range(1,7) %}
-        <option value="{{year}}" {% if year==selected_year %}selected{% endif %}>{{grade_names[year-1]}}年级</option>
-        {% endfor %}</select>
+    <nav class="grade-tabs" aria-label="选择年级和学期">
+      <div class="year-tabs">{% for year in range(1,7) %}
+        <a href="{{url_for('home', year=year, term=selected_term)}}#games-heading"{% if year==selected_year %} class="on" aria-current="true"{% endif %}>{{grade_names[year-1]}}年级</a>{% endfor %}
       </div>
-      <div>
-        <label for="term">选择学期</label><select id="term" name="term" onchange="this.form.submit()">
-        <option value="1" {% if selected_term==1 %}selected{% endif %}>上册</option>
-        <option value="2" {% if selected_term==2 %}selected{% endif %}>下册</option>
-        </select>
+      <div class="term-tabs">{% for term, label in ((1,'上册'),(2,'下册')) %}
+        <a href="{{url_for('home', year=selected_year, term=term)}}#games-heading"{% if term==selected_term %} class="on" aria-current="true"{% endif %}>{{label}}</a>{% endfor %}
       </div>
-      <button class="secondary">查看游戏</button>
-    </form>
+    </nav>
     {% block before_games %}{% endblock %}
     {% if not grade_games %}
       <div class="grade-empty">
@@ -104,6 +100,7 @@
         </div>
         {% endfor %}{% endif %}
       </section>
+  </div>
       <script>
 document.getElementById('activate').addEventListener('submit',async e=>{
     e.preventDefault();
