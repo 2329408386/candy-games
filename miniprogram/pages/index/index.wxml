@@ -1,0 +1,11 @@
+<view class="page">
+  <view class="title">选一个学科开始吧</view>
+  <view class="subject" wx:for="{{subjects}}" wx:key="path" data-path="{{item.path}}" bindtap="open" hover-class="pressed">
+    <text class="emoji">{{item.emoji}}</text>
+    <view class="text">
+      <text class="name">{{item.name}}</text>
+      <text class="note">{{item.note}}</text>
+    </view>
+    <text class="arrow">›</text>
+  </view>
+</view>

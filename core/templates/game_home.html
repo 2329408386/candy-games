@@ -45,7 +45,7 @@
           </div>
         {% else %}
           {{activate_form}}
-          <p class="hint">还没有授权码？每个游戏都可以免费试玩一局。<button type="button" class="text-button inline-link" data-contact>扫码获取授权码</button></p>
+          <p class="hint">还没有授权码？每个游戏都可以免费试玩一局。<button type="button" class="text-button inline-link" data-contact>{{'获取授权码' if in_miniprogram() else '扫码获取授权码'}}</button></p>
           <p class="hint">每个授权码可在限定数量的浏览器上使用，换浏览器或清除浏览器数据会占用新名额。</p>
         {% endif %}
       </section>

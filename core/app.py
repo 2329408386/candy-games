@@ -32,6 +32,16 @@ GRADES = {
     for year in range(1, 7)
     for term in (1, 2)
 }
+# Admin's WeChat ID, shown instead of the QR code inside the WeChat mini program (a long-pressed personal QR code
+# cannot add a friend from a web-view; see miniprogram/).
+ADMIN_WECHAT = "candy-saygoodbye"
+
+
+def in_miniprogram():
+    """True for pages shown in the WeChat mini program's web-view (its user agent carries "miniProgram")."""
+    return "miniprogram" in request.headers.get("User-Agent", "").lower()
+
+
 KEY_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 
 
@@ -581,6 +591,8 @@ def create_app(site_config):
         license_grades=license_grades,
         batch_group_ids=batch_group_ids,
         group_labels=group_labels,
+        in_miniprogram=in_miniprogram,
+        admin_wechat=ADMIN_WECHAT,
     )
     app.jinja_env.filters["datetime"] = lambda value: time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(value))
     app.jinja_env.filters["grade_names"] = lambda value: "、".join(

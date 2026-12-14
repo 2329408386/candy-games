@@ -1,0 +1,25 @@
+{# In the WeChat mini program a long-pressed personal QR code cannot add a friend, so show the WeChat ID with a copy button. #}
+<p class="wechat-id">管理员微信号<strong>{{admin_wechat}}</strong><button type="button" class="button" data-copy-wechat="{{admin_wechat}}">复制微信号</button></p>
+<p class="hint">复制后打开微信，在「添加朋友」里粘贴搜索。</p>
+<style>.wechat-id{display:flex;flex-direction:column;align-items:center;gap:10px;margin:6px 0 4px}.wechat-id strong{font-size:22px;letter-spacing:1px;color:var(--ink);user-select:all;-webkit-user-select:all}</style>
+<script>
+if (!window.copyWechatBound) {
+  window.copyWechatBound = true;
+  document.addEventListener('click', async e => {
+    const button = e.target.closest('[data-copy-wechat]');
+    if (!button) return;
+    const text = button.dataset.copyWechat;
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (err) {
+      const input = Object.assign(document.createElement('textarea'), { value: text });
+      document.body.append(input);
+      input.select();
+      document.execCommand('copy');
+      input.remove();
+    }
+    button.textContent = '已复制';
+    setTimeout(() => { button.textContent = '复制微信号'; }, 2000);
+  });
+}
+</script>

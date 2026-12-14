@@ -445,3 +445,17 @@ def test_new_games_join_their_term_a_group(admin, site, db):
     db.execute("UPDATE game_memberships SET group_id=? WHERE site=? AND game=?", (grade + "-a", site, moved))
     db.execute("DELETE FROM game_groups WHERE site=? AND id=?", (site, bid))
     db.commit()  # later test modules expect every game back in its A组
+
+
+MINIPROGRAM_UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) MicroMessenger/8.0.50 miniProgram/wx6c550bdad41f6922"
+
+
+def test_miniprogram_shows_wechat_id_instead_of_qr(client):
+    """In the WeChat mini program's web-view a personal QR code cannot be long-pressed to add a friend."""
+    plain = client.get("/").get_data(as_text=True)
+    assert "wechat-qr." in plain and "data-copy-wechat" not in plain and "扫码获取授权码" in plain
+    html = client.get("/", headers={"User-Agent": MINIPROGRAM_UA}).get_data(as_text=True)
+    assert "wechat-qr." not in html and 'data-copy-wechat="candy-saygoodbye"' in html
+    assert "扫码获取授权码" not in html
+    # The teachers' workbench is not part of the mini program, so its footer link is hidden there.
+    assert "/workspace/chinese/" in plain and "/workspace/chinese/" not in html
