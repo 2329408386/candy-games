@@ -1,0 +1,1637 @@
+{
+ "type": "choice",
+ "meta": {
+  "textbook": "四年级上册语文课文.md",
+  "textbook_sha256": "8bea0db027e835b432e50f75f5b9e19f28e8a2b7bb0f56be7cb2aff1a4d9b2a5",
+  "notes": [
+   "课内77题，句子逐字取自四年级上册课文（长句只截取含目标字的一段，查看课文原句可看整句）；课外23题为配套例句，用来考查课文里没有出现的另一个读音。",
+   "多音字取自本册识字表、考点总结单的“多音字（含拓展）”和课文中的常见多音字；轻声“暖和huo”不标调。",
+   "“得”在本游戏中考查dé、de、děi三种读音。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 14, "extension": 6}},
+ "ui": {"instruction": "读句子，选择标出汉字在这里的读音。"},
+ "questions": [
+  {
+   "id": "001",
+   "origin": "textbook",
+   "prompt": "我们随着观潮的人群，登上了海塘大堤。",
+   "focus": [4, 1],
+   "targetWord": "观潮",
+   "options": ["guān", "guàn"],
+   "answer": "guān",
+   "explanation": "“观潮”中的“观”读guān，“观”是看，观潮就是看潮水。读guàn时如“道观（道教的庙）”。",
+   "source": {
+    "lesson": "观潮",
+    "original": "我们随着观潮的人群，登上了海塘大堤。",
+    "type": "课文原句",
+    "label": "《观潮》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我们随着观潮的人群，登上了海塘大堤。"
+   }
+  },
+  {
+   "id": "002",
+   "origin": "extension",
+   "prompt": "山上有一座古老的道观，常有人去那里游玩。",
+   "focus": [9, 1],
+   "targetWord": "道观",
+   "options": ["guān", "guàn"],
+   "answer": "guàn",
+   "explanation": "“道观”中的“观”读guàn，道观是道教的庙宇。读guān时如“观看、奇观”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "003",
+   "origin": "textbook",
+   "prompt": "钱塘江大潮，自古以来被称为天下奇观。",
+   "focus": [11, 1],
+   "targetWord": "称为",
+   "options": ["chēng", "chèn"],
+   "answer": "chēng",
+   "explanation": "“称为”中的“称”读chēng，“称为”是叫作的意思。读chèn时如“相称、称心”。",
+   "source": {
+    "lesson": "观潮",
+    "original": "钱塘江大潮，自古以来被称为天下奇观。",
+    "type": "课文原句",
+    "label": "《观潮》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "钱塘江大潮，自古以来被称为天下奇观。"
+   }
+  },
+  {
+   "id": "004",
+   "origin": "textbook",
+   "prompt": "这才像一粒豌豆呢，而且与我的身份非常相称！",
+   "focus": [19, 1],
+   "targetWord": "相称",
+   "options": ["chēng", "chèn"],
+   "answer": "chèn",
+   "explanation": "“相称”中的“称”读chèn，“相称”是配得上、合适的意思。读chēng时如“称为、称赞”。",
+   "source": {
+    "lesson": "一个豆荚里的五粒豆",
+    "original": "这才像一粒豌豆呢，而且与我的身份非常相称！”",
+    "type": "课文原句",
+    "label": "《一个豆荚里的五粒豆》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这才像一粒豌豆呢，而且与我的身份非常相称！”"
+   }
+  },
+  {
+   "id": "005",
+   "origin": "textbook",
+   "prompt": "江面很平静，越往东越宽，在雨后的阳光下，笼罩着一层蒙蒙的薄雾。",
+   "focus": [28, 1],
+   "targetWord": "薄雾",
+   "options": ["báo", "bó", "bò"],
+   "answer": "bó",
+   "explanation": "“薄雾”中的“薄”读bó，“薄雾”是不浓的雾，在词语里多读bó。读báo时如“薄饼、纸很薄”；读bò时如“薄荷”。",
+   "source": {
+    "lesson": "观潮",
+    "original": "江面很平静，越往东越宽，在雨后的阳光下，笼罩着一层蒙蒙的薄雾。",
+    "type": "课文原句",
+    "label": "《观潮》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "江面很平静，越往东越宽，在雨后的阳光下，笼罩着一层蒙蒙的薄雾。"
+   }
+  },
+  {
+   "id": "006",
+   "origin": "extension",
+   "prompt": "天冷了，这件衣服太薄了，换一件厚的吧。",
+   "focus": [9, 1],
+   "targetWord": "太薄",
+   "options": ["báo", "bó", "bò"],
+   "answer": "báo",
+   "explanation": "“太薄”中的“薄”读báo，单独说东西不厚时读báo。读bó时如“薄雾、稀薄”；读bò时如“薄荷”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "007",
+   "origin": "textbook",
+   "prompt": "那些叶子绿得那么新鲜，看着非常舒服。",
+   "focus": [9, 1],
+   "targetWord": "新鲜",
+   "options": ["xiān", "xiǎn"],
+   "answer": "xiān",
+   "explanation": "“新鲜”中的“鲜”读xiān，“新鲜”的“鲜”读xiān。读xiǎn时如“鲜为人知”。",
+   "source": {
+    "lesson": "爬山虎的脚",
+    "original": "那些叶子绿得那么新鲜，看着非常舒服。",
+    "type": "课文原句",
+    "label": "《爬山虎的脚》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "那些叶子绿得那么新鲜，看着非常舒服。"
+   }
+  },
+  {
+   "id": "008",
+   "origin": "extension",
+   "prompt": "这种鸟生活在深山里，很少有人见过，鲜为人知。",
+   "focus": [17, 1],
+   "targetWord": "鲜为人知",
+   "options": ["xiān", "xiǎn"],
+   "answer": "xiǎn",
+   "explanation": "“鲜为人知”中的“鲜”读xiǎn，“鲜”在这里是“少”的意思，读xiǎn。读xiān时如“新鲜、鲜花”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "009",
+   "origin": "textbook",
+   "prompt": "它们的身体是那样轻盈，载不动一个水点",
+   "focus": [11, 1],
+   "targetWord": "载不动",
+   "options": ["zài", "zǎi"],
+   "answer": "zài",
+   "explanation": "“载不动”中的“载”读zài，“载”是装载、承受的意思。读zǎi时如“登载、一年半载”。",
+   "source": {
+    "lesson": "蝴蝶的家",
+    "original": "它们的身体是那样轻盈，载不动一个水点；它们身上的彩粉是那样素洁，一点儿水都不能沾污上的；它们是那样的柔弱，比一片树叶还无力，怎么禁得起这猛烈的风雨呢？",
+    "type": "课文原句",
+    "label": "《蝴蝶的家》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它们的身体是那样轻盈，载不动一个水点；它们身上的彩粉是那样素洁，一点儿水都不能沾污上的；它们是那样的柔弱，比一片树叶还无力，怎么禁得起这猛烈的风雨呢？"
+   }
+  },
+  {
+   "id": "010",
+   "origin": "extension",
+   "prompt": "这篇作文登载在今天的校报上。",
+   "focus": [5, 1],
+   "targetWord": "登载",
+   "options": ["zài", "zǎi"],
+   "answer": "zǎi",
+   "explanation": "“登载”中的“载”读zǎi，“登载”是刊登、记载的意思，读zǎi。读zài时如“运载、载重”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "011",
+   "origin": "textbook",
+   "prompt": "霎时，潮头奔腾西去，可是余波还在漫天卷地般涌来，江面上依旧风号浪吼。",
+   "focus": [30, 1],
+   "targetWord": "风号",
+   "options": ["háo", "hào"],
+   "answer": "háo",
+   "explanation": "“风号”中的“号”读háo，“风号浪吼”的“号”是大声叫、呼啸，读háo。读hào时如“号码、口号”。",
+   "source": {
+    "lesson": "观潮",
+    "original": "霎时，潮头奔腾西去，可是余波还在漫天卷地般涌来，江面上依旧风号浪吼。",
+    "type": "课文原句",
+    "label": "《观潮》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "霎时，潮头奔腾西去，可是余波还在漫天卷地般涌来，江面上依旧风号浪吼。"
+   }
+  },
+  {
+   "id": "012",
+   "origin": "textbook",
+   "prompt": "看看堤下，江水已经涨了两丈来高了。",
+   "focus": [9, 1],
+   "targetWord": "涨了",
+   "options": ["zhǎng", "zhàng"],
+   "answer": "zhǎng",
+   "explanation": "“涨了”中的“涨”读zhǎng，水位升高读zhǎng。读zhàng时如“泡涨、头昏脑涨”。",
+   "source": {
+    "lesson": "观潮",
+    "original": "看看堤下，江水已经涨了两丈来高了。",
+    "type": "课文原句",
+    "label": "《观潮》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "看看堤下，江水已经涨了两丈来高了。"
+   }
+  },
+  {
+   "id": "013",
+   "origin": "textbook",
+   "prompt": "那本来想飞进太阳里去的豌豆，却落到了水沟里，在脏水里躺了好几个星期，而且涨得大大的。",
+   "focus": [36, 1],
+   "targetWord": "涨得",
+   "options": ["zhǎng", "zhàng"],
+   "answer": "zhàng",
+   "explanation": "“涨得”中的“涨”读zhàng，豌豆吸了水体积变大，读zhàng。读zhǎng时如“涨潮、水涨船高”。",
+   "source": {
+    "lesson": "一个豆荚里的五粒豆",
+    "original": "那本来想飞进太阳里去的豌豆，却落到了水沟里，在脏水里躺了好几个星期，而且涨得大大的。",
+    "type": "课文原句",
+    "label": "《一个豆荚里的五粒豆》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "那本来想飞进太阳里去的豌豆，却落到了水沟里，在脏水里躺了好几个星期，而且涨得大大的。"
+   }
+  },
+  {
+   "id": "014",
+   "origin": "textbook",
+   "prompt": "太阳今天在我身上照得怪暖和的。",
+   "focus": [12, 1],
+   "targetWord": "暖和",
+   "options": ["hé", "huo", "hè"],
+   "answer": "huo",
+   "explanation": "“暖和”中的“和”读huo，“暖和”的“和”读轻声huo，不标调。读hé时如“柔和、和平”；读hè时如“附和、一唱一和”。",
+   "source": {
+    "lesson": "一个豆荚里的五粒豆",
+    "original": "晚上，这个小女孩说，“太阳今天在我身上照得怪暖和的。",
+    "type": "课文原句",
+    "label": "《一个豆荚里的五粒豆》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "晚上，这个小女孩说，“太阳今天在我身上照得怪暖和的。"
+   }
+  },
+  {
+   "id": "015",
+   "origin": "textbook",
+   "prompt": "豌豆坐在那儿越长越大，它们想，我们得做点儿事情啊。",
+   "focus": [17, 1],
+   "targetWord": "我们得",
+   "options": ["dé", "de", "děi"],
+   "answer": "děi",
+   "explanation": "“我们得”中的“得”读děi，这里的“得”是“必须、需要”的意思，读děi。读dé时如“得到、获得”；读de时如“跑得快”。",
+   "source": {
+    "lesson": "一个豆荚里的五粒豆",
+    "original": "豌豆坐在那儿越长越大，它们想，我们得做点儿事情啊。",
+    "type": "课文原句",
+    "label": "《一个豆荚里的五粒豆》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "豌豆坐在那儿越长越大，它们想，我们得做点儿事情啊。"
+   }
+  },
+  {
+   "id": "016",
+   "origin": "textbook",
+   "prompt": "孩子们惊呼起来，急急逃跑，鹅追得更快了。",
+   "focus": [15, 1],
+   "targetWord": "追得",
+   "options": ["dé", "de", "děi"],
+   "answer": "de",
+   "explanation": "“追得”中的“得”读de，“追得更快”的“得”连接动作和结果，读轻声de。读dé时如“得到、获得”；读děi时如“得（必须）去”。",
+   "source": {
+    "lesson": "牛和鹅",
+    "original": "孩子们惊呼起来，急急逃跑，鹅追得更快了。",
+    "type": "课文原句",
+    "label": "《牛和鹅》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "孩子们惊呼起来，急急逃跑，鹅追得更快了。"
+   }
+  },
+  {
+   "id": "017",
+   "origin": "textbook",
+   "prompt": "庄稼得到灌溉，年年都获得好收成。",
+   "focus": [2, 1],
+   "targetWord": "得到",
+   "options": ["dé", "de", "děi"],
+   "answer": "dé",
+   "explanation": "“得到”中的“得”读dé，“得到”是获得的意思，读dé。读de时如“跑得快”；读děi时如“得（必须）去”。",
+   "source": {
+    "lesson": "西门豹治邺",
+    "original": "庄稼得到灌溉，年年都获得好收成。",
+    "type": "课文原句",
+    "label": "《西门豹治邺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "庄稼得到灌溉，年年都获得好收成。"
+   }
+  },
+  {
+   "id": "018",
+   "origin": "textbook",
+   "prompt": "这个孩子紧紧地捏着它们，说可以当作玩具枪的子弹用。",
+   "focus": [15, 1],
+   "targetWord": "当作",
+   "options": ["dāng", "dàng"],
+   "answer": "dàng",
+   "explanation": "“当作”中的“当”读dàng，“当作”是把它看成、作为的意思，读dàng。读dāng时如“应当、当时”。",
+   "source": {
+    "lesson": "一个豆荚里的五粒豆",
+    "original": "这个孩子紧紧地捏着它们，说可以当作玩具枪的子弹用。",
+    "type": "课文原句",
+    "label": "《一个豆荚里的五粒豆》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这个孩子紧紧地捏着它们，说可以当作玩具枪的子弹用。"
+   }
+  },
+  {
+   "id": "019",
+   "origin": "textbook",
+   "prompt": "它的确在向上长——人们每天都可以看到它在生长。",
+   "focus": [1, 1],
+   "targetWord": "的确",
+   "options": ["de", "dí"],
+   "answer": "dí",
+   "explanation": "“的确”中的“的”读dí，“的确”是确实、实在的意思，读dí。读de时如“我的书”。",
+   "source": {
+    "lesson": "一个豆荚里的五粒豆",
+    "original": "它的确在向上长——人们每天都可以看到它在生长。",
+    "type": "课文原句",
+    "label": "《一个豆荚里的五粒豆》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它的确在向上长——人们每天都可以看到它在生长。"
+   }
+  },
+  {
+   "id": "020",
+   "origin": "textbook",
+   "prompt": "飞机的夜间飞行和蝙蝠有什么关系呢？",
+   "focus": [14, 1],
+   "targetWord": "关系",
+   "options": ["xì", "jì"],
+   "answer": "xì",
+   "explanation": "“关系”中的“系”读xì，“关系”的“系”读xì。读jì时如“系鞋带、系红领巾”。",
+   "source": {
+    "lesson": "夜间飞行的秘密",
+    "original": "飞机的夜间飞行和蝙蝠有什么关系呢？",
+    "type": "课文原句",
+    "label": "《夜间飞行的秘密》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "飞机的夜间飞行和蝙蝠有什么关系呢？"
+   }
+  },
+  {
+   "id": "021",
+   "origin": "textbook",
+   "prompt": "他们在一间屋子里横七竖八地拉了许多绳子，绳子上系了许多铃铛",
+   "focus": [23, 1],
+   "targetWord": "系了",
+   "options": ["xì", "jì"],
+   "answer": "jì",
+   "explanation": "“系了”中的“系”读jì，“系”在这里是打结、拴住的意思，读jì。读xì时如“关系、系列”。",
+   "source": {
+    "lesson": "夜间飞行的秘密",
+    "original": "他们在一间屋子里横七竖八地拉了许多绳子，绳子上系了许多铃铛，然后把蝙蝠的眼睛蒙上，让它在屋子里飞。",
+    "type": "课文原句",
+    "label": "《夜间飞行的秘密》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他们在一间屋子里横七竖八地拉了许多绳子，绳子上系了许多铃铛，然后把蝙蝠的眼睛蒙上，让它在屋子里飞。"
+   }
+  },
+  {
+   "id": "022",
+   "origin": "textbook",
+   "prompt": "科学家又做了两次实验：一次把蝙蝠的耳朵塞上，一次把蝙蝠的嘴封住，让它在屋子里飞。",
+   "focus": [19, 1],
+   "targetWord": "塞上",
+   "options": ["sāi", "sài", "sè"],
+   "answer": "sāi",
+   "explanation": "“塞上”中的“塞”读sāi，“塞上”是把东西填进去堵住，读sāi。读sài时如“边塞、出塞”；读sè时如“堵塞、闭塞”。",
+   "source": {
+    "lesson": "夜间飞行的秘密",
+    "original": "科学家又做了两次实验：一次把蝙蝠的耳朵塞上，一次把蝙蝠的嘴封住，让它在屋子里飞。",
+    "type": "课文原句",
+    "label": "《夜间飞行的秘密》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "科学家又做了两次实验：一次把蝙蝠的耳朵塞上，一次把蝙蝠的嘴封住，让它在屋子里飞。"
+   }
+  },
+  {
+   "id": "023",
+   "origin": "textbook",
+   "prompt": "我一想起来就为蝴蝶着急，这样的天气它们能躲在哪里呢？",
+   "focus": [9, 1],
+   "targetWord": "着急",
+   "options": ["zháo", "zhuó", "zhe"],
+   "answer": "zháo",
+   "explanation": "“着急”中的“着”读zháo，“着急”读zháo。读zhuó时如“着地、着陆”；读zhe时如“看着、走着”。",
+   "source": {
+    "lesson": "蝴蝶的家",
+    "original": "我一想起来就为蝴蝶着急，这样的天气它们能躲在哪里呢？",
+    "type": "课文原句",
+    "label": "《蝴蝶的家》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我一想起来就为蝴蝶着急，这样的天气它们能躲在哪里呢？"
+   }
+  },
+  {
+   "id": "024",
+   "origin": "textbook",
+   "prompt": "就连树林内也黑压压的、水淋淋的，到处都是湿的",
+   "focus": [17, 1],
+   "targetWord": "到处",
+   "options": ["chǔ", "chù"],
+   "answer": "chù",
+   "explanation": "“到处”中的“处”读chù，“到处”指各个地方，读chù。读chǔ时如“处境、处理”。",
+   "source": {
+    "lesson": "蝴蝶的家",
+    "original": "天是那样的低沉，云是那样的黑，雷、电、雨、风，吼叫着，震撼着，雨点密集地喧嚷着，风将银色的雨幕斜挂起来，世界几乎都被冲洗遍了，就连树林内也黑压压的、水淋淋的，到处都是湿的。",
+    "type": "课文原句",
+    "label": "《蝴蝶的家》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "天是那样的低沉，云是那样的黑，雷、电、雨、风，吼叫着，震撼着，雨点密集地喧嚷着，风将银色的雨幕斜挂起来，世界几乎都被冲洗遍了，就连树林内也黑压压的、水淋淋的，到处都是湿的。"
+   }
+  },
+  {
+   "id": "025",
+   "origin": "textbook",
+   "prompt": "它们是那样的柔弱，比一片树叶还无力，怎么禁得起这猛烈的风雨呢？",
+   "focus": [20, 1],
+   "targetWord": "禁得起",
+   "options": ["jīn", "jìn"],
+   "answer": "jīn",
+   "explanation": "“禁得起”中的“禁”读jīn，“禁得起”是承受得住，读jīn。读jìn时如“禁止”。",
+   "source": {
+    "lesson": "蝴蝶的家",
+    "original": "它们的身体是那样轻盈，载不动一个水点；它们身上的彩粉是那样素洁，一点儿水都不能沾污上的；它们是那样的柔弱，比一片树叶还无力，怎么禁得起这猛烈的风雨呢？",
+    "type": "课文原句",
+    "label": "《蝴蝶的家》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它们的身体是那样轻盈，载不动一个水点；它们身上的彩粉是那样素洁，一点儿水都不能沾污上的；它们是那样的柔弱，比一片树叶还无力，怎么禁得起这猛烈的风雨呢？"
+   }
+  },
+  {
+   "id": "026",
+   "origin": "extension",
+   "prompt": "图书馆里禁止大声喧哗。",
+   "focus": [4, 1],
+   "targetWord": "禁止",
+   "options": ["jīn", "jìn"],
+   "answer": "jìn",
+   "explanation": "“禁止”中的“禁”读jìn，“禁止”是不许，读jìn。读jīn时如“禁得起、不禁”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "027",
+   "origin": "textbook",
+   "prompt": "它们的家一定美丽而香甜，不像家雀儿似的，一下雨就飞到人们冒着炊烟的屋檐下避雨。",
+   "focus": [15, 1],
+   "targetWord": "家雀儿",
+   "options": ["què", "qiǎo"],
+   "answer": "qiǎo",
+   "explanation": "“家雀儿”中的“雀”读qiǎo，“家雀儿”是麻雀的口头叫法，读qiǎo。读què时如“麻雀、孔雀”。",
+   "source": {
+    "lesson": "蝴蝶的家",
+    "original": "它们的家一定美丽而香甜，不像家雀儿似的，一下雨就飞到人们冒着炊烟的屋檐下避雨。",
+    "type": "课文原句",
+    "label": "《蝴蝶的家》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它们的家一定美丽而香甜，不像家雀儿似的，一下雨就飞到人们冒着炊烟的屋檐下避雨。"
+   }
+  },
+  {
+   "id": "028",
+   "origin": "textbook",
+   "prompt": "梅雪争春未肯降，骚人阁笔费评章。",
+   "focus": [6, 1],
+   "targetWord": "未肯降",
+   "options": ["jiàng", "xiáng"],
+   "answer": "xiáng",
+   "explanation": "“未肯降”中的“降”读xiáng，“降”在这里是服输的意思，读xiáng。读jiàng时如“下降、降落”。",
+   "source": {
+    "lesson": "雪梅",
+    "original": "梅雪争春未肯降，骚人阁笔费评章。",
+    "type": "课文原句",
+    "label": "《雪梅》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "梅雪争春未肯降，骚人阁笔费评章。"
+   }
+  },
+  {
+   "id": "029",
+   "origin": "textbook",
+   "prompt": "轻而清的东西，缓缓上升，变成了天；重而浊的东西，慢慢下降，变成了地。",
+   "focus": [27, 1],
+   "targetWord": "下降",
+   "options": ["jiàng", "xiáng"],
+   "answer": "jiàng",
+   "explanation": "“下降”中的“降”读jiàng，“下降”是往下落，读jiàng。读xiáng时如“投降、降服”。",
+   "source": {
+    "lesson": "盘古开天地",
+    "original": "轻而清的东西，缓缓上升，变成了天；重而浊的东西，慢慢下降，变成了地。",
+    "type": "课文原句",
+    "label": "《盘古开天地》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "轻而清的东西，缓缓上升，变成了天；重而浊的东西，慢慢下降，变成了地。"
+   }
+  },
+  {
+   "id": "030",
+   "origin": "textbook",
+   "prompt": "可怜九月初三夜，露似真珠月似弓。",
+   "focus": [8, 1],
+   "targetWord": "露似",
+   "options": ["lù", "lòu"],
+   "answer": "lù",
+   "explanation": "“露似”中的“露”读lù，“露”是露珠，读lù。读lòu时如“露面、露脸”。",
+   "source": {
+    "lesson": "暮江吟",
+    "original": "可怜九月初三夜，露似真珠月似弓。",
+    "type": "课文原句",
+    "label": "《暮江吟》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "可怜九月初三夜，露似真珠月似弓。"
+   }
+  },
+  {
+   "id": "031",
+   "origin": "textbook",
+   "prompt": "细丝原先是直的，现在弯曲了，把爬山虎的嫩茎拉一把，使它紧贴在墙上。",
+   "focus": [11, 1],
+   "targetWord": "弯曲",
+   "options": ["qū", "qǔ"],
+   "answer": "qū",
+   "explanation": "“弯曲”中的“曲”读qū，“弯曲”是不直，读qū。读qǔ时如“歌曲、曲谱”。",
+   "source": {
+    "lesson": "爬山虎的脚",
+    "original": "细丝原先是直的，现在弯曲了，把爬山虎的嫩茎拉一把，使它紧贴在墙上。",
+    "type": "课文原句",
+    "label": "《爬山虎的脚》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "细丝原先是直的，现在弯曲了，把爬山虎的嫩茎拉一把，使它紧贴在墙上。"
+   }
+  },
+  {
+   "id": "032",
+   "origin": "extension",
+   "prompt": "音乐课上，我们学唱了一首新歌曲。",
+   "focus": [14, 1],
+   "targetWord": "歌曲",
+   "options": ["qū", "qǔ"],
+   "answer": "qǔ",
+   "explanation": "“歌曲”中的“曲”读qǔ，“歌曲”的“曲”读qǔ。读qū时如“弯曲、曲折”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "033",
+   "origin": "textbook",
+   "prompt": "居住在草地上的蟋蟀，差不多和蝉一样有名。",
+   "focus": [10, 1],
+   "targetWord": "差不多",
+   "options": ["chā", "chà", "chāi"],
+   "answer": "chà",
+   "explanation": "“差不多”中的“差”读chà，“差不多”读chà。读chā时如“差别、差之毫厘”；读chāi时如“出差”。",
+   "source": {
+    "lesson": "蟋蟀的住宅",
+    "original": "居住在草地上的蟋蟀，差不多和蝉一样有名。",
+    "type": "课文原句",
+    "label": "《蟋蟀的住宅》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "居住在草地上的蟋蟀，差不多和蝉一样有名。"
+   }
+  },
+  {
+   "id": "034",
+   "origin": "extension",
+   "prompt": "爸爸出差去北京了，下个星期才回来。",
+   "focus": [3, 1],
+   "targetWord": "出差",
+   "options": ["chā", "chà", "chāi"],
+   "answer": "chāi",
+   "explanation": "“出差”中的“差”读chāi，“出差”是外出办公事，读chāi。读chā时如“差别、差之毫厘”；读chà时如“差不多、差点儿”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "035",
+   "origin": "textbook",
+   "prompt": "天每天升高一丈，地每天加厚一丈，盘古的身体也跟着长高。",
+   "focus": [24, 1],
+   "targetWord": "长高",
+   "options": ["cháng", "zhǎng"],
+   "answer": "zhǎng",
+   "explanation": "“长高”中的“长”读zhǎng，“长高”是生长，读zhǎng。读cháng时如“长短、长脖子”。",
+   "source": {
+    "lesson": "盘古开天地",
+    "original": "天每天升高一丈，地每天加厚一丈，盘古的身体也跟着长高。",
+    "type": "课文原句",
+    "label": "《盘古开天地》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "天每天升高一丈，地每天加厚一丈，盘古的身体也跟着长高。"
+   }
+  },
+  {
+   "id": "036",
+   "origin": "textbook",
+   "prompt": "又不知过了多少年，天和地终于成形了，盘古也精疲力竭，累得倒下了。",
+   "focus": [28, 1],
+   "targetWord": "倒下",
+   "options": ["dǎo", "dào"],
+   "answer": "dǎo",
+   "explanation": "“倒下”中的“倒”读dǎo，“倒下”是身体躺倒，读dǎo。读dào时如“倒是、倒水”。",
+   "source": {
+    "lesson": "盘古开天地",
+    "original": "又不知过了多少年，天和地终于成形了，盘古也精疲力竭，累得倒下了。",
+    "type": "课文原句",
+    "label": "《盘古开天地》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "又不知过了多少年，天和地终于成形了，盘古也精疲力竭，累得倒下了。"
+   }
+  },
+  {
+   "id": "037",
+   "origin": "textbook",
+   "prompt": "炎帝之少女，名曰女娃。",
+   "focus": [3, 1],
+   "targetWord": "少女",
+   "options": ["shǎo", "shào"],
+   "answer": "shào",
+   "explanation": "“少女”中的“少”读shào，“少女”是年轻的女儿，这里指小女儿，读shào。读shǎo时如“多少、稀少”。",
+   "source": {
+    "lesson": "精卫填海",
+    "original": "炎帝之少女，名曰女娃。",
+    "type": "课文原句",
+    "label": "《精卫填海》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "炎帝之少女，名曰女娃。"
+   }
+  },
+  {
+   "id": "038",
+   "origin": "textbook",
+   "prompt": "女娃游于东海，溺而不返，故为精卫",
+   "focus": [13, 1],
+   "targetWord": "故为",
+   "options": ["wéi", "wèi"],
+   "answer": "wéi",
+   "explanation": "“故为”中的“为”读wéi，“为”是变成、化为的意思，读wéi。读wèi时如“为了、为人民服务”。",
+   "source": {
+    "lesson": "精卫填海",
+    "original": "女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。",
+    "type": "课文原句",
+    "label": "《精卫填海》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。"
+   }
+  },
+  {
+   "id": "039",
+   "origin": "textbook",
+   "prompt": "我可以忍受各种痛苦，但决不会承认错误，更不会归还火种！",
+   "focus": [23, 1],
+   "targetWord": "归还",
+   "options": ["hái", "huán"],
+   "answer": "huán",
+   "explanation": "“归还”中的“还”读huán，“归还”是把东西还回去，读huán。读hái时如“还有、还是”。",
+   "source": {
+    "lesson": "普罗米修斯",
+    "original": "我可以忍受各种痛苦，但决不会承认错误，更不会归还火种！”",
+    "type": "课文原句",
+    "label": "《普罗米修斯》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我可以忍受各种痛苦，但决不会承认错误，更不会归还火种！”"
+   }
+  },
+  {
+   "id": "040",
+   "origin": "textbook",
+   "prompt": "为人类造福，有什么错？",
+   "focus": [0, 1],
+   "targetWord": "为人类",
+   "options": ["wéi", "wèi"],
+   "answer": "wèi",
+   "explanation": "“为人类”中的“为”读wèi，“为人类”是替人类，读wèi。读wéi时如“成为、化为”。",
+   "source": {
+    "lesson": "普罗米修斯",
+    "original": "普罗米修斯摇摇头，坚定地回答：“为人类造福，有什么错？",
+    "type": "课文原句",
+    "label": "《普罗米修斯》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "普罗米修斯摇摇头，坚定地回答：“为人类造福，有什么错？"
+   }
+  },
+  {
+   "id": "041",
+   "origin": "textbook",
+   "prompt": "狠心的宙斯又派了一只凶恶的鹫鹰，每天站在普罗米修斯的双膝上，用它尖利的嘴巴，啄食他的肝脏。",
+   "focus": [43, 1],
+   "targetWord": "肝脏",
+   "options": ["zāng", "zàng"],
+   "answer": "zàng",
+   "explanation": "“肝脏”中的“脏”读zàng，“肝脏”是身体里的器官，读zàng。读zāng时如“肮脏、脏衣服”。",
+   "source": {
+    "lesson": "普罗米修斯",
+    "original": "狠心的宙斯又派了一只凶恶的鹫鹰，每天站在普罗米修斯的双膝上，用它尖利的嘴巴，啄食他的肝脏。",
+    "type": "课文原句",
+    "label": "《普罗米修斯》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "狠心的宙斯又派了一只凶恶的鹫鹰，每天站在普罗米修斯的双膝上，用它尖利的嘴巴，啄食他的肝脏。"
+   }
+  },
+  {
+   "id": "042",
+   "origin": "extension",
+   "prompt": "小狗在泥坑里打了个滚，弄得浑身脏兮兮的。",
+   "focus": [15, 1],
+   "targetWord": "脏兮兮",
+   "options": ["zāng", "zàng"],
+   "answer": "zāng",
+   "explanation": "“脏兮兮”中的“脏”读zāng，不干净读zāng。读zàng时如“心脏、肝脏”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "043",
+   "origin": "textbook",
+   "prompt": "接着，她奋勇杀死了在中原一带作恶的黑龙",
+   "focus": [15, 1],
+   "targetWord": "作恶",
+   "options": ["è", "wù", "ě"],
+   "answer": "è",
+   "explanation": "“作恶”中的“恶”读è，“作恶”是做坏事，读è。读wù时如“可恶、厌恶”；读ě时如“恶心”。",
+   "source": {
+    "lesson": "女娲补天",
+    "original": "接着，她奋勇杀死了在中原一带作恶的黑龙，其他野兽见此情景，吓得纷纷逃回山林，再不敢到处流窜残害人类了。",
+    "type": "课文原句",
+    "label": "《女娲补天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "接着，她奋勇杀死了在中原一带作恶的黑龙，其他野兽见此情景，吓得纷纷逃回山林，再不敢到处流窜残害人类了。"
+   }
+  },
+  {
+   "id": "044",
+   "origin": "extension",
+   "prompt": "他总是欺负比自己小的同学，真是太可恶了！",
+   "focus": [17, 1],
+   "targetWord": "可恶",
+   "options": ["è", "wù", "ě"],
+   "answer": "wù",
+   "explanation": "“可恶”中的“恶”读wù，“可恶”是令人厌恶，读wù。读è时如“凶恶、作恶”；读ě时如“恶心”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "045",
+   "origin": "extension",
+   "prompt": "坐了很久的车，我感到一阵恶心。",
+   "focus": [12, 1],
+   "targetWord": "恶心",
+   "options": ["è", "wù", "ě"],
+   "answer": "ě",
+   "explanation": "“恶心”中的“恶”读ě，“恶心”是想要呕吐的感觉，读ě。读è时如“凶恶、作恶”；读wù时如“可恶、厌恶”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "046",
+   "origin": "textbook",
+   "prompt": "我顺着林荫路望去，看见一只小麻雀呆呆地站在地上，无可奈何地拍打着小翅膀。",
+   "focus": [15, 1],
+   "targetWord": "麻雀",
+   "options": ["què", "qiǎo"],
+   "answer": "què",
+   "explanation": "“麻雀”中的“雀”读què，“麻雀”读què。读qiǎo时如“家雀儿”。",
+   "source": {
+    "lesson": "麻雀",
+    "original": "我顺着林荫路望去，看见一只小麻雀呆呆地站在地上，无可奈何地拍打着小翅膀。",
+    "type": "课文原句",
+    "label": "《麻雀》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我顺着林荫路望去，看见一只小麻雀呆呆地站在地上，无可奈何地拍打着小翅膀。"
+   }
+  },
+  {
+   "id": "047",
+   "origin": "textbook",
+   "prompt": "它嘴角嫩黄，头上长着绒毛，分明是刚出生不久，从巢里掉下来的。",
+   "focus": [2, 1],
+   "targetWord": "嘴角",
+   "options": ["jiǎo", "jué"],
+   "answer": "jiǎo",
+   "explanation": "“嘴角”中的“角”读jiǎo，“嘴角”指嘴的两边，读jiǎo。读jué时如“角色、主角”。",
+   "source": {
+    "lesson": "麻雀",
+    "original": "它嘴角嫩黄，头上长着绒毛，分明是刚出生不久，从巢里掉下来的。",
+    "type": "课文原句",
+    "label": "《麻雀》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它嘴角嫩黄，头上长着绒毛，分明是刚出生不久，从巢里掉下来的。"
+   }
+  },
+  {
+   "id": "048",
+   "origin": "textbook",
+   "prompt": "突然，一只老麻雀从一棵树上飞下来，像一块石头似的落在猎狗面前。",
+   "focus": [22, 1],
+   "targetWord": "似的",
+   "options": ["sì", "shì"],
+   "answer": "shì",
+   "explanation": "“似的”中的“似”读shì，“像……似的”的“似”读shì。读sì时如“似乎、相似”。",
+   "source": {
+    "lesson": "麻雀",
+    "original": "突然，一只老麻雀从一棵树上飞下来，像一块石头似的落在猎狗面前。",
+    "type": "课文原句",
+    "label": "《麻雀》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "突然，一只老麻雀从一棵树上飞下来，像一块石头似的落在猎狗面前。"
+   }
+  },
+  {
+   "id": "049",
+   "origin": "textbook",
+   "prompt": "它呆立着不动，准备着一场搏斗。",
+   "focus": [13, 1],
+   "targetWord": "搏斗",
+   "options": ["dǒu", "dòu"],
+   "answer": "dòu",
+   "explanation": "“搏斗”中的“斗”读dòu，“搏斗”是激烈地打斗，读dòu。读dǒu时如“北斗星、一斗米”。",
+   "source": {
+    "lesson": "麻雀",
+    "original": "它呆立着不动，准备着一场搏斗。",
+    "type": "课文原句",
+    "label": "《麻雀》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它呆立着不动，准备着一场搏斗。"
+   }
+  },
+  {
+   "id": "050",
+   "origin": "textbook",
+   "prompt": "再看看笔陡的石级，石级边上的铁链，似乎是从天上挂下来的，真叫人发颤！",
+   "focus": [17, 1],
+   "targetWord": "似乎",
+   "options": ["sì", "shì"],
+   "answer": "sì",
+   "explanation": "“似乎”中的“似”读sì，“似乎”是好像，读sì。读shì时如“……似的”。",
+   "source": {
+    "lesson": "爬天都峰",
+    "original": "再看看笔陡的石级，石级边上的铁链，似乎是从天上挂下来的，真叫人发颤！",
+    "type": "课文原句",
+    "label": "《爬天都峰》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "再看看笔陡的石级，石级边上的铁链，似乎是从天上挂下来的，真叫人发颤！"
+   }
+  },
+  {
+   "id": "051",
+   "origin": "textbook",
+   "prompt": "我回头一看，是一位白发苍苍的老爷爷，年纪比我爷爷还大哩！",
+   "focus": [10, 1],
+   "targetWord": "白发",
+   "options": ["fā", "fà"],
+   "answer": "fà",
+   "explanation": "“白发”中的“发”读fà，“白发”指白头发，读fà。读fā时如“发出、出发”。",
+   "source": {
+    "lesson": "爬天都峰",
+    "original": "我回头一看，是一位白发苍苍的老爷爷，年纪比我爷爷还大哩！",
+    "type": "课文原句",
+    "label": "《爬天都峰》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我回头一看，是一位白发苍苍的老爷爷，年纪比我爷爷还大哩！"
+   }
+  },
+  {
+   "id": "052",
+   "origin": "textbook",
+   "prompt": "在鲫鱼背前，爸爸给我和老爷爷照了一张相，留作纪念。",
+   "focus": [18, 1],
+   "targetWord": "一张相",
+   "options": ["xiāng", "xiàng"],
+   "answer": "xiàng",
+   "explanation": "“一张相”中的“相”读xiàng，“照相”的“相”读xiàng。读xiāng时如“相信、互相”。",
+   "source": {
+    "lesson": "爬天都峰",
+    "original": "在鲫鱼背前，爸爸给我和老爷爷照了一张相，留作纪念。",
+    "type": "课文原句",
+    "label": "《爬天都峰》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "在鲫鱼背前，爸爸给我和老爷爷照了一张相，留作纪念。"
+   }
+  },
+  {
+   "id": "053",
+   "origin": "textbook",
+   "prompt": "你们这一老一小真有意思，都会从别人身上汲取力量！",
+   "focus": [22, 1],
+   "targetWord": "力量",
+   "options": ["liàng", "liáng"],
+   "answer": "liàng",
+   "explanation": "“力量”中的“量”读liàng，“力量”读liàng。读liáng时如“测量、量体温”。",
+   "source": {
+    "lesson": "爬天都峰",
+    "original": "爸爸听了，笑着说：“你们这一老一小真有意思，都会从别人身上汲取力量！”",
+    "type": "课文原句",
+    "label": "《爬天都峰》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸听了，笑着说：“你们这一老一小真有意思，都会从别人身上汲取力量！”"
+   }
+  },
+  {
+   "id": "054",
+   "origin": "textbook",
+   "prompt": "不，老爷爷，我是看您也要爬天都峰，才有勇气向上爬的！我应该谢谢您！",
+   "focus": [27, 1],
+   "targetWord": "应该",
+   "options": ["yīng", "yìng"],
+   "answer": "yīng",
+   "explanation": "“应该”中的“应”读yīng，“应该”读yīng。读yìng时如“应战、答应”。",
+   "source": {
+    "lesson": "爬天都峰",
+    "original": "不，老爷爷，我是看您也要爬天都峰，才有勇气向上爬的！我应该谢谢您！",
+    "type": "课文原句",
+    "label": "《爬天都峰》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "不，老爷爷，我是看您也要爬天都峰，才有勇气向上爬的！我应该谢谢您！"
+   }
+  },
+  {
+   "id": "055",
+   "origin": "textbook",
+   "prompt": "我们都很相信这句话。",
+   "focus": [4, 1],
+   "targetWord": "相信",
+   "options": ["xiāng", "xiàng"],
+   "answer": "xiāng",
+   "explanation": "“相信”中的“相”读xiāng，“相信”读xiāng。读xiàng时如“照相、相貌”。",
+   "source": {
+    "lesson": "牛和鹅",
+    "original": "我们都很相信这句话。",
+    "type": "课文原句",
+    "label": "《牛和鹅》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我们都很相信这句话。"
+   }
+  },
+  {
+   "id": "056",
+   "origin": "textbook",
+   "prompt": "要是在路上碰到鹅，就得绕个大圈子才敢走过去。",
+   "focus": [14, 1],
+   "targetWord": "大圈子",
+   "options": ["quān", "juàn"],
+   "answer": "quān",
+   "explanation": "“大圈子”中的“圈”读quān，“圈子”是圆形的路线，读quān。读juàn时如“猪圈、羊圈”。",
+   "source": {
+    "lesson": "牛和鹅",
+    "original": "要是在路上碰到鹅，就得绕个大圈子才敢走过去。",
+    "type": "课文原句",
+    "label": "《牛和鹅》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "要是在路上碰到鹅，就得绕个大圈子才敢走过去。"
+   }
+  },
+  {
+   "id": "057",
+   "origin": "extension",
+   "prompt": "农民伯伯把小猪赶进了猪圈。",
+   "focus": [11, 1],
+   "targetWord": "猪圈",
+   "options": ["quān", "juàn"],
+   "answer": "juàn",
+   "explanation": "“猪圈”中的“圈”读juàn，“猪圈”是养猪的地方，读juàn。读quān时如“圆圈、绕圈子”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "059",
+   "origin": "extension",
+   "prompt": "他一口气跑到终点，累得气喘吁吁。",
+   "focus": [13, 1],
+   "targetWord": "气喘吁吁",
+   "options": ["yū", "xū", "yù"],
+   "answer": "xū",
+   "explanation": "“气喘吁吁”中的“吁”读xū，“气喘吁吁”形容大口喘气，读xū。读yū时如“吁（吆喝牲口的声音）”；读yù时如“呼吁”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "060",
+   "origin": "extension",
+   "prompt": "我们向全校同学发出呼吁：节约每一滴水。",
+   "focus": [10, 1],
+   "targetWord": "呼吁",
+   "options": ["yū", "xū", "yù"],
+   "answer": "yù",
+   "explanation": "“呼吁”中的“吁”读yù，“呼吁”是向大家请求，读yù。读yū时如“吁（吆喝牲口的声音）”；读xū时如“气喘吁吁”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "061",
+   "origin": "textbook",
+   "prompt": "它用全身的力量来拖我，啄我，扇动翅膀来扑打我。",
+   "focus": [14, 1],
+   "targetWord": "扇动",
+   "options": ["shān", "shàn"],
+   "answer": "shān",
+   "explanation": "“扇动”中的“扇”读shān，“扇动”是翅膀上下摆动，读shān。读shàn时如“扇子、一扇门”。",
+   "source": {
+    "lesson": "牛和鹅",
+    "original": "它用全身的力量来拖我，啄我，扇动翅膀来扑打我。",
+    "type": "课文原句",
+    "label": "《牛和鹅》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它用全身的力量来拖我，啄我，扇动翅膀来扑打我。"
+   }
+  },
+  {
+   "id": "062",
+   "origin": "extension",
+   "prompt": "立了秋，把扇丢。",
+   "focus": [5, 1],
+   "targetWord": "把扇",
+   "options": ["shān", "shàn"],
+   "answer": "shàn",
+   "explanation": "“把扇”中的“扇”读shàn，“扇”在这里指扇子，读shàn。读shān时如“扇动、扇风”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "063",
+   "origin": "textbook",
+   "prompt": "我没在台上露过面，因为逢到我们班表演，班主任老师总把我给忘了，角色都派给了班上最机灵的几个小朋友。",
+   "focus": [5, 1],
+   "targetWord": "露过面",
+   "options": ["lù", "lòu"],
+   "answer": "lòu",
+   "explanation": "“露过面”中的“露”读lòu，“露面”是出现、让人看见，读lòu。读lù时如“露水、雨露”。",
+   "source": {
+    "lesson": "一只窝囊的大老虎",
+    "original": "我没在台上露过面，因为逢到我们班表演，班主任老师总把我给忘了，角色都派给了班上最机灵的几个小朋友。",
+    "type": "课文原句",
+    "label": "《一只窝囊的大老虎》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我没在台上露过面，因为逢到我们班表演，班主任老师总把我给忘了，角色都派给了班上最机灵的几个小朋友。"
+   }
+  },
+  {
+   "id": "064",
+   "origin": "textbook",
+   "prompt": "有一回又逢到我们班表演，级任老师在分派角色的时候，我殷切期待的目光可能引起了她的注意。",
+   "focus": [19, 1],
+   "targetWord": "角色",
+   "options": ["jiǎo", "jué"],
+   "answer": "jué",
+   "explanation": "“角色”中的“角”读jué，“角色”是戏里的人物，读jué。读jiǎo时如“嘴角、墙角”。",
+   "source": {
+    "lesson": "一只窝囊的大老虎",
+    "original": "有一回又逢到我们班表演，级任老师在分派角色的时候，我殷切期待的目光可能引起了她的注意。",
+    "type": "课文原句",
+    "label": "《一只窝囊的大老虎》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "有一回又逢到我们班表演，级任老师在分派角色的时候，我殷切期待的目光可能引起了她的注意。"
+   }
+  },
+  {
+   "id": "065",
+   "origin": "textbook",
+   "prompt": "你先四脚着地爬上台，见了他们兄妹俩就站起来",
+   "focus": [4, 1],
+   "targetWord": "着地",
+   "options": ["zháo", "zhuó", "zhe"],
+   "answer": "zhuó",
+   "explanation": "“着地”中的“着”读zhuó，“着地”是接触到地面，读zhuó。读zháo时如“着急、睡着”；读zhe时如“看着、走着”。",
+   "source": {
+    "lesson": "一只窝囊的大老虎",
+    "original": "你先四脚着地爬上台，见了他们兄妹俩就站起来，啊呜啊呜叫着，向他们扑过去，他们逃你就追。",
+    "type": "课文原句",
+    "label": "《一只窝囊的大老虎》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "你先四脚着地爬上台，见了他们兄妹俩就站起来，啊呜啊呜叫着，向他们扑过去，他们逃你就追。"
+   }
+  },
+  {
+   "id": "066",
+   "origin": "textbook",
+   "prompt": "只听见台下一阵哄堂大笑，笑得我脸上一阵热。",
+   "focus": [7, 1],
+   "targetWord": "哄堂大笑",
+   "options": ["hōng", "hǒng", "hòng"],
+   "answer": "hōng",
+   "explanation": "“哄堂大笑”中的“哄”读hōng，“哄堂大笑”是满屋子的人同时大笑，读hōng。读hǒng时如“哄孩子、哄骗”；读hòng时如“起哄”。",
+   "source": {
+    "lesson": "一只窝囊的大老虎",
+    "original": "只听见台下一阵哄堂大笑，笑得我脸上一阵热。",
+    "type": "课文原句",
+    "label": "《一只窝囊的大老虎》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "只听见台下一阵哄堂大笑，笑得我脸上一阵热。"
+   }
+  },
+  {
+   "id": "067",
+   "origin": "extension",
+   "prompt": "妹妹哭个不停，妈妈抱起她轻轻地哄着。",
+   "focus": [15, 1],
+   "targetWord": "哄着",
+   "options": ["hōng", "hǒng", "hòng"],
+   "answer": "hǒng",
+   "explanation": "“哄着”中的“哄”读hǒng，“哄”是用好听的话或动作让孩子高兴，读hǒng。读hōng时如“哄堂大笑”；读hòng时如“起哄”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "068",
+   "origin": "extension",
+   "prompt": "他刚上台，台下就有几个人起哄。",
+   "focus": [13, 1],
+   "targetWord": "起哄",
+   "options": ["hōng", "hǒng", "hòng"],
+   "answer": "hòng",
+   "explanation": "“起哄”中的“哄”读hòng，“起哄”是许多人一起胡闹，读hòng。读hōng时如“哄堂大笑”；读hǒng时如“哄孩子、哄骗”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "069",
+   "origin": "textbook",
+   "prompt": "随他说去吧，我这个配角虽然配不上他，可是老师没把我撤换，他也只好将就。",
+   "focus": [32, 1],
+   "targetWord": "将就",
+   "options": ["jiāng", "jiàng"],
+   "answer": "jiāng",
+   "explanation": "“将就”中的“将”读jiāng，“将就”是勉强凑合，读jiāng。读jiàng时如“将领、大将”。",
+   "source": {
+    "lesson": "一只窝囊的大老虎",
+    "original": "随他说去吧，我这个配角虽然配不上他，可是老师没把我撤换，他也只好将就。",
+    "type": "课文原句",
+    "label": "《一只窝囊的大老虎》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "随他说去吧，我这个配角虽然配不上他，可是老师没把我撤换，他也只好将就。"
+   }
+  },
+  {
+   "id": "070",
+   "origin": "textbook",
+   "prompt": "好的冰尜儿尖部嵌一颗滚珠，转起来能增加许多妩媚。",
+   "focus": [13, 1],
+   "targetWord": "转起来",
+   "options": ["zhuǎn", "zhuàn"],
+   "answer": "zhuàn",
+   "explanation": "“转起来”中的“转”读zhuàn，陀螺绕着中心旋转，读zhuàn。读zhuǎn时如“转身、转眼”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "好的冰尜儿尖部嵌一颗滚珠，转起来能增加许多妩媚。",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "好的冰尜儿尖部嵌一颗滚珠，转起来能增加许多妩媚。"
+   }
+  },
+  {
+   "id": "071",
+   "origin": "textbook",
+   "prompt": "顶不济的，也要钉上一枚铁钉，否则转不了多少圈，尖部就会开裂。",
+   "focus": [7, 1],
+   "targetWord": "钉上",
+   "options": ["dīng", "dìng"],
+   "answer": "dìng",
+   "explanation": "“钉上”中的“钉”读dìng，“钉上”是把钉子敲进去，是动作，读dìng。读dīng时如“铁钉、钉子”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "顶不济的，也要钉上一枚铁钉，否则转不了多少圈，尖部就会开裂。",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "顶不济的，也要钉上一枚铁钉，否则转不了多少圈，尖部就会开裂。"
+   }
+  },
+  {
+   "id": "072",
+   "origin": "textbook",
+   "prompt": "无论嵌上滚珠，还是钉上铁钉，冰尜儿都不会裂开，能毫无怨言地让你抽打，在冰面上旋转、舞蹈。",
+   "focus": [12, 1],
+   "targetWord": "铁钉",
+   "options": ["dīng", "dìng"],
+   "answer": "dīng",
+   "explanation": "“铁钉”中的“钉”读dīng，“铁钉”是一种东西，读dīng。读dìng时如“钉扣子、钉上钉子”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "无论嵌上滚珠，还是钉上铁钉，冰尜儿都不会裂开，能毫无怨言地让你抽打，在冰面上旋转、舞蹈。",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "无论嵌上滚珠，还是钉上铁钉，冰尜儿都不会裂开，能毫无怨言地让你抽打，在冰面上旋转、舞蹈。"
+   }
+  },
+  {
+   "id": "073",
+   "origin": "textbook",
+   "prompt": "这只陀螺不是人工削制的，而是一位木工在旋床上旋出来的，圆且光滑，如同一枚鸭蛋。",
+   "focus": [19, 1],
+   "targetWord": "旋床",
+   "options": ["xuán", "xuàn"],
+   "answer": "xuàn",
+   "explanation": "“旋床”中的“旋”读xuàn，“旋床”是用来旋（车削）木头的机器，读xuàn。读xuán时如“旋转、盘旋”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "这只陀螺不是人工削制的，而是一位木工在旋床上旋出来的，圆且光滑，如同一枚鸭蛋。",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这只陀螺不是人工削制的，而是一位木工在旋床上旋出来的，圆且光滑，如同一枚鸭蛋。"
+   }
+  },
+  {
+   "id": "074",
+   "origin": "textbook",
+   "prompt": "这时你看吧，两只旋转的陀螺奋勇搏斗",
+   "focus": [8, 1],
+   "targetWord": "旋转",
+   "options": ["xuán", "xuàn"],
+   "answer": "xuán",
+   "explanation": "“旋转”中的“旋”读xuán，“旋转”是转圈，读xuán。读xuàn时如“旋床、旋（用车床削）”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "这时你看吧，两只旋转的陀螺奋勇搏斗，旋风般撞向对手，刚一接触，又各自闪向一边，然后重整旗鼓再战——直到其中一方被撞翻才告一段落。",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这时你看吧，两只旋转的陀螺奋勇搏斗，旋风般撞向对手，刚一接触，又各自闪向一边，然后重整旗鼓再战——直到其中一方被撞翻才告一段落。"
+   }
+  },
+  {
+   "id": "075",
+   "origin": "textbook",
+   "prompt": "因此，只有小陀螺的大多在自家院子里玩，不拿到马路上去应战。",
+   "focus": [26, 1],
+   "targetWord": "应战",
+   "options": ["yīng", "yìng"],
+   "answer": "yìng",
+   "explanation": "“应战”中的“应”读yìng，“应战”是接受挑战，读yìng。读yīng时如“应该”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "因此，只有小陀螺的大多在自家院子里玩，不拿到马路上去应战。",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "因此，只有小陀螺的大多在自家院子里玩，不拿到马路上去应战。"
+   }
+  },
+  {
+   "id": "076",
+   "origin": "textbook",
+   "prompt": "对好胜的孩子来说，也足以陶醉许久了",
+   "focus": [1, 1],
+   "targetWord": "好胜",
+   "options": ["hǎo", "hào"],
+   "answer": "hào",
+   "explanation": "“好胜”中的“好”读hào，“好胜”是喜欢胜过别人，读hào。读hǎo时如“好人、好让”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "无意中获得的“荣誉”，虽然小如微尘，对好胜的孩子来说，也足以陶醉许久了——直到现在我还能兴致勃勃地写下这些文字，便是一种有力的证明吧！",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "无意中获得的“荣誉”，虽然小如微尘，对好胜的孩子来说，也足以陶醉许久了——直到现在我还能兴致勃勃地写下这些文字，便是一种有力的证明吧！"
+   }
+  },
+  {
+   "id": "077",
+   "origin": "textbook",
+   "prompt": "直到现在我还能兴致勃勃地写下这些文字",
+   "focus": [7, 1],
+   "targetWord": "兴致勃勃",
+   "options": ["xīng", "xìng"],
+   "answer": "xìng",
+   "explanation": "“兴致勃勃”中的“兴”读xìng，“兴致勃勃”是兴趣很浓，读xìng。读xīng时如“兴奋、兴旺”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "无意中获得的“荣誉”，虽然小如微尘，对好胜的孩子来说，也足以陶醉许久了——直到现在我还能兴致勃勃地写下这些文字，便是一种有力的证明吧！",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "无意中获得的“荣誉”，虽然小如微尘，对好胜的孩子来说，也足以陶醉许久了——直到现在我还能兴致勃勃地写下这些文字，便是一种有力的证明吧！"
+   }
+  },
+  {
+   "id": "078",
+   "origin": "textbook",
+   "prompt": "这真应了一句古话：人不可貌相，海水不可斗量。",
+   "focus": [20, 1],
+   "targetWord": "斗量",
+   "options": ["liàng", "liáng"],
+   "answer": "liáng",
+   "explanation": "“斗量”中的“量”读liáng，“斗量”是用斗来量，“量”是测量的意思，读liáng。读liàng时如“力量、数量”。",
+   "source": {
+    "lesson": "陀螺",
+    "original": "这真应了一句古话：人不可貌相，海水不可斗量。",
+    "type": "课文原句",
+    "label": "《陀螺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这真应了一句古话：人不可貌相，海水不可斗量。"
+   }
+  },
+  {
+   "id": "079",
+   "origin": "textbook",
+   "prompt": "秦时明月汉时关，万里长征人未还。",
+   "focus": [14, 1],
+   "targetWord": "人未还",
+   "options": ["hái", "huán"],
+   "answer": "huán",
+   "explanation": "“人未还”中的“还”读huán，“还”是回来、返回，读huán。读hái时如“还有、还是”。",
+   "source": {
+    "lesson": "出塞",
+    "original": "秦时明月汉时关，万里长征人未还。",
+    "type": "课文原句",
+    "label": "《出塞》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "秦时明月汉时关，万里长征人未还。"
+   }
+  },
+  {
+   "id": "080",
+   "origin": "textbook",
+   "prompt": "但使龙城飞将在，不教胡马度阴山。",
+   "focus": [5, 1],
+   "targetWord": "飞将",
+   "options": ["jiāng", "jiàng"],
+   "answer": "jiàng",
+   "explanation": "“飞将”中的“将”读jiàng，“飞将”指汉朝名将李广，读jiàng。读jiāng时如“将来、将就”。",
+   "source": {
+    "lesson": "出塞",
+    "original": "但使龙城飞将在，不教胡马度阴山。",
+    "type": "课文原句",
+    "label": "《出塞》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "但使龙城飞将在，不教胡马度阴山。"
+   }
+  },
+  {
+   "id": "081",
+   "origin": "textbook",
+   "prompt": "新学年开始了，修身课上，沈阳东关模范学校的魏校长向学生们提出了一个严肃的问题",
+   "focus": [16, 1],
+   "targetWord": "模范",
+   "options": ["mó", "mú"],
+   "answer": "mó",
+   "explanation": "“模范”中的“模”读mó，“模范”读mó。读mú时如“模样、一模一样”。",
+   "source": {
+    "lesson": "为中华之崛起而读书",
+    "original": "新学年开始了，修身课上，沈阳东关模范学校的魏校长向学生们提出了一个严肃的问题：“你们为什么而读书？”",
+    "type": "课文原句",
+    "label": "《为中华之崛起而读书》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "新学年开始了，修身课上，沈阳东关模范学校的魏校长向学生们提出了一个严肃的问题：“你们为什么而读书？”"
+   }
+  },
+  {
+   "id": "082",
+   "origin": "extension",
+   "prompt": "这对双胞胎长得一模一样。",
+   "focus": [8, 1],
+   "targetWord": "一模一样",
+   "options": ["mó", "mú"],
+   "answer": "mú",
+   "explanation": "“一模一样”中的“模”读mú，“一模一样”读mú。读mó时如“模范、模型”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "083",
+   "origin": "textbook",
+   "prompt": "一个星期天，周恩来背着伯父约了一个同学进了租界。",
+   "focus": [9, 1],
+   "targetWord": "背着",
+   "options": ["bēi", "bèi"],
+   "answer": "bèi",
+   "explanation": "“背着”中的“背”读bèi，“背着伯父”是瞒着伯父，不让他知道，读bèi。读bēi时如“背书包”。",
+   "source": {
+    "lesson": "为中华之崛起而读书",
+    "original": "一个星期天，周恩来背着伯父约了一个同学进了租界。",
+    "type": "课文原句",
+    "label": "《为中华之崛起而读书》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "一个星期天，周恩来背着伯父约了一个同学进了租界。"
+   }
+  },
+  {
+   "id": "084",
+   "origin": "extension",
+   "prompt": "小明背着新书包，高高兴兴地上学去了。",
+   "focus": [2, 1],
+   "targetWord": "背着",
+   "options": ["bēi", "bèi"],
+   "answer": "bēi",
+   "explanation": "“背着”中的“背”读bēi，用背部驮东西读bēi。读bèi时如“背后、背着人”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "085",
+   "origin": "textbook",
+   "prompt": "怎么把祖国和人民从苦难和屈辱中拯救出来呢？",
+   "focus": [10, 1],
+   "targetWord": "苦难",
+   "options": ["nán", "nàn"],
+   "answer": "nàn",
+   "explanation": "“苦难”中的“难”读nàn，“苦难”指灾难、痛苦的遭遇，读nàn。读nán时如“困难、难关”。",
+   "source": {
+    "lesson": "为中华之崛起而读书",
+    "original": "怎么把祖国和人民从苦难和屈辱中拯救出来呢？",
+    "type": "课文原句",
+    "label": "《为中华之崛起而读书》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "怎么把祖国和人民从苦难和屈辱中拯救出来呢？"
+   }
+  },
+  {
+   "id": "086",
+   "origin": "textbook",
+   "prompt": "决心帮助他渡过难关",
+   "focus": [7, 1],
+   "targetWord": "难关",
+   "options": ["nán", "nàn"],
+   "answer": "nán",
+   "explanation": "“难关”中的“难”读nán，“难关”是难以通过的关口，读nán。读nàn时如“苦难、遇难”。",
+   "source": {
+    "lesson": "梅兰芳蓄须",
+    "original": "这个朋友被他的爱国精神感动了，决心帮助他渡过难关，于是给他打了伤寒预防针，人打了这种针就会连日发高烧。",
+    "type": "课文原句",
+    "label": "《梅兰芳蓄须》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这个朋友被他的爱国精神感动了，决心帮助他渡过难关，于是给他打了伤寒预防针，人打了这种针就会连日发高烧。"
+   }
+  },
+  {
+   "id": "087",
+   "origin": "textbook",
+   "prompt": "他宁可卖房度日，也决不在日本侵略者的统治下登台演出。",
+   "focus": [1, 1],
+   "targetWord": "宁可",
+   "options": ["níng", "nìng"],
+   "answer": "nìng",
+   "explanation": "“宁可”中的“宁”读nìng，“宁可”读nìng。读níng时如“安宁、宁静”。",
+   "source": {
+    "lesson": "梅兰芳蓄须",
+    "original": "他宁可卖房度日，也决不在日本侵略者的统治下登台演出。",
+    "type": "课文原句",
+    "label": "《梅兰芳蓄须》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他宁可卖房度日，也决不在日本侵略者的统治下登台演出。"
+   }
+  },
+  {
+   "id": "088",
+   "origin": "extension",
+   "prompt": "夜深了，小山村显得格外安宁。",
+   "focus": [12, 1],
+   "targetWord": "安宁",
+   "options": ["níng", "nìng"],
+   "answer": "níng",
+   "explanation": "“安宁”中的“宁”读níng，“安宁”是平静、安稳，读níng。读nìng时如“宁可、宁愿”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "089",
+   "origin": "textbook",
+   "prompt": "一次，日本侵略军要庆祝“大东亚圣战”，要求他必须上台演出。",
+   "focus": [19, 1],
+   "targetWord": "要求",
+   "options": ["yào", "yāo"],
+   "answer": "yāo",
+   "explanation": "“要求”中的“要”读yāo，“要求”读yāo。读yào时如“重要、想要”。",
+   "source": {
+    "lesson": "梅兰芳蓄须",
+    "original": "一次，日本侵略军要庆祝“大东亚圣战”，要求他必须上台演出。",
+    "type": "课文原句",
+    "label": "《梅兰芳蓄须》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "一次，日本侵略军要庆祝“大东亚圣战”，要求他必须上台演出。"
+   }
+  },
+  {
+   "id": "090",
+   "origin": "textbook",
+   "prompt": "梅兰芳找到一位当医生的好朋友，说明了自己的危险处境，请朋友设法让他生一场“大病”，以摆脱日本人。",
+   "focus": [23, 1],
+   "targetWord": "处境",
+   "options": ["chǔ", "chù"],
+   "answer": "chǔ",
+   "explanation": "“处境”中的“处”读chǔ，“处境”是所处的境地，读chǔ。读chù时如“到处、好处”。",
+   "source": {
+    "lesson": "梅兰芳蓄须",
+    "original": "梅兰芳找到一位当医生的好朋友，说明了自己的危险处境，请朋友设法让他生一场“大病”，以摆脱日本人。",
+    "type": "课文原句",
+    "label": "《梅兰芳蓄须》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "梅兰芳找到一位当医生的好朋友，说明了自己的危险处境，请朋友设法让他生一场“大病”，以摆脱日本人。"
+   }
+  },
+  {
+   "id": "091",
+   "origin": "textbook",
+   "prompt": "西门豹到了那个地方，看到田地荒芜，人烟稀少，就找了位老大爷来，问他是怎么回事。",
+   "focus": [20, 1],
+   "targetWord": "稀少",
+   "options": ["shǎo", "shào"],
+   "answer": "shǎo",
+   "explanation": "“稀少”中的“少”读shǎo，“稀少”是数量少，读shǎo。读shào时如“少年、少女”。",
+   "source": {
+    "lesson": "西门豹治邺",
+    "original": "西门豹到了那个地方，看到田地荒芜，人烟稀少，就找了位老大爷来，问他是怎么回事。",
+    "type": "课文原句",
+    "label": "《西门豹治邺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "西门豹到了那个地方，看到田地荒芜，人烟稀少，就找了位老大爷来，问他是怎么回事。"
+   }
+  },
+  {
+   "id": "092",
+   "origin": "textbook",
+   "prompt": "倒是夏天雨水少，年年闹旱灾。",
+   "focus": [0, 1],
+   "targetWord": "倒是",
+   "options": ["dǎo", "dào"],
+   "answer": "dào",
+   "explanation": "“倒是”中的“倒”读dào，“倒是”表示转折，读dào。读dǎo时如“倒下、摔倒”。",
+   "source": {
+    "lesson": "西门豹治邺",
+    "original": "倒是夏天雨水少，年年闹旱灾。”",
+    "type": "课文原句",
+    "label": "《西门豹治邺》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "倒是夏天雨水少，年年闹旱灾。”"
+   }
+  },
+  {
+   "id": "093",
+   "origin": "textbook",
+   "prompt": "有个叫纪昌的人，想学习射箭，就去向飞卫请教。",
+   "focus": [3, 1],
+   "targetWord": "纪昌",
+   "options": ["jì", "jǐ"],
+   "answer": "jǐ",
+   "explanation": "“纪昌”中的“纪”读jǐ，“纪”作姓时读jǐ。读jì时如“纪念、世纪”。",
+   "source": {
+    "lesson": "纪昌学射",
+    "original": "有个叫纪昌的人，想学习射箭，就去向飞卫请教。",
+    "type": "课文原句",
+    "label": "《纪昌学射》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "有个叫纪昌的人，想学习射箭，就去向飞卫请教。"
+   }
+  },
+  {
+   "id": "094",
+   "origin": "textbook",
+   "prompt": "20世纪是一个呼风唤雨的世纪。",
+   "focus": [3, 1],
+   "targetWord": "20世纪",
+   "options": ["jì", "jǐ"],
+   "answer": "jì",
+   "explanation": "“20世纪”中的“纪”读jì，“世纪”的“纪”读jì。读jǐ时如“姓纪，如纪昌”。",
+   "source": {
+    "lesson": "呼风唤雨的世纪",
+    "original": "20世纪是一个呼风唤雨的世纪。",
+    "type": "课文原句",
+    "label": "《呼风唤雨的世纪》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "20世纪是一个呼风唤雨的世纪。"
+   }
+  },
+  {
+   "id": "095",
+   "origin": "textbook",
+   "prompt": "发展到皮肉之间，用扎针的方法可以治好",
+   "focus": [9, 1],
+   "targetWord": "扎针",
+   "options": ["zhā", "zhá"],
+   "answer": "zhā",
+   "explanation": "“扎针”中的“扎”读zhā，“扎针”是用针刺，读zhā。读zhá时如“挣扎”。",
+   "source": {
+    "lesson": "扁鹊治病",
+    "original": "扁鹊解释道：“皮肤上的病用热敷就能够治好；发展到皮肉之间，用扎针的方法可以治好；即使发展到肠胃里，服几剂汤药也还能治好；一旦深入骨髓，只能等死，医生再也无能为力了。",
+    "type": "课文原句",
+    "label": "《扁鹊治病》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "扁鹊解释道：“皮肤上的病用热敷就能够治好；发展到皮肉之间，用扎针的方法可以治好；即使发展到肠胃里，服几剂汤药也还能治好；一旦深入骨髓，只能等死，医生再也无能为力了。"
+   }
+  },
+  {
+   "id": "096",
+   "origin": "extension",
+   "prompt": "小鱼被冲上沙滩，在沙子里拼命挣扎。",
+   "focus": [15, 1],
+   "targetWord": "挣扎",
+   "options": ["zhā", "zhá"],
+   "answer": "zhá",
+   "explanation": "“挣扎”中的“扎”读zhá，“挣扎”是用力支撑或摆脱，读zhá。读zhā时如“扎针、扎营”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "097",
+   "origin": "textbook",
+   "prompt": "后来，纪昌成了百发百中的射箭能手。",
+   "focus": [10, 1],
+   "targetWord": "百发百中",
+   "options": ["zhōng", "zhòng"],
+   "answer": "zhòng",
+   "explanation": "“百发百中”中的“中”读zhòng，“中”是射中目标，读zhòng。读zhōng时如“中间、中国”。",
+   "source": {
+    "lesson": "纪昌学射",
+    "original": "后来，纪昌成了百发百中的射箭能手。",
+    "type": "课文原句",
+    "label": "《纪昌学射》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "后来，纪昌成了百发百中的射箭能手。"
+   }
+  },
+  {
+   "id": "098",
+   "origin": "extension",
+   "prompt": "王昌龄的《出塞》写的是守卫边关的将士。",
+   "focus": [6, 1],
+   "targetWord": "出塞",
+   "options": ["sāi", "sài", "sè"],
+   "answer": "sài",
+   "explanation": "“出塞”中的“塞”读sài，“出塞”指到边塞去，读sài。读sāi时如“塞住、瓶塞”；读sè时如“堵塞、闭塞”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "099",
+   "origin": "extension",
+   "prompt": "路上发生了交通堵塞，汽车排起了长队。",
+   "focus": [8, 1],
+   "targetWord": "堵塞",
+   "options": ["sāi", "sài", "sè"],
+   "answer": "sè",
+   "explanation": "“堵塞”中的“塞”读sè，“堵塞”读sè。读sāi时如“塞住、瓶塞”；读sài时如“边塞、出塞”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "100",
+   "origin": "extension",
+   "prompt": "夜空中，北斗七星像一把大勺子。",
+   "focus": [5, 1],
+   "targetWord": "北斗",
+   "options": ["dǒu", "dòu"],
+   "answer": "dǒu",
+   "explanation": "“北斗”中的“斗”读dǒu，“北斗”是星星的名字，读dǒu。读dòu时如“搏斗、战斗”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  }
+ ]
+}

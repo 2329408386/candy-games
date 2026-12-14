@@ -1,0 +1,1092 @@
+{
+ "type": "blanks",
+ "meta": {
+  "textbook": "二年级上册语文课文.md",
+  "textbook_sha256": "6949b63565be524cd543de5944aae8910bb05ff71e7af8e45b6e60260d4bf591",
+  "notes": [
+   "课内50题：课文原句（可能连着两三句），去掉句末或句中的标点，补全后与课文逐字一致；已有的引号、冒号保留不考。",
+   "课外50题为自编短句：问句、陈述句、感叹句、句中停顿和一问一答，另有2题“有疑问词却不是问句”。",
+   "只考逗号、句号、问号、叹号。课文里语气两可的（如“外婆家真有趣！”“葡萄沟真是个好地方。”“你真勇敢！”），把另一种标点也列入 acceptedAnswers；自编感叹句都用“真……啊”“多么……啊”，陈述句不带感叹词。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 10, "extension": 10}},
+ "ui": {"instruction": "点句子里的空格，再选标点填进去。", "blankOptions": ["，", "。", "？", "！"]},
+ "questions": [
+  {
+   "id": "g2t1-punctuation-001",
+   "origin": "textbook",
+   "text": "就迎上去，问：“鲤鱼阿姨，我们的妈妈在哪里[0]”",
+   "answers": ["？"],
+   "complete": "就迎上去，问：“鲤鱼阿姨，我们的妈妈在哪里？”",
+   "explanation": "“我们的妈妈在哪里”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "小蝌蚪找妈妈",
+    "type": "课文原句",
+    "label": "《小蝌蚪找妈妈》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "就迎上去，问：“鲤鱼阿姨，我们的妈妈在哪里？”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-002",
+   "origin": "textbook",
+   "text": "池塘里有一群小蝌蚪[0]大大的脑袋[1]黑灰色的身子[2]甩着长长的尾巴[3]快活地游来游去[4]",
+   "answers": ["，", "，", "，", "，", "。"],
+   "complete": "池塘里有一群小蝌蚪，大大的脑袋，黑灰色的身子，甩着长长的尾巴，快活地游来游去。",
+   "explanation": "“池塘里有一群小蝌蚪”话还没说完，中间停一停，用逗号“，”。“大大的脑袋”话还没说完，中间停一停，用逗号“，”。“黑灰色的身子”话还没说完，中间停一停，用逗号“，”。“甩着长长的尾巴”话还没说完，中间停一停，用逗号“，”。“快活地游来游去”是把一件事说清楚，用句号“。”。",
+   "source": {
+    "lesson": "小蝌蚪找妈妈",
+    "type": "课文原句",
+    "label": "《小蝌蚪找妈妈》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "池塘里有一群小蝌蚪，大大的脑袋，黑灰色的身子，甩着长长的尾巴，快活地游来游去。"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-003",
+   "origin": "textbook",
+   "text": "小朋友，你们猜猜，我是什么[0]",
+   "answers": ["？"],
+   "complete": "小朋友，你们猜猜，我是什么？",
+   "explanation": "“我是什么”是在问问题，用问号“？”。",
+   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小朋友，你们猜猜，我是什么？"}
+  },
+  {
+   "id": "g2t1-punctuation-004",
+   "origin": "textbook",
+   "text": "牛马有脚，鸟有翅膀，植物旅行又用什么办法[0]",
+   "answers": ["？"],
+   "complete": "牛马有脚，鸟有翅膀，植物旅行又用什么办法？",
+   "explanation": "“植物旅行又用什么办法”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "植物妈妈有办法",
+    "type": "课文原句",
+    "label": "《植物妈妈有办法》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "牛马有脚，鸟有翅膀，植物旅行又用什么办法？"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-005",
+   "origin": "textbook",
+   "text": "一只海鸥[0]一片沙滩[1]",
+   "answers": ["，", "。"],
+   "complete": "一只海鸥，一片沙滩。",
+   "explanation": "“一只海鸥”话还没说完，中间停一停，用逗号“，”。“一片沙滩”是把一件事说清楚，用句号“。”。",
+   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一只海鸥，一片沙滩。"}
+  },
+  {
+   "id": "g2t1-punctuation-006",
+   "origin": "textbook",
+   "text": "杨树高[0]榕树壮[1]梧桐树叶像手掌[2]",
+   "answers": ["，", "，", "。"],
+   "complete": "杨树高，榕树壮，梧桐树叶像手掌。",
+   "explanation": "“杨树高”话还没说完，中间停一停，用逗号“，”。“榕树壮”话还没说完，中间停一停，用逗号“，”。“梧桐树叶像手掌”是把一件事说清楚，用句号“。”。",
+   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "杨树高，榕树壮，梧桐树叶像手掌。"}
+  },
+  {
+   "id": "g2t1-punctuation-007",
+   "origin": "textbook",
+   "text": "春季里[0]春风吹[1]花开草长蝴蝶飞[2]",
+   "answers": ["，", "，", "。"],
+   "complete": "春季里，春风吹，花开草长蝴蝶飞。",
+   "explanation": "“春季里”话还没说完，中间停一停，用逗号“，”。“春风吹”话还没说完，中间停一停，用逗号“，”。“花开草长蝴蝶飞”是把一件事说清楚，用句号“。”。",
+   "source": {
+    "lesson": "田家四季歌",
+    "type": "课文原句",
+    "label": "《田家四季歌》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "春季里，春风吹，花开草长蝴蝶飞。"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-008",
+   "origin": "textbook",
+   "text": "雨停了[0]天上有一座美丽的桥[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "雨停了，天上有一座美丽的桥。",
+   "explanation": "“雨停了”话还没说完，中间停一停，用逗号“，”。“天上有一座美丽的桥”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"lesson": "彩虹", "type": "课文原句", "label": "《彩虹》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雨停了，天上有一座美丽的桥。"}
+  },
+  {
+   "id": "g2t1-punctuation-009",
+   "origin": "textbook",
+   "text": "爸爸，你那把浇花用的水壶呢[0]",
+   "answers": ["？"],
+   "complete": "爸爸，你那把浇花用的水壶呢？",
+   "explanation": "“你那把浇花用的水壶呢”是在问问题，用问号“？”。",
+   "source": {"lesson": "彩虹", "type": "课文原句", "label": "《彩虹》 · 课文原句", "detailTitle": "查看课文原句", "detail": "爸爸，你那把浇花用的水壶呢？"}
+  },
+  {
+   "id": "g2t1-punctuation-010",
+   "origin": "textbook",
+   "text": "妈妈，你梳头用的那面镜子呢[0]",
+   "answers": ["？"],
+   "complete": "妈妈，你梳头用的那面镜子呢？",
+   "explanation": "“你梳头用的那面镜子呢”是在问问题，用问号“？”。",
+   "source": {"lesson": "彩虹", "type": "课文原句", "label": "《彩虹》 · 课文原句", "detailTitle": "查看课文原句", "detail": "妈妈，你梳头用的那面镜子呢？"}
+  },
+  {
+   "id": "g2t1-punctuation-011",
+   "origin": "textbook",
+   "text": "如果我提着它，走到桥上，把水洒下来，那不就是我在下雨吗[0]你就不用挑水去浇田了，你高兴吗[1]",
+   "answers": ["？", "？"],
+   "complete": "如果我提着它，走到桥上，把水洒下来，那不就是我在下雨吗？你就不用挑水去浇田了，你高兴吗？",
+   "explanation": "“那不就是我在下雨吗”是在问问题，用问号“？”。“你高兴吗”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "彩虹",
+    "type": "课文原句",
+    "label": "《彩虹》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "如果我提着它，走到桥上，把水洒下来，那不就是我在下雨吗？你就不用挑水去浇田了，你高兴吗？"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-012",
+   "origin": "textbook",
+   "text": "外婆家真有趣[0]",
+   "answers": ["！"],
+   "acceptedAnswers": [["！"], ["。"]],
+   "complete": "外婆家真有趣！",
+   "explanation": "“外婆家真有趣”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。这句话语气平和地说，用句号“。”也算对。",
+   "source": {"lesson": "去外婆家", "type": "课文原句", "label": "《去外婆家》 · 课文原句", "detailTitle": "查看课文原句", "detail": "外婆家真有趣！"}
+  },
+  {
+   "id": "g2t1-punctuation-013",
+   "origin": "textbook",
+   "text": "晚上[0]满天的星星像无数珍珠撒在碧玉盘里[1]",
+   "answers": ["，", "。"],
+   "complete": "晚上，满天的星星像无数珍珠撒在碧玉盘里。",
+   "explanation": "“晚上”话还没说完，中间停一停，用逗号“，”。“满天的星星像无数珍珠撒在碧玉盘里”是把一件事说清楚，用句号“。”。",
+   "source": {
+    "lesson": "数星星的孩子",
+    "type": "课文原句",
+    "label": "《数星星的孩子》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "晚上，满天的星星像无数珍珠撒在碧玉盘里。"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-014",
+   "origin": "textbook",
+   "text": "那么多星星，一闪一闪地乱动，眼都看花了，能数得清吗[0]",
+   "answers": ["？"],
+   "complete": "那么多星星，一闪一闪地乱动，眼都看花了，能数得清吗？",
+   "explanation": "“能数得清吗”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "数星星的孩子",
+    "type": "课文原句",
+    "label": "《数星星的孩子》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "那么多星星，一闪一闪地乱动，眼都看花了，能数得清吗？"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-015",
+   "origin": "textbook",
+   "text": "爷爷说的话是真的吗[0]",
+   "answers": ["？"],
+   "complete": "爷爷说的话是真的吗？",
+   "explanation": "“爷爷说的话是真的吗”是在问问题，用问号“？”。",
+   "source": {"lesson": "数星星的孩子", "type": "课文原句", "label": "《数星星的孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "爷爷说的话是真的吗？"}
+  },
+  {
+   "id": "g2t1-punctuation-016",
+   "origin": "textbook",
+   "text": "“仙人指路”就更有趣了[0]",
+   "answers": ["！"],
+   "acceptedAnswers": [["！"], ["。"]],
+   "complete": "“仙人指路”就更有趣了！",
+   "explanation": "“就更有趣了”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。这句话语气平和地说，用句号“。”也算对。",
+   "source": {"lesson": "黄山奇石", "type": "课文原句", "label": "《黄山奇石》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“仙人指路”就更有趣了！"}
+  },
+  {
+   "id": "g2t1-punctuation-017",
+   "origin": "textbook",
+   "text": "日月潭很深[0]湖水碧绿[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "日月潭很深，湖水碧绿。",
+   "explanation": "“日月潭很深”话还没说完，中间停一停，用逗号“，”。“湖水碧绿”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"lesson": "日月潭", "type": "课文原句", "label": "《日月潭》 · 课文原句", "detailTitle": "查看课文原句", "detail": "日月潭很深，湖水碧绿。"}
+  },
+  {
+   "id": "g2t1-punctuation-018",
+   "origin": "textbook",
+   "text": "葡萄沟真是个好地方[0]",
+   "answers": ["。"],
+   "acceptedAnswers": [["。"], ["！"]],
+   "complete": "葡萄沟真是个好地方。",
+   "explanation": "“葡萄沟真是个好地方”是把一件事说清楚，用句号“。”。这句话也可以读出强烈的感情，用叹号“！”也算对。",
+   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "葡萄沟真是个好地方。"}
+  },
+  {
+   "id": "g2t1-punctuation-019",
+   "origin": "textbook",
+   "text": "青蛙问小鸟：“你从哪儿来呀[0]”",
+   "answers": ["？"],
+   "complete": "青蛙问小鸟：“你从哪儿来呀？”",
+   "explanation": "“你从哪儿来呀”是在问问题，用问号“？”。",
+   "source": {"lesson": "坐井观天", "type": "课文原句", "label": "《坐井观天》 · 课文原句", "detailTitle": "查看课文原句", "detail": "青蛙问小鸟：“你从哪儿来呀？”"}
+  },
+  {
+   "id": "g2t1-punctuation-020",
+   "origin": "textbook",
+   "text": "天不过井口那么大，还用飞那么远吗[0]",
+   "answers": ["？"],
+   "complete": "天不过井口那么大，还用飞那么远吗？",
+   "explanation": "“还用飞那么远吗”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "坐井观天",
+    "type": "课文原句",
+    "label": "《坐井观天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "天不过井口那么大，还用飞那么远吗？"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-021",
+   "origin": "textbook",
+   "text": "小鸟说：“你弄错了。天无边无际，大得很哪[0]”",
+   "answers": ["！"],
+   "complete": "小鸟说：“你弄错了。天无边无际，大得很哪！”",
+   "explanation": "“大得很哪”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "坐井观天",
+    "type": "课文原句",
+    "label": "《坐井观天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小鸟说：“你弄错了。天无边无际，大得很哪！”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-022",
+   "origin": "textbook",
+   "text": "几阵秋风[0]树叶落尽[1]冬天快要到了[2]",
+   "answers": ["，", "，", "。"],
+   "acceptedAnswers": [["，", "，", "。"], ["，", "。", "。"]],
+   "complete": "几阵秋风，树叶落尽，冬天快要到了。",
+   "explanation": "“几阵秋风”话还没说完，中间停一停，用逗号“，”。“树叶落尽”话还没说完，中间停一停，用逗号“，”。“冬天快要到了”是把一件事说清楚，用句号“。”。“树叶落尽”后面用句号断开也算对。",
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "几阵秋风，树叶落尽，冬天快要到了。"}
+  },
+  {
+   "id": "g2t1-punctuation-023",
+   "origin": "textbook",
+   "text": "寒号鸟和喜鹊面对面住着[0]成了邻居[1]",
+   "answers": ["，", "。"],
+   "complete": "寒号鸟和喜鹊面对面住着，成了邻居。",
+   "explanation": "“寒号鸟和喜鹊面对面住着”话还没说完，中间停一停，用逗号“，”。“成了邻居”是把一件事说清楚，用句号“。”。",
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟和喜鹊面对面住着，成了邻居。"}
+  },
+  {
+   "id": "g2t1-punctuation-024",
+   "origin": "textbook",
+   "text": "多么可爱的小葫芦啊[0]",
+   "answers": ["！"],
+   "complete": "多么可爱的小葫芦啊！",
+   "explanation": "“多么可爱的小葫芦啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"lesson": "我要的是葫芦", "type": "课文原句", "label": "《我要的是葫芦》 · 课文原句", "detailTitle": "查看课文原句", "detail": "多么可爱的小葫芦啊！"}
+  },
+  {
+   "id": "g2t1-punctuation-025",
+   "origin": "textbook",
+   "text": "我的小葫芦，快长啊，快长啊[0]",
+   "answers": ["！"],
+   "complete": "我的小葫芦，快长啊，快长啊！",
+   "explanation": "“快长啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "我要的是葫芦",
+    "type": "课文原句",
+    "label": "《我要的是葫芦》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我的小葫芦，快长啊，快长啊！"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-026",
+   "origin": "textbook",
+   "text": "那个人感到很奇怪，说：“什么[0]叶子上的虫还用治[1]我要的是葫芦[2]”",
+   "answers": ["？", "？", "。"],
+   "acceptedAnswers": [["？", "？", "。"], ["？", "？", "！"]],
+   "complete": "那个人感到很奇怪，说：“什么？叶子上的虫还用治？我要的是葫芦。”",
+   "explanation": "“什么”是在问问题，用问号“？”。“叶子上的虫还用治”是在问问题，用问号“？”。“我要的是葫芦”是把一件事说清楚，用句号“。”。最后一句带着强烈的感情读，用叹号也算对。",
+   "source": {
+    "lesson": "我要的是葫芦",
+    "type": "课文原句",
+    "label": "《我要的是葫芦》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "那个人感到很奇怪，说：“什么？叶子上的虫还用治？我要的是葫芦。”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-027",
+   "origin": "textbook",
+   "text": "人们欢呼着：“周总理来了[0]”",
+   "answers": ["！"],
+   "complete": "人们欢呼着：“周总理来了！”",
+   "explanation": "“周总理来了”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "难忘的泼水节",
+    "type": "课文原句",
+    "label": "《难忘的泼水节》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "人们欢呼着：“周总理来了！”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-028",
+   "origin": "textbook",
+   "text": "多么幸福啊，1961年的泼水节[0]",
+   "answers": ["！"],
+   "complete": "多么幸福啊，1961年的泼水节！",
+   "explanation": "“1961年的泼水节”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "难忘的泼水节",
+    "type": "课文原句",
+    "label": "《难忘的泼水节》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "多么幸福啊，1961年的泼水节！"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-029",
+   "origin": "textbook",
+   "text": "多么令人难忘啊，1961年的泼水节[0]",
+   "answers": ["！"],
+   "complete": "多么令人难忘啊，1961年的泼水节！",
+   "explanation": "“1961年的泼水节”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "难忘的泼水节",
+    "type": "课文原句",
+    "label": "《难忘的泼水节》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "多么令人难忘啊，1961年的泼水节！"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-030",
+   "origin": "textbook",
+   "text": "现在有人供出你是共产党员！你们村里还有谁是[0]",
+   "answers": ["？"],
+   "complete": "现在有人供出你是共产党员！你们村里还有谁是？",
+   "explanation": "“你们村里还有谁是”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "刘胡兰",
+    "type": "课文原句",
+    "label": "《刘胡兰》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "现在有人供出你是共产党员！你们村里还有谁是？"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-031",
+   "origin": "textbook",
+   "text": "刘胡兰大声回答：“给我一个金人，我也不说[0]”",
+   "answers": ["！"],
+   "complete": "刘胡兰大声回答：“给我一个金人，我也不说！”",
+   "explanation": "“我也不说”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "刘胡兰",
+    "type": "课文原句",
+    "label": "《刘胡兰》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "刘胡兰大声回答：“给我一个金人，我也不说！”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-032",
+   "origin": "textbook",
+   "text": "从前有一片雾[0]他是个淘气的孩子[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "从前有一片雾，他是个淘气的孩子。",
+   "explanation": "“从前有一片雾”话还没说完，中间停一停，用逗号“，”。“他是个淘气的孩子”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从前有一片雾，他是个淘气的孩子。"}
+  },
+  {
+   "id": "g2t1-punctuation-033",
+   "origin": "textbook",
+   "text": "他躲到城市的上空，说道：“现在，我该把谁藏起来呢[0]”",
+   "answers": ["？"],
+   "complete": "他躲到城市的上空，说道：“现在，我该把谁藏起来呢？”",
+   "explanation": "“我该把谁藏起来呢”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "雾在哪里",
+    "type": "课文原句",
+    "label": "《雾在哪里》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他躲到城市的上空，说道：“现在，我该把谁藏起来呢？”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-034",
+   "origin": "textbook",
+   "text": "雾呢[0]消失了，不知到哪里去了[1]",
+   "answers": ["？", "。"],
+   "complete": "雾呢？消失了，不知到哪里去了。",
+   "explanation": "“雾呢”是在问问题，用问号“？”。“不知到哪里去了”是把一件事说清楚，用句号“。”。",
+   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雾呢？消失了，不知到哪里去了。"}
+  },
+  {
+   "id": "g2t1-punctuation-035",
+   "origin": "textbook",
+   "text": "小白兔嚷起来：“妈妈，妈妈，我也要去[0]”",
+   "answers": ["！"],
+   "complete": "小白兔嚷起来：“妈妈，妈妈，我也要去！”",
+   "explanation": "“我也要去”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "雪孩子",
+    "type": "课文原句",
+    "label": "《雪孩子》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小白兔嚷起来：“妈妈，妈妈，我也要去！”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-036",
+   "origin": "textbook",
+   "text": "“小白兔，小白兔[0]你在哪里[1]”",
+   "answers": ["！", "？"],
+   "acceptedAnswers": [["！", "？"], ["，", "？"]],
+   "complete": "“小白兔，小白兔！你在哪里？”",
+   "explanation": "“小白兔”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。“你在哪里”是在问问题，用问号“？”。前一句是着急地大声喊，用叹号；用逗号连着读也算对。",
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“小白兔，小白兔！你在哪里？”"}
+  },
+  {
+   "id": "g2t1-punctuation-037",
+   "origin": "textbook",
+   "text": "“咦，是谁救了小白兔[0]”小动物们说，",
+   "answers": ["？"],
+   "complete": "“咦，是谁救了小白兔？”小动物们说，",
+   "explanation": "“是谁救了小白兔”是在问问题，用问号“？”。",
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“咦，是谁救了小白兔？”小动物们说，"}
+  },
+  {
+   "id": "g2t1-punctuation-038",
+   "origin": "textbook",
+   "text": "“真的吗[0]”小獾高兴极了。",
+   "answers": ["？"],
+   "complete": "“真的吗？”小獾高兴极了。",
+   "explanation": "“真的吗”是在问问题，用问号“？”。",
+   "source": {"lesson": "称赞", "type": "课文原句", "label": "《称赞》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“真的吗？”小獾高兴极了。"}
+  },
+  {
+   "id": "g2t1-punctuation-039",
+   "origin": "textbook",
+   "text": "他对小獾说：“你真能干，小板凳做得一个比一个好[0]”",
+   "answers": ["！"],
+   "acceptedAnswers": [["！"], ["。"]],
+   "complete": "他对小獾说：“你真能干，小板凳做得一个比一个好！”",
+   "explanation": "“小板凳做得一个比一个好”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。这句话语气平和地说，用句号“。”也算对。",
+   "source": {
+    "lesson": "称赞",
+    "type": "课文原句",
+    "label": "《称赞》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他对小獾说：“你真能干，小板凳做得一个比一个好！”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-040",
+   "origin": "textbook",
+   "text": "松鼠和小熊住在一座山上[0]松鼠住在山顶[1]小熊住在山脚[2]",
+   "answers": ["。", "，", "。"],
+   "acceptedAnswers": [["。", "，", "。"], ["，", "，", "。"]],
+   "complete": "松鼠和小熊住在一座山上。松鼠住在山顶，小熊住在山脚。",
+   "explanation": "“松鼠和小熊住在一座山上”是把一件事说清楚，用句号“。”。“松鼠住在山顶”话还没说完，中间停一停，用逗号“，”。“小熊住在山脚”是把一件事说清楚，用句号“。”。第一句说完了用句号，也可以用逗号接着往下说。",
+   "source": {
+    "lesson": "纸船和风筝",
+    "type": "课文原句",
+    "label": "《纸船和风筝》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "松鼠和小熊住在一座山上。松鼠住在山顶，小熊住在山脚。"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-041",
+   "origin": "textbook",
+   "text": "小熊也想折一只纸船送给松鼠，可是纸船不能漂到山上去。怎么办呢[0]",
+   "answers": ["？"],
+   "complete": "小熊也想折一只纸船送给松鼠，可是纸船不能漂到山上去。怎么办呢？",
+   "explanation": "“怎么办呢”是在问问题，用问号“？”。",
+   "source": {
+    "lesson": "纸船和风筝",
+    "type": "课文原句",
+    "label": "《纸船和风筝》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小熊也想折一只纸船送给松鼠，可是纸船不能漂到山上去。怎么办呢？"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-042",
+   "origin": "textbook",
+   "text": "纸船和风筝让他们俩成了好朋友[0]",
+   "answers": ["。"],
+   "complete": "纸船和风筝让他们俩成了好朋友。",
+   "explanation": "“纸船和风筝让他们俩成了好朋友”是把一件事说清楚，用句号“。”。",
+   "source": {
+    "lesson": "纸船和风筝",
+    "type": "课文原句",
+    "label": "《纸船和风筝》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "纸船和风筝让他们俩成了好朋友。"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-043",
+   "origin": "textbook",
+   "text": "“撞得我好疼啊[0]”小河流出眼泪，",
+   "answers": ["！"],
+   "complete": "“撞得我好疼啊！”小河流出眼泪，",
+   "explanation": "“撞得我好疼啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "快乐的小河",
+    "type": "课文原句",
+    "label": "《快乐的小河》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "“撞得我好疼啊！”小河流出眼泪，"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-044",
+   "origin": "textbook",
+   "text": "跌几个跟头怕什么[0]",
+   "answers": ["？"],
+   "complete": "跌几个跟头怕什么？",
+   "explanation": "“跌几个跟头怕什么”是在问问题，用问号“？”。",
+   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "跌几个跟头怕什么？"}
+  },
+  {
+   "id": "g2t1-punctuation-045",
+   "origin": "textbook",
+   "text": "小河说：“你真勇敢[0]”",
+   "answers": ["！"],
+   "acceptedAnswers": [["！"], ["。"]],
+   "complete": "小河说：“你真勇敢！”",
+   "explanation": "“你真勇敢”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。这句话语气平和地说，用句号“。”也算对。",
+   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小河说：“你真勇敢！”"}
+  },
+  {
+   "id": "g2t1-punctuation-046",
+   "origin": "textbook",
+   "text": "瀑布高兴地回答：“好啊，好啊[0]”",
+   "answers": ["！"],
+   "complete": "瀑布高兴地回答：“好啊，好啊！”",
+   "explanation": "“好啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {
+    "lesson": "快乐的小河",
+    "type": "课文原句",
+    "label": "《快乐的小河》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "瀑布高兴地回答：“好啊，好啊！”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-047",
+   "origin": "textbook",
+   "text": "我怎么能要你的椅子呢[0]我可没干什么呀[1]",
+   "answers": ["？", "！"],
+   "acceptedAnswers": [["？", "！"], ["？", "。"]],
+   "complete": "我怎么能要你的椅子呢？我可没干什么呀！",
+   "explanation": "“我怎么能要你的椅子呢”是在问问题，用问号“？”。“我可没干什么呀”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。后一句用句号也算对。",
+   "source": {"lesson": "称赞", "type": "课文原句", "label": "《称赞》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我怎么能要你的椅子呢？我可没干什么呀！"}
+  },
+  {
+   "id": "g2t1-punctuation-048",
+   "origin": "textbook",
+   "text": "小鸟也笑了，说：“朋友，你是弄错了。不信，你跳出井来看一看吧[0]”",
+   "answers": ["。"],
+   "acceptedAnswers": [["。"], ["！"]],
+   "complete": "小鸟也笑了，说：“朋友，你是弄错了。不信，你跳出井来看一看吧。”",
+   "explanation": "“你跳出井来看一看吧”是把一件事说清楚，用句号“。”。这句话也可以读出强烈的感情，用叹号“！”也算对。",
+   "source": {
+    "lesson": "坐井观天",
+    "type": "课文原句",
+    "label": "《坐井观天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小鸟也笑了，说：“朋友，你是弄错了。不信，你跳出井来看一看吧。”"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-049",
+   "origin": "textbook",
+   "text": "红军在山上[0]山下不远处就是敌人[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "红军在山上，山下不远处就是敌人。",
+   "explanation": "“红军在山上”话还没说完，中间停一停，用逗号“，”。“山下不远处就是敌人”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {
+    "lesson": "朱德的扁担",
+    "type": "课文原句",
+    "label": "《朱德的扁担》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "红军在山上，山下不远处就是敌人。"
+   }
+  },
+  {
+   "id": "g2t1-punctuation-050",
+   "origin": "textbook",
+   "text": "葡萄种在山坡的梯田上[0]",
+   "answers": ["。"],
+   "complete": "葡萄种在山坡的梯田上。",
+   "explanation": "“葡萄种在山坡的梯田上”是把一件事说清楚，用句号“。”。",
+   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "葡萄种在山坡的梯田上。"}
+  },
+  {
+   "id": "g2t1-punctuation-051",
+   "origin": "extension",
+   "text": "你叫什么名字[0]",
+   "answers": ["？"],
+   "complete": "你叫什么名字？",
+   "explanation": "“你叫什么名字”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-052",
+   "origin": "extension",
+   "text": "这是谁的铅笔[0]",
+   "answers": ["？"],
+   "complete": "这是谁的铅笔？",
+   "explanation": "“这是谁的铅笔”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-053",
+   "origin": "extension",
+   "text": "你喜欢秋天吗[0]",
+   "answers": ["？"],
+   "complete": "你喜欢秋天吗？",
+   "explanation": "“你喜欢秋天吗”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-054",
+   "origin": "extension",
+   "text": "小猫跑到哪里去了[0]",
+   "answers": ["？"],
+   "complete": "小猫跑到哪里去了？",
+   "explanation": "“小猫跑到哪里去了”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-055",
+   "origin": "extension",
+   "text": "这道题怎么做[0]",
+   "answers": ["？"],
+   "complete": "这道题怎么做？",
+   "explanation": "“这道题怎么做”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-056",
+   "origin": "extension",
+   "text": "树上有几只小鸟[0]",
+   "answers": ["？"],
+   "complete": "树上有几只小鸟？",
+   "explanation": "“树上有几只小鸟”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-057",
+   "origin": "extension",
+   "text": "你们什么时候放学[0]",
+   "answers": ["？"],
+   "complete": "你们什么时候放学？",
+   "explanation": "“你们什么时候放学”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-058",
+   "origin": "extension",
+   "text": "外面下雪了吗[0]",
+   "answers": ["？"],
+   "complete": "外面下雪了吗？",
+   "explanation": "“外面下雪了吗”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-059",
+   "origin": "extension",
+   "text": "你为什么不高兴[0]",
+   "answers": ["？"],
+   "complete": "你为什么不高兴？",
+   "explanation": "“你为什么不高兴”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-060",
+   "origin": "extension",
+   "text": "你的书包是什么颜色的[0]",
+   "answers": ["？"],
+   "complete": "你的书包是什么颜色的？",
+   "explanation": "“你的书包是什么颜色的”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-061",
+   "origin": "extension",
+   "text": "葡萄是甜的还是酸的[0]",
+   "answers": ["？"],
+   "complete": "葡萄是甜的还是酸的？",
+   "explanation": "“葡萄是甜的还是酸的”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-062",
+   "origin": "extension",
+   "text": "你会背《江雪》吗[0]",
+   "answers": ["？"],
+   "complete": "你会背《江雪》吗？",
+   "explanation": "“你会背《江雪》吗”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-063",
+   "origin": "extension",
+   "text": "我们二年级的小朋友去秋游[0]",
+   "answers": ["。"],
+   "complete": "我们二年级的小朋友去秋游。",
+   "explanation": "“我们二年级的小朋友去秋游”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-064",
+   "origin": "extension",
+   "text": "小青蛙在荷叶上唱歌[0]",
+   "answers": ["。"],
+   "complete": "小青蛙在荷叶上唱歌。",
+   "explanation": "“小青蛙在荷叶上唱歌”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-065",
+   "origin": "extension",
+   "text": "爷爷每天早上去公园散步[0]",
+   "answers": ["。"],
+   "complete": "爷爷每天早上去公园散步。",
+   "explanation": "“爷爷每天早上去公园散步”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-066",
+   "origin": "extension",
+   "text": "我把作业本放进书包里[0]",
+   "answers": ["。"],
+   "complete": "我把作业本放进书包里。",
+   "explanation": "“我把作业本放进书包里”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-067",
+   "origin": "extension",
+   "text": "秋天到了[0]树叶一片片落下来[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "秋天到了，树叶一片片落下来。",
+   "explanation": "“秋天到了”话还没说完，中间停一停，用逗号“，”。“树叶一片片落下来”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-068",
+   "origin": "extension",
+   "text": "下课了[0]同学们在操场上跳绳[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "下课了，同学们在操场上跳绳。",
+   "explanation": "“下课了”话还没说完，中间停一停，用逗号“，”。“同学们在操场上跳绳”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-069",
+   "origin": "extension",
+   "text": "天黑了[0]星星出来了[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "天黑了，星星出来了。",
+   "explanation": "“天黑了”话还没说完，中间停一停，用逗号“，”。“星星出来了”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-070",
+   "origin": "extension",
+   "text": "雨停了[0]天边出现了一道彩虹[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "雨停了，天边出现了一道彩虹。",
+   "explanation": "“雨停了”话还没说完，中间停一停，用逗号“，”。“天边出现了一道彩虹”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-071",
+   "origin": "extension",
+   "text": "放学后[0]我和妈妈一起去超市[1]",
+   "answers": ["，", "。"],
+   "complete": "放学后，我和妈妈一起去超市。",
+   "explanation": "“放学后”话还没说完，中间停一停，用逗号“，”。“我和妈妈一起去超市”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-072",
+   "origin": "extension",
+   "text": "春天来了[0]小草从地里钻出来[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["。", "。"]],
+   "complete": "春天来了，小草从地里钻出来。",
+   "explanation": "“春天来了”话还没说完，中间停一停，用逗号“，”。“小草从地里钻出来”是把一件事说清楚，用句号“。”。前一句已经说完一层意思，用句号“。”断开也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-073",
+   "origin": "extension",
+   "text": "小松鼠拿着松果[0]蹦蹦跳跳地回家了[1]",
+   "answers": ["，", "。"],
+   "complete": "小松鼠拿着松果，蹦蹦跳跳地回家了。",
+   "explanation": "“小松鼠拿着松果”话还没说完，中间停一停，用逗号“，”。“蹦蹦跳跳地回家了”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-074",
+   "origin": "extension",
+   "text": "妹妹一边唱歌[0]一边跳舞[1]",
+   "answers": ["，", "。"],
+   "complete": "妹妹一边唱歌，一边跳舞。",
+   "explanation": "“妹妹一边唱歌”话还没说完，中间停一停，用逗号“，”。“一边跳舞”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-075",
+   "origin": "extension",
+   "text": "黄山的风景多么美啊[0]",
+   "answers": ["！"],
+   "complete": "黄山的风景多么美啊！",
+   "explanation": "“黄山的风景多么美啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-076",
+   "origin": "extension",
+   "text": "这只小花猫真可爱啊[0]",
+   "answers": ["！"],
+   "complete": "这只小花猫真可爱啊！",
+   "explanation": "“这只小花猫真可爱啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-077",
+   "origin": "extension",
+   "text": "今天的天气真好啊[0]",
+   "answers": ["！"],
+   "complete": "今天的天气真好啊！",
+   "explanation": "“今天的天气真好啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-078",
+   "origin": "extension",
+   "text": "这朵荷花多么漂亮啊[0]",
+   "answers": ["！"],
+   "complete": "这朵荷花多么漂亮啊！",
+   "explanation": "“这朵荷花多么漂亮啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-079",
+   "origin": "extension",
+   "text": "哇，好大的葡萄啊[0]",
+   "answers": ["！"],
+   "complete": "哇，好大的葡萄啊！",
+   "explanation": "“好大的葡萄啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-080",
+   "origin": "extension",
+   "text": "小河里的水真清啊[0]",
+   "answers": ["！"],
+   "complete": "小河里的水真清啊！",
+   "explanation": "“小河里的水真清啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-081",
+   "origin": "extension",
+   "text": "雪孩子多么勇敢啊[0]",
+   "answers": ["！"],
+   "complete": "雪孩子多么勇敢啊！",
+   "explanation": "“雪孩子多么勇敢啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-082",
+   "origin": "extension",
+   "text": "天上的星星真多啊[0]",
+   "answers": ["！"],
+   "complete": "天上的星星真多啊！",
+   "explanation": "“天上的星星真多啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-083",
+   "origin": "extension",
+   "text": "你去过日月潭吗[0]我去过[1]",
+   "answers": ["？", "。"],
+   "complete": "你去过日月潭吗？我去过。",
+   "explanation": "“你去过日月潭吗”是在问问题，用问号“？”。“我去过”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-084",
+   "origin": "extension",
+   "text": "这是什么树[0]这是一棵银杏树[1]",
+   "answers": ["？", "。"],
+   "complete": "这是什么树？这是一棵银杏树。",
+   "explanation": "“这是什么树”是在问问题，用问号“？”。“这是一棵银杏树”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-085",
+   "origin": "extension",
+   "text": "你在做什么[0]我在折纸船[1]",
+   "answers": ["？", "。"],
+   "complete": "你在做什么？我在折纸船。",
+   "explanation": "“你在做什么”是在问问题，用问号“？”。“我在折纸船”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-086",
+   "origin": "extension",
+   "text": "小兔子在哪儿[0]它在草地上吃草[1]",
+   "answers": ["？", "。"],
+   "complete": "小兔子在哪儿？它在草地上吃草。",
+   "explanation": "“小兔子在哪儿”是在问问题，用问号“？”。“它在草地上吃草”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-087",
+   "origin": "extension",
+   "text": "谁在弹钢琴[0]是姐姐在弹钢琴[1]",
+   "answers": ["？", "。"],
+   "complete": "谁在弹钢琴？是姐姐在弹钢琴。",
+   "explanation": "“谁在弹钢琴”是在问问题，用问号“？”。“是姐姐在弹钢琴”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-088",
+   "origin": "extension",
+   "text": "你几点起床[0]我七点起床[1]",
+   "answers": ["？", "。"],
+   "complete": "你几点起床？我七点起床。",
+   "explanation": "“你几点起床”是在问问题，用问号“？”。“我七点起床”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-089",
+   "origin": "extension",
+   "text": "明天去公园吗[0]明天我们去公园[1]",
+   "answers": ["？", "。"],
+   "complete": "明天去公园吗？明天我们去公园。",
+   "explanation": "“明天去公园吗”是在问问题，用问号“？”。“明天我们去公园”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-090",
+   "origin": "extension",
+   "text": "小明，你的风筝呢[0]我把它挂在树上了[1]",
+   "answers": ["？", "。"],
+   "complete": "小明，你的风筝呢？我把它挂在树上了。",
+   "explanation": "“你的风筝呢”是在问问题，用问号“？”。“我把它挂在树上了”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-091",
+   "origin": "extension",
+   "text": "今天是星期几[0]今天是星期五[1]",
+   "answers": ["？", "。"],
+   "complete": "今天是星期几？今天是星期五。",
+   "explanation": "“今天是星期几”是在问问题，用问号“？”。“今天是星期五”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-092",
+   "origin": "extension",
+   "text": "你喜欢哪种树[0]我喜欢枫树[1]",
+   "answers": ["？", "。"],
+   "complete": "你喜欢哪种树？我喜欢枫树。",
+   "explanation": "“你喜欢哪种树”是在问问题，用问号“？”。“我喜欢枫树”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-093",
+   "origin": "extension",
+   "text": "小朋友[0]你家住在哪里[1]",
+   "answers": ["，", "？"],
+   "complete": "小朋友，你家住在哪里？",
+   "explanation": "“小朋友”话还没说完，中间停一停，用逗号“，”。“你家住在哪里”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-094",
+   "origin": "extension",
+   "text": "妈妈[0]我可以出去玩吗[1]",
+   "answers": ["，", "？"],
+   "complete": "妈妈，我可以出去玩吗？",
+   "explanation": "“妈妈”话还没说完，中间停一停，用逗号“，”。“我可以出去玩吗”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-095",
+   "origin": "extension",
+   "text": "老师[0]这个字怎么读[1]",
+   "answers": ["，", "？"],
+   "complete": "老师，这个字怎么读？",
+   "explanation": "“老师”话还没说完，中间停一停，用逗号“，”。“这个字怎么读”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-096",
+   "origin": "extension",
+   "text": "这么多星星[0]能数得清吗[1]",
+   "answers": ["，", "？"],
+   "complete": "这么多星星，能数得清吗？",
+   "explanation": "“这么多星星”话还没说完，中间停一停，用逗号“，”。“能数得清吗”是在问问题，用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-097",
+   "origin": "extension",
+   "text": "我们班的教室真干净啊[0]",
+   "answers": ["！"],
+   "complete": "我们班的教室真干净啊！",
+   "explanation": "“我们班的教室真干净啊”表达很强烈的感情（高兴、惊讶、赞叹、大声喊），用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-098",
+   "origin": "extension",
+   "text": "一年有四个季节[0]",
+   "answers": ["。"],
+   "complete": "一年有四个季节。",
+   "explanation": "“一年有四个季节”是把一件事说清楚，用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-099",
+   "origin": "extension",
+   "text": "我知道小猫在哪里[0]",
+   "answers": ["。"],
+   "complete": "我知道小猫在哪里。",
+   "explanation": "句子里虽然有“哪里”，可是没有在问别人，是告诉别人“我知道”，所以用句号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t1-punctuation-100",
+   "origin": "extension",
+   "text": "我不知道他什么时候回来[0]",
+   "answers": ["。"],
+   "complete": "我不知道他什么时候回来。",
+   "explanation": "句子里虽然有“什么时候”，可是没有在问别人，是在说“我不知道”，所以用句号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  }
+ ]
+}

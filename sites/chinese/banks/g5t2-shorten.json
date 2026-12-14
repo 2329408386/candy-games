@@ -1,0 +1,1960 @@
+{
+ "type": "tiles",
+ "meta": {
+  "textbook": "五年级下册语文课文.md",
+  "textbook_sha256": "af91a2f77f96156c319db01215bab505dfa83ebccb7e7413f5a9526569711355",
+  "notes": [
+   "课内题取自五年级下册课文：整句能缩写的用原句，长句截取其中一个分句（标“据课文改写”，查看课文原句可看整句）；课外题为自编例句。",
+   "缩写规则：删去修饰名词的“……的”、修饰动作的“……地”、数量词和表示时间、地点、程度的词语；保留“不、没有”等否定词，保留“着、了”和“被、把”；“在……”放在动词后面表示结果的（如“躺在藤椅上”）保留。",
+   "“在”表示动作正在进行时，删不删都算对（如“灯塔闪烁着光芒”“灯塔在闪烁着光芒”）。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 10, "extension": 10}},
+ "ui": {"task": "缩写句子，选出要留下的部分。", "instruction": "点选要留下的词语，再点一次可以取消。"},
+ "questions": [
+  {
+   "id": "sx-001",
+   "origin": "textbook",
+   "prompt": "沃克医生的脸上浮出慈祥的神情。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "沃克医生的"},
+    {"id": "c1", "text": "脸上"},
+    {"id": "c2", "text": "浮出"},
+    {"id": "c3", "text": "慈祥的"},
+    {"id": "c4", "text": "神情"}
+   ],
+   "answers": ["脸上浮出神情。"],
+   "explanation": "删去：沃克医生的、慈祥的。留下主干：脸上浮出神情。。",
+   "source": {
+    "lesson": "军神",
+    "original": "沃克医生的脸上浮出慈祥的神情。",
+    "type": "课文原句",
+    "label": "《军神》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "沃克医生的脸上浮出慈祥的神情。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-002",
+   "origin": "textbook",
+   "prompt": "鲁肃私自拨了二十条快船。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "鲁肃"},
+    {"id": "c1", "text": "私自"},
+    {"id": "c2", "text": "拨了"},
+    {"id": "c3", "text": "二十条"},
+    {"id": "c4", "text": "快"},
+    {"id": "c5", "text": "船"}
+   ],
+   "answers": ["鲁肃拨了船。"],
+   "explanation": "删去：私自、二十条、快。留下主干：鲁肃拨了船。。",
+   "source": {
+    "lesson": "草船借箭",
+    "original": "鲁肃私自拨了二十条快船，每条船上配三十名军士，照诸葛亮说的，布置好青布幔子和草把子，等诸葛亮调度。",
+    "type": "据课文改写",
+    "label": "《草船借箭》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "鲁肃私自拨了二十条快船，每条船上配三十名军士，照诸葛亮说的，布置好青布幔子和草把子，等诸葛亮调度。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-003",
+   "origin": "textbook",
+   "prompt": "周瑜对诸葛亮心怀妒忌。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "周瑜"}, {"id": "c1", "text": "对诸葛亮"}, {"id": "c2", "text": "心怀"}, {"id": "c3", "text": "妒忌"}],
+   "answers": ["周瑜心怀妒忌。"],
+   "explanation": "删去：对诸葛亮。留下主干：周瑜心怀妒忌。。",
+   "source": {
+    "lesson": "草船借箭",
+    "original": "周瑜对诸葛亮心怀妒忌。",
+    "type": "课文原句",
+    "label": "《草船借箭》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "周瑜对诸葛亮心怀妒忌。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-004",
+   "origin": "textbook",
+   "prompt": "一艘环游世界的帆船正往回航行。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一艘"},
+    {"id": "c1", "text": "环游世界的"},
+    {"id": "c2", "text": "帆船"},
+    {"id": "c3", "text": "正"},
+    {"id": "c4", "text": "往回"},
+    {"id": "c5", "text": "航行"}
+   ],
+   "answers": ["帆船航行。"],
+   "explanation": "删去：一艘、环游世界的、正、往回。留下主干：帆船航行。。",
+   "source": {
+    "lesson": "跳水",
+    "original": "一艘环游世界的帆船正往回航行。",
+    "type": "课文原句",
+    "label": "《跳水》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "一艘环游世界的帆船正往回航行。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-005",
+   "origin": "textbook",
+   "prompt": "一只大猴子在人群里钻来钻去。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一只"},
+    {"id": "c1", "text": "大"},
+    {"id": "c2", "text": "猴子"},
+    {"id": "c3", "text": "在人群里"},
+    {"id": "c4", "text": "钻来钻去"}
+   ],
+   "answers": ["猴子钻来钻去。"],
+   "explanation": "删去：一只、大、在人群里。留下主干：猴子钻来钻去。。",
+   "source": {
+    "lesson": "跳水",
+    "original": "一只大猴子在人群里钻来钻去，模仿人的动作，惹得大家哈哈大笑。",
+    "type": "据课文改写",
+    "label": "《跳水》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "一只大猴子在人群里钻来钻去，模仿人的动作，惹得大家哈哈大笑。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-006",
+   "origin": "textbook",
+   "prompt": "二十来个勇敢的水手已经跳进了大海。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "二十来个"},
+    {"id": "c1", "text": "勇敢的"},
+    {"id": "c2", "text": "水手"},
+    {"id": "c3", "text": "已经"},
+    {"id": "c4", "text": "跳进了"},
+    {"id": "c5", "text": "大海"}
+   ],
+   "answers": ["水手跳进了大海。"],
+   "explanation": "删去：二十来个、勇敢的、已经。留下主干：水手跳进了大海。。",
+   "source": {
+    "lesson": "跳水",
+    "original": "二十来个勇敢的水手已经跳进了大海：四十秒钟——大家已经觉得时间太长了。",
+    "type": "据课文改写",
+    "label": "《跳水》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "二十来个勇敢的水手已经跳进了大海：四十秒钟——大家已经觉得时间太长了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-007",
+   "origin": "textbook",
+   "prompt": "古老的威尼斯又沉沉地入睡了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "古老的"},
+    {"id": "c1", "text": "威尼斯"},
+    {"id": "c2", "text": "又"},
+    {"id": "c3", "text": "沉沉地"},
+    {"id": "c4", "text": "入睡了"}
+   ],
+   "answers": ["威尼斯入睡了。"],
+   "explanation": "删去：古老的、又、沉沉地。留下主干：威尼斯入睡了。。",
+   "source": {
+    "lesson": "威尼斯的小艇",
+    "original": "静寂笼罩着这座水上城市，古老的威尼斯又沉沉地入睡了。",
+    "type": "据课文改写",
+    "label": "《威尼斯的小艇》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "静寂笼罩着这座水上城市，古老的威尼斯又沉沉地入睡了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-008",
+   "origin": "textbook",
+   "prompt": "大大小小的船都停泊在码头上。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "大大小小的"},
+    {"id": "c1", "text": "船"},
+    {"id": "c2", "text": "都"},
+    {"id": "c3", "text": "停泊在码头上"}
+   ],
+   "answers": ["船停泊在码头上。"],
+   "explanation": "删去：大大小小的、都。留下主干：船停泊在码头上。。",
+   "source": {
+    "lesson": "威尼斯的小艇",
+    "original": "高大的石头建筑耸立在河边，古老的桥梁横在水上，大大小小的船都停泊在码头上。",
+    "type": "据课文改写",
+    "label": "《威尼斯的小艇》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "高大的石头建筑耸立在河边，古老的桥梁横在水上，大大小小的船都停泊在码头上。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-009",
+   "origin": "textbook",
+   "prompt": "古老的桥梁横在水上。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "古老的"}, {"id": "c1", "text": "桥梁"}, {"id": "c2", "text": "横在水上"}],
+   "answers": ["桥梁横在水上。"],
+   "explanation": "删去：古老的。留下主干：桥梁横在水上。。",
+   "source": {
+    "lesson": "威尼斯的小艇",
+    "original": "高大的石头建筑耸立在河边，古老的桥梁横在水上，大大小小的船都停泊在码头上。",
+    "type": "据课文改写",
+    "label": "《威尼斯的小艇》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "高大的石头建筑耸立在河边，古老的桥梁横在水上，大大小小的船都停泊在码头上。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-010",
+   "origin": "textbook",
+   "prompt": "两边的建筑飞一般地倒退。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "两边的"}, {"id": "c1", "text": "建筑"}, {"id": "c2", "text": "飞一般地"}, {"id": "c3", "text": "倒退"}],
+   "answers": ["建筑倒退。"],
+   "explanation": "删去：两边的、飞一般地。留下主干：建筑倒退。。",
+   "source": {
+    "lesson": "威尼斯的小艇",
+    "original": "两边的建筑飞一般地倒退，我们的眼睛忙极了，不知看哪一处好。",
+    "type": "据课文改写",
+    "label": "《威尼斯的小艇》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "两边的建筑飞一般地倒退，我们的眼睛忙极了，不知看哪一处好。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-011",
+   "origin": "textbook",
+   "prompt": "在绿色草原上，白色的绵羊悠然自得。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "在绿色草原上"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "白色的"},
+    {"id": "c3", "text": "绵羊"},
+    {"id": "c4", "text": "悠然自得"}
+   ],
+   "answers": ["绵羊悠然自得。"],
+   "explanation": "删去：在绿色草原上、白色的。留下主干：绵羊悠然自得。。",
+   "source": {
+    "lesson": "牧场之国",
+    "original": "在绿色草原上，白色的绵羊悠然自得。",
+    "type": "课文原句",
+    "label": "《牧场之国》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "在绿色草原上，白色的绵羊悠然自得。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-012",
+   "origin": "textbook",
+   "prompt": "黑色的猪群不停地呼噜着。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "黑色的"}, {"id": "c1", "text": "猪群"}, {"id": "c2", "text": "不停地"}, {"id": "c3", "text": "呼噜着"}],
+   "answers": ["猪群呼噜着。"],
+   "explanation": "删去：黑色的、不停地。留下主干：猪群呼噜着。。",
+   "source": {
+    "lesson": "牧场之国",
+    "original": "黑色的猪群不停地呼噜着，像是对什么表示赞许。",
+    "type": "据课文改写",
+    "label": "《牧场之国》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "黑色的猪群不停地呼噜着，像是对什么表示赞许。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-013",
+   "origin": "textbook",
+   "prompt": "金色的晚霞铺在西天。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "金色的"}, {"id": "c1", "text": "晚霞"}, {"id": "c2", "text": "铺在西天"}],
+   "answers": ["晚霞铺在西天。"],
+   "explanation": "删去：金色的。留下主干：晚霞铺在西天。。",
+   "source": {
+    "lesson": "牧场之国",
+    "original": "金色的晚霞铺在西天，远处偶尔传来汽笛声，接着又是一片寂静。",
+    "type": "据课文改写",
+    "label": "《牧场之国》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "金色的晚霞铺在西天，远处偶尔传来汽笛声，接着又是一片寂静。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-014",
+   "origin": "textbook",
+   "prompt": "远处的几座灯塔在闪烁着微弱的光芒。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "远处的"},
+    {"id": "c1", "text": "几座"},
+    {"id": "c2", "text": "灯塔"},
+    {"id": "c3", "text": "在"},
+    {"id": "c4", "text": "闪烁着"},
+    {"id": "c5", "text": "微弱的"},
+    {"id": "c6", "text": "光芒"}
+   ],
+   "answers": ["灯塔闪烁着光芒。", "灯塔在闪烁着光芒。"],
+   "explanation": "删去：远处的、几座、在、微弱的。留下主干：灯塔闪烁着光芒。（写成“灯塔在闪烁着光芒。”也对）。",
+   "source": {
+    "lesson": "牧场之国",
+    "original": "沉睡的牲畜，无声的低地，漆黑的夜晚，远处的几座灯塔在闪烁着微弱的光芒。",
+    "type": "据课文改写",
+    "label": "《牧场之国》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "沉睡的牲畜，无声的低地，漆黑的夜晚，远处的几座灯塔在闪烁着微弱的光芒。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-015",
+   "origin": "textbook",
+   "prompt": "运河之中，装满奶桶的船只在舒缓平稳地行驶。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "运河之中"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "装满奶桶的"},
+    {"id": "c3", "text": "船只"},
+    {"id": "c4", "text": "在"},
+    {"id": "c5", "text": "舒缓平稳地"},
+    {"id": "c6", "text": "行驶"}
+   ],
+   "answers": ["船只行驶。", "船只在行驶。"],
+   "explanation": "删去：运河之中、装满奶桶的、在、舒缓平稳地。留下主干：船只行驶。（写成“船只在行驶。”也对）。",
+   "source": {
+    "lesson": "牧场之国",
+    "original": "运河之中，装满奶桶的船只在舒缓平稳地行驶。",
+    "type": "课文原句",
+    "label": "《牧场之国》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "运河之中，装满奶桶的船只在舒缓平稳地行驶。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-016",
+   "origin": "textbook",
+   "prompt": "最后一抹晚霞也渐渐消失了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "最后一抹"},
+    {"id": "c1", "text": "晚霞"},
+    {"id": "c2", "text": "也"},
+    {"id": "c3", "text": "渐渐"},
+    {"id": "c4", "text": "消失了"}
+   ],
+   "answers": ["晚霞消失了。"],
+   "explanation": "删去：最后一抹、也、渐渐。留下主干：晚霞消失了。。",
+   "source": {
+    "lesson": "牧场之国",
+    "original": "最后一抹晚霞也渐渐消失了，整个天地都暗了下来。",
+    "type": "据课文改写",
+    "label": "《牧场之国》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "最后一抹晚霞也渐渐消失了，整个天地都暗了下来。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-017",
+   "origin": "textbook",
+   "prompt": "满载着一罐一罐牛奶的汽车、火车，不停地开往城市。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "满载着一罐一罐牛奶的"},
+    {"id": "c1", "text": "汽车、火车"},
+    {"id": "c2", "text": "，"},
+    {"id": "c3", "text": "不停地"},
+    {"id": "c4", "text": "开往"},
+    {"id": "c5", "text": "城市"}
+   ],
+   "answers": ["汽车、火车开往城市。"],
+   "explanation": "删去：满载着一罐一罐牛奶的、不停地。留下主干：汽车、火车开往城市。。",
+   "source": {
+    "lesson": "牧场之国",
+    "original": "满载着一罐一罐牛奶的汽车、火车，不停地开往城市。",
+    "type": "课文原句",
+    "label": "《牧场之国》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "满载着一罐一罐牛奶的汽车、火车，不停地开往城市。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-018",
+   "origin": "textbook",
+   "prompt": "九月的开罗是金色的。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "九月的"}, {"id": "c1", "text": "开罗"}, {"id": "c2", "text": "是"}, {"id": "c3", "text": "金色的"}],
+   "answers": ["开罗是金色的。"],
+   "explanation": "删去：九月的。留下主干：开罗是金色的。。",
+   "source": {
+    "lesson": "金字塔夕照",
+    "original": "九月的开罗是金色的。",
+    "type": "课文原句",
+    "label": "《金字塔夕照》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "九月的开罗是金色的。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-019",
+   "origin": "textbook",
+   "prompt": "孙膑是齐国大将田忌的门客。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "孙膑"},
+    {"id": "c1", "text": "是"},
+    {"id": "c2", "text": "齐国大将田忌的"},
+    {"id": "c3", "text": "门客"}
+   ],
+   "answers": ["孙膑是门客。"],
+   "explanation": "删去：齐国大将田忌的。留下主干：孙膑是门客。。",
+   "source": {
+    "lesson": "田忌赛马",
+    "original": "孙膑是齐国大将田忌的门客，田忌对他非常赏识。",
+    "type": "据课文改写",
+    "label": "《田忌赛马》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "孙膑是齐国大将田忌的门客，田忌对他非常赏识。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-020",
+   "origin": "textbook",
+   "prompt": "田忌经常同齐威王及贵族们赛马。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "田忌"},
+    {"id": "c1", "text": "经常"},
+    {"id": "c2", "text": "同齐威王及贵族们"},
+    {"id": "c3", "text": "赛马"}
+   ],
+   "answers": ["田忌赛马。"],
+   "explanation": "删去：经常、同齐威王及贵族们。留下主干：田忌赛马。。",
+   "source": {
+    "lesson": "田忌赛马",
+    "original": "田忌经常同齐威王及贵族们赛马。",
+    "type": "课文原句",
+    "label": "《田忌赛马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "田忌经常同齐威王及贵族们赛马。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-021",
+   "origin": "textbook",
+   "prompt": "故乡的梅花又开了。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "故乡的"}, {"id": "c1", "text": "梅花"}, {"id": "c2", "text": "又"}, {"id": "c3", "text": "开了"}],
+   "answers": ["梅花开了。"],
+   "explanation": "删去：故乡的、又。留下主干：梅花开了。。",
+   "source": {
+    "lesson": "梅花魂",
+    "original": "故乡的梅花又开了。",
+    "type": "课文原句",
+    "label": "《梅花魂》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "故乡的梅花又开了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-022",
+   "origin": "textbook",
+   "prompt": "老人正躺在藤椅上。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "老人"}, {"id": "c1", "text": "正"}, {"id": "c2", "text": "躺在藤椅上"}],
+   "answers": ["老人躺在藤椅上。"],
+   "explanation": "删去：正。留下主干：老人躺在藤椅上。。",
+   "source": {
+    "lesson": "梅花魂",
+    "original": "我跑进外祖父的书房，老人正躺在藤椅上。",
+    "type": "据课文改写",
+    "label": "《梅花魂》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "我跑进外祖父的书房，老人正躺在藤椅上。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-023",
+   "origin": "textbook",
+   "prompt": "离别的前一天早上，外祖父早早地起了床。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "离别的前一天早上"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "外祖父"},
+    {"id": "c3", "text": "早早地"},
+    {"id": "c4", "text": "起了床"}
+   ],
+   "answers": ["外祖父起了床。"],
+   "explanation": "删去：离别的前一天早上、早早地。留下主干：外祖父起了床。。",
+   "source": {
+    "lesson": "梅花魂",
+    "original": "离别的前一天早上，外祖父早早地起了床，把我叫到书房里，郑重地递给我一卷白杭绸包着的东西。",
+    "type": "据课文改写",
+    "label": "《梅花魂》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "离别的前一天早上，外祖父早早地起了床，把我叫到书房里，郑重地递给我一卷白杭绸包着的东西。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-024",
+   "origin": "textbook",
+   "prompt": "蜜蜂则嗡嗡地飞着。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "蜜蜂"}, {"id": "c1", "text": "则"}, {"id": "c2", "text": "嗡嗡地"}, {"id": "c3", "text": "飞着"}],
+   "answers": ["蜜蜂飞着。"],
+   "explanation": "删去：则、嗡嗡地。留下主干：蜜蜂飞着。。",
+   "source": {
+    "lesson": "祖父的园子",
+    "original": "蜜蜂则嗡嗡地飞着，满身绒毛，落到一朵花上，胖乎乎，圆滚滚，就像一个小毛球似的不动了。",
+    "type": "据课文改写",
+    "label": "《祖父的园子》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "蜜蜂则嗡嗡地飞着，满身绒毛，落到一朵花上，胖乎乎，圆滚滚，就像一个小毛球似的不动了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-025",
+   "origin": "textbook",
+   "prompt": "一只大蜻蜓从旁边飞过。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一只"},
+    {"id": "c1", "text": "大"},
+    {"id": "c2", "text": "蜻蜓"},
+    {"id": "c3", "text": "从旁边"},
+    {"id": "c4", "text": "飞过"}
+   ],
+   "answers": ["蜻蜓飞过。"],
+   "explanation": "删去：一只、大、从旁边。留下主干：蜻蜓飞过。。",
+   "source": {
+    "lesson": "祖父的园子",
+    "original": "黄瓜还没有吃完，我又看见一只大蜻蜓从旁边飞过，于是丢下黄瓜又去追蜻蜓了。",
+    "type": "据课文改写",
+    "label": "《祖父的园子》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "黄瓜还没有吃完，我又看见一只大蜻蜓从旁边飞过，于是丢下黄瓜又去追蜻蜓了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-026",
+   "origin": "textbook",
+   "prompt": "成群的知了飞落下来。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "成群的"}, {"id": "c1", "text": "知了"}, {"id": "c2", "text": "飞落下来"}],
+   "answers": ["知了飞落下来。"],
+   "explanation": "删去：成群的。留下主干：知了飞落下来。。",
+   "source": {
+    "lesson": "月是故乡明",
+    "original": "有时候在古柳下面点起篝火，然后上树一摇，成群的知了飞落下来，比白天用嚼烂的麦粒去粘要容易得多。",
+    "type": "据课文改写",
+    "label": "《月是故乡明》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "有时候在古柳下面点起篝火，然后上树一摇，成群的知了飞落下来，比白天用嚼烂的麦粒去粘要容易得多。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-027",
+   "origin": "textbook",
+   "prompt": "船两边的草把子上都插满了箭。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "船两边的"},
+    {"id": "c1", "text": "草把子上"},
+    {"id": "c2", "text": "都"},
+    {"id": "c3", "text": "插满了"},
+    {"id": "c4", "text": "箭"}
+   ],
+   "answers": ["草把子上插满了箭。"],
+   "explanation": "删去：船两边的、都。留下主干：草把子上插满了箭。。",
+   "source": {
+    "lesson": "草船借箭",
+    "original": "船两边的草把子上都插满了箭。",
+    "type": "课文原句",
+    "label": "《草船借箭》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "船两边的草把子上都插满了箭。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-028",
+   "origin": "textbook",
+   "prompt": "周瑜派来搬箭的五百个军士已经等在江边了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "周瑜派来搬箭的"},
+    {"id": "c1", "text": "五百个"},
+    {"id": "c2", "text": "军士"},
+    {"id": "c3", "text": "已经"},
+    {"id": "c4", "text": "等在江边了"}
+   ],
+   "answers": ["军士等在江边了。"],
+   "explanation": "删去：周瑜派来搬箭的、五百个、已经。留下主干：军士等在江边了。。",
+   "source": {
+    "lesson": "草船借箭",
+    "original": "二十条船靠岸的时候，周瑜派来搬箭的五百个军士已经等在江边了。",
+    "type": "据课文改写",
+    "label": "《草船借箭》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "二十条船靠岸的时候，周瑜派来搬箭的五百个军士已经等在江边了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-029",
+   "origin": "textbook",
+   "prompt": "武松读了印信榜文。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "武松"}, {"id": "c1", "text": "读了"}, {"id": "c2", "text": "印信"}, {"id": "c3", "text": "榜文"}],
+   "answers": ["武松读了榜文。"],
+   "explanation": "删去：印信。留下主干：武松读了榜文。。",
+   "source": {
+    "lesson": "景阳冈",
+    "original": "武松读了印信榜文，方知端的有虎。",
+    "type": "据课文改写",
+    "label": "《景阳冈》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "武松读了印信榜文，方知端的有虎。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-030",
+   "origin": "textbook",
+   "prompt": "沃克医生熟练地打开病人右眼上的绷带。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "沃克医生"},
+    {"id": "c1", "text": "熟练地"},
+    {"id": "c2", "text": "打开"},
+    {"id": "c3", "text": "病人右眼上的"},
+    {"id": "c4", "text": "绷带"}
+   ],
+   "answers": ["沃克医生打开绷带。"],
+   "explanation": "删去：熟练地、病人右眼上的。留下主干：沃克医生打开绷带。。",
+   "source": {
+    "lesson": "军神",
+    "original": "沃克医生站起身，熟练地打开病人右眼上的绷带。",
+    "type": "据课文改写",
+    "label": "《军神》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "沃克医生站起身，熟练地打开病人右眼上的绷带。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-031",
+   "origin": "textbook",
+   "prompt": "崭新的白床单居然被抓破了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "崭新的"},
+    {"id": "c1", "text": "白"},
+    {"id": "c2", "text": "床单"},
+    {"id": "c3", "text": "居然"},
+    {"id": "c4", "text": "被抓破了"}
+   ],
+   "answers": ["床单被抓破了。"],
+   "explanation": "删去：崭新的、白、居然。留下主干：床单被抓破了。。",
+   "source": {
+    "lesson": "军神",
+    "original": "他越来越使劲，崭新的白床单居然被抓破了。",
+    "type": "据课文改写",
+    "label": "《军神》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "他越来越使劲，崭新的白床单居然被抓破了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-032",
+   "origin": "textbook",
+   "prompt": "毛主席黯然的目光转向窗外。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "毛主席"},
+    {"id": "c1", "text": "黯然的"},
+    {"id": "c2", "text": "目光"},
+    {"id": "c3", "text": "转向窗外"}
+   ],
+   "answers": ["目光转向窗外。"],
+   "explanation": "删去：毛主席、黯然的。留下主干：目光转向窗外。。",
+   "source": {
+    "lesson": "青山处处埋忠骨",
+    "original": "毛主席黯然的目光转向窗外，右手指指写字台，示意秘书将记录稿放在上面。",
+    "type": "据课文改写",
+    "label": "《青山处处埋忠骨》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "毛主席黯然的目光转向窗外，右手指指写字台，示意秘书将记录稿放在上面。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-033",
+   "origin": "textbook",
+   "prompt": "小胖墩儿也是个摔跤的惯手。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小胖墩儿"},
+    {"id": "c1", "text": "也"},
+    {"id": "c2", "text": "是"},
+    {"id": "c3", "text": "个"},
+    {"id": "c4", "text": "摔跤的"},
+    {"id": "c5", "text": "惯手"}
+   ],
+   "answers": ["小胖墩儿是惯手。"],
+   "explanation": "删去：也、个、摔跤的。留下主干：小胖墩儿是惯手。。",
+   "source": {
+    "lesson": "摔跤",
+    "original": "可是小胖墩儿也是个摔跤的惯手，塌着腰，合了裆，鼓着眼珠子，不露一点儿破绽。",
+    "type": "据课文改写",
+    "label": "《摔跤》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "可是小胖墩儿也是个摔跤的惯手，塌着腰，合了裆，鼓着眼珠子，不露一点儿破绽。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-034",
+   "origin": "textbook",
+   "prompt": "小艇穿过一座座形式不同的石桥。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小艇"},
+    {"id": "c1", "text": "穿过"},
+    {"id": "c2", "text": "一座座"},
+    {"id": "c3", "text": "形式不同的"},
+    {"id": "c4", "text": "石桥"}
+   ],
+   "answers": ["小艇穿过石桥。"],
+   "explanation": "删去：一座座、形式不同的。留下主干：小艇穿过石桥。。",
+   "source": {
+    "lesson": "威尼斯的小艇",
+    "original": "小艇穿过一座座形式不同的石桥。",
+    "type": "课文原句",
+    "label": "《威尼斯的小艇》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小艇穿过一座座形式不同的石桥。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-035",
+   "origin": "textbook",
+   "prompt": "商人夹了大包的货物。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "商人"}, {"id": "c1", "text": "夹了"}, {"id": "c2", "text": "大包的"}, {"id": "c3", "text": "货物"}],
+   "answers": ["商人夹了货物。"],
+   "explanation": "删去：大包的。留下主干：商人夹了货物。。",
+   "source": {
+    "lesson": "威尼斯的小艇",
+    "original": "商人夹了大包的货物，匆匆走下小艇，沿河做生意。",
+    "type": "据课文改写",
+    "label": "《威尼斯的小艇》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "商人夹了大包的货物，匆匆走下小艇，沿河做生意。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-036",
+   "origin": "textbook",
+   "prompt": "青年妇女在小艇里高声谈笑。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "青年"},
+    {"id": "c1", "text": "妇女"},
+    {"id": "c2", "text": "在小艇里"},
+    {"id": "c3", "text": "高声"},
+    {"id": "c4", "text": "谈笑"}
+   ],
+   "answers": ["妇女谈笑。"],
+   "explanation": "删去：青年、在小艇里、高声。留下主干：妇女谈笑。。",
+   "source": {
+    "lesson": "威尼斯的小艇",
+    "original": "青年妇女在小艇里高声谈笑。",
+    "type": "课文原句",
+    "label": "《威尼斯的小艇》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "青年妇女在小艇里高声谈笑。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-037",
+   "origin": "textbook",
+   "prompt": "尼罗河被称为埃及的母亲河。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "尼罗河"},
+    {"id": "c1", "text": "被称为"},
+    {"id": "c2", "text": "埃及的"},
+    {"id": "c3", "text": "母亲河"}
+   ],
+   "answers": ["尼罗河被称为母亲河。"],
+   "explanation": "删去：埃及的。留下主干：尼罗河被称为母亲河。。",
+   "source": {
+    "lesson": "不可思议的金字塔",
+    "original": "◇尼罗河被称为埃及的母亲河。",
+    "type": "据课文改写",
+    "label": "《不可思议的金字塔》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "◇尼罗河被称为埃及的母亲河。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-038",
+   "origin": "textbook",
+   "prompt": "古埃及人掌握了精湛的造船技术。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "古埃及人"},
+    {"id": "c1", "text": "掌握了"},
+    {"id": "c2", "text": "精湛的"},
+    {"id": "c3", "text": "造船"},
+    {"id": "c4", "text": "技术"}
+   ],
+   "answers": ["古埃及人掌握了技术。"],
+   "explanation": "删去：精湛的、造船。留下主干：古埃及人掌握了技术。。",
+   "source": {
+    "lesson": "不可思议的金字塔",
+    "original": "◇古埃及人掌握了精湛的造船技术，这些船能在尼罗河上航行。",
+    "type": "据课文改写",
+    "label": "《不可思议的金字塔》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "◇古埃及人掌握了精湛的造船技术，这些船能在尼罗河上航行。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-039",
+   "origin": "textbook",
+   "prompt": "在尼罗河的上游，考古学家发现了古埃及人的采石场遗迹。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "在尼罗河的上游"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "考古学家"},
+    {"id": "c3", "text": "发现了"},
+    {"id": "c4", "text": "古埃及人的"},
+    {"id": "c5", "text": "采石场"},
+    {"id": "c6", "text": "遗迹"}
+   ],
+   "answers": ["考古学家发现了遗迹。"],
+   "explanation": "删去：在尼罗河的上游、古埃及人的、采石场。留下主干：考古学家发现了遗迹。。",
+   "source": {
+    "lesson": "不可思议的金字塔",
+    "original": "◇在尼罗河的上游，考古学家发现了古埃及人的采石场遗迹。",
+    "type": "据课文改写",
+    "label": "《不可思议的金字塔》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "◇在尼罗河的上游，考古学家发现了古埃及人的采石场遗迹。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-040",
+   "origin": "textbook",
+   "prompt": "孩子纵身从横木上跳了下来。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "孩子"},
+    {"id": "c1", "text": "纵身"},
+    {"id": "c2", "text": "从横木上"},
+    {"id": "c3", "text": "跳了下来"}
+   ],
+   "answers": ["孩子跳了下来。"],
+   "explanation": "删去：纵身、从横木上。留下主干：孩子跳了下来。。",
+   "source": {
+    "lesson": "跳水",
+    "original": "孩子纵身从横木上跳了下来。",
+    "type": "课文原句",
+    "label": "《跳水》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "孩子纵身从横木上跳了下来。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-041",
+   "origin": "textbook",
+   "prompt": "风撩乱了老人平日梳理得整整齐齐的银发。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "风"},
+    {"id": "c1", "text": "撩乱了"},
+    {"id": "c2", "text": "老人平日梳理得整整齐齐的"},
+    {"id": "c3", "text": "银发"}
+   ],
+   "answers": ["风撩乱了银发。"],
+   "explanation": "删去：老人平日梳理得整整齐齐的。留下主干：风撩乱了银发。。",
+   "source": {
+    "lesson": "梅花魂",
+    "original": "风撩乱了老人平日梳理得整整齐齐的银发，我觉得外祖父一下子衰老了许多。",
+    "type": "据课文改写",
+    "label": "《梅花魂》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "风撩乱了老人平日梳理得整整齐齐的银发，我觉得外祖父一下子衰老了许多。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-042",
+   "origin": "textbook",
+   "prompt": "签过字的电报记录被放在了枕头上。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "签过字的"}, {"id": "c1", "text": "电报记录"}, {"id": "c2", "text": "被放在了枕头上"}],
+   "answers": ["电报记录被放在了枕头上。"],
+   "explanation": "删去：签过字的。留下主干：电报记录被放在了枕头上。。",
+   "source": {
+    "lesson": "青山处处埋忠骨",
+    "original": "毛主席已经出去了，签过字的电报记录被放在了枕头上，下面是被泪水打湿的枕巾。",
+    "type": "据课文改写",
+    "label": "《青山处处埋忠骨》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "毛主席已经出去了，签过字的电报记录被放在了枕头上，下面是被泪水打湿的枕巾。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-043",
+   "origin": "textbook",
+   "prompt": "沃克医生的眉毛扬了起来。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "沃克医生的"}, {"id": "c1", "text": "眉毛"}, {"id": "c2", "text": "扬了起来"}],
+   "answers": ["眉毛扬了起来。"],
+   "explanation": "删去：沃克医生的。留下主干：眉毛扬了起来。。",
+   "source": {
+    "lesson": "军神",
+    "original": "沃克医生的眉毛扬了起来，他走进手术室，生气地说：“年轻人，在这儿要听医生的指挥！”",
+    "type": "据课文改写",
+    "label": "《军神》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "沃克医生的眉毛扬了起来，他走进手术室，生气地说：“年轻人，在这儿要听医生的指挥！”"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "sx-044",
+   "origin": "extension",
+   "prompt": "美丽的蝴蝶在花丛中翩翩起舞。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "美丽的"},
+    {"id": "c1", "text": "蝴蝶"},
+    {"id": "c2", "text": "在花丛中"},
+    {"id": "c3", "text": "翩翩"},
+    {"id": "c4", "text": "起舞"}
+   ],
+   "answers": ["蝴蝶起舞。"],
+   "explanation": "删去：美丽的、在花丛中、翩翩。留下主干：蝴蝶起舞。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-045",
+   "origin": "extension",
+   "prompt": "勤劳的农民伯伯在田里辛苦地插秧。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "勤劳的"},
+    {"id": "c1", "text": "农民伯伯"},
+    {"id": "c2", "text": "在田里"},
+    {"id": "c3", "text": "辛苦地"},
+    {"id": "c4", "text": "插秧"}
+   ],
+   "answers": ["农民伯伯插秧。"],
+   "explanation": "删去：勤劳的、在田里、辛苦地。留下主干：农民伯伯插秧。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-046",
+   "origin": "extension",
+   "prompt": "一群活泼的孩子在操场上快乐地踢足球。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一群"},
+    {"id": "c1", "text": "活泼的"},
+    {"id": "c2", "text": "孩子"},
+    {"id": "c3", "text": "在操场上"},
+    {"id": "c4", "text": "快乐地"},
+    {"id": "c5", "text": "踢足球"}
+   ],
+   "answers": ["孩子踢足球。"],
+   "explanation": "删去：一群、活泼的、在操场上、快乐地。留下主干：孩子踢足球。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-047",
+   "origin": "extension",
+   "prompt": "我家的小花猫懒洋洋地躺在阳台上。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我家的"},
+    {"id": "c1", "text": "小花猫"},
+    {"id": "c2", "text": "懒洋洋地"},
+    {"id": "c3", "text": "躺在阳台上"}
+   ],
+   "answers": ["小花猫躺在阳台上。"],
+   "explanation": "删去：我家的、懒洋洋地。留下主干：小花猫躺在阳台上。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-048",
+   "origin": "extension",
+   "prompt": "清澈的小溪欢快地流过村庄。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "清澈的"},
+    {"id": "c1", "text": "小溪"},
+    {"id": "c2", "text": "欢快地"},
+    {"id": "c3", "text": "流过"},
+    {"id": "c4", "text": "村庄"}
+   ],
+   "answers": ["小溪流过村庄。"],
+   "explanation": "删去：清澈的、欢快地。留下主干：小溪流过村庄。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-049",
+   "origin": "extension",
+   "prompt": "妈妈给我买了一本有趣的故事书。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "妈妈"},
+    {"id": "c1", "text": "给我"},
+    {"id": "c2", "text": "买了"},
+    {"id": "c3", "text": "一本"},
+    {"id": "c4", "text": "有趣的"},
+    {"id": "c5", "text": "故事书"}
+   ],
+   "answers": ["妈妈买了故事书。"],
+   "explanation": "删去：给我、一本、有趣的。留下主干：妈妈买了故事书。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-050",
+   "origin": "extension",
+   "prompt": "老师耐心地讲解着这道难题。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "老师"},
+    {"id": "c1", "text": "耐心地"},
+    {"id": "c2", "text": "讲解着"},
+    {"id": "c3", "text": "这道"},
+    {"id": "c4", "text": "难题"}
+   ],
+   "answers": ["老师讲解着难题。"],
+   "explanation": "删去：耐心地、这道。留下主干：老师讲解着难题。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-051",
+   "origin": "extension",
+   "prompt": "金黄的稻谷在秋风中轻轻摇摆。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "金黄的"},
+    {"id": "c1", "text": "稻谷"},
+    {"id": "c2", "text": "在秋风中"},
+    {"id": "c3", "text": "轻轻"},
+    {"id": "c4", "text": "摇摆"}
+   ],
+   "answers": ["稻谷摇摆。"],
+   "explanation": "删去：金黄的、在秋风中、轻轻。留下主干：稻谷摇摆。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-052",
+   "origin": "extension",
+   "prompt": "火红的太阳从东方慢慢升起。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "火红的"},
+    {"id": "c1", "text": "太阳"},
+    {"id": "c2", "text": "从东方"},
+    {"id": "c3", "text": "慢慢"},
+    {"id": "c4", "text": "升起"}
+   ],
+   "answers": ["太阳升起。"],
+   "explanation": "删去：火红的、从东方、慢慢。留下主干：太阳升起。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-053",
+   "origin": "extension",
+   "prompt": "我们班的同学都积极参加了学校的运动会。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我们班的"},
+    {"id": "c1", "text": "同学"},
+    {"id": "c2", "text": "都"},
+    {"id": "c3", "text": "积极"},
+    {"id": "c4", "text": "参加了"},
+    {"id": "c5", "text": "学校的"},
+    {"id": "c6", "text": "运动会"}
+   ],
+   "answers": ["同学参加了运动会。"],
+   "explanation": "删去：我们班的、都、积极、学校的。留下主干：同学参加了运动会。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-054",
+   "origin": "extension",
+   "prompt": "爷爷戴着老花镜认真地看报纸。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "爷爷"},
+    {"id": "c1", "text": "戴着老花镜"},
+    {"id": "c2", "text": "认真地"},
+    {"id": "c3", "text": "看"},
+    {"id": "c4", "text": "报纸"}
+   ],
+   "answers": ["爷爷看报纸。"],
+   "explanation": "删去：戴着老花镜、认真地。留下主干：爷爷看报纸。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-055",
+   "origin": "extension",
+   "prompt": "一阵凉爽的秋风吹走了夏天的炎热。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一阵"},
+    {"id": "c1", "text": "凉爽的"},
+    {"id": "c2", "text": "秋风"},
+    {"id": "c3", "text": "吹走了"},
+    {"id": "c4", "text": "夏天的"},
+    {"id": "c5", "text": "炎热"}
+   ],
+   "answers": ["秋风吹走了炎热。"],
+   "explanation": "删去：一阵、凉爽的、夏天的。留下主干：秋风吹走了炎热。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-056",
+   "origin": "extension",
+   "prompt": "高大的白杨树笔直地站在路边。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "高大的"},
+    {"id": "c1", "text": "白杨树"},
+    {"id": "c2", "text": "笔直地"},
+    {"id": "c3", "text": "站在路边"}
+   ],
+   "answers": ["白杨树站在路边。"],
+   "explanation": "删去：高大的、笔直地。留下主干：白杨树站在路边。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-057",
+   "origin": "extension",
+   "prompt": "校园里的桂花散发出阵阵清香。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "校园里的"},
+    {"id": "c1", "text": "桂花"},
+    {"id": "c2", "text": "散发出"},
+    {"id": "c3", "text": "阵阵"},
+    {"id": "c4", "text": "清香"}
+   ],
+   "answers": ["桂花散发出清香。"],
+   "explanation": "删去：校园里的、阵阵。留下主干：桂花散发出清香。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-058",
+   "origin": "extension",
+   "prompt": "小明的作文获得了全校一等奖。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小明的"},
+    {"id": "c1", "text": "作文"},
+    {"id": "c2", "text": "获得了"},
+    {"id": "c3", "text": "全校"},
+    {"id": "c4", "text": "一等奖"}
+   ],
+   "answers": ["作文获得了一等奖。"],
+   "explanation": "删去：小明的、全校。留下主干：作文获得了一等奖。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-059",
+   "origin": "extension",
+   "prompt": "天空中飘着几朵洁白的云。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "天空中"},
+    {"id": "c1", "text": "飘着"},
+    {"id": "c2", "text": "几朵"},
+    {"id": "c3", "text": "洁白的"},
+    {"id": "c4", "text": "云"}
+   ],
+   "answers": ["天空中飘着云。"],
+   "explanation": "删去：几朵、洁白的。留下主干：天空中飘着云。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-060",
+   "origin": "extension",
+   "prompt": "那只受伤的小鸟没有飞走。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那只"},
+    {"id": "c1", "text": "受伤的"},
+    {"id": "c2", "text": "小鸟"},
+    {"id": "c3", "text": "没有"},
+    {"id": "c4", "text": "飞走"}
+   ],
+   "answers": ["小鸟没有飞走。"],
+   "explanation": "删去：那只、受伤的。留下主干：小鸟没有飞走。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-061",
+   "origin": "extension",
+   "prompt": "粗心的小华没有按时完成作业。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "粗心的"},
+    {"id": "c1", "text": "小华"},
+    {"id": "c2", "text": "没有"},
+    {"id": "c3", "text": "按时"},
+    {"id": "c4", "text": "完成"},
+    {"id": "c5", "text": "作业"}
+   ],
+   "answers": ["小华没有完成作业。"],
+   "explanation": "删去：粗心的、按时。留下主干：小华没有完成作业。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-062",
+   "origin": "extension",
+   "prompt": "一位白发苍苍的老人慢慢地走进了公园。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一位"},
+    {"id": "c1", "text": "白发苍苍的"},
+    {"id": "c2", "text": "老人"},
+    {"id": "c3", "text": "慢慢地"},
+    {"id": "c4", "text": "走进了"},
+    {"id": "c5", "text": "公园"}
+   ],
+   "answers": ["老人走进了公园。"],
+   "explanation": "删去：一位、白发苍苍的、慢慢地。留下主干：老人走进了公园。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-063",
+   "origin": "extension",
+   "prompt": "闪闪的星星挂在深蓝色的夜空中。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "闪闪的"},
+    {"id": "c1", "text": "星星"},
+    {"id": "c2", "text": "挂在"},
+    {"id": "c3", "text": "深蓝色的"},
+    {"id": "c4", "text": "夜空中"}
+   ],
+   "answers": ["星星挂在夜空中。"],
+   "explanation": "删去：闪闪的、深蓝色的。留下主干：星星挂在夜空中。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-064",
+   "origin": "extension",
+   "prompt": "小松鼠在树枝间灵活地跳来跳去。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小松鼠"},
+    {"id": "c1", "text": "在树枝间"},
+    {"id": "c2", "text": "灵活地"},
+    {"id": "c3", "text": "跳来跳去"}
+   ],
+   "answers": ["小松鼠跳来跳去。"],
+   "explanation": "删去：在树枝间、灵活地。留下主干：小松鼠跳来跳去。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-065",
+   "origin": "extension",
+   "prompt": "勇敢的消防员迅速冲进了着火的大楼。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "勇敢的"},
+    {"id": "c1", "text": "消防员"},
+    {"id": "c2", "text": "迅速"},
+    {"id": "c3", "text": "冲进了"},
+    {"id": "c4", "text": "着火的"},
+    {"id": "c5", "text": "大楼"}
+   ],
+   "answers": ["消防员冲进了大楼。"],
+   "explanation": "删去：勇敢的、迅速、着火的。留下主干：消防员冲进了大楼。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-066",
+   "origin": "extension",
+   "prompt": "春天的田野上开满了金黄的油菜花。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "春天的"},
+    {"id": "c1", "text": "田野上"},
+    {"id": "c2", "text": "开满了"},
+    {"id": "c3", "text": "金黄的"},
+    {"id": "c4", "text": "油菜花"}
+   ],
+   "answers": ["田野上开满了油菜花。"],
+   "explanation": "删去：春天的、金黄的。留下主干：田野上开满了油菜花。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-067",
+   "origin": "extension",
+   "prompt": "我们学校的图书馆有很多有趣的图书。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我们学校的"},
+    {"id": "c1", "text": "图书馆"},
+    {"id": "c2", "text": "有"},
+    {"id": "c3", "text": "很多"},
+    {"id": "c4", "text": "有趣的"},
+    {"id": "c5", "text": "图书"}
+   ],
+   "answers": ["图书馆有图书。"],
+   "explanation": "删去：我们学校的、很多、有趣的。留下主干：图书馆有图书。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-068",
+   "origin": "extension",
+   "prompt": "一只可爱的小狗在门口摇着尾巴。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一只"},
+    {"id": "c1", "text": "可爱的"},
+    {"id": "c2", "text": "小狗"},
+    {"id": "c3", "text": "在门口"},
+    {"id": "c4", "text": "摇着"},
+    {"id": "c5", "text": "尾巴"}
+   ],
+   "answers": ["小狗摇着尾巴。"],
+   "explanation": "删去：一只、可爱的、在门口。留下主干：小狗摇着尾巴。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-069",
+   "origin": "extension",
+   "prompt": "那个穿红衣服的小女孩唱了一首动听的歌。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那个"},
+    {"id": "c1", "text": "穿红衣服的"},
+    {"id": "c2", "text": "小女孩"},
+    {"id": "c3", "text": "唱了"},
+    {"id": "c4", "text": "一首"},
+    {"id": "c5", "text": "动听的"},
+    {"id": "c6", "text": "歌"}
+   ],
+   "answers": ["小女孩唱了歌。"],
+   "explanation": "删去：那个、穿红衣服的、一首、动听的。留下主干：小女孩唱了歌。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-070",
+   "origin": "extension",
+   "prompt": "辛勤的园丁精心地照料着花园里的花草。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "辛勤的"},
+    {"id": "c1", "text": "园丁"},
+    {"id": "c2", "text": "精心地"},
+    {"id": "c3", "text": "照料着"},
+    {"id": "c4", "text": "花园里的"},
+    {"id": "c5", "text": "花草"}
+   ],
+   "answers": ["园丁照料着花草。"],
+   "explanation": "删去：辛勤的、精心地、花园里的。留下主干：园丁照料着花草。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-071",
+   "origin": "extension",
+   "prompt": "天真的孩子们在雪地里堆了一个大雪人。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "天真的"},
+    {"id": "c1", "text": "孩子们"},
+    {"id": "c2", "text": "在雪地里"},
+    {"id": "c3", "text": "堆了"},
+    {"id": "c4", "text": "一个"},
+    {"id": "c5", "text": "大"},
+    {"id": "c6", "text": "雪人"}
+   ],
+   "answers": ["孩子们堆了雪人。"],
+   "explanation": "删去：天真的、在雪地里、一个、大。留下主干：孩子们堆了雪人。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-072",
+   "origin": "extension",
+   "prompt": "美丽的西湖吸引了很多中外游客。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "美丽的"},
+    {"id": "c1", "text": "西湖"},
+    {"id": "c2", "text": "吸引了"},
+    {"id": "c3", "text": "很多"},
+    {"id": "c4", "text": "中外"},
+    {"id": "c5", "text": "游客"}
+   ],
+   "answers": ["西湖吸引了游客。"],
+   "explanation": "删去：美丽的、很多、中外。留下主干：西湖吸引了游客。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-073",
+   "origin": "extension",
+   "prompt": "慈祥的奶奶给我讲了一个有趣的故事。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "慈祥的"},
+    {"id": "c1", "text": "奶奶"},
+    {"id": "c2", "text": "给我"},
+    {"id": "c3", "text": "讲了"},
+    {"id": "c4", "text": "一个"},
+    {"id": "c5", "text": "有趣的"},
+    {"id": "c6", "text": "故事"}
+   ],
+   "answers": ["奶奶讲了故事。"],
+   "explanation": "删去：慈祥的、给我、一个、有趣的。留下主干：奶奶讲了故事。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-074",
+   "origin": "extension",
+   "prompt": "一阵急促的铃声打破了教室的宁静。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一阵"},
+    {"id": "c1", "text": "急促的"},
+    {"id": "c2", "text": "铃声"},
+    {"id": "c3", "text": "打破了"},
+    {"id": "c4", "text": "教室的"},
+    {"id": "c5", "text": "宁静"}
+   ],
+   "answers": ["铃声打破了宁静。"],
+   "explanation": "删去：一阵、急促的、教室的。留下主干：铃声打破了宁静。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-075",
+   "origin": "extension",
+   "prompt": "碧绿的荷叶上滚动着晶莹的露珠。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "碧绿的"},
+    {"id": "c1", "text": "荷叶上"},
+    {"id": "c2", "text": "滚动着"},
+    {"id": "c3", "text": "晶莹的"},
+    {"id": "c4", "text": "露珠"}
+   ],
+   "answers": ["荷叶上滚动着露珠。"],
+   "explanation": "删去：碧绿的、晶莹的。留下主干：荷叶上滚动着露珠。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-076",
+   "origin": "extension",
+   "prompt": "那条弯弯曲曲的小路通向远处的村庄。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那条"},
+    {"id": "c1", "text": "弯弯曲曲的"},
+    {"id": "c2", "text": "小路"},
+    {"id": "c3", "text": "通向"},
+    {"id": "c4", "text": "远处的"},
+    {"id": "c5", "text": "村庄"}
+   ],
+   "answers": ["小路通向村庄。"],
+   "explanation": "删去：那条、弯弯曲曲的、远处的。留下主干：小路通向村庄。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-077",
+   "origin": "extension",
+   "prompt": "爸爸昨天从北京给我带回了一个精美的书包。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "爸爸"},
+    {"id": "c1", "text": "昨天"},
+    {"id": "c2", "text": "从北京"},
+    {"id": "c3", "text": "给我"},
+    {"id": "c4", "text": "带回了"},
+    {"id": "c5", "text": "一个"},
+    {"id": "c6", "text": "精美的"},
+    {"id": "c7", "text": "书包"}
+   ],
+   "answers": ["爸爸带回了书包。"],
+   "explanation": "删去：昨天、从北京、给我、一个、精美的。留下主干：爸爸带回了书包。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-078",
+   "origin": "extension",
+   "prompt": "机灵的小猴子偷偷地摘下了树上的桃子。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "机灵的"},
+    {"id": "c1", "text": "小猴子"},
+    {"id": "c2", "text": "偷偷地"},
+    {"id": "c3", "text": "摘下了"},
+    {"id": "c4", "text": "树上的"},
+    {"id": "c5", "text": "桃子"}
+   ],
+   "answers": ["小猴子摘下了桃子。"],
+   "explanation": "删去：机灵的、偷偷地、树上的。留下主干：小猴子摘下了桃子。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-079",
+   "origin": "extension",
+   "prompt": "鲜艳的五星红旗在操场上空高高飘扬。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "鲜艳的"},
+    {"id": "c1", "text": "五星红旗"},
+    {"id": "c2", "text": "在操场上空"},
+    {"id": "c3", "text": "高高"},
+    {"id": "c4", "text": "飘扬"}
+   ],
+   "answers": ["五星红旗飘扬。"],
+   "explanation": "删去：鲜艳的、在操场上空、高高。留下主干：五星红旗飘扬。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-080",
+   "origin": "extension",
+   "prompt": "一群大雁排着整齐的队伍飞向南方。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一群"},
+    {"id": "c1", "text": "大雁"},
+    {"id": "c2", "text": "排着整齐的队伍"},
+    {"id": "c3", "text": "飞向南方"}
+   ],
+   "answers": ["大雁飞向南方。"],
+   "explanation": "删去：一群、排着整齐的队伍。留下主干：大雁飞向南方。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-081",
+   "origin": "extension",
+   "prompt": "年轻的妈妈轻轻地哼着好听的摇篮曲。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "年轻的"},
+    {"id": "c1", "text": "妈妈"},
+    {"id": "c2", "text": "轻轻地"},
+    {"id": "c3", "text": "哼着"},
+    {"id": "c4", "text": "好听的"},
+    {"id": "c5", "text": "摇篮曲"}
+   ],
+   "answers": ["妈妈哼着摇篮曲。"],
+   "explanation": "删去：年轻的、轻轻地、好听的。留下主干：妈妈哼着摇篮曲。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-082",
+   "origin": "extension",
+   "prompt": "那位著名的科学家发明了一种新药。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那位"},
+    {"id": "c1", "text": "著名的"},
+    {"id": "c2", "text": "科学家"},
+    {"id": "c3", "text": "发明了"},
+    {"id": "c4", "text": "一种"},
+    {"id": "c5", "text": "新药"}
+   ],
+   "answers": ["科学家发明了新药。"],
+   "explanation": "删去：那位、著名的、一种。留下主干：科学家发明了新药。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-083",
+   "origin": "extension",
+   "prompt": "清晨，公园里的老人们在打太极拳。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "清晨"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "公园里的"},
+    {"id": "c3", "text": "老人们"},
+    {"id": "c4", "text": "在"},
+    {"id": "c5", "text": "打"},
+    {"id": "c6", "text": "太极拳"}
+   ],
+   "answers": ["老人们打太极拳。", "老人们在打太极拳。"],
+   "explanation": "删去：清晨、公园里的、在。留下主干：老人们打太极拳。（写成“老人们在打太极拳。”也对）。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-084",
+   "origin": "extension",
+   "prompt": "一场突如其来的大雨淋湿了我的衣服。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一场"},
+    {"id": "c1", "text": "突如其来的"},
+    {"id": "c2", "text": "大雨"},
+    {"id": "c3", "text": "淋湿了"},
+    {"id": "c4", "text": "我的"},
+    {"id": "c5", "text": "衣服"}
+   ],
+   "answers": ["大雨淋湿了衣服。"],
+   "explanation": "删去：一场、突如其来的、我的。留下主干：大雨淋湿了衣服。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-085",
+   "origin": "extension",
+   "prompt": "远处的山峰被白雾笼罩着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "远处的"},
+    {"id": "c1", "text": "山峰"},
+    {"id": "c2", "text": "被"},
+    {"id": "c3", "text": "白雾"},
+    {"id": "c4", "text": "笼罩着"}
+   ],
+   "answers": ["山峰被白雾笼罩着。"],
+   "explanation": "删去：远处的。留下主干：山峰被白雾笼罩着。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-086",
+   "origin": "extension",
+   "prompt": "那个调皮的男孩把玻璃打碎了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那个"},
+    {"id": "c1", "text": "调皮的"},
+    {"id": "c2", "text": "男孩"},
+    {"id": "c3", "text": "把"},
+    {"id": "c4", "text": "玻璃"},
+    {"id": "c5", "text": "打碎了"}
+   ],
+   "answers": ["男孩把玻璃打碎了。"],
+   "explanation": "删去：那个、调皮的。留下主干：男孩把玻璃打碎了。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-087",
+   "origin": "extension",
+   "prompt": "我们全班同学都非常喜欢这位年轻的语文老师。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我们全班"},
+    {"id": "c1", "text": "同学"},
+    {"id": "c2", "text": "都"},
+    {"id": "c3", "text": "非常"},
+    {"id": "c4", "text": "喜欢"},
+    {"id": "c5", "text": "这位"},
+    {"id": "c6", "text": "年轻的"},
+    {"id": "c7", "text": "语文"},
+    {"id": "c8", "text": "老师"}
+   ],
+   "answers": ["同学喜欢老师。"],
+   "explanation": "删去：我们全班、都、非常、这位、年轻的、语文。留下主干：同学喜欢老师。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-088",
+   "origin": "extension",
+   "prompt": "那只顽皮的小猫打翻了桌上的花瓶。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那只"},
+    {"id": "c1", "text": "顽皮的"},
+    {"id": "c2", "text": "小猫"},
+    {"id": "c3", "text": "打翻了"},
+    {"id": "c4", "text": "桌上的"},
+    {"id": "c5", "text": "花瓶"}
+   ],
+   "answers": ["小猫打翻了花瓶。"],
+   "explanation": "删去：那只、顽皮的、桌上的。留下主干：小猫打翻了花瓶。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-089",
+   "origin": "extension",
+   "prompt": "门前的小河静静地流淌着。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "门前的"}, {"id": "c1", "text": "小河"}, {"id": "c2", "text": "静静地"}, {"id": "c3", "text": "流淌着"}],
+   "answers": ["小河流淌着。"],
+   "explanation": "删去：门前的、静静地。留下主干：小河流淌着。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-090",
+   "origin": "extension",
+   "prompt": "嫩绿的小草从泥土里探出了头。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "嫩绿的"},
+    {"id": "c1", "text": "小草"},
+    {"id": "c2", "text": "从泥土里"},
+    {"id": "c3", "text": "探出了"},
+    {"id": "c4", "text": "头"}
+   ],
+   "answers": ["小草探出了头。"],
+   "explanation": "删去：嫩绿的、从泥土里。留下主干：小草探出了头。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-091",
+   "origin": "extension",
+   "prompt": "我们的祖国有着悠久的历史。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我们的"},
+    {"id": "c1", "text": "祖国"},
+    {"id": "c2", "text": "有着"},
+    {"id": "c3", "text": "悠久的"},
+    {"id": "c4", "text": "历史"}
+   ],
+   "answers": ["祖国有着历史。"],
+   "explanation": "删去：我们的、悠久的。留下主干：祖国有着历史。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-092",
+   "origin": "extension",
+   "prompt": "夜晚的城市亮起了五彩缤纷的灯光。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "夜晚的"},
+    {"id": "c1", "text": "城市"},
+    {"id": "c2", "text": "亮起了"},
+    {"id": "c3", "text": "五彩缤纷的"},
+    {"id": "c4", "text": "灯光"}
+   ],
+   "answers": ["城市亮起了灯光。"],
+   "explanation": "删去：夜晚的、五彩缤纷的。留下主干：城市亮起了灯光。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-093",
+   "origin": "extension",
+   "prompt": "认真的哥哥仔细地检查了一遍作业。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "认真的"},
+    {"id": "c1", "text": "哥哥"},
+    {"id": "c2", "text": "仔细地"},
+    {"id": "c3", "text": "检查了"},
+    {"id": "c4", "text": "一遍"},
+    {"id": "c5", "text": "作业"}
+   ],
+   "answers": ["哥哥检查了作业。"],
+   "explanation": "删去：认真的、仔细地、一遍。留下主干：哥哥检查了作业。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-094",
+   "origin": "extension",
+   "prompt": "外婆家门前那棵高大的槐树开满了白色的花。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "外婆家门前那棵"},
+    {"id": "c1", "text": "高大的"},
+    {"id": "c2", "text": "槐树"},
+    {"id": "c3", "text": "开满了"},
+    {"id": "c4", "text": "白色的"},
+    {"id": "c5", "text": "花"}
+   ],
+   "answers": ["槐树开满了花。"],
+   "explanation": "删去：外婆家门前那棵、高大的、白色的。留下主干：槐树开满了花。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-095",
+   "origin": "extension",
+   "prompt": "几只小麻雀在屋檐下叽叽喳喳地叫着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "几只"},
+    {"id": "c1", "text": "小麻雀"},
+    {"id": "c2", "text": "在屋檐下"},
+    {"id": "c3", "text": "叽叽喳喳地"},
+    {"id": "c4", "text": "叫着"}
+   ],
+   "answers": ["小麻雀叫着。"],
+   "explanation": "删去：几只、在屋檐下、叽叽喳喳地。留下主干：小麻雀叫着。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-096",
+   "origin": "extension",
+   "prompt": "天上的月亮静静地照着大地。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "天上的"},
+    {"id": "c1", "text": "月亮"},
+    {"id": "c2", "text": "静静地"},
+    {"id": "c3", "text": "照着"},
+    {"id": "c4", "text": "大地"}
+   ],
+   "answers": ["月亮照着大地。"],
+   "explanation": "删去：天上的、静静地。留下主干：月亮照着大地。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-097",
+   "origin": "extension",
+   "prompt": "热情的服务员端来了香喷喷的饭菜。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "热情的"},
+    {"id": "c1", "text": "服务员"},
+    {"id": "c2", "text": "端来了"},
+    {"id": "c3", "text": "香喷喷的"},
+    {"id": "c4", "text": "饭菜"}
+   ],
+   "answers": ["服务员端来了饭菜。"],
+   "explanation": "删去：热情的、香喷喷的。留下主干：服务员端来了饭菜。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-098",
+   "origin": "extension",
+   "prompt": "寒冷的北风呼呼地刮着。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "寒冷的"}, {"id": "c1", "text": "北风"}, {"id": "c2", "text": "呼呼地"}, {"id": "c3", "text": "刮着"}],
+   "answers": ["北风刮着。"],
+   "explanation": "删去：寒冷的、呼呼地。留下主干：北风刮着。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-099",
+   "origin": "extension",
+   "prompt": "河边的柳树垂下了长长的枝条。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "河边的"},
+    {"id": "c1", "text": "柳树"},
+    {"id": "c2", "text": "垂下了"},
+    {"id": "c3", "text": "长长的"},
+    {"id": "c4", "text": "枝条"}
+   ],
+   "answers": ["柳树垂下了枝条。"],
+   "explanation": "删去：河边的、长长的。留下主干：柳树垂下了枝条。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  },
+  {
+   "id": "sx-100",
+   "origin": "extension",
+   "prompt": "一只小蚂蚁吃力地搬着一粒米。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一只"},
+    {"id": "c1", "text": "小"},
+    {"id": "c2", "text": "蚂蚁"},
+    {"id": "c3", "text": "吃力地"},
+    {"id": "c4", "text": "搬着"},
+    {"id": "c5", "text": "一粒"},
+    {"id": "c6", "text": "米"}
+   ],
+   "answers": ["蚂蚁搬着米。"],
+   "explanation": "删去：一只、小、吃力地、一粒。留下主干：蚂蚁搬着米。。",
+   "source": {"type": "课外例句", "label": "课外 · 例句"},
+   "tail": "。"
+  }
+ ]
+}

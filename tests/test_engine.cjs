@@ -11,51 +11,69 @@ for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'm
 const bank = (site, game) => JSON.parse(fs.readFileSync(path.join(ROOT, 'sites', site, 'banks', game + '.json'), 'utf8'));
 const apply = (q, e) => renderers.edit.value(q, e).value;
 
+// Chinese banks are checked by renderer type, so every term's games are covered (三年级上册 sentence, g4t1-sentence, …).
+// CHINESE_PREFIX=g4t1- limits the run to one term's banks while they are being written.
+const chineseBanks = fs.readdirSync(path.join(ROOT, 'sites/chinese/banks')).filter(f => f.endsWith('.json'))
+  .map(f => f.slice(0, -5)).filter(game => game.startsWith(process.env.CHINESE_PREFIX || ''))
+  .map(game => [game, bank('chinese', game)]);
+const chineseOf = type => chineseBanks.filter(([, b]) => b.type === type);
+
 // 修改病句: every accepted edit is graded right, and deleting either copy of a doubled word counts.
-const sentence = bank('chinese', 'sentence');
-for (const q of sentence.questions) {
-  for (const e of q.accepted) assert.ok(renderers.edit.check(q, apply(q, e)), `${q.id} accepted edit graded wrong`);
-  const d = q.accepted.find(e => e.kind === 'delete');
-  const i = d && q.tokens.findIndex(t => t.id === d.target);
-  for (const j of d ? [i - 1, i + 1] : []) {
-    const twin = q.tokens[j];
-    if (!twin || twin.text !== q.tokens[i].text) continue;
-    assert.ok(renderers.edit.check(q, apply(q, { kind: 'delete', target: twin.id })), `${q.id} deleting the other copy graded wrong`);
+for (const [game, b] of chineseOf('edit')) {
+  for (const q of b.questions) {
+    for (const e of q.accepted) assert.ok(renderers.edit.check(q, apply(q, e)), `${game} ${q.id} accepted edit graded wrong`);
+    const d = q.accepted.find(e => e.kind === 'delete');
+    const i = d && q.tokens.findIndex(t => t.id === d.target);
+    for (const j of d ? [i - 1, i + 1] : []) {
+      const twin = q.tokens[j];
+      if (!twin || twin.text !== q.tokens[i].text) continue;
+      assert.ok(renderers.edit.check(q, apply(q, { kind: 'delete', target: twin.id })), `${game} ${q.id} deleting the other copy graded wrong`);
+    }
+    assert.ok(!renderers.edit.check(q, q.original), `${game} ${q.id} unchanged sentence graded right`);
   }
-  assert.ok(!renderers.edit.check(q, q.original), `${q.id} unchanged sentence graded right`);
 }
 
 // Tiles: every listed answer is right; 缩写 needs at least one kept card, and keeping every card is wrong.
-for (const game of ['passive', 'rhetorical', 'shorten']) {
-  for (const q of bank('chinese', game).questions) for (const ans of q.answers) assert.ok(renderers.tiles.check(q, ans), `${game} ${q.id}`);
-}
-for (const q of bank('chinese', 'shorten').questions) {
-  assert.ok(renderers.tiles.value(q, { kept: [] }, { ui: {} }).incomplete, `${q.id} untouched 缩写 accepted`);
-  const all = renderers.tiles.value(q, { kept: q.cards.map(c => c.id) }, { ui: {} }).value;
-  assert.strictEqual(all, q.prompt, `${q.id} keeping every card should rebuild the sentence`);
-  assert.ok(!renderers.tiles.check(q, all), `${q.id} unshortened sentence graded right`);
+for (const [game, b] of chineseOf('tiles')) {
+  for (const q of b.questions) {
+    for (const ans of q.answers) assert.ok(renderers.tiles.check(q, ans), `${game} ${q.id}`);
+    if (q.kind !== 'keep') continue;
+    assert.ok(renderers.tiles.value(q, { kept: [] }, { ui: {} }).incomplete, `${game} ${q.id} untouched 缩写 accepted`);
+    const all = renderers.tiles.value(q, { kept: q.cards.map(c => c.id) }, { ui: {} }).value;
+    assert.strictEqual(all, q.prompt, `${game} ${q.id} keeping every card should rebuild the sentence`);
+    assert.ok(!renderers.tiles.check(q, all), `${game} ${q.id} unshortened sentence graded right`);
+  }
 }
 
 // 扩写: inserting each slot's first word at its first position is right; fewer insertions are incomplete;
 // moving a word to the wrong gap or using a distractor is wrong.
-for (const q of bank('chinese', 'expand').questions) {
-  const ins = {};
-  for (const s of q.slots) ins[s.positions[0]] = s.words[0];
-  const right = renderers.expand.value(q, { ins });
-  assert.ok(renderers.expand.check(q, right.value), `${q.id} standard expansion graded wrong`);
-  const one = { [q.slots[0].positions[0]]: q.slots[0].words[0] };
-  assert.ok(renderers.expand.value(q, { ins: one }).incomplete, `${q.id} single insertion accepted`);
-  const words = new Set(q.slots.flatMap(s => s.words));
-  const decoy = q.cards.find(c => !words.has(c));
-  const wrong = { ...ins, [q.slots[0].positions[0]]: decoy };
-  assert.ok(!renderers.expand.check(q, renderers.expand.value(q, { ins: wrong }).value), `${q.id} distractor graded right`);
+for (const [game, b] of chineseOf('expand')) {
+  for (const q of b.questions) {
+    const ins = {};
+    for (const s of q.slots) ins[s.positions[0]] = s.words[0];
+    const right = renderers.expand.value(q, { ins });
+    assert.ok(renderers.expand.check(q, right.value), `${game} ${q.id} standard expansion graded wrong`);
+    const one = { [q.slots[0].positions[0]]: q.slots[0].words[0] };
+    assert.ok(renderers.expand.value(q, { ins: one }).incomplete, `${game} ${q.id} single insertion accepted`);
+    const words = new Set(q.slots.flatMap(s => s.words));
+    const decoy = q.cards.find(c => !words.has(c));
+    const wrong = { ...ins, [q.slots[0].positions[0]]: decoy };
+    assert.ok(!renderers.expand.check(q, renderers.expand.value(q, { ins: wrong }).value), `${game} ${q.id} distractor graded right`);
+  }
 }
 
 // Blanks: the key and every accepted alternative are right; a wrong mark is not.
-for (const game of ['dedide', 'punctuation']) {
-  for (const q of bank('chinese', game).questions) {
+for (const [game, b] of chineseOf('blanks')) {
+  for (const q of b.questions) {
     for (const ans of q.acceptedAnswers || [q.answers]) assert.ok(renderers.blanks.check(q, ans), `${game} ${q.id}`);
     assert.ok(!renderers.blanks.check(q, q.answers.map(() => '？？').slice()), `${game} ${q.id} wrong answer graded right`);
+  }
+}
+
+// Chinese choice: the key is right, every other option is wrong.
+for (const [game, b] of chineseOf('choice')) {
+  for (const q of b.questions) {
+    for (const o of q.options) assert.strictEqual(renderers.choice.check(q, o), String(o) === String(q.answer), `${game} ${q.id} ${o}`);
   }
 }
 
@@ -69,7 +87,7 @@ for (const q of bank('math', 'measure').questions) {
   }
 }
 // Choice: the key is right, every other option is wrong.
-for (const [site, games] of [['chinese', ['reading', 'similar-char', 'polyphone']], ['math', ['conversion', 'mental', 'units', 'directions']],
+for (const [site, games] of [['math', ['conversion', 'mental', 'units', 'directions']],
   ['english', ['listen-word', 'scene']]]) {
   for (const game of games) {
     for (const q of bank(site, game).questions) {

@@ -1,0 +1,1008 @@
+{
+ "type": "choice",
+ "meta": {
+  "textbook": "二年级上册语文课文.md",
+  "textbook_sha256": "6949b63565be524cd543de5944aae8910bb05ff71e7af8e45b6e60260d4bf591",
+  "knowledge": "25秋二年级上册语文1-8单元知识点梳理《精华版》.pdf · 各单元“近反义词”“词语搭配”“词语积累”“词语理解”",
+  "notes": [
+   "四类各25题：近义词、反义词、词语搭配（选对动词）、词语积累（ABB 叠词、词语的样子、四字词语的意思）。",
+   "词语取自知识点梳理的近反义词、短语积累和词语积累；课文里出现的四字词语和叠词，source 带课文原句。",
+   "知识点梳理里有疑问的词对不出题（如“告别—相逢”“特别—非常”“粗糙—毛糙”“快活—烦恼”）；“赶快—连忙”改成更贴切的说法不出。",
+   "干扰项里不放也说得通的词：反义词题不放另一个也成立的反义词（如“高”不考，因为“矮、低”都对），近义词题的干扰项是意思明显不同的词或反义词；搭配题不放“种桑、拔草、打秋千、放风筝”等也能搭配的动词。"
+  ]
+ },
+ "draw": {"by": ["category"], "counts": {"近义词": 5, "反义词": 5, "词语搭配": 5, "词语积累": 5}},
+ "ui": {"instruction": "读题后选择正确的词语，再提交。"},
+ "questions": [
+  {
+   "id": "g2t1-words-001",
+   "category": "近义词",
+   "prompt": "“快活”的近义词是哪一个？",
+   "options": ["快乐", "难过", "安静", "认真"],
+   "answer": "快乐",
+   "explanation": "“快活”和“快乐”都是心里高兴。小蝌蚪“快活地游来游去”，就是快乐地游。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-002",
+   "category": "近义词",
+   "prompt": "“连忙”的近义词是哪一个？",
+   "options": ["赶忙", "慢慢", "常常", "已经"],
+   "answer": "赶忙",
+   "explanation": "“连忙”和“赶忙”都是马上、急急忙忙地去做。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-003",
+   "category": "近义词",
+   "prompt": "“如果”的近义词是哪一个？",
+   "options": ["假如", "因为", "但是", "所以"],
+   "answer": "假如",
+   "explanation": "“如果”和“假如”都表示假设：如果明天下雨……",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-004",
+   "category": "近义词",
+   "prompt": "“办法”的近义词是哪一个？",
+   "options": ["方法", "问题", "时候", "地方"],
+   "answer": "方法",
+   "explanation": "“办法”和“方法”都是解决问题的路子。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-005",
+   "category": "近义词",
+   "prompt": "“准备”的近义词是哪一个？",
+   "options": ["预备", "结束", "忘记", "休息"],
+   "answer": "预备",
+   "explanation": "“准备”和“预备”都是事先安排好。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-006",
+   "category": "近义词",
+   "prompt": "“仔细”的近义词是哪一个？",
+   "options": ["认真", "马虎", "粗心", "匆忙"],
+   "answer": "认真",
+   "explanation": "“仔细”和“认真”都是做事细心、不马虎。“马虎、粗心”是它的反义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-007",
+   "category": "近义词",
+   "prompt": "“旅行”的近义词是哪一个？",
+   "options": ["旅游", "回家", "休息", "学习"],
+   "answer": "旅游",
+   "explanation": "“旅行”和“旅游”都是到外地去走走、看看。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-008",
+   "category": "近义词",
+   "prompt": "“保护”的近义词是哪一个？",
+   "options": ["爱护", "破坏", "伤害", "离开"],
+   "answer": "爱护",
+   "explanation": "“保护”和“爱护”都是好好照顾，不让它受到伤害。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-009",
+   "category": "近义词",
+   "prompt": "“辛苦”的近义词是哪一个？",
+   "options": ["辛劳", "轻松", "舒服", "快乐"],
+   "answer": "辛劳",
+   "explanation": "“辛苦”和“辛劳”都是很累、很劳苦。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-010",
+   "category": "近义词",
+   "prompt": "“伙伴”的近义词是哪一个？",
+   "options": ["同伴", "对手", "敌人", "陌生人"],
+   "answer": "同伴",
+   "explanation": "“伙伴”和“同伴”都是在一起玩、一起做事的人。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-011",
+   "category": "近义词",
+   "prompt": "“美丽”的近义词是哪一个？",
+   "options": ["漂亮", "丑陋", "难看", "高大"],
+   "answer": "漂亮",
+   "explanation": "“美丽”和“漂亮”都是好看。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-012",
+   "category": "近义词",
+   "prompt": "“著名”的近义词是哪一个？",
+   "options": ["闻名", "普通", "无名", "平凡"],
+   "answer": "闻名",
+   "explanation": "“著名”和“闻名”都是名气很大、大家都知道。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-013",
+   "category": "近义词",
+   "prompt": "“好像”的近义词是哪一个？",
+   "options": ["仿佛", "果然", "已经", "一定"],
+   "answer": "仿佛",
+   "explanation": "“好像”和“仿佛”都是看起来像。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-014",
+   "category": "近义词",
+   "prompt": "“神奇”的近义词是哪一个？",
+   "options": ["奇特", "平常", "普通", "简单"],
+   "answer": "奇特",
+   "explanation": "“神奇”和“奇特”都是很特别、跟平常的不一样。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-015",
+   "category": "近义词",
+   "prompt": "“环绕”的近义词是哪一个？",
+   "options": ["围绕", "离开", "穿过", "跳过"],
+   "answer": "围绕",
+   "explanation": "“环绕”和“围绕”都是围在四周。日月潭“群山环绕”，就是四周都是山。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-016",
+   "category": "近义词",
+   "prompt": "“周围”的近义词是哪一个？",
+   "options": ["四周", "中间", "远方", "里面"],
+   "answer": "四周",
+   "explanation": "“周围”和“四周”都是围着中心的那一圈地方。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-017",
+   "category": "近义词",
+   "prompt": "“喜爱”的近义词是哪一个？",
+   "options": ["喜欢", "讨厌", "害怕", "担心"],
+   "answer": "喜欢",
+   "explanation": "“喜爱”和“喜欢”意思一样。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-018",
+   "category": "近义词",
+   "prompt": "“懒惰”的近义词是哪一个？",
+   "options": ["懒散", "勤劳", "勤快", "认真"],
+   "answer": "懒散",
+   "explanation": "“懒惰”和“懒散”都是不爱干活。“勤劳、勤快”是它的反义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-019",
+   "category": "近义词",
+   "prompt": "“渐渐”的近义词是哪一个？",
+   "options": ["逐渐", "突然", "忽然", "马上"],
+   "answer": "逐渐",
+   "explanation": "“渐渐”和“逐渐”都是一点一点地慢慢变化。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-020",
+   "category": "近义词",
+   "prompt": "“敬爱”的近义词是哪一个？",
+   "options": ["崇敬", "轻视", "讨厌", "害怕"],
+   "answer": "崇敬",
+   "explanation": "“敬爱”和“崇敬”都是尊敬、热爱。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-021",
+   "category": "近义词",
+   "prompt": "“祝福”的近义词是哪一个？",
+   "options": ["祝愿", "批评", "责备", "抱怨"],
+   "answer": "祝愿",
+   "explanation": "“祝福”和“祝愿”都是希望别人好。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-022",
+   "category": "近义词",
+   "prompt": "“愤怒”的近义词是哪一个？",
+   "options": ["气愤", "高兴", "开心", "平静"],
+   "answer": "气愤",
+   "explanation": "“愤怒”和“气愤”都是非常生气。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-023",
+   "category": "近义词",
+   "prompt": "“激动”的近义词是哪一个？",
+   "options": ["兴奋", "平静", "冷静", "安静"],
+   "answer": "兴奋",
+   "explanation": "“激动”和“兴奋”都是心情很不平静、很高兴。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-024",
+   "category": "近义词",
+   "prompt": "“称赞”的近义词是哪一个？",
+   "options": ["夸奖", "批评", "责备", "埋怨"],
+   "answer": "夸奖",
+   "explanation": "“称赞”和“夸奖”都是说别人好。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-025",
+   "category": "近义词",
+   "prompt": "“难过”的近义词是哪一个？",
+   "options": ["伤心", "高兴", "快乐", "开心"],
+   "answer": "伤心",
+   "explanation": "“难过”和“伤心”都是心里不好受。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "近义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-026",
+   "category": "反义词",
+   "prompt": "“硬”的反义词是哪一个？",
+   "options": ["软", "坚", "厚", "冷"],
+   "answer": "软",
+   "explanation": "硬—软是一对反义词，石头硬，棉花软。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-027",
+   "category": "反义词",
+   "prompt": "“升”的反义词是哪一个？",
+   "options": ["降", "起", "高", "上"],
+   "answer": "降",
+   "explanation": "升—降是一对反义词，往上是升，往下是降。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-028",
+   "category": "反义词",
+   "prompt": "“宽”的反义词是哪一个？",
+   "options": ["窄", "大", "长", "广"],
+   "answer": "窄",
+   "explanation": "宽—窄是一对反义词，宽嘴巴、窄窄的小路。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-029",
+   "category": "反义词",
+   "prompt": "“低头”的反义词是哪一个？",
+   "options": ["抬头", "点头", "回头", "摇头"],
+   "answer": "抬头",
+   "explanation": "低头—抬头是一对反义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-030",
+   "category": "反义词",
+   "prompt": "“雪白”的反义词是哪一个？",
+   "options": ["乌黑", "洁白", "碧绿", "金黄"],
+   "answer": "乌黑",
+   "explanation": "雪白—乌黑是一对反义词，一个白得像雪，一个黑得发亮。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-031",
+   "category": "反义词",
+   "prompt": "“温和”的反义词是哪一个？",
+   "options": ["暴躁", "温柔", "平静", "安静"],
+   "answer": "暴躁",
+   "explanation": "温和—暴躁是一对反义词。《我是什么》里水“有时候很温和，有时候很暴躁”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-032",
+   "category": "反义词",
+   "prompt": "“粗心”的反义词是哪一个？",
+   "options": ["细心", "马虎", "大意", "随便"],
+   "answer": "细心",
+   "explanation": "粗心—细心是一对反义词。“马虎、大意”和“粗心”意思相近。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-033",
+   "category": "反义词",
+   "prompt": "“壮”的反义词是哪一个？",
+   "options": ["弱", "强", "大", "胖"],
+   "answer": "弱",
+   "explanation": "壮—弱是一对反义词，身体强壮和身体瘦弱。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-034",
+   "category": "反义词",
+   "prompt": "“香”的反义词是哪一个？",
+   "options": ["臭", "甜", "美", "鲜"],
+   "answer": "臭",
+   "explanation": "香—臭是一对反义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-035",
+   "category": "反义词",
+   "prompt": "“嫩”的反义词是哪一个？",
+   "options": ["老", "新", "鲜", "绿"],
+   "answer": "老",
+   "explanation": "嫩—老是一对反义词，嫩嫩的麦苗、老了的菜叶。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-036",
+   "category": "反义词",
+   "prompt": "“勤”的反义词是哪一个？",
+   "options": ["懒", "忙", "快", "累"],
+   "answer": "懒",
+   "explanation": "勤—懒是一对反义词，勤劳和懒惰。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-037",
+   "category": "反义词",
+   "prompt": "“轻”的反义词是哪一个？",
+   "options": ["重", "软", "小", "薄"],
+   "answer": "重",
+   "explanation": "轻—重是一对反义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-038",
+   "category": "反义词",
+   "prompt": "“朋友”的反义词是哪一个？",
+   "options": ["敌人", "伙伴", "同学", "邻居"],
+   "answer": "敌人",
+   "explanation": "朋友—敌人是一对反义词。“伙伴”和“朋友”意思相近。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-039",
+   "category": "反义词",
+   "prompt": "“保护”的反义词是哪一个？",
+   "options": ["破坏", "爱护", "照顾", "帮助"],
+   "answer": "破坏",
+   "explanation": "保护—破坏是一对反义词。“爱护”是保护的近义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-040",
+   "category": "反义词",
+   "prompt": "“仰”的反义词是哪一个？",
+   "options": ["俯", "望", "抬", "看"],
+   "answer": "俯",
+   "explanation": "仰—俯是一对反义词，抬头向上是仰，低头向下是俯。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-041",
+   "category": "反义词",
+   "prompt": "“喜欢”的反义词是哪一个？",
+   "options": ["讨厌", "喜爱", "爱好", "欢喜"],
+   "answer": "讨厌",
+   "explanation": "喜欢—讨厌是一对反义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-042",
+   "category": "反义词",
+   "prompt": "“有趣”的反义词是哪一个？",
+   "options": ["乏味", "好玩", "有意思", "开心"],
+   "answer": "乏味",
+   "explanation": "有趣—乏味是一对反义词，乏味就是没意思。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-043",
+   "category": "反义词",
+   "prompt": "“清楚”的反义词是哪一个？",
+   "options": ["模糊", "清晰", "明白", "干净"],
+   "answer": "模糊",
+   "explanation": "清楚—模糊是一对反义词。“清晰、明白”和“清楚”意思相近。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-044",
+   "category": "反义词",
+   "prompt": "“穷”的反义词是哪一个？",
+   "options": ["富", "苦", "多", "大"],
+   "answer": "富",
+   "explanation": "穷—富是一对反义词，贫穷和富有。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-045",
+   "category": "反义词",
+   "prompt": "“陡峭”的反义词是哪一个？",
+   "options": ["平缓", "高大", "险峻", "雄伟"],
+   "answer": "平缓",
+   "explanation": "陡峭—平缓是一对反义词，陡峭是又高又直，平缓是坡度小。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-046",
+   "category": "反义词",
+   "prompt": "“茂密”的反义词是哪一个？",
+   "options": ["稀疏", "茂盛", "繁茂", "碧绿"],
+   "answer": "稀疏",
+   "explanation": "茂密—稀疏是一对反义词。“茂盛、繁茂”和“茂密”意思相近。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-047",
+   "category": "反义词",
+   "prompt": "“懒惰”的反义词是哪一个？",
+   "options": ["勤劳", "懒散", "贪玩", "可怜"],
+   "answer": "勤劳",
+   "explanation": "懒惰—勤劳是一对反义词，寒号鸟懒惰，喜鹊勤劳。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-048",
+   "category": "反义词",
+   "prompt": "“胜利”的反义词是哪一个？",
+   "options": ["失败", "成功", "赢了", "光荣"],
+   "answer": "失败",
+   "explanation": "胜利—失败是一对反义词。“成功”是胜利的近义词。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-049",
+   "category": "反义词",
+   "prompt": "“消失”的反义词是哪一个？",
+   "options": ["出现", "不见", "离开", "躲藏"],
+   "answer": "出现",
+   "explanation": "消失—出现是一对反义词。雾消失了，大海、城市又出现了。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-050",
+   "category": "反义词",
+   "prompt": "“闭上”的反义词是哪一个？",
+   "options": ["睁开", "合上", "关上", "眯着"],
+   "answer": "睁开",
+   "explanation": "闭上—睁开是一对反义词，闭上眼睛、睁开眼睛。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "反义词 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-051",
+   "category": "词语搭配",
+   "prompt": "插秧",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["插", "养", "采", "除"],
+   "answer": "插",
+   "explanation": "把秧苗一棵棵插进水田里，叫“插秧”。《田家四季歌》：“采了蚕桑又插秧。”",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-052",
+   "category": "词语搭配",
+   "prompt": "养蚕",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["养", "插", "耕", "除"],
+   "answer": "养",
+   "explanation": "喂蚕宝宝、照顾它长大，叫“养蚕”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-053",
+   "category": "词语搭配",
+   "prompt": "采桑",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["采", "插", "弹", "捏"],
+   "answer": "采",
+   "explanation": "摘桑叶给蚕吃，叫“采桑”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-054",
+   "category": "词语搭配",
+   "prompt": "耕田",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["耕", "唱", "弹", "捏"],
+   "answer": "耕",
+   "explanation": "用犁把田里的土翻松，叫“耕田”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-055",
+   "category": "词语搭配",
+   "prompt": "除草",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["除", "插", "弹", "捏"],
+   "answer": "除",
+   "explanation": "把田里的杂草去掉，叫“除草”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-056",
+   "category": "词语搭配",
+   "prompt": "播种",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["播", "插", "养", "弹"],
+   "answer": "播",
+   "explanation": "把种子撒到地里，叫“播种”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-057",
+   "category": "词语搭配",
+   "prompt": "弹钢琴",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["弹", "唱", "捏", "滚"],
+   "answer": "弹",
+   "explanation": "用手指按琴键，叫“弹钢琴”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-058",
+   "category": "词语搭配",
+   "prompt": "唱京戏",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["唱", "弹", "捏", "滚"],
+   "answer": "唱",
+   "explanation": "京戏是要唱的，叫“唱京戏”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-059",
+   "category": "词语搭配",
+   "prompt": "捏泥人",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["捏", "弹", "唱", "荡"],
+   "answer": "捏",
+   "explanation": "用手指把泥巴捏成小人，叫“捏泥人”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-060",
+   "category": "词语搭配",
+   "prompt": "荡秋千",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["荡", "弹", "捏", "修"],
+   "answer": "荡",
+   "explanation": "坐在秋千上来回摆动，叫“荡秋千”。《彩虹》：“坐着秋千荡来荡去。”",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-061",
+   "category": "词语搭配",
+   "prompt": "下围棋",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["下", "弹", "唱", "捏"],
+   "answer": "下",
+   "explanation": "我们说“下棋”“下围棋”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-062",
+   "category": "词语搭配",
+   "prompt": "滚铁环",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["滚", "弹", "唱", "下"],
+   "answer": "滚",
+   "explanation": "推着铁环在地上滚，叫“滚铁环”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-063",
+   "category": "词语搭配",
+   "prompt": "修台灯",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["修", "弹", "唱", "捏"],
+   "answer": "修",
+   "explanation": "把坏了的台灯弄好，叫“修台灯”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-064",
+   "category": "词语搭配",
+   "prompt": "穿草鞋",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["穿", "戴", "插", "养"],
+   "answer": "穿",
+   "explanation": "鞋子、衣服用“穿”：穿草鞋。帽子、斗笠才用“戴”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-065",
+   "category": "词语搭配",
+   "prompt": "戴斗笠",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["戴", "穿", "插", "养"],
+   "answer": "戴",
+   "explanation": "帽子、斗笠用“戴”：戴斗笠。《朱德的扁担》：“他穿着草鞋，戴着斗笠。”",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-066",
+   "category": "词语搭配",
+   "prompt": "堆雪人",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["堆", "喝", "唱", "读"],
+   "answer": "堆",
+   "explanation": "把雪堆起来做成雪人，叫“堆雪人”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-067",
+   "category": "词语搭配",
+   "prompt": "伸懒腰",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["伸", "弹", "喝", "唱"],
+   "answer": "伸",
+   "explanation": "人困了把腰和手臂伸展开，叫“伸懒腰”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-068",
+   "category": "词语搭配",
+   "prompt": "打哆嗦",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["打", "弹", "喝", "唱"],
+   "answer": "打",
+   "explanation": "冷得身体发抖，叫“打哆嗦”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-069",
+   "category": "词语搭配",
+   "prompt": "捉害虫",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["捉", "弹", "唱", "读"],
+   "answer": "捉",
+   "explanation": "把害虫抓住，叫“捉害虫”。小青蛙“天天去捉害虫”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-070",
+   "category": "词语搭配",
+   "prompt": "挑粮食",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["挑", "弹", "唱", "捏"],
+   "answer": "挑",
+   "explanation": "用扁担担着粮食走，叫“挑粮食”。朱德同志和战士们一起去挑粮。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-071",
+   "category": "词语搭配",
+   "prompt": "放风筝",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["放", "唱", "读", "喝"],
+   "answer": "放",
+   "explanation": "让风筝飞上天，叫“放风筝”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-072",
+   "category": "词语搭配",
+   "prompt": "折纸船",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["折", "唱", "喝", "滚"],
+   "answer": "折",
+   "explanation": "用纸折成小船，叫“折纸船”。松鼠“折了一只纸船”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-073",
+   "category": "词语搭配",
+   "prompt": "采果子",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["采", "唱", "喝", "滚"],
+   "answer": "采",
+   "explanation": "从树上摘下果子，叫“采果子”。小刺猬“去森林里采果子”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-074",
+   "category": "词语搭配",
+   "prompt": "敲鼓",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["敲", "喝", "读", "唱"],
+   "answer": "敲",
+   "explanation": "用手或鼓槌打鼓，叫“敲鼓”。泼水节上人们“敲起象脚鼓”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-075",
+   "category": "词语搭配",
+   "prompt": "睡午觉",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["睡", "喝", "读", "唱"],
+   "answer": "睡",
+   "explanation": "中午睡一会儿，叫“睡午觉”。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语搭配 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-076",
+   "category": "词语积累",
+   "prompt": "心里喜洋洋。",
+   "focus": [3, 2],
+   "blank": true,
+   "options": ["洋洋", "冲冲", "灿灿", "乎乎"],
+   "answer": "洋洋",
+   "explanation": "“喜洋洋”形容非常高兴。《田家四季歌》：“心里喜洋洋。”",
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "心里喜洋洋。"}
+  },
+  {
+   "id": "g2t1-words-077",
+   "category": "词语积累",
+   "prompt": "大家笑盈盈。",
+   "focus": [3, 2],
+   "blank": true,
+   "options": ["盈盈", "冲冲", "灿灿", "淋淋"],
+   "answer": "盈盈",
+   "explanation": "“笑盈盈”形容满脸笑容。《田家四季歌》：“大家笑盈盈。”",
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "大家笑盈盈。"}
+  },
+  {
+   "id": "g2t1-words-078",
+   "category": "词语积累",
+   "prompt": "小白兔得救了，雪孩子却浑身水淋淋的。",
+   "focus": [14, 2],
+   "blank": true,
+   "options": ["淋淋", "灿灿", "冲冲", "呵呵"],
+   "answer": "淋淋",
+   "explanation": "“水淋淋”形容身上湿透、往下滴水。",
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小白兔得救了，雪孩子却浑身水淋淋的。"}
+  },
+  {
+   "id": "g2t1-words-079",
+   "category": "词语积累",
+   "prompt": "兴冲冲",
+   "focus": [1, 2],
+   "blank": true,
+   "options": ["冲冲", "洋洋", "灿灿", "淋淋"],
+   "answer": "冲冲",
+   "explanation": "“兴冲冲”形容兴致很高、很高兴的样子。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "ABB式词语 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-080",
+   "category": "词语积累",
+   "prompt": "乐呵呵",
+   "focus": [1, 2],
+   "blank": true,
+   "options": ["呵呵", "灿灿", "淋淋", "茫茫"],
+   "answer": "呵呵",
+   "explanation": "“乐呵呵”形容很快乐、笑呵呵的样子。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "ABB式词语 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-081",
+   "category": "词语积累",
+   "prompt": "金灿灿",
+   "focus": [1, 2],
+   "blank": true,
+   "options": ["灿灿", "冲冲", "呵呵", "淋淋"],
+   "answer": "灿灿",
+   "explanation": "“金灿灿”形容金光闪闪，很耀眼。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "ABB式词语 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-082",
+   "category": "词语积累",
+   "prompt": "亮晶晶",
+   "focus": [1, 2],
+   "blank": true,
+   "options": ["晶晶", "冲冲", "呵呵", "淋淋"],
+   "answer": "晶晶",
+   "explanation": "“亮晶晶”形容闪闪发亮。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "ABB式词语 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-083",
+   "category": "词语积累",
+   "prompt": "静悄悄",
+   "focus": [1, 2],
+   "blank": true,
+   "options": ["悄悄", "冲冲", "淋淋", "灿灿"],
+   "answer": "悄悄",
+   "explanation": "“静悄悄”形容一点声音也没有。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "ABB式词语 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-084",
+   "category": "词语积累",
+   "prompt": "下面哪个词语和“许许多多”的样子（AABB）一样？",
+   "options": ["干干净净", "自言自语", "喜洋洋", "荡来荡去"],
+   "answer": "干干净净",
+   "explanation": "“许许多多”是 AABB 式，前两个字一样，后两个字也一样；“干干净净”也是。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语积累 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-085",
+   "category": "词语积累",
+   "prompt": "下面哪个词语和“自言自语”的样子（ABAC）一样？",
+   "options": ["一心一意", "明明白白", "笑盈盈", "飞来飞去"],
+   "answer": "一心一意",
+   "explanation": "“自言自语”是 ABAC 式，第一、三个字一样；“一心一意”也是。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语积累 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-086",
+   "category": "词语积累",
+   "prompt": "下面哪个词语和“荡来荡去”的样子一样？",
+   "options": ["飘来飘去", "日日夜夜", "大摇大摆", "金灿灿"],
+   "answer": "飘来飘去",
+   "explanation": "“荡来荡去”“飘来飘去”都是“～来～去”式的词语。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语积累 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-087",
+   "category": "词语积累",
+   "prompt": "下面哪个词语和“雪白雪白”的样子（ABAB）一样？",
+   "options": ["碧绿碧绿", "风风雨雨", "人山人海", "天苍苍"],
+   "answer": "碧绿碧绿",
+   "explanation": "“雪白雪白”是 ABAB 式，两个字连着说两遍；“碧绿碧绿”也是。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语积累 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-088",
+   "category": "词语积累",
+   "prompt": "下面哪个词语和“天苍苍”的样子（ABB）一样？",
+   "options": ["野茫茫", "千千万万", "无忧无虑", "走来走去"],
+   "answer": "野茫茫",
+   "explanation": "“天苍苍”是 ABB 式，后两个字一样；“野茫茫”也是。《敕勒歌》：“天苍苍，野茫茫。”",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语积累 · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-089",
+   "category": "词语积累",
+   "prompt": "“自言自语”是什么意思？",
+   "options": ["自己跟自己说话", "几个人一起说话", "大声地唱歌", "一句话也不说"],
+   "answer": "自己跟自己说话",
+   "explanation": "“自言自语”是自己跟自己说话。种葫芦的人“盯着小葫芦自言自语地说”。",
+   "source": {
+    "lesson": "我要的是葫芦",
+    "type": "课文原句",
+    "label": "《我要的是葫芦》 · 课文词语",
+    "detailTitle": "查看课文原句",
+    "detail": "他盯着小葫芦自言自语地说："
+   }
+  },
+  {
+   "id": "g2t1-words-090",
+   "category": "词语积累",
+   "prompt": "“不言不语”是什么意思？",
+   "options": ["不说话", "说个不停", "说得很快", "大声说话"],
+   "answer": "不说话",
+   "explanation": "“不言不语”就是一句话也不说。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语理解（语文园地） · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-091",
+   "category": "词语积累",
+   "prompt": "“千言万语”是什么意思？",
+   "options": ["说不完的话", "一句话", "几句话", "不说话"],
+   "answer": "说不完的话",
+   "explanation": "“千言万语”是有很多很多要说的话。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语理解（语文园地） · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-092",
+   "category": "词语积累",
+   "prompt": "“三言两语”是什么意思？",
+   "options": ["很少的几句话", "说不完的话", "很大的声音", "一个字也不说"],
+   "answer": "很少的几句话",
+   "explanation": "“三言两语”是几句话，话很少。",
+   "source": {"lesson": "知识点梳理", "type": "考点词语", "label": "词语理解（语文园地） · 本册考点词语"}
+  },
+  {
+   "id": "g2t1-words-093",
+   "category": "词语积累",
+   "prompt": "“无边无际”是什么意思？",
+   "options": ["大得看不到边", "小得像井口", "很窄很窄", "一眼就能看完"],
+   "answer": "大得看不到边",
+   "explanation": "“无边无际”是大得看不到边。小鸟说：“天无边无际，大得很哪！”",
+   "source": {"lesson": "坐井观天", "type": "课文原句", "label": "《坐井观天》 · 课文词语", "detailTitle": "查看课文原句", "detail": "天无边无际，大得很哪！"}
+  },
+  {
+   "id": "g2t1-words-094",
+   "category": "词语积累",
+   "prompt": "“得过且过”是什么意思？",
+   "options": ["过一天算一天，不作长远打算", "做事又快又好", "早早做好准备", "每天都很勤劳"],
+   "answer": "过一天算一天，不作长远打算",
+   "explanation": "“得过且过”是过一天算一天，只顾眼前。寒号鸟就是这样，最后冻死了。",
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文词语", "detailTitle": "查看课文原句", "detail": "天气暖和，得过且过。"}
+  },
+  {
+   "id": "g2t1-words-095",
+   "category": "词语积累",
+   "prompt": "“五光十色”是什么意思？",
+   "options": ["颜色多，很好看", "只有一种颜色", "颜色很暗", "黑乎乎的"],
+   "answer": "颜色多，很好看",
+   "explanation": "“五光十色”形容颜色很多、很美。葡萄“有红的、白的、紫的、淡绿的，五光十色”。",
+   "source": {
+    "lesson": "葡萄沟",
+    "type": "课文原句",
+    "label": "《葡萄沟》 · 课文词语",
+    "detailTitle": "查看课文原句",
+    "detail": "有红的、白的、紫的、淡绿的，五光十色，美丽极了。"
+   }
+  },
+  {
+   "id": "g2t1-words-096",
+   "category": "词语积累",
+   "prompt": "“姹紫嫣红”是什么意思？",
+   "options": ["形容各种颜色的花开得很美", "形容天气很冷", "形容声音很大", "形容山很高"],
+   "answer": "形容各种颜色的花开得很美",
+   "explanation": "“姹紫嫣红”形容各种颜色的花朵十分艳丽。外婆家屋后的山上“开满了姹紫嫣红的杜鹃花”。",
+   "source": {"lesson": "去外婆家", "type": "课文原句", "label": "《去外婆家》 · 课文词语", "detailTitle": "查看课文原句", "detail": "开满了姹紫嫣红的杜鹃花，"}
+  },
+  {
+   "id": "g2t1-words-097",
+   "category": "词语积累",
+   "prompt": "“奇形怪状”是什么意思？",
+   "options": ["样子奇特，和平常的不一样", "样子很普通", "又小又圆", "整整齐齐"],
+   "answer": "样子奇特，和平常的不一样",
+   "explanation": "“奇形怪状”是形状奇特、各种各样。黄山有许多“奇形怪状的岩石”。",
+   "source": {"lesson": "黄山奇石", "type": "课文原句", "label": "《黄山奇石》 · 课文词语", "detailTitle": "查看课文原句", "detail": "那些叫不出名字的奇形怪状的岩石，"}
+  },
+  {
+   "id": "g2t1-words-098",
+   "category": "词语积累",
+   "prompt": "“四面八方”是什么意思？",
+   "options": ["各个方向、各个地方", "只有一个地方", "东边和西边", "很近的地方"],
+   "answer": "各个方向、各个地方",
+   "explanation": "“四面八方”是周围各处。泼水节那天，人们“从四面八方赶来了”。",
+   "source": {
+    "lesson": "难忘的泼水节",
+    "type": "课文原句",
+    "label": "《难忘的泼水节》 · 课文词语",
+    "detailTitle": "查看课文原句",
+    "detail": "人们敲起象脚鼓，从四面八方赶来了。"
+   }
+  },
+  {
+   "id": "g2t1-words-099",
+   "category": "词语积累",
+   "prompt": "“隐隐约约”是什么意思？",
+   "options": ["看得不太清楚", "看得清清楚楚", "一点也看不见", "非常明亮"],
+   "answer": "看得不太清楚",
+   "explanation": "“隐隐约约”是看起来不太清楚。日月潭清晨的灯光“隐隐约约地倒映在湖水中”。",
+   "source": {
+    "lesson": "日月潭",
+    "type": "课文原句",
+    "label": "《日月潭》 · 课文词语",
+    "detailTitle": "查看课文原句",
+    "detail": "天边的晨星和山上的点点灯光，隐隐约约地倒映在湖水中。"
+   }
+  },
+  {
+   "id": "g2t1-words-100",
+   "category": "词语积累",
+   "prompt": "“笑容满面”是什么意思？",
+   "options": ["满脸都是笑", "满脸都是泪", "生气地皱着眉", "一点也不笑"],
+   "answer": "满脸都是笑",
+   "explanation": "“笑容满面”是满脸都是笑容。周总理“笑容满面地来到人群中”。",
+   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文词语", "detailTitle": "查看课文原句", "detail": "笑容满面地来到人群中。"}
+  }
+ ]
+}

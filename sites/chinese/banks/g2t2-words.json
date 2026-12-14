@@ -1,0 +1,1231 @@
+{
+ "type": "choice",
+ "meta": {
+  "textbook": "二年级下册语文课文.md",
+  "textbook_sha256": "6a26f0edcf64a517cba84a5dac8dfd10dfbb1a5a755b04b38ea743d1b721518a",
+  "knowledge": "二（下）语文1-8单元8个必背考点汇总 · 填量词、词语搭配、仿写叠词、词语积累",
+  "notes": [
+   "四类各25题：量词、词语搭配、叠词（ABB、AABB、ABAB、ABAC、ABCC、AABC、AAB 等）、词语分类（形容生气/高兴/难过/慌张/笑的词，自然现象、太空，寓言和神话成语）。",
+   "带课文句子的题用课文原句挖空（量词20题、叠词14题，查看课文原句可看整句）；其余题目的词语取自本册考点汇总各单元的“填量词”“词语搭配”“仿写叠词”“词语积累”。",
+   "干扰项选明显不能搭配的词：量词题不放“一件包裹、一道风景、一道彩虹、一头河马、一双翅膀、一间商店”等也说得通的量词；搭配题不放“看窗花、捉松鼠、摘星星”等也说得通的动词。"
+  ]
+ },
+ "draw": {"by": ["category"], "counts": {"量词": 5, "词语搭配": 5, "叠词": 5, "词语分类": 5}},
+ "ui": {"instruction": "读题后选择正确的答案，再提交。"},
+ "questions": [
+  {
+   "id": "g2t2-words-001",
+   "category": "量词",
+   "prompt": "原来，长颈鹿大叔给鼹鼠先生寄来了一个包裹。",
+   "focus": [17, 1],
+   "blank": true,
+   "options": ["个", "条", "朵", "张"],
+   "answer": "个",
+   "explanation": "包裹用“个”：一个包裹。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "原来，长颈鹿大叔给鼹鼠先生寄来了一个包裹。"
+   }
+  },
+  {
+   "id": "g2t2-words-002",
+   "category": "量词",
+   "prompt": "啊，通往松鼠太太家的路，成了一条开满鲜花的小路。",
+   "focus": [15, 1],
+   "blank": true,
+   "options": ["条", "朵", "只", "张"],
+   "answer": "条",
+   "explanation": "又细又长的路用“条”：一条小路。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "啊，通往松鼠太太家的路，成了一条开满鲜花的小路。"
+   }
+  },
+  {
+   "id": "g2t2-words-003",
+   "category": "量词",
+   "prompt": "邓爷爷精心地挑选了一棵茁壮的柏树苗",
+   "focus": [10, 1],
+   "blank": true,
+   "options": ["棵", "朵", "条", "只"],
+   "answer": "棵",
+   "explanation": "树和树苗用“棵”：一棵柏树苗。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "邓爷爷精心地挑选了一棵茁壮的柏树苗，小心地移入树坑，又挥锹填了几锹土。"
+   }
+  },
+  {
+   "id": "g2t2-words-004",
+   "category": "量词",
+   "prompt": "今天，邓小平爷爷亲手栽种的柏树已经长大了，成了天坛公园一处美丽的风景。",
+   "focus": [28, 1],
+   "blank": true,
+   "options": ["处", "朵", "只", "条"],
+   "answer": "处",
+   "explanation": "一个地方的风景用“处”：一处风景。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "今天，邓小平爷爷亲手栽种的柏树已经长大了，成了天坛公园一处美丽的风景。"
+   }
+  },
+  {
+   "id": "g2t2-words-005",
+   "category": "量词",
+   "prompt": "大雨已经打掉了两片蔷薇花瓣，花儿无力地垂着头，显得更加娇嫩。",
+   "focus": [8, 1],
+   "blank": true,
+   "options": ["片", "根", "块", "只"],
+   "answer": "片",
+   "explanation": "薄薄的花瓣、叶子用“片”：两片花瓣。",
+   "source": {
+    "lesson": "我不是最弱小的",
+    "type": "课文原句",
+    "label": "《我不是最弱小的》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大雨已经打掉了两片蔷薇花瓣，花儿无力地垂着头，显得更加娇嫩。"
+   }
+  },
+  {
+   "id": "g2t2-words-006",
+   "category": "量词",
+   "prompt": "这是一匹出色的马，你走不动了，就骑着它回家吧。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["匹", "只", "条", "朵"],
+   "answer": "匹",
+   "explanation": "马用“匹”：一匹马。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸不作声，他松开我的手，从路旁一株柳树下，拾起一根又长又细的枝条，把它递给了妹妹，说：“这是一匹出色的马，你走不动了，就骑着它回家吧。”"
+   }
+  },
+  {
+   "id": "g2t2-words-007",
+   "category": "量词",
+   "prompt": "他松开我的手，从路旁一株柳树下",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["株", "朵", "匹", "张"],
+   "answer": "株",
+   "explanation": "一棵树也可以说“一株”：一株柳树。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸不作声，他松开我的手，从路旁一株柳树下，拾起一根又长又细的枝条，把它递给了妹妹，说：“这是一匹出色的马，你走不动了，就骑着它回家吧。”"
+   }
+  },
+  {
+   "id": "g2t2-words-008",
+   "category": "量词",
+   "prompt": "拾起一根又长又细的枝条",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["根", "块", "朵", "匹"],
+   "answer": "根",
+   "explanation": "细长的枝条用“根”：一根枝条。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸不作声，他松开我的手，从路旁一株柳树下，拾起一根又长又细的枝条，把它递给了妹妹，说：“这是一匹出色的马，你走不动了，就骑着它回家吧。”"
+   }
+  },
+  {
+   "id": "g2t2-words-009",
+   "category": "量词",
+   "prompt": "发现喜鹊阿姨的窝里有六只小喜鹊了。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["只", "条", "头", "匹"],
+   "answer": "只",
+   "explanation": "小鸟用“只”：六只小喜鹊。",
+   "source": {
+    "lesson": "枫树上的喜鹊",
+    "type": "课文原句",
+    "label": "《枫树上的喜鹊》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "上个星期天早上，我正要撑着渡船到对岸的树林里去打柴，发现喜鹊阿姨的窝里有六只小喜鹊了。"
+   }
+  },
+  {
+   "id": "g2t2-words-010",
+   "category": "量词",
+   "prompt": "小马向四周望望，看见一头老牛在河边吃草",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["头", "匹", "朵", "张"],
+   "answer": "头",
+   "explanation": "牛用“头”：一头老牛。",
+   "source": {
+    "lesson": "小马过河",
+    "type": "课文原句",
+    "label": "《小马过河》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小马向四周望望，看见一头老牛在河边吃草，小马嗒嗒嗒跑过去，问道：“牛伯伯，请您告诉我，这条河，我能蹚过去吗？”"
+   }
+  },
+  {
+   "id": "g2t2-words-011",
+   "category": "量词",
+   "prompt": "当我把这幅画交出去的时候，班里几个同学看见了，哈哈大笑起来。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["幅", "条", "朵", "只"],
+   "answer": "幅",
+   "explanation": "画用“幅”：一幅画。",
+   "source": {
+    "lesson": "画杨桃",
+    "type": "课文原句",
+    "label": "《画杨桃》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "当我把这幅画交出去的时候，班里几个同学看见了，哈哈大笑起来。"
+   }
+  },
+  {
+   "id": "g2t2-words-012",
+   "category": "量词",
+   "prompt": "两个黄鹂鸣翠柳，一行白鹭上青天。",
+   "focus": [9, 1],
+   "blank": true,
+   "options": ["行", "条", "朵", "根"],
+   "answer": "行",
+   "explanation": "排成一排飞的白鹭用“行（háng）”：一行白鹭。",
+   "source": {"lesson": "绝句", "type": "课文原句", "label": "《绝句》 · 课文原句", "detailTitle": "查看课文原句", "detail": "两个黄鹂鸣翠柳，一行白鹭上青天。"}
+  },
+  {
+   "id": "g2t2-words-013",
+   "category": "量词",
+   "prompt": "忽然一阵大风，吹得树枝乱摆。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["阵", "条", "片", "朵"],
+   "answer": "阵",
+   "explanation": "一下子刮过来的风用“阵”：一阵大风。",
+   "source": {"lesson": "雷雨", "type": "课文原句", "label": "《雷雨》 · 课文原句", "detailTitle": "查看课文原句", "detail": "忽然一阵大风，吹得树枝乱摆。"}
+  },
+  {
+   "id": "g2t2-words-014",
+   "category": "量词",
+   "prompt": "北极星是盏指路灯，它永远高挂在北方。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["盏", "条", "朵", "张"],
+   "answer": "盏",
+   "explanation": "灯用“盏”：一盏指路灯。",
+   "source": {
+    "lesson": "要是你在野外迷了路",
+    "type": "课文原句",
+    "label": "《要是你在野外迷了路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "北极星是盏指路灯，它永远高挂在北方。"
+   }
+  },
+  {
+   "id": "g2t2-words-015",
+   "category": "量词",
+   "prompt": "大象有一对大耳朵，像扇子似的，耷拉着。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["对", "条", "块", "张"],
+   "answer": "对",
+   "explanation": "成双的东西用“对”：一对大耳朵。",
+   "source": {
+    "lesson": "大象的耳朵",
+    "type": "课文原句",
+    "label": "《大象的耳朵》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大象有一对大耳朵，像扇子似的，耷拉着。"
+   }
+  },
+  {
+   "id": "g2t2-words-016",
+   "category": "量词",
+   "prompt": "蜘蛛决定开一家商店。",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["家", "条", "朵", "张"],
+   "answer": "家",
+   "explanation": "商店用“家”：一家商店。",
+   "source": {"lesson": "蜘蛛开店", "type": "课文原句", "label": "《蜘蛛开店》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜘蛛决定开一家商店。"}
+  },
+  {
+   "id": "g2t2-words-017",
+   "category": "量词",
+   "prompt": "顾客来了，是一只河马。",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["只", "条", "朵", "棵"],
+   "answer": "只",
+   "explanation": "河马这样的动物用“只”：一只河马。",
+   "source": {"lesson": "蜘蛛开店", "type": "课文原句", "label": "《蜘蛛开店》 · 课文原句", "detailTitle": "查看课文原句", "detail": "顾客来了，是一只河马。"}
+  },
+  {
+   "id": "g2t2-words-018",
+   "category": "量词",
+   "prompt": "于是青蛙在泥塘边竖起一块牌子，上面写着“卖泥塘”三个字。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["块", "条", "朵", "只"],
+   "answer": "块",
+   "explanation": "牌子用“块”：一块牌子。",
+   "source": {
+    "lesson": "青蛙卖泥塘",
+    "type": "课文原句",
+    "label": "《青蛙卖泥塘》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "于是青蛙在泥塘边竖起一块牌子，上面写着“卖泥塘”三个字。"
+   }
+  },
+  {
+   "id": "g2t2-words-019",
+   "category": "量词",
+   "prompt": "原来那位顾客竟是一条四十二只脚的蜈蚣！",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["位", "条", "朵", "张"],
+   "answer": "位",
+   "explanation": "对人或客人表示尊敬用“位”：那位顾客。",
+   "source": {
+    "lesson": "蜘蛛开店",
+    "type": "课文原句",
+    "label": "《蜘蛛开店》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "原来那位顾客竟是一条四十二只脚的蜈蚣！"
+   }
+  },
+  {
+   "id": "g2t2-words-020",
+   "category": "量词",
+   "prompt": "甲骨文中的“贝”字，画的就是贝类的两扇壳张开的样子。",
+   "focus": [18, 1],
+   "blank": true,
+   "options": ["扇", "条", "朵", "根"],
+   "answer": "扇",
+   "explanation": "贝壳像两扇门一样能开合，用“扇”：两扇壳。",
+   "source": {
+    "lesson": "“贝”的故事",
+    "type": "课文原句",
+    "label": "《“贝”的故事》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "甲骨文中的“贝”字，画的就是贝类的两扇壳张开的样子。"
+   }
+  },
+  {
+   "id": "g2t2-words-021",
+   "category": "量词",
+   "prompt": "一面红旗",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["面", "条", "朵", "只"],
+   "answer": "面",
+   "explanation": "旗子是一大片平平的布，用“面”：一面红旗。",
+   "source": {"type": "考点词语", "label": "填量词 · 第二单元考点"}
+  },
+  {
+   "id": "g2t2-words-022",
+   "category": "量词",
+   "prompt": "一颗露珠",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["颗", "棵", "条", "张"],
+   "answer": "颗",
+   "explanation": "小而圆的东西用“颗”：一颗露珠。“棵”是用在树上的。",
+   "source": {"type": "考点词语", "label": "填量词 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-023",
+   "category": "量词",
+   "prompt": "一座魔窟",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["座", "条", "朵", "张"],
+   "answer": "座",
+   "explanation": "又大又固定的地方，像山、桥、城堡、魔窟，用“座”。",
+   "source": {"type": "考点词语", "label": "填量词 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-024",
+   "category": "量词",
+   "prompt": "一位战士",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["位", "条", "朵", "只"],
+   "answer": "位",
+   "explanation": "人用“位”表示尊敬：一位战士。",
+   "source": {"type": "考点词语", "label": "填量词 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-025",
+   "category": "量词",
+   "prompt": "一顶草帽",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["顶", "条", "朵", "块"],
+   "answer": "顶",
+   "explanation": "帽子用“顶”：一顶草帽。",
+   "source": {"type": "课外积累", "label": "量词 · 课外积累"}
+  },
+  {
+   "id": "g2t2-words-026",
+   "category": "词语搭配",
+   "prompt": "荡秋千",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["荡", "挖", "吐", "领"],
+   "answer": "荡",
+   "explanation": "秋千是来回“荡”的：荡秋千。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-027",
+   "category": "词语搭配",
+   "prompt": "吐嫩芽",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["吐", "挖", "荡", "领"],
+   "answer": "吐",
+   "explanation": "树木长出嫩芽，像从身体里吐出来：吐嫩芽。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-028",
+   "category": "词语搭配",
+   "prompt": "挖树坑",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["挖", "吐", "荡", "领"],
+   "answer": "挖",
+   "explanation": "树坑是用铁锹挖出来的：挖树坑。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-029",
+   "category": "词语搭配",
+   "prompt": "领包裹",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["领", "吐", "荡", "挖"],
+   "answer": "领",
+   "explanation": "到邮局去取包裹叫“领包裹”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-030",
+   "category": "词语搭配",
+   "prompt": "挥铁锹",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["挥", "吐", "荡", "领"],
+   "answer": "挥",
+   "explanation": "铁锹拿在手里挥动：挥铁锹。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-031",
+   "category": "词语搭配",
+   "prompt": "脱掉棉袄",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["脱掉", "奔向", "寻找", "挖好"],
+   "answer": "脱掉",
+   "explanation": "春天暖和了，把厚棉袄“脱掉”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-032",
+   "category": "词语搭配",
+   "prompt": "奔向田野",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["奔向", "脱掉", "挖好", "吐出"],
+   "answer": "奔向",
+   "explanation": "孩子们跑着去田野，是“奔向田野”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第一单元考点"}
+  },
+  {
+   "id": "g2t2-words-033",
+   "category": "词语搭配",
+   "prompt": "撑着渡船",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["撑着", "织着", "摘着", "吐着"],
+   "answer": "撑着",
+   "explanation": "渡船是用竹篙撑着走的：撑着渡船。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-034",
+   "category": "词语搭配",
+   "prompt": "驾驶飞机",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["驾驶", "编织", "采集", "攻打"],
+   "answer": "驾驶",
+   "explanation": "开飞机叫“驾驶飞机”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-035",
+   "category": "词语搭配",
+   "prompt": "攻打城堡",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["攻打", "驾驶", "编织", "采集"],
+   "answer": "攻打",
+   "explanation": "去打下敌人的城堡叫“攻打城堡”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-036",
+   "category": "词语搭配",
+   "prompt": "收住脚步",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["收住", "驮起", "钻进", "采集"],
+   "answer": "收住",
+   "explanation": "停下来不往前走，叫“收住脚步”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-037",
+   "category": "词语搭配",
+   "prompt": "驮起口袋",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["驮起", "收住", "钻进", "拉开"],
+   "answer": "驮起",
+   "explanation": "小马用背驮东西：驮起口袋。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-038",
+   "category": "词语搭配",
+   "prompt": "采集草籽",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["采集", "驾驶", "攻打", "拉开"],
+   "answer": "采集",
+   "explanation": "把草籽一点点收集起来，叫“采集草籽”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第七单元考点"}
+  },
+  {
+   "id": "g2t2-words-039",
+   "category": "词语搭配",
+   "prompt": "盖房子",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["盖", "织", "采", "摘"],
+   "answer": "盖",
+   "explanation": "建房子叫“盖房子”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第七单元考点"}
+  },
+  {
+   "id": "g2t2-words-040",
+   "category": "词语搭配",
+   "prompt": "织围巾",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["织", "盖", "采", "挖"],
+   "answer": "织",
+   "explanation": "围巾是用毛线织成的：织围巾。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第七单元考点"}
+  },
+  {
+   "id": "g2t2-words-041",
+   "category": "词语搭配",
+   "prompt": "逗松鼠",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["逗", "摘", "采", "数"],
+   "answer": "逗",
+   "explanation": "和松鼠玩、引它玩耍，叫“逗松鼠”。",
+   "source": {"type": "考点词语", "label": "动词搭配 · 第八单元考点"}
+  },
+  {
+   "id": "g2t2-words-042",
+   "category": "词语搭配",
+   "prompt": "捉蜻蜓",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["捉", "摘", "采", "赏"],
+   "answer": "捉",
+   "explanation": "把蜻蜓抓住叫“捉蜻蜓”。",
+   "source": {"type": "考点词语", "label": "动词搭配 · 第八单元考点"}
+  },
+  {
+   "id": "g2t2-words-043",
+   "category": "词语搭配",
+   "prompt": "数星星",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["数", "挖", "采", "逗"],
+   "answer": "数",
+   "explanation": "一颗一颗地数天上的星星：数（shǔ）星星。",
+   "source": {"type": "考点词语", "label": "动词搭配 · 第八单元考点"}
+  },
+  {
+   "id": "g2t2-words-044",
+   "category": "词语搭配",
+   "prompt": "拉开神弓",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["拉开", "登上", "躲进", "采集"],
+   "answer": "拉开",
+   "explanation": "射箭要先把弓拉开：拉开神弓。",
+   "source": {"type": "考点词语", "label": "动词搭配 · 第八单元考点"}
+  },
+  {
+   "id": "g2t2-words-045",
+   "category": "词语搭配",
+   "prompt": "贴窗花",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["贴", "放", "赛", "吃"],
+   "answer": "贴",
+   "explanation": "窗花是贴在窗户上的：贴窗花。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第三单元考点"}
+  },
+  {
+   "id": "g2t2-words-046",
+   "category": "词语搭配",
+   "prompt": "晶莹的露珠",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["晶莹", "年迈", "泥泞", "凶狠"],
+   "answer": "晶莹",
+   "explanation": "露珠亮闪闪、透明，用“晶莹”形容。“年迈”说老人，“泥泞”说道路，“凶狠”说坏人。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第二单元考点"}
+  },
+  {
+   "id": "g2t2-words-047",
+   "category": "词语搭配",
+   "prompt": "年迈的大娘",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["年迈", "晶莹", "泥泞", "葱郁"],
+   "answer": "年迈",
+   "explanation": "“年迈”是年纪很大，用来形容老人：年迈的大娘。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第二单元考点"}
+  },
+  {
+   "id": "g2t2-words-048",
+   "category": "词语搭配",
+   "prompt": "泥泞的道路",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["泥泞", "年迈", "晶莹", "轻盈"],
+   "answer": "泥泞",
+   "explanation": "下雨后路上都是烂泥，叫“泥泞的道路”。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第二单元考点"}
+  },
+  {
+   "id": "g2t2-words-049",
+   "category": "词语搭配",
+   "prompt": "葱郁的森林",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["葱郁", "年迈", "晶莹", "凶狠"],
+   "answer": "葱郁",
+   "explanation": "“葱郁”是草木又青又密，用来形容森林。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-050",
+   "category": "词语搭配",
+   "prompt": "轻盈的翅膀",
+   "focus": [0, 2],
+   "blank": true,
+   "options": ["轻盈", "凶狠", "年迈", "泥泞"],
+   "answer": "轻盈",
+   "explanation": "蝴蝶的翅膀又轻又灵巧，用“轻盈”形容。",
+   "source": {"type": "考点词语", "label": "词语搭配 · 第七单元考点"}
+  },
+  {
+   "id": "g2t2-words-051",
+   "category": "叠词",
+   "prompt": "春天像个害羞的小姑娘，遮遮掩掩，躲躲藏藏。",
+   "focus": [11, 4],
+   "blank": true,
+   "options": ["遮遮掩掩", "叮叮咚咚", "蹦蹦跳跳", "平平常常"],
+   "answer": "遮遮掩掩",
+   "explanation": "春天像害羞的小姑娘，躲着不让人看见，是“遮遮掩掩”。",
+   "source": {
+    "lesson": "找春天",
+    "type": "课文原句",
+    "label": "《找春天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "春天像个害羞的小姑娘，遮遮掩掩，躲躲藏藏。"
+   }
+  },
+  {
+   "id": "g2t2-words-052",
+   "category": "叠词",
+   "prompt": "解冻的小溪叮叮咚咚，那是春天的琴声吧？",
+   "focus": [5, 4],
+   "blank": true,
+   "options": ["叮叮咚咚", "遮遮掩掩", "蹦蹦跳跳", "结结实实"],
+   "answer": "叮叮咚咚",
+   "explanation": "“叮叮咚咚”是小溪流水的声音，像琴声一样。",
+   "source": {
+    "lesson": "找春天",
+    "type": "课文原句",
+    "label": "《找春天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "解冻的小溪叮叮咚咚，那是春天的琴声吧？"
+   }
+  },
+  {
+   "id": "g2t2-words-053",
+   "category": "叠词",
+   "prompt": "一棵绿油油的小柏树栽好了，就像战士一样笔直地站在那里。",
+   "focus": [2, 3],
+   "blank": true,
+   "options": ["绿油油", "黑沉沉", "白花花", "红彤彤"],
+   "answer": "绿油油",
+   "explanation": "柏树是绿色的，用“绿油油”形容又绿又有光泽。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "一棵绿油油的小柏树栽好了，就像战士一样笔直地站在那里。"
+   }
+  },
+  {
+   "id": "g2t2-words-054",
+   "category": "叠词",
+   "prompt": "他赶紧堵上那个窟窿，把羊圈修得结结实实的。",
+   "focus": [15, 4],
+   "blank": true,
+   "options": ["结结实实", "蹦蹦跳跳", "叮叮咚咚", "慌慌张张"],
+   "answer": "结结实实",
+   "explanation": "羊圈修得很牢固，狼再也钻不进来，是“结结实实”。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "课文原句",
+    "label": "《亡羊补牢》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他赶紧堵上那个窟窿，把羊圈修得结结实实的。"
+   }
+  },
+  {
+   "id": "g2t2-words-055",
+   "category": "叠词",
+   "prompt": "我认认真真地看，老老实实地画，自己觉得画得很准确。",
+   "focus": [1, 4],
+   "blank": true,
+   "options": ["认认真真", "叮叮咚咚", "葱葱绿绿", "遮遮掩掩"],
+   "answer": "认认真真",
+   "explanation": "“我”看得很仔细、很用心，是“认认真真地看”。",
+   "source": {
+    "lesson": "画杨桃",
+    "type": "课文原句",
+    "label": "《画杨桃》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我认认真真地看，老老实实地画，自己觉得画得很准确。"
+   }
+  },
+  {
+   "id": "g2t2-words-056",
+   "category": "叠词",
+   "prompt": "满天的乌云，黑沉沉地压下来。",
+   "focus": [6, 3],
+   "blank": true,
+   "options": ["黑沉沉", "绿茵茵", "白花花", "金灿灿"],
+   "answer": "黑沉沉",
+   "explanation": "乌云又黑又低，好像很重，用“黑沉沉”形容。",
+   "source": {"lesson": "雷雨", "type": "课文原句", "label": "《雷雨》 · 课文原句", "detailTitle": "查看课文原句", "detail": "满天的乌云，黑沉沉地压下来。"}
+  },
+  {
+   "id": "g2t2-words-057",
+   "category": "叠词",
+   "prompt": "到了春天，泥塘周围长出了绿茵茵的小草。",
+   "focus": [12, 3],
+   "blank": true,
+   "options": ["绿茵茵", "黑沉沉", "白花花", "红彤彤"],
+   "answer": "绿茵茵",
+   "explanation": "小草是绿色的，长得又密又绿，用“绿茵茵”。",
+   "source": {
+    "lesson": "青蛙卖泥塘",
+    "type": "课文原句",
+    "label": "《青蛙卖泥塘》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "到了春天，泥塘周围长出了绿茵茵的小草。"
+   }
+  },
+  {
+   "id": "g2t2-words-058",
+   "category": "叠词",
+   "prompt": "这个太阳害怕极了，慌慌张张地躲进了大海里。",
+   "focus": [9, 4],
+   "blank": true,
+   "options": ["慌慌张张", "结结实实", "叮叮咚咚", "平平常常"],
+   "answer": "慌慌张张",
+   "explanation": "太阳害怕极了，急忙躲起来，是“慌慌张张”。",
+   "source": {
+    "lesson": "羿射九日",
+    "type": "课文原句",
+    "label": "《羿射九日》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这个太阳害怕极了，慌慌张张地躲进了大海里。"
+   }
+  },
+  {
+   "id": "g2t2-words-059",
+   "category": "叠词",
+   "prompt": "妹妹高兴地跨上“马”，蹦蹦跳跳地奔向前去。",
+   "focus": [11, 4],
+   "blank": true,
+   "options": ["蹦蹦跳跳", "结结实实", "平平常常", "遮遮掩掩"],
+   "answer": "蹦蹦跳跳",
+   "explanation": "妹妹很高兴，一路跳着跑，是“蹦蹦跳跳”。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "妹妹高兴地跨上“马”，蹦蹦跳跳地奔向前去。"
+   }
+  },
+  {
+   "id": "g2t2-words-060",
+   "category": "叠词",
+   "prompt": "路的一边是田野，葱葱绿绿的，非常可爱，像一片柔软的绿毯。",
+   "focus": [8, 4],
+   "blank": true,
+   "options": ["葱葱绿绿", "慌慌张张", "平平常常", "叮叮咚咚"],
+   "answer": "葱葱绿绿",
+   "explanation": "田野长满了绿色的庄稼和草，是“葱葱绿绿”的。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "路的一边是田野，葱葱绿绿的，非常可爱，像一片柔软的绿毯。"
+   }
+  },
+  {
+   "id": "g2t2-words-061",
+   "category": "叠词",
+   "prompt": "河水碧绿碧绿的，微风吹过，泛起层层波纹。",
+   "focus": [2, 4],
+   "blank": true,
+   "options": ["碧绿碧绿", "雪白雪白", "火红火红", "金黄金黄"],
+   "answer": "碧绿碧绿",
+   "explanation": "河水是绿色的，用“碧绿碧绿”（ABAB式）。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "河水碧绿碧绿的，微风吹过，泛起层层波纹。"
+   }
+  },
+  {
+   "id": "g2t2-words-062",
+   "category": "叠词",
+   "prompt": "一块平平常常的糕",
+   "focus": [2, 4],
+   "blank": true,
+   "options": ["平平常常", "蹦蹦跳跳", "慌慌张张", "遮遮掩掩"],
+   "answer": "平平常常",
+   "explanation": "这块糕和平时吃的一样，很普通，是“平平常常”的。",
+   "source": {
+    "lesson": "千人糕",
+    "type": "课文原句",
+    "label": "《千人糕》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸拿起面前的糕，说：“你看，一块平平常常的糕，经过很多很多人的劳动，才能摆在我们面前。”"
+   }
+  },
+  {
+   "id": "g2t2-words-063",
+   "category": "叠词",
+   "prompt": "我们一边看，一边走，路已经走了不少，却还恋恋不舍，不想回去。",
+   "focus": [20, 4],
+   "blank": true,
+   "options": ["恋恋不舍", "井井有条", "高高在上", "洋洋得意"],
+   "answer": "恋恋不舍",
+   "explanation": "舍不得离开，叫“恋恋不舍”。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我们一边看，一边走，路已经走了不少，却还恋恋不舍，不想回去。"
+   }
+  },
+  {
+   "id": "g2t2-words-064",
+   "category": "叠词",
+   "prompt": "拾起一根又长又细的枝条",
+   "focus": [4, 4],
+   "blank": true,
+   "options": ["又长又细", "又高又大", "又白又胖", "又大又圆"],
+   "answer": "又长又细",
+   "explanation": "柳树的枝条是细长的，所以是“又长又细”。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸不作声，他松开我的手，从路旁一株柳树下，拾起一根又长又细的枝条，把它递给了妹妹，说：“这是一匹出色的马，你走不动了，就骑着它回家吧。”"
+   }
+  },
+  {
+   "id": "g2t2-words-065",
+   "category": "叠词",
+   "prompt": "下面哪个词语是ABB式的？",
+   "options": ["金灿灿", "摇摇晃晃", "雪白雪白", "昏头昏脑"],
+   "answer": "金灿灿",
+   "explanation": "“金灿灿”第二、三个字一样，是ABB式。摇摇晃晃是AABB式，雪白雪白是ABAB式，昏头昏脑是ABAC式。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-066",
+   "category": "叠词",
+   "prompt": "下面哪个词语是AABB式的？",
+   "options": ["摇摇晃晃", "红彤彤", "火红火红", "大摇大摆"],
+   "answer": "摇摇晃晃",
+   "explanation": "“摇摇晃晃”是AABB式。红彤彤是ABB式，火红火红是ABAB式，大摇大摆是ABAC式。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-067",
+   "category": "叠词",
+   "prompt": "下面哪个词语是ABAC式的？",
+   "options": ["大摇大摆", "红红火火", "亮晶晶", "恋恋不舍"],
+   "answer": "大摇大摆",
+   "explanation": "“大摇大摆”第一、三个字都是“大”，是ABAC式。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-068",
+   "category": "叠词",
+   "prompt": "下面哪个词语是ABCC式的？",
+   "options": ["怒气冲冲", "洋洋得意", "碧绿碧绿", "白花花"],
+   "answer": "怒气冲冲",
+   "explanation": "“怒气冲冲”后两个字一样，是ABCC式。“洋洋得意”是前两个字一样，是AABC式。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-069",
+   "category": "叠词",
+   "prompt": "下面哪个词语是AABC式的？",
+   "options": ["津津有味", "喜气洋洋", "黑乎乎", "独来独往"],
+   "answer": "津津有味",
+   "explanation": "“津津有味”前两个字一样，是AABC式。“喜气洋洋”是ABCC式。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-070",
+   "category": "叠词",
+   "prompt": "下面哪个词语是ABAB式的？",
+   "options": ["雪白雪白", "白花花", "白白胖胖", "又白又胖"],
+   "answer": "雪白雪白",
+   "explanation": "“雪白雪白”是把“雪白”说两遍，是ABAB式。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-071",
+   "category": "叠词",
+   "prompt": "下面哪个词语是AAB式的？",
+   "options": ["摆摆手", "摇摇晃晃", "毛茸茸", "金灿灿"],
+   "answer": "摆摆手",
+   "explanation": "“摆摆手”前两个字一样，是AAB式，同样的还有打打滚、踢踢腿。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-072",
+   "category": "叠词",
+   "prompt": "下面哪个词语和“恋恋不舍”的样子相同？",
+   "options": ["生生不息", "兴致勃勃", "叮叮咚咚", "绿油油"],
+   "answer": "生生不息",
+   "explanation": "“恋恋不舍”和“生生不息”都是AABC式。",
+   "source": {"type": "考点词语", "label": "叠词 · 各单元“仿写叠词”考点"}
+  },
+  {
+   "id": "g2t2-words-073",
+   "category": "叠词",
+   "prompt": "读“酸溜溜”，你会想到哪种食物？",
+   "options": ["柠檬", "棉花糖", "馒头", "辣椒"],
+   "answer": "柠檬",
+   "explanation": "柠檬吃起来很酸，是酸溜溜的。",
+   "source": {"type": "考点词语", "label": "读词语想食物 · 第三单元考点"}
+  },
+  {
+   "id": "g2t2-words-074",
+   "category": "叠词",
+   "prompt": "读“软绵绵”，你会想到哪种食物？",
+   "options": ["棉花糖", "核桃", "冰块", "黄瓜"],
+   "answer": "棉花糖",
+   "explanation": "棉花糖又软又轻，是软绵绵的。",
+   "source": {"type": "考点词语", "label": "读词语想食物 · 第三单元考点"}
+  },
+  {
+   "id": "g2t2-words-075",
+   "category": "叠词",
+   "prompt": "读“硬邦邦”，你会想到哪种食物？",
+   "options": ["核桃", "棉花糖", "馒头", "蛋糕"],
+   "answer": "核桃",
+   "explanation": "核桃的壳很硬，是硬邦邦的。",
+   "source": {"type": "考点词语", "label": "读词语想食物 · 第三单元考点"}
+  },
+  {
+   "id": "g2t2-words-076",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容生气的？",
+   "options": ["火冒三丈", "兴高采烈", "悲伤", "六神无主"],
+   "answer": "火冒三丈",
+   "explanation": "“火冒三丈”是说气得好像头上冒火，形容非常生气。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-077",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容生气的？",
+   "options": ["怒气冲天", "手舞足蹈", "伤心", "风和日丽"],
+   "answer": "怒气冲天",
+   "explanation": "“怒气冲天”是怒气冲到天上，形容非常生气。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-078",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容高兴的？",
+   "options": ["兴高采烈", "火冒三丈", "悲痛", "心慌意乱"],
+   "answer": "兴高采烈",
+   "explanation": "“兴高采烈”形容兴致很高、非常高兴。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-079",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容高兴的？",
+   "options": ["欢天喜地", "怒气冲天", "忧伤", "不知所措"],
+   "answer": "欢天喜地",
+   "explanation": "“欢天喜地”形容非常高兴。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-080",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容高兴的？",
+   "options": ["手舞足蹈", "恼怒", "悲哀", "手忙脚乱"],
+   "answer": "手舞足蹈",
+   "explanation": "“手舞足蹈”是高兴得手也舞起来、脚也跳起来。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-081",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容难过的？",
+   "options": ["悲伤", "欣喜若狂", "发怒", "电闪雷鸣"],
+   "answer": "悲伤",
+   "explanation": "“悲伤”是伤心难过。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-082",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容难过的？",
+   "options": ["伤心", "兴高采烈", "愤怒", "风雪交加"],
+   "answer": "伤心",
+   "explanation": "“伤心”是心里难过。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第四单元考点"}
+  },
+  {
+   "id": "g2t2-words-083",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容人慌张的？",
+   "options": ["六神无主", "兴高采烈", "风和日丽", "群星闪烁"],
+   "answer": "六神无主",
+   "explanation": "“六神无主”形容心慌意乱，拿不定主意。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-084",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容人慌张的？",
+   "options": ["手忙脚乱", "欢天喜地", "浩瀚无际", "倾盆大雨"],
+   "answer": "手忙脚乱",
+   "explanation": "“手忙脚乱”是做事慌张、没有条理。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-085",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容人慌张的？",
+   "options": ["心慌意乱", "眉开眼笑", "乌云密布", "神秘莫测"],
+   "answer": "心慌意乱",
+   "explanation": "“心慌意乱”是心里发慌，没了主意。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-086",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是描写自然现象的？",
+   "options": ["倾盆大雨", "手忙脚乱", "兴高采烈", "火冒三丈"],
+   "answer": "倾盆大雨",
+   "explanation": "“倾盆大雨”是雨大得像用盆往下倒，写的是天气。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-087",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是描写自然现象的？",
+   "options": ["电闪雷鸣", "六神无主", "欣喜若狂", "怒气冲天"],
+   "answer": "电闪雷鸣",
+   "explanation": "“电闪雷鸣”是闪电又打雷，写的是天气。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-088",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是描写自然现象的？",
+   "options": ["风和日丽", "不知所措", "手舞足蹈", "捧腹大笑"],
+   "answer": "风和日丽",
+   "explanation": "“风和日丽”是风很温和、太阳很明亮，写的是好天气。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-089",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是描写太空的？",
+   "options": ["浩瀚无际", "倾盆大雨", "手舞足蹈", "心慌意乱"],
+   "answer": "浩瀚无际",
+   "explanation": "“浩瀚无际”是广大得看不到边，可以用来写太空。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-090",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是描写太空的？",
+   "options": ["群星闪烁", "风雪交加", "火冒三丈", "手忙脚乱"],
+   "answer": "群星闪烁",
+   "explanation": "“群星闪烁”是很多星星一闪一闪，写的是太空、星空。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第六单元考点"}
+  },
+  {
+   "id": "g2t2-words-091",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容笑的？",
+   "options": ["眉开眼笑", "怒气冲冲", "悲伤", "手忙脚乱"],
+   "answer": "眉开眼笑",
+   "explanation": "“眉开眼笑”是眉毛舒展、眼里含笑，形容很高兴地笑。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-092",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容笑的？",
+   "options": ["捧腹大笑", "火冒三丈", "六神无主", "电闪雷鸣"],
+   "answer": "捧腹大笑",
+   "explanation": "“捧腹大笑”是笑得捧着肚子，形容笑得很厉害。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-093",
+   "category": "词语分类",
+   "prompt": "下面哪个词语是形容笑的？",
+   "options": ["破涕为笑", "怒气冲天", "心慌意乱", "倾盆大雨"],
+   "answer": "破涕为笑",
+   "explanation": "“破涕为笑”是停止哭泣，笑了起来。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-094",
+   "category": "词语分类",
+   "prompt": "下面哪个成语出自寓言故事？",
+   "options": ["揠苗助长", "嫦娥奔月", "开天辟地", "大禹治水"],
+   "answer": "揠苗助长",
+   "explanation": "《揠苗助长》是本册学过的寓言。嫦娥奔月、开天辟地、大禹治水来自神话传说。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-095",
+   "category": "词语分类",
+   "prompt": "下面哪个成语出自寓言故事？",
+   "options": ["守株待兔", "大禹治水", "开天辟地", "嫦娥奔月"],
+   "answer": "守株待兔",
+   "explanation": "“守株待兔”是一个寓言故事：一个人守着树桩等兔子撞上来。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-096",
+   "category": "词语分类",
+   "prompt": "下面哪个成语出自寓言故事？",
+   "options": ["画蛇添足", "后羿射日", "嫦娥奔月", "开天辟地"],
+   "answer": "画蛇添足",
+   "explanation": "“画蛇添足”是寓言故事：给蛇画上脚，反而输了。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第五单元考点"}
+  },
+  {
+   "id": "g2t2-words-097",
+   "category": "词语分类",
+   "prompt": "下面哪个成语来自神话故事？",
+   "options": ["嫦娥奔月", "守株待兔", "亡羊补牢", "画蛇添足"],
+   "answer": "嫦娥奔月",
+   "explanation": "“嫦娥奔月”是神话故事。另外三个出自寓言故事。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第八单元考点"}
+  },
+  {
+   "id": "g2t2-words-098",
+   "category": "词语分类",
+   "prompt": "下面哪个成语来自神话故事？",
+   "options": ["开天辟地", "掩耳盗铃", "狐假虎威", "井底之蛙"],
+   "answer": "开天辟地",
+   "explanation": "“开天辟地”说的是盘古开天地的神话。另外三个出自寓言故事。",
+   "source": {"type": "考点词语", "label": "词语积累 · 第八单元考点"}
+  },
+  {
+   "id": "g2t2-words-099",
+   "category": "词语分类",
+   "prompt": "“亡羊补牢”这个故事告诉我们什么？",
+   "options": ["出了问题及时想办法补救，还不算晚", "做事情要快，越快越好", "羊丢了就不用再管了", "遇到困难要请别人帮忙"],
+   "answer": "出了问题及时想办法补救，还不算晚",
+   "explanation": "羊丢了以后赶紧修好羊圈，羊就再也没丢过。这告诉我们：出了问题及时补救，还不算晚。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "据课文内容",
+    "label": "《亡羊补牢》 · 据课文内容",
+    "detailTitle": "查看课文原句",
+    "detail": "他很后悔没有听街坊的劝告，心想，现在修还不晚。"
+   }
+  },
+  {
+   "id": "g2t2-words-100",
+   "category": "词语分类",
+   "prompt": "“揠苗助长”这个故事告诉我们什么？",
+   "options": ["做事情不能急于求成，要按事物的规律来", "种庄稼要天天去田边看", "做事情越快越好", "拔一拔禾苗，禾苗就长得快"],
+   "answer": "做事情不能急于求成，要按事物的规律来",
+   "explanation": "那个人把禾苗往高里拔，结果禾苗都枯死了。做事情不能急于求成，否则会把事情办坏。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "据课文内容",
+    "label": "《揠苗助长》 · 据课文内容",
+    "detailTitle": "查看课文原句",
+    "detail": "他的儿子不明白是怎么回事，第二天跑到田里一看，禾苗都枯死了。"
+   }
+  }
+ ]
+}

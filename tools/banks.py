@@ -42,6 +42,11 @@ RHETORICAL_MARKS = ("难道", "怎么", "什么", "吗", "呢", "？")
 NEGATIONS = ("不", "没", "没有", "不能", "不会", "不肯", "从不")
 
 
+def base_game(game):
+    """Chinese games of terms other than 三年级上册 are named <term>-<game> (g4t1-poetry); checks key on <game>."""
+    return re.sub(r"^g\dt\d-", "", game)
+
+
 def bank_path(site, game):
     return ROOT / "sites" / site / "banks" / f"{game}.json"
 
@@ -130,7 +135,7 @@ def check_choice(q, bank, game):
             errors.append("句子小侦探每题应有3个选项")
         if q.get("prompt", "").count("___") != 1:
             errors.append("句子小侦探的题干应有且只有一处 ___")
-    if game == "similar-char":
+    if base_game(game) == "similar-char":
         if not 3 <= len(options) <= 5:
             errors.append("形近字题应有3~5个选项（2~4个干扰字）")
         if q.get("origin") not in ("textbook", "extension"):
@@ -289,7 +294,7 @@ def check_tiles(q, bank, game):
                 errors.append(f"否定词“{c['text']}”应当保留")
     if kind not in ("order", "keep"):
         errors.append(f"未知题型 {kind}")
-    if game == "rhetorical":
+    if base_game(game) == "rhetorical":
         texts = [c["text"] for c in q["cards"]]
         missing = [m for m in RHETORICAL_MARKS if m in q["prompt"] and m not in texts and m not in q["answers"][0]]
         if missing:

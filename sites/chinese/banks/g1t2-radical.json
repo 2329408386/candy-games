@@ -1,0 +1,949 @@
+{
+ "type": "choice",
+ "meta": {
+  "textbook": "一年级下册语文课文.md",
+  "textbook_sha256": "33790fbcbf386372671243fc64beb215ea2765fa6d4c8e4578013681de9ff088",
+  "knowledge": "一年级语文下册单元必背知识.pdf · 重点偏旁",
+  "notes": [
+   "认偏旁：字和偏旁名称取自各单元必背知识的“重点偏旁”，偏旁名称用资料里的叫法（如示字旁、衣字旁、户字头、皿字底、走字底）。",
+   "偏旁表意：常见偏旁表示的意思（氵—水、扌—手、⻊—脚、虫—小虫子、讠—说话、钅—金属、饣—吃的东西、疒—生病等），以及看偏旁选字。",
+   "加一加：课文《小青蛙》的字族（青→清晴睛请情）和包、马、胡、也、方、门等字族，加上偏旁变成新字；“古月胡”取自《姓氏歌》，“禾＋火＝秋”来自《猜字谜》一类的字谜。",
+   "找朋友：找出偏旁相同的字，干扰项多是同一个字族里偏旁不同的字（如“粮”的选项里有“浪、狼、娘”），以及示字旁和衣字旁、两点水和三点水这些容易看混的偏旁。",
+   "选项会自动打乱。"
+  ]
+ },
+ "draw": {"by": ["category"], "counts": {"认偏旁": 5, "偏旁表意": 5, "加一加": 5, "找朋友": 5}},
+ "ui": {"instruction": "读题后选择答案，再提交。"},
+ "questions": [
+  {
+   "id": "g1t2-radical-001",
+   "category": "认偏旁",
+   "prompt": "“霜”字的偏旁是什么？",
+   "options": ["雨字头", "草字头", "宝盖头", "竹字头"],
+   "answer": "雨字头",
+   "explanation": "雨字头和天气有关，霜、雪、雷、露都是雨字头。",
+   "source": {"lesson": "第一单元", "type": "重点偏旁", "label": "第一单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "雨字头：霜"}
+  },
+  {
+   "id": "g1t2-radical-002",
+   "category": "认偏旁",
+   "prompt": "“张”字的偏旁是什么？",
+   "options": ["弓字旁", "单人旁", "双人旁", "提手旁"],
+   "answer": "弓字旁",
+   "explanation": "“弓长张”，左边是弓字旁。",
+   "source": {"lesson": "第一单元", "type": "重点偏旁", "label": "第一单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "弓字旁：张"}
+  },
+  {
+   "id": "g1t2-radical-003",
+   "category": "认偏旁",
+   "prompt": "“孙”字的偏旁是什么？",
+   "options": ["子字旁", "女字旁", "木字旁", "王字旁"],
+   "answer": "子字旁",
+   "explanation": "“孙”左边是子字旁，右边是“小”。",
+   "source": {"lesson": "第一单元", "type": "重点偏旁", "label": "第一单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "子字旁：孙"}
+  },
+  {
+   "id": "g1t2-radical-004",
+   "category": "认偏旁",
+   "prompt": "“眼”字的偏旁是什么？",
+   "options": ["目字旁", "日字旁", "月字旁", "耳字旁"],
+   "answer": "目字旁",
+   "explanation": "目字旁和眼睛有关，眼、睛、睡都是目字旁。",
+   "source": {"lesson": "第一单元", "type": "重点偏旁", "label": "第一单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "目字旁：眼"}
+  },
+  {
+   "id": "g1t2-radical-005",
+   "category": "认偏旁",
+   "prompt": "“情”字的偏旁是什么？",
+   "options": ["竖心旁", "单人旁", "双人旁", "三点水"],
+   "answer": "竖心旁",
+   "explanation": "竖心旁和心情有关，情、快、怕都是竖心旁。",
+   "source": {"lesson": "第一单元", "type": "重点偏旁", "label": "第一单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "竖心旁：情"}
+  },
+  {
+   "id": "g1t2-radical-006",
+   "category": "认偏旁",
+   "prompt": "“凉”字的偏旁是什么？",
+   "options": ["两点水", "三点水", "言字旁", "竖心旁"],
+   "answer": "两点水",
+   "explanation": "“凉”左边是两点水，两点水的字常和冷有关，如冷、冰、凉。",
+   "source": {"lesson": "第一单元", "type": "重点偏旁", "label": "第一单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "两点水：凉"}
+  },
+  {
+   "id": "g1t2-radical-007",
+   "category": "认偏旁",
+   "prompt": "“动”字的偏旁是什么？",
+   "options": ["力字旁", "立刀旁", "又字旁", "反文旁"],
+   "answer": "力字旁",
+   "explanation": "“动”左边是“云”，右边是力字旁。",
+   "source": {"lesson": "第一单元", "type": "重点偏旁", "label": "第一单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "力字旁：动"}
+  },
+  {
+   "id": "g1t2-radical-008",
+   "category": "认偏旁",
+   "prompt": "“爱”字的偏旁是什么？",
+   "options": ["爪字头", "宝盖头", "秃宝盖", "草字头"],
+   "answer": "爪字头",
+   "explanation": "“爱”上面是爪字头。",
+   "source": {"lesson": "第二单元", "type": "重点偏旁", "label": "第二单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "爪字头：爱"}
+  },
+  {
+   "id": "g1t2-radical-009",
+   "category": "认偏旁",
+   "prompt": "“福”字的偏旁是什么？",
+   "options": ["示字旁", "衣字旁", "木字旁", "禾木旁"],
+   "answer": "示字旁",
+   "explanation": "“福”左边是示字旁，只有一点；衣字旁有两点。",
+   "source": {"lesson": "第二单元", "type": "重点偏旁", "label": "第二单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "示字旁：福"}
+  },
+  {
+   "id": "g1t2-radical-010",
+   "category": "认偏旁",
+   "prompt": "“想”字的偏旁是什么？",
+   "options": ["心字底", "木字旁", "目字旁", "四点底"],
+   "answer": "心字底",
+   "explanation": "“想”上面是“相”，下面是心字底。想事情要用心。",
+   "source": {"lesson": "第二单元", "type": "重点偏旁", "label": "第二单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "心字底：想"}
+  },
+  {
+   "id": "g1t2-radical-011",
+   "category": "认偏旁",
+   "prompt": "“玩”字的偏旁是什么？",
+   "options": ["王字旁", "木字旁", "土字旁", "示字旁"],
+   "answer": "王字旁",
+   "explanation": "“玩”左边是王字旁，右边是“元”。",
+   "source": {"lesson": "第三单元", "type": "重点偏旁", "label": "第三单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "王字旁：玩"}
+  },
+  {
+   "id": "g1t2-radical-012",
+   "category": "认偏旁",
+   "prompt": "“得”字的偏旁是什么？",
+   "options": ["双人旁", "单人旁", "三点水", "提手旁"],
+   "answer": "双人旁",
+   "explanation": "“得”左边是双人旁，有两撇；单人旁只有一撇。",
+   "source": {"lesson": "第三单元", "type": "重点偏旁", "label": "第三单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "双人旁：得"}
+  },
+  {
+   "id": "g1t2-radical-013",
+   "category": "认偏旁",
+   "prompt": "“跟”字的偏旁是什么？",
+   "options": ["足字旁", "走字旁", "目字旁", "口字旁"],
+   "answer": "足字旁",
+   "explanation": "足字旁和脚有关，跟、跑、跳、踢都是足字旁。",
+   "source": {"lesson": "第三单元", "type": "重点偏旁", "label": "第三单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "足字旁：跟"}
+  },
+  {
+   "id": "g1t2-radical-014",
+   "category": "认偏旁",
+   "prompt": "“粽”字的偏旁是什么？",
+   "options": ["米字旁", "木字旁", "禾木旁", "示字旁"],
+   "answer": "米字旁",
+   "explanation": "粽子是用糯米包的，“粽”是米字旁。",
+   "source": {"lesson": "第四单元", "type": "重点偏旁", "label": "第四单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "米字旁：粽"}
+  },
+  {
+   "id": "g1t2-radical-015",
+   "category": "认偏旁",
+   "prompt": "“裤”字的偏旁是什么？",
+   "options": ["衣字旁", "示字旁", "木字旁", "广字头"],
+   "answer": "衣字旁",
+   "explanation": "裤子是穿的，“裤”是衣字旁，有两点。",
+   "source": {"lesson": "第四单元", "type": "重点偏旁", "label": "第四单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "衣字旁：裤"}
+  },
+  {
+   "id": "g1t2-radical-016",
+   "category": "认偏旁",
+   "prompt": "“物”字的偏旁是什么？",
+   "options": ["牛字旁", "提手旁", "木字旁", "禾木旁"],
+   "answer": "牛字旁",
+   "explanation": "“物”左边是牛字旁，最后一笔是提。",
+   "source": {"lesson": "第五单元", "type": "重点偏旁", "label": "第五单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "牛字旁：物"}
+  },
+  {
+   "id": "g1t2-radical-017",
+   "category": "认偏旁",
+   "prompt": "“蚂”字的偏旁是什么？",
+   "options": ["虫字旁", "马字旁", "口字旁", "女字旁"],
+   "answer": "虫字旁",
+   "explanation": "蚂蚁是小虫子，“蚂”是虫字旁。",
+   "source": {"lesson": "第五单元", "type": "重点偏旁", "label": "第五单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "虫字旁：蚂"}
+  },
+  {
+   "id": "g1t2-radical-018",
+   "category": "认偏旁",
+   "prompt": "“房”字的偏旁是什么？",
+   "options": ["户字头", "尸字头", "广字头", "厂字头"],
+   "answer": "户字头",
+   "explanation": "“房”上面是户字头，下面是“方”。",
+   "source": {"lesson": "第五单元", "type": "重点偏旁", "label": "第五单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "户字头：房"}
+  },
+  {
+   "id": "g1t2-radical-019",
+   "category": "认偏旁",
+   "prompt": "“铃”字的偏旁是什么？",
+   "options": ["金字旁", "言字旁", "食字旁", "绞丝旁"],
+   "answer": "金字旁",
+   "explanation": "铃是金属做的，“铃”是金字旁。",
+   "source": {"lesson": "第五单元", "type": "重点偏旁", "label": "第五单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "金字旁：铃"}
+  },
+  {
+   "id": "g1t2-radical-020",
+   "category": "认偏旁",
+   "prompt": "“饭”字的偏旁是什么？",
+   "options": ["食字旁", "金字旁", "言字旁", "绞丝旁"],
+   "answer": "食字旁",
+   "explanation": "饭是吃的，“饭”是食字旁。",
+   "source": {"lesson": "第五单元", "type": "重点偏旁", "label": "第五单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "食字旁：饭"}
+  },
+  {
+   "id": "g1t2-radical-021",
+   "category": "认偏旁",
+   "prompt": "“盒”字的偏旁是什么？",
+   "options": ["皿字底", "心字底", "四点底", "木字底"],
+   "answer": "皿字底",
+   "explanation": "“盒”下面是皿字底，皿字底的字常和盆、碗这样的器皿有关。",
+   "source": {"lesson": "第七单元", "type": "重点偏旁", "label": "第七单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "皿字底：盒"}
+  },
+  {
+   "id": "g1t2-radical-022",
+   "category": "认偏旁",
+   "prompt": "“刷”字的偏旁是什么？",
+   "options": ["立刀旁", "力字旁", "反文旁", "又字旁"],
+   "answer": "立刀旁",
+   "explanation": "“刷”右边是立刀旁。",
+   "source": {"lesson": "第七单元", "type": "重点偏旁", "label": "第七单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "立刀旁：刷"}
+  },
+  {
+   "id": "g1t2-radical-023",
+   "category": "认偏旁",
+   "prompt": "“病”字的偏旁是什么？",
+   "options": ["病字头", "广字头", "厂字头", "户字头"],
+   "answer": "病字头",
+   "explanation": "病字头和生病有关，“病”就是病字头。",
+   "source": {"lesson": "第八单元", "type": "重点偏旁", "label": "第八单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "病字头：病"}
+  },
+  {
+   "id": "g1t2-radical-024",
+   "category": "认偏旁",
+   "prompt": "“领”字的偏旁是什么？",
+   "options": ["页字旁", "贝字旁", "见字旁", "力字旁"],
+   "answer": "页字旁",
+   "explanation": "“领”左边是“令”，右边是页字旁。",
+   "source": {"lesson": "第八单元", "type": "重点偏旁", "label": "第八单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "页字旁：领"}
+  },
+  {
+   "id": "g1t2-radical-025",
+   "category": "认偏旁",
+   "prompt": "“赶”字的偏旁是什么？",
+   "options": ["走字底", "走之", "足字旁", "竖心旁"],
+   "answer": "走字底",
+   "explanation": "“赶”是走字底，里面是“干”。",
+   "source": {"lesson": "第八单元", "type": "重点偏旁", "label": "第八单元 · 重点偏旁", "detailTitle": "查看出处", "detail": "走字底：赶"}
+  },
+  {
+   "id": "g1t2-radical-026",
+   "category": "偏旁表意",
+   "prompt": "带三点水“氵”的字，大多和什么有关？",
+   "options": ["水", "手", "火", "心"],
+   "answer": "水",
+   "explanation": "三点水的字大多和水有关，如河、湖、池、清。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-027",
+   "category": "偏旁表意",
+   "prompt": "带提手旁“扌”的字，大多和什么有关？",
+   "options": ["手", "脚", "水", "嘴巴"],
+   "answer": "手",
+   "explanation": "提手旁的字大多和手有关，如拍、抱、捉、扔。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-028",
+   "category": "偏旁表意",
+   "prompt": "带口字旁“口”的字，大多和什么有关？",
+   "options": ["嘴巴", "眼睛", "手", "脚"],
+   "answer": "嘴巴",
+   "explanation": "口字旁的字大多和嘴巴有关，如吃、唱、叫、吹。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-029",
+   "category": "偏旁表意",
+   "prompt": "带目字旁“目”的字，大多和什么有关？",
+   "options": ["眼睛", "耳朵", "嘴巴", "太阳"],
+   "answer": "眼睛",
+   "explanation": "目字旁的字大多和眼睛有关，如眼、睛、睡、眨。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-030",
+   "category": "偏旁表意",
+   "prompt": "带日字旁“日”的字，大多和什么有关？",
+   "options": ["太阳", "眼睛", "嘴巴", "水"],
+   "answer": "太阳",
+   "explanation": "日字旁的字大多和太阳、时间有关，如晴、暖、晚、时。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-031",
+   "category": "偏旁表意",
+   "prompt": "带足字旁“⻊”的字，大多和什么有关？",
+   "options": ["脚", "手", "眼睛", "心"],
+   "answer": "脚",
+   "explanation": "足字旁的字大多和脚有关，如跑、跳、踢、跟。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-032",
+   "category": "偏旁表意",
+   "prompt": "带虫字旁“虫”的字，大多和什么有关？",
+   "options": ["小虫子", "鸟儿", "花草", "水"],
+   "answer": "小虫子",
+   "explanation": "虫字旁的字大多和小虫子有关，如蜻蜓、蝴蝶、蚂蚁、蜘蛛。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-033",
+   "category": "偏旁表意",
+   "prompt": "带草字头“艹”的字，大多和什么有关？",
+   "options": ["花草", "小虫子", "水", "火"],
+   "answer": "花草",
+   "explanation": "草字头的字大多和花草植物有关，如花、草、苗、荷。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-034",
+   "category": "偏旁表意",
+   "prompt": "带言字旁“讠”的字，大多和什么有关？",
+   "options": ["说话", "走路", "吃饭", "看东西"],
+   "answer": "说话",
+   "explanation": "言字旁的字大多和说话有关，如说、话、请、讲。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-035",
+   "category": "偏旁表意",
+   "prompt": "带金字旁“钅”的字，大多和什么有关？",
+   "options": ["金属", "木头", "吃的东西", "丝线"],
+   "answer": "金属",
+   "explanation": "金字旁的字大多和金属有关，如铃、钟、铅、钱。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-036",
+   "category": "偏旁表意",
+   "prompt": "带食字旁“饣”的字，大多和什么有关？",
+   "options": ["吃的东西", "金属", "说话", "衣服"],
+   "answer": "吃的东西",
+   "explanation": "食字旁的字大多和吃有关，如饭、饱、饿、饼。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-037",
+   "category": "偏旁表意",
+   "prompt": "带衣字旁“衤”的字，大多和什么有关？",
+   "options": ["衣服", "吃的东西", "说话", "树木"],
+   "answer": "衣服",
+   "explanation": "衣字旁的字大多和衣服有关，如裤、衫、被、袄。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-038",
+   "category": "偏旁表意",
+   "prompt": "带火字旁“火”的字，大多和什么有关？",
+   "options": ["火", "水", "木头", "金属"],
+   "answer": "火",
+   "explanation": "火字旁的字大多和火有关，如灯、炮、炒、烧。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-039",
+   "category": "偏旁表意",
+   "prompt": "带米字旁“米”的字，大多和什么有关？",
+   "options": ["粮食", "水", "金属", "衣服"],
+   "answer": "粮食",
+   "explanation": "米字旁的字大多和米、粮食有关，如粮、粽、粉、糖。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-040",
+   "category": "偏旁表意",
+   "prompt": "带病字头“疒”的字，大多和什么有关？",
+   "options": ["生病", "吃饭", "说话", "走路"],
+   "answer": "生病",
+   "explanation": "病字头的字大多和生病有关，如病、疼、痛。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-041",
+   "category": "偏旁表意",
+   "prompt": "带竹字头“⺮”的字，大多和什么有关？",
+   "options": ["竹子", "木头", "小草", "水"],
+   "answer": "竹子",
+   "explanation": "竹字头的字大多和竹子有关，如篮、笔、筷、竿。篮子、筷子以前多是竹子做的。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-042",
+   "category": "偏旁表意",
+   "prompt": "带绞丝旁“纟”的字，大多和什么有关？",
+   "options": ["丝线", "木头", "金属", "水"],
+   "answer": "丝线",
+   "explanation": "绞丝旁的字大多和丝线有关，如线、绳、纸、细。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-043",
+   "category": "偏旁表意",
+   "prompt": "带木字旁“木”的字，大多和什么有关？",
+   "options": ["树木", "金属", "火", "水"],
+   "answer": "树木",
+   "explanation": "木字旁的字大多和树木有关，如树、林、桃、柳。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-044",
+   "category": "偏旁表意",
+   "prompt": "带两点水“冫”的字，大多和什么有关？",
+   "options": ["寒冷", "炎热", "手", "说话"],
+   "answer": "寒冷",
+   "explanation": "两点水的字大多和冷有关，如冷、冰、凉、冻。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-045",
+   "category": "偏旁表意",
+   "prompt": "下面哪个字和脚有关？",
+   "options": ["跳", "拍", "吃", "江"],
+   "answer": "跳",
+   "explanation": "“跳”是足字旁，跳要用脚。“拍”和手有关，“吃”和嘴巴有关，“江”和水有关。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-046",
+   "category": "偏旁表意",
+   "prompt": "下面哪个字和嘴巴有关？",
+   "options": ["唱", "跳", "拍", "清"],
+   "answer": "唱",
+   "explanation": "“唱”是口字旁，唱歌要用嘴巴。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-047",
+   "category": "偏旁表意",
+   "prompt": "下面哪个字和水有关？",
+   "options": ["湖", "胡", "蝴", "糊"],
+   "answer": "湖",
+   "explanation": "“湖”是三点水，和水有关。“蝴”是虫字旁，“糊”是米字旁，“胡”没有偏旁。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-048",
+   "category": "偏旁表意",
+   "prompt": "下面哪个字和小虫子有关？",
+   "options": ["蝴", "湖", "胡", "糊"],
+   "answer": "蝴",
+   "explanation": "“蝴”是虫字旁，蝴蝶是小虫子。“湖”是三点水，和水有关。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-049",
+   "category": "偏旁表意",
+   "prompt": "下面哪个字和眼睛有关？",
+   "options": ["睛", "晴", "请", "清"],
+   "answer": "睛",
+   "explanation": "“睛”是目字旁，和眼睛有关。“晴”是日字旁，“请”是言字旁，“清”是三点水。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-050",
+   "category": "偏旁表意",
+   "prompt": "下面哪个字和天气有关？",
+   "options": ["晴", "睛", "请", "清"],
+   "answer": "晴",
+   "explanation": "“晴”是日字旁，天上有太阳就是晴天，和天气有关。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-051",
+   "category": "加一加",
+   "prompt": "“青”加上三点水“氵”，变成哪个字？",
+   "options": ["清", "请", "晴", "情"],
+   "answer": "清",
+   "explanation": "“青”加三点水是“清”，河水清清的“清”。",
+   "source": {
+    "lesson": "小青蛙",
+    "type": "据课文改写",
+    "label": "《小青蛙》 · 字族识字",
+    "detailTitle": "查看课文原句",
+    "detail": "河水清清天气晴，小小青蛙大眼睛。保护禾苗吃害虫，做了不少好事情。请你爱护小青蛙，好让禾苗不生病。"
+   }
+  },
+  {
+   "id": "g1t2-radical-052",
+   "category": "加一加",
+   "prompt": "“青”加上日字旁“日”，变成哪个字？",
+   "options": ["晴", "清", "睛", "请"],
+   "answer": "晴",
+   "explanation": "“青”加日字旁是“晴”，天气晴的“晴”。",
+   "source": {
+    "lesson": "小青蛙",
+    "type": "据课文改写",
+    "label": "《小青蛙》 · 字族识字",
+    "detailTitle": "查看课文原句",
+    "detail": "河水清清天气晴，小小青蛙大眼睛。保护禾苗吃害虫，做了不少好事情。请你爱护小青蛙，好让禾苗不生病。"
+   }
+  },
+  {
+   "id": "g1t2-radical-053",
+   "category": "加一加",
+   "prompt": "“青”加上目字旁“目”，变成哪个字？",
+   "options": ["睛", "晴", "情", "清"],
+   "answer": "睛",
+   "explanation": "“青”加目字旁是“睛”，大眼睛的“睛”。",
+   "source": {
+    "lesson": "小青蛙",
+    "type": "据课文改写",
+    "label": "《小青蛙》 · 字族识字",
+    "detailTitle": "查看课文原句",
+    "detail": "河水清清天气晴，小小青蛙大眼睛。保护禾苗吃害虫，做了不少好事情。请你爱护小青蛙，好让禾苗不生病。"
+   }
+  },
+  {
+   "id": "g1t2-radical-054",
+   "category": "加一加",
+   "prompt": "“青”加上言字旁“讠”，变成哪个字？",
+   "options": ["请", "情", "清", "睛"],
+   "answer": "请",
+   "explanation": "“青”加言字旁是“请”，请你爱护小青蛙的“请”。",
+   "source": {
+    "lesson": "小青蛙",
+    "type": "据课文改写",
+    "label": "《小青蛙》 · 字族识字",
+    "detailTitle": "查看课文原句",
+    "detail": "河水清清天气晴，小小青蛙大眼睛。保护禾苗吃害虫，做了不少好事情。请你爱护小青蛙，好让禾苗不生病。"
+   }
+  },
+  {
+   "id": "g1t2-radical-055",
+   "category": "加一加",
+   "prompt": "“青”加上竖心旁“忄”，变成哪个字？",
+   "options": ["情", "请", "晴", "清"],
+   "answer": "情",
+   "explanation": "“青”加竖心旁是“情”，好事情的“情”。",
+   "source": {
+    "lesson": "小青蛙",
+    "type": "据课文改写",
+    "label": "《小青蛙》 · 字族识字",
+    "detailTitle": "查看课文原句",
+    "detail": "河水清清天气晴，小小青蛙大眼睛。保护禾苗吃害虫，做了不少好事情。请你爱护小青蛙，好让禾苗不生病。"
+   }
+  },
+  {
+   "id": "g1t2-radical-056",
+   "category": "加一加",
+   "prompt": "“青”加上虫字旁“虫”，变成哪个字？",
+   "options": ["蜻", "清", "睛", "情"],
+   "answer": "蜻",
+   "explanation": "“青”加虫字旁是“蜻”，蜻蜓的“蜻”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-057",
+   "category": "加一加",
+   "prompt": "“包”加上提手旁“扌”，变成哪个字？",
+   "options": ["抱", "跑", "饱", "泡"],
+   "answer": "抱",
+   "explanation": "“包”加提手旁是“抱”，抱要用手。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-058",
+   "category": "加一加",
+   "prompt": "“包”加上足字旁“⻊”，变成哪个字？",
+   "options": ["跑", "抱", "饱", "炮"],
+   "answer": "跑",
+   "explanation": "“包”加足字旁是“跑”，跑要用脚。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-059",
+   "category": "加一加",
+   "prompt": "“包”加上食字旁“饣”，变成哪个字？",
+   "options": ["饱", "抱", "泡", "跑"],
+   "answer": "饱",
+   "explanation": "“包”加食字旁是“饱”，吃饱了的“饱”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-060",
+   "category": "加一加",
+   "prompt": "“包”加上三点水“氵”，变成哪个字？",
+   "options": ["泡", "抱", "饱", "炮"],
+   "answer": "泡",
+   "explanation": "“包”加三点水是“泡”，水泡的“泡”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-061",
+   "category": "加一加",
+   "prompt": "“包”加上火字旁“火”，变成哪个字？",
+   "options": ["炮", "泡", "抱", "跑"],
+   "answer": "炮",
+   "explanation": "“包”加火字旁是“炮”，放鞭炮的“炮”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-062",
+   "category": "加一加",
+   "prompt": "“马”加上女字旁“女”，变成哪个字？",
+   "options": ["妈", "吗", "蚂", "码"],
+   "answer": "妈",
+   "explanation": "“马”加女字旁是“妈”，妈妈的“妈”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-063",
+   "category": "加一加",
+   "prompt": "“马”加上口字旁“口”，变成哪个字？",
+   "options": ["吗", "妈", "蚂", "码"],
+   "answer": "吗",
+   "explanation": "“马”加口字旁是“吗”，你好吗的“吗”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-064",
+   "category": "加一加",
+   "prompt": "“马”加上虫字旁“虫”，变成哪个字？",
+   "options": ["蚂", "妈", "吗", "码"],
+   "answer": "蚂",
+   "explanation": "“马”加虫字旁是“蚂”，蚂蚁的“蚂”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-065",
+   "category": "加一加",
+   "prompt": "“古”加上“月”，变成哪个字？",
+   "options": ["胡", "故", "苦", "估"],
+   "answer": "胡",
+   "explanation": "“古月胡”，“古”加“月”是“胡”。",
+   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "古月胡，口天吴，双人徐，言午许。"}
+  },
+  {
+   "id": "g1t2-radical-066",
+   "category": "加一加",
+   "prompt": "“胡”加上三点水“氵”，变成哪个字？",
+   "options": ["湖", "蝴", "糊", "葫"],
+   "answer": "湖",
+   "explanation": "“胡”加三点水是“湖”，湖水的“湖”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-067",
+   "category": "加一加",
+   "prompt": "“胡”加上虫字旁“虫”，变成哪个字？",
+   "options": ["蝴", "湖", "糊", "葫"],
+   "answer": "蝴",
+   "explanation": "“胡”加虫字旁是“蝴”，蝴蝶的“蝴”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-068",
+   "category": "加一加",
+   "prompt": "“也”加上单人旁“亻”，变成哪个字？",
+   "options": ["他", "地", "池", "她"],
+   "answer": "他",
+   "explanation": "“也”加单人旁是“他”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-069",
+   "category": "加一加",
+   "prompt": "“也”加上土字旁“土”，变成哪个字？",
+   "options": ["地", "他", "池", "她"],
+   "answer": "地",
+   "explanation": "“也”加土字旁是“地”，草地的“地”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-070",
+   "category": "加一加",
+   "prompt": "“也”加上三点水“氵”，变成哪个字？",
+   "options": ["池", "他", "地", "她"],
+   "answer": "池",
+   "explanation": "“也”加三点水是“池”，池塘的“池”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-071",
+   "category": "加一加",
+   "prompt": "“方”加上户字头“户”，变成哪个字？",
+   "options": ["房", "放", "访", "防"],
+   "answer": "房",
+   "explanation": "“方”加户字头是“房”，房子的“房”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-072",
+   "category": "加一加",
+   "prompt": "“方”加上反文旁“攵”，变成哪个字？",
+   "options": ["放", "房", "访", "防"],
+   "answer": "放",
+   "explanation": "“方”加反文旁是“放”，放学的“放”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-073",
+   "category": "加一加",
+   "prompt": "“禾”加上“火”，变成哪个字？",
+   "options": ["秋", "和", "种", "香"],
+   "answer": "秋",
+   "explanation": "“禾”加“火”是“秋”，秋天的“秋”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-074",
+   "category": "加一加",
+   "prompt": "“门”加上“口”，变成哪个字？",
+   "options": ["问", "间", "闪", "们"],
+   "answer": "问",
+   "explanation": "“门”里加“口”是“问”，问问题要用嘴巴。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-075",
+   "category": "加一加",
+   "prompt": "“门”加上“日”，变成哪个字？",
+   "options": ["间", "问", "闪", "们"],
+   "answer": "间",
+   "explanation": "“门”里加“日”是“间”，中间的“间”。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-076",
+   "category": "找朋友",
+   "prompt": "哪个字和“蜻”的偏旁一样？",
+   "options": ["蚂", "清", "晴", "请"],
+   "answer": "蚂",
+   "explanation": "“蜻”和“蚂”都是虫字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-077",
+   "category": "找朋友",
+   "prompt": "哪个字和“清”的偏旁一样？",
+   "options": ["湖", "晴", "情", "胡"],
+   "answer": "湖",
+   "explanation": "“清”和“湖”都是三点水。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-078",
+   "category": "找朋友",
+   "prompt": "哪个字和“情”的偏旁一样？",
+   "options": ["快", "请", "晴", "块"],
+   "answer": "快",
+   "explanation": "“情”和“快”都是竖心旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-079",
+   "category": "找朋友",
+   "prompt": "哪个字和“跑”的偏旁一样？",
+   "options": ["跳", "抱", "炮", "桃"],
+   "answer": "跳",
+   "explanation": "“跑”和“跳”都是足字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-080",
+   "category": "找朋友",
+   "prompt": "哪个字和“抱”的偏旁一样？",
+   "options": ["拍", "跑", "饱", "泡"],
+   "answer": "拍",
+   "explanation": "“抱”和“拍”都是提手旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-081",
+   "category": "找朋友",
+   "prompt": "哪个字和“晴”的偏旁一样？",
+   "options": ["暖", "睛", "请", "爱"],
+   "answer": "暖",
+   "explanation": "“晴”和“暖”都是日字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-082",
+   "category": "找朋友",
+   "prompt": "哪个字和“睛”的偏旁一样？",
+   "options": ["眼", "晴", "很", "跟"],
+   "answer": "眼",
+   "explanation": "“睛”和“眼”都是目字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-083",
+   "category": "找朋友",
+   "prompt": "哪个字和“请”的偏旁一样？",
+   "options": ["语", "清", "情", "晴"],
+   "answer": "语",
+   "explanation": "“请”和“语”都是言字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-084",
+   "category": "找朋友",
+   "prompt": "哪个字和“铃”的偏旁一样？",
+   "options": ["钟", "冷", "领", "玲"],
+   "answer": "钟",
+   "explanation": "“铃”和“钟”都是金字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-085",
+   "category": "找朋友",
+   "prompt": "哪个字和“饭”的偏旁一样？",
+   "options": ["饱", "板", "返", "抱"],
+   "answer": "饱",
+   "explanation": "“饭”和“饱”都是食字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-086",
+   "category": "找朋友",
+   "prompt": "哪个字和“妈”的偏旁一样？",
+   "options": ["姐", "吗", "蚂", "码"],
+   "answer": "姐",
+   "explanation": "“妈”和“姐”都是女字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-087",
+   "category": "找朋友",
+   "prompt": "哪个字和“吗”的偏旁一样？",
+   "options": ["叫", "妈", "蚂", "码"],
+   "answer": "叫",
+   "explanation": "“吗”和“叫”都是口字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-088",
+   "category": "找朋友",
+   "prompt": "哪个字和“粮”的偏旁一样？",
+   "options": ["粽", "浪", "狼", "娘"],
+   "answer": "粽",
+   "explanation": "“粮”和“粽”都是米字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-089",
+   "category": "找朋友",
+   "prompt": "哪个字和“福”的偏旁一样？",
+   "options": ["祝", "被", "裤", "衫"],
+   "answer": "祝",
+   "explanation": "“福”和“祝”都是示字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-090",
+   "category": "找朋友",
+   "prompt": "哪个字和“裤”的偏旁一样？",
+   "options": ["被", "福", "祝", "神"],
+   "answer": "被",
+   "explanation": "“裤”和“被”都是衣字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-091",
+   "category": "找朋友",
+   "prompt": "哪个字和“凉”的偏旁一样？",
+   "options": ["冷", "清", "湖", "河"],
+   "answer": "冷",
+   "explanation": "“凉”和“冷”都是两点水。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-092",
+   "category": "找朋友",
+   "prompt": "哪个字和“池”的偏旁一样？",
+   "options": ["河", "冷", "凉", "地"],
+   "answer": "河",
+   "explanation": "“池”和“河”都是三点水。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-093",
+   "category": "找朋友",
+   "prompt": "哪个字和“病”的偏旁一样？",
+   "options": ["疼", "床", "座", "店"],
+   "answer": "疼",
+   "explanation": "“病”和“疼”都是病字头。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-094",
+   "category": "找朋友",
+   "prompt": "哪个字和“领”的偏旁一样？",
+   "options": ["顶", "铃", "冷", "零"],
+   "answer": "顶",
+   "explanation": "“领”和“顶”都是页字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-095",
+   "category": "找朋友",
+   "prompt": "哪个字和“赶”的偏旁一样？",
+   "options": ["起", "过", "远", "运"],
+   "answer": "起",
+   "explanation": "“赶”和“起”都是走字底。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-096",
+   "category": "找朋友",
+   "prompt": "哪个字和“造”的偏旁一样？",
+   "options": ["远", "赶", "起", "走"],
+   "answer": "远",
+   "explanation": "“造”和“远”都是走之。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-097",
+   "category": "找朋友",
+   "prompt": "哪个字和“玩”的偏旁一样？",
+   "options": ["球", "完", "元", "远"],
+   "answer": "球",
+   "explanation": "“玩”和“球”都是王字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-098",
+   "category": "找朋友",
+   "prompt": "哪个字和“得”的偏旁一样？",
+   "options": ["往", "他", "住", "你"],
+   "answer": "往",
+   "explanation": "“得”和“往”都是双人旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-099",
+   "category": "找朋友",
+   "prompt": "哪个字和“他”的偏旁一样？",
+   "options": ["住", "得", "往", "很"],
+   "answer": "住",
+   "explanation": "“他”和“住”都是单人旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  },
+  {
+   "id": "g1t2-radical-100",
+   "category": "找朋友",
+   "prompt": "哪个字和“动”的偏旁一样？",
+   "options": ["加", "对", "欢", "叹"],
+   "answer": "加",
+   "explanation": "“动”和“加”都是力字旁。其他几个字的偏旁不一样。",
+   "source": {"lesson": "偏旁部首", "type": "本册生字", "label": "偏旁部首 · 本册生字"}
+  }
+ ]
+}

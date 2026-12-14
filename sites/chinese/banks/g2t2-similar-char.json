@@ -1,0 +1,1375 @@
+{
+ "type": "choice",
+ "meta": {
+  "textbook": "二年级下册语文课文.md",
+  "textbook_sha256": "6a26f0edcf64a517cba84a5dac8dfd10dfbb1a5a755b04b38ea743d1b721518a",
+  "knowledge": "二（下）语文1-8单元8个必背考点汇总 · 形近字",
+  "notes": [
+   "课内70题：题干逐字取自二年级下册课文（长句只截取含目标字的一段，查看课文原句可看整句），挖空的是本册生字或易错字；课外30题考考点汇总里同组形近字中课文没有出现的字，句子为自编。",
+   "形近字分组参考本册考点汇总各单元的“形近字”（村—树、吐—土、邮—油、植—直、乌—鸟、户—尸、特—持、含—念、穷—究、免—兔、抽—油、编—扁、陪—赔—培、宵—霄—削等），并补充同音字、偏旁不同的字；每题3~4个选项，只有一个字放进句子是对的。",
+   "不出两种写法都通行的词（如“座位/坐位”“磨坊/磨房”）。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 14, "extension": 6}},
+ "ui": {"instruction": "选择合适的汉字，补全句子。"},
+ "questions": [
+  {
+   "id": "g2t2-similar-char-001",
+   "origin": "textbook",
+   "prompt": "草长莺飞二月天，拂堤杨柳醉春烟。",
+   "focus": [9, 1],
+   "blank": true,
+   "options": ["堤", "提", "题"],
+   "answer": "堤",
+   "explanation": "“拂堤”的“堤”：土字旁，用土石筑的挡水长坝，如河堤、堤岸。“提”：提手旁，如提水、提问；“题”：如题目、问题。",
+   "source": {"lesson": "村居", "type": "课文原句", "label": "《村居》 · 课文原句", "detailTitle": "查看课文原句", "detail": "草长莺飞二月天，拂堤杨柳醉春烟。"}
+  },
+  {
+   "id": "g2t2-similar-char-002",
+   "origin": "textbook",
+   "prompt": "不知细叶谁裁出，二月春风似剪刀。",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["裁", "栽", "载"],
+   "answer": "裁",
+   "explanation": "“裁出”的“裁”：里面有“衣”，用剪刀剪开，如裁衣服、裁剪。“栽”：如栽树；“载”：里面有“车”，如装载、载人。",
+   "source": {"lesson": "咏柳", "type": "课文原句", "label": "《咏柳》 · 课文原句", "detailTitle": "查看课文原句", "detail": "不知细叶谁裁出，二月春风似剪刀。"}
+  },
+  {
+   "id": "g2t2-similar-char-003",
+   "origin": "textbook",
+   "prompt": "碧玉妆成一树高，万条垂下绿丝绦。",
+   "focus": [2, 1],
+   "blank": true,
+   "options": ["妆", "装", "状"],
+   "answer": "妆",
+   "explanation": "“妆成”的“妆”：右边是“女”，是打扮的意思，如化妆、梳妆。“装”：下面是“衣”，如服装、装东西；“状”：右边是“犬”，如形状、奖状。",
+   "source": {"lesson": "咏柳", "type": "课文原句", "label": "《咏柳》 · 课文原句", "detailTitle": "查看课文原句", "detail": "碧玉妆成一树高，万条垂下绿丝绦。"}
+  },
+  {
+   "id": "g2t2-similar-char-004",
+   "origin": "textbook",
+   "prompt": "我们几个孩子脱掉棉袄，冲出家门，奔向田野，去寻找春天。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["冲", "种", "钟"],
+   "answer": "冲",
+   "explanation": "“冲出”的“冲”：两点水，如冲出、冲刷。“种”：禾木旁，如种子、种树；“钟”：金字旁，如时钟、钟表。",
+   "source": {
+    "lesson": "找春天",
+    "type": "课文原句",
+    "label": "《找春天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我们几个孩子脱掉棉袄，冲出家门，奔向田野，去寻找春天。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-005",
+   "origin": "textbook",
+   "prompt": "树木吐出点点嫩芽，那是春天的音符吧？",
+   "focus": [2, 1],
+   "blank": true,
+   "options": ["吐", "土", "肚"],
+   "answer": "吐",
+   "explanation": "“吐出”的“吐”：口字旁，从嘴里或里面冒出来，如吐出、吐芽。“土”：如泥土、土地；“肚”：月字旁，如肚子。",
+   "source": {"lesson": "找春天", "type": "课文原句", "label": "《找春天》 · 课文原句", "detailTitle": "查看课文原句", "detail": "树木吐出点点嫩芽，那是春天的音符吧？"}
+  },
+  {
+   "id": "g2t2-similar-char-006",
+   "origin": "textbook",
+   "prompt": "解冻的小溪叮叮咚咚，那是春天的琴声吧？",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["冻", "东", "栋"],
+   "answer": "冻",
+   "explanation": "“解冻”的“冻”：两点水，和冷有关，如冰冻、解冻。“东”：如东方、东西；“栋”：木字旁，如一栋楼。",
+   "source": {
+    "lesson": "找春天",
+    "type": "课文原句",
+    "label": "《找春天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "解冻的小溪叮叮咚咚，那是春天的琴声吧？"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-007",
+   "origin": "textbook",
+   "prompt": "她在柳枝上荡秋千",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["荡", "汤", "烫"],
+   "answer": "荡",
+   "explanation": "“荡秋千”的“荡”：草字头，如荡秋千、飘荡。“汤”：三点水，如喝汤；“烫”：下面是“火”，如很烫、烫手。",
+   "source": {
+    "lesson": "找春天",
+    "type": "课文原句",
+    "label": "《找春天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "她在柳枝上荡秋千，在风筝尾巴上摇哇摇；她在喜鹊、杜鹃嘴里叫，在桃花、杏花枝头笑……"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-008",
+   "origin": "textbook",
+   "prompt": "邮递员黄狗在门口喊",
+   "focus": [0, 1],
+   "blank": true,
+   "options": ["邮", "油", "由"],
+   "answer": "邮",
+   "explanation": "“邮递员”的“邮”：右边是耳刀旁，如邮局、邮递员。“油”：三点水，如加油、汽油；“由”：如自由、由于。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "邮递员黄狗在门口喊：“鼹鼠先生，您的包裹单！”"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-009",
+   "origin": "textbook",
+   "prompt": "鼹鼠先生赶紧骑着摩托车，到邮局去领包裹。",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["骑", "寄", "奇"],
+   "answer": "骑",
+   "explanation": "“骑着”的“骑”：马字旁，跨坐在上面，如骑马、骑车。“寄”：宝盖头，托人送去，如寄信、寄包裹；“奇”：如奇怪、好奇。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "鼹鼠先生赶紧骑着摩托车，到邮局去领包裹。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-010",
+   "origin": "textbook",
+   "prompt": "原来，包裹破了，里面的东西不见了。",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["破", "披", "坡"],
+   "answer": "破",
+   "explanation": "“破了”的“破”：石字旁，如破了、打破。“披”：提手旁，搭在肩上，如披上衣服；“坡”：土字旁，如山坡、上坡。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "原来，包裹破了，里面的东西不见了。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-011",
+   "origin": "textbook",
+   "prompt": "啊，通往松鼠太太家的路，成了一条开满鲜花的小路。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["往", "住", "注"],
+   "answer": "往",
+   "explanation": "“通往”的“往”：双人旁，向着某处去，如往前走、通往。“住”：单人旁，如居住、住房；“注”：三点水，如注意、注目。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "啊，通往松鼠太太家的路，成了一条开满鲜花的小路。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-012",
+   "origin": "textbook",
+   "prompt": "去年长颈鹿大叔寄给你的是花籽。",
+   "focus": [13, 1],
+   "blank": true,
+   "options": ["籽", "仔", "字"],
+   "answer": "籽",
+   "explanation": "“花籽”的“籽”：米字旁，植物的种子，如花籽、草籽。“仔”：单人旁，如仔细；“字”：宝盖头，如写字、汉字。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "松鼠太太对鼹鼠先生说：“我知道了，去年长颈鹿大叔寄给你的是花籽。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-013",
+   "origin": "textbook",
+   "prompt": "在北京天坛公园植树的人群里，83岁高龄的邓小平爷爷格外引人注目。",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["植", "直", "值"],
+   "answer": "植",
+   "explanation": "“植树”的“植”：木字旁，种树木，如植树、植物。“直”：如笔直、一直；“值”：单人旁，如值日、价值。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "在北京天坛公园植树的人群里，83岁高龄的邓小平爷爷格外引人注目。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-014",
+   "origin": "textbook",
+   "prompt": "一棵绿油油的小柏树栽好了，就像战士一样笔直地站在那里。",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["柏", "拍", "泊", "伯"],
+   "answer": "柏",
+   "explanation": "“柏树”的“柏”：木字旁，一种树，如柏树、松柏。“拍”：提手旁，如拍手、拍球；“泊”：三点水，如停泊；“伯”：单人旁，如伯伯、大伯。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "一棵绿油油的小柏树栽好了，就像战士一样笔直地站在那里。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-015",
+   "origin": "textbook",
+   "prompt": "乘着温暖的春风，我们四处寻觅。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["暖", "缓", "援"],
+   "answer": "暖",
+   "explanation": "“温暖”的“暖”：日字旁，和太阳、温度有关，如温暖、暖和。“缓”：绞丝旁，如缓慢；“援”：提手旁，如支援。",
+   "source": {
+    "lesson": "雷锋叔叔，你在哪里",
+    "type": "课文原句",
+    "label": "《雷锋叔叔，你在哪里》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "乘着温暖的春风，我们四处寻觅。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-016",
+   "origin": "textbook",
+   "prompt": "爸爸端来一块糕，那糕看上去跟平时吃的糕没有什么两样。",
+   "focus": [13, 1],
+   "blank": true,
+   "options": ["跟", "根", "很"],
+   "answer": "跟",
+   "explanation": "“跟平时”的“跟”：足字旁，如跟着、跟随。“根”：木字旁，如树根、一根；“很”：双人旁，如很好。",
+   "source": {
+    "lesson": "千人糕",
+    "type": "课文原句",
+    "label": "《千人糕》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸端来一块糕，那糕看上去跟平时吃的糕没有什么两样。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-017",
+   "origin": "textbook",
+   "prompt": "孩子说：“是把大米磨成粉做的，还加了糖。”",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["粉", "份", "纷"],
+   "answer": "粉",
+   "explanation": "“磨成粉”的“粉”：米字旁，磨碎的细末，如米粉、面粉。“份”：单人旁，如一份、身份；“纷”：绞丝旁，多而乱，如纷纷、雨纷纷。",
+   "source": {
+    "lesson": "千人糕",
+    "type": "课文原句",
+    "label": "《千人糕》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "孩子说：“是把大米磨成粉做的，还加了糖。”"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-018",
+   "origin": "textbook",
+   "prompt": "台湾岛，隔海峡，与大陆，是一家。",
+   "focus": [2, 1],
+   "blank": true,
+   "options": ["岛", "鸟", "乌"],
+   "answer": "岛",
+   "explanation": "“台湾岛”的“岛”：下面是“山”，四面是水的陆地，如海岛、台湾岛。“鸟”：如小鸟；“乌”：比“鸟”少一点，如乌云、乌鸦。",
+   "source": {"lesson": "神州谣", "type": "课文原句", "label": "《神州谣》 · 课文原句", "detailTitle": "查看课文原句", "detail": "台湾岛，隔海峡，与大陆，是一家。"}
+  },
+  {
+   "id": "g2t2-similar-char-019",
+   "origin": "textbook",
+   "prompt": "长城长，珠峰耸。",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["峰", "蜂", "锋"],
+   "answer": "峰",
+   "explanation": "“珠峰”的“峰”：山字旁，高高的山顶，如山峰、珠峰。“蜂”：虫字旁，如蜜蜂；“锋”：金字旁，如雷锋、先锋。",
+   "source": {"lesson": "神州谣", "type": "课文原句", "label": "《神州谣》 · 课文原句", "detailTitle": "查看课文原句", "detail": "长城长，珠峰耸。"}
+  },
+  {
+   "id": "g2t2-similar-char-020",
+   "origin": "textbook",
+   "prompt": "春节到，人欢笑，贴窗花，放鞭炮。",
+   "focus": [14, 1],
+   "blank": true,
+   "options": ["炮", "泡", "跑", "抱"],
+   "answer": "炮",
+   "explanation": "“鞭炮”的“炮”：火字旁，如鞭炮、放炮。“泡”：三点水，如泡泡、水泡；“跑”：足字旁，如跑步；“抱”：提手旁，如拥抱。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "春节到，人欢笑，贴窗花，放鞭炮。"}
+  },
+  {
+   "id": "g2t2-similar-char-021",
+   "origin": "textbook",
+   "prompt": "元宵节，看花灯，大街小巷人如潮。",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["宵", "霄", "削"],
+   "answer": "宵",
+   "explanation": "“元宵节”的“宵”：宝盖头，指夜晚，如元宵节、通宵。“霄”：雨字头，指天空，如云霄；“削”：立刀旁，用刀去皮，如削苹果。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "元宵节，看花灯，大街小巷人如潮。"}
+  },
+  {
+   "id": "g2t2-similar-char-022",
+   "origin": "textbook",
+   "prompt": "过端午，赛龙舟，粽子艾香满堂飘。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["赛", "塞", "寒"],
+   "answer": "赛",
+   "explanation": "“赛龙舟”的“赛”：下面是“贝”，比赛，如赛龙舟、比赛。“塞”：下面是“土”，如塞住；“寒”：下面是两点，如寒冷。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "过端午，赛龙舟，粽子艾香满堂飘。"}
+  },
+  {
+   "id": "g2t2-similar-char-023",
+   "origin": "textbook",
+   "prompt": "过端午，赛龙舟，粽子艾香满堂飘。",
+   "focus": [8, 1],
+   "blank": true,
+   "options": ["粽", "棕", "综"],
+   "answer": "粽",
+   "explanation": "“粽子”的“粽”：米字旁，用糯米做的，如粽子。“棕”：木字旁，如棕色；“综”：绞丝旁，如综合。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "过端午，赛龙舟，粽子艾香满堂飘。"}
+  },
+  {
+   "id": "g2t2-similar-char-024",
+   "origin": "textbook",
+   "prompt": "七月七，来乞巧，牛郎织女会鹊桥。",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["乞", "吃", "气"],
+   "answer": "乞",
+   "explanation": "“乞巧”的“乞”：如乞巧、乞求。“吃”：口字旁，如吃饭；“气”：如空气、生气。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "七月七，来乞巧，牛郎织女会鹊桥。"}
+  },
+  {
+   "id": "g2t2-similar-char-025",
+   "origin": "textbook",
+   "prompt": "七月七，来乞巧，牛郎织女会鹊桥。",
+   "focus": [10, 1],
+   "blank": true,
+   "options": ["织", "识", "职"],
+   "answer": "织",
+   "explanation": "“织女”的“织”：绞丝旁，和丝线有关，如织布、织女。“识”：言字旁，如认识、知识；“职”：耳字旁，如职工。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "七月七，来乞巧，牛郎织女会鹊桥。"}
+  },
+  {
+   "id": "g2t2-similar-char-026",
+   "origin": "textbook",
+   "prompt": "过中秋，吃月饼，十五圆月当空照。",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["饼", "拼", "并"],
+   "answer": "饼",
+   "explanation": "“月饼”的“饼”：食字旁，能吃的，如月饼、烧饼。“拼”：提手旁，如拼音、拼图；“并”：如并且。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "过中秋，吃月饼，十五圆月当空照。"}
+  },
+  {
+   "id": "g2t2-similar-char-027",
+   "origin": "textbook",
+   "prompt": "转眼又是新春到，全家团圆真热闹。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["圆", "园", "员"],
+   "answer": "圆",
+   "explanation": "“团圆”的“圆”：全包围，如圆形、团圆。“园”：全包围，如公园、花园；“员”：如队员、员工。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "转眼又是新春到，全家团圆真热闹。"}
+  },
+  {
+   "id": "g2t2-similar-char-028",
+   "origin": "textbook",
+   "prompt": "所以，用“贝”作偏旁的字大多与钱财有关",
+   "focus": [16, 1],
+   "blank": true,
+   "options": ["财", "材", "才"],
+   "answer": "财",
+   "explanation": "“钱财”的“财”：贝字旁，和钱有关，如钱财、财富。“材”：木字旁，如木材、材料；“才”：如刚才、人才。",
+   "source": {
+    "lesson": "“贝”的故事",
+    "type": "课文原句",
+    "label": "《“贝”的故事》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "所以，用“贝”作偏旁的字大多与钱财有关，比如“赚、赔、购、贫、货”。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-029",
+   "origin": "textbook",
+   "prompt": "凉拌菠菜　香煎豆腐　红烧茄子",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["煎", "剪", "前"],
+   "answer": "煎",
+   "explanation": "“香煎豆腐”的“煎”：下面是四点底（灬），和火有关，用油煎。“剪”下面是“刀”，如剪刀；“前”如前面。",
+   "source": {"lesson": "中国美食", "type": "课文原句", "label": "《中国美食》 · 课文原句", "detailTitle": "查看课文原句", "detail": "凉拌菠菜　香煎豆腐　红烧茄子"}
+  },
+  {
+   "id": "g2t2-similar-char-030",
+   "origin": "textbook",
+   "prompt": "葱爆羊肉　小鸡炖蘑菇",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["炖", "顿", "吨"],
+   "answer": "炖",
+   "explanation": "“小鸡炖蘑菇”的“炖”：火字旁，用小火慢慢煮。“顿”如一顿饭；“吨”是重量单位。",
+   "source": {"lesson": "中国美食", "type": "课文原句", "label": "《中国美食》 · 课文原句", "detailTitle": "查看课文原句", "detail": "葱爆羊肉　小鸡炖蘑菇"}
+  },
+  {
+   "id": "g2t2-similar-char-031",
+   "origin": "textbook",
+   "prompt": "蒸饺　炸酱面　小米粥　蛋炒饭",
+   "focus": [12, 1],
+   "blank": true,
+   "options": ["炒", "抄", "吵"],
+   "answer": "炒",
+   "explanation": "“蛋炒饭”的“炒”：火字旁，放在锅里翻炒。“抄”是提手旁，如抄写；“吵”是口字旁，如吵闹。",
+   "source": {"lesson": "中国美食", "type": "课文原句", "label": "《中国美食》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蒸饺　炸酱面　小米粥　蛋炒饭"}
+  },
+  {
+   "id": "g2t2-similar-char-032",
+   "origin": "textbook",
+   "prompt": "他们躺在铅笔盒里聊天，一打开，就在白纸上跳蹦。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["铅", "沿", "船"],
+   "answer": "铅",
+   "explanation": "“铅笔”的“铅”：金字旁，如铅笔。“沿”：三点水，顺着，如沿着、河沿；“船”：舟字旁，如小船、渡船。",
+   "source": {
+    "lesson": "彩色的梦",
+    "type": "课文原句",
+    "label": "《彩色的梦》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他们躺在铅笔盒里聊天，一打开，就在白纸上跳蹦。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-033",
+   "origin": "textbook",
+   "prompt": "路的一边是田野，葱葱绿绿的，非常可爱，像一片柔软的绿毯。",
+   "focus": [26, 1],
+   "blank": true,
+   "options": ["毯", "谈", "淡"],
+   "answer": "毯",
+   "explanation": "“绿毯”的“毯”：毛字旁，毛做的，如地毯、绿毯。“谈”：言字旁，如谈话；“淡”：三点水，如冷淡、淡水。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "路的一边是田野，葱葱绿绿的，非常可爱，像一片柔软的绿毯。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-034",
+   "origin": "textbook",
+   "prompt": "拾起一根又长又细的枝条",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["根", "跟", "很"],
+   "answer": "根",
+   "explanation": "“一根”的“根”：木字旁，如树根、一根。“跟”：足字旁，如跟着、跟随；“很”：双人旁，如很好。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸不作声，他松开我的手，从路旁一株柳树下，拾起一根又长又细的枝条，把它递给了妹妹，说：“这是一匹出色的马，你走不动了，就骑着它回家吧。”"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-035",
+   "origin": "textbook",
+   "prompt": "妹妹高兴地跨上“马”，蹦蹦跳跳地奔向前去。",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["跨", "夸", "垮"],
+   "answer": "跨",
+   "explanation": "“跨上”的“跨”：足字旁，抬腿迈过去，如跨上、跨过。“夸”：如夸奖；“垮”：土字旁，如冲垮。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "妹妹高兴地跨上“马”，蹦蹦跳跳地奔向前去。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-036",
+   "origin": "textbook",
+   "prompt": "我正要撑着渡船到对岸的树林里去打柴",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["渡", "度", "镀"],
+   "answer": "渡",
+   "explanation": "“渡船”的“渡”：三点水，从水面过去，如渡船、渡口。“度”：如温度、角度；“镀”：金字旁，如镀金。",
+   "source": {
+    "lesson": "枫树上的喜鹊",
+    "type": "课文原句",
+    "label": "《枫树上的喜鹊》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "上个星期天早上，我正要撑着渡船到对岸的树林里去打柴，发现喜鹊阿姨的窝里有六只小喜鹊了。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-037",
+   "origin": "textbook",
+   "prompt": "街坊劝他说：“赶紧把羊圈修一修，堵上那个窟窿吧！”",
+   "focus": [2, 1],
+   "blank": true,
+   "options": ["劝", "欢", "动"],
+   "answer": "劝",
+   "explanation": "“劝他”的“劝”：右边是“力”，用话说服别人，如劝告、劝说。“欢”：右边是“欠”，如欢乐；“动”：右边是“力”，如运动。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "课文原句",
+    "label": "《亡羊补牢》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "街坊劝他说：“赶紧把羊圈修一修，堵上那个窟窿吧！”"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-038",
+   "origin": "textbook",
+   "prompt": "他很后悔没有听街坊的劝告，心想，现在修还不晚。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["悔", "海", "梅"],
+   "answer": "悔",
+   "explanation": "“后悔”的“悔”：竖心旁，和心情有关，如后悔。“海”：三点水，如大海；“梅”：木字旁，如梅花。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "课文原句",
+    "label": "《亡羊补牢》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他很后悔没有听街坊的劝告，心想，现在修还不晚。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-039",
+   "origin": "textbook",
+   "prompt": "古时候有个人，他巴望自己田里的禾苗长得快些，天天到田边去看。",
+   "focus": [15, 1],
+   "blank": true,
+   "options": ["禾", "木", "末"],
+   "answer": "禾",
+   "explanation": "“禾苗”的“禾”：庄稼的苗，如禾苗。“木”：如树木；“末”：上面一横长，如周末。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "课文原句",
+    "label": "《揠苗助长》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "古时候有个人，他巴望自己田里的禾苗长得快些，天天到田边去看。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-040",
+   "origin": "textbook",
+   "prompt": "他在田边焦急地转来转去",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["焦", "集", "蕉"],
+   "answer": "焦",
+   "explanation": "“焦急”的“焦”：下面四点底，如焦急、烤焦。“集”：下面是“木”，如集合；“蕉”：草字头，如香蕉。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "课文原句",
+    "label": "《揠苗助长》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他在田边焦急地转来转去，自言自语地说：“我得想个办法帮它们长。”"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-041",
+   "origin": "textbook",
+   "prompt": "他的儿子不明白是怎么回事，第二天跑到田里一看，禾苗都枯死了。",
+   "focus": [26, 1],
+   "blank": true,
+   "options": ["枯", "姑", "估"],
+   "answer": "枯",
+   "explanation": "“枯死”的“枯”：木字旁，草木干死，如枯死、枯黄。“姑”：女字旁，如姑娘；“估”：单人旁，如估计。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "课文原句",
+    "label": "《揠苗助长》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他的儿子不明白是怎么回事，第二天跑到田里一看，禾苗都枯死了。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-042",
+   "origin": "textbook",
+   "prompt": "老师让这几个同学回到自己的座位上，然后和颜悦色地说",
+   "focus": [21, 1],
+   "blank": true,
+   "options": ["悦", "说", "脱"],
+   "answer": "悦",
+   "explanation": "“和颜悦色”的“悦”：竖心旁，高兴，如喜悦、和颜悦色。“说”：言字旁，如说话；“脱”：月字旁，如脱掉。",
+   "source": {
+    "lesson": "画杨桃",
+    "type": "课文原句",
+    "label": "《画杨桃》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "老师让这几个同学回到自己的座位上，然后和颜悦色地说：“大家发现了吗？"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-043",
+   "origin": "textbook",
+   "prompt": "老师的教诲让我终生难忘。",
+   "focus": [10, 1],
+   "blank": true,
+   "options": ["忘", "亡", "望"],
+   "answer": "忘",
+   "explanation": "“难忘”的“忘”：下面是“心”，如忘记、难忘。“亡”：如死亡、亡羊补牢；“望”：如希望、看望。",
+   "source": {"lesson": "画杨桃", "type": "课文原句", "label": "《画杨桃》 · 课文原句", "detailTitle": "查看课文原句", "detail": "老师的教诲让我终生难忘。"}
+  },
+  {
+   "id": "g2t2-similar-char-044",
+   "origin": "textbook",
+   "prompt": "小马驮起口袋，飞快地往磨坊跑去。",
+   "focus": [12, 1],
+   "blank": true,
+   "options": ["坊", "纺", "访", "防"],
+   "answer": "坊",
+   "explanation": "“磨坊”的“坊”：土字旁，如磨坊。“纺”：绞丝旁，如纺织、纺纱；“访”：言字旁，如访问；“防”：耳刀旁，如防止。",
+   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小马驮起口袋，飞快地往磨坊跑去。"}
+  },
+  {
+   "id": "g2t2-similar-char-045",
+   "origin": "textbook",
+   "prompt": "原来河水既不像老牛说的那样浅，也不像松鼠说的那样深。",
+   "focus": [13, 1],
+   "blank": true,
+   "options": ["浅", "钱", "线"],
+   "answer": "浅",
+   "explanation": "“那样浅”的“浅”：三点水，水不深，如深浅、浅水。“钱”：金字旁，如零钱；“线”：绞丝旁，如毛线。",
+   "source": {
+    "lesson": "小马过河",
+    "type": "课文原句",
+    "label": "《小马过河》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "原来河水既不像老牛说的那样浅，也不像松鼠说的那样深。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-046",
+   "origin": "textbook",
+   "prompt": "两个黄鹂鸣翠柳，一行白鹭上青天。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["鸣", "鸟", "呜"],
+   "answer": "鸣",
+   "explanation": "“鸣翠柳”的“鸣”：口字旁，鸟叫，如鸣叫、鸡鸣。“鸟”：如小鸟；“呜”：口字旁，如呜呜地哭。",
+   "source": {"lesson": "绝句", "type": "课文原句", "label": "《绝句》 · 课文原句", "detailTitle": "查看课文原句", "detail": "两个黄鹂鸣翠柳，一行白鹭上青天。"}
+  },
+  {
+   "id": "g2t2-similar-char-047",
+   "origin": "textbook",
+   "prompt": "两个黄鹂鸣翠柳，一行白鹭上青天。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["鹭", "路", "露"],
+   "answer": "鹭",
+   "explanation": "“白鹭”的“鹭”：下面是“鸟”，一种鸟，如白鹭。“路”：足字旁，如道路；“露”：雨字头，如露水。",
+   "source": {"lesson": "绝句", "type": "课文原句", "label": "《绝句》 · 课文原句", "detailTitle": "查看课文原句", "detail": "两个黄鹂鸣翠柳，一行白鹭上青天。"}
+  },
+  {
+   "id": "g2t2-similar-char-048",
+   "origin": "textbook",
+   "prompt": "窗含西岭千秋雪，门泊东吴万里船。",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["含", "念", "今"],
+   "answer": "含",
+   "explanation": "“窗含”的“含”：下面是“口”，嘴里或里面放着，如包含、含着。“念”：下面是“心”，如想念、思念；“今”：如今天。",
+   "source": {"lesson": "绝句", "type": "课文原句", "label": "《绝句》 · 课文原句", "detailTitle": "查看课文原句", "detail": "窗含西岭千秋雪，门泊东吴万里船。"}
+  },
+  {
+   "id": "g2t2-similar-char-049",
+   "origin": "textbook",
+   "prompt": "接天莲叶无穷碧，映日荷花别样红。",
+   "focus": [5, 1],
+   "blank": true,
+   "options": ["穷", "究", "空"],
+   "answer": "穷",
+   "explanation": "“无穷”的“穷”：穴字头下面是“力”，如贫穷、无穷。“究”：穴字头下面是“九”，如研究；“空”：如天空。",
+   "source": {
+    "lesson": "晓出净慈寺送林子方",
+    "type": "课文原句",
+    "label": "《晓出净慈寺送林子方》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "接天莲叶无穷碧，映日荷花别样红。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-050",
+   "origin": "textbook",
+   "prompt": "满天的乌云，黑沉沉地压下来。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["乌", "鸟", "岛"],
+   "answer": "乌",
+   "explanation": "“乌云”的“乌”：比“鸟”少一点，如乌云、乌鸦。“鸟”：如小鸟；“岛”：下面是“山”，四面是水的陆地，如海岛、台湾岛。",
+   "source": {"lesson": "雷雨", "type": "课文原句", "label": "《雷雨》 · 课文原句", "detailTitle": "查看课文原句", "detail": "满天的乌云，黑沉沉地压下来。"}
+  },
+  {
+   "id": "g2t2-similar-char-051",
+   "origin": "textbook",
+   "prompt": "满天的乌云，黑沉沉地压下来。",
+   "focus": [10, 1],
+   "blank": true,
+   "options": ["压", "庄", "厌"],
+   "answer": "压",
+   "explanation": "“压下来”的“压”：厂字头里面是“土”加一点，如压下来、压力。“庄”：广字头，如村庄；“厌”：如讨厌。",
+   "source": {"lesson": "雷雨", "type": "课文原句", "label": "《雷雨》 · 课文原句", "detailTitle": "查看课文原句", "detail": "满天的乌云，黑沉沉地压下来。"}
+  },
+  {
+   "id": "g2t2-similar-char-052",
+   "origin": "textbook",
+   "prompt": "打开窗户，清新的空气迎面扑来。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["户", "尸", "沪"],
+   "answer": "户",
+   "explanation": "“窗户”的“户”：如窗户、户口。“尸”：如尸体；“沪”：三点水，上海的简称。",
+   "source": {"lesson": "雷雨", "type": "课文原句", "label": "《雷雨》 · 课文原句", "detailTitle": "查看课文原句", "detail": "打开窗户，清新的空气迎面扑来。"}
+  },
+  {
+   "id": "g2t2-similar-char-053",
+   "origin": "textbook",
+   "prompt": "一条彩虹挂在天空。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["虹", "红", "江"],
+   "answer": "虹",
+   "explanation": "“彩虹”的“虹”：虫字旁，如彩虹。“红”：绞丝旁，如红色；“江”：三点水，如长江。",
+   "source": {"lesson": "雷雨", "type": "课文原句", "label": "《雷雨》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一条彩虹挂在天空。"}
+  },
+  {
+   "id": "g2t2-similar-char-054",
+   "origin": "textbook",
+   "prompt": "大自然有很多天然的指南针，会帮助你辨别方向。",
+   "focus": [17, 1],
+   "blank": true,
+   "options": ["辨", "辩", "辫"],
+   "answer": "辨",
+   "explanation": "“辨别”的“辨”：中间是一点一撇，分辨、辨别方向。“辩”：中间是“讠”，用嘴说，如辩论；“辫”：中间是“纟”，如辫子。",
+   "source": {
+    "lesson": "要是你在野外迷了路",
+    "type": "课文原句",
+    "label": "《要是你在野外迷了路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大自然有很多天然的指南针，会帮助你辨别方向。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-055",
+   "origin": "textbook",
+   "prompt": "太阳是个忠实的向导，它在天空给你指点方向。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["忠", "中", "患"],
+   "answer": "忠",
+   "explanation": "“忠实”的“忠”：上面是“中”，下面是“心”，如忠实、忠诚。“中”：如中间；“患”：如患病。",
+   "source": {
+    "lesson": "要是你在野外迷了路",
+    "type": "课文原句",
+    "label": "《要是你在野外迷了路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "太阳是个忠实的向导，它在天空给你指点方向。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-056",
+   "origin": "textbook",
+   "prompt": "雪特别怕太阳，沟渠里的积雪会给你指点方向。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["积", "和", "织"],
+   "answer": "积",
+   "explanation": "“积雪”的“积”：禾木旁，如积雪、积木。“和”：禾木旁右边是“口”，如和平；“织”：绞丝旁，和丝线有关，如织布、织女。",
+   "source": {
+    "lesson": "要是你在野外迷了路",
+    "type": "课文原句",
+    "label": "《要是你在野外迷了路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "雪特别怕太阳，沟渠里的积雪会给你指点方向。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-057",
+   "origin": "textbook",
+   "prompt": "为了方便航天员在舱体中活动，舱壁上安装了很多特制的扶手。",
+   "focus": [22, 1],
+   "blank": true,
+   "options": ["特", "持", "待"],
+   "answer": "特",
+   "explanation": "“特制”的“特”：牛字旁，如特别、特制。“持”：提手旁，如保持；“待”：双人旁，如等待、待着。",
+   "source": {
+    "lesson": "太空生活趣事多",
+    "type": "课文原句",
+    "label": "《太空生活趣事多》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "为了方便航天员在舱体中活动，舱壁上安装了很多特制的扶手。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-058",
+   "origin": "textbook",
+   "prompt": "航天员要想喝到水，得使用一种带吸管的饮水袋，直接把水挤到嘴里。",
+   "focus": [20, 1],
+   "blank": true,
+   "options": ["袋", "代", "带"],
+   "answer": "袋",
+   "explanation": "“饮水袋”的“袋”：下面是“衣”，装东西的，如口袋、饮水袋。“代”：如代替；“带”：如带子、带来。",
+   "source": {
+    "lesson": "太空生活趣事多",
+    "type": "课文原句",
+    "label": "《太空生活趣事多》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "航天员要想喝到水，得使用一种带吸管的饮水袋，直接把水挤到嘴里。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-059",
+   "origin": "textbook",
+   "prompt": "所以，现在航天员通常只用免洗湿巾擦拭身体，这就简单省事多了。",
+   "focus": [12, 1],
+   "blank": true,
+   "options": ["免", "兔", "晚"],
+   "answer": "免",
+   "explanation": "“免洗”的“免”：没有点，如免费、免洗。“兔”：有一点，像兔子的尾巴，如兔子；“晚”：日字旁，如晚上。",
+   "source": {
+    "lesson": "太空生活趣事多",
+    "type": "课文原句",
+    "label": "《太空生活趣事多》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "所以，现在航天员通常只用免洗湿巾擦拭身体，这就简单省事多了。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-060",
+   "origin": "textbook",
+   "prompt": "这一天，大象正在路上慢慢地散步，遇到了小兔子。",
+   "focus": [20, 1],
+   "blank": true,
+   "options": ["兔", "免", "晚"],
+   "answer": "兔",
+   "explanation": "“小兔子”的“兔”：有一点，像兔子的尾巴，如兔子。“免”：没有点，如免费、免洗；“晚”：日字旁，如晚上。",
+   "source": {
+    "lesson": "大象的耳朵",
+    "type": "课文原句",
+    "label": "《大象的耳朵》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这一天，大象正在路上慢慢地散步，遇到了小兔子。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-061",
+   "origin": "textbook",
+   "prompt": "就卖口罩吧，因为口罩织起来很简单。",
+   "focus": [14, 1],
+   "blank": true,
+   "options": ["简", "间", "问"],
+   "answer": "简",
+   "explanation": "“简单”的“简”：竹字头，如简单。“间”：门里有个“日”，如中间、房间；“问”：门里有个“口”，如问题。",
+   "source": {
+    "lesson": "蜘蛛开店",
+    "type": "课文原句",
+    "label": "《蜘蛛开店》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "就卖口罩吧，因为口罩织起来很简单。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-062",
+   "origin": "textbook",
+   "prompt": "蜘蛛织啊织，足足忙了一个星期，才织完那条长长的围巾。",
+   "focus": [24, 1],
+   "blank": true,
+   "options": ["巾", "币", "市"],
+   "answer": "巾",
+   "explanation": "“围巾”的“巾”：如毛巾、围巾。“币”：如钱币；“市”：如城市。",
+   "source": {
+    "lesson": "蜘蛛开店",
+    "type": "课文原句",
+    "label": "《蜘蛛开店》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "蜘蛛织啊织，足足忙了一个星期，才织完那条长长的围巾。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-063",
+   "origin": "textbook",
+   "prompt": "于是青蛙在泥塘边竖起一块牌子，上面写着“卖泥塘”三个字。",
+   "focus": [8, 1],
+   "blank": true,
+   "options": ["竖", "坚", "紧"],
+   "answer": "竖",
+   "explanation": "“竖起”的“竖”：下面是“立”，立起来，如竖起。“坚”：下面是“土”，如坚硬；“紧”：下面是“糸”，如紧张。",
+   "source": {
+    "lesson": "青蛙卖泥塘",
+    "type": "课文原句",
+    "label": "《青蛙卖泥塘》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "于是青蛙在泥塘边竖起一块牌子，上面写着“卖泥塘”三个字。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-064",
+   "origin": "textbook",
+   "prompt": "又砍了些竹子",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["砍", "欢", "坎"],
+   "answer": "砍",
+   "explanation": "“砍了”的“砍”：石字旁，用刀斧劈，如砍竹子。“欢”：右边是“欠”，如欢乐；“坎”：土字旁，如坎坷。",
+   "source": {
+    "lesson": "青蛙卖泥塘",
+    "type": "课文原句",
+    "label": "《青蛙卖泥塘》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "于是他跑到周围的山里找到泉水，又砍了些竹子，把竹子破开，一根一根接起来，把水引到泥塘里来。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-065",
+   "origin": "textbook",
+   "prompt": "它懂得：每个人都有自己该做的事情。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["该", "刻", "孩"],
+   "answer": "该",
+   "explanation": "“该做”的“该”：言字旁，如应该。“刻”：立刀旁，如立刻、刻字；“孩”：子字旁，如孩子。",
+   "source": {"lesson": "小毛虫", "type": "课文原句", "label": "《小毛虫》 · 课文原句", "detailTitle": "查看课文原句", "detail": "它懂得：每个人都有自己该做的事情。"}
+  },
+  {
+   "id": "g2t2-similar-char-066",
+   "origin": "textbook",
+   "prompt": "眼前最要紧的是学会抽丝纺织",
+   "focus": [9, 1],
+   "blank": true,
+   "options": ["抽", "油", "袖"],
+   "answer": "抽",
+   "explanation": "“抽丝”的“抽”：提手旁，如抽丝、抽屉。“油”：三点水，如加油、汽油；“袖”：衣字旁，如袖子。",
+   "source": {
+    "lesson": "小毛虫",
+    "type": "课文原句",
+    "label": "《小毛虫》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它，一条小小的毛虫，眼前最要紧的是学会抽丝纺织，为自己编织一间牢固的茧屋。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-067",
+   "origin": "textbook",
+   "prompt": "眼前最要紧的是学会抽丝纺织",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["纺", "坊", "访"],
+   "answer": "纺",
+   "explanation": "“纺织”的“纺”：绞丝旁，如纺织、纺纱。“坊”：土字旁，如磨坊；“访”：言字旁，如访问。",
+   "source": {
+    "lesson": "小毛虫",
+    "type": "课文原句",
+    "label": "《小毛虫》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它，一条小小的毛虫，眼前最要紧的是学会抽丝纺织，为自己编织一间牢固的茧屋。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-068",
+   "origin": "textbook",
+   "prompt": "为自己编织一间牢固的茧屋",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["编", "扁", "遍"],
+   "answer": "编",
+   "explanation": "“编织”的“编”：绞丝旁，如编织。“扁”：如扁扁的、压扁；“遍”：走之儿，如一遍。",
+   "source": {
+    "lesson": "小毛虫",
+    "type": "课文原句",
+    "label": "《小毛虫》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "它，一条小小的毛虫，眼前最要紧的是学会抽丝纺织，为自己编织一间牢固的茧屋。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-069",
+   "origin": "textbook",
+   "prompt": "他翻过了九十九座高山，蹚过了九十九条大河，来到了东海边。",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["座", "坐", "庄"],
+   "answer": "座",
+   "explanation": "“九十九座”的“座”：有“广”字头，如座位、一座山。“坐”：没有“广”字头，是动作，如坐下；“庄”：广字头，如村庄。",
+   "source": {
+    "lesson": "羿射九日",
+    "type": "课文原句",
+    "label": "《羿射九日》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他翻过了九十九座高山，蹚过了九十九条大河，来到了东海边。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-070",
+   "origin": "textbook",
+   "prompt": "有一年夏天，黄帝正在干活，忽然一阵大风刮来，把他头上的草帽吹掉了。",
+   "focus": [28, 1],
+   "blank": true,
+   "options": ["帽", "冒", "胃"],
+   "answer": "帽",
+   "explanation": "“草帽”的“帽”：巾字旁，戴在头上的东西，如帽子、草帽。“冒”：上面是“曰”，如冒雨、冒烟；“胃”：上面是“田”，下面是月字底，如胃口。",
+   "source": {
+    "lesson": "黄帝的传说",
+    "type": "课文原句",
+    "label": "《黄帝的传说》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "有一年夏天，黄帝正在干活，忽然一阵大风刮来，把他头上的草帽吹掉了。"
+   }
+  },
+  {
+   "id": "g2t2-similar-char-071",
+   "origin": "extension",
+   "prompt": "我们村里有一条清清的小河。",
+   "focus": [2, 1],
+   "blank": true,
+   "options": ["村", "树", "材"],
+   "answer": "村",
+   "explanation": "“村里”的“村”：木字旁右边是“寸”，如村庄、山村。“树”：如树木；“材”：木字旁，如木材、材料。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-072",
+   "origin": "extension",
+   "prompt": "春天，杏树开出了粉红的花。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["杏", "否", "呆"],
+   "answer": "杏",
+   "explanation": "“杏树”的“杏”：上面是“木”，下面是“口”，如杏树、杏花。“否”：如是否；“呆”：上面是“口”，下面是“木”，如发呆。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-073",
+   "origin": "extension",
+   "prompt": "哥哥是一名少先队员。",
+   "focus": [8, 1],
+   "blank": true,
+   "options": ["员", "圆", "园"],
+   "answer": "员",
+   "explanation": "“队员”的“员”：如队员、员工。“圆”：全包围，如圆形、团圆；“园”：全包围，如公园、花园。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-074",
+   "origin": "extension",
+   "prompt": "下课了，同学们在操场上休息。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["休", "体", "林"],
+   "answer": "休",
+   "explanation": "“休息”的“休”：人靠着树，如休息。“体”：如身体；“林”：如树林。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-075",
+   "origin": "extension",
+   "prompt": "我用剪刀做了一朵纸花。",
+   "focus": [2, 1],
+   "blank": true,
+   "options": ["剪", "前", "煎"],
+   "answer": "剪",
+   "explanation": "“剪刀”的“剪”：下面是“刀”，如剪刀、剪纸。“前”：如前面；“煎”：下面四点底，用油煎，如煎鸡蛋、香煎豆腐。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-076",
+   "origin": "extension",
+   "prompt": "奶奶生病了，我在床边陪着她。",
+   "focus": [10, 1],
+   "blank": true,
+   "options": ["陪", "赔", "培"],
+   "answer": "陪",
+   "explanation": "“陪着”的“陪”：耳刀旁，如陪伴、陪着。“赔”：贝字旁，和钱有关，如赔钱；“培”：土字旁，如培养、培训。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-077",
+   "origin": "extension",
+   "prompt": "他打碎了邻居家的玻璃，要赔钱。",
+   "focus": [12, 1],
+   "blank": true,
+   "options": ["赔", "陪", "培"],
+   "answer": "赔",
+   "explanation": "“赔钱”的“赔”：贝字旁，和钱有关，如赔钱。“陪”：耳刀旁，如陪伴、陪着；“培”：土字旁，如培养、培训。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-078",
+   "origin": "extension",
+   "prompt": "爸爸拿起小刀削苹果。",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["削", "宵", "消"],
+   "answer": "削",
+   "explanation": "“削苹果”的“削”：立刀旁，用刀去皮，如削苹果。“宵”：宝盖头，指夜晚，如元宵节、通宵；“消”：三点水，如消失。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-079",
+   "origin": "extension",
+   "prompt": "我愿意帮助有困难的同学。",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["愿", "原", "源"],
+   "answer": "愿",
+   "explanation": "“愿意”的“愿”：下面是“心”，如愿意。“原”：如原来、草原；“源”：三点水，如水源。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-080",
+   "origin": "extension",
+   "prompt": "小明不小心把钥匙弄丢了。",
+   "focus": [9, 1],
+   "blank": true,
+   "options": ["丢", "去", "云"],
+   "answer": "丢",
+   "explanation": "“弄丢”的“丢”：上面是一撇，如丢失。“去”：上面没有撇，如来去；“云”：如白云。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-081",
+   "origin": "extension",
+   "prompt": "小山坡上有一棵高高的松树。",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["棵", "课", "颗"],
+   "answer": "棵",
+   "explanation": "“一棵”的“棵”：木字旁，用于树，如一棵树。“课”：言字旁，如上课；“颗”：页字旁，如一颗星。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-082",
+   "origin": "extension",
+   "prompt": "下课铃响了，大家走出教室。",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["课", "棵", "果"],
+   "answer": "课",
+   "explanation": "“下课”的“课”：言字旁，如上课。“棵”：木字旁，用于树，如一棵树；“果”：如水果。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-083",
+   "origin": "extension",
+   "prompt": "老师一提问，小红就抢着回答。",
+   "focus": [9, 1],
+   "blank": true,
+   "options": ["抢", "枪", "仓"],
+   "answer": "抢",
+   "explanation": "“抢着”的“抢”：提手旁，如抢走、抢答。“枪”：木字旁，如手枪；“仓”：如仓库。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-084",
+   "origin": "extension",
+   "prompt": "书的第一页上写着我的名字。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["页", "贝", "顶"],
+   "answer": "页",
+   "explanation": "“第一页”的“页”：如书页。“贝”：如贝壳；“顶”：如头顶。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-085",
+   "origin": "extension",
+   "prompt": "爬了一天的山，大家都很疲倦。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["疲", "皮", "波"],
+   "answer": "疲",
+   "explanation": "“疲倦”的“疲”：病字旁，如疲倦、疲惫。“皮”：如皮肤；“波”：三点水，水面起伏，如波纹、波浪。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-086",
+   "origin": "extension",
+   "prompt": "小蛇张开嘴，把鸡蛋整个吞了下去。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["吞", "吴", "天"],
+   "answer": "吞",
+   "explanation": "“吞了”的“吞”：上面是“天”，如吞下去。“吴”：上面是“口”，如吴国；“天”：如天空。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-087",
+   "origin": "extension",
+   "prompt": "同学们要互相帮助。",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["助", "动", "励"],
+   "answer": "助",
+   "explanation": "“帮助”的“助”：右边是“力”，如帮助。“动”：右边是“力”，如运动；“励”：如鼓励。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-088",
+   "origin": "extension",
+   "prompt": "弟弟不小心把水杯打破了。",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["杯", "坏", "怀"],
+   "answer": "杯",
+   "explanation": "“水杯”的“杯”：木字旁，如水杯。“坏”：土字旁，如坏人；“怀”：竖心旁，如怀里。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-089",
+   "origin": "extension",
+   "prompt": "天冷了，妈妈给我披上一件外衣。",
+   "focus": [8, 1],
+   "blank": true,
+   "options": ["披", "破", "坡"],
+   "answer": "披",
+   "explanation": "“披上”的“披”：提手旁，搭在肩上，如披上衣服。“破”：石字旁，如破了、打破；“坡”：土字旁，如山坡、上坡。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-090",
+   "origin": "extension",
+   "prompt": "八月，桂花开了，满院飘香。",
+   "focus": [3, 1],
+   "blank": true,
+   "options": ["桂", "蛙", "挂"],
+   "answer": "桂",
+   "explanation": "“桂花”的“桂”：木字旁，如桂花。“蛙”：虫字旁，如青蛙；“挂”：提手旁，如挂上。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-091",
+   "origin": "extension",
+   "prompt": "我们都爱自己的祖国。",
+   "focus": [7, 1],
+   "blank": true,
+   "options": ["祖", "姐", "组"],
+   "answer": "祖",
+   "explanation": "“祖国”的“祖”：示字旁，如祖国、祖先。“姐”：女字旁，如姐姐；“组”：绞丝旁，如小组。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-092",
+   "origin": "extension",
+   "prompt": "今天轮到我做值日生。",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["值", "植", "直"],
+   "answer": "值",
+   "explanation": "“值日”的“值”：单人旁，如值日、价值。“植”：木字旁，种树木，如植树、植物；“直”：如笔直、一直。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-093",
+   "origin": "extension",
+   "prompt": "一月一日是元旦。",
+   "focus": [6, 1],
+   "blank": true,
+   "options": ["旦", "且", "但"],
+   "answer": "旦",
+   "explanation": "“元旦”的“旦”：日下面一横，如元旦。“且”：如而且；“但”：单人旁，如但是。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-094",
+   "origin": "extension",
+   "prompt": "每天放学回家，我都先复习功课。",
+   "focus": [10, 1],
+   "blank": true,
+   "options": ["复", "夏", "腹"],
+   "answer": "复",
+   "explanation": "“复习”的“复”：如复习、反复。“夏”：如夏天；“腹”：月字旁，如腹部。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-095",
+   "origin": "extension",
+   "prompt": "王阿姨是我们的好邻居。",
+   "focus": [1, 1],
+   "blank": true,
+   "options": ["阿", "啊", "呵"],
+   "answer": "阿",
+   "explanation": "“阿姨”的“阿”：耳刀旁，如阿姨。“啊”：口字旁，表示语气，如好啊；“呵”：口字旁，如笑呵呵。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-096",
+   "origin": "extension",
+   "prompt": "我和小明是一对好朋友。",
+   "focus": [9, 1],
+   "blank": true,
+   "options": ["友", "反", "发"],
+   "answer": "友",
+   "explanation": "“朋友”的“友”：如朋友。“反”：如反对；“发”：如出发。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-097",
+   "origin": "extension",
+   "prompt": "中午太阳火辣辣的，天气炎热。",
+   "focus": [11, 1],
+   "blank": true,
+   "options": ["炎", "淡", "谈"],
+   "answer": "炎",
+   "explanation": "“炎热”的“炎”：两个火，如炎热。“淡”：三点水，如冷淡、淡水；“谈”：言字旁，如谈话。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-098",
+   "origin": "extension",
+   "prompt": "下雨了，我撑开小花伞。",
+   "focus": [9, 1],
+   "blank": true,
+   "options": ["伞", "命", "全"],
+   "answer": "伞",
+   "explanation": "“小花伞”的“伞”：如雨伞。“命”：如生命；“全”：如全部、安全。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-099",
+   "origin": "extension",
+   "prompt": "他踮起脚，从树上摘下一个桃子。",
+   "focus": [8, 1],
+   "blank": true,
+   "options": ["摘", "滴", "商"],
+   "answer": "摘",
+   "explanation": "“摘下”的“摘”：提手旁，用手取下，如摘苹果。“滴”：三点水，如水滴；“商”：如商店。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g2t2-similar-char-100",
+   "origin": "extension",
+   "prompt": "春天，青蛙在池塘边呱呱地叫。",
+   "focus": [4, 1],
+   "blank": true,
+   "options": ["蛙", "桂", "挂"],
+   "answer": "蛙",
+   "explanation": "“青蛙”的“蛙”：虫字旁，如青蛙。“桂”：木字旁，如桂花；“挂”：提手旁，如挂上。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  }
+ ]
+}

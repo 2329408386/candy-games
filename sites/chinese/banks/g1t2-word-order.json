@@ -1,0 +1,1249 @@
+{
+ "type": "tiles",
+ "meta": {
+  "textbook": "一年级下册语文课文.md",
+  "textbook_sha256": "33790fbcbf386372671243fc64beb215ea2765fa6d4c8e4578013681de9ff088",
+  "notes": [
+   "课内40题取自一年级下册课文句子（原句或其中一小句；把“他”换成“小鸭子”、去掉“就”“总会”等的标为“据课文改写”），课外60题为自编短句；词卡3～5张，句末标点自动加上。",
+   "自编句子练习本册单元必背知识里的句式：一……就……（雨一停我们就出发）、要是……就……、……十分/非常……、我多想去……看看、一边……一边……、又……又……。",
+   "排法不止一种、意思也说得通的都列进 answers（如“荷叶是我的摇篮／我的摇篮是荷叶”“小狗一边跑一边叫／小狗一边叫一边跑”“西瓜又大又圆／西瓜又圆又大”、时间词放句首或主语后）。",
+   "为避免多种说法，句子的主语和宾语多用不能互换的词（小鸟、树上；我、铅笔），地点短语不单独放到句首。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 8, "extension": 12}},
+ "ui": {"instruction": "依次点击词卡，排成一句通顺的话，所有词卡都要用上。"},
+ "questions": [
+  {
+   "id": "g1t2-word-order-001",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "花儿"}, {"id": "c1", "text": "在阳光下"}, {"id": "c2", "text": "开放"}],
+   "tail": "。",
+   "answers": ["花儿在阳光下开放。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：花儿在阳光下开放。",
+   "source": {"lesson": "热爱中国共产党", "type": "课文原句", "label": "《热爱中国共产党》 · 课文原句", "detailTitle": "查看课文原句", "detail": "花儿在阳光下开放。"}
+  },
+  {
+   "id": "g1t2-word-order-002",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "鸟儿"}, {"id": "c1", "text": "在天空中"}, {"id": "c2", "text": "飞翔"}],
+   "tail": "。",
+   "answers": ["鸟儿在天空中飞翔。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：鸟儿在天空中飞翔。",
+   "source": {"lesson": "热爱中国共产党", "type": "课文原句", "label": "《热爱中国共产党》 · 课文原句", "detailTitle": "查看课文原句", "detail": "鸟儿在天空中飞翔。"}
+  },
+  {
+   "id": "g1t2-word-order-003",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "村子里"}, {"id": "c1", "text": "没有"}, {"id": "c2", "text": "水井"}],
+   "tail": "。",
+   "answers": ["村子里没有水井。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：村子里没有水井。",
+   "source": {"lesson": "吃水不忘挖井人", "type": "据课文改写", "label": "《吃水不忘挖井人》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "村子里没有水井，"}
+  },
+  {
+   "id": "g1t2-word-order-004",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [
+    {"id": "c0", "text": "毛主席"},
+    {"id": "c1", "text": "带领乡亲们"},
+    {"id": "c2", "text": "挖了"},
+    {"id": "c3", "text": "一口井"}
+   ],
+   "tail": "。",
+   "answers": ["毛主席带领乡亲们挖了一口井。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：毛主席带领乡亲们挖了一口井。",
+   "source": {
+    "lesson": "吃水不忘挖井人",
+    "type": "据课文改写",
+    "label": "《吃水不忘挖井人》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "毛主席就带领战士和乡亲们挖了一口井。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-005",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "多想"}, {"id": "c2", "text": "去"}, {"id": "c3", "text": "看看"}],
+   "tail": "！",
+   "answers": ["我多想去看看！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我多想去看看！这句话表达很强烈的感情，句末用叹号。",
+   "source": {"lesson": "我多想去看看", "type": "课文原句", "label": "《我多想去看看》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我多想去看看！"}
+  },
+  {
+   "id": "g1t2-word-order-006",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [
+    {"id": "c0", "text": "广场上的"},
+    {"id": "c1", "text": "升旗仪式"},
+    {"id": "c2", "text": "非常"},
+    {"id": "c3", "text": "壮观"}
+   ],
+   "tail": "。",
+   "answers": ["广场上的升旗仪式非常壮观。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：广场上的升旗仪式非常壮观。",
+   "source": {
+    "lesson": "我多想去看看",
+    "type": "课文原句",
+    "label": "《我多想去看看》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "广场上的升旗仪式非常壮观。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-007",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "雪山上"}, {"id": "c1", "text": "盛开着"}, {"id": "c2", "text": "洁白的"}, {"id": "c3", "text": "雪莲"}],
+   "tail": "。",
+   "answers": ["雪山上盛开着洁白的雪莲。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：雪山上盛开着洁白的雪莲。",
+   "source": {"lesson": "我多想去看看", "type": "课文原句", "label": "《我多想去看看》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雪山上盛开着洁白的雪莲。"}
+  },
+  {
+   "id": "g1t2-word-order-008",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "他们"}, {"id": "c1", "text": "走进"}, {"id": "c2", "text": "草地里"}],
+   "tail": "。",
+   "answers": ["他们走进草地里。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：他们走进草地里。",
+   "source": {"lesson": "小公鸡和小鸭子", "type": "课文原句", "label": "《小公鸡和小鸭子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他们走进草地里。"}
+  },
+  {
+   "id": "g1t2-word-order-009",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小公鸡"}, {"id": "c1", "text": "找到了"}, {"id": "c2", "text": "许多"}, {"id": "c3", "text": "虫子"}],
+   "tail": "。",
+   "answers": ["小公鸡找到了许多虫子。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小公鸡找到了许多虫子。",
+   "source": {
+    "lesson": "小公鸡和小鸭子",
+    "type": "据课文改写",
+    "label": "《小公鸡和小鸭子》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "小公鸡找到了许多虫子，吃得很欢。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-010",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小鸭子"}, {"id": "c1", "text": "正在"}, {"id": "c2", "text": "水里"}, {"id": "c3", "text": "捉鱼"}],
+   "tail": "。",
+   "answers": ["小鸭子正在水里捉鱼。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小鸭子正在水里捉鱼。",
+   "source": {
+    "lesson": "小公鸡和小鸭子",
+    "type": "据课文改写",
+    "label": "《小公鸡和小鸭子》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "小鸭子正在水里捉鱼，"
+   }
+  },
+  {
+   "id": "g1t2-word-order-011",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [
+    {"id": "c0", "text": "小鸭子"},
+    {"id": "c1", "text": "飞快地"},
+    {"id": "c2", "text": "游到"},
+    {"id": "c3", "text": "小公鸡身边"}
+   ],
+   "tail": "。",
+   "answers": ["小鸭子飞快地游到小公鸡身边。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小鸭子飞快地游到小公鸡身边。",
+   "source": {
+    "lesson": "小公鸡和小鸭子",
+    "type": "据课文改写",
+    "label": "《小公鸡和小鸭子》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "他飞快地游到小公鸡身边，"
+   }
+  },
+  {
+   "id": "g1t2-word-order-012",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "树"}, {"id": "c1", "text": "有了"}, {"id": "c2", "text": "邻居"}],
+   "tail": "。",
+   "answers": ["树有了邻居。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：树有了邻居。",
+   "source": {"lesson": "树和喜鹊", "type": "据课文改写", "label": "《树和喜鹊》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "树有了邻居，"}
+  },
+  {
+   "id": "g1t2-word-order-013",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "喜鹊"}, {"id": "c1", "text": "也有了"}, {"id": "c2", "text": "邻居"}],
+   "tail": "。",
+   "answers": ["喜鹊也有了邻居。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：喜鹊也有了邻居。",
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "喜鹊也有了邻居。"}
+  },
+  {
+   "id": "g1t2-word-order-014",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "两个人"}, {"id": "c1", "text": "甩"}, {"id": "c2", "text": "绳子"}],
+   "tail": "。",
+   "answers": ["两个人甩绳子。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：两个人甩绳子。",
+   "source": {"lesson": "怎么都快乐", "type": "据课文改写", "label": "《怎么都快乐》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "两个人甩绳子，"}
+  },
+  {
+   "id": "g1t2-word-order-015",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "外婆包的"}, {"id": "c1", "text": "粽子"}, {"id": "c2", "text": "十分"}, {"id": "c3", "text": "好吃"}],
+   "tail": "。",
+   "answers": ["外婆包的粽子十分好吃。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：外婆包的粽子十分好吃。",
+   "source": {"lesson": "端午粽", "type": "据课文改写", "label": "《端午粽》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "外婆包的粽子十分好吃，"}
+  },
+  {
+   "id": "g1t2-word-order-016",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "外婆"}, {"id": "c1", "text": "煮好了"}, {"id": "c2", "text": "一锅"}, {"id": "c3", "text": "粽子"}],
+   "tail": "。",
+   "answers": ["外婆煮好了一锅粽子。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：外婆煮好了一锅粽子。",
+   "source": {
+    "lesson": "端午粽",
+    "type": "据课文改写",
+    "label": "《端午粽》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "一到端午节，外婆总会煮好一锅粽子，"
+   }
+  },
+  {
+   "id": "g1t2-word-order-017",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "妈妈"}, {"id": "c1", "text": "把勇敢的故事"}, {"id": "c2", "text": "讲了又讲"}],
+   "tail": "。",
+   "answers": ["妈妈把勇敢的故事讲了又讲。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：妈妈把勇敢的故事讲了又讲。",
+   "source": {"lesson": "夜色", "type": "据课文改写", "label": "《夜色》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "妈妈把勇敢的故事讲了又讲，"}
+  },
+  {
+   "id": "g1t2-word-order-018",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "荷叶"}, {"id": "c1", "text": "是"}, {"id": "c2", "text": "我的"}, {"id": "c3", "text": "摇篮"}],
+   "tail": "。",
+   "answers": ["荷叶是我的摇篮。", "我的摇篮是荷叶。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：荷叶是我的摇篮。排成“我的摇篮是荷叶。”意思也说得通，也算对。",
+   "source": {"lesson": "荷叶圆圆", "type": "课文原句", "label": "《荷叶圆圆》 · 课文原句", "detailTitle": "查看课文原句", "detail": "荷叶是我的摇篮。"}
+  },
+  {
+   "id": "g1t2-word-order-019",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小青蛙"}, {"id": "c1", "text": "蹲在"}, {"id": "c2", "text": "荷叶上"}],
+   "tail": "。",
+   "answers": ["小青蛙蹲在荷叶上。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小青蛙蹲在荷叶上。",
+   "source": {"lesson": "荷叶圆圆", "type": "据课文改写", "label": "《荷叶圆圆》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "小青蛙蹲在荷叶上，"}
+  },
+  {
+   "id": "g1t2-word-order-020",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小蜻蜓"}, {"id": "c1", "text": "展开"}, {"id": "c2", "text": "透明的"}, {"id": "c3", "text": "翅膀"}],
+   "tail": "。",
+   "answers": ["小蜻蜓展开透明的翅膀。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小蜻蜓展开透明的翅膀。",
+   "source": {
+    "lesson": "荷叶圆圆",
+    "type": "据课文改写",
+    "label": "《荷叶圆圆》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "小蜻蜓立在荷叶上，展开透明的翅膀。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-021",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [
+    {"id": "c0", "text": "小白兔"},
+    {"id": "c1", "text": "弯着腰"},
+    {"id": "c2", "text": "在山坡上"},
+    {"id": "c3", "text": "割草"}
+   ],
+   "tail": "。",
+   "answers": ["小白兔弯着腰在山坡上割草。", "小白兔在山坡上弯着腰割草。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小白兔弯着腰在山坡上割草。排成“小白兔在山坡上弯着腰割草。”意思也说得通，也算对。",
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小白兔弯着腰在山坡上割草。"}
+  },
+  {
+   "id": "g1t2-word-order-022",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小燕子"}, {"id": "c1", "text": "从他头上"}, {"id": "c2", "text": "飞过"}],
+   "tail": "。",
+   "answers": ["小燕子从他头上飞过。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小燕子从他头上飞过。",
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小燕子从他头上飞过。"}
+  },
+  {
+   "id": "g1t2-word-order-023",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "你"}, {"id": "c1", "text": "为什么"}, {"id": "c2", "text": "飞得"}, {"id": "c3", "text": "这么低"}],
+   "tail": "？",
+   "answers": ["你为什么飞得这么低？", "为什么你飞得这么低？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：你为什么飞得这么低？这是一句问话，句末用问号。排成“为什么你飞得这么低？”意思也说得通，也算对。",
+   "source": {
+    "lesson": "要下雨了",
+    "type": "据课文改写",
+    "label": "《要下雨了》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "燕子，燕子，你为什么飞得这么低呀？"
+   }
+  },
+  {
+   "id": "g1t2-word-order-024",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小鱼"}, {"id": "c1", "text": "都"}, {"id": "c2", "text": "游到"}, {"id": "c3", "text": "水面上来了"}],
+   "tail": "。",
+   "answers": ["小鱼都游到水面上来了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小鱼都游到水面上来了。",
+   "source": {
+    "lesson": "要下雨了",
+    "type": "据课文改写",
+    "label": "《要下雨了》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "是要下雨了吗？小白兔往前边池子里一看，小鱼都游到水面上来了。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-025",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "大雨"}, {"id": "c1", "text": "真的"}, {"id": "c2", "text": "下起来了"}],
+   "tail": "！",
+   "answers": ["大雨真的下起来了！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：大雨真的下起来了！这句话表达很强烈的感情，句末用叹号。",
+   "source": {
+    "lesson": "要下雨了",
+    "type": "据课文改写",
+    "label": "《要下雨了》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "哗，哗，哗，大雨真的下起来了！"
+   }
+  },
+  {
+   "id": "g1t2-word-order-026",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "你"}, {"id": "c1", "text": "怎么"}, {"id": "c2", "text": "天天"}, {"id": "c3", "text": "丢东西呢"}],
+   "tail": "？",
+   "answers": ["你怎么天天丢东西呢？", "你天天怎么丢东西呢？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：你怎么天天丢东西呢？这是一句问话，句末用问号。排成“你天天怎么丢东西呢？”意思也说得通，也算对。",
+   "source": {
+    "lesson": "文具的家",
+    "type": "据课文改写",
+    "label": "《文具的家》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "妈妈说：“你怎么天天丢东西呢？”"
+   }
+  },
+  {
+   "id": "g1t2-word-order-027",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "文具盒"}, {"id": "c1", "text": "就是"}, {"id": "c2", "text": "文具的"}, {"id": "c3", "text": "家"}],
+   "tail": "。",
+   "answers": ["文具盒就是文具的家。", "文具的家就是文具盒。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：文具盒就是文具的家。排成“文具的家就是文具盒。”意思也说得通，也算对。",
+   "source": {
+    "lesson": "文具的家",
+    "type": "据课文改写",
+    "label": "《文具的家》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "贝贝想起来了，她书包里的文具盒，就是这些文具的家。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-028",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "元元"}, {"id": "c1", "text": "打了个"}, {"id": "c2", "text": "哈欠"}],
+   "tail": "。",
+   "answers": ["元元打了个哈欠。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：元元打了个哈欠。",
+   "source": {"lesson": "一分钟", "type": "据课文改写", "label": "《一分钟》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "元元打了个哈欠，"}
+  },
+  {
+   "id": "g1t2-word-order-029",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "元元"}, {"id": "c1", "text": "非常"}, {"id": "c2", "text": "后悔"}],
+   "tail": "。",
+   "answers": ["元元非常后悔。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：元元非常后悔。",
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "元元非常后悔。"}
+  },
+  {
+   "id": "g1t2-word-order-030",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "老虎"}, {"id": "c1", "text": "让狗熊"}, {"id": "c2", "text": "通知"}, {"id": "c3", "text": "大家"}],
+   "tail": "。",
+   "answers": ["老虎让狗熊通知大家。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：老虎让狗熊通知大家。",
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "老虎让狗熊通知大家。"}
+  },
+  {
+   "id": "g1t2-word-order-031",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "动物们"}, {"id": "c1", "text": "都来到"}, {"id": "c2", "text": "森林广场"}],
+   "tail": "。",
+   "answers": ["动物们都来到森林广场。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：动物们都来到森林广场。",
+   "source": {
+    "lesson": "动物王国开大会",
+    "type": "据课文改写",
+    "label": "《动物王国开大会》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "第二天上午，动物们都来到森林广场，准时参加了大会。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-032",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [
+    {"id": "c0", "text": "小猴子"},
+    {"id": "c1", "text": "抱着"},
+    {"id": "c2", "text": "一个大西瓜"},
+    {"id": "c3", "text": "往回走"}
+   ],
+   "tail": "。",
+   "answers": ["小猴子抱着一个大西瓜往回走。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小猴子抱着一个大西瓜往回走。",
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子抱着一个大西瓜往回走。"}
+  },
+  {
+   "id": "g1t2-word-order-033",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小兔子"}, {"id": "c1", "text": "跑进"}, {"id": "c2", "text": "树林里"}],
+   "tail": "。",
+   "answers": ["小兔子跑进树林里。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小兔子跑进树林里。",
+   "source": {
+    "lesson": "小猴子下山",
+    "type": "据课文改写",
+    "label": "《小猴子下山》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "小兔子跑进树林里，不见了。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-034",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "叶子上"}, {"id": "c1", "text": "有"}, {"id": "c2", "text": "许多"}, {"id": "c3", "text": "可恶的蚜虫"}],
+   "tail": "。",
+   "answers": ["叶子上有许多可恶的蚜虫。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：叶子上有许多可恶的蚜虫。",
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "叶子上有许多可恶的蚜虫。"}
+  },
+  {
+   "id": "g1t2-word-order-035",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [
+    {"id": "c0", "text": "小虫子"},
+    {"id": "c1", "text": "很快就"},
+    {"id": "c2", "text": "把蚜虫"},
+    {"id": "c3", "text": "吃光了"}
+   ],
+   "tail": "。",
+   "answers": ["小虫子很快就把蚜虫吃光了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小虫子很快就把蚜虫吃光了。",
+   "source": {
+    "lesson": "棉花姑娘",
+    "type": "据课文改写",
+    "label": "《棉花姑娘》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "忽然，一群圆圆的小虫子飞来了，很快就把蚜虫吃光了。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-036",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "兔子"}, {"id": "c1", "text": "吓了"}, {"id": "c2", "text": "一跳"}],
+   "tail": "。",
+   "answers": ["兔子吓了一跳。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：兔子吓了一跳。",
+   "source": {"lesson": "咕咚", "type": "据课文改写", "label": "《咕咚》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "兔子吓了一跳，拔腿就跑。"}
+  },
+  {
+   "id": "g1t2-word-order-037",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小壁虎"}, {"id": "c1", "text": "在墙角"}, {"id": "c2", "text": "捉"}, {"id": "c3", "text": "蚊子"}],
+   "tail": "。",
+   "answers": ["小壁虎在墙角捉蚊子。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小壁虎在墙角捉蚊子。",
+   "source": {"lesson": "小壁虎借尾巴", "type": "据课文改写", "label": "《小壁虎借尾巴》 · 据课文改写", "detailTitle": "查看课文原句", "detail": "小壁虎在墙角捉蚊子，"}
+  },
+  {
+   "id": "g1t2-word-order-038",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "老牛"}, {"id": "c1", "text": "在树下"}, {"id": "c2", "text": "吃草"}],
+   "tail": "。",
+   "answers": ["老牛在树下吃草。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：老牛在树下吃草。",
+   "source": {
+    "lesson": "小壁虎借尾巴",
+    "type": "据课文改写",
+    "label": "《小壁虎借尾巴》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "他看见老牛甩着尾巴，在树下吃草。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-039",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小鱼"}, {"id": "c1", "text": "在河里"}, {"id": "c2", "text": "游来游去"}],
+   "tail": "。",
+   "answers": ["小鱼在河里游来游去。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小鱼在河里游来游去。",
+   "source": {
+    "lesson": "小壁虎借尾巴",
+    "type": "据课文改写",
+    "label": "《小壁虎借尾巴》 · 据课文改写",
+    "detailTitle": "查看课文原句",
+    "detail": "他看见小鱼摇着尾巴，在河里游来游去。"
+   }
+  },
+  {
+   "id": "g1t2-word-order-040",
+   "origin": "textbook",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "长出"}, {"id": "c2", "text": "一条"}, {"id": "c3", "text": "新尾巴啦"}],
+   "tail": "！",
+   "answers": ["我长出一条新尾巴啦！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我长出一条新尾巴啦！这句话表达很强烈的感情，句末用叹号。",
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我长出一条新尾巴啦！"}
+  },
+  {
+   "id": "g1t2-word-order-041",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小鸟"}, {"id": "c1", "text": "在树上"}, {"id": "c2", "text": "唱歌"}],
+   "tail": "。",
+   "answers": ["小鸟在树上唱歌。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小鸟在树上唱歌。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-042",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "蝴蝶"}, {"id": "c1", "text": "在花丛中"}, {"id": "c2", "text": "飞舞"}],
+   "tail": "。",
+   "answers": ["蝴蝶在花丛中飞舞。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：蝴蝶在花丛中飞舞。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-043",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小鱼"}, {"id": "c1", "text": "在水里"}, {"id": "c2", "text": "游来游去"}],
+   "tail": "。",
+   "answers": ["小鱼在水里游来游去。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小鱼在水里游来游去。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-044",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "蚂蚁"}, {"id": "c1", "text": "在地上"}, {"id": "c2", "text": "搬"}, {"id": "c3", "text": "食物"}],
+   "tail": "。",
+   "answers": ["蚂蚁在地上搬食物。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：蚂蚁在地上搬食物。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-045",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "弟弟"}, {"id": "c1", "text": "把玩具"}, {"id": "c2", "text": "收好了"}],
+   "tail": "。",
+   "answers": ["弟弟把玩具收好了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：弟弟把玩具收好了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-046",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "把铅笔"}, {"id": "c2", "text": "放进"}, {"id": "c3", "text": "文具盒"}],
+   "tail": "。",
+   "answers": ["我把铅笔放进文具盒。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我把铅笔放进文具盒。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-047",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "妈妈"}, {"id": "c1", "text": "给我"}, {"id": "c2", "text": "买了"}, {"id": "c3", "text": "一个新书包"}],
+   "tail": "。",
+   "answers": ["妈妈给我买了一个新书包。", "妈妈买了一个新书包给我。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：妈妈给我买了一个新书包。排成“妈妈买了一个新书包给我。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-048",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "爷爷"}, {"id": "c1", "text": "在公园里"}, {"id": "c2", "text": "打"}, {"id": "c3", "text": "太极拳"}],
+   "tail": "。",
+   "answers": ["爷爷在公园里打太极拳。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：爷爷在公园里打太极拳。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-049",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "同学们"}, {"id": "c1", "text": "在操场上"}, {"id": "c2", "text": "踢"}, {"id": "c3", "text": "足球"}],
+   "tail": "。",
+   "answers": ["同学们在操场上踢足球。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：同学们在操场上踢足球。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-050",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小白兔"}, {"id": "c1", "text": "爱吃"}, {"id": "c2", "text": "萝卜"}],
+   "tail": "。",
+   "answers": ["小白兔爱吃萝卜。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小白兔爱吃萝卜。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-051",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小猴子"}, {"id": "c1", "text": "摘了"}, {"id": "c2", "text": "很多"}, {"id": "c3", "text": "桃子"}],
+   "tail": "。",
+   "answers": ["小猴子摘了很多桃子。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小猴子摘了很多桃子。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-052",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "外婆包的"}, {"id": "c1", "text": "粽子"}, {"id": "c2", "text": "真"}, {"id": "c3", "text": "好吃"}],
+   "tail": "！",
+   "answers": ["外婆包的粽子真好吃！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：外婆包的粽子真好吃！这句话表达很强烈的感情，句末用叹号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-053",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "天安门"}, {"id": "c1", "text": "广场"}, {"id": "c2", "text": "真大啊"}],
+   "tail": "！",
+   "answers": ["天安门广场真大啊！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：天安门广场真大啊！这句话表达很强烈的感情，句末用叹号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-054",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "今天的"}, {"id": "c1", "text": "天气"}, {"id": "c2", "text": "十分"}, {"id": "c3", "text": "晴朗"}],
+   "tail": "。",
+   "answers": ["今天的天气十分晴朗。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：今天的天气十分晴朗。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-055",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "妈妈做的"}, {"id": "c1", "text": "饭菜"}, {"id": "c2", "text": "非常"}, {"id": "c3", "text": "好吃"}],
+   "tail": "。",
+   "answers": ["妈妈做的饭菜非常好吃。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：妈妈做的饭菜非常好吃。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-056",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "雨"}, {"id": "c1", "text": "一停"}, {"id": "c2", "text": "我们就"}, {"id": "c3", "text": "出发"}],
+   "tail": "。",
+   "answers": ["雨一停我们就出发。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：雨一停我们就出发。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-057",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "一看见"}, {"id": "c2", "text": "妈妈"}, {"id": "c3", "text": "就笑了"}],
+   "tail": "。",
+   "answers": ["我一看见妈妈就笑了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我一看见妈妈就笑了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-058",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "要是"}, {"id": "c1", "text": "早一分钟"}, {"id": "c2", "text": "就好了"}],
+   "tail": "。",
+   "answers": ["要是早一分钟就好了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：要是早一分钟就好了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-059",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "要是"}, {"id": "c1", "text": "带伞"}, {"id": "c2", "text": "就不会"}, {"id": "c3", "text": "淋雨了"}],
+   "tail": "。",
+   "answers": ["要是带伞就不会淋雨了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：要是带伞就不会淋雨了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-060",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "多想"}, {"id": "c2", "text": "去海边"}, {"id": "c3", "text": "看看日出"}],
+   "tail": "！",
+   "answers": ["我多想去海边看看日出！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我多想去海边看看日出！这句话表达很强烈的感情，句末用叹号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-061",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "多想"}, {"id": "c2", "text": "去北京"}, {"id": "c3", "text": "看看"}],
+   "tail": "！",
+   "answers": ["我多想去北京看看！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我多想去北京看看！这句话表达很强烈的感情，句末用叹号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-062",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小狗"}, {"id": "c1", "text": "一边跑"}, {"id": "c2", "text": "一边叫"}],
+   "tail": "。",
+   "answers": ["小狗一边跑一边叫。", "小狗一边叫一边跑。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小狗一边跑一边叫。排成“小狗一边叫一边跑。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-063",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "一边看书"}, {"id": "c2", "text": "一边听音乐"}],
+   "tail": "。",
+   "answers": ["我一边看书一边听音乐。", "我一边听音乐一边看书。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我一边看书一边听音乐。排成“我一边听音乐一边看书。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-064",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "你"}, {"id": "c1", "text": "喜欢吃"}, {"id": "c2", "text": "什么"}, {"id": "c3", "text": "水果"}],
+   "tail": "？",
+   "answers": ["你喜欢吃什么水果？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：你喜欢吃什么水果？这是一句问话，句末用问号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-065",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "你家"}, {"id": "c1", "text": "住在"}, {"id": "c2", "text": "哪里"}],
+   "tail": "？",
+   "answers": ["你家住在哪里？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：你家住在哪里？这是一句问话，句末用问号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-066",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "谁"}, {"id": "c1", "text": "在操场上"}, {"id": "c2", "text": "跳绳"}],
+   "tail": "？",
+   "answers": ["谁在操场上跳绳？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：谁在操场上跳绳？这是一句问话，句末用问号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-067",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小青蛙"}, {"id": "c1", "text": "为什么"}, {"id": "c2", "text": "呱呱叫"}],
+   "tail": "？",
+   "answers": ["小青蛙为什么呱呱叫？", "为什么小青蛙呱呱叫？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小青蛙为什么呱呱叫？这是一句问话，句末用问号。排成“为什么小青蛙呱呱叫？”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-068",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "你"}, {"id": "c1", "text": "会"}, {"id": "c2", "text": "下象棋吗"}],
+   "tail": "？",
+   "answers": ["你会下象棋吗？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：你会下象棋吗？这是一句问话，句末用问号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-069",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "明天"}, {"id": "c1", "text": "我们"}, {"id": "c2", "text": "去哪里"}, {"id": "c3", "text": "玩"}],
+   "tail": "？",
+   "answers": ["明天我们去哪里玩？", "我们明天去哪里玩？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：明天我们去哪里玩？这是一句问话，句末用问号。排成“我们明天去哪里玩？”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-070",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "荷叶上"}, {"id": "c1", "text": "有"}, {"id": "c2", "text": "一颗"}, {"id": "c3", "text": "小水珠"}],
+   "tail": "。",
+   "answers": ["荷叶上有一颗小水珠。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：荷叶上有一颗小水珠。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-071",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "池塘里的"}, {"id": "c1", "text": "荷花"}, {"id": "c2", "text": "开了"}],
+   "tail": "。",
+   "answers": ["池塘里的荷花开了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：池塘里的荷花开了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-072",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小燕子"}, {"id": "c1", "text": "飞"}, {"id": "c2", "text": "回来了"}],
+   "tail": "。",
+   "answers": ["小燕子飞回来了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小燕子飞回来了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-073",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "喜鹊"}, {"id": "c1", "text": "在树上"}, {"id": "c2", "text": "搭窝"}],
+   "tail": "。",
+   "answers": ["喜鹊在树上搭窝。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：喜鹊在树上搭窝。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-074",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我们"}, {"id": "c1", "text": "都是"}, {"id": "c2", "text": "好朋友"}],
+   "tail": "。",
+   "answers": ["我们都是好朋友。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我们都是好朋友。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-075",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "老师"}, {"id": "c1", "text": "给我们"}, {"id": "c2", "text": "讲"}, {"id": "c3", "text": "故事"}],
+   "tail": "。",
+   "answers": ["老师给我们讲故事。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：老师给我们讲故事。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-076",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "哥哥"}, {"id": "c1", "text": "每天早上"}, {"id": "c2", "text": "跑步"}],
+   "tail": "。",
+   "answers": ["哥哥每天早上跑步。", "每天早上哥哥跑步。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：哥哥每天早上跑步。排成“每天早上哥哥跑步。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-077",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小花猫"}, {"id": "c1", "text": "在"}, {"id": "c2", "text": "晒太阳"}],
+   "tail": "。",
+   "answers": ["小花猫在晒太阳。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小花猫在晒太阳。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-078",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "弟弟的"}, {"id": "c1", "text": "脸"}, {"id": "c2", "text": "红红的"}],
+   "tail": "。",
+   "answers": ["弟弟的脸红红的。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：弟弟的脸红红的。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-079",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "西瓜"}, {"id": "c1", "text": "又大"}, {"id": "c2", "text": "又圆"}],
+   "tail": "。",
+   "answers": ["西瓜又大又圆。", "西瓜又圆又大。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：西瓜又大又圆。排成“西瓜又圆又大。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-080",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "桃子"}, {"id": "c1", "text": "又大"}, {"id": "c2", "text": "又红"}],
+   "tail": "。",
+   "answers": ["桃子又大又红。", "桃子又红又大。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：桃子又大又红。排成“桃子又红又大。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-081",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小兔子"}, {"id": "c1", "text": "蹦蹦跳跳地"}, {"id": "c2", "text": "跑来了"}],
+   "tail": "。",
+   "answers": ["小兔子蹦蹦跳跳地跑来了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小兔子蹦蹦跳跳地跑来了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-082",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "树叶"}, {"id": "c1", "text": "从树上"}, {"id": "c2", "text": "飘下来"}],
+   "tail": "。",
+   "answers": ["树叶从树上飘下来。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：树叶从树上飘下来。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-083",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "天上的"}, {"id": "c1", "text": "星星"}, {"id": "c2", "text": "一闪一闪的"}],
+   "tail": "。",
+   "answers": ["天上的星星一闪一闪的。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：天上的星星一闪一闪的。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-084",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我们"}, {"id": "c1", "text": "要"}, {"id": "c2", "text": "爱护"}, {"id": "c3", "text": "小青蛙"}],
+   "tail": "。",
+   "answers": ["我们要爱护小青蛙。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我们要爱护小青蛙。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-085",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "农民伯伯"}, {"id": "c1", "text": "在田里"}, {"id": "c2", "text": "种"}, {"id": "c3", "text": "稻子"}],
+   "tail": "。",
+   "answers": ["农民伯伯在田里种稻子。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：农民伯伯在田里种稻子。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-086",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "爸爸"}, {"id": "c1", "text": "带我"}, {"id": "c2", "text": "去看"}, {"id": "c3", "text": "升旗"}],
+   "tail": "。",
+   "answers": ["爸爸带我去看升旗。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：爸爸带我去看升旗。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-087",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "大象"}, {"id": "c1", "text": "有"}, {"id": "c2", "text": "一个"}, {"id": "c3", "text": "长长的鼻子"}],
+   "tail": "。",
+   "answers": ["大象有一个长长的鼻子。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：大象有一个长长的鼻子。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-088",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小壁虎的"}, {"id": "c1", "text": "尾巴"}, {"id": "c2", "text": "又长出来了"}],
+   "tail": "。",
+   "answers": ["小壁虎的尾巴又长出来了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小壁虎的尾巴又长出来了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-089",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "按时"}, {"id": "c2", "text": "把作业"}, {"id": "c3", "text": "交给老师"}],
+   "tail": "。",
+   "answers": ["我按时把作业交给老师。", "我把作业按时交给老师。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我按时把作业交给老师。排成“我把作业按时交给老师。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-090",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "月亮"}, {"id": "c1", "text": "挂在"}, {"id": "c2", "text": "天空中"}],
+   "tail": "。",
+   "answers": ["月亮挂在天空中。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：月亮挂在天空中。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-091",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "公鸡"}, {"id": "c1", "text": "每天早上"}, {"id": "c2", "text": "喔喔叫"}],
+   "tail": "。",
+   "answers": ["公鸡每天早上喔喔叫。", "每天早上公鸡喔喔叫。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：公鸡每天早上喔喔叫。排成“每天早上公鸡喔喔叫。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-092",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "小朋友们"}, {"id": "c1", "text": "玩得"}, {"id": "c2", "text": "很开心"}],
+   "tail": "。",
+   "answers": ["小朋友们玩得很开心。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：小朋友们玩得很开心。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-093",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "这朵花"}, {"id": "c1", "text": "真"}, {"id": "c2", "text": "漂亮啊"}],
+   "tail": "！",
+   "answers": ["这朵花真漂亮啊！"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：这朵花真漂亮啊！这句话表达很强烈的感情，句末用叹号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-094",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "啄木鸟"}, {"id": "c1", "text": "是"}, {"id": "c2", "text": "树木的"}, {"id": "c3", "text": "医生"}],
+   "tail": "。",
+   "answers": ["啄木鸟是树木的医生。", "树木的医生是啄木鸟。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：啄木鸟是树木的医生。排成“树木的医生是啄木鸟。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-095",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "青蛙"}, {"id": "c1", "text": "会"}, {"id": "c2", "text": "捉害虫"}],
+   "tail": "。",
+   "answers": ["青蛙会捉害虫。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：青蛙会捉害虫。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-096",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "燕子"}, {"id": "c1", "text": "从南方"}, {"id": "c2", "text": "飞回来了"}],
+   "tail": "。",
+   "answers": ["燕子从南方飞回来了。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：燕子从南方飞回来了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-097",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "我和妈妈"}, {"id": "c1", "text": "一起"}, {"id": "c2", "text": "去超市"}],
+   "tail": "。",
+   "answers": ["我和妈妈一起去超市。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：我和妈妈一起去超市。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-098",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "他"}, {"id": "c1", "text": "是"}, {"id": "c2", "text": "一名"}, {"id": "c3", "text": "勇敢的战士"}],
+   "tail": "。",
+   "answers": ["他是一名勇敢的战士。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：他是一名勇敢的战士。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-099",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "下雨前"}, {"id": "c1", "text": "蜻蜓"}, {"id": "c2", "text": "飞得"}, {"id": "c3", "text": "很低"}],
+   "tail": "。",
+   "answers": ["下雨前蜻蜓飞得很低。", "蜻蜓下雨前飞得很低。"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：下雨前蜻蜓飞得很低。排成“蜻蜓下雨前飞得很低。”意思也说得通，也算对。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-word-order-100",
+   "origin": "extension",
+   "prompt": "把词语排成一句通顺的话。",
+   "kind": "order",
+   "cards": [{"id": "c0", "text": "你"}, {"id": "c1", "text": "吃过"}, {"id": "c2", "text": "红枣粽吗"}],
+   "tail": "？",
+   "answers": ["你吃过红枣粽吗？"],
+   "explanation": "先想想说的是谁、在哪里、做什么，排成通顺的一句话：你吃过红枣粽吗？这是一句问话，句末用问号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  }
+ ]
+}

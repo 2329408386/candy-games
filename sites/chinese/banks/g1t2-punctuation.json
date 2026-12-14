@@ -1,0 +1,1003 @@
+{
+ "type": "blanks",
+ "meta": {
+  "textbook": "一年级下册语文课文.md",
+  "textbook_sha256": "33790fbcbf386372671243fc64beb215ea2765fa6d4c8e4578013681de9ff088",
+  "notes": [
+   "课内40题：一年级下册课文、识字课的原句（可能连着两三句），去掉句末或句中的标点，补全后与课文逐字一致。课文里的问句多带“什么、怎么、为什么、哪儿、谁、吗、呢”。",
+   "课外60题为自编的短句：问句、陈述句、感叹句、带逗号的两句话、一问一答，另有4题“有疑问词却不是问句”（我不知道蚂蚁的家在哪里。）。",
+   "只考一年级学过的句号、问号、叹号和逗号。课文句末用句号、但读起来也可以带强烈感情的（“鸭子哥哥，谢谢你。”“操场上，真热闹。”）把叹号也列入 acceptedAnswers；课文里用叹号、可也能用句号的句子（如“我也去！”“妈妈，妈妈，要下雨了！”）不出题。",
+   "自编感叹句都用“真……啊”“多么……啊”“好……啊”“哎呀”“快跑啊”等明显的感叹形式，陈述句不带感叹词，避免两可。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 8, "extension": 12}},
+ "ui": {"instruction": "点句子里的空格，再选标点填进去。", "blankOptions": ["，", "。", "？", "！"]},
+ "questions": [
+  {
+   "id": "g1t2-punctuation-001",
+   "origin": "textbook",
+   "text": "你姓什么[0]我姓李[1]",
+   "answers": ["？", "。"],
+   "complete": "你姓什么？我姓李。",
+   "explanation": "“你姓什么”是在问问题，末尾用问号“？”。“我姓李”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你姓什么？我姓李。"}
+  },
+  {
+   "id": "g1t2-punctuation-002",
+   "origin": "textbook",
+   "text": "他姓什么[0]他姓张[1]",
+   "answers": ["？", "。"],
+   "complete": "他姓什么？他姓张。",
+   "explanation": "“他姓什么”是在问问题，末尾用问号“？”。“他姓张”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他姓什么？他姓张。"}
+  },
+  {
+   "id": "g1t2-punctuation-003",
+   "origin": "textbook",
+   "text": "什么李[0]木子李[1]",
+   "answers": ["？", "。"],
+   "complete": "什么李？木子李。",
+   "explanation": "“什么李”是在问问题，末尾用问号“？”。“木子李”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "什么李？木子李。"}
+  },
+  {
+   "id": "g1t2-punctuation-004",
+   "origin": "textbook",
+   "text": "小白兔大声喊：“燕子，燕子，你为什么飞得这么低呀[0]”",
+   "answers": ["？"],
+   "complete": "小白兔大声喊：“燕子，燕子，你为什么飞得这么低呀？”",
+   "explanation": "“你为什么飞得这么低呀”是在问问题，末尾用问号“？”。",
+   "source": {
+    "lesson": "要下雨了",
+    "type": "课文原句",
+    "label": "《要下雨了》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小白兔大声喊：“燕子，燕子，你为什么飞得这么低呀？”"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-005",
+   "origin": "textbook",
+   "text": "小鱼，小鱼，今天怎么有空出来呀[0]",
+   "answers": ["？"],
+   "complete": "小鱼，小鱼，今天怎么有空出来呀？",
+   "explanation": "“今天怎么有空出来呀”是在问问题，末尾用问号“？”。",
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鱼，小鱼，今天怎么有空出来呀？"}
+  },
+  {
+   "id": "g1t2-punctuation-006",
+   "origin": "textbook",
+   "text": "是要下雨了吗[0]",
+   "answers": ["？"],
+   "complete": "是要下雨了吗？",
+   "explanation": "“是要下雨了吗”是在问问题，末尾用问号“？”。",
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "是要下雨了吗？"}
+  },
+  {
+   "id": "g1t2-punctuation-007",
+   "origin": "textbook",
+   "text": "妈妈说：“你怎么天天丢东西呢[0]”",
+   "answers": ["？"],
+   "complete": "妈妈说：“你怎么天天丢东西呢？”",
+   "explanation": "“你怎么天天丢东西呢”是在问问题，末尾用问号“？”。",
+   "source": {"lesson": "文具的家", "type": "课文原句", "label": "《文具的家》 · 课文原句", "detailTitle": "查看课文原句", "detail": "妈妈说：“你怎么天天丢东西呢？”"}
+  },
+  {
+   "id": "g1t2-punctuation-008",
+   "origin": "textbook",
+   "text": "“为什么[0]”狗熊问。",
+   "answers": ["？"],
+   "complete": "“为什么？”狗熊问。",
+   "explanation": "“为什么”是在问问题，末尾用问号“？”。",
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“为什么？”狗熊问。"}
+  },
+  {
+   "id": "g1t2-punctuation-009",
+   "origin": "textbook",
+   "text": "大会在哪儿开呀[0]你得说清楚[1]",
+   "answers": ["？", "。"],
+   "complete": "大会在哪儿开呀？你得说清楚。",
+   "explanation": "“大会在哪儿开呀”是在问问题，末尾用问号“？”。“你得说清楚”是把一件事说清楚，末尾用句号“。”。",
+   "source": {
+    "lesson": "动物王国开大会",
+    "type": "课文原句",
+    "label": "《动物王国开大会》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大会在哪儿开呀？你得说清楚。"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-010",
+   "origin": "textbook",
+   "text": "我怎么没问清楚呢[0]",
+   "answers": ["？"],
+   "complete": "我怎么没问清楚呢？",
+   "explanation": "“我怎么没问清楚呢”是在问问题，末尾用问号“？”。",
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我怎么没问清楚呢？"}
+  },
+  {
+   "id": "g1t2-punctuation-011",
+   "origin": "textbook",
+   "text": "棉花姑娘惊奇地问：“你们是谁呀[0]”",
+   "answers": ["？"],
+   "complete": "棉花姑娘惊奇地问：“你们是谁呀？”",
+   "explanation": "“你们是谁呀”是在问问题，末尾用问号“？”。",
+   "source": {
+    "lesson": "棉花姑娘",
+    "type": "课文原句",
+    "label": "《棉花姑娘》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "棉花姑娘惊奇地问：“你们是谁呀？”"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-012",
+   "origin": "textbook",
+   "text": "小壁虎想：向谁去借一条尾巴呢[0]",
+   "answers": ["？"],
+   "complete": "小壁虎想：向谁去借一条尾巴呢？",
+   "explanation": "“向谁去借一条尾巴呢”是在问问题，末尾用问号“？”。",
+   "source": {
+    "lesson": "小壁虎借尾巴",
+    "type": "课文原句",
+    "label": "《小壁虎借尾巴》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小壁虎想：向谁去借一条尾巴呢？"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-013",
+   "origin": "textbook",
+   "text": "小鱼姐姐，您把尾巴借给我行吗[0]",
+   "answers": ["？"],
+   "complete": "小鱼姐姐，您把尾巴借给我行吗？",
+   "explanation": "“您把尾巴借给我行吗”是在问问题，末尾用问号“？”。",
+   "source": {
+    "lesson": "小壁虎借尾巴",
+    "type": "课文原句",
+    "label": "《小壁虎借尾巴》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小鱼姐姐，您把尾巴借给我行吗？"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-014",
+   "origin": "textbook",
+   "text": "野牛拦住他，问：“‘咕咚’在哪里，你看见了[0]”",
+   "answers": ["？"],
+   "complete": "野牛拦住他，问：“‘咕咚’在哪里，你看见了？”",
+   "explanation": "“你看见了”是在问问题，末尾用问号“？”。",
+   "source": {
+    "lesson": "咕咚",
+    "type": "课文原句",
+    "label": "《咕咚》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "野牛拦住他，问：“‘咕咚’在哪里，你看见了？”"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-015",
+   "origin": "textbook",
+   "text": "树很孤单，喜鹊也很孤单[0]",
+   "answers": ["。"],
+   "complete": "树很孤单，喜鹊也很孤单。",
+   "explanation": "“喜鹊也很孤单”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "树很孤单，喜鹊也很孤单。"}
+  },
+  {
+   "id": "g1t2-punctuation-016",
+   "origin": "textbook",
+   "text": "树很快乐，喜鹊也很快乐[0]",
+   "answers": ["。"],
+   "complete": "树很快乐，喜鹊也很快乐。",
+   "explanation": "“喜鹊也很快乐”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "树很快乐，喜鹊也很快乐。"}
+  },
+  {
+   "id": "g1t2-punctuation-017",
+   "origin": "textbook",
+   "text": "村子里没有水井，乡亲们吃水要到很远的地方去挑[0]",
+   "answers": ["。"],
+   "complete": "村子里没有水井，乡亲们吃水要到很远的地方去挑。",
+   "explanation": "“乡亲们吃水要到很远的地方去挑”是把一件事说清楚，末尾用句号“。”。",
+   "source": {
+    "lesson": "吃水不忘挖井人",
+    "type": "课文原句",
+    "label": "《吃水不忘挖井人》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "村子里没有水井，乡亲们吃水要到很远的地方去挑。"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-018",
+   "origin": "textbook",
+   "text": "小公鸡和小鸭子一块儿出去玩[0]",
+   "answers": ["。"],
+   "complete": "小公鸡和小鸭子一块儿出去玩。",
+   "explanation": "“小公鸡和小鸭子一块儿出去玩”是把一件事说清楚，末尾用句号“。”。",
+   "source": {
+    "lesson": "小公鸡和小鸭子",
+    "type": "课文原句",
+    "label": "《小公鸡和小鸭子》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小公鸡和小鸭子一块儿出去玩。"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-019",
+   "origin": "textbook",
+   "text": "荷叶圆圆的[0]绿绿的[1]",
+   "answers": ["，", "。"],
+   "complete": "荷叶圆圆的，绿绿的。",
+   "explanation": "“荷叶圆圆的”话还没说完，中间停一停，用逗号“，”。“绿绿的”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "荷叶圆圆", "type": "课文原句", "label": "《荷叶圆圆》 · 课文原句", "detailTitle": "查看课文原句", "detail": "荷叶圆圆的，绿绿的。"}
+  },
+  {
+   "id": "g1t2-punctuation-020",
+   "origin": "textbook",
+   "text": "小水珠躺在荷叶上[0]眨着亮晶晶的眼睛[1]",
+   "answers": ["，", "。"],
+   "complete": "小水珠躺在荷叶上，眨着亮晶晶的眼睛。",
+   "explanation": "“小水珠躺在荷叶上”话还没说完，中间停一停，用逗号“，”。“眨着亮晶晶的眼睛”是把一件事说清楚，末尾用句号“。”。",
+   "source": {
+    "lesson": "荷叶圆圆",
+    "type": "课文原句",
+    "label": "《荷叶圆圆》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小水珠躺在荷叶上，眨着亮晶晶的眼睛。"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-021",
+   "origin": "textbook",
+   "text": "元元非常后悔[0]",
+   "answers": ["。"],
+   "complete": "元元非常后悔。",
+   "explanation": "“元元非常后悔”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "元元非常后悔。"}
+  },
+  {
+   "id": "g1t2-punctuation-022",
+   "origin": "textbook",
+   "text": "这一次，大家都明白了[0]",
+   "answers": ["。"],
+   "complete": "这一次，大家都明白了。",
+   "explanation": "“大家都明白了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {
+    "lesson": "动物王国开大会",
+    "type": "课文原句",
+    "label": "《动物王国开大会》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这一次，大家都明白了。"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-023",
+   "origin": "textbook",
+   "text": "小兔子跑进树林里，不见了[0]",
+   "answers": ["。"],
+   "complete": "小兔子跑进树林里，不见了。",
+   "explanation": "“不见了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小兔子跑进树林里，不见了。"}
+  },
+  {
+   "id": "g1t2-punctuation-024",
+   "origin": "textbook",
+   "text": "木瓜熟了[0]",
+   "answers": ["。"],
+   "complete": "木瓜熟了。",
+   "explanation": "“木瓜熟了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "木瓜熟了。"}
+  },
+  {
+   "id": "g1t2-punctuation-025",
+   "origin": "textbook",
+   "text": "丁零零，闹钟响了[0]",
+   "answers": ["。"],
+   "complete": "丁零零，闹钟响了。",
+   "explanation": "“闹钟响了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "丁零零，闹钟响了。"}
+  },
+  {
+   "id": "g1t2-punctuation-026",
+   "origin": "textbook",
+   "text": "天一黑，他们又叽叽喳喳地一起飞回窝里[0]安安静静地睡觉了[1]",
+   "answers": ["，", "。"],
+   "complete": "天一黑，他们又叽叽喳喳地一起飞回窝里，安安静静地睡觉了。",
+   "explanation": "“他们又叽叽喳喳地一起飞回窝里”话还没说完，中间停一停，用逗号“，”。“安安静静地睡觉了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {
+    "lesson": "树和喜鹊",
+    "type": "课文原句",
+    "label": "《树和喜鹊》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "天一黑，他们又叽叽喳喳地一起飞回窝里，安安静静地睡觉了。"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-027",
+   "origin": "textbook",
+   "text": "好痒啊[0]",
+   "answers": ["！"],
+   "complete": "好痒啊！",
+   "explanation": "“好痒啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "好痒啊！"}
+  },
+  {
+   "id": "g1t2-punctuation-028",
+   "origin": "textbook",
+   "text": "她多么盼望有医生来给她治病啊[0]",
+   "answers": ["！"],
+   "complete": "她多么盼望有医生来给她治病啊！",
+   "explanation": "“她多么盼望有医生来给她治病啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "她多么盼望有医生来给她治病啊！"}
+  },
+  {
+   "id": "g1t2-punctuation-029",
+   "origin": "textbook",
+   "text": "没有尾巴多难看哪[0]",
+   "answers": ["！"],
+   "complete": "没有尾巴多难看哪！",
+   "explanation": "“没有尾巴多难看哪”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "没有尾巴多难看哪！"}
+  },
+  {
+   "id": "g1t2-punctuation-030",
+   "origin": "textbook",
+   "text": "小壁虎转身一看，高兴得叫了起来：“我长出一条新尾巴啦[0]”",
+   "answers": ["！"],
+   "complete": "小壁虎转身一看，高兴得叫了起来：“我长出一条新尾巴啦！”",
+   "explanation": "“我长出一条新尾巴啦”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {
+    "lesson": "小壁虎借尾巴",
+    "type": "课文原句",
+    "label": "《小壁虎借尾巴》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小壁虎转身一看，高兴得叫了起来：“我长出一条新尾巴啦！”"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-031",
+   "origin": "textbook",
+   "text": "小公鸡上了岸，笑着对小鸭子说：“鸭子哥哥，谢谢你[0]”",
+   "answers": ["。"],
+   "acceptedAnswers": [["。"], ["！"]],
+   "complete": "小公鸡上了岸，笑着对小鸭子说：“鸭子哥哥，谢谢你。”",
+   "explanation": "“谢谢你”是把一件事说清楚，末尾用句号“。”。这句话也可以带着强烈的感情读，用叹号“！”也对。",
+   "source": {
+    "lesson": "小公鸡和小鸭子",
+    "type": "课文原句",
+    "label": "《小公鸡和小鸭子》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小公鸡上了岸，笑着对小鸭子说：“鸭子哥哥，谢谢你。”"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-032",
+   "origin": "textbook",
+   "text": "你讲我听[0]我讲你听[1]",
+   "answers": ["，", "。"],
+   "complete": "你讲我听，我讲你听。",
+   "explanation": "“你讲我听”话还没说完，中间停一停，用逗号“，”。“我讲你听”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你讲我听，我讲你听。"}
+  },
+  {
+   "id": "g1t2-punctuation-033",
+   "origin": "textbook",
+   "text": "铃声响[0]下课了[1]",
+   "answers": ["，", "。"],
+   "complete": "铃声响，下课了。",
+   "explanation": "“铃声响”话还没说完，中间停一停，用逗号“，”。“下课了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "铃声响，下课了。"}
+  },
+  {
+   "id": "g1t2-punctuation-034",
+   "origin": "textbook",
+   "text": "操场上[0]真热闹[1]",
+   "answers": ["，", "。"],
+   "acceptedAnswers": [["，", "。"], ["，", "！"]],
+   "complete": "操场上，真热闹。",
+   "explanation": "“操场上”话还没说完，中间停一停，用逗号“，”。“真热闹”是把一件事说清楚，末尾用句号“。”。这句话也可以带着强烈的感情读，用叹号“！”也对。",
+   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "操场上，真热闹。"}
+  },
+  {
+   "id": "g1t2-punctuation-035",
+   "origin": "textbook",
+   "text": "小白兔弯着腰在山坡上割草[0]",
+   "answers": ["。"],
+   "complete": "小白兔弯着腰在山坡上割草。",
+   "explanation": "“小白兔弯着腰在山坡上割草”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小白兔弯着腰在山坡上割草。"}
+  },
+  {
+   "id": "g1t2-punctuation-036",
+   "origin": "textbook",
+   "text": "外婆包的粽子十分好吃[0]花样也多[1]",
+   "answers": ["，", "。"],
+   "complete": "外婆包的粽子十分好吃，花样也多。",
+   "explanation": "“外婆包的粽子十分好吃”话还没说完，中间停一停，用逗号“，”。“花样也多”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "外婆包的粽子十分好吃，花样也多。"}
+  },
+  {
+   "id": "g1t2-punctuation-037",
+   "origin": "textbook",
+   "text": "爸爸晚上偏要拉我去散步[0]原来花草都像白天一样微笑[1]",
+   "answers": ["，", "。"],
+   "complete": "爸爸晚上偏要拉我去散步，原来花草都像白天一样微笑。",
+   "explanation": "“爸爸晚上偏要拉我去散步”话还没说完，中间停一停，用逗号“，”。“原来花草都像白天一样微笑”是把一件事说清楚，末尾用句号“。”。",
+   "source": {
+    "lesson": "夜色",
+    "type": "课文原句",
+    "label": "《夜色》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "爸爸晚上偏要拉我去散步，原来花草都像白天一样微笑。"
+   }
+  },
+  {
+   "id": "g1t2-punctuation-038",
+   "origin": "textbook",
+   "text": "他等了一会儿[0]才走过十字路口[1]",
+   "answers": ["，", "。"],
+   "complete": "他等了一会儿，才走过十字路口。",
+   "explanation": "“他等了一会儿”话还没说完，中间停一停，用逗号“，”。“才走过十字路口”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他等了一会儿，才走过十字路口。"}
+  },
+  {
+   "id": "g1t2-punctuation-039",
+   "origin": "textbook",
+   "text": "这次[0]它给我捧来雪白的贝壳、青青的小虾[1]",
+   "answers": ["，", "。"],
+   "complete": "这次，它给我捧来雪白的贝壳、青青的小虾。",
+   "explanation": "“这次”话还没说完，中间停一停，用逗号“，”。“它给我捧来雪白的贝壳、青青的小虾”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "这次，它给我捧来雪白的贝壳、青青的小虾。"}
+  },
+  {
+   "id": "g1t2-punctuation-040",
+   "origin": "textbook",
+   "text": "老虎让狗熊通知大家[0]",
+   "answers": ["。"],
+   "complete": "老虎让狗熊通知大家。",
+   "explanation": "“老虎让狗熊通知大家”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "老虎让狗熊通知大家。"}
+  },
+  {
+   "id": "g1t2-punctuation-041",
+   "origin": "extension",
+   "text": "你叫什么名字[0]",
+   "answers": ["？"],
+   "complete": "你叫什么名字？",
+   "explanation": "“你叫什么名字”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-042",
+   "origin": "extension",
+   "text": "你喜欢吃粽子吗[0]",
+   "answers": ["？"],
+   "complete": "你喜欢吃粽子吗？",
+   "explanation": "“你喜欢吃粽子吗”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-043",
+   "origin": "extension",
+   "text": "小青蛙在哪里[0]",
+   "answers": ["？"],
+   "complete": "小青蛙在哪里？",
+   "explanation": "“小青蛙在哪里”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-044",
+   "origin": "extension",
+   "text": "这是谁的铅笔[0]",
+   "answers": ["？"],
+   "complete": "这是谁的铅笔？",
+   "explanation": "“这是谁的铅笔”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-045",
+   "origin": "extension",
+   "text": "你今天怎么迟到了[0]",
+   "answers": ["？"],
+   "complete": "你今天怎么迟到了？",
+   "explanation": "“你今天怎么迟到了”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-046",
+   "origin": "extension",
+   "text": "明天几点开大会[0]",
+   "answers": ["？"],
+   "complete": "明天几点开大会？",
+   "explanation": "“明天几点开大会”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-047",
+   "origin": "extension",
+   "text": "小蝌蚪的妈妈是谁[0]",
+   "answers": ["？"],
+   "complete": "小蝌蚪的妈妈是谁？",
+   "explanation": "“小蝌蚪的妈妈是谁”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-048",
+   "origin": "extension",
+   "text": "你的橡皮在文具盒里吗[0]",
+   "answers": ["？"],
+   "complete": "你的橡皮在文具盒里吗？",
+   "explanation": "“你的橡皮在文具盒里吗”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-049",
+   "origin": "extension",
+   "text": "蜻蜓为什么飞得这么低[0]",
+   "answers": ["？"],
+   "complete": "蜻蜓为什么飞得这么低？",
+   "explanation": "“蜻蜓为什么飞得这么低”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-050",
+   "origin": "extension",
+   "text": "你想去北京看升旗吗[0]",
+   "answers": ["？"],
+   "complete": "你想去北京看升旗吗？",
+   "explanation": "“你想去北京看升旗吗”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-051",
+   "origin": "extension",
+   "text": "我们一起去踢足球，好吗[0]",
+   "answers": ["？"],
+   "complete": "我们一起去踢足球，好吗？",
+   "explanation": "“好吗”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-052",
+   "origin": "extension",
+   "text": "这朵荷花真美啊[0]",
+   "answers": ["！"],
+   "complete": "这朵荷花真美啊！",
+   "explanation": "“这朵荷花真美啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-053",
+   "origin": "extension",
+   "text": "天安门多么雄伟啊[0]",
+   "answers": ["！"],
+   "complete": "天安门多么雄伟啊！",
+   "explanation": "“天安门多么雄伟啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-054",
+   "origin": "extension",
+   "text": "外婆包的粽子真香啊[0]",
+   "answers": ["！"],
+   "complete": "外婆包的粽子真香啊！",
+   "explanation": "“外婆包的粽子真香啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-055",
+   "origin": "extension",
+   "text": "这只蝴蝶真漂亮啊[0]",
+   "answers": ["！"],
+   "complete": "这只蝴蝶真漂亮啊！",
+   "explanation": "“这只蝴蝶真漂亮啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-056",
+   "origin": "extension",
+   "text": "今天的天气真好啊[0]",
+   "answers": ["！"],
+   "complete": "今天的天气真好啊！",
+   "explanation": "“今天的天气真好啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-057",
+   "origin": "extension",
+   "text": "小猴子多么可爱啊[0]",
+   "answers": ["！"],
+   "complete": "小猴子多么可爱啊！",
+   "explanation": "“小猴子多么可爱啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-058",
+   "origin": "extension",
+   "text": "哇，好大的西瓜啊[0]",
+   "answers": ["！"],
+   "complete": "哇，好大的西瓜啊！",
+   "explanation": "“好大的西瓜啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-059",
+   "origin": "extension",
+   "text": "操场上的人真多啊[0]",
+   "answers": ["！"],
+   "complete": "操场上的人真多啊！",
+   "explanation": "“操场上的人真多啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-060",
+   "origin": "extension",
+   "text": "哎呀，好疼啊[0]",
+   "answers": ["！"],
+   "complete": "哎呀，好疼啊！",
+   "explanation": "“好疼啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-061",
+   "origin": "extension",
+   "text": "快跑啊[0]",
+   "answers": ["！"],
+   "complete": "快跑啊！",
+   "explanation": "“快跑啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-062",
+   "origin": "extension",
+   "text": "小朋友们在草地上做游戏[0]",
+   "answers": ["。"],
+   "complete": "小朋友们在草地上做游戏。",
+   "explanation": "“小朋友们在草地上做游戏”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-063",
+   "origin": "extension",
+   "text": "你看见我的小篮子了吗[0]",
+   "answers": ["？"],
+   "complete": "你看见我的小篮子了吗？",
+   "explanation": "“你看见我的小篮子了吗”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-064",
+   "origin": "extension",
+   "text": "这里的雪山多么美丽啊[0]",
+   "answers": ["！"],
+   "complete": "这里的雪山多么美丽啊！",
+   "explanation": "“这里的雪山多么美丽啊”表达很强烈的感情（高兴、惊讶、赞叹），末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-065",
+   "origin": "extension",
+   "text": "天黑了[0]月亮出来了[1]",
+   "answers": ["，", "。"],
+   "complete": "天黑了，月亮出来了。",
+   "explanation": "“天黑了”话还没说完，中间停一停，用逗号“，”。“月亮出来了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-066",
+   "origin": "extension",
+   "text": "小鸭子在河里游泳[0]",
+   "answers": ["。"],
+   "complete": "小鸭子在河里游泳。",
+   "explanation": "“小鸭子在河里游泳”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-067",
+   "origin": "extension",
+   "text": "妈妈给我买了一个新书包[0]",
+   "answers": ["。"],
+   "complete": "妈妈给我买了一个新书包。",
+   "explanation": "“妈妈给我买了一个新书包”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-068",
+   "origin": "extension",
+   "text": "爷爷每天早上去公园散步[0]",
+   "answers": ["。"],
+   "complete": "爷爷每天早上去公园散步。",
+   "explanation": "“爷爷每天早上去公园散步”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-069",
+   "origin": "extension",
+   "text": "我们班的同学在操场上跳绳[0]",
+   "answers": ["。"],
+   "complete": "我们班的同学在操场上跳绳。",
+   "explanation": "“我们班的同学在操场上跳绳”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-070",
+   "origin": "extension",
+   "text": "小白兔在山坡上割草[0]",
+   "answers": ["。"],
+   "complete": "小白兔在山坡上割草。",
+   "explanation": "“小白兔在山坡上割草”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-071",
+   "origin": "extension",
+   "text": "树上有一个鸟窝[0]",
+   "answers": ["。"],
+   "complete": "树上有一个鸟窝。",
+   "explanation": "“树上有一个鸟窝”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-072",
+   "origin": "extension",
+   "text": "弟弟把玩具放回了盒子里[0]",
+   "answers": ["。"],
+   "complete": "弟弟把玩具放回了盒子里。",
+   "explanation": "“弟弟把玩具放回了盒子里”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-073",
+   "origin": "extension",
+   "text": "燕子在空中飞来飞去[0]",
+   "answers": ["。"],
+   "complete": "燕子在空中飞来飞去。",
+   "explanation": "“燕子在空中飞来飞去”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-074",
+   "origin": "extension",
+   "text": "我每天放学后先写作业[0]",
+   "answers": ["。"],
+   "complete": "我每天放学后先写作业。",
+   "explanation": "“我每天放学后先写作业”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-075",
+   "origin": "extension",
+   "text": "春天来了[0]小草绿了[1]",
+   "answers": ["，", "。"],
+   "complete": "春天来了，小草绿了。",
+   "explanation": "“春天来了”话还没说完，中间停一停，用逗号“，”。“小草绿了”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-076",
+   "origin": "extension",
+   "text": "下课了[0]同学们都来到操场上[1]",
+   "answers": ["，", "。"],
+   "complete": "下课了，同学们都来到操场上。",
+   "explanation": "“下课了”话还没说完，中间停一停，用逗号“，”。“同学们都来到操场上”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-077",
+   "origin": "extension",
+   "text": "天一亮[0]小鸟就飞出了窝[1]",
+   "answers": ["，", "。"],
+   "complete": "天一亮，小鸟就飞出了窝。",
+   "explanation": "“天一亮”话还没说完，中间停一停，用逗号“，”。“小鸟就飞出了窝”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-078",
+   "origin": "extension",
+   "text": "雨停了[0]天上出现了彩虹[1]",
+   "answers": ["，", "。"],
+   "complete": "雨停了，天上出现了彩虹。",
+   "explanation": "“雨停了”话还没说完，中间停一停，用逗号“，”。“天上出现了彩虹”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-079",
+   "origin": "extension",
+   "text": "小狗跑过来[0]对我摇摇尾巴[1]",
+   "answers": ["，", "。"],
+   "complete": "小狗跑过来，对我摇摇尾巴。",
+   "explanation": "“小狗跑过来”话还没说完，中间停一停，用逗号“，”。“对我摇摇尾巴”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-080",
+   "origin": "extension",
+   "text": "我先洗手[0]再吃饭[1]",
+   "answers": ["，", "。"],
+   "complete": "我先洗手，再吃饭。",
+   "explanation": "“我先洗手”话还没说完，中间停一停，用逗号“，”。“再吃饭”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-081",
+   "origin": "extension",
+   "text": "你吃过粽子吗[0]我吃过[1]",
+   "answers": ["？", "。"],
+   "complete": "你吃过粽子吗？我吃过。",
+   "explanation": "“你吃过粽子吗”是在问问题，末尾用问号“？”。“我吃过”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-082",
+   "origin": "extension",
+   "text": "这是什么花[0]这是荷花[1]",
+   "answers": ["？", "。"],
+   "complete": "这是什么花？这是荷花。",
+   "explanation": "“这是什么花”是在问问题，末尾用问号“？”。“这是荷花”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-083",
+   "origin": "extension",
+   "text": "小猫去哪儿了[0]它在床底下睡觉[1]",
+   "answers": ["？", "。"],
+   "complete": "小猫去哪儿了？它在床底下睡觉。",
+   "explanation": "“小猫去哪儿了”是在问问题，末尾用问号“？”。“它在床底下睡觉”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-084",
+   "origin": "extension",
+   "text": "谁在唱歌[0]是小青蛙在唱歌[1]",
+   "answers": ["？", "。"],
+   "complete": "谁在唱歌？是小青蛙在唱歌。",
+   "explanation": "“谁在唱歌”是在问问题，末尾用问号“？”。“是小青蛙在唱歌”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-085",
+   "origin": "extension",
+   "text": "你几点起床[0]我七点起床[1]",
+   "answers": ["？", "。"],
+   "complete": "你几点起床？我七点起床。",
+   "explanation": "“你几点起床”是在问问题，末尾用问号“？”。“我七点起床”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-086",
+   "origin": "extension",
+   "text": "你最喜欢哪个季节[0]我最喜欢春天[1]",
+   "answers": ["？", "。"],
+   "complete": "你最喜欢哪个季节？我最喜欢春天。",
+   "explanation": "“你最喜欢哪个季节”是在问问题，末尾用问号“？”。“我最喜欢春天”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-087",
+   "origin": "extension",
+   "text": "你的家在哪里[0]我的家在学校旁边[1]",
+   "answers": ["？", "。"],
+   "complete": "你的家在哪里？我的家在学校旁边。",
+   "explanation": "“你的家在哪里”是在问问题，末尾用问号“？”。“我的家在学校旁边”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-088",
+   "origin": "extension",
+   "text": "今天星期几[0]今天星期五[1]",
+   "answers": ["？", "。"],
+   "complete": "今天星期几？今天星期五。",
+   "explanation": "“今天星期几”是在问问题，末尾用问号“？”。“今天星期五”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-089",
+   "origin": "extension",
+   "text": "你会跳绳吗[0]我会跳绳[1]",
+   "answers": ["？", "。"],
+   "complete": "你会跳绳吗？我会跳绳。",
+   "explanation": "“你会跳绳吗”是在问问题，末尾用问号“？”。“我会跳绳”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-090",
+   "origin": "extension",
+   "text": "这本书是谁的[0]这本书是我的[1]",
+   "answers": ["？", "。"],
+   "complete": "这本书是谁的？这本书是我的。",
+   "explanation": "“这本书是谁的”是在问问题，末尾用问号“？”。“这本书是我的”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-091",
+   "origin": "extension",
+   "text": "小明[0]你在做什么[1]",
+   "answers": ["，", "？"],
+   "complete": "小明，你在做什么？",
+   "explanation": "叫人的名字后面停一停，用逗号；“你在做什么”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-092",
+   "origin": "extension",
+   "text": "妈妈[0]我们什么时候去外婆家[1]",
+   "answers": ["，", "？"],
+   "complete": "妈妈，我们什么时候去外婆家？",
+   "explanation": "叫“妈妈”后面停一停，用逗号；“我们什么时候去外婆家”是在问问题，末尾用问号“？”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-093",
+   "origin": "extension",
+   "text": "小猴子摘了桃子[0]又去摘西瓜[1]",
+   "answers": ["，", "。"],
+   "complete": "小猴子摘了桃子，又去摘西瓜。",
+   "explanation": "“小猴子摘了桃子”话还没说完，中间停一停，用逗号“，”。“又去摘西瓜”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-094",
+   "origin": "extension",
+   "text": "哥哥看书[0]我画画[1]",
+   "answers": ["，", "。"],
+   "complete": "哥哥看书，我画画。",
+   "explanation": "“哥哥看书”话还没说完，中间停一停，用逗号“，”。“我画画”是把一件事说清楚，末尾用句号“。”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-095",
+   "origin": "extension",
+   "text": "哇[0]这里的风景真美啊[1]",
+   "answers": ["，", "！"],
+   "complete": "哇，这里的风景真美啊！",
+   "explanation": "“哇”后面停一停用逗号；“这里的风景真美啊”是在赞叹，末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-096",
+   "origin": "extension",
+   "text": "太好了[0]我们赢了[1]",
+   "answers": ["，", "！"],
+   "complete": "太好了，我们赢了！",
+   "explanation": "“太好了”后面话还没说完，用逗号；“我们赢了”表达很高兴的心情，末尾用叹号“！”。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-097",
+   "origin": "extension",
+   "text": "哥哥问我要不要一起去玩[0]",
+   "answers": ["。"],
+   "complete": "哥哥问我要不要一起去玩。",
+   "explanation": "句子里虽然有“要不要”，可是这句话是在告诉别人“哥哥问了我”，不是自己在问，所以用句号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-098",
+   "origin": "extension",
+   "text": "我不知道蚂蚁的家在哪里[0]",
+   "answers": ["。"],
+   "complete": "我不知道蚂蚁的家在哪里。",
+   "explanation": "句子里虽然有“哪里”，可是没有在问别人，是在说“我不知道”，所以用句号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-099",
+   "origin": "extension",
+   "text": "老师问我们谁想当小组长[0]",
+   "answers": ["。"],
+   "complete": "老师问我们谁想当小组长。",
+   "explanation": "句子里虽然有“谁”，可是这句话是在讲“老师问了我们”这件事，不是自己在问，所以用句号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  },
+  {
+   "id": "g1t2-punctuation-100",
+   "origin": "extension",
+   "text": "我知道小鱼为什么游到水面上来[0]",
+   "answers": ["。"],
+   "complete": "我知道小鱼为什么游到水面上来。",
+   "explanation": "句子里虽然有“为什么”，可是没有在问别人，是在说“我知道”，所以用句号。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"}
+  }
+ ]
+}

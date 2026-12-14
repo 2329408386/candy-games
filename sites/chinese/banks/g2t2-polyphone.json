@@ -1,0 +1,1454 @@
+{
+ "type": "choice",
+ "meta": {
+  "textbook": "二年级下册语文课文.md",
+  "textbook_sha256": "6a26f0edcf64a517cba84a5dac8dfd10dfbb1a5a755b04b38ea743d1b721518a",
+  "knowledge": "二（下）语文1-8单元8个必背考点汇总 · 多音字",
+  "notes": [
+   "课内70题，句子逐字取自二年级下册课文（长句只截取含目标字的一段，查看课文原句可看整句）；课外30题为配套例句，考查课文里没有出现的另一个读音。",
+   "多音字取自本册考点汇总各单元的“多音字”（冲、散、露、似、曾、踏、累、舍、结、便、圈、坊、钻、倒、行、泊、都、空、扇、尽、逮、难等），并补充课文中常见的多音字（长、种、好、为、重、得、没、的等）。",
+   "选项是这个字的几个读音；“得”考查dé、de、děi三种读音，“的”考查dí、dì、de三种读音（轻声不标调）。",
+   "考点汇总把“散落”的“散”标为sǎn，与《现代汉语词典》（sànluò）不一致，本游戏的sǎn改用“松散”出题；“露出”的读音有争议，不出题。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 14, "extension": 6}},
+ "ui": {"instruction": "读句子，选择标出汉字在这里的读音。"},
+ "questions": [
+  {
+   "id": "g2t2-polyphone-001",
+   "origin": "textbook",
+   "prompt": "二月春风似剪刀。",
+   "focus": [4, 1],
+   "targetWord": "似剪刀",
+   "options": ["sì", "shì"],
+   "answer": "sì",
+   "explanation": "“似剪刀”中的“似”读sì，“似”在这里是“像”的意思。读shì时如“……似的”。",
+   "source": {"lesson": "咏柳", "type": "课文原句", "label": "《咏柳》 · 课文原句", "detailTitle": "查看课文原句", "detail": "二月春风似剪刀。"}
+  },
+  {
+   "id": "g2t2-polyphone-002",
+   "origin": "textbook",
+   "prompt": "大象有一对大耳朵，像扇子似的，耷拉着。",
+   "focus": [12, 1],
+   "targetWord": "似的",
+   "options": ["sì", "shì"],
+   "answer": "shì",
+   "explanation": "“似的”中的“似”读shì，“像……似的”里的“似”读shì。读sì时如“似乎、相似”。",
+   "source": {
+    "lesson": "大象的耳朵",
+    "type": "课文原句",
+    "label": "《大象的耳朵》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大象有一对大耳朵，像扇子似的，耷拉着。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-003",
+   "origin": "textbook",
+   "prompt": "儿童散学归来早，忙趁东风放纸鸢。",
+   "focus": [2, 1],
+   "targetWord": "散学",
+   "options": ["sàn", "sǎn"],
+   "answer": "sàn",
+   "explanation": "“散学”中的“散”读sàn，“散学”就是放学，学生们散开回家。读sǎn时如“松散、散文”。",
+   "source": {"lesson": "村居", "type": "课文原句", "label": "《村居》 · 课文原句", "detailTitle": "查看课文原句", "detail": "儿童散学归来早，忙趁东风放纸鸢。"}
+  },
+  {
+   "id": "g2t2-polyphone-004",
+   "origin": "extension",
+   "prompt": "这堆沙子很松散，一碰就塌了。",
+   "focus": [6, 1],
+   "targetWord": "松散",
+   "options": ["sàn", "sǎn"],
+   "answer": "sǎn",
+   "explanation": "“松散”中的“散”读sǎn，“松散”是不紧密的意思。读sàn时如“散步、散会”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-005",
+   "origin": "textbook",
+   "prompt": "草长莺飞二月天，拂堤杨柳醉春烟。",
+   "focus": [1, 1],
+   "targetWord": "草长",
+   "options": ["cháng", "zhǎng"],
+   "answer": "zhǎng",
+   "explanation": "“草长”中的“长”读zhǎng，“草长”是小草生长，读zhǎng。读cháng时如“长短、长江”。",
+   "source": {"lesson": "村居", "type": "课文原句", "label": "《村居》 · 课文原句", "detailTitle": "查看课文原句", "detail": "草长莺飞二月天，拂堤杨柳醉春烟。"}
+  },
+  {
+   "id": "g2t2-polyphone-006",
+   "origin": "textbook",
+   "prompt": "我们几个孩子脱掉棉袄，冲出家门，奔向田野，去寻找春天。",
+   "focus": [11, 1],
+   "targetWord": "冲出",
+   "options": ["chōng", "chòng"],
+   "answer": "chōng",
+   "explanation": "“冲出”中的“冲”读chōng，“冲出”是很快地跑出去。读chòng时如“冲着、说话很冲”。",
+   "source": {
+    "lesson": "找春天",
+    "type": "课文原句",
+    "label": "《找春天》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我们几个孩子脱掉棉袄，冲出家门，奔向田野，去寻找春天。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-007",
+   "origin": "extension",
+   "prompt": "小狗冲着门外的陌生人汪汪叫。",
+   "focus": [2, 1],
+   "targetWord": "冲着",
+   "options": ["chōng", "chòng"],
+   "answer": "chòng",
+   "explanation": "“冲着”中的“冲”读chòng，“冲着”是对着、朝着的意思。读chōng时如“冲出、冲毁”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-008",
+   "origin": "textbook",
+   "prompt": "原来，长颈鹿大叔给鼹鼠先生寄来了一个包裹。",
+   "focus": [3, 1],
+   "targetWord": "长颈鹿",
+   "options": ["cháng", "zhǎng"],
+   "answer": "cháng",
+   "explanation": "“长颈鹿”中的“长”读cháng，长颈鹿的脖子很长，读cháng。读zhǎng时如“长大、生长”。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "原来，长颈鹿大叔给鼹鼠先生寄来了一个包裹。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-009",
+   "origin": "textbook",
+   "prompt": "今天，邓小平爷爷亲手栽种的柏树已经长大了，成了天坛公园一处美丽的风景。",
+   "focus": [11, 1],
+   "targetWord": "栽种",
+   "options": ["zhǒng", "zhòng"],
+   "answer": "zhòng",
+   "explanation": "“栽种”中的“种”读zhòng，“栽种”是把植物种下去，表示动作读zhòng。读zhǒng时如“种子、一种”。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "今天，邓小平爷爷亲手栽种的柏树已经长大了，成了天坛公园一处美丽的风景。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-010",
+   "origin": "textbook",
+   "prompt": "只见他手握铁锹，兴致勃勃地挖着树坑，额头已经满是汗珠，仍不肯休息。",
+   "focus": [8, 1],
+   "targetWord": "兴致勃勃",
+   "options": ["xìng", "xīng"],
+   "answer": "xìng",
+   "explanation": "“兴致勃勃”中的“兴”读xìng，“兴致勃勃”是兴趣很高的样子，读xìng。读xīng时如“兴奋”。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "只见他手握铁锹，兴致勃勃地挖着树坑，额头已经满是汗珠，仍不肯休息。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-011",
+   "origin": "textbook",
+   "prompt": "邓爷爷精心地挑选了一棵茁壮的柏树苗，小心地移入树坑，又挥锹填了几锹土。",
+   "focus": [6, 1],
+   "targetWord": "挑选",
+   "options": ["tiāo", "tiǎo"],
+   "answer": "tiāo",
+   "explanation": "“挑选”中的“挑”读tiāo，“挑选”是从许多里面选出来。读tiǎo时如“挑战”。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "邓爷爷精心地挑选了一棵茁壮的柏树苗，小心地移入树坑，又挥锹填了几锹土。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-012",
+   "origin": "textbook",
+   "prompt": "他站到几步之外仔细看看，觉得不很直，连声说：“不行，不行！”",
+   "focus": [12, 1],
+   "targetWord": "觉得",
+   "options": ["jué", "jiào"],
+   "answer": "jué",
+   "explanation": "“觉得”中的“觉”读jué，“觉得”的“觉”读jué。读jiào时如“睡觉”。",
+   "source": {
+    "lesson": "邓小平爷爷植树",
+    "type": "课文原句",
+    "label": "《邓小平爷爷植树》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他站到几步之外仔细看看，觉得不很直，连声说：“不行，不行！”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-013",
+   "origin": "textbook",
+   "prompt": "鼹鼠先生路过刺猬太太家，正巧，刺猬太太走出门。",
+   "focus": [12, 1],
+   "targetWord": "正巧",
+   "options": ["zhèng", "zhēng"],
+   "answer": "zhèng",
+   "explanation": "“正巧”中的“正”读zhèng，“正巧”是刚好、恰好。读zhēng时如“正月”。",
+   "source": {
+    "lesson": "开满鲜花的小路",
+    "type": "课文原句",
+    "label": "《开满鲜花的小路》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "鼹鼠先生路过刺猬太太家，正巧，刺猬太太走出门。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-014",
+   "origin": "extension",
+   "prompt": "春节是正月初一，家家户户贴春联。",
+   "focus": [3, 1],
+   "targetWord": "正月",
+   "options": ["zhèng", "zhēng"],
+   "answer": "zhēng",
+   "explanation": "“正月”中的“正”读zhēng，农历一年的第一个月叫“正月”，读zhēng。读zhèng时如“正巧、正在”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-015",
+   "origin": "textbook",
+   "prompt": "昨天，他曾路过这里，抱着迷路的孩子，",
+   "focus": [4, 1],
+   "targetWord": "曾路过",
+   "options": ["céng", "zēng"],
+   "answer": "céng",
+   "explanation": "“曾路过”中的“曾”读céng，“曾”是曾经的意思。读zēng时如“曾孙、曾祖父”。",
+   "source": {
+    "lesson": "雷锋叔叔，你在哪里",
+    "type": "课文原句",
+    "label": "《雷锋叔叔，你在哪里》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "昨天，他曾路过这里，抱着迷路的孩子，冒着蒙蒙的细雨。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-016",
+   "origin": "extension",
+   "prompt": "爷爷的爷爷是我的曾祖父。",
+   "focus": [8, 1],
+   "targetWord": "曾祖父",
+   "options": ["céng", "zēng"],
+   "answer": "zēng",
+   "explanation": "“曾祖父”中的“曾”读zēng，“曾祖父”是爷爷的爸爸，读zēng。读céng时如“曾经”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-017",
+   "origin": "textbook",
+   "prompt": "背着年迈的大娘，踏着路上的荆棘。",
+   "focus": [0, 1],
+   "targetWord": "背着",
+   "options": ["bēi", "bèi"],
+   "answer": "bēi",
+   "explanation": "“背着”中的“背”读bēi，“背着”是用后背驮着人或东西，读bēi。读bèi时如“背后、后背”。",
+   "source": {
+    "lesson": "雷锋叔叔，你在哪里",
+    "type": "课文原句",
+    "label": "《雷锋叔叔，你在哪里》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小路说：昨天，他曾路过这里，背着年迈的大娘，踏着路上的荆棘。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-018",
+   "origin": "extension",
+   "prompt": "小明把双手放在背后，不让我看。",
+   "focus": [7, 1],
+   "targetWord": "背后",
+   "options": ["bēi", "bèi"],
+   "answer": "bèi",
+   "explanation": "“背后”中的“背”读bèi，“背后”是身体后面，读bèi。读bēi时如“背着、背书包”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-019",
+   "origin": "textbook",
+   "prompt": "背着年迈的大娘，踏着路上的荆棘。",
+   "focus": [8, 1],
+   "targetWord": "踏着",
+   "options": ["tà", "tā"],
+   "answer": "tà",
+   "explanation": "“踏着”中的“踏”读tà，“踏着”是用脚踩着。读tā时如“踏实”。",
+   "source": {
+    "lesson": "雷锋叔叔，你在哪里",
+    "type": "课文原句",
+    "label": "《雷锋叔叔，你在哪里》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小路说：昨天，他曾路过这里，背着年迈的大娘，踏着路上的荆棘。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-020",
+   "origin": "extension",
+   "prompt": "他做事踏踏实实，从不马虎。",
+   "focus": [3, 1],
+   "targetWord": "踏踏实实",
+   "options": ["tà", "tā"],
+   "answer": "tā",
+   "explanation": "“踏踏实实”中的“踏”读tā，“踏实”的“踏”读tā。读tà时如“踏步、踏青”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-021",
+   "origin": "textbook",
+   "prompt": "瞧，那花瓣上晶莹的露珠，就是他洒下的汗滴。",
+   "focus": [9, 1],
+   "targetWord": "露珠",
+   "options": ["lù", "lòu"],
+   "answer": "lù",
+   "explanation": "“露珠”中的“露”读lù，“露珠”是小水珠，读lù。读lòu时如“露脸、露面”。",
+   "source": {
+    "lesson": "雷锋叔叔，你在哪里",
+    "type": "课文原句",
+    "label": "《雷锋叔叔，你在哪里》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "瞧，那花瓣上晶莹的露珠，就是他洒下的汗滴。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-022",
+   "origin": "extension",
+   "prompt": "小猫躲在门后，只露了一下脸就跑开了。",
+   "focus": [8, 1],
+   "targetWord": "露了",
+   "options": ["lù", "lòu"],
+   "answer": "lòu",
+   "explanation": "“露了”中的“露”读lòu，“露脸”的“露”读lòu。读lù时如“露水、露珠”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-023",
+   "origin": "textbook",
+   "prompt": "“爸爸，什么是千人糕？”孩子好奇地问。",
+   "focus": [14, 1],
+   "targetWord": "好奇",
+   "options": ["hǎo", "hào"],
+   "answer": "hào",
+   "explanation": "“好奇”中的“好”读hào，“好奇”是很想知道，读hào。读hǎo时如“好人、美好”。",
+   "source": {
+    "lesson": "千人糕",
+    "type": "课文原句",
+    "label": "《千人糕》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "“爸爸，什么是千人糕？”孩子好奇地问。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-024",
+   "origin": "textbook",
+   "prompt": "孩子听了爸爸的话，仔细想了想，说：“爸爸，这糕的确应该叫‘千人糕’啊！”",
+   "focus": [23, 1],
+   "targetWord": "的确",
+   "options": ["dí", "dì", "de"],
+   "answer": "dí",
+   "explanation": "“的确”中的“的”读dí，“的确”是确实、真的，读dí。读dì时如“目的”；读de时如“我的、红红的”。",
+   "source": {
+    "lesson": "千人糕",
+    "type": "课文原句",
+    "label": "《千人糕》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "孩子听了爸爸的话，仔细想了想，说：“爸爸，这糕的确应该叫‘千人糕’啊！”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-025",
+   "origin": "textbook",
+   "prompt": "熬糖的时候，要有工具，还得有火……",
+   "focus": [12, 1],
+   "targetWord": "还得",
+   "options": ["dé", "de", "děi"],
+   "answer": "děi",
+   "explanation": "“还得”中的“得”读děi，“还得有火”是还必须要有火，读děi。读dé时如“得到”；读de时如“长得快”。",
+   "source": {"lesson": "千人糕", "type": "课文原句", "label": "《千人糕》 · 课文原句", "detailTitle": "查看课文原句", "detail": "熬糖的时候，要有工具，还得有火……"}
+  },
+  {
+   "id": "g2t2-polyphone-026",
+   "origin": "textbook",
+   "prompt": "农民种稻子需要种子、农具、肥料、水……",
+   "focus": [7, 1],
+   "targetWord": "种子",
+   "options": ["zhǒng", "zhòng"],
+   "answer": "zhǒng",
+   "explanation": "“种子”中的“种”读zhǒng，“种子”是植物的种子，读zhǒng。读zhòng时如“种花、种树”。",
+   "source": {
+    "lesson": "千人糕",
+    "type": "课文原句",
+    "label": "《千人糕》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "农民种稻子需要种子、农具、肥料、水……”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-027",
+   "origin": "extension",
+   "prompt": "北京是我国的首都。",
+   "focus": [7, 1],
+   "targetWord": "首都",
+   "options": ["dōu", "dū"],
+   "answer": "dū",
+   "explanation": "“首都”中的“都”读dū，“首都”的“都”读dū。读dōu时如“都是、全都”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-028",
+   "origin": "textbook",
+   "prompt": "他们来到林中的一片空地。",
+   "focus": [9, 1],
+   "targetWord": "空地",
+   "options": ["kōng", "kòng"],
+   "answer": "kòng",
+   "explanation": "“空地”中的“空”读kòng，“空地”是空着、没有东西的地方，读kòng。读kōng时如“天空、空气”。",
+   "source": {
+    "lesson": "我不是最弱小的",
+    "type": "课文原句",
+    "label": "《我不是最弱小的》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他们来到林中的一片空地。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-029",
+   "origin": "textbook",
+   "prompt": "那里盛开着美丽的铃兰花。",
+   "focus": [2, 1],
+   "targetWord": "盛开",
+   "options": ["shèng", "chéng"],
+   "answer": "shèng",
+   "explanation": "“盛开”中的“盛”读shèng，“盛开”是花开得很旺。读chéng时如“盛饭”。",
+   "source": {
+    "lesson": "我不是最弱小的",
+    "type": "课文原句",
+    "label": "《我不是最弱小的》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "那里盛开着美丽的铃兰花。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-030",
+   "origin": "extension",
+   "prompt": "吃饭了，妈妈给我盛了一碗米饭。",
+   "focus": [8, 1],
+   "targetWord": "盛了",
+   "options": ["shèng", "chéng"],
+   "answer": "chéng",
+   "explanation": "“盛了”中的“盛”读chéng，把饭装进碗里叫“盛饭”，读chéng。读shèng时如“盛开、茂盛”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-031",
+   "origin": "textbook",
+   "prompt": "萨沙朝蔷薇花丛走去。",
+   "focus": [2, 1],
+   "targetWord": "朝",
+   "options": ["cháo", "zhāo"],
+   "answer": "cháo",
+   "explanation": "“朝”中的“朝”读cháo，“朝”是向着的意思，读cháo。读zhāo时如“朝霞”。",
+   "source": {"lesson": "我不是最弱小的", "type": "课文原句", "label": "《我不是最弱小的》 · 课文原句", "detailTitle": "查看课文原句", "detail": "萨沙朝蔷薇花丛走去。"}
+  },
+  {
+   "id": "g2t2-polyphone-032",
+   "origin": "extension",
+   "prompt": "早上，东边的天空飘着美丽的朝霞。",
+   "focus": [13, 1],
+   "targetWord": "朝霞",
+   "options": ["cháo", "zhāo"],
+   "answer": "zhāo",
+   "explanation": "“朝霞”中的“朝”读zhāo，“朝霞”是早晨的彩霞，读zhāo。读cháo时如“朝前走、朝向”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-033",
+   "origin": "textbook",
+   "prompt": "当我们往回走的时候，妹妹求妈妈抱她：“我很累，走不动了，抱抱我。”",
+   "focus": [21, 1],
+   "targetWord": "很累",
+   "options": ["lèi", "lěi"],
+   "answer": "lèi",
+   "explanation": "“很累”中的“累”读lèi，“累”是疲劳、没力气，读lèi。读lěi时如“积累”。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "当我们往回走的时候，妹妹求妈妈抱她：“我很累，走不动了，抱抱我。”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-034",
+   "origin": "extension",
+   "prompt": "每天读一点好书，可以积累很多好词好句。",
+   "focus": [11, 1],
+   "targetWord": "积累",
+   "options": ["lèi", "lěi"],
+   "answer": "lěi",
+   "explanation": "“积累”中的“累”读lěi，“积累”是一点一点聚起来，读lěi。读lèi时如“劳累、累坏了”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-035",
+   "origin": "textbook",
+   "prompt": "我们一边看，一边走，路已经走了不少，却还恋恋不舍，不想回去。",
+   "focus": [23, 1],
+   "targetWord": "不舍",
+   "options": ["shě", "shè"],
+   "answer": "shě",
+   "explanation": "“不舍”中的“舍”读shě，“恋恋不舍”是舍不得离开，读shě。读shè时如“宿舍”。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我们一边看，一边走，路已经走了不少，却还恋恋不舍，不想回去。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-036",
+   "origin": "extension",
+   "prompt": "哥哥住在学校的宿舍里。",
+   "focus": [8, 1],
+   "targetWord": "宿舍",
+   "options": ["shě", "shè"],
+   "answer": "shè",
+   "explanation": "“宿舍”中的“舍”读shè，“宿舍”是住的房子，读shè。读shě时如“舍得、恋恋不舍”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-037",
+   "origin": "textbook",
+   "prompt": "河岸上垂下来的柳叶，拂过妈妈和爸爸的头发，我和妹妹看着都笑了。",
+   "focus": [19, 1],
+   "targetWord": "头发",
+   "options": ["fā", "fà"],
+   "answer": "fà",
+   "explanation": "“头发”中的“发”读fà，“头发”的“发”读fà。读fā时如“发现、出发”。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "河岸上垂下来的柳叶，拂过妈妈和爸爸的头发，我和妹妹看着都笑了。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-038",
+   "origin": "textbook",
+   "prompt": "一天早上，他去放羊，发现羊少了一只。",
+   "focus": [10, 1],
+   "targetWord": "发现",
+   "options": ["fā", "fà"],
+   "answer": "fā",
+   "explanation": "“发现”中的“发”读fā，“发现”的“发”读fā。读fà时如“头发”。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "课文原句",
+    "label": "《亡羊补牢》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "一天早上，他去放羊，发现羊少了一只。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-039",
+   "origin": "textbook",
+   "prompt": "一天早上，他去放羊，发现羊少了一只。",
+   "focus": [13, 1],
+   "targetWord": "少了",
+   "options": ["shǎo", "shào"],
+   "answer": "shǎo",
+   "explanation": "“少了”中的“少”读shǎo，“少了一只”是数量变少，读shǎo。读shào时如“少年”。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "课文原句",
+    "label": "《亡羊补牢》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "一天早上，他去放羊，发现羊少了一只。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-040",
+   "origin": "extension",
+   "prompt": "少年们在操场上踢足球。",
+   "focus": [0, 1],
+   "targetWord": "少年",
+   "options": ["shǎo", "shào"],
+   "answer": "shào",
+   "explanation": "“少年”中的“少”读shào，“少年”是年纪小的人，读shào。读shǎo时如“多少、少了一只”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-041",
+   "origin": "textbook",
+   "prompt": "我神州，称中华，",
+   "focus": [4, 1],
+   "targetWord": "称中华",
+   "options": ["chēng", "chèn"],
+   "answer": "chēng",
+   "explanation": "“称中华”中的“称”读chēng，“称”是叫作的意思，读chēng。读chèn时如“对称”。",
+   "source": {"lesson": "神州谣", "type": "课文原句", "label": "《神州谣》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我神州，称中华，山川美，可入画。"}
+  },
+  {
+   "id": "g2t2-polyphone-042",
+   "origin": "textbook",
+   "prompt": "于是古人还把贝壳当作钱币。",
+   "focus": [8, 1],
+   "targetWord": "当作",
+   "options": ["dāng", "dàng"],
+   "answer": "dàng",
+   "explanation": "“当作”中的“当”读dàng，“当作”是把它看成、拿它作为，读dàng。读dāng时如“当时、应当”。",
+   "source": {
+    "lesson": "“贝”的故事",
+    "type": "课文原句",
+    "label": "《“贝”的故事》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "而且贝壳可以随身携带，不容易损坏，于是古人还把贝壳当作钱币。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-043",
+   "origin": "textbook",
+   "prompt": "重阳节，要敬老，",
+   "focus": [0, 1],
+   "targetWord": "重阳节",
+   "options": ["chóng", "zhòng"],
+   "answer": "chóng",
+   "explanation": "“重阳节”中的“重”读chóng，“重阳节”是农历九月初九，读chóng。读zhòng时如“重量、失重”。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "重阳节，要敬老，踏秋赏菊去登高。"}
+  },
+  {
+   "id": "g2t2-polyphone-044",
+   "origin": "textbook",
+   "prompt": "转眼又是新春到，",
+   "focus": [0, 1],
+   "targetWord": "转眼",
+   "options": ["zhuǎn", "zhuàn"],
+   "answer": "zhuǎn",
+   "explanation": "“转眼”中的“转”读zhuǎn，“转眼”是一眨眼、很快，读zhuǎn。读zhuàn时如“转来转去、转圈”。",
+   "source": {"lesson": "传统节日", "type": "课文原句", "label": "《传统节日》 · 课文原句", "detailTitle": "查看课文原句", "detail": "转眼又是新春到，全家团圆真热闹。"}
+  },
+  {
+   "id": "g2t2-polyphone-045",
+   "origin": "textbook",
+   "prompt": "他看到水面上漂着许多树叶",
+   "focus": [6, 1],
+   "targetWord": "漂着",
+   "options": ["piāo", "piào"],
+   "answer": "piāo",
+   "explanation": "“漂着”中的“漂”读piāo，“漂着”是浮在水面上，读piāo。读piào时如“漂亮”。",
+   "source": {
+    "lesson": "黄帝的传说",
+    "type": "课文原句",
+    "label": "《黄帝的传说》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他看到水面上漂着许多树叶，其中一个叶片上有一只蚂蚁，虽然河水很深，蚂蚁却安安稳稳地在上面爬着。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-046",
+   "origin": "textbook",
+   "prompt": "结一个苹果般的太阳，",
+   "focus": [0, 1],
+   "targetWord": "结一个",
+   "options": ["jiē", "jié"],
+   "answer": "jiē",
+   "explanation": "“结一个”中的“结”读jiē，“结”在这里是长出果实，读jiē。读jié时如“结束、打结”。",
+   "source": {
+    "lesson": "彩色的梦",
+    "type": "课文原句",
+    "label": "《彩色的梦》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小屋的烟囱上，结一个苹果般的太阳，又大——又红！"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-047",
+   "origin": "extension",
+   "prompt": "下课铃响了，比赛结束了。",
+   "focus": [8, 1],
+   "targetWord": "结束",
+   "options": ["jiē", "jié"],
+   "answer": "jié",
+   "explanation": "“结束”中的“结”读jié，“结束”的“结”读jié。读jiē时如“结实、结果子”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-048",
+   "origin": "textbook",
+   "prompt": "他在田边焦急地转来转去",
+   "focus": [7, 1],
+   "targetWord": "转来转去",
+   "options": ["zhuǎn", "zhuàn"],
+   "answer": "zhuàn",
+   "explanation": "“转来转去”中的“转”读zhuàn，“转来转去”是绕着圈子走来走去，读zhuàn。读zhuǎn时如“转身、转眼”。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "课文原句",
+    "label": "《揠苗助长》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他在田边焦急地转来转去，自言自语地说：“我得想个办法帮它们长。”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-049",
+   "origin": "textbook",
+   "prompt": "从那天起，我一有空，便来到渡口边，站在枫树下看望我的喜鹊弟弟。",
+   "focus": [8, 1],
+   "targetWord": "有空",
+   "options": ["kōng", "kòng"],
+   "answer": "kòng",
+   "explanation": "“有空”中的“空”读kòng，“有空”是有空闲的时间，读kòng。读kōng时如“天空、空气”。",
+   "source": {
+    "lesson": "枫树上的喜鹊",
+    "type": "课文原句",
+    "label": "《枫树上的喜鹊》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "从那天起，我一有空，便来到渡口边，站在枫树下看望我的喜鹊弟弟。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-050",
+   "origin": "textbook",
+   "prompt": "从那天起，我一有空，便来到渡口边，站在枫树下看望我的喜鹊弟弟。",
+   "focus": [10, 1],
+   "targetWord": "便来到",
+   "options": ["biàn", "pián"],
+   "answer": "biàn",
+   "explanation": "“便来到”中的“便”读biàn，“便”是“就”的意思，读biàn。读pián时如“便宜”。",
+   "source": {
+    "lesson": "枫树上的喜鹊",
+    "type": "课文原句",
+    "label": "《枫树上的喜鹊》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "从那天起，我一有空，便来到渡口边，站在枫树下看望我的喜鹊弟弟。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-051",
+   "origin": "extension",
+   "prompt": "这支铅笔很便宜，只要五角钱。",
+   "focus": [5, 1],
+   "targetWord": "便宜",
+   "options": ["biàn", "pián"],
+   "answer": "pián",
+   "explanation": "“便宜”中的“便”读pián，“便宜”的“便”读pián。读biàn时如“方便、随便”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-052",
+   "origin": "textbook",
+   "prompt": "我看见喜鹊阿姨站在窝边，一会儿教喜鹊弟弟唱歌",
+   "focus": [15, 1],
+   "targetWord": "教喜鹊",
+   "options": ["jiāo", "jiào"],
+   "answer": "jiāo",
+   "explanation": "“教喜鹊”中的“教”读jiāo，“教”唱歌是把本领传给别人，读jiāo。读jiào时如“教室、教诲”。",
+   "source": {
+    "lesson": "枫树上的喜鹊",
+    "type": "课文原句",
+    "label": "《枫树上的喜鹊》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "我看见喜鹊阿姨站在窝边，一会儿教喜鹊弟弟唱歌，一会儿教他们做游戏，一会儿教他们学自己发明的拼音字母……"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-053",
+   "origin": "textbook",
+   "prompt": "老师的教诲让我终生难忘。",
+   "focus": [3, 1],
+   "targetWord": "教诲",
+   "options": ["jiāo", "jiào"],
+   "answer": "jiào",
+   "explanation": "“教诲”中的“教”读jiào，“教诲”是教导，读jiào。读jiāo时如“教唱歌”。",
+   "source": {"lesson": "画杨桃", "type": "课文原句", "label": "《画杨桃》 · 课文原句", "detailTitle": "查看课文原句", "detail": "老师的教诲让我终生难忘。"}
+  },
+  {
+   "id": "g2t2-polyphone-054",
+   "origin": "textbook",
+   "prompt": "老师的教诲让我终生难忘。",
+   "focus": [9, 1],
+   "targetWord": "难忘",
+   "options": ["nán", "nàn"],
+   "answer": "nán",
+   "explanation": "“难忘”中的“难”读nán，“难忘”是忘不了，读nán。读nàn时如“灾难”。",
+   "source": {"lesson": "画杨桃", "type": "课文原句", "label": "《画杨桃》 · 课文原句", "detailTitle": "查看课文原句", "detail": "老师的教诲让我终生难忘。"}
+  },
+  {
+   "id": "g2t2-polyphone-055",
+   "origin": "textbook",
+   "prompt": "原来羊圈破了个窟窿，夜里狼从窟窿钻进去，把羊叼走了。",
+   "focus": [3, 1],
+   "targetWord": "羊圈",
+   "options": ["quān", "juàn"],
+   "answer": "juàn",
+   "explanation": "“羊圈”中的“圈”读juàn，“羊圈”是养羊的地方，读juàn。读quān时如“圆圈、转圈”。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "课文原句",
+    "label": "《亡羊补牢》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "原来羊圈破了个窟窿，夜里狼从窟窿钻进去，把羊叼走了。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-056",
+   "origin": "extension",
+   "prompt": "老师在黑板上画了一个大圆圈。",
+   "focus": [12, 1],
+   "targetWord": "圆圈",
+   "options": ["quān", "juàn"],
+   "answer": "quān",
+   "explanation": "“圆圈”中的“圈”读quān，“圆圈”的“圈”读quān。读juàn时如“羊圈、猪圈”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-057",
+   "origin": "textbook",
+   "prompt": "原来羊圈破了个窟窿，夜里狼从窟窿钻进去，把羊叼走了。",
+   "focus": [16, 1],
+   "targetWord": "钻进去",
+   "options": ["zuān", "zuàn"],
+   "answer": "zuān",
+   "explanation": "“钻进去”中的“钻”读zuān，“钻进去”是穿过窟窿进去，读zuān。读zuàn时如“钻石、电钻”。",
+   "source": {
+    "lesson": "亡羊补牢",
+    "type": "课文原句",
+    "label": "《亡羊补牢》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "原来羊圈破了个窟窿，夜里狼从窟窿钻进去，把羊叼走了。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-058",
+   "origin": "extension",
+   "prompt": "阿姨的戒指上有一颗亮闪闪的钻石。",
+   "focus": [13, 1],
+   "targetWord": "钻石",
+   "options": ["zuān", "zuàn"],
+   "answer": "zuàn",
+   "explanation": "“钻石”中的“钻”读zuàn，“钻石”的“钻”读zuàn。读zuān时如“钻进、钻研”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-059",
+   "origin": "textbook",
+   "prompt": "我得想个办法帮它们长。",
+   "focus": [1, 1],
+   "targetWord": "我得",
+   "options": ["dé", "de", "děi"],
+   "answer": "děi",
+   "explanation": "“我得”中的“得”读děi，“我得想个办法”是我必须想个办法，读děi。读dé时如“得到”；读de时如“长得快”。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "课文原句",
+    "label": "《揠苗助长》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他在田边焦急地转来转去，自言自语地说：“我得想个办法帮它们长。”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-060",
+   "origin": "textbook",
+   "prompt": "从中午一直忙到太阳落山，弄得筋疲力尽。",
+   "focus": [17, 1],
+   "targetWord": "筋疲力尽",
+   "options": ["jìn", "jǐn"],
+   "answer": "jìn",
+   "explanation": "“筋疲力尽”中的“尽”读jìn，“筋疲力尽”是力气用完了，读jìn。读jǐn时如“尽管”。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "课文原句",
+    "label": "《揠苗助长》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "从中午一直忙到太阳落山，弄得筋疲力尽。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-061",
+   "origin": "textbook",
+   "prompt": "从中午一直忙到太阳落山，弄得筋疲力尽。",
+   "focus": [9, 1],
+   "targetWord": "落山",
+   "options": ["luò", "là"],
+   "answer": "luò",
+   "explanation": "“落山”中的“落”读luò，太阳“落山”读luò。读là时如“落（là）在家里（忘了拿）”。",
+   "source": {
+    "lesson": "揠苗助长",
+    "type": "课文原句",
+    "label": "《揠苗助长》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "从中午一直忙到太阳落山，弄得筋疲力尽。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-062",
+   "origin": "extension",
+   "prompt": "糟糕，我把作业本落在家里了！",
+   "focus": [8, 1],
+   "targetWord": "落在",
+   "options": ["luò", "là"],
+   "answer": "là",
+   "explanation": "“落在”中的“落”读là，把东西忘了拿走叫“落（là）下”。读luò时如“落山、落下”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-063",
+   "origin": "textbook",
+   "prompt": "小马驮起口袋，飞快地往磨坊跑去。",
+   "focus": [12, 1],
+   "targetWord": "磨坊",
+   "options": ["fáng", "fāng"],
+   "answer": "fáng",
+   "explanation": "“磨坊”中的“坊”读fáng，“磨坊”是磨面粉的地方，读fáng。读fāng时如“牌坊”。",
+   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小马驮起口袋，飞快地往磨坊跑去。"}
+  },
+  {
+   "id": "g2t2-polyphone-064",
+   "origin": "extension",
+   "prompt": "村口立着一座古老的石牌坊。",
+   "focus": [11, 1],
+   "targetWord": "牌坊",
+   "options": ["fáng", "fāng"],
+   "answer": "fāng",
+   "explanation": "“牌坊”中的“坊”读fāng，“牌坊”是一种像门一样的建筑，读fāng。读fáng时如“磨坊、染坊”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-065",
+   "origin": "textbook",
+   "prompt": "小马为难了，心想：我能不能过去呢？",
+   "focus": [2, 1],
+   "targetWord": "为难",
+   "options": ["wéi", "wèi"],
+   "answer": "wéi",
+   "explanation": "“为难”中的“为”读wéi，“为难”是觉得难办，读wéi。读wèi时如“为什么、因为”。",
+   "source": {
+    "lesson": "小马过河",
+    "type": "课文原句",
+    "label": "《小马过河》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "小马为难了，心想：我能不能过去呢？"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-066",
+   "origin": "textbook",
+   "prompt": "老牛说：“水很浅，刚没小腿，能蹚过去。”",
+   "focus": [10, 1],
+   "targetWord": "刚没",
+   "options": ["méi", "mò"],
+   "answer": "mò",
+   "explanation": "“刚没”中的“没”读mò，“没小腿”是水漫过小腿，读mò。读méi时如“没有”。",
+   "source": {
+    "lesson": "小马过河",
+    "type": "课文原句",
+    "label": "《小马过河》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "老牛说：“水很浅，刚没小腿，能蹚过去。”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-067",
+   "origin": "extension",
+   "prompt": "大水淹没了田地。",
+   "focus": [3, 1],
+   "targetWord": "淹没",
+   "options": ["méi", "mò"],
+   "answer": "mò",
+   "explanation": "“淹没”中的“没”读mò，“淹没”是被水漫过，读mò。读méi时如“没有”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-068",
+   "origin": "textbook",
+   "prompt": "两个黄鹂鸣翠柳，一行白鹭上青天。",
+   "focus": [9, 1],
+   "targetWord": "一行",
+   "options": ["xíng", "háng"],
+   "answer": "háng",
+   "explanation": "“一行”中的“行”读háng，“一行白鹭”是排成一行的白鹭，读háng。读xíng时如“不行、步行”。",
+   "source": {"lesson": "绝句", "type": "课文原句", "label": "《绝句》 · 课文原句", "detailTitle": "查看课文原句", "detail": "两个黄鹂鸣翠柳，一行白鹭上青天。"}
+  },
+  {
+   "id": "g2t2-polyphone-069",
+   "origin": "textbook",
+   "prompt": "妈妈摇摇头，回答说：“不行啊，我也很累，抱不动你了。”",
+   "focus": [12, 1],
+   "targetWord": "不行",
+   "options": ["xíng", "háng"],
+   "answer": "xíng",
+   "explanation": "“不行”中的“行”读xíng，“不行”是不可以，读xíng。读háng时如“一行、银行”。",
+   "source": {
+    "lesson": "一匹出色的马",
+    "type": "课文原句",
+    "label": "《一匹出色的马》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "妈妈摇摇头，回答说：“不行啊，我也很累，抱不动你了。”"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-070",
+   "origin": "textbook",
+   "prompt": "窗含西岭千秋雪，门泊东吴万里船。",
+   "focus": [9, 1],
+   "targetWord": "门泊",
+   "options": ["bó", "pō"],
+   "answer": "bó",
+   "explanation": "“门泊”中的“泊”读bó，“泊”是停船靠岸，读bó。读pō时如“湖泊”。",
+   "source": {"lesson": "绝句", "type": "课文原句", "label": "《绝句》 · 课文原句", "detailTitle": "查看课文原句", "detail": "窗含西岭千秋雪，门泊东吴万里船。"}
+  },
+  {
+   "id": "g2t2-polyphone-071",
+   "origin": "extension",
+   "prompt": "鄱阳湖是我国很大的湖泊。",
+   "focus": [10, 1],
+   "targetWord": "湖泊",
+   "options": ["bó", "pō"],
+   "answer": "pō",
+   "explanation": "“湖泊”中的“泊”读pō，“湖泊”的“泊”读pō。读bó时如“停泊”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-072",
+   "origin": "textbook",
+   "prompt": "雨越下越大。往窗外望去，树啊，房子啊，都看不清了。",
+   "focus": [19, 1],
+   "targetWord": "都看不清",
+   "options": ["dōu", "dū"],
+   "answer": "dōu",
+   "explanation": "“都看不清”中的“都”读dōu，“都”是全部的意思，读dōu。读dū时如“首都”。",
+   "source": {
+    "lesson": "雷雨",
+    "type": "课文原句",
+    "label": "《雷雨》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "雨越下越大。往窗外望去，树啊，房子啊，都看不清了。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-073",
+   "origin": "textbook",
+   "prompt": "因为水处于失重状态，即使把杯子倒过来，水也不会往下流。",
+   "focus": [3, 1],
+   "targetWord": "处于",
+   "options": ["chǔ", "chù"],
+   "answer": "chǔ",
+   "explanation": "“处于”中的“处”读chǔ，“处于”是在某种情况中，读chǔ。读chù时如“到处、四处”。",
+   "source": {
+    "lesson": "太空生活趣事多",
+    "type": "课文原句",
+    "label": "《太空生活趣事多》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "因为水处于失重状态，即使把杯子倒过来，水也不会往下流。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-074",
+   "origin": "textbook",
+   "prompt": "因为水处于失重状态，即使把杯子倒过来，水也不会往下流。",
+   "focus": [6, 1],
+   "targetWord": "失重",
+   "options": ["chóng", "zhòng"],
+   "answer": "zhòng",
+   "explanation": "“失重”中的“重”读zhòng，“失重”是失去了重量的感觉，读zhòng。读chóng时如“重新、重阳节”。",
+   "source": {
+    "lesson": "太空生活趣事多",
+    "type": "课文原句",
+    "label": "《太空生活趣事多》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "因为水处于失重状态，即使把杯子倒过来，水也不会往下流。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-075",
+   "origin": "textbook",
+   "prompt": "因为水处于失重状态，即使把杯子倒过来，水也不会往下流。",
+   "focus": [15, 1],
+   "targetWord": "倒过来",
+   "options": ["dǎo", "dào"],
+   "answer": "dào",
+   "explanation": "“倒过来”中的“倒”读dào，把杯子上下颠倒叫“倒（dào）过来”。读dǎo时如“倒下、摔倒”。",
+   "source": {
+    "lesson": "太空生活趣事多",
+    "type": "课文原句",
+    "label": "《太空生活趣事多》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "因为水处于失重状态，即使把杯子倒过来，水也不会往下流。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-076",
+   "origin": "textbook",
+   "prompt": "所以，现在航天员通常只用免洗湿巾擦拭身体，这就简单省事多了。",
+   "focus": [25, 1],
+   "targetWord": "省事",
+   "options": ["shěng", "xǐng"],
+   "answer": "shěng",
+   "explanation": "“省事”中的“省”读shěng，“省事”是不费事，读shěng。读xǐng时如“反省”。",
+   "source": {
+    "lesson": "太空生活趣事多",
+    "type": "课文原句",
+    "label": "《太空生活趣事多》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "所以，现在航天员通常只用免洗湿巾擦拭身体，这就简单省事多了。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-077",
+   "origin": "textbook",
+   "prompt": "有虫子来的话，大象只要把他的大耳朵一扇，就能把它们赶跑。",
+   "focus": [18, 1],
+   "targetWord": "一扇",
+   "options": ["shàn", "shān"],
+   "answer": "shān",
+   "explanation": "“一扇”中的“扇”读shān，用耳朵扇动、扇风，是动作，读shān。读shàn时如“扇子、一扇门”。",
+   "source": {
+    "lesson": "大象的耳朵",
+    "type": "课文原句",
+    "label": "《大象的耳朵》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "有虫子来的话，大象只要把他的大耳朵一扇，就能把它们赶跑。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-078",
+   "origin": "textbook",
+   "prompt": "大象有一对大耳朵，像扇子似的，耷拉着。",
+   "focus": [10, 1],
+   "targetWord": "扇子",
+   "options": ["shàn", "shān"],
+   "answer": "shàn",
+   "explanation": "“扇子”中的“扇”读shàn，“扇子”的“扇”读shàn。读shān时如“扇风、扇动”。",
+   "source": {
+    "lesson": "大象的耳朵",
+    "type": "课文原句",
+    "label": "《大象的耳朵》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大象有一对大耳朵，像扇子似的，耷拉着。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-079",
+   "origin": "textbook",
+   "prompt": "顾客来了，是一只河马。",
+   "focus": [7, 1],
+   "targetWord": "一只",
+   "options": ["zhī", "zhǐ"],
+   "answer": "zhī",
+   "explanation": "“一只”中的“只”读zhī，“一只河马”的“只”是量词，读zhī。读zhǐ时如“只有、只要”。",
+   "source": {"lesson": "蜘蛛开店", "type": "课文原句", "label": "《蜘蛛开店》 · 课文原句", "detailTitle": "查看课文原句", "detail": "顾客来了，是一只河马。"}
+  },
+  {
+   "id": "g2t2-polyphone-080",
+   "origin": "textbook",
+   "prompt": "蜘蛛累得趴倒在地上，心里想：还是卖袜子吧，因为袜子织起来很简单。",
+   "focus": [5, 1],
+   "targetWord": "趴倒",
+   "options": ["dǎo", "dào"],
+   "answer": "dǎo",
+   "explanation": "“趴倒”中的“倒”读dǎo，“趴倒”是身体倒下来，读dǎo。读dào时如“倒水、倒过来”。",
+   "source": {
+    "lesson": "蜘蛛开店",
+    "type": "课文原句",
+    "label": "《蜘蛛开店》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "蜘蛛累得趴倒在地上，心里想：还是卖袜子吧，因为袜子织起来很简单。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-081",
+   "origin": "textbook",
+   "prompt": "蜘蛛累得趴倒在地上，心里想：还是卖袜子吧，因为袜子织起来很简单。",
+   "focus": [22, 1],
+   "targetWord": "因为",
+   "options": ["wéi", "wèi"],
+   "answer": "wèi",
+   "explanation": "“因为”中的“为”读wèi，“因为”的“为”读wèi。读wéi时如“为难、认为”。",
+   "source": {
+    "lesson": "蜘蛛开店",
+    "type": "课文原句",
+    "label": "《蜘蛛开店》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "蜘蛛累得趴倒在地上，心里想：还是卖袜子吧，因为袜子织起来很简单。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-082",
+   "origin": "textbook",
+   "prompt": "尽管如此，它并不悲观失望，也不羡慕任何人。",
+   "focus": [0, 1],
+   "targetWord": "尽管",
+   "options": ["jìn", "jǐn"],
+   "answer": "jǐn",
+   "explanation": "“尽管”中的“尽”读jǐn，“尽管”的“尽”读jǐn。读jìn时如“尽力、筋疲力尽”。",
+   "source": {
+    "lesson": "小毛虫",
+    "type": "课文原句",
+    "label": "《小毛虫》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "尽管如此，它并不悲观失望，也不羡慕任何人。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-083",
+   "origin": "textbook",
+   "prompt": "当它笨拙地从一片叶子爬到另一片叶子上时，它觉得自己仿佛周游了整个世界。",
+   "focus": [26, 1],
+   "targetWord": "仿佛",
+   "options": ["fú", "fó"],
+   "answer": "fú",
+   "explanation": "“仿佛”中的“佛”读fú，“仿佛”是好像，读fú。读fó时如“佛像”。",
+   "source": {
+    "lesson": "小毛虫",
+    "type": "课文原句",
+    "label": "《小毛虫》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "当它笨拙地从一片叶子爬到另一片叶子上时，它觉得自己仿佛周游了整个世界。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-084",
+   "origin": "textbook",
+   "prompt": "禾苗被晒枯了，土地被烤焦了，江河里的水快要蒸干了，连地上的沙石好像都要熔化了。",
+   "focus": [22, 1],
+   "targetWord": "蒸干",
+   "options": ["gān", "gàn"],
+   "answer": "gān",
+   "explanation": "“蒸干”中的“干”读gān，“蒸干”是水分没有了，读gān。读gàn时如“干活、树干”。",
+   "source": {
+    "lesson": "羿射九日",
+    "type": "课文原句",
+    "label": "《羿射九日》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "禾苗被晒枯了，土地被烤焦了，江河里的水快要蒸干了，连地上的沙石好像都要熔化了。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-085",
+   "origin": "textbook",
+   "prompt": "第二天，他们找来一根很粗很粗的树干，把它放进河里。",
+   "focus": [16, 1],
+   "targetWord": "树干",
+   "options": ["gān", "gàn"],
+   "answer": "gàn",
+   "explanation": "“树干”中的“干”读gàn，“树干”是树的主干，读gàn。读gān时如“蒸干、干净”。",
+   "source": {
+    "lesson": "黄帝的传说",
+    "type": "课文原句",
+    "label": "《黄帝的传说》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "第二天，他们找来一根很粗很粗的树干，把它放进河里。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-086",
+   "origin": "textbook",
+   "prompt": "相传五六千年前，有一个部落的首领名叫轩辕。",
+   "focus": [0, 1],
+   "targetWord": "相传",
+   "options": ["xiāng", "xiàng"],
+   "answer": "xiāng",
+   "explanation": "“相传”中的“相”读xiāng，“相传”的“相”读xiāng。读xiàng时如“照相”。",
+   "source": {
+    "lesson": "黄帝的传说",
+    "type": "课文原句",
+    "label": "《黄帝的传说》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "相传五六千年前，有一个部落的首领名叫轩辕。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-087",
+   "origin": "textbook",
+   "prompt": "于是，他号召部落民众，按照设想找来需要的材料",
+   "focus": [4, 1],
+   "targetWord": "号召",
+   "options": ["hào", "háo"],
+   "answer": "hào",
+   "explanation": "“号召”中的“号”读hào，“号召”是召唤大家一起做，读hào。读háo时如“号叫、怒号”。",
+   "source": {
+    "lesson": "黄帝的传说",
+    "type": "课文原句",
+    "label": "《黄帝的传说》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "于是，他号召部落民众，按照设想找来需要的材料，试了一次又一次，终于把车造了出来，样子就像现在的独轮手推车。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-088",
+   "origin": "textbook",
+   "prompt": "洪水给百姓带来了无数的灾难，必须治好它。",
+   "focus": [12, 1],
+   "targetWord": "灾难",
+   "options": ["nán", "nàn"],
+   "answer": "nàn",
+   "explanation": "“灾难”中的“难”读nàn，“灾难”是不幸的大祸，读nàn。读nán时如“困难、难忘”。",
+   "source": {
+    "lesson": "大禹治水",
+    "type": "课文原句",
+    "label": "《大禹治水》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "洪水给百姓带来了无数的灾难，必须治好它。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-089",
+   "origin": "textbook",
+   "prompt": "洪水给百姓带来了无数的灾难，必须治好它。",
+   "focus": [9, 1],
+   "targetWord": "无数",
+   "options": ["shù", "shǔ"],
+   "answer": "shù",
+   "explanation": "“无数”中的“数”读shù，“无数”是数不清，读shù。读shǔ时如“数星星”。",
+   "source": {
+    "lesson": "大禹治水",
+    "type": "课文原句",
+    "label": "《大禹治水》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "洪水给百姓带来了无数的灾难，必须治好它。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-090",
+   "origin": "extension",
+   "prompt": "夏天的晚上，我和奶奶在院子里数星星。",
+   "focus": [14, 1],
+   "targetWord": "数星星",
+   "options": ["shù", "shǔ"],
+   "answer": "shǔ",
+   "explanation": "“数星星”中的“数”读shǔ，“数星星”是一个一个地数，读shǔ。读shù时如“无数、数字”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-091",
+   "origin": "textbook",
+   "prompt": "大家在被水淹过的土地上耕种，农业生产渐渐恢复了，百姓重新过上了安居乐业的生活。",
+   "focus": [33, 1],
+   "targetWord": "安居乐业",
+   "options": ["lè", "yuè"],
+   "answer": "lè",
+   "explanation": "“安居乐业”中的“乐”读lè，“安居乐业”是安定快乐地生活、工作，读lè。读yuè时如“音乐”。",
+   "source": {
+    "lesson": "大禹治水",
+    "type": "课文原句",
+    "label": "《大禹治水》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大家在被水淹过的土地上耕种，农业生产渐渐恢复了，百姓重新过上了安居乐业的生活。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-092",
+   "origin": "extension",
+   "prompt": "音乐课上，我们学唱了一首新歌。",
+   "focus": [1, 1],
+   "targetWord": "音乐",
+   "options": ["lè", "yuè"],
+   "answer": "yuè",
+   "explanation": "“音乐”中的“乐”读yuè，“音乐”的“乐”读yuè。读lè时如“快乐”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-093",
+   "origin": "textbook",
+   "prompt": "这十三年里，他到处奔走，曾经三次路过自己家门口。",
+   "focus": [8, 1],
+   "targetWord": "到处",
+   "options": ["chǔ", "chù"],
+   "answer": "chù",
+   "explanation": "“到处”中的“处”读chù，“到处”是各个地方，读chù。读chǔ时如“处于、相处”。",
+   "source": {
+    "lesson": "大禹治水",
+    "type": "课文原句",
+    "label": "《大禹治水》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "这十三年里，他到处奔走，曾经三次路过自己家门口。"
+   }
+  },
+  {
+   "id": "g2t2-polyphone-094",
+   "origin": "extension",
+   "prompt": "小猫逮住了一只老鼠。",
+   "focus": [2, 1],
+   "targetWord": "逮住",
+   "options": ["dǎi", "dài"],
+   "answer": "dǎi",
+   "explanation": "“逮住”中的“逮”读dǎi，口语里“逮住”的“逮”读dǎi。读dài时如“逮捕”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-095",
+   "origin": "extension",
+   "prompt": "坏人被警察逮捕了。",
+   "focus": [5, 1],
+   "targetWord": "逮捕",
+   "options": ["dǎi", "dài"],
+   "answer": "dài",
+   "explanation": "“逮捕”中的“逮”读dài，“逮捕”的“逮”读dài。读dǎi时如“逮住、逮蝈蝈”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-096",
+   "origin": "extension",
+   "prompt": "我拿着扇子给奶奶扇风。",
+   "focus": [8, 1],
+   "targetWord": "扇风",
+   "options": ["shàn", "shān"],
+   "answer": "shān",
+   "explanation": "“扇风”中的“扇”读shān，“扇风”是摇动扇子生风，读shān。读shàn时如“扇子、一扇门”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-097",
+   "origin": "extension",
+   "prompt": "叔叔在银行上班。",
+   "focus": [4, 1],
+   "targetWord": "银行",
+   "options": ["xíng", "háng"],
+   "answer": "háng",
+   "explanation": "“银行”中的“行”读háng，“银行”的“行”读háng。读xíng时如“不行、步行”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-098",
+   "origin": "extension",
+   "prompt": "昨天晚上，我九点就上床睡觉了。",
+   "focus": [12, 1],
+   "targetWord": "睡觉",
+   "options": ["jué", "jiào"],
+   "answer": "jiào",
+   "explanation": "“睡觉”中的“觉”读jiào，“睡觉”的“觉”读jiào。读jué时如“觉得”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-099",
+   "origin": "extension",
+   "prompt": "这次比赛，我们得到了第一名。",
+   "focus": [7, 1],
+   "targetWord": "得到",
+   "options": ["dé", "de", "děi"],
+   "answer": "dé",
+   "explanation": "“得到”中的“得”读dé，“得到”是获得，读dé。读de时如“长得快”；读děi时如“我得走了（必须）”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  },
+  {
+   "id": "g2t2-polyphone-100",
+   "origin": "extension",
+   "prompt": "他的目的是让大家都开心。",
+   "focus": [3, 1],
+   "targetWord": "目的",
+   "options": ["dí", "dì", "de"],
+   "answer": "dì",
+   "explanation": "“目的”中的“的”读dì，“目的”的“的”读dì。读dí时如“的确”；读de时如“我的、红红的”。",
+   "source": {"type": "配套例句", "label": "课外 · 配套例句"}
+  }
+ ]
+}

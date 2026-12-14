@@ -1,0 +1,1797 @@
+{
+ "type": "tiles",
+ "meta": {
+  "textbook": "四年级下册语文课文.md",
+  "textbook_sha256": "db8cf4dfa1d00f007f95a529c42b440483129ccbe05d1bfba47d7a53b5764091",
+  "notes": [
+   "课内题的句子逐字取自本册课文（有的是长句中以句号结尾的一个分句，可查看整句）；课外题为自编句子。",
+   "缩写规则：删去数量词、“的”“地”及前面的修饰语、表示时间地点方式的状语；保留主干、否定词、“着、了、过”和“把、被”。",
+   "主干只有一种合理写法的才出题；有两种都说得通的（如“正在”可留可删）在 answers 里都列出。"
+  ]
+ },
+ "draw": {"by": ["origin"], "counts": {"textbook": 7, "extension": 13}},
+ "ui": {"task": "缩写句子，选出要留下的部分。", "instruction": "点选要留下的词语，再点一次可以取消。"},
+ "questions": [
+  {
+   "id": "g4t2-shorten-001",
+   "origin": "textbook",
+   "prompt": "那只小苍蝇停在一棵大松树上。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那只"},
+    {"id": "c1", "text": "小苍蝇"},
+    {"id": "c2", "text": "停在"},
+    {"id": "c3", "text": "一棵"},
+    {"id": "c4", "text": "大"},
+    {"id": "c5", "text": "松树上"}
+   ],
+   "answers": ["小苍蝇停在松树上。"],
+   "explanation": "删去：那只、一棵、大。留下主干：小苍蝇停在松树上。",
+   "source": {"lesson": "琥珀", "type": "课文原句", "label": "《琥珀》 · 课文原句", "detailTitle": "查看课文原句", "detail": "那只小苍蝇停在一棵大松树上。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-002",
+   "origin": "textbook",
+   "prompt": "晌午的太阳热辣辣地照射着整个树林。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "晌午的"},
+    {"id": "c1", "text": "太阳"},
+    {"id": "c2", "text": "热辣辣地"},
+    {"id": "c3", "text": "照射着"},
+    {"id": "c4", "text": "整个"},
+    {"id": "c5", "text": "树林"}
+   ],
+   "answers": ["太阳照射着树林。"],
+   "explanation": "删去：晌午的、热辣辣地、整个。留下主干：太阳照射着树林。",
+   "source": {"lesson": "琥珀", "type": "课文原句", "label": "《琥珀》 · 课文原句", "detailTitle": "查看课文原句", "detail": "晌午的太阳热辣辣地照射着整个树林。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-003",
+   "origin": "textbook",
+   "prompt": "在那块透明的琥珀里，两个小东西仍旧好好地躺着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "在那块透明的琥珀里"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "两个"},
+    {"id": "c3", "text": "小东西"},
+    {"id": "c4", "text": "仍旧"},
+    {"id": "c5", "text": "好好地"},
+    {"id": "c6", "text": "躺着"}
+   ],
+   "answers": ["小东西躺着。"],
+   "explanation": "删去：在那块透明的琥珀里、两个、仍旧、好好地。留下主干：小东西躺着。",
+   "source": {
+    "lesson": "琥珀",
+    "type": "课文原句",
+    "label": "《琥珀》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "在那块透明的琥珀里，两个小东西仍旧好好地躺着。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-004",
+   "origin": "textbook",
+   "prompt": "几千万年过去了，那些松脂球成了化石。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "几千万年过去了"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "那些"},
+    {"id": "c3", "text": "松脂球"},
+    {"id": "c4", "text": "成了"},
+    {"id": "c5", "text": "化石"}
+   ],
+   "answers": ["松脂球成了化石。"],
+   "explanation": "删去：几千万年过去了、那些。留下主干：松脂球成了化石。",
+   "source": {"lesson": "琥珀", "type": "课文原句", "label": "《琥珀》 · 课文原句", "detailTitle": "查看课文原句", "detail": "几千万年过去了，那些松脂球成了化石。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-005",
+   "origin": "textbook",
+   "prompt": "松脂在太阳光里闪闪地发出金黄的光。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "松脂"},
+    {"id": "c1", "text": "在太阳光里"},
+    {"id": "c2", "text": "闪闪地"},
+    {"id": "c3", "text": "发出"},
+    {"id": "c4", "text": "金黄的"},
+    {"id": "c5", "text": "光"}
+   ],
+   "answers": ["松脂发出光。"],
+   "explanation": "删去：在太阳光里、闪闪地、金黄的。留下主干：松脂发出光。",
+   "source": {
+    "lesson": "琥珀",
+    "type": "课文原句",
+    "label": "《琥珀》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "许多老松树渗出厚厚的松脂，松脂在太阳光里闪闪地发出金黄的光。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-006",
+   "origin": "textbook",
+   "prompt": "秋天到了，纺织娘寄住在他们屋前的瓜架上。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "秋天到了"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "纺织娘"},
+    {"id": "c3", "text": "寄住在"},
+    {"id": "c4", "text": "他们屋前的"},
+    {"id": "c5", "text": "瓜架上"}
+   ],
+   "answers": ["纺织娘寄住在瓜架上。"],
+   "explanation": "删去：秋天到了、他们屋前的。留下主干：纺织娘寄住在瓜架上。",
+   "source": {
+    "lesson": "乡下人家",
+    "type": "课文原句",
+    "label": "《乡下人家》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "秋天到了，纺织娘寄住在他们屋前的瓜架上。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-007",
+   "origin": "textbook",
+   "prompt": "乡下的房子只有前面一排木板窗。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "乡下的"},
+    {"id": "c1", "text": "房子"},
+    {"id": "c2", "text": "只有"},
+    {"id": "c3", "text": "前面"},
+    {"id": "c4", "text": "一排"},
+    {"id": "c5", "text": "木板窗"}
+   ],
+   "answers": ["房子只有木板窗。"],
+   "explanation": "删去：乡下的、前面、一排。留下主干：房子只有木板窗。",
+   "source": {"lesson": "天窗", "type": "课文原句", "label": "《天窗》 · 课文原句", "detailTitle": "查看课文原句", "detail": "乡下的房子只有前面一排木板窗。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-008",
+   "origin": "textbook",
+   "prompt": "小小的天窗会使你的想象锐利起来！",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小小的"},
+    {"id": "c1", "text": "天窗"},
+    {"id": "c2", "text": "会使"},
+    {"id": "c3", "text": "你的"},
+    {"id": "c4", "text": "想象"},
+    {"id": "c5", "text": "锐利起来"}
+   ],
+   "answers": ["天窗会使想象锐利起来！"],
+   "explanation": "删去：小小的、你的。留下主干：天窗会使想象锐利起来！",
+   "source": {"lesson": "天窗", "type": "课文原句", "label": "《天窗》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小小的天窗会使你的想象锐利起来！"},
+   "tail": "！"
+  },
+  {
+   "id": "g4t2-shorten-009",
+   "origin": "textbook",
+   "prompt": "它的后代繁衍成一个形态各异的庞大家族。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "它的"},
+    {"id": "c1", "text": "后代"},
+    {"id": "c2", "text": "繁衍成"},
+    {"id": "c3", "text": "一个"},
+    {"id": "c4", "text": "形态各异的"},
+    {"id": "c5", "text": "庞大"},
+    {"id": "c6", "text": "家族"}
+   ],
+   "answers": ["后代繁衍成家族。"],
+   "explanation": "删去：它的、一个、形态各异的、庞大。留下主干：后代繁衍成家族。",
+   "source": {
+    "lesson": "飞向蓝天的恐龙",
+    "type": "课文原句",
+    "label": "《飞向蓝天的恐龙》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "数千万年后，它的后代繁衍成一个形态各异的庞大家族。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-010",
+   "origin": "textbook",
+   "prompt": "纳米技术是20世纪90年代兴起的高新技术。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "纳米技术"},
+    {"id": "c1", "text": "是"},
+    {"id": "c2", "text": "20世纪90年代兴起的"},
+    {"id": "c3", "text": "高新技术"}
+   ],
+   "answers": ["纳米技术是高新技术。"],
+   "explanation": "删去：20世纪90年代兴起的。留下主干：纳米技术是高新技术。",
+   "source": {
+    "lesson": "纳米技术就在我们身边",
+    "type": "课文原句",
+    "label": "《纳米技术就在我们身边》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "纳米技术是20世纪90年代兴起的高新技术。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-011",
+   "origin": "textbook",
+   "prompt": "纳米技术将给人类的生活带来深刻的变化。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "纳米技术"},
+    {"id": "c1", "text": "将"},
+    {"id": "c2", "text": "给人类的生活"},
+    {"id": "c3", "text": "带来"},
+    {"id": "c4", "text": "深刻的"},
+    {"id": "c5", "text": "变化"}
+   ],
+   "answers": ["纳米技术带来变化。"],
+   "explanation": "删去：将、给人类的生活、深刻的。留下主干：纳米技术带来变化。",
+   "source": {
+    "lesson": "纳米技术就在我们身边",
+    "type": "课文原句",
+    "label": "《纳米技术就在我们身边》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "纳米技术将给人类的生活带来深刻的变化。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-012",
+   "origin": "textbook",
+   "prompt": "中国的航天事业也呈现出勃勃生机。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "中国的"},
+    {"id": "c1", "text": "航天事业"},
+    {"id": "c2", "text": "也"},
+    {"id": "c3", "text": "呈现出"},
+    {"id": "c4", "text": "勃勃"},
+    {"id": "c5", "text": "生机"}
+   ],
+   "answers": ["航天事业呈现出生机。"],
+   "explanation": "删去：中国的、也、勃勃。留下主干：航天事业呈现出生机。",
+   "source": {
+    "lesson": "千年梦圆在今朝",
+    "type": "课文原句",
+    "label": "《千年梦圆在今朝》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "1949年，中华人民共和国成立，中华民族的历史掀开了崭新的一页，中国的航天事业也呈现出勃勃生机。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-013",
+   "origin": "textbook",
+   "prompt": "我一向讨厌母鸡。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "我"}, {"id": "c1", "text": "一向"}, {"id": "c2", "text": "讨厌"}, {"id": "c3", "text": "母鸡"}],
+   "answers": ["我讨厌母鸡。"],
+   "explanation": "删去：一向。留下主干：我讨厌母鸡。",
+   "source": {"lesson": "母鸡", "type": "课文原句", "label": "《母鸡》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我一向讨厌母鸡。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-014",
+   "origin": "textbook",
+   "prompt": "我不敢再讨厌母鸡了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我"},
+    {"id": "c1", "text": "不敢"},
+    {"id": "c2", "text": "再"},
+    {"id": "c3", "text": "讨厌"},
+    {"id": "c4", "text": "母鸡"},
+    {"id": "c5", "text": "了"}
+   ],
+   "answers": ["我不敢讨厌母鸡了。"],
+   "explanation": "删去：再。留下主干：我不敢讨厌母鸡了。否定词“不敢”要留下，不然意思就反了。",
+   "source": {"lesson": "母鸡", "type": "课文原句", "label": "《母鸡》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我不敢再讨厌母鸡了。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-015",
+   "origin": "textbook",
+   "prompt": "泉水靠着洞口的右边往外流。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "泉水"},
+    {"id": "c1", "text": "靠着洞口的右边"},
+    {"id": "c2", "text": "往外"},
+    {"id": "c3", "text": "流"}
+   ],
+   "answers": ["泉水往外流。"],
+   "explanation": "删去：靠着洞口的右边。留下主干：泉水往外流。",
+   "source": {
+    "lesson": "记金华的双龙洞",
+    "type": "课文原句",
+    "label": "《记金华的双龙洞》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "泉水靠着洞口的右边往外流。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-016",
+   "origin": "textbook",
+   "prompt": "雨来最喜欢这条紧靠着村边的还乡河。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "雨来"},
+    {"id": "c1", "text": "最"},
+    {"id": "c2", "text": "喜欢"},
+    {"id": "c3", "text": "这条"},
+    {"id": "c4", "text": "紧靠着村边的"},
+    {"id": "c5", "text": "还乡河"}
+   ],
+   "answers": ["雨来喜欢还乡河。"],
+   "explanation": "删去：最、这条、紧靠着村边的。留下主干：雨来喜欢还乡河。",
+   "source": {
+    "lesson": "小英雄雨来（节选）",
+    "type": "课文原句",
+    "label": "《小英雄雨来（节选）》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "雨来最喜欢这条紧靠着村边的还乡河。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-017",
+   "origin": "textbook",
+   "prompt": "虫子在草窝里叫着。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "虫子"}, {"id": "c1", "text": "在草窝里"}, {"id": "c2", "text": "叫着"}],
+   "answers": ["虫子叫着。"],
+   "explanation": "删去：在草窝里。留下主干：虫子叫着。",
+   "source": {
+    "lesson": "小英雄雨来（节选）",
+    "type": "课文原句",
+    "label": "《小英雄雨来（节选）》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "虫子在草窝里叫着。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-018",
+   "origin": "textbook",
+   "prompt": "这里出产一种冬天穿的芦花鞋。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "这里"},
+    {"id": "c1", "text": "出产"},
+    {"id": "c2", "text": "一种"},
+    {"id": "c3", "text": "冬天穿的"},
+    {"id": "c4", "text": "芦花鞋"}
+   ],
+   "answers": ["这里出产芦花鞋。"],
+   "explanation": "删去：一种、冬天穿的。留下主干：这里出产芦花鞋。",
+   "source": {"lesson": "芦花鞋", "type": "课文原句", "label": "《芦花鞋》 · 课文原句", "detailTitle": "查看课文原句", "detail": "这里出产一种冬天穿的芦花鞋。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-019",
+   "origin": "textbook",
+   "prompt": "那十双被雪地映照着的芦花鞋，一下吸引住了他们。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那十双"},
+    {"id": "c1", "text": "被雪地映照着的"},
+    {"id": "c2", "text": "芦花鞋"},
+    {"id": "c3", "text": "，"},
+    {"id": "c4", "text": "一下"},
+    {"id": "c5", "text": "吸引住了"},
+    {"id": "c6", "text": "他们"}
+   ],
+   "answers": ["芦花鞋吸引住了他们。"],
+   "explanation": "删去：那十双、被雪地映照着的、一下。留下主干：芦花鞋吸引住了他们。",
+   "source": {
+    "lesson": "芦花鞋",
+    "type": "课文原句",
+    "label": "《芦花鞋》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "那十双被雪地映照着的芦花鞋，一下吸引住了他们。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-020",
+   "origin": "textbook",
+   "prompt": "炮弹在他们周围爆炸。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "炮弹"}, {"id": "c1", "text": "在他们周围"}, {"id": "c2", "text": "爆炸"}],
+   "answers": ["炮弹爆炸。"],
+   "explanation": "删去：在他们周围。留下主干：炮弹爆炸。",
+   "source": {"lesson": "黄继光", "type": "课文原句", "label": "《黄继光》 · 课文原句", "detailTitle": "查看课文原句", "detail": "炮弹在他们周围爆炸。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-021",
+   "origin": "textbook",
+   "prompt": "船员赶紧解开救生艇的绳索。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "船员"},
+    {"id": "c1", "text": "赶紧"},
+    {"id": "c2", "text": "解开"},
+    {"id": "c3", "text": "救生艇的"},
+    {"id": "c4", "text": "绳索"}
+   ],
+   "answers": ["船员解开绳索。"],
+   "explanation": "删去：赶紧、救生艇的。留下主干：船员解开绳索。",
+   "source": {
+    "lesson": "“诺曼底号”遇难记",
+    "type": "课文原句",
+    "label": "《“诺曼底号”遇难记》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "船员赶紧解开救生艇的绳索。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-022",
+   "origin": "textbook",
+   "prompt": "乘客们都进入了梦乡。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "乘客们"}, {"id": "c1", "text": "都"}, {"id": "c2", "text": "进入了"}, {"id": "c3", "text": "梦乡"}],
+   "answers": ["乘客们进入了梦乡。"],
+   "explanation": "删去：都。留下主干：乘客们进入了梦乡。",
+   "source": {
+    "lesson": "“诺曼底号”遇难记",
+    "type": "课文原句",
+    "label": "《“诺曼底号”遇难记》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "乘客们都进入了梦乡。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-023",
+   "origin": "textbook",
+   "prompt": "轮船缓缓行驶着。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "轮船"}, {"id": "c1", "text": "缓缓"}, {"id": "c2", "text": "行驶着"}],
+   "answers": ["轮船行驶着。"],
+   "explanation": "删去：缓缓。留下主干：轮船行驶着。",
+   "source": {
+    "lesson": "“诺曼底号”遇难记",
+    "type": "课文原句",
+    "label": "《“诺曼底号”遇难记》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "轮船缓缓行驶着。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-024",
+   "origin": "textbook",
+   "prompt": "轮船在深深的海水中慢慢下沉。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "轮船"},
+    {"id": "c1", "text": "在深深的海水中"},
+    {"id": "c2", "text": "慢慢"},
+    {"id": "c3", "text": "下沉"}
+   ],
+   "answers": ["轮船下沉。"],
+   "explanation": "删去：在深深的海水中、慢慢。留下主干：轮船下沉。",
+   "source": {
+    "lesson": "“诺曼底号”遇难记",
+    "type": "课文原句",
+    "label": "《“诺曼底号”遇难记》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "轮船在深深的海水中慢慢下沉。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-025",
+   "origin": "textbook",
+   "prompt": "小鸟们快乐地飞舞歌唱。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "小鸟们"}, {"id": "c1", "text": "快乐地"}, {"id": "c2", "text": "飞舞歌唱"}],
+   "answers": ["小鸟们飞舞歌唱。"],
+   "explanation": "删去：快乐地。留下主干：小鸟们飞舞歌唱。",
+   "source": {"lesson": "巨人的花园", "type": "课文原句", "label": "《巨人的花园》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鸟们快乐地飞舞歌唱。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-026",
+   "origin": "textbook",
+   "prompt": "雪在芦花鞋下咯吱咯吱地响着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "雪"},
+    {"id": "c1", "text": "在芦花鞋下"},
+    {"id": "c2", "text": "咯吱咯吱地"},
+    {"id": "c3", "text": "响着"}
+   ],
+   "answers": ["雪响着。"],
+   "explanation": "删去：在芦花鞋下、咯吱咯吱地。留下主干：雪响着。",
+   "source": {"lesson": "芦花鞋", "type": "课文原句", "label": "《芦花鞋》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雪在芦花鞋下咯吱咯吱地响着。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-027",
+   "origin": "textbook",
+   "prompt": "窗口边的旅客不约而同地伸手去抱他。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "窗口边的"},
+    {"id": "c1", "text": "旅客"},
+    {"id": "c2", "text": "不约而同地"},
+    {"id": "c3", "text": "伸手去抱"},
+    {"id": "c4", "text": "他"}
+   ],
+   "answers": ["旅客伸手去抱他。"],
+   "explanation": "删去：窗口边的、不约而同地。留下主干：旅客伸手去抱他。",
+   "source": {
+    "lesson": "我们家的男子汉",
+    "type": "课文原句",
+    "label": "《我们家的男子汉》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "窗口边的旅客不约而同地伸手去抱他。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-028",
+   "origin": "textbook",
+   "prompt": "他看见一幅奇特的景象。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "他"},
+    {"id": "c1", "text": "看见"},
+    {"id": "c2", "text": "一幅"},
+    {"id": "c3", "text": "奇特的"},
+    {"id": "c4", "text": "景象"}
+   ],
+   "answers": ["他看见景象。"],
+   "explanation": "删去：一幅、奇特的。留下主干：他看见景象。",
+   "source": {"lesson": "巨人的花园", "type": "课文原句", "label": "《巨人的花园》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见一幅奇特的景象。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-029",
+   "origin": "textbook",
+   "prompt": "花儿们也从绿草丛中伸出头来。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "花儿们"},
+    {"id": "c1", "text": "也"},
+    {"id": "c2", "text": "从绿草丛中"},
+    {"id": "c3", "text": "伸出"},
+    {"id": "c4", "text": "头来"}
+   ],
+   "answers": ["花儿们伸出头来。"],
+   "explanation": "删去：也、从绿草丛中。留下主干：花儿们伸出头来。",
+   "source": {"lesson": "巨人的花园", "type": "课文原句", "label": "《巨人的花园》 · 课文原句", "detailTitle": "查看课文原句", "detail": "花儿们也从绿草丛中伸出头来。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-030",
+   "origin": "textbook",
+   "prompt": "这是一个很可爱的大花园。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "这"},
+    {"id": "c1", "text": "是"},
+    {"id": "c2", "text": "一个"},
+    {"id": "c3", "text": "很可爱的"},
+    {"id": "c4", "text": "大"},
+    {"id": "c5", "text": "花园"}
+   ],
+   "answers": ["这是花园。"],
+   "explanation": "删去：一个、很可爱的、大。留下主干：这是花园。",
+   "source": {"lesson": "巨人的花园", "type": "课文原句", "label": "《巨人的花园》 · 课文原句", "detailTitle": "查看课文原句", "detail": "这是一个很可爱的大花园。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-031",
+   "origin": "textbook",
+   "prompt": "在石像旁边，她种了一株像玫瑰花那样红的垂柳。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "在石像旁边"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "她"},
+    {"id": "c3", "text": "种了"},
+    {"id": "c4", "text": "一株"},
+    {"id": "c5", "text": "像玫瑰花那样红的"},
+    {"id": "c6", "text": "垂柳"}
+   ],
+   "answers": ["她种了垂柳。"],
+   "explanation": "删去：在石像旁边、一株、像玫瑰花那样红的。留下主干：她种了垂柳。",
+   "source": {
+    "lesson": "海的女儿",
+    "type": "课文原句",
+    "label": "《海的女儿》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "在石像旁边，她种了一株像玫瑰花那样红的垂柳。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-032",
+   "origin": "textbook",
+   "prompt": "大家呆呆地在河沿上立着。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "大家"}, {"id": "c1", "text": "呆呆地"}, {"id": "c2", "text": "在河沿上"}, {"id": "c3", "text": "立着"}],
+   "answers": ["大家立着。"],
+   "explanation": "删去：呆呆地、在河沿上。留下主干：大家立着。",
+   "source": {
+    "lesson": "小英雄雨来（节选）",
+    "type": "课文原句",
+    "label": "《小英雄雨来（节选）》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "大家呆呆地在河沿上立着。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-033",
+   "origin": "textbook",
+   "prompt": "突然，敌人一个火力点凶猛地射击起来。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "突然"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "敌人"},
+    {"id": "c3", "text": "一个"},
+    {"id": "c4", "text": "火力点"},
+    {"id": "c5", "text": "凶猛地"},
+    {"id": "c6", "text": "射击起来"}
+   ],
+   "answers": ["火力点射击起来。"],
+   "explanation": "删去：突然、敌人、一个、凶猛地。留下主干：火力点射击起来。",
+   "source": {"lesson": "黄继光", "type": "课文原句", "label": "《黄继光》 · 课文原句", "detailTitle": "查看课文原句", "detail": "突然，敌人一个火力点凶猛地射击起来。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-034",
+   "origin": "textbook",
+   "prompt": "他满头大汗地、耐心地等待着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "他"},
+    {"id": "c1", "text": "满头大汗地"},
+    {"id": "c2", "text": "、"},
+    {"id": "c3", "text": "耐心地"},
+    {"id": "c4", "text": "等待着"}
+   ],
+   "answers": ["他等待着。"],
+   "explanation": "删去：满头大汗地、耐心地。留下主干：他等待着。",
+   "source": {
+    "lesson": "我们家的男子汉",
+    "type": "课文原句",
+    "label": "《我们家的男子汉》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "他满头大汗地、耐心地等待着。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-035",
+   "origin": "textbook",
+   "prompt": "上源在深黑的石洞里。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "上源"}, {"id": "c1", "text": "在"}, {"id": "c2", "text": "深黑的"}, {"id": "c3", "text": "石洞里"}],
+   "answers": ["上源在石洞里。"],
+   "explanation": "删去：深黑的。留下主干：上源在石洞里。",
+   "source": {"lesson": "记金华的双龙洞", "type": "课文原句", "label": "《记金华的双龙洞》 · 课文原句", "detailTitle": "查看课文原句", "detail": "上源在深黑的石洞里。"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-036",
+   "origin": "textbook",
+   "prompt": "鬼子把前后院都翻遍了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "鬼子"},
+    {"id": "c1", "text": "把"},
+    {"id": "c2", "text": "前后院"},
+    {"id": "c3", "text": "都"},
+    {"id": "c4", "text": "翻遍了"}
+   ],
+   "answers": ["鬼子把前后院翻遍了。"],
+   "explanation": "删去：都。留下主干：鬼子把前后院翻遍了。",
+   "source": {
+    "lesson": "小英雄雨来（节选）",
+    "type": "课文原句",
+    "label": "《小英雄雨来（节选）》 · 课文原句",
+    "detailTitle": "查看课文原句",
+    "detail": "鬼子把前后院都翻遍了。"
+   },
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-037",
+   "origin": "extension",
+   "prompt": "一群活泼可爱的小学生在操场上高高兴兴地做游戏。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一群"},
+    {"id": "c1", "text": "活泼可爱的"},
+    {"id": "c2", "text": "小学生"},
+    {"id": "c3", "text": "在操场上"},
+    {"id": "c4", "text": "高高兴兴地"},
+    {"id": "c5", "text": "做"},
+    {"id": "c6", "text": "游戏"}
+   ],
+   "answers": ["小学生做游戏。"],
+   "explanation": "删去：一群、活泼可爱的、在操场上、高高兴兴地。留下主干：小学生做游戏。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-038",
+   "origin": "extension",
+   "prompt": "湛蓝的天空中飘着几朵洁白的云彩。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "湛蓝的"},
+    {"id": "c1", "text": "天空中"},
+    {"id": "c2", "text": "飘着"},
+    {"id": "c3", "text": "几朵"},
+    {"id": "c4", "text": "洁白的"},
+    {"id": "c5", "text": "云彩"}
+   ],
+   "answers": ["天空中飘着云彩。"],
+   "explanation": "删去：湛蓝的、几朵、洁白的。留下主干：天空中飘着云彩。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-039",
+   "origin": "extension",
+   "prompt": "勤劳的农民伯伯在田野里辛勤地收割着金黄的稻子。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "勤劳的"},
+    {"id": "c1", "text": "农民伯伯"},
+    {"id": "c2", "text": "在田野里"},
+    {"id": "c3", "text": "辛勤地"},
+    {"id": "c4", "text": "收割着"},
+    {"id": "c5", "text": "金黄的"},
+    {"id": "c6", "text": "稻子"}
+   ],
+   "answers": ["农民伯伯收割着稻子。"],
+   "explanation": "删去：勤劳的、在田野里、辛勤地、金黄的。留下主干：农民伯伯收割着稻子。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-040",
+   "origin": "extension",
+   "prompt": "美丽的公园里开满了五颜六色的鲜花。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "美丽的"},
+    {"id": "c1", "text": "公园里"},
+    {"id": "c2", "text": "开满了"},
+    {"id": "c3", "text": "五颜六色的"},
+    {"id": "c4", "text": "鲜花"}
+   ],
+   "answers": ["公园里开满了鲜花。"],
+   "explanation": "删去：美丽的、五颜六色的。留下主干：公园里开满了鲜花。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-041",
+   "origin": "extension",
+   "prompt": "那只调皮的小猴子爬上了高高的大树。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那只"},
+    {"id": "c1", "text": "调皮的"},
+    {"id": "c2", "text": "小猴子"},
+    {"id": "c3", "text": "爬上了"},
+    {"id": "c4", "text": "高高的"},
+    {"id": "c5", "text": "大树"}
+   ],
+   "answers": ["小猴子爬上了大树。"],
+   "explanation": "删去：那只、调皮的、高高的。留下主干：小猴子爬上了大树。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-042",
+   "origin": "extension",
+   "prompt": "我们班的同学们都喜欢这位和蔼可亲的老师。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我们班的"},
+    {"id": "c1", "text": "同学们"},
+    {"id": "c2", "text": "都"},
+    {"id": "c3", "text": "喜欢"},
+    {"id": "c4", "text": "这位"},
+    {"id": "c5", "text": "和蔼可亲的"},
+    {"id": "c6", "text": "老师"}
+   ],
+   "answers": ["同学们喜欢老师。"],
+   "explanation": "删去：我们班的、都、这位、和蔼可亲的。留下主干：同学们喜欢老师。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-043",
+   "origin": "extension",
+   "prompt": "一阵凉爽的秋风轻轻地吹过金色的田野。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一阵"},
+    {"id": "c1", "text": "凉爽的"},
+    {"id": "c2", "text": "秋风"},
+    {"id": "c3", "text": "轻轻地"},
+    {"id": "c4", "text": "吹过"},
+    {"id": "c5", "text": "金色的"},
+    {"id": "c6", "text": "田野"}
+   ],
+   "answers": ["秋风吹过田野。"],
+   "explanation": "删去：一阵、凉爽的、轻轻地、金色的。留下主干：秋风吹过田野。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-044",
+   "origin": "extension",
+   "prompt": "爷爷每天早上都在公园里打太极拳。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "爷爷"},
+    {"id": "c1", "text": "每天早上"},
+    {"id": "c2", "text": "都"},
+    {"id": "c3", "text": "在公园里"},
+    {"id": "c4", "text": "打"},
+    {"id": "c5", "text": "太极拳"}
+   ],
+   "answers": ["爷爷打太极拳。"],
+   "explanation": "删去：每天早上、都、在公园里。留下主干：爷爷打太极拳。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-045",
+   "origin": "extension",
+   "prompt": "弟弟没有完成今天的作业。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "弟弟"},
+    {"id": "c1", "text": "没有"},
+    {"id": "c2", "text": "完成"},
+    {"id": "c3", "text": "今天的"},
+    {"id": "c4", "text": "作业"}
+   ],
+   "answers": ["弟弟没有完成作业。"],
+   "explanation": "删去：今天的。留下主干：弟弟没有完成作业。否定词“没有”要留下，不然意思就反了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-046",
+   "origin": "extension",
+   "prompt": "小狗不肯吃那块硬邦邦的骨头。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小狗"},
+    {"id": "c1", "text": "不肯"},
+    {"id": "c2", "text": "吃"},
+    {"id": "c3", "text": "那块"},
+    {"id": "c4", "text": "硬邦邦的"},
+    {"id": "c5", "text": "骨头"}
+   ],
+   "answers": ["小狗不肯吃骨头。"],
+   "explanation": "删去：那块、硬邦邦的。留下主干：小狗不肯吃骨头。否定词“不肯”要留下，不然意思就反了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-047",
+   "origin": "extension",
+   "prompt": "一只美丽的蝴蝶在花丛中翩翩飞舞。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一只"},
+    {"id": "c1", "text": "美丽的"},
+    {"id": "c2", "text": "蝴蝶"},
+    {"id": "c3", "text": "在花丛中"},
+    {"id": "c4", "text": "翩翩"},
+    {"id": "c5", "text": "飞舞"}
+   ],
+   "answers": ["蝴蝶飞舞。"],
+   "explanation": "删去：一只、美丽的、在花丛中、翩翩。留下主干：蝴蝶飞舞。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-048",
+   "origin": "extension",
+   "prompt": "同学们在老师的带领下参观了新建的科技馆。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "同学们"},
+    {"id": "c1", "text": "在老师的带领下"},
+    {"id": "c2", "text": "参观了"},
+    {"id": "c3", "text": "新建的"},
+    {"id": "c4", "text": "科技馆"}
+   ],
+   "answers": ["同学们参观了科技馆。"],
+   "explanation": "删去：在老师的带领下、新建的。留下主干：同学们参观了科技馆。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-049",
+   "origin": "extension",
+   "prompt": "雄伟的长城是我国古代劳动人民智慧的结晶。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "雄伟的"},
+    {"id": "c1", "text": "长城"},
+    {"id": "c2", "text": "是"},
+    {"id": "c3", "text": "我国古代劳动人民智慧的"},
+    {"id": "c4", "text": "结晶"}
+   ],
+   "answers": ["长城是结晶。"],
+   "explanation": "删去：雄伟的、我国古代劳动人民智慧的。留下主干：长城是结晶。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-050",
+   "origin": "extension",
+   "prompt": "我们怀着激动的心情观看了一场精彩的足球比赛。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我们"},
+    {"id": "c1", "text": "怀着激动的心情"},
+    {"id": "c2", "text": "观看了"},
+    {"id": "c3", "text": "一场"},
+    {"id": "c4", "text": "精彩的"},
+    {"id": "c5", "text": "足球比赛"}
+   ],
+   "answers": ["我们观看了足球比赛。"],
+   "explanation": "删去：怀着激动的心情、一场、精彩的。留下主干：我们观看了足球比赛。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-051",
+   "origin": "extension",
+   "prompt": "天空中挂着一轮圆圆的月亮。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "天空中"},
+    {"id": "c1", "text": "挂着"},
+    {"id": "c2", "text": "一轮"},
+    {"id": "c3", "text": "圆圆的"},
+    {"id": "c4", "text": "月亮"}
+   ],
+   "answers": ["天空中挂着月亮。"],
+   "explanation": "删去：一轮、圆圆的。留下主干：天空中挂着月亮。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-052",
+   "origin": "extension",
+   "prompt": "那个穿红衣服的小女孩正在读一本有趣的故事书。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那个"},
+    {"id": "c1", "text": "穿红衣服的"},
+    {"id": "c2", "text": "小女孩"},
+    {"id": "c3", "text": "正在"},
+    {"id": "c4", "text": "读"},
+    {"id": "c5", "text": "一本"},
+    {"id": "c6", "text": "有趣的"},
+    {"id": "c7", "text": "故事书"}
+   ],
+   "answers": ["小女孩读故事书。", "小女孩正在读故事书。"],
+   "explanation": "删去：那个、穿红衣服的、正在、一本、有趣的。留下主干：小女孩读故事书。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-053",
+   "origin": "extension",
+   "prompt": "蜜蜂在花丛中忙碌地采蜜。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "蜜蜂"},
+    {"id": "c1", "text": "在花丛中"},
+    {"id": "c2", "text": "忙碌地"},
+    {"id": "c3", "text": "采"},
+    {"id": "c4", "text": "蜜"}
+   ],
+   "answers": ["蜜蜂采蜜。"],
+   "explanation": "删去：在花丛中、忙碌地。留下主干：蜜蜂采蜜。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-054",
+   "origin": "extension",
+   "prompt": "奶奶织了一件厚厚的毛衣。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "奶奶"},
+    {"id": "c1", "text": "织了"},
+    {"id": "c2", "text": "一件"},
+    {"id": "c3", "text": "厚厚的"},
+    {"id": "c4", "text": "毛衣"}
+   ],
+   "answers": ["奶奶织了毛衣。"],
+   "explanation": "删去：一件、厚厚的。留下主干：奶奶织了毛衣。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-055",
+   "origin": "extension",
+   "prompt": "月光静静地洒在宁静的湖面上。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "月光"},
+    {"id": "c1", "text": "静静地"},
+    {"id": "c2", "text": "洒在"},
+    {"id": "c3", "text": "宁静的"},
+    {"id": "c4", "text": "湖面上"}
+   ],
+   "answers": ["月光洒在湖面上。"],
+   "explanation": "删去：静静地、宁静的。留下主干：月光洒在湖面上。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-056",
+   "origin": "extension",
+   "prompt": "小松鼠抱着一个大大的松果。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小松鼠"},
+    {"id": "c1", "text": "抱着"},
+    {"id": "c2", "text": "一个"},
+    {"id": "c3", "text": "大大的"},
+    {"id": "c4", "text": "松果"}
+   ],
+   "answers": ["小松鼠抱着松果。"],
+   "explanation": "删去：一个、大大的。留下主干：小松鼠抱着松果。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-057",
+   "origin": "extension",
+   "prompt": "灿烂的阳光照耀着美丽的校园。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "灿烂的"},
+    {"id": "c1", "text": "阳光"},
+    {"id": "c2", "text": "照耀着"},
+    {"id": "c3", "text": "美丽的"},
+    {"id": "c4", "text": "校园"}
+   ],
+   "answers": ["阳光照耀着校园。"],
+   "explanation": "删去：灿烂的、美丽的。留下主干：阳光照耀着校园。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-058",
+   "origin": "extension",
+   "prompt": "运动员们在赛场上奋力地奔跑着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "运动员们"},
+    {"id": "c1", "text": "在赛场上"},
+    {"id": "c2", "text": "奋力地"},
+    {"id": "c3", "text": "奔跑着"}
+   ],
+   "answers": ["运动员们奔跑着。"],
+   "explanation": "删去：在赛场上、奋力地。留下主干：运动员们奔跑着。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-059",
+   "origin": "extension",
+   "prompt": "雨后的天空出现了一道美丽的彩虹。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "雨后的"},
+    {"id": "c1", "text": "天空"},
+    {"id": "c2", "text": "出现了"},
+    {"id": "c3", "text": "一道"},
+    {"id": "c4", "text": "美丽的"},
+    {"id": "c5", "text": "彩虹"}
+   ],
+   "answers": ["天空出现了彩虹。"],
+   "explanation": "删去：雨后的、一道、美丽的。留下主干：天空出现了彩虹。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-060",
+   "origin": "extension",
+   "prompt": "大象用长长的鼻子卷起了一根粗大的木头。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "大象"},
+    {"id": "c1", "text": "用长长的鼻子"},
+    {"id": "c2", "text": "卷起了"},
+    {"id": "c3", "text": "一根"},
+    {"id": "c4", "text": "粗大的"},
+    {"id": "c5", "text": "木头"}
+   ],
+   "answers": ["大象卷起了木头。"],
+   "explanation": "删去：用长长的鼻子、一根、粗大的。留下主干：大象卷起了木头。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-061",
+   "origin": "extension",
+   "prompt": "孩子们堆了一个胖乎乎的雪人。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "孩子们"},
+    {"id": "c1", "text": "堆了"},
+    {"id": "c2", "text": "一个"},
+    {"id": "c3", "text": "胖乎乎的"},
+    {"id": "c4", "text": "雪人"}
+   ],
+   "answers": ["孩子们堆了雪人。"],
+   "explanation": "删去：一个、胖乎乎的。留下主干：孩子们堆了雪人。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-062",
+   "origin": "extension",
+   "prompt": "老师批改着厚厚的一叠作业本。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "老师"},
+    {"id": "c1", "text": "批改着"},
+    {"id": "c2", "text": "厚厚的一叠"},
+    {"id": "c3", "text": "作业本"}
+   ],
+   "answers": ["老师批改着作业本。"],
+   "explanation": "删去：厚厚的一叠。留下主干：老师批改着作业本。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-063",
+   "origin": "extension",
+   "prompt": "科学家们经过反复试验发明了一种新型的材料。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "科学家们"},
+    {"id": "c1", "text": "经过反复试验"},
+    {"id": "c2", "text": "发明了"},
+    {"id": "c3", "text": "一种"},
+    {"id": "c4", "text": "新型的"},
+    {"id": "c5", "text": "材料"}
+   ],
+   "answers": ["科学家们发明了材料。"],
+   "explanation": "删去：经过反复试验、一种、新型的。留下主干：科学家们发明了材料。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-064",
+   "origin": "extension",
+   "prompt": "小树苗在春风中快活地摇摆着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小树苗"},
+    {"id": "c1", "text": "在春风中"},
+    {"id": "c2", "text": "快活地"},
+    {"id": "c3", "text": "摇摆着"}
+   ],
+   "answers": ["小树苗摇摆着。"],
+   "explanation": "删去：在春风中、快活地。留下主干：小树苗摇摆着。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-065",
+   "origin": "extension",
+   "prompt": "一群群鸭子在小河里自由自在地游来游去。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一群群"},
+    {"id": "c1", "text": "鸭子"},
+    {"id": "c2", "text": "在小河里"},
+    {"id": "c3", "text": "自由自在地"},
+    {"id": "c4", "text": "游来游去"}
+   ],
+   "answers": ["鸭子游来游去。"],
+   "explanation": "删去：一群群、在小河里、自由自在地。留下主干：鸭子游来游去。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-066",
+   "origin": "extension",
+   "prompt": "队员们举着鲜艳的队旗。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "队员们"}, {"id": "c1", "text": "举着"}, {"id": "c2", "text": "鲜艳的"}, {"id": "c3", "text": "队旗"}],
+   "answers": ["队员们举着队旗。"],
+   "explanation": "删去：鲜艳的。留下主干：队员们举着队旗。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-067",
+   "origin": "extension",
+   "prompt": "大家被这个感人的故事深深地感动了。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "大家"},
+    {"id": "c1", "text": "被"},
+    {"id": "c2", "text": "这个"},
+    {"id": "c3", "text": "感人的"},
+    {"id": "c4", "text": "故事"},
+    {"id": "c5", "text": "深深地"},
+    {"id": "c6", "text": "感动了"}
+   ],
+   "answers": ["大家被故事感动了。"],
+   "explanation": "删去：这个、感人的、深深地。留下主干：大家被故事感动了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-068",
+   "origin": "extension",
+   "prompt": "那棵老槐树开满了一串串雪白的槐花。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那棵"},
+    {"id": "c1", "text": "老槐树"},
+    {"id": "c2", "text": "开满了"},
+    {"id": "c3", "text": "一串串"},
+    {"id": "c4", "text": "雪白的"},
+    {"id": "c5", "text": "槐花"}
+   ],
+   "answers": ["老槐树开满了槐花。"],
+   "explanation": "删去：那棵、一串串、雪白的。留下主干：老槐树开满了槐花。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-069",
+   "origin": "extension",
+   "prompt": "他看过这部有趣的动画片。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "他"},
+    {"id": "c1", "text": "看过"},
+    {"id": "c2", "text": "这部"},
+    {"id": "c3", "text": "有趣的"},
+    {"id": "c4", "text": "动画片"}
+   ],
+   "answers": ["他看过动画片。"],
+   "explanation": "删去：这部、有趣的。留下主干：他看过动画片。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-070",
+   "origin": "extension",
+   "prompt": "我读过许多关于海洋的书。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我"},
+    {"id": "c1", "text": "读过"},
+    {"id": "c2", "text": "许多"},
+    {"id": "c3", "text": "关于海洋的"},
+    {"id": "c4", "text": "书"}
+   ],
+   "answers": ["我读过书。"],
+   "explanation": "删去：许多、关于海洋的。留下主干：我读过书。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-071",
+   "origin": "extension",
+   "prompt": "星星在夜空中调皮地眨着眼睛。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "星星"},
+    {"id": "c1", "text": "在夜空中"},
+    {"id": "c2", "text": "调皮地"},
+    {"id": "c3", "text": "眨着"},
+    {"id": "c4", "text": "眼睛"}
+   ],
+   "answers": ["星星眨着眼睛。"],
+   "explanation": "删去：在夜空中、调皮地。留下主干：星星眨着眼睛。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-072",
+   "origin": "extension",
+   "prompt": "妹妹不敢一个人走那条黑黑的小路。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "妹妹"},
+    {"id": "c1", "text": "不敢"},
+    {"id": "c2", "text": "一个人"},
+    {"id": "c3", "text": "走"},
+    {"id": "c4", "text": "那条"},
+    {"id": "c5", "text": "黑黑的"},
+    {"id": "c6", "text": "小路"}
+   ],
+   "answers": ["妹妹不敢走小路。"],
+   "explanation": "删去：一个人、那条、黑黑的。留下主干：妹妹不敢走小路。否定词“不敢”要留下，不然意思就反了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-073",
+   "origin": "extension",
+   "prompt": "飞机在蓝天上平稳地飞行。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "飞机"}, {"id": "c1", "text": "在蓝天上"}, {"id": "c2", "text": "平稳地"}, {"id": "c3", "text": "飞行"}],
+   "answers": ["飞机飞行。"],
+   "explanation": "删去：在蓝天上、平稳地。留下主干：飞机飞行。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-074",
+   "origin": "extension",
+   "prompt": "工人叔叔建起了一座座高大的楼房。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "工人叔叔"},
+    {"id": "c1", "text": "建起了"},
+    {"id": "c2", "text": "一座座"},
+    {"id": "c3", "text": "高大的"},
+    {"id": "c4", "text": "楼房"}
+   ],
+   "answers": ["工人叔叔建起了楼房。"],
+   "explanation": "删去：一座座、高大的。留下主干：工人叔叔建起了楼房。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-075",
+   "origin": "extension",
+   "prompt": "花园里盛开着各种各样的花朵。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "花园里"},
+    {"id": "c1", "text": "盛开着"},
+    {"id": "c2", "text": "各种各样的"},
+    {"id": "c3", "text": "花朵"}
+   ],
+   "answers": ["花园里盛开着花朵。"],
+   "explanation": "删去：各种各样的。留下主干：花园里盛开着花朵。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-076",
+   "origin": "extension",
+   "prompt": "广场上飘扬着一面鲜艳的五星红旗。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "广场上"},
+    {"id": "c1", "text": "飘扬着"},
+    {"id": "c2", "text": "一面"},
+    {"id": "c3", "text": "鲜艳的"},
+    {"id": "c4", "text": "五星红旗"}
+   ],
+   "answers": ["广场上飘扬着五星红旗。"],
+   "explanation": "删去：一面、鲜艳的。留下主干：广场上飘扬着五星红旗。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-077",
+   "origin": "extension",
+   "prompt": "他没有听见远处传来的喊声。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "他"},
+    {"id": "c1", "text": "没有"},
+    {"id": "c2", "text": "听见"},
+    {"id": "c3", "text": "远处传来的"},
+    {"id": "c4", "text": "喊声"}
+   ],
+   "answers": ["他没有听见喊声。"],
+   "explanation": "删去：远处传来的。留下主干：他没有听见喊声。否定词“没有”要留下，不然意思就反了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-078",
+   "origin": "extension",
+   "prompt": "小青蛙坐在绿绿的荷叶上。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "小青蛙"}, {"id": "c1", "text": "坐在"}, {"id": "c2", "text": "绿绿的"}, {"id": "c3", "text": "荷叶上"}],
+   "answers": ["小青蛙坐在荷叶上。"],
+   "explanation": "删去：绿绿的。留下主干：小青蛙坐在荷叶上。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-079",
+   "origin": "extension",
+   "prompt": "爸爸修好了那辆旧自行车。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "爸爸"},
+    {"id": "c1", "text": "修好了"},
+    {"id": "c2", "text": "那辆"},
+    {"id": "c3", "text": "旧"},
+    {"id": "c4", "text": "自行车"}
+   ],
+   "answers": ["爸爸修好了自行车。"],
+   "explanation": "删去：那辆、旧。留下主干：爸爸修好了自行车。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-080",
+   "origin": "extension",
+   "prompt": "小朋友们在草地上开心地放着风筝。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小朋友们"},
+    {"id": "c1", "text": "在草地上"},
+    {"id": "c2", "text": "开心地"},
+    {"id": "c3", "text": "放着"},
+    {"id": "c4", "text": "风筝"}
+   ],
+   "answers": ["小朋友们放着风筝。"],
+   "explanation": "删去：在草地上、开心地。留下主干：小朋友们放着风筝。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-081",
+   "origin": "extension",
+   "prompt": "一位白发苍苍的老爷爷在树下悠闲地下着棋。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一位"},
+    {"id": "c1", "text": "白发苍苍的"},
+    {"id": "c2", "text": "老爷爷"},
+    {"id": "c3", "text": "在树下"},
+    {"id": "c4", "text": "悠闲地"},
+    {"id": "c5", "text": "下着"},
+    {"id": "c6", "text": "棋"}
+   ],
+   "answers": ["老爷爷下着棋。"],
+   "explanation": "删去：一位、白发苍苍的、在树下、悠闲地。留下主干：老爷爷下着棋。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-082",
+   "origin": "extension",
+   "prompt": "狂风吹断了路边的树枝。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "狂风"}, {"id": "c1", "text": "吹断了"}, {"id": "c2", "text": "路边的"}, {"id": "c3", "text": "树枝"}],
+   "answers": ["狂风吹断了树枝。"],
+   "explanation": "删去：路边的。留下主干：狂风吹断了树枝。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-083",
+   "origin": "extension",
+   "prompt": "溪水冲刷着光滑的鹅卵石。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "溪水"}, {"id": "c1", "text": "冲刷着"}, {"id": "c2", "text": "光滑的"}, {"id": "c3", "text": "鹅卵石"}],
+   "answers": ["溪水冲刷着鹅卵石。"],
+   "explanation": "删去：光滑的。留下主干：溪水冲刷着鹅卵石。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-084",
+   "origin": "extension",
+   "prompt": "战士们日日夜夜守卫着祖国的边疆。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "战士们"},
+    {"id": "c1", "text": "日日夜夜"},
+    {"id": "c2", "text": "守卫着"},
+    {"id": "c3", "text": "祖国的"},
+    {"id": "c4", "text": "边疆"}
+   ],
+   "answers": ["战士们守卫着边疆。"],
+   "explanation": "删去：日日夜夜、祖国的。留下主干：战士们守卫着边疆。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-085",
+   "origin": "extension",
+   "prompt": "一只受伤的小鸟落在我家的窗台上。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一只"},
+    {"id": "c1", "text": "受伤的"},
+    {"id": "c2", "text": "小鸟"},
+    {"id": "c3", "text": "落在"},
+    {"id": "c4", "text": "我家的"},
+    {"id": "c5", "text": "窗台上"}
+   ],
+   "answers": ["小鸟落在窗台上。"],
+   "explanation": "删去：一只、受伤的、我家的。留下主干：小鸟落在窗台上。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-086",
+   "origin": "extension",
+   "prompt": "姐姐认认真真地写着一篇关于春天的作文。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "姐姐"},
+    {"id": "c1", "text": "认认真真地"},
+    {"id": "c2", "text": "写着"},
+    {"id": "c3", "text": "一篇"},
+    {"id": "c4", "text": "关于春天的"},
+    {"id": "c5", "text": "作文"}
+   ],
+   "answers": ["姐姐写着作文。"],
+   "explanation": "删去：认认真真地、一篇、关于春天的。留下主干：姐姐写着作文。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-087",
+   "origin": "extension",
+   "prompt": "我不相信这个离奇的传说。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我"},
+    {"id": "c1", "text": "不"},
+    {"id": "c2", "text": "相信"},
+    {"id": "c3", "text": "这个"},
+    {"id": "c4", "text": "离奇的"},
+    {"id": "c5", "text": "传说"}
+   ],
+   "answers": ["我不相信传说。"],
+   "explanation": "删去：这个、离奇的。留下主干：我不相信传说。否定词“不”要留下，不然意思就反了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-088",
+   "origin": "extension",
+   "prompt": "妈妈做了一桌丰盛的饭菜。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "妈妈"},
+    {"id": "c1", "text": "做了"},
+    {"id": "c2", "text": "一桌"},
+    {"id": "c3", "text": "丰盛的"},
+    {"id": "c4", "text": "饭菜"}
+   ],
+   "answers": ["妈妈做了饭菜。"],
+   "explanation": "删去：一桌、丰盛的。留下主干：妈妈做了饭菜。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-089",
+   "origin": "extension",
+   "prompt": "美丽的西湖吸引了成千上万的游客。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "美丽的"},
+    {"id": "c1", "text": "西湖"},
+    {"id": "c2", "text": "吸引了"},
+    {"id": "c3", "text": "成千上万的"},
+    {"id": "c4", "text": "游客"}
+   ],
+   "answers": ["西湖吸引了游客。"],
+   "explanation": "删去：美丽的、成千上万的。留下主干：西湖吸引了游客。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-090",
+   "origin": "extension",
+   "prompt": "燕子从南方飞回来了。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "燕子"}, {"id": "c1", "text": "从南方"}, {"id": "c2", "text": "飞回来了"}],
+   "answers": ["燕子飞回来了。"],
+   "explanation": "删去：从南方。留下主干：燕子飞回来了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-091",
+   "origin": "extension",
+   "prompt": "清晨，公鸡在院子里响亮地叫着。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "清晨"},
+    {"id": "c1", "text": "，"},
+    {"id": "c2", "text": "公鸡"},
+    {"id": "c3", "text": "在院子里"},
+    {"id": "c4", "text": "响亮地"},
+    {"id": "c5", "text": "叫着"}
+   ],
+   "answers": ["公鸡叫着。"],
+   "explanation": "删去：清晨、在院子里、响亮地。留下主干：公鸡叫着。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-092",
+   "origin": "extension",
+   "prompt": "小红没有丢掉那张写满鼓励的卡片。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小红"},
+    {"id": "c1", "text": "没有"},
+    {"id": "c2", "text": "丢掉"},
+    {"id": "c3", "text": "那张"},
+    {"id": "c4", "text": "写满鼓励的"},
+    {"id": "c5", "text": "卡片"}
+   ],
+   "answers": ["小红没有丢掉卡片。"],
+   "explanation": "删去：那张、写满鼓励的。留下主干：小红没有丢掉卡片。否定词“没有”要留下，不然意思就反了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-093",
+   "origin": "extension",
+   "prompt": "这位年轻的医生治好了许多病人。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "这位"},
+    {"id": "c1", "text": "年轻的"},
+    {"id": "c2", "text": "医生"},
+    {"id": "c3", "text": "治好了"},
+    {"id": "c4", "text": "许多"},
+    {"id": "c5", "text": "病人"}
+   ],
+   "answers": ["医生治好了病人。"],
+   "explanation": "删去：这位、年轻的、许多。留下主干：医生治好了病人。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-094",
+   "origin": "extension",
+   "prompt": "小草钻出了湿润的地面。",
+   "kind": "keep",
+   "cards": [{"id": "c0", "text": "小草"}, {"id": "c1", "text": "钻出了"}, {"id": "c2", "text": "湿润的"}, {"id": "c3", "text": "地面"}],
+   "answers": ["小草钻出了地面。"],
+   "explanation": "删去：湿润的。留下主干：小草钻出了地面。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-095",
+   "origin": "extension",
+   "prompt": "我们参加了学校组织的植树活动。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "我们"},
+    {"id": "c1", "text": "参加了"},
+    {"id": "c2", "text": "学校组织的"},
+    {"id": "c3", "text": "植树"},
+    {"id": "c4", "text": "活动"}
+   ],
+   "answers": ["我们参加了活动。"],
+   "explanation": "删去：学校组织的、植树。留下主干：我们参加了活动。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-096",
+   "origin": "extension",
+   "prompt": "那条清澈的小溪绕过了村前的小山。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "那条"},
+    {"id": "c1", "text": "清澈的"},
+    {"id": "c2", "text": "小溪"},
+    {"id": "c3", "text": "绕过了"},
+    {"id": "c4", "text": "村前的"},
+    {"id": "c5", "text": "小山"}
+   ],
+   "answers": ["小溪绕过了小山。"],
+   "explanation": "删去：那条、清澈的、村前的。留下主干：小溪绕过了小山。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-097",
+   "origin": "extension",
+   "prompt": "一辆崭新的公共汽车缓缓地驶进了车站。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "一辆"},
+    {"id": "c1", "text": "崭新的"},
+    {"id": "c2", "text": "公共汽车"},
+    {"id": "c3", "text": "缓缓地"},
+    {"id": "c4", "text": "驶进了"},
+    {"id": "c5", "text": "车站"}
+   ],
+   "answers": ["公共汽车驶进了车站。"],
+   "explanation": "删去：一辆、崭新的、缓缓地。留下主干：公共汽车驶进了车站。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-098",
+   "origin": "extension",
+   "prompt": "小猫没有抓到那只狡猾的老鼠。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小猫"},
+    {"id": "c1", "text": "没有"},
+    {"id": "c2", "text": "抓到"},
+    {"id": "c3", "text": "那只"},
+    {"id": "c4", "text": "狡猾的"},
+    {"id": "c5", "text": "老鼠"}
+   ],
+   "answers": ["小猫没有抓到老鼠。"],
+   "explanation": "删去：那只、狡猾的。留下主干：小猫没有抓到老鼠。否定词“没有”要留下，不然意思就反了。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-099",
+   "origin": "extension",
+   "prompt": "同学们在礼堂里认真地观看一场精彩的演出。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "同学们"},
+    {"id": "c1", "text": "在礼堂里"},
+    {"id": "c2", "text": "认真地"},
+    {"id": "c3", "text": "观看"},
+    {"id": "c4", "text": "一场"},
+    {"id": "c5", "text": "精彩的"},
+    {"id": "c6", "text": "演出"}
+   ],
+   "answers": ["同学们观看演出。"],
+   "explanation": "删去：在礼堂里、认真地、一场、精彩的。留下主干：同学们观看演出。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  },
+  {
+   "id": "g4t2-shorten-100",
+   "origin": "extension",
+   "prompt": "小河边长满了绿油油的青草。",
+   "kind": "keep",
+   "cards": [
+    {"id": "c0", "text": "小河边"},
+    {"id": "c1", "text": "长满了"},
+    {"id": "c2", "text": "绿油油的"},
+    {"id": "c3", "text": "青草"}
+   ],
+   "answers": ["小河边长满了青草。"],
+   "explanation": "删去：绿油油的。留下主干：小河边长满了青草。",
+   "source": {"type": "自编例句", "label": "课外 · 自编例句"},
+   "tail": "。"
+  }
+ ]
+}

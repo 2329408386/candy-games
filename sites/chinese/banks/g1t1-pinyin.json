@@ -1,0 +1,1044 @@
+{
+ "type": "choice",
+ "meta": {
+  "textbook": "一年级上册语文课文.md",
+  "textbook_sha256": "beaaf74d27b58df485fa7a51cc32de04c5475ac270b8febf6000b7a6b5356bc7",
+  "knowledge": "一年级（上）语文全册知识点汇总.pdf · 六、拼音拼读",
+  "notes": [
+   "五类各20题：读音（课本拼音课配图词语）、拼读（声母＋介母＋韵母）、认一认（声母、单/复/前鼻/后鼻韵母、整体认读音节、三拼音节、平翘舌）、标调（标调位置与四声、轻声）、拼写规则（ü 上两点省略、y w 与整体认读音节写法）。",
+   "读音题的词语和拼音取自课本拼音课（课文原文 md 中“流”误标为 líu、“爸爸”标作 bā ba，按《汉语拼音方案》与课本以 liú、bà ba 为准，这两个词不出题）。",
+   "轻声不标调；标调规则按课本口诀：有 a 不放过，没 a 找 o e，i u 并列标在后。",
+   "选项自动打乱；干扰项只用拼法或声调确实错误的音节，标调题给出汉字，干扰项是声调标错位置或声调不对的写法。"
+  ]
+ },
+ "draw": {"by": ["category"], "counts": {"读音": 4, "拼读": 4, "认一认": 4, "标调": 4, "拼写规则": 4}},
+ "ui": {"instruction": "读题后选择正确的拼音或答案，再提交。"},
+ "questions": [
+  {
+   "id": "g1t1-pinyin-001",
+   "category": "读音",
+   "prompt": "“大地”的拼音是哪一个？",
+   "options": ["dà dì", "dā dì", "dà dí", "tà dì"],
+   "answer": "dà dì",
+   "explanation": "“大”读第四声 dà，“地”读第四声 dì。注意 d 和 t 不一样。",
+   "source": {
+    "lesson": "汉语拼音 4 d t n l",
+    "type": "课本词语",
+    "label": "汉语拼音 4 d t n l · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "大地 dà dì"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-002",
+   "category": "读音",
+   "prompt": "“马路”的拼音是哪一个？",
+   "options": ["mǎ lù", "mā lù", "mǎ lǔ", "má lù"],
+   "answer": "mǎ lù",
+   "explanation": "“马”读第三声 mǎ，“路”读第四声 lù。",
+   "source": {
+    "lesson": "汉语拼音 4 d t n l",
+    "type": "课本词语",
+    "label": "汉语拼音 4 d t n l · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "马路 mǎ lù"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-003",
+   "category": "读音",
+   "prompt": "“泥土”的拼音是哪一个？",
+   "options": ["ní tǔ", "nǐ tǔ", "ní tú", "lí tǔ"],
+   "answer": "ní tǔ",
+   "explanation": "“泥”读第二声 ní，声母是 n；“土”读第三声 tǔ。",
+   "source": {
+    "lesson": "汉语拼音 4 d t n l",
+    "type": "课本词语",
+    "label": "汉语拼音 4 d t n l · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "泥土 ní tǔ"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-004",
+   "category": "读音",
+   "prompt": "“哥哥”的拼音是哪一个？",
+   "options": ["gē ge", "gé ge", "gè ge", "kē ge"],
+   "answer": "gē ge",
+   "explanation": "“哥哥”的第一个字读 gē，第二个字读轻声 ge，轻声不标调。",
+   "source": {
+    "lesson": "汉语拼音 5 g k h",
+    "type": "课本词语",
+    "label": "汉语拼音 5 g k h · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "哥哥 gē ge"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-005",
+   "category": "读音",
+   "prompt": "“荷花”的拼音是哪一个？",
+   "options": ["hé huā", "hè huā", "hé huà", "hé hā"],
+   "answer": "hé huā",
+   "explanation": "“荷”读第二声 hé，“花”读第一声 huā，是三拼音节 h-u-ā。",
+   "source": {
+    "lesson": "汉语拼音 5 g k h",
+    "type": "课本词语",
+    "label": "汉语拼音 5 g k h · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "荷花 hé huā"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-006",
+   "category": "读音",
+   "prompt": "“打鼓”的拼音是哪一个？",
+   "options": ["dǎ gǔ", "dā gǔ", "dǎ gù", "tǎ gǔ"],
+   "answer": "dǎ gǔ",
+   "explanation": "“打”读第三声 dǎ，“鼓”读第三声 gǔ。",
+   "source": {
+    "lesson": "汉语拼音 6 j q x",
+    "type": "课本词语",
+    "label": "汉语拼音 6 j q x · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "打鼓 dǎ gǔ"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-007",
+   "category": "读音",
+   "prompt": "“下棋”的拼音是哪一个？",
+   "options": ["xià qí", "xiā qí", "xià qǐ", "xià jí"],
+   "answer": "xià qí",
+   "explanation": "“下”读第四声 xià，“棋”读第二声 qí，声母是 q。",
+   "source": {
+    "lesson": "汉语拼音 6 j q x",
+    "type": "课本词语",
+    "label": "汉语拼音 6 j q x · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "下棋 xià qí"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-008",
+   "category": "读音",
+   "prompt": "“积木”的拼音是哪一个？",
+   "options": ["jī mù", "jí mù", "jī mǔ", "qī mù"],
+   "answer": "jī mù",
+   "explanation": "“积”读第一声 jī，“木”读第四声 mù。",
+   "source": {
+    "lesson": "汉语拼音 6 j q x",
+    "type": "课本词语",
+    "label": "汉语拼音 6 j q x · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "积木 jī mù"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-009",
+   "category": "读音",
+   "prompt": "“乌鸦”的拼音是哪一个？",
+   "options": ["wū yā", "wú yā", "wū yá", "wǔ yā"],
+   "answer": "wū yā",
+   "explanation": "“乌”读第一声 wū，“鸦”读第一声 yā，两个字都是第一声。",
+   "source": {
+    "lesson": "汉语拼音 9 y w",
+    "type": "课本词语",
+    "label": "汉语拼音 9 y w · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "乌鸦 wū yā"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-010",
+   "category": "读音",
+   "prompt": "“蚂蚁”的拼音是哪一个？",
+   "options": ["mǎ yǐ", "mā yǐ", "mǎ yí", "mǎ yì"],
+   "answer": "mǎ yǐ",
+   "explanation": "“蚂”读第三声 mǎ，“蚁”读第三声 yǐ。",
+   "source": {
+    "lesson": "汉语拼音 9 y w",
+    "type": "课本词语",
+    "label": "汉语拼音 9 y w · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "蚂蚁 mǎ yǐ"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-011",
+   "category": "读音",
+   "prompt": "“折纸”的拼音是哪一个？",
+   "options": ["zhé zhǐ", "zé zhǐ", "zhé zǐ", "zhè zhǐ"],
+   "answer": "zhé zhǐ",
+   "explanation": "“折”读第二声 zhé，“纸”读第三声 zhǐ，两个字的声母都是翘舌音 zh。",
+   "source": {
+    "lesson": "汉语拼音 8 zh ch sh r",
+    "type": "课本词语",
+    "label": "汉语拼音 8 zh ch sh r · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "折纸 zhé zhǐ"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-012",
+   "category": "读音",
+   "prompt": "“读书”的拼音是哪一个？",
+   "options": ["dú shū", "dù shū", "dú sū", "tú shū"],
+   "answer": "dú shū",
+   "explanation": "“读”读第二声 dú，“书”读第一声 shū，声母是翘舌音 sh。",
+   "source": {
+    "lesson": "汉语拼音 8 zh ch sh r",
+    "type": "课本词语",
+    "label": "汉语拼音 8 zh ch sh r · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "读书 dú shū"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-013",
+   "category": "读音",
+   "prompt": "“白菜”的拼音是哪一个？",
+   "options": ["bái cài", "bǎi cài", "bái chài", "pái cài"],
+   "answer": "bái cài",
+   "explanation": "“白”读第二声 bái，“菜”读第四声 cài，声母是平舌音 c。",
+   "source": {
+    "lesson": "汉语拼音 10 ai ei ui",
+    "type": "课本词语",
+    "label": "汉语拼音 10 ai ei ui · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "白菜 bái cài"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-014",
+   "category": "读音",
+   "prompt": "“西瓜”的拼音是哪一个？",
+   "options": ["xī guā", "xǐ guā", "xī gā", "xī guǎ"],
+   "answer": "xī guā",
+   "explanation": "“西”读第一声 xī，“瓜”读第一声 guā，是三拼音节 g-u-ā。",
+   "source": {
+    "lesson": "汉语拼音 10 ai ei ui",
+    "type": "课本词语",
+    "label": "汉语拼音 10 ai ei ui · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "西瓜 xī guā"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-015",
+   "category": "读音",
+   "prompt": "“小桥”的拼音是哪一个？",
+   "options": ["xiǎo qiáo", "xiǎo qiǎo", "xiāo qiáo", "xiǎo jiáo"],
+   "answer": "xiǎo qiáo",
+   "explanation": "“小”读第三声 xiǎo，“桥”读第二声 qiáo。",
+   "source": {
+    "lesson": "汉语拼音 11 ao ou iu",
+    "type": "课本词语",
+    "label": "汉语拼音 11 ao ou iu · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "小桥 xiǎo qiáo"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-016",
+   "category": "读音",
+   "prompt": "“桃花”的拼音是哪一个？",
+   "options": ["táo huā", "tāo huā", "dáo huā", "táo huá"],
+   "answer": "táo huā",
+   "explanation": "“桃”读第二声 táo，声母是 t；“花”读第一声 huā。",
+   "source": {
+    "lesson": "汉语拼音 11 ao ou iu",
+    "type": "课本词语",
+    "label": "汉语拼音 11 ao ou iu · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "桃花 táo huā"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-017",
+   "category": "读音",
+   "prompt": "“雪花”的拼音是哪一个？",
+   "options": ["xuě huā", "xuè huā", "xüě huā", "xiě huā"],
+   "answer": "xuě huā",
+   "explanation": "“雪”读 xuě：x 和 üe 相拼，ü 去掉两点写成 u，还读 ü。",
+   "source": {
+    "lesson": "汉语拼音 12 ie üe er",
+    "type": "课本词语",
+    "label": "汉语拼音 12 ie üe er · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "雪花 xuě huā"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-018",
+   "category": "读音",
+   "prompt": "“白云”的拼音是哪一个？",
+   "options": ["bái yún", "bái yǘn", "bái yǔn", "bái rún"],
+   "answer": "bái yún",
+   "explanation": "“云”读第二声 yún，yun 是整体认读音节，ü 去掉两点写成 u。",
+   "source": {
+    "lesson": "汉语拼音 13 an en in un ün",
+    "type": "课本词语",
+    "label": "汉语拼音 13 an en in un ün · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "白云 bái yún"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-019",
+   "category": "读音",
+   "prompt": "“森林”的拼音是哪一个？",
+   "options": ["sēn lín", "shēn lín", "sēn líng", "sēn nín"],
+   "answer": "sēn lín",
+   "explanation": "“森”读 sēn，声母是平舌音 s；“林”读 lín，韵母是前鼻韵母 in。",
+   "source": {
+    "lesson": "汉语拼音 13 an en in un ün",
+    "type": "课本词语",
+    "label": "汉语拼音 13 an en in un ün · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "森林 sēn lín"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-020",
+   "category": "读音",
+   "prompt": "“游泳”的拼音是哪一个？",
+   "options": ["yóu yǒng", "yǒu yǒng", "yóu yóng", "yóu yǒu"],
+   "answer": "yóu yǒng",
+   "explanation": "“游”读第二声 yóu，“泳”读第三声 yǒng，韵母是后鼻韵母 ong。",
+   "source": {
+    "lesson": "汉语拼音 14 ang eng ing ong",
+    "type": "课本词语",
+    "label": "汉语拼音 14 ang eng ing ong · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "游泳 yóu yǒng"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-021",
+   "category": "拼读",
+   "prompt": "拼一拼：b—ā →（　）",
+   "options": ["bā", "pā", "dā", "bá"],
+   "answer": "bā",
+   "explanation": "b 和 ā 相拼，读 bā，是第一声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-022",
+   "category": "拼读",
+   "prompt": "拼一拼：p—ó →（　）",
+   "options": ["pó", "bó", "pō", "mó"],
+   "answer": "pó",
+   "explanation": "p 和 ó 相拼，读 pó，是第二声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-023",
+   "category": "拼读",
+   "prompt": "拼一拼：m—ǐ →（　）",
+   "options": ["mǐ", "nǐ", "mǔ", "mí"],
+   "answer": "mǐ",
+   "explanation": "m 和 ǐ 相拼，读 mǐ，是第三声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-024",
+   "category": "拼读",
+   "prompt": "拼一拼：f—ú →（　）",
+   "options": ["fú", "hú", "fù", "fó"],
+   "answer": "fú",
+   "explanation": "f 和 ú 相拼，读 fú，是第二声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-025",
+   "category": "拼读",
+   "prompt": "拼一拼：d—ù →（　）",
+   "options": ["dù", "tù", "dú", "bù"],
+   "answer": "dù",
+   "explanation": "d 和 ù 相拼，读 dù，是第四声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-026",
+   "category": "拼读",
+   "prompt": "拼一拼：t—è →（　）",
+   "options": ["tè", "dè", "tě", "lè"],
+   "answer": "tè",
+   "explanation": "t 和 è 相拼，读 tè，是第四声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-027",
+   "category": "拼读",
+   "prompt": "拼一拼：g—ē →（　）",
+   "options": ["gē", "kē", "gé", "hē"],
+   "answer": "gē",
+   "explanation": "g 和 ē 相拼，读 gē，就是“哥哥”的“哥”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-028",
+   "category": "拼读",
+   "prompt": "拼一拼：k—ǔ →（　）",
+   "options": ["kǔ", "gǔ", "kù", "hǔ"],
+   "answer": "kǔ",
+   "explanation": "k 和 ǔ 相拼，读 kǔ，是第三声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-029",
+   "category": "拼读",
+   "prompt": "拼一拼：zh—ù →（　）",
+   "options": ["zhù", "zù", "chù", "zhǔ"],
+   "answer": "zhù",
+   "explanation": "翘舌音 zh 和 ù 相拼，读 zhù，是第四声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-030",
+   "category": "拼读",
+   "prompt": "拼一拼：ch—ē →（　）",
+   "options": ["chē", "cē", "shē", "chè"],
+   "answer": "chē",
+   "explanation": "翘舌音 ch 和 ē 相拼，读 chē，就是“骑车”的“车”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-031",
+   "category": "拼读",
+   "prompt": "拼一拼：sh—ū →（　）",
+   "options": ["shū", "sū", "chū", "shǔ"],
+   "answer": "shū",
+   "explanation": "翘舌音 sh 和 ū 相拼，读 shū，就是“读书”的“书”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-032",
+   "category": "拼读",
+   "prompt": "拼一拼：r—è →（　）",
+   "options": ["rè", "lè", "rě", "rì"],
+   "answer": "rè",
+   "explanation": "r 和 è 相拼，读 rè，是第四声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-033",
+   "category": "拼读",
+   "prompt": "拼一拼：c—ā →（　）",
+   "options": ["cā", "chā", "sā", "cǎ"],
+   "answer": "cā",
+   "explanation": "平舌音 c 和 ā 相拼，读 cā，就是“擦桌子”的“擦”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-034",
+   "category": "拼读",
+   "prompt": "拼一拼：s—ǎ →（　）",
+   "options": ["sǎ", "shǎ", "cǎ", "sà"],
+   "answer": "sǎ",
+   "explanation": "平舌音 s 和 ǎ 相拼，读 sǎ，是第三声。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-035",
+   "category": "拼读",
+   "prompt": "拼一拼：x—i—à →（　）",
+   "options": ["xià", "qià", "xiā", "jià"],
+   "answer": "xià",
+   "explanation": "x、i、à 连起来快快地读，就是 xià，是三拼音节。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-036",
+   "category": "拼读",
+   "prompt": "拼一拼：g—u—ā →（　）",
+   "options": ["guā", "kuā", "gā", "guǎ"],
+   "answer": "guā",
+   "explanation": "g、u、ā 连起来快快地读，就是 guā，“西瓜”的“瓜”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-037",
+   "category": "拼读",
+   "prompt": "拼一拼：h—u—ǒ →（　）",
+   "options": ["huǒ", "hǒu", "guǒ", "huò"],
+   "answer": "huǒ",
+   "explanation": "h、u、ǒ 连起来快快地读，就是 huǒ，“火”字的读音。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-038",
+   "category": "拼读",
+   "prompt": "拼一拼：zh—u—ō →（　）",
+   "options": ["zhuō", "zuō", "chuō", "zhōu"],
+   "answer": "zhuō",
+   "explanation": "zh、u、ō 连起来快快地读，就是 zhuō，“桌子”的“桌”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-039",
+   "category": "拼读",
+   "prompt": "拼一拼：b—ái →（　）",
+   "options": ["bái", "pái", "bǎi", "béi"],
+   "answer": "bái",
+   "explanation": "b 和复韵母 ái 相拼，读 bái，“白云”的“白”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-040",
+   "category": "拼读",
+   "prompt": "拼一拼：c—ǎo →（　）",
+   "options": ["cǎo", "chǎo", "zǎo", "cáo"],
+   "answer": "cǎo",
+   "explanation": "平舌音 c 和 ǎo 相拼，读 cǎo，“小草”的“草”。",
+   "source": {"label": "拼读练习 · 课本音节"}
+  },
+  {
+   "id": "g1t1-pinyin-041",
+   "category": "认一认",
+   "prompt": "下面哪个是声母？",
+   "options": ["b", "a", "ai", "er"],
+   "answer": "b",
+   "explanation": "b 是声母。a 是单韵母，ai 和 er 是复韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-042",
+   "category": "认一认",
+   "prompt": "下面哪个是声母？",
+   "options": ["zh", "ü", "ui", "ou"],
+   "answer": "zh",
+   "explanation": "zh 是声母，是翘舌音。ü 是单韵母，ui、ou 是复韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-043",
+   "category": "认一认",
+   "prompt": "下面哪个是单韵母？",
+   "options": ["ü", "ui", "an", "zh"],
+   "answer": "ü",
+   "explanation": "单韵母有 6 个：a o e i u ü。ui 是复韵母，an 是前鼻韵母，zh 是声母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-044",
+   "category": "认一认",
+   "prompt": "下面哪个是单韵母？",
+   "options": ["e", "ei", "en", "er"],
+   "answer": "e",
+   "explanation": "单韵母有 6 个：a o e i u ü。ei、er 是复韵母，en 是前鼻韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-045",
+   "category": "认一认",
+   "prompt": "下面哪个是复韵母？",
+   "options": ["ou", "o", "ong", "in"],
+   "answer": "ou",
+   "explanation": "复韵母有 9 个：ai ei ui ao ou iu ie üe er。o 是单韵母，ong 是后鼻韵母，in 是前鼻韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-046",
+   "category": "认一认",
+   "prompt": "下面哪个是复韵母？",
+   "options": ["ie", "i", "in", "ing"],
+   "answer": "ie",
+   "explanation": "ie 是复韵母。i 是单韵母，in 是前鼻韵母，ing 是后鼻韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-047",
+   "category": "认一认",
+   "prompt": "下面哪个是前鼻韵母？",
+   "options": ["un", "ang", "ui", "eng"],
+   "answer": "un",
+   "explanation": "前鼻韵母有 5 个：an en in un ün。ang、eng 是后鼻韵母，ui 是复韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-048",
+   "category": "认一认",
+   "prompt": "下面哪个是前鼻韵母？",
+   "options": ["en", "eng", "ei", "e"],
+   "answer": "en",
+   "explanation": "en 是前鼻韵母，后面没有 g。eng 是后鼻韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-049",
+   "category": "认一认",
+   "prompt": "下面哪个是后鼻韵母？",
+   "options": ["ing", "in", "ie", "i"],
+   "answer": "ing",
+   "explanation": "后鼻韵母有 4 个：ang eng ing ong，后面都带 g。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-050",
+   "category": "认一认",
+   "prompt": "下面哪个是后鼻韵母？",
+   "options": ["ong", "ou", "un", "an"],
+   "answer": "ong",
+   "explanation": "ong 是后鼻韵母，后面带 g。ou 是复韵母，un、an 是前鼻韵母。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-051",
+   "category": "认一认",
+   "prompt": "下面哪个是整体认读音节？",
+   "options": ["zhi", "zha", "zhu", "zhe"],
+   "answer": "zhi",
+   "explanation": "zhi 是整体认读音节，要整个认、整个读，不用拼。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-052",
+   "category": "认一认",
+   "prompt": "下面哪个是整体认读音节？",
+   "options": ["yi", "ya", "yao", "you"],
+   "answer": "yi",
+   "explanation": "yi 是整体认读音节。ya、yao、you 是要拼读的音节。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-053",
+   "category": "认一认",
+   "prompt": "下面哪个是整体认读音节？",
+   "options": ["yue", "yao", "yan", "wa"],
+   "answer": "yue",
+   "explanation": "yue 是整体认读音节，“月亮”的“月”。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-054",
+   "category": "认一认",
+   "prompt": "下面哪个是整体认读音节？",
+   "options": ["ying", "yang", "yong", "ya"],
+   "answer": "ying",
+   "explanation": "ying 是整体认读音节。yang、yong、ya 都要拼读。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-055",
+   "category": "认一认",
+   "prompt": "下面哪个是三拼音节？",
+   "options": ["guā", "gā", "liú", "xuě"],
+   "answer": "guā",
+   "explanation": "guā 由声母 g、介母 u、韵母 a 组成，是三拼音节。liú 是 l 和 iu 两拼，xuě 是 x 和 üe 两拼。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-056",
+   "category": "认一认",
+   "prompt": "下面哪个是三拼音节？",
+   "options": ["xiǎo", "xǐ", "xuě", "xiē"],
+   "answer": "xiǎo",
+   "explanation": "xiǎo 由 x、i、ao 组成，是三拼音节。xiē 是 x 和 ie 两拼。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-057",
+   "category": "认一认",
+   "prompt": "下面哪个声母是翘舌音？",
+   "options": ["sh", "s", "z", "c"],
+   "answer": "sh",
+   "explanation": "翘舌音有 4 个：zh ch sh r。z、c、s 是平舌音。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-058",
+   "category": "认一认",
+   "prompt": "下面哪个声母是平舌音？",
+   "options": ["c", "ch", "zh", "r"],
+   "answer": "c",
+   "explanation": "平舌音有 3 个：z c s。ch、zh、r 是翘舌音。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-059",
+   "category": "认一认",
+   "prompt": "下面哪个韵母很特别，不和声母相拼，自己成为音节？",
+   "options": ["er", "ai", "ei", "ui"],
+   "answer": "er",
+   "explanation": "er 是特殊韵母，不和声母相拼，自己就是一个音节，如“耳朵”的“耳”ěr。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-060",
+   "category": "认一认",
+   "prompt": "整体认读音节一共有几个？",
+   "options": ["16个", "23个", "24个", "6个"],
+   "answer": "16个",
+   "explanation": "整体认读音节有 16 个：zhi chi shi ri zi ci si yi wu yu ye yue yuan yin yun ying。",
+   "source": {"label": "认识声母韵母 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-061",
+   "category": "标调",
+   "prompt": "“花”的拼音，声调标对了的是哪一个？",
+   "options": ["huā", "hūa", "huà", "hùa"],
+   "answer": "huā",
+   "explanation": "“有 a 不放过”：a 在，声调就标在 a 上。“花”是第一声，写成 huā。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-062",
+   "category": "标调",
+   "prompt": "“果”的拼音，声调标对了的是哪一个？",
+   "options": ["guǒ", "gǔo", "guò", "gùo"],
+   "answer": "guǒ",
+   "explanation": "没有 a 时找 o、e：uo 里标在 o 上。“果”是第三声，写成 guǒ。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-063",
+   "category": "标调",
+   "prompt": "“对”的拼音，声调标对了的是哪一个？",
+   "options": ["duì", "dùi", "duī", "dūi"],
+   "answer": "duì",
+   "explanation": "i 和 u 一起来，谁在后面标在谁的头上：ui 标在 i 上。“对”是第四声，写成 duì。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-064",
+   "category": "标调",
+   "prompt": "“流”的拼音，声调标对了的是哪一个？",
+   "options": ["liú", "líu", "liǔ", "lǐu"],
+   "answer": "liú",
+   "explanation": "i 和 u 一起来，谁在后面标在谁的头上：iu 标在 u 上。“流”是第二声，写成 liú。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-065",
+   "category": "标调",
+   "prompt": "“雪”的拼音，声调标对了的是哪一个？",
+   "options": ["xuě", "xǔe", "xuè", "xùe"],
+   "answer": "xuě",
+   "explanation": "没有 a 时找 o、e：üe 里标在 e 上。“雪”是第三声，写成 xuě。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-066",
+   "category": "标调",
+   "prompt": "“桥”的拼音，声调标对了的是哪一个？",
+   "options": ["qiáo", "qíao", "qiaó", "qiǎo"],
+   "answer": "qiáo",
+   "explanation": "“有 a 不放过”：iao 里有 a，就标在 a 上。“桥”是第二声，写成 qiáo。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-067",
+   "category": "标调",
+   "prompt": "“美”的拼音，声调标对了的是哪一个？",
+   "options": ["měi", "meǐ", "méi", "meí"],
+   "answer": "měi",
+   "explanation": "没有 a 时找 o、e：ei 里标在 e 上。“美”是第三声，写成 měi。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-068",
+   "category": "标调",
+   "prompt": "“口”的拼音，声调标对了的是哪一个？",
+   "options": ["kǒu", "koǔ", "kòu", "koù"],
+   "answer": "kǒu",
+   "explanation": "没有 a 时找 o、e：ou 里标在 o 上。“口”是第三声，写成 kǒu。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-069",
+   "category": "标调",
+   "prompt": "“九”的拼音，声调标对了的是哪一个？",
+   "options": ["jiǔ", "jǐu", "jiù", "jìu"],
+   "answer": "jiǔ",
+   "explanation": "iu 标在后面的 u 上。“九”是第三声，写成 jiǔ。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-070",
+   "category": "标调",
+   "prompt": "“回”的拼音，声调标对了的是哪一个？",
+   "options": ["huí", "húi", "huì", "hùi"],
+   "answer": "huí",
+   "explanation": "ui 标在后面的 i 上。“回”是第二声，写成 huí。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-071",
+   "category": "标调",
+   "prompt": "“水”的拼音，声调标对了的是哪一个？",
+   "options": ["shuǐ", "shǔi", "shuì", "shùi"],
+   "answer": "shuǐ",
+   "explanation": "ui 标在后面的 i 上。“水”是第三声，写成 shuǐ。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-072",
+   "category": "标调",
+   "prompt": "“小”的拼音，声调标对了的是哪一个？",
+   "options": ["xiǎo", "xǐao", "xiaǒ", "xiào"],
+   "answer": "xiǎo",
+   "explanation": "iao 里有 a，就标在 a 上。“小”是第三声，写成 xiǎo。",
+   "source": {"label": "声调标注 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-073",
+   "category": "标调",
+   "prompt": "音节“tiān”是第几声？",
+   "options": ["第一声", "第二声", "第三声", "第四声"],
+   "answer": "第一声",
+   "explanation": "tiān 的声调符号是一条平平的横“ˉ”，是第一声。",
+   "source": {"label": "四声 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-074",
+   "category": "标调",
+   "prompt": "音节“yún”是第几声？",
+   "options": ["第二声", "第一声", "第三声", "第四声"],
+   "answer": "第二声",
+   "explanation": "yún 的声调符号从左下往右上“ˊ”，是第二声。",
+   "source": {"label": "四声 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-075",
+   "category": "标调",
+   "prompt": "音节“mǎ”是第几声？",
+   "options": ["第三声", "第一声", "第二声", "第四声"],
+   "answer": "第三声",
+   "explanation": "mǎ 的声调符号像个小勾“ˇ”，是第三声。",
+   "source": {"label": "四声 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-076",
+   "category": "标调",
+   "prompt": "音节“dà”是第几声？",
+   "options": ["第四声", "第一声", "第二声", "第三声"],
+   "answer": "第四声",
+   "explanation": "dà 的声调符号从左上往右下“ˋ”，是第四声。",
+   "source": {"label": "四声 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-077",
+   "category": "标调",
+   "prompt": "音节“shuǐ”是第几声？",
+   "options": ["第三声", "第一声", "第二声", "第四声"],
+   "answer": "第三声",
+   "explanation": "shuǐ 的声调符号“ˇ”标在 i 上，是第三声。",
+   "source": {"label": "四声 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-078",
+   "category": "标调",
+   "prompt": "音节“hé”是第几声？",
+   "options": ["第二声", "第一声", "第三声", "第四声"],
+   "answer": "第二声",
+   "explanation": "hé 的声调符号“ˊ”，是第二声。",
+   "source": {"label": "四声 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-079",
+   "category": "标调",
+   "prompt": "音节“lù”是第几声？",
+   "options": ["第四声", "第一声", "第二声", "第三声"],
+   "answer": "第四声",
+   "explanation": "lù 的声调符号“ˋ”，是第四声。",
+   "source": {"label": "四声 · 拼音规则"}
+  },
+  {
+   "id": "g1t1-pinyin-080",
+   "category": "标调",
+   "prompt": "“哥哥 gē ge”里，第二个 ge 读什么声调？",
+   "options": ["轻声", "第一声", "第二声", "第四声"],
+   "answer": "轻声",
+   "explanation": "第二个“哥”读得又轻又短，是轻声，轻声不标声调。",
+   "source": {
+    "lesson": "汉语拼音 5 g k h",
+    "type": "课本词语",
+    "label": "汉语拼音 5 g k h · 课本词语",
+    "detailTitle": "查看课本词语",
+    "detail": "哥哥 gē ge"
+   }
+  },
+  {
+   "id": "g1t1-pinyin-081",
+   "category": "拼写规则",
+   "prompt": "小 ü 和 j、q、x 相拼时，ü 上的两点要怎么办？",
+   "options": ["去掉两点，还读 ü", "不去掉两点", "去掉两点，读成 u", "把 ü 换成 i"],
+   "answer": "去掉两点，还读 ü",
+   "explanation": "“小 ü 见了 j q x，去掉两点还读 ü。”ü 上两点要去掉，但读音还是 ü。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-082",
+   "category": "拼写规则",
+   "prompt": "拼一拼：j—ǖ →（　）",
+   "options": ["jū", "jǖ", "zhū", "jiū"],
+   "answer": "jū",
+   "explanation": "j 和 ü 相拼，ü 去掉两点写成 u，写作 jū，还读 ü。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-083",
+   "category": "拼写规则",
+   "prompt": "拼一拼：q—ǜ →（　）",
+   "options": ["qù", "qǜ", "chù", "qiù"],
+   "answer": "qù",
+   "explanation": "q 和 ü 相拼，ü 去掉两点写成 u，写作 qù，“去”字的读音。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-084",
+   "category": "拼写规则",
+   "prompt": "拼一拼：x—ǘ →（　）",
+   "options": ["xú", "xǘ", "shú", "xiú"],
+   "answer": "xú",
+   "explanation": "x 和 ü 相拼，ü 去掉两点写成 u，写作 xú，“徐徐升起”的“徐”。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-085",
+   "category": "拼写规则",
+   "prompt": "拼一拼：n—ǚ →（　）",
+   "options": ["nǚ", "nǔ", "lǚ", "nǐ"],
+   "answer": "nǚ",
+   "explanation": "n 和 ü 相拼，ü 上的两点不能去掉，写作 nǚ，“女”字的读音。只有 j q x y 才去掉两点。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-086",
+   "category": "拼写规则",
+   "prompt": "拼一拼：l—ǜ →（　）",
+   "options": ["lǜ", "lù", "nǜ", "lì"],
+   "answer": "lǜ",
+   "explanation": "l 和 ü 相拼，ü 上的两点不能去掉，写作 lǜ，“绿”字的读音。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-087",
+   "category": "拼写规则",
+   "prompt": "拼一拼：x—üě →（　）",
+   "options": ["xuě", "xüě", "xiě", "shuě"],
+   "answer": "xuě",
+   "explanation": "x 和 üe 相拼，ü 去掉两点，写作 xuě，“雪”字的读音。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-088",
+   "category": "拼写规则",
+   "prompt": "拼一拼：q—ǘn →（　）",
+   "options": ["qún", "qǘn", "qín", "chún"],
+   "answer": "qún",
+   "explanation": "q 和 ün 相拼，ü 去掉两点，写作 qún，“一群”的“群”。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-089",
+   "category": "拼写规则",
+   "prompt": "下面哪个音节里的 u 其实读作 ü？",
+   "options": ["qù", "kù", "dù", "bù"],
+   "answer": "qù",
+   "explanation": "q 后面不会跟 u，只会跟 ü，qù 里的 u 是去掉两点的 ü。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-090",
+   "category": "拼写规则",
+   "prompt": "下面哪个音节里的 u 其实读作 ü？",
+   "options": ["xuě", "huǒ", "guā", "shuō"],
+   "answer": "xuě",
+   "explanation": "j q x 后面的 u 都是去掉两点的 ü，所以 xuě 里的 u 读 ü。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-091",
+   "category": "拼写规则",
+   "prompt": "下面哪个音节里的 u 其实读作 ü？",
+   "options": ["yún", "wǔ", "hú", "zhù"],
+   "answer": "yún",
+   "explanation": "yun 是整体认读音节，里面的 u 是去掉两点的 ü。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-092",
+   "category": "拼写规则",
+   "prompt": "“鱼”的拼音写对了的是哪一个？",
+   "options": ["yú", "yǘ", "ǘ", "wú"],
+   "answer": "yú",
+   "explanation": "ü 单独成音节写作 yu，两点要去掉，“鱼”写作 yú。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-093",
+   "category": "拼写规则",
+   "prompt": "“月”的拼音写对了的是哪一个？",
+   "options": ["yuè", "yüè", "üè", "yè"],
+   "answer": "yuè",
+   "explanation": "üe 单独成音节写作 yue，两点要去掉，“月”写作 yuè。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-094",
+   "category": "拼写规则",
+   "prompt": "韵母 i 单独成为音节时，写作哪一个？",
+   "options": ["yi", "ya", "wu", "yu"],
+   "answer": "yi",
+   "explanation": "i 单独成音节写作整体认读音节 yi。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-095",
+   "category": "拼写规则",
+   "prompt": "韵母 u 单独成为音节时，写作哪一个？",
+   "options": ["wu", "wo", "yu", "yi"],
+   "answer": "wu",
+   "explanation": "u 单独成音节写作整体认读音节 wu。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-096",
+   "category": "拼写规则",
+   "prompt": "韵母 ü 单独成为音节时，写作哪一个？",
+   "options": ["yu", "yü", "wu", "ü"],
+   "answer": "yu",
+   "explanation": "ü 单独成音节写作 yu，ü 上的两点要去掉。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-097",
+   "category": "拼写规则",
+   "prompt": "韵母 ie 单独成为音节时，写作哪一个？",
+   "options": ["ye", "yie", "ie", "yue"],
+   "answer": "ye",
+   "explanation": "ie 单独成音节写作整体认读音节 ye，如“夜色”的“夜”yè。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-098",
+   "category": "拼写规则",
+   "prompt": "韵母 in 单独成为音节时，写作哪一个？",
+   "options": ["yin", "in", "yun", "ying"],
+   "answer": "yin",
+   "explanation": "in 单独成音节写作整体认读音节 yin。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-099",
+   "category": "拼写规则",
+   "prompt": "韵母 ing 单独成为音节时，写作哪一个？",
+   "options": ["ying", "ing", "yin", "yong"],
+   "answer": "ying",
+   "explanation": "ing 单独成音节写作整体认读音节 ying。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  },
+  {
+   "id": "g1t1-pinyin-100",
+   "category": "拼写规则",
+   "prompt": "韵母 ün 单独成为音节时，写作哪一个？",
+   "options": ["yun", "yün", "yin", "un"],
+   "answer": "yun",
+   "explanation": "ün 单独成音节写作 yun，ü 上的两点要去掉，如“白云”的“云”yún。",
+   "source": {"label": "拼写规则 · 拼音知识"}
+  }
+ ]
+}
