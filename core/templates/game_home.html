@@ -3,6 +3,22 @@
 {% extends 'base.html' %}
 {% block head %}<link rel="stylesheet" href="{{url_for('home')}}static/shared/home/home.css?v={{shared_version('home/home.css')}}">{% endblock %}
 {% block content %}
+  {% set link_args = {'edition': selected_edition, 'grade': selected_grade} if selected_edition else {} %}
+  {% set tab_args = {'edition': selected_edition} if selected_edition else {} %}
+  {% macro game_card(id) %}
+    <article class="game-card">
+      <div class="game-top">
+        <span class="game-icon{{home.icon_class}}" aria-hidden="true">{{home.icons[id]|safe}}</span><span class="game-number">{{'%02d'|format(grade_games.index(id)+1)}}</span>
+      </div>
+      <h3>{{games[id]}}</h3>
+      <p>
+        {{home.descriptions[id]}}
+      </p>
+      <div class="card-bottom">
+        {% if license and id in unlocked %}<a class="game-link" href="{{url_for('game_page',game=id,**link_args)}}"{{' data-secure' if id in home.secure}}>开始游戏<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>{% elif id not in trials_used %}<a class="game-link trial-link" href="{{url_for('game_page',game=id,**link_args)}}"{{' data-secure' if id in home.secure}}>免费试玩一局<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>{% else %}<span class="locked"><svg aria-hidden="true"><use href="#i-lock"/></svg>试玩已结束</span><button type="button" class="text-button inline-link" data-contact>获取授权码</button>{% endif %}
+      </div>
+    </article>
+  {% endmacro %}
   <div class="home">
   <section class="hero">
     <div class="hero-art{{home.art_class}}" role="img" aria-label="{{home.art}}"><span class="art-note">小伙伴们，准备出发！</span></div>
@@ -59,14 +75,19 @@
         <h2 id="games-heading">今天，想挑战什么？</h2>
         <p>选一个喜欢的，和小伙伴一起开始吧。</p>
       </div>
-      <span class="count-label">{{grades[selected_grade]}} · {{grade_games|length}} 个游戏</span>
+      <span class="count-label">{% if selected_edition %}{{site.editions[selected_edition]}} · {% endif %}{{grades[selected_grade]}} · {{grade_games|length}} 个游戏</span>
     </div>
+    {% if selected_edition %}
+    <nav class="edition-tabs" aria-label="选择教材版本">{% for id, label in site.editions.items() %}
+      <a href="{{url_for('home', edition=id, year=selected_year, term=selected_term)}}#games-heading"{% if id==selected_edition %} class="on" aria-current="true"{% endif %}>{{label}}</a>{% endfor %}
+    </nav>
+    {% endif %}
     <nav class="grade-tabs" aria-label="选择年级和学期">
       <div class="year-tabs">{% for year in range(1,7) %}
-        <a href="{{url_for('home', year=year, term=selected_term)}}#games-heading"{% if year==selected_year %} class="on" aria-current="true"{% endif %}>{{grade_names[year-1]}}年级</a>{% endfor %}
+        <a href="{{url_for('home', year=year, term=selected_term, **tab_args)}}#games-heading"{% if year==selected_year %} class="on" aria-current="true"{% endif %}>{{grade_names[year-1]}}年级</a>{% endfor %}
       </div>
       <div class="term-tabs">{% for term, label in ((1,'上册'),(2,'下册')) %}
-        <a href="{{url_for('home', year=selected_year, term=term)}}#games-heading"{% if term==selected_term %} class="on" aria-current="true"{% endif %}>{{label}}</a>{% endfor %}
+        <a href="{{url_for('home', year=selected_year, term=term, **tab_args)}}#games-heading"{% if term==selected_term %} class="on" aria-current="true"{% endif %}>{{label}}</a>{% endfor %}
       </div>
     </nav>
     {% block before_games %}{% endblock %}
@@ -79,26 +100,26 @@
       </div>
     {% else %}
       {% if license %}<p class="hint">已授权组：{{group_labels(license_group_ids(license.id))|join("、")}}</p>{% endif %}
+      {% if units %}{% for unit in units %}
+        <h3>{{unit.unit}}</h3>
+        {% if unit.games %}
+        <div class="game-grid{{home.grid}}">
+          {% for id in unit.games %}
+            {{game_card(id)}}
+          {% endfor %}
+        </div>
+        {% else %}
+        <p class="hint unit-empty">这个单元的游戏正在准备中。</p>
+        {% endif %}
+      {% endfor %}{% else %}
       {% for group in groups_for_grade(selected_grade) %}
         <h3>{{group.name}} · {{group_games(group.id)|length}} 个游戏</h3>
         <div class="game-grid{{home.grid}}">
           {% for id in group_games(group.id) %}
-            {% set name=games[id] %}
-            <article class="game-card">
-              <div class="game-top">
-                <span class="game-icon{{home.icon_class}}" aria-hidden="true">{{home.icons[id]|safe}}</span><span class="game-number">{{'%02d'|format(grade_games.index(id)+1)}}</span>
-              </div>
-              <h3>{{name}}</h3>
-              <p>
-                {{home.descriptions[id]}}
-              </p>
-              <div class="card-bottom">
-                {% if license and id in unlocked %}<a class="game-link" href="{{url_for('game_page',game=id)}}"{{' data-secure' if id in home.secure}}>开始游戏<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>{% elif id not in trials_used %}<a class="game-link trial-link" href="{{url_for('game_page',game=id)}}"{{' data-secure' if id in home.secure}}>免费试玩一局<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>{% else %}<span class="locked"><svg aria-hidden="true"><use href="#i-lock"/></svg>试玩已结束</span><button type="button" class="text-button inline-link" data-contact>获取授权码</button>{% endif %}
-              </div>
-            </article>
+            {{game_card(id)}}
           {% endfor %}
         </div>
-        {% endfor %}{% endif %}
+        {% endfor %}{% endif %}{% endif %}
       </section>
   </div>
       <script>

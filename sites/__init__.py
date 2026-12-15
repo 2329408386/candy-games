@@ -1,3 +1,4 @@
+import json
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -17,12 +18,21 @@ class Site:
     url: str = "/"
     emoji: str = ""
     legacy_html_routes: bool = False
-    game_grades: dict = field(default_factory=dict)
+    game_grades: dict = field(default_factory=dict)  # each game's home term: the groups it may join in the admin
+    # Textbook editions (key -> name, the default first). A site with editions has units.json: edition -> term -> its
+    # units in textbook order with their games. A game may be on both editions' pages and in several terms.
+    editions: dict = field(default_factory=dict)
     kind: str = "games"  # "games" (the game sites) or "workbench" (语文老师工作台, core/essay)
 
     def __post_init__(self):
         if not self.game_grades:
             object.__setattr__(self, "game_grades", {game: "g3-t1" for game in self.games})
+        units = json.loads((ROOT / self.key / "units.json").read_text(encoding="utf-8")) if self.editions else {}
+        object.__setattr__(self, "units", units)
+
+    def page_games(self, edition, grade):
+        """The games of one edition's page for a term, in unit order, each once."""
+        return list(dict.fromkeys(g for unit in self.units[edition][grade] for g in unit["games"]))
 
     @property
     def game_root(self):
@@ -287,6 +297,7 @@ MATH = Site(
     emoji="✏️",
     cookie_name="math_session",
     secret_env="MATH_SECRET",
+    editions={"bsd": "北师大版", "rj": "人教版"},
     games={
         "conversion": "单位换算PK",
         "mental": "口算PK",
@@ -457,7 +468,7 @@ MATH = Site(
         "discount": "discount-tax.html",
         "journey": "meet-chase.html",
     },
-    # Grouped by term (一上, 一下, 二上, 二下, 三上, 三下, 四上, 四下, 五上, 五下, 六上, 六下): the home page shows one term at a time.
+    # Home terms, for the admin's groups. What the home page shows, and in which order, is in units.json.
     game_grades={
         **{g: "g1-t2" for g in ("tangram", "breakten", "chart100", "oral100", "vertical", "partwhole", "rmb")},
         **{g: "g1-t1" for g in ("lineup", "bonds", "solids", "teens", "maketen")},

@@ -27,6 +27,9 @@
 .home .section-heading{margin:44px 0 18px;align-items:flex-end}
 .home #games-heading{font-size:28px;font-weight:800;letter-spacing:.5px;margin-bottom:2px;scroll-margin-top:20px}
 .home .section-heading .count-label{padding:6px 16px;border-radius:999px;background:var(--tint);color:var(--green-dark);font-weight:650;white-space:nowrap}
+.home .edition-tabs{display:flex;width:fit-content;gap:4px;margin:0 0 12px;padding:5px;border-radius:16px;background:var(--tint)}
+.home .edition-tabs a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 26px;border-radius:12px;color:var(--green-dark);font-size:16px;font-weight:700;white-space:nowrap}
+.home .edition-tabs a.on{background:var(--white);box-shadow:0 4px 12px #344b3820}
 .home .grade-tabs{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;margin:0 0 24px}
 .home .year-tabs,.home .term-tabs{display:flex;gap:4px;padding:5px;border:1px solid var(--line);border-radius:999px;background:var(--white)}
 .home .grade-tabs a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 20px;border-radius:999px;color:var(--muted);font-size:15px;font-weight:650;white-space:nowrap;transition:background .15s,color .15s}
@@ -46,6 +49,7 @@
 .home section[aria-labelledby]>h3::before{content:'';width:6px;height:18px;border-radius:3px;background:var(--green)}
 .home section[aria-labelledby]>h3::after{content:'';flex:1;height:1px;background:var(--line)}
 .home section[aria-labelledby]>.hint{margin:0 0 4px}
+.home section[aria-labelledby]>.unit-empty{margin:0 0 8px;padding:14px 18px;border:1px dashed var(--line);border-radius:16px}
 
 /* game cards: six icon colours in turn, the bottom link is a full-width button */
 .home .game-card{--c-bg:#e8f0df;--c-fg:#5f7f4f;overflow:hidden;border-color:var(--line);border-radius:24px;padding:22px 20px 20px;box-shadow:0 2px 0 #344b380a;transition:transform .18s,box-shadow .18s,border-color .18s}
@@ -87,6 +91,7 @@
 .home .activate-panel{padding:18px;border-radius:20px}
 .home .section-heading{margin:32px 0 14px;align-items:flex-start;flex-direction:column;gap:10px}
 .home #games-heading{font-size:24px}
+.home .edition-tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}
 .home .grade-tabs{margin-bottom:20px}
 .home .year-tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%;border-radius:24px}
 .home .term-tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}

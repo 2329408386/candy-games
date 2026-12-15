@@ -28,6 +28,21 @@ def term_games(site, grade="g3-t1"):
     return [g for g in SITES[site].games if SITES[site].game_grades[g] == grade]
 
 
+def page_games(site, grade="g3-t1", edition=None):
+    """The games of a term's page: by unit on a site with textbook editions, else the term's games."""
+    if not SITES[site].editions:
+        return term_games(site, grade)
+    return SITES[site].page_games(edition or next(iter(SITES[site].editions)), grade)
+
+
+def opened_games(site, grade="g3-t1"):
+    """What a term's A组 opens: its own games and, on a site with editions, every game of both pages."""
+    found = set(term_games(site, grade))
+    for edition in SITES[site].editions:
+        found |= set(page_games(site, grade, edition))
+    return [g for g in SITES[site].games if g in found]
+
+
 def licensed(client, game):
     """True when the game page is the licensed one (session guard), not the free trial or the locked page."""
     r = client.get("/games/" + game)
@@ -38,13 +53,13 @@ def test_home_lists_all_games_and_prefixed_urls(client, site):
     r = client.get("/")
     assert r.status_code == 200
     html = r.get_data(as_text=True)
-    for game in term_games(site):
+    for game in page_games(site):
         assert SITES[site].games[game] in html
     other_terms = sorted({g for g in SITES[site].game_grades.values() if g != "g3-t1"})
     for grade in other_terms:
         year, term = grade[1], grade[-1]
         later = client.get(f"/?year={year}&term={term}").get_data(as_text=True)
-        assert all(SITES[site].games[g] in later for g in term_games(site, grade)), grade
+        assert all(SITES[site].games[g] in later for g in page_games(site, grade)), grade
     if site != "chinese":
         prefix = PREFIX[site]
         assert not re.search(r'(?:href|action)="/(?:admin|api|games|static)', html)
@@ -65,7 +80,7 @@ def test_activation_unlocks_games_and_guard_uses_site_urls(client, site):
     r = client.activate(KEYS[site].lower()[:4] + "-" + KEYS[site][4:])
     assert r.status_code == 200, r.get_data(as_text=True)
     body = r.get_json()
-    assert body["games"] == term_games(site) and body["group_scopes"] == [
+    assert body["games"] == opened_games(site) and body["group_scopes"] == [
         {"id": "g3-t1-a", "grade": "g3-t1", "name": "A组"}
     ]
     page = client.get("/games/" + game)
@@ -155,7 +170,7 @@ def test_group_permissions_follow_moves(admin, site, db):
     admin.post("/admin/groups", {"action": "move", "grade": "g3-t1", "game": moved, "group": bid})
     assert not licensed(user, moved) and licensed(user, games[0])
     admin.post("/admin/licenses/1/groups", {"groups": ["g3-t1-a", bid]})
-    assert user.get("/api/session").get_json()["games"] == games
+    assert user.get("/api/session").get_json()["games"] == opened_games(site)
     admin.post("/admin/licenses/1/groups", {"groups": [bid]})
     assert not licensed(user, games[0]) and licensed(user, moved)
     admin.post("/admin/groups", {"action": "move", "grade": "g3-t1", "game": moved, "group": "g4-t1-a"})
@@ -303,7 +318,7 @@ def start_trial(client, game):
 
 
 def test_free_trial_is_one_round_per_game(client, site):
-    games = term_games(site)
+    games = page_games(site)
     game = games[0]
     html = client.get("/").get_data(as_text=True)
     assert html.count("trial-link") == len(games) and "试玩已结束" not in html
@@ -459,3 +474,85 @@ def test_miniprogram_shows_wechat_id_instead_of_qr(client):
     assert "扫码获取授权码" not in html
     # The teachers' workbench is not part of the mini program, so its footer link is hidden there.
     assert "/workspace/chinese/" in plain and "/workspace/chinese/" not in html
+
+
+def card_ids(html):
+    """The games of the home page in page order (trial or licensed links)."""
+    return re.findall(r'class="game-link[^"]*" href="/math/games/([\w-]+)\?edition=', html)
+
+
+def test_math_units_cover_every_game_and_term():
+    from core.app import GRADES
+
+    math = SITES["math"]
+    assert list(math.units) == list(math.editions) == ["bsd", "rj"]
+    placed = set()
+    for edition, terms in math.units.items():
+        assert list(terms) == list(GRADES), edition
+        for grade, units in terms.items():
+            titles = [u["unit"] for u in units]
+            assert len(titles) == len(set(titles)), (edition, grade)
+            for unit in units:
+                assert len(unit["games"]) == len(set(unit["games"])) and set(unit["games"]) <= set(math.games), unit
+                placed |= set(unit["games"])
+    assert placed == set(math.games), "every game is on some page"
+    assert not SITES["chinese"].units and not SITES["english"].units
+
+
+@pytest.mark.parametrize("edition", ["bsd", "rj"])
+def test_math_home_shows_units_in_textbook_order(edition):
+    from core.app import GRADES
+
+    math = SITES["math"]
+    for grade in GRADES:
+        html = SiteClient("math").get(f"/?edition={edition}&year={grade[1]}&term={grade[-1]}").get_data(as_text=True)
+        units = math.units[edition][grade]
+        assert card_ids(html) == [g for u in units for g in u["games"]], grade
+        spots = [html.index(f"<h3>{u['unit']}</h3>") for u in units]
+        assert spots == sorted(spots), grade
+        assert f"{math.editions[edition]} · {GRADES[grade]} · {len(math.page_games(edition, grade))} 个游戏" in html
+
+
+def test_math_edition_is_remembered():
+    c = SiteClient("math")
+    on = lambda html: re.search(r'edition=(\w+)&amp;year=\d&amp;term=\d#games-heading" class="on"', html)[1]
+    assert on(c.get("/").get_data(as_text=True)) == "bsd", "the first edition until one is picked"
+    assert on(c.get("/?edition=rj").get_data(as_text=True)) == "rj"
+    assert on(c.get("/?year=5&term=2").get_data(as_text=True)) == "rj"
+    assert on(c.get("/?edition=nope").get_data(as_text=True)) == "rj"
+    for other in ("chinese", "english"):
+        assert "edition-tabs" not in SiteClient(other).get("/?edition=rj").get_data(as_text=True)
+
+
+def test_math_start_page_names_the_edition_and_term_of_the_link():
+    c = SiteClient("math")
+    label = lambda query: re.search(r'"grade": "([^"]+)"', c.get("/games/fracdiv" + query).get_data(as_text=True))[1]
+    assert label("?edition=bsd&grade=g5-t2") == "北师大版 · 五年级下册"
+    assert label("?edition=rj&grade=g6-t1") == "人教版 · 六年级上册"
+    assert label("") == label("?edition=rj&grade=g5-t2") == label("?edition=x&grade=y") == "六年级上册"
+
+
+def test_math_a_group_opens_both_editions_but_not_other_groups(db):
+    """一码通两版: 三上 A组 opens both 三上 pages; games the admin sells in 三上 B组 stay with B组."""
+    db.execute("INSERT INTO game_groups VALUES('math','g3-t1-b','g3-t1','B组',1)")
+    db.execute("UPDATE game_memberships SET group_id='g3-t1-b' WHERE site='math' AND game IN ('shop','angles')")
+    db.commit()
+    try:
+        c = SiteClient("math")
+        assert c.activate().status_code == 200
+        games = set(c.get("/api/session").get_json()["games"])
+        assert games == set(opened_games("math")) - {"shop", "angles"}
+        assert "tally" in games, "a 三下 game on the 北师大版 三上 page"
+        assert licensed(c, "tally") and not licensed(c, "shop") and not licensed(c, "div1")
+        # B组 alone opens only its own games; another term's A组 opens the shared game, wherever its home group is.
+        db.execute("UPDATE license_groups SET group_id='g3-t1-b' WHERE site='math' AND license_id=1")
+        db.commit()
+        assert set(c.get("/api/session").get_json()["games"]) == {"shop", "angles"}
+        db.execute("UPDATE license_groups SET group_id='g2-t2-a' WHERE site='math' AND license_id=1")
+        db.commit()
+        assert "angles" in c.get("/api/session").get_json()["games"]
+    finally:
+        db.execute("UPDATE license_groups SET group_id='g3-t1-a' WHERE site='math' AND license_id=1")
+        db.execute("UPDATE game_memberships SET group_id='g3-t1-a' WHERE group_id='g3-t1-b'")
+        db.execute("DELETE FROM game_groups WHERE id='g3-t1-b'")
+        db.commit()

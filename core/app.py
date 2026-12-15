@@ -153,15 +153,20 @@ def games_for_grades(scopes):
 
 
 def allowed_games(row):
-    return ordered_games(
-        {
-            r[0]
-            for r in db().execute(
-                "SELECT m.game FROM license_groups lg JOIN game_memberships m ON m.site=lg.site AND m.group_id=lg.group_id WHERE lg.site=? AND lg.license_id=?",
-                (site().key, row["id"]),
-            )
-        }
-    )
+    """The games of the license's groups. On a site with textbook editions, a term's A组 also opens every game on that
+    term's pages (all editions), except games the admin keeps in another group of the same term (sold separately)."""
+    held = set(license_group_ids(row["id"]))
+    group_of = dict(db().execute("SELECT game,group_id FROM game_memberships WHERE site=?", (site().key,)).fetchall())
+    found = {game for game, gid in group_of.items() if gid in held}
+    catalog = group_map()
+    for grade in GRADES if site().editions else ():
+        if grade + "-a" not in held:
+            continue
+        for edition in site().editions:
+            for game in site().page_games(edition, grade):
+                if game not in group_of or catalog[group_of[game]]["grade"] != grade:
+                    found.add(game)
+    return ordered_games(found)
 
 
 def license_grades(lid):
@@ -476,6 +481,27 @@ def picked_term():
     return (year if year in range(1, 7) else 3), (term if term in (1, 2) else 1)
 
 
+def picked_edition():
+    """The textbook edition of ?edition=, else the one this browser picked last, else the site's first; None without any."""
+    editions = site().editions
+    if not editions:
+        return None
+    picked = request.args.get("edition")
+    if picked in editions:
+        if session.get("edition") != picked:
+            session["edition"] = picked
+        return picked
+    return session["edition"] if session.get("edition") in editions else next(iter(editions))
+
+
+def grade_label(game):
+    """The term shown on a game's start page: the home page's links say which edition and term they were on."""
+    edition, grade = request.args.get("edition"), request.args.get("grade")
+    if edition in site().editions and grade in GRADES and game in site().page_games(edition, grade):
+        return f"{site().editions[edition]} · {GRADES[grade]}"
+    return GRADES[site().game_grades[game]]
+
+
 _files = {}
 
 
@@ -712,14 +738,17 @@ def register_public(app):
         row = current()
         year, term = picked_term()
         grade = f"g{year}-t{term}"
+        edition = picked_edition()
         return render_template(
             "home.html",
+            selected_edition=edition,
+            units=site().units[edition][grade] if edition else None,
             license=row,
             device_count=device_count(row["id"]) if row else 0,
             selected_year=year,
             selected_term=term,
             selected_grade=grade,
-            grade_games=games_for_grades([grade]),
+            grade_games=site().page_games(edition, grade) if edition else games_for_grades([grade]),
             unlocked=allowed_games(row) if row else [],
             trials_used=trials_used(),
         )
@@ -733,7 +762,7 @@ def register_public(app):
     def game_page(game):
         if game not in site().games:
             abort(404)
-        page = {"grade": GRADES[site().game_grades[game]], "trial": None}
+        page = {"grade": grade_label(game), "trial": None}
         if current(game):
             extra = GUARD.replace("SESSION_URL", url_for("status", game=game)).replace("HOME_URL", url_for("home"))
             # Solo rounds report their score for the class rankings (core/social.py).

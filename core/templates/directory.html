@@ -21,6 +21,12 @@
             <div class="toolbar">
               <strong>{{'上册' if term==1 else '下册'}}</strong><span class="tag">{{(items|length) ~ ' 个游戏' if items else '待上线'}}</span>
             </div>
+            {% for edition, label in site.editions.items() %}
+              <h3>{{label}}</h3>
+              {% for unit in site.units[edition][grade] %}
+                <p class="directory-game"><span class="muted">{{unit.unit}}：</span>{% for id in unit.games %}{{games[id]}}{{'、' if not loop.last}}{% else %}准备中{% endfor %}</p>
+              {% endfor %}
+            {% endfor %}
             {% for group in groups_for_grade(grade) %}
               <h3>{{group.name}}</h3>
               {% for id in group_games(group.id) %}
