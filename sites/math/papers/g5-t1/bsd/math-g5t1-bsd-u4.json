@@ -1,0 +1,356 @@
+{
+ "id": "math-g5t1-bsd-u4",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 4,
+ "title": "五年级上册 第四单元 多边形的面积 自测卷",
+ "unitName": "多边形的面积",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1.1",
+     "type": "fill",
+     "text": "一个平行四边形的底是 8 厘米，高是 5 厘米，面积是[0]平方厘米；与它等底等高的三角形面积是[1]平方厘米。",
+     "answers": [
+      [
+       "40"
+      ],
+      [
+       "20"
+      ]
+     ],
+     "explanation": "平行四边形面积＝底×高＝8×5＝40；等底等高的三角形面积是它的一半，40÷2＝20。",
+     "score": 3
+    },
+    {
+     "id": "1.2",
+     "type": "fill",
+     "text": "一个三角形的面积是 24 平方米，底是 8 米，高是[0]米。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "explanation": "三角形的高＝面积×2÷底＝24×2÷8＝6（米）。",
+     "score": 3
+    },
+    {
+     "id": "1.3",
+     "type": "fill",
+     "text": "一个梯形的上底是 4 分米，下底是 6 分米，高是 5 分米，面积是[0]平方分米。",
+     "answers": [
+      [
+       "25"
+      ]
+     ],
+     "explanation": "(4＋6)×5÷2＝25（平方分米）。",
+     "score": 3
+    },
+    {
+     "id": "1.4",
+     "type": "fill",
+     "text": "把一个平行四边形剪拼成一个长方形，长方形的长相当于平行四边形的[0]，宽相当于平行四边形的[1]。",
+     "answers": [
+      [
+       "底"
+      ],
+      [
+       "高"
+      ]
+     ],
+     "explanation": "沿高剪开再拼，面积不变，长方形的长就是底，宽就是高，所以平行四边形面积＝底×高。",
+     "score": 3
+    },
+    {
+     "id": "1.5",
+     "type": "fill",
+     "text": "两个完全一样的梯形可以拼成一个[0]。",
+     "answers": [
+      [
+       "平行四边形"
+      ]
+     ],
+     "explanation": "把其中一个梯形倒过来和另一个拼，可以拼成平行四边形，所以梯形面积要除以 2。",
+     "score": 3
+    },
+    {
+     "id": "1.6",
+     "type": "fill",
+     "text": "一个三角形和一个平行四边形的底相等、面积也相等，平行四边形的高是 6 厘米，三角形的高是[0]厘米。",
+     "answers": [
+      [
+       "12"
+      ]
+     ],
+     "explanation": "面积和底都相等时，三角形的高是平行四边形高的 2 倍：6×2＝12（厘米）。",
+     "score": 3
+    },
+    {
+     "id": "1.7",
+     "type": "fill",
+     "text": "一个直角三角形的三条边分别是 6 厘米、8 厘米、10 厘米，它的面积是[0]平方厘米，斜边上的高是[1]厘米。",
+     "answers": [
+      [
+       "24"
+      ],
+      [
+       "4.8"
+      ]
+     ],
+     "explanation": "两条直角边互为底和高：6×8÷2＝24；斜边上的高＝24×2÷10＝4.8（厘米）。",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2.1",
+     "type": "judge",
+     "prompt": "等底等高的两个三角形，面积一定相等。",
+     "answer": true,
+     "explanation": "三角形面积＝底×高÷2，底和高都相等，面积就相等。",
+     "score": 2
+    },
+    {
+     "id": "2.2",
+     "type": "judge",
+     "prompt": "面积相等的两个三角形一定能拼成一个平行四边形。",
+     "answer": false,
+     "explanation": "要完全一样的两个三角形才能拼成平行四边形，面积相等不一定形状相同。",
+     "score": 2
+    },
+    {
+     "id": "2.3",
+     "type": "judge",
+     "prompt": "平行四边形的面积是三角形面积的 2 倍。",
+     "answer": false,
+     "explanation": "只有等底等高时才是 2 倍，少了这个条件就不对。",
+     "score": 2
+    },
+    {
+     "id": "2.4",
+     "type": "judge",
+     "prompt": "把一个长方形框架拉成平行四边形，面积变小了，周长不变。",
+     "answer": true,
+     "explanation": "四条边的长度没变，周长不变；高变短了，面积变小。",
+     "score": 2
+    },
+    {
+     "id": "2.5",
+     "type": "judge",
+     "prompt": "梯形的面积＝（上底＋下底）×高÷2。",
+     "answer": true,
+     "explanation": "两个完全一样的梯形拼成平行四边形，底是上底＋下底，再除以 2。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3.1",
+     "type": "choice",
+     "prompt": "一个平行四边形的底扩大到原来的 2 倍，高不变，它的面积（　）。",
+     "options": [
+      "扩大到原来的 2 倍",
+      "扩大到原来的 4 倍",
+      "缩小到原来的一半",
+      "不变"
+     ],
+     "answer": "扩大到原来的 2 倍",
+     "explanation": "面积＝底×高，高不变，底乘 2，面积也乘 2。",
+     "score": 2
+    },
+    {
+     "id": "3.2",
+     "type": "choice",
+     "prompt": "一个三角形的底是 a 米，高是 h 米，它的面积是（　）平方米。",
+     "options": [
+      "2×a×h",
+      "a×h",
+      "a×h÷2",
+      "a＋h÷2"
+     ],
+     "answer": "a×h÷2",
+     "explanation": "三角形面积＝底×高÷2。",
+     "score": 2
+    },
+    {
+     "id": "3.3",
+     "type": "choice",
+     "prompt": "下面图形中，面积是 12 平方厘米的是（　）。",
+     "options": [
+      "底 6 厘米、高 4 厘米的三角形",
+      "上底 2 厘米、下底 4 厘米、高 3 厘米的梯形",
+      "边长 4 厘米的正方形",
+      "底 6 厘米、高 4 厘米的平行四边形"
+     ],
+     "answer": "底 6 厘米、高 4 厘米的三角形",
+     "explanation": "6×4÷2＝12；平行四边形是 24，梯形是 9，正方形是 16。",
+     "score": 2
+    },
+    {
+     "id": "3.4",
+     "type": "choice",
+     "prompt": "用两个完全一样的直角三角形，不能拼成（　）。",
+     "options": [
+      "梯形",
+      "平行四边形",
+      "长方形",
+      "一个大三角形"
+     ],
+     "answer": "梯形",
+     "explanation": "两个完全一样的直角三角形可以拼成长方形、平行四边形或大三角形，拼不成梯形。",
+     "score": 2
+    },
+    {
+     "id": "3.5",
+     "type": "choice",
+     "prompt": "一个三角形的面积是 18 平方厘米，与它等底等高的平行四边形面积是（　）平方厘米。",
+     "options": [
+      "9",
+      "18",
+      "36",
+      "54"
+     ],
+     "answer": "36",
+     "explanation": "等底等高时平行四边形面积是三角形的 2 倍：18×2＝36。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "四、看图计算面积（单位名称不用写）",
+   "items": [
+    {
+     "id": "4.1",
+     "type": "calc",
+     "prompt": "求这个平行四边形的面积（单位：平方厘米）。",
+     "answers": [
+      "40"
+     ],
+     "explanation": "底 10 cm 对应的高是 4 cm，5 cm 是斜边不是高：10×4＝40。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 376 138\" width=\"376\" height=\"138\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"50,108 270,108 336,20 116,20\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"116\" y1=\"20\" x2=\"116\" y2=\"108\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polygon points=\"116,108 124,108 124,100 116,100\" fill=\"none\" stroke=\"#222\" stroke-width=\"1\"/><text x=\"160\" y=\"127.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">10 cm</text><text x=\"76.4\" y=\"59.6\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">5 cm</text><text x=\"122.6\" y=\"68.4\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">4 cm</text></svg>",
+     "score": 6
+    },
+    {
+     "id": "4.2",
+     "type": "calc",
+     "prompt": "求这个三角形的面积（单位：平方分米）。",
+     "answers": [
+      "84"
+     ],
+     "explanation": "底 14 dm 对应的高是 12 dm：14×12÷2＝84。",
+     "unit": "平方分米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 272 206\" width=\"272\" height=\"206\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"50,176 232,176 115,20\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"115\" y1=\"20\" x2=\"115\" y2=\"176\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polygon points=\"115,176 123,176 123,168 115,168\" fill=\"none\" stroke=\"#222\" stroke-width=\"1\"/><text x=\"141\" y=\"195.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">14 dm</text><text x=\"77.3\" y=\"91.5\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">13 dm</text><text x=\"120.2\" y=\"124\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">12 dm</text></svg>",
+     "score": 6
+    },
+    {
+     "id": "4.3",
+     "type": "calc",
+     "prompt": "求这个梯形的面积（单位：平方米）。",
+     "answers": [
+      "80"
+     ],
+     "explanation": "上底 6 m，下底 14 m，高 8 m（10 m 是腰）：(6＋14)×8÷2＝80。",
+     "unit": "平方米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 286 162\" width=\"286\" height=\"162\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"50,132 246,132 218,20 134,20\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"134\" y1=\"20\" x2=\"134\" y2=\"132\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polygon points=\"134,132 142,132 142,124 134,124\" fill=\"none\" stroke=\"#222\" stroke-width=\"1\"/><text x=\"148\" y=\"150.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">14 m</text><text x=\"176\" y=\"11.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">6 m</text><text x=\"86.4\" y=\"67.6\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">10 m</text><text x=\"139.6\" y=\"83\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">8 m</text></svg>",
+     "score": 6
+    },
+    {
+     "id": "4.4",
+     "type": "calc",
+     "prompt": "求平行四边形中阴影三角形的面积（单位：平方厘米）。",
+     "answers": [
+      "42"
+     ],
+     "explanation": "阴影三角形和平行四边形等底等高，面积是它的一半：12×7÷2＝42。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 148\" width=\"300\" height=\"148\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"50,118 218,118 260,20 92,20\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"50,118 218,118 148,20\" fill=\"#9ec5f8\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"118\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polygon points=\"190,118 198,118 198,110 190,110\" fill=\"none\" stroke=\"#222\" stroke-width=\"1\"/><text x=\"134\" y=\"134.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">12 cm</text><text x=\"195.6\" y=\"69\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">7 cm</text></svg>",
+     "score": 6
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5.1",
+     "type": "calc",
+     "prompt": "一块平行四边形菜地，底是 45 米，高是 24 米。每平方米收青菜 6 千克，这块地一共收青菜多少千克？",
+     "answers": [
+      "6480"
+     ],
+     "explanation": "先求面积 45×24＝1080（平方米），再求产量 1080×6＝6480（千克）。",
+     "unit": "千克",
+     "score": 7
+    },
+    {
+     "id": "5.2",
+     "type": "calc",
+     "prompt": "一块三角形红领巾，底是 1 米，高是 0.33 米。它的面积是多少平方米？",
+     "answers": [
+      "0.165"
+     ],
+     "explanation": "1×0.33÷2＝0.165（平方米）。",
+     "unit": "平方米",
+     "score": 7
+    },
+    {
+     "id": "5.3",
+     "type": "calc",
+     "prompt": "一条水渠的横截面是梯形，上口宽 2.4 米，渠底宽 1.6 米，深 1.5 米。这个横截面的面积是多少平方米？",
+     "answers": [
+      "3"
+     ],
+     "explanation": "上口宽和渠底宽是梯形的上底和下底，深是高：(2.4＋1.6)×1.5÷2＝3（平方米）。",
+     "unit": "平方米",
+     "score": 7
+    },
+    {
+     "id": "5.4",
+     "type": "calc",
+     "prompt": "做一块三角形交通标志牌，底是 60 厘米，高是 40 厘米。每平方米铁皮 50 元，做这块标志牌的铁皮要多少元？",
+     "answers": [
+      "6"
+     ],
+     "explanation": "面积：60×40÷2＝1200（平方厘米）＝0.12（平方米）；0.12×50＝6（元）。",
+     "unit": "元",
+     "score": 7
+    },
+    {
+     "id": "5.5",
+     "type": "calc",
+     "prompt": "一个梯形的面积是 54 平方厘米，上底是 7 厘米，下底是 11 厘米。它的高是多少厘米？",
+     "answers": [
+      "6"
+     ],
+     "explanation": "高＝面积×2÷(上底＋下底)＝54×2÷18＝6（厘米）。",
+     "unit": "厘米",
+     "score": 7
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "考第四单元 多边形的面积：认识底和高，平行四边形、三角形、梯形的面积公式及逆用，等底等高的关系。",
+   "图中 cm 即厘米、dm 即分米、m 即米；图里标出的高用虚线和直角符号表示，图形按比例画出，数据互相吻合。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书 数学》五年级上册、下册目录（单元与课题），以 sites/math/units.json 的北师大版单元为准",
+   "本站数学题库（sites/math/banks/ 与 docs/math/*题库.md）中对应知识点",
+   "题目、情境和数据均为自编，答案由生成脚本用分数精确计算核对"
+  ]
+ }
+}

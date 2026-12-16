@@ -1,0 +1,414 @@
+{
+ "id": "math-g2t1-rj-u2",
+ "subject": "math",
+ "term": "g2-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "1～6 的表内乘法",
+ "title": "二年级上册 第二单元 1～6 的表内乘法 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "看图，每行 5 个，有 3 行。写成加法算式是 5＋5＋5＝[0]；写成乘法算式是 3×5＝[1]，也可以写成 5×[2]＝15。",
+     "answers": [
+      [
+       "15"
+      ],
+      [
+       "15"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "3 个 5 相加，可以写成 3×5 或 5×3，口诀“三五十五”。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 100\" width=\"160\" height=\"100\" font-family=\"sans-serif\"><circle cx=\"20.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"20.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"20.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/></svg>"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "4＋4＋4＋4＋4 表示[0]个[1]相加，写成乘法算式是 5×4＝[2]。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "4"
+      ],
+      [
+       "20"
+      ]
+     ],
+     "score": 6,
+     "explanation": "数一数有 5 个 4 相加，就是 5×4，口诀“四五二十”。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "在 6×3＝18 中，6 和 3 都叫作[0]，18 叫作[1]。",
+     "answers": [
+      [
+       "乘数"
+      ],
+      [
+       "积"
+      ]
+     ],
+     "score": 4,
+     "explanation": "乘号前后的两个数都叫乘数，乘得的结果叫积。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "把口诀补完整：四五[0]，三[1]十八，[2]六三十六，二五[3]。",
+     "answers": [
+      [
+       "二十"
+      ],
+      [
+       "六"
+      ],
+      [
+       "六"
+      ],
+      [
+       "一十"
+      ]
+     ],
+     "score": 8,
+     "explanation": "四五二十，三六十八，六六三十六，二五一十。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "比一比，填“＞”“＜”或“＝”：3×5[0]15，4×6[1]20，2×6[2]3×4。",
+     "answers": [
+      [
+       "＝"
+      ],
+      [
+       "＞"
+      ],
+      [
+       "＝"
+      ]
+     ],
+     "score": 6,
+     "explanation": "3×5＝15；4×6＝24，24＞20；2×6＝12，3×4＝12，相等。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "5＋5＋5 可以写成 5×3，也可以写成 3×5。",
+     "answer": true,
+     "score": 2,
+     "explanation": "3 个 5 相加，两个乘数交换位置，积不变。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "2＋2＋2＋3 可以写成 2×4。",
+     "answer": false,
+     "score": 2,
+     "explanation": "加数不全相同，不能直接写成 2×4；2×4＝8，而 2＋2＋2＋3＝9。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "4×1 和 4＋1 的得数相同。",
+     "answer": false,
+     "score": 2,
+     "explanation": "4×1＝4，4＋1＝5，得数不同。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "用口诀“三四十二”可以算 3×4，也可以算 4×3。",
+     "answer": true,
+     "score": 2,
+     "explanation": "一句口诀可以算两道乘法算式（两个乘数相同时只算一道）。"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "和 3×4 的得数相同的算式是哪一个？",
+     "options": [
+      "3＋4",
+      "4＋4＋4＋4",
+      "3×3",
+      "4×3"
+     ],
+     "answer": "4×3",
+     "score": 3,
+     "explanation": "交换乘数位置积不变，4×3＝12；3＋4＝7，4＋4＋4＋4＝16，3×3＝9。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "计算 5×6，用哪句口诀？",
+     "options": [
+      "六六三十六",
+      "四五二十",
+      "五六三十",
+      "五五二十五"
+     ],
+     "answer": "五六三十",
+     "score": 3,
+     "explanation": "5×6 用口诀“五六三十”。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "每盒有 5 支铅笔，4 盒一共有多少支？列式正确的是哪一个？",
+     "options": [
+      "4＋4",
+      "5×4",
+      "5＋4",
+      "5×5"
+     ],
+     "answer": "5×4",
+     "score": 3,
+     "explanation": "求 4 个 5 是多少，用乘法：5×4＝20（支）。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "3×5＋5 的得数和下面哪个算式的得数相同？",
+     "options": [
+      "4×5",
+      "3×6",
+      "5×3",
+      "3×5＋1"
+     ],
+     "answer": "4×5",
+     "score": 3,
+     "explanation": "3 个 5 再加 1 个 5，就是 4 个 5：3×5＋5＝20，4×5＝20。"
+    }
+   ]
+  },
+  {
+   "title": "四、算一算",
+   "instruction": "先口算，再算乘加、乘减（先算乘法，再算加减）。",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "3×4＝",
+     "answers": [
+      "12"
+     ],
+     "score": 1,
+     "explanation": "口诀“三四十二”，3×4＝12。"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "5×6＝",
+     "answers": [
+      "30"
+     ],
+     "score": 1,
+     "explanation": "口诀“五六三十”，5×6＝30。"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "2×6＝",
+     "answers": [
+      "12"
+     ],
+     "score": 1,
+     "explanation": "口诀“二六十二”，2×6＝12。"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "4×4＝",
+     "answers": [
+      "16"
+     ],
+     "score": 1,
+     "explanation": "口诀“四四十六”，4×4＝16。"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "6×1＝",
+     "answers": [
+      "6"
+     ],
+     "score": 1,
+     "explanation": "口诀“一六得六”，6×1＝6。"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "3×6＝",
+     "answers": [
+      "18"
+     ],
+     "score": 1,
+     "explanation": "口诀“三六十八”，3×6＝18。"
+    },
+    {
+     "id": "4-7",
+     "type": "calc",
+     "prompt": "3×5＋6＝",
+     "answers": [
+      "21"
+     ],
+     "score": 2,
+     "explanation": "先算3×5＝15，再算15＋6＝21。"
+    },
+    {
+     "id": "4-8",
+     "type": "calc",
+     "prompt": "4×6－4＝",
+     "answers": [
+      "20"
+     ],
+     "score": 2,
+     "explanation": "先算4×6＝24，再算24－4＝20。"
+    },
+    {
+     "id": "4-9",
+     "type": "calc",
+     "prompt": "5×5＋5＝",
+     "answers": [
+      "30"
+     ],
+     "score": 2,
+     "explanation": "先算5×5＝25，再算25＋5＝30。"
+    }
+   ]
+  },
+  {
+   "title": "五、看图填一填",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "text": "图中有[0]个 4，一共有[1]个圆点，计算时用口诀“[2]”。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "20"
+      ],
+      [
+       "四五二十"
+      ]
+     ],
+     "score": 4,
+     "explanation": "每个圈里有 4 个，有 5 个圈，就是 5 个 4：4×5＝20，口诀“四五二十”。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 386 76\" width=\"386\" height=\"76\" font-family=\"sans-serif\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"50\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"26\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"82\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"102\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"126\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"102\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><circle cx=\"126\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"158\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"202\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"178\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><circle cx=\"202\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"234\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"278\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"254\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><circle cx=\"278\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"310\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"354\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"330\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><circle cx=\"354\" cy=\"50\" r=\"9\" fill=\"#e53935\"/></svg>"
+    },
+    {
+     "id": "5-2",
+     "type": "choice",
+     "prompt": "哪个算式能表示图中一共有几个圆点？",
+     "options": [
+      "2＋6",
+      "6×6",
+      "2×2",
+      "2×6"
+     ],
+     "answer": "2×6",
+     "score": 4,
+     "explanation": "有 2 行，每行 6 个，是 2 个 6：2×6＝12。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 70\" width=\"190\" height=\"70\" font-family=\"sans-serif\"><circle cx=\"20.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"170.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"20.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"170.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "每盘放 6 个桃，4 盘一共放了多少个桃？",
+     "answers": [
+      "24"
+     ],
+     "unit": "个",
+     "score": 6,
+     "explanation": "求 4 个 6 是多少，用乘法：6×4＝24（个）。"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "每本练习本 2 元，小红买了 5 本，一共要付多少元？",
+     "answers": [
+      "10"
+     ],
+     "unit": "元",
+     "score": 6,
+     "explanation": "求 5 个 2 是多少，用乘法：2×5＝10（元）。"
+    },
+    {
+     "id": "6-3",
+     "type": "calc",
+     "prompt": "礼堂里有 4 排座位，每排 6 个，又加了 3 个座位。现在一共有多少个座位？",
+     "answers": [
+      "27"
+     ],
+     "unit": "个",
+     "score": 6,
+     "explanation": "先算 4 排有 6×4＝24（个），再加上 3 个：6×4＋3＝27（个）。"
+    },
+    {
+     "id": "6-4",
+     "type": "calc",
+     "prompt": "小华有 3 盒彩笔，每盒 6 支，送给同学 5 支，还剩多少支？",
+     "answers": [
+      "13"
+     ],
+     "unit": "支",
+     "score": 6,
+     "explanation": "先算一共有 6×3＝18（支），再减去送出的 5 支：6×3－5＝13（支）。"
+    },
+    {
+     "id": "6-5",
+     "type": "calc",
+     "prompt": "每辆小车坐 4 人，5 辆小车坐满了，还有 2 人没坐上。一共有多少人？",
+     "answers": [
+      "22"
+     ],
+     "unit": "人",
+     "score": 6,
+     "explanation": "5 辆车坐了 4×5＝20（人），再加上没坐上的 2 人：4×5＋2＝22（人）。"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "考查乘法的意义（几个几相加）、乘法算式的读写和各部分名称、1～6 的乘法口诀、乘加乘减。",
+   "按新教材，本单元不出“倍”（倍在二年级下册“数量间的乘除关系”）。"
+  ],
+  "sources": [
+   "人教版（2024）二年级上册数学目录：仓库 sites/math/units.json（rj / g2-t1）",
+   "知识点：NAS 数学/二年级上册《26秋二年级上册重点知识必备课课贴》，经仓库题库 sites/math/banks 与 docs/math/*题库.md 整理",
+   "题目全部自编，情境虚构"
+  ]
+ }
+}

@@ -72,7 +72,7 @@ def test_ways_in_are_quiet():
     teacher = signed_in("teacher").get("/teacher/").get_data(as_text=True)
     assert 'href="/workspace/chinese/teacher/feedback"' in teacher
     game = signed_in("chinese")
-    assert "/feedback" not in game.get("/").get_data(as_text=True)  # only at the bottom of 我的
+    assert "/feedback" not in game.get("/mistakes").get_data(as_text=True)  # only at the bottom of 我的
     assert 'href="/feedback"' in game.get("/me").get_data(as_text=True)
 
 

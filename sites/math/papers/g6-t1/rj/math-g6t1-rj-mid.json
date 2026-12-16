@@ -1,0 +1,507 @@
+{
+ "id": "math-g6t1-rj-mid",
+ "subject": "math",
+ "term": "g6-t1",
+ "edition": "rj",
+ "kind": "mid",
+ "title": "六年级上册 期中自测卷",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "教室里小明的位置是(3,4)，坐在他正后面一个座位的小红，位置是[0]。（行从前往后数）",
+     "answers": [
+      [
+       "(3,5)",
+       "3,5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "同一列，列数不变；往后一行，行数加1。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "3/5的倒数是[0]；[1]的倒数是0.25。",
+     "answers": [
+      [
+       "5/3",
+       "1又2/3"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "0.25=1/4，1/4的倒数是4。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "24的5/6是[0]；[1]的3/4是24。",
+     "answers": [
+      [
+       "20"
+      ],
+      [
+       "32"
+      ]
+     ],
+     "score": 2,
+     "explanation": "24×5/6=20；24÷3/4=32。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "1/4小时=[0]分；3/5吨=[1]千克。",
+     "answers": [
+      [
+       "15"
+      ],
+      [
+       "600"
+      ]
+     ],
+     "score": 2,
+     "explanation": "60×1/4=15，1000×3/5=600。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "在括号里填“>”“<”或“=”：8/9÷5/4[0]8/9；8/9×5/4[1]8/9。",
+     "answers": [
+      [
+       "<"
+      ],
+      [
+       ">"
+      ]
+     ],
+     "score": 2,
+     "explanation": "除以大于1的数商变小，乘大于1的数积变大。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "一项工作，甲单独做8天完成，乙单独做12天完成，两人每天合做完成这项工作的[0]。",
+     "answers": [
+      [
+       "5/24"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1/8+1/12=3/24+2/24=5/24。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "学校在小区南偏东35°方向2千米处，那么小区在学校[0]偏[1]35°方向2千米处。",
+     "answers": [
+      [
+       "北"
+      ],
+      [
+       "西"
+      ]
+     ],
+     "score": 2,
+     "explanation": "观测点交换，方向相反，角度、距离不变。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "一个数的3/4是3/8，这个数的2倍是[0]。",
+     "answers": [
+      [
+       "1"
+      ]
+     ],
+     "score": 2,
+     "explanation": "这个数：3/8÷3/4=1/2，1/2×2=1。"
+    },
+    {
+     "id": "1-9",
+     "type": "fill",
+     "text": "正方形ABCD的三个顶点是A(1,1)、B(4,1)、C(4,4)，顶点D的位置是[0]。",
+     "answers": [
+      [
+       "(1,4)",
+       "1,4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "D和A同一列，和C同一行。"
+    },
+    {
+     "id": "1-10",
+     "type": "fill",
+     "text": "一根绳子长4/5米。如果剪去1/4米，还剩[0]米；如果剪去它的1/4，还剩[1]米。",
+     "answers": [
+      [
+       "11/20"
+      ],
+      [
+       "3/5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "剪去1/4米：4/5-1/4=11/20（米）；剪去它的1/4：4/5×(1-1/4)=3/5（米）。"
+    },
+    {
+     "id": "1-11",
+     "type": "fill",
+     "text": "a÷5/6=b×5/6（a、b都大于0），a[0]b（填“>”“<”或“=”）。",
+     "answers": [
+      [
+       "<"
+      ]
+     ],
+     "score": 2,
+     "explanation": "a÷5/6比a大，b×5/6比b小，它们相等，说明a<b。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "点(5,2)和点(5,8)在同一列。",
+     "answer": true,
+     "score": 2,
+     "explanation": "第一个数（列数）相同，在同一列。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "一个数除以真分数，商一定大于这个数。",
+     "answer": false,
+     "score": 2,
+     "explanation": "如果这个数是0，商还是0。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "甲比乙多1/4，那么乙就比甲少1/4。",
+     "answer": false,
+     "score": 2,
+     "explanation": "乙是4份，甲是5份；乙比甲少1份，是甲的1/5。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "两个数的乘积是1，这两个数互为倒数。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这是倒数的意义。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "3/8×4和3/8+3/8+3/8+3/8的意义相同。",
+     "answer": true,
+     "score": 2,
+     "explanation": "都表示4个3/8相加的和。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "书店在学校的北偏西40°方向，那么学校在书店的（　）方向。",
+     "options": [
+      "南偏东40°",
+      "南偏西40°",
+      "北偏东40°",
+      "南偏东50°"
+     ],
+     "answer": "南偏东40°",
+     "score": 2,
+     "explanation": "方向相反：北↔南，西↔东，角度不变。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "女生人数是男生人数的4/5，男生人数是女生人数的（　）。",
+     "options": [
+      "4/5",
+      "5/4",
+      "1/5",
+      "9/5"
+     ],
+     "answer": "5/4",
+     "score": 2,
+     "explanation": "男生5份，女生4份，男生是女生的5/4。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "一桶油重10千克，第一次用去2/5，第二次用去2/5千克。两次用去的油相比，（　）。",
+     "options": [
+      "第一次多",
+      "第二次多",
+      "一样多"
+     ],
+     "answer": "第一次多",
+     "score": 2,
+     "explanation": "第一次用去10×2/5=4（千克），第二次只用去2/5千克。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "下面各算式中，结果最大的是（　）。",
+     "options": [
+      "3/4×4/5",
+      "3/4÷4/5",
+      "3/4×1",
+      "3/4÷1"
+     ],
+     "answer": "3/4÷4/5",
+     "score": 2,
+     "explanation": "除以小于1的数，结果比3/4大；其余都不比3/4大。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "一项工作，甲单独做6小时完成，甲、乙合做4小时完成。乙单独做要（　）小时完成。",
+     "options": [
+      "12",
+      "10",
+      "2",
+      "24"
+     ],
+     "answer": "12",
+     "score": 2,
+     "explanation": "乙每小时做1/4-1/6=1/12，乙单独做要1÷1/12=12（小时）。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "口算每题1分，后4题每题4分；得数写成最简分数或整数。",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "4/9×3=",
+     "answers": [
+      "4/3",
+      "1又1/3"
+     ],
+     "score": 1,
+     "explanation": "3和9约分，得4/3。"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "3/5÷6=",
+     "answers": [
+      "1/10"
+     ],
+     "score": 1,
+     "explanation": "3/5×1/6=1/10。"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "7/8×16/21=",
+     "answers": [
+      "2/3"
+     ],
+     "score": 1,
+     "explanation": "约分后得2/3。"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "1÷4/7=",
+     "answers": [
+      "7/4",
+      "1又3/4"
+     ],
+     "score": 1,
+     "explanation": "1除以一个数，得这个数的倒数。"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "0.4×5/8=",
+     "answers": [
+      "1/4"
+     ],
+     "score": 1,
+     "explanation": "0.4=2/5，2/5×5/8=1/4。"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "9/10÷3/5=",
+     "answers": [
+      "3/2",
+      "1又1/2"
+     ],
+     "score": 1,
+     "explanation": "9/10×5/3=3/2。"
+    },
+    {
+     "id": "4-7",
+     "type": "calc",
+     "prompt": "5/7×3/8+5/7×5/8（用简便方法，写出最后得数）",
+     "answers": [
+      "5/7"
+     ],
+     "score": 4,
+     "explanation": "5/7×(3/8+5/8)=5/7×1=5/7。"
+    },
+    {
+     "id": "4-8",
+     "type": "calc",
+     "prompt": "7/15÷(4/5-2/3)（写出最后得数）",
+     "answers": [
+      "7/2",
+      "3又1/2"
+     ],
+     "score": 4,
+     "explanation": "先算括号：4/5-2/3=2/15，7/15÷2/15=7/2。"
+    },
+    {
+     "id": "4-9",
+     "type": "calc",
+     "prompt": "解方程：(1+1/4)x=40，x=",
+     "answers": [
+      "32"
+     ],
+     "score": 4,
+     "explanation": "5/4x=40，x=40÷5/4=32。"
+    },
+    {
+     "id": "4-10",
+     "type": "calc",
+     "prompt": "解方程：4/5x=12/25，x=",
+     "answers": [
+      "3/5"
+     ],
+     "score": 4,
+     "explanation": "x=12/25÷4/5=3/5。"
+    }
+   ]
+  },
+  {
+   "title": "五、操作",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "text": "看图填空：车站在广场[0]偏[1][2]°方向[3]米处；公园在广场[4]偏[5][6]°方向[7]米处。",
+     "answers": [
+      [
+       "北"
+      ],
+      [
+       "西"
+      ],
+      [
+       "45"
+      ],
+      [
+       "200"
+      ],
+      [
+       "南"
+      ],
+      [
+       "东"
+      ],
+      [
+       "60"
+      ],
+      [
+       "150"
+      ]
+     ],
+     "score": 8,
+     "explanation": "从北（南）方向线量起看偏向哪边多少度；数段数，每段50米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 324\" width=\"300\" height=\"324\"><line x1=\"150\" y1=\"18\" x2=\"150\" y2=\"282\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"18\" y1=\"150\" x2=\"282\" y2=\"150\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polygon points=\"150.0,8 144.0,22 156.0,22\" fill=\"#333\"/><text x=\"166\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">北</text><line x1=\"150\" y1=\"150\" x2=\"53.8335\" y2=\"53.8335\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"122.423\" y1=\"129.494\" x2=\"129.494\" y2=\"122.423\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"98.3812\" y1=\"105.452\" x2=\"105.452\" y2=\"98.3812\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"74.3396\" y1=\"81.4106\" x2=\"81.4106\" y2=\"74.3396\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"53.8\" cy=\"53.8\" r=\"5\" fill=\"#d9480f\"/><text x=\"39.8335\" y=\"45.8335\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">车站</text><path d=\"M150.0,120.0 A30,30 0 0 0 128.8,128.8\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"131.631\" y=\"110.654\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">45°</text><line x1=\"150\" y1=\"150\" x2=\"238.335\" y2=\"201\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"181.945\" y1=\"162.67\" x2=\"176.945\" y2=\"171.33\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"211.39\" y1=\"179.67\" x2=\"206.39\" y2=\"188.33\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"238.3\" cy=\"201.0\" r=\"5\" fill=\"#d9480f\"/><text x=\"252.335\" y=\"217\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">公园</text><path d=\"M150.0,180.0 A30,30 0 0 0 176.0,165.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"174\" y=\"196.569\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">60°</text><circle cx=\"150.0\" cy=\"150.0\" r=\"4\" fill=\"#222\"/><text x=\"142\" y=\"170\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" font-weight=\"bold\" font-family=\"sans-serif\">广场</text><line x1=\"20\" y1=\"308\" x2=\"54\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"304\" x2=\"20\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"308\" x2=\"88\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"54\" y1=\"304\" x2=\"54\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"88\" y1=\"308\" x2=\"122\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"88\" y1=\"304\" x2=\"88\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"304\" x2=\"122\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"130\" y=\"313\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">每段表示 50米</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "学校合唱队有48人，舞蹈队的人数是合唱队的3/4。舞蹈队有多少人？",
+     "answers": [
+      "36"
+     ],
+     "score": 5,
+     "explanation": "48×3/4=36（人）。",
+     "unit": "人"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "一套故事书120元，正好是一个书包价钱的4/5。一个书包多少元？",
+     "answers": [
+      "150"
+     ],
+     "score": 5,
+     "explanation": "书包价钱是单位“1”：120÷4/5=150（元）。",
+     "unit": "元"
+    },
+    {
+     "id": "6-3",
+     "type": "calc",
+     "prompt": "一条路已经修了全长的3/5，还剩600米没修。这条路全长多少米？",
+     "answers": [
+      "1500"
+     ],
+     "score": 6,
+     "explanation": "剩下的占1-3/5=2/5：600÷2/5=1500（米）。",
+     "unit": "米"
+    },
+    {
+     "id": "6-4",
+     "type": "calc",
+     "prompt": "修一条路，甲队单独修10天完成，乙队单独修15天完成。两队合修4天后，还剩全长的几分之几没修？",
+     "answers": [
+      "1/3"
+     ],
+     "score": 6,
+     "explanation": "合修每天1/10+1/15=1/6，4天修4/6=2/3，还剩1-2/3=1/3。"
+    },
+    {
+     "id": "6-5",
+     "type": "calc",
+     "prompt": "一艘轮船从港口出发，向北偏东30°方向航行，每小时行18千米，2小时后离港口多少千米？",
+     "answers": [
+      "36"
+     ],
+     "score": 4,
+     "explanation": "18×2=36（千米）。",
+     "unit": "千米"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目按人教版数学六年级上册知识点自编，非教材或练习册原题；情境、人物、数据都是虚构的。",
+   "期中卷考第一单元确定位置、第二单元分数乘法、第三单元分数除法。"
+  ],
+  "sources": [
+   "NAS 原始物料/数学/六年级上册/26秋六年级上册数学重点知识必备课课贴《人教版》.pdf（新教材各单元知识点）",
+   "仓库 sites/math/units.json（rj g6-t1 单元顺序）与对应游戏题库 sites/math/banks/*.json"
+  ]
+ }
+}

@@ -1,0 +1,377 @@
+{
+ "id": "math-g3t1-rj-mid",
+ "subject": "math",
+ "term": "g3-t1",
+ "edition": "rj",
+ "kind": "mid",
+ "title": "三年级上册 期中自测卷",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "每空 2 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "下图的物体由[0]个小正方体搭成，从前面看到[1]个正方形。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 4,
+     "explanation": "前排左边一摞 2 个、右边 1 个，后排右边还有 1 个，共 4 个；从前面看，左边 2 层，右边 1 个（后面的被挡住），共 3 个正方形。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" width=\"120\" height=\"110\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"110\" fill=\"#fff\"/><polygon points=\"60,58 74,44 100,44 86,58\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"86,84 100,70 100,44 86,58\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"58\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"20,72 34,58 60,58 46,72\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"46,98 60,84 60,58 46,72\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"72\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"46,72 60,58 86,58 72,72\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72,98 86,84 86,58 72,72\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"46\" y=\"72\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"20,46 34,32 60,32 46,46\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"46,72 60,58 60,32 46,46\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"46\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"12\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c62828\" font-weight=\"normal\">前</text></svg>",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "计算 48＋6×5 时，先算[0]法，结果是[1]。",
+     "answers": [
+      [
+       "乘"
+      ],
+      [
+       "78"
+      ]
+     ],
+     "score": 4,
+     "explanation": "先乘后加：6×5＝30，48＋30＝78。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "把 72÷9＝8，8×6＝48 合并成一个综合算式是[0]。",
+     "answers": [
+      [
+       "72÷9×6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "用 72÷9 换掉第二个算式里的 8：72÷9×6。只有乘除，从左往右算，不用加括号。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "4 分米＝[0]厘米；5000 米＝[1]千米；3 厘米 5 毫米＝[2]毫米。",
+     "answers": [
+      [
+       "40"
+      ],
+      [
+       "5"
+      ],
+      [
+       "35"
+      ]
+     ],
+     "score": 6,
+     "explanation": "4×10＝40；5000÷1000＝5；3 厘米＝30 毫米，30＋5＝35。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "填上合适的单位：一根跳绳长 2[0]；一块橡皮厚 8[1]；一座大桥长 2[2]。",
+     "answers": [
+      [
+       "米",
+       "m"
+      ],
+      [
+       "毫米",
+       "mm"
+      ],
+      [
+       "千米",
+       "公里",
+       "km"
+      ]
+     ],
+     "score": 6,
+     "explanation": "跳绳约 2 米；橡皮厚度很小用毫米；大桥很长用千米。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "比大小（填 >、< 或 =）：6 米[0]60 分米。",
+     "answers": [
+      [
+       "="
+      ]
+     ],
+     "score": 2,
+     "explanation": "1 米＝10 分米，6 米＝60 分米。",
+     "id": "1-6"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "从前面看到的形状是正方形的物体，一定是正方体。",
+     "answer": false,
+     "score": 2,
+     "explanation": "有的长方体从某一面看也是正方形，还要从别的方向看。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "计算 100－40÷4 时，要先算 100－40。",
+     "answer": false,
+     "score": 2,
+     "explanation": "先除后减：40÷4＝10，100－10＝90。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "1 米＝1000 毫米。",
+     "answer": true,
+     "score": 2,
+     "explanation": "1 米＝100 厘米＝1000 毫米。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "18÷（3×2）和 18÷3×2 的结果相同。",
+     "answer": false,
+     "score": 2,
+     "explanation": "18÷（3×2）＝18÷6＝3，18÷3×2＝6×2＝12。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "一枚 1 元硬币厚约 2 毫米。",
+     "answer": true,
+     "score": 2,
+     "explanation": "硬币很薄，约 2 毫米。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "从前面、上面、左面看都是圆的物体是（　）。",
+     "options": [
+      "圆柱",
+      "正方体",
+      "球"
+     ],
+     "answer": "球",
+     "score": 2,
+     "explanation": "球从任何方向看都是圆。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "与（25＋15）÷5 结果相同的算式是（　）。",
+     "options": [
+      "25÷5＋15",
+      "25＋15÷5",
+      "40÷5"
+     ],
+     "answer": "40÷5",
+     "score": 2,
+     "explanation": "（25＋15）÷5＝40÷5＝8；25＋15÷5＝28；25÷5＋15＝20。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "1 千米－300 米＝（　）。",
+     "options": [
+      "700 米",
+      "997 米",
+      "7 米"
+     ],
+     "answer": "700 米",
+     "score": 2,
+     "explanation": "1 千米＝1000 米，1000－300＝700（米）。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "小东骑自行车 1 小时大约行 15（　）。",
+     "options": [
+      "分米",
+      "千米",
+      "米"
+     ],
+     "answer": "千米",
+     "score": 2,
+     "explanation": "骑车 1 小时走的路较长，用千米。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的算式中，要先算加法的是（　）。",
+     "options": [
+      "30＋6×2",
+      "30×2＋6",
+      "（30＋6）×2"
+     ],
+     "answer": "（30＋6）×2",
+     "score": 2,
+     "explanation": "有小括号先算括号里的加法。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "脱式计算，每题 4 分。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "脱式计算：56－24÷8",
+     "answers": [
+      "53"
+     ],
+     "score": 4,
+     "explanation": "先除后减：24÷8＝3，56－3＝53。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：7×9－28",
+     "answers": [
+      "35"
+     ],
+     "score": 4,
+     "explanation": "先乘后减：7×9＝63，63－28＝35。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：（63＋18）÷9",
+     "answers": [
+      "9"
+     ],
+     "score": 4,
+     "explanation": "先算括号里：63＋18＝81，81÷9＝9。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：81÷9×7",
+     "answers": [
+      "63"
+     ],
+     "score": 4,
+     "explanation": "从左往右：81÷9＝9，9×7＝63。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：4×（25－17）",
+     "answers": [
+      "32"
+     ],
+     "score": 4,
+     "explanation": "先算括号里：25－17＝8，4×8＝32。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：320－（45＋75）",
+     "answers": [
+      "200"
+     ],
+     "score": 4,
+     "explanation": "先算括号里：45＋75＝120，320－120＝200。",
+     "id": "4-6"
+    }
+   ]
+  },
+  {
+   "title": "五、看图选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "左边的物体从左面看，看到的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "A",
+     "score": 6,
+     "explanation": "站在左边看，前排在右边：前排最高 2 层，右边一列 2 个；后排只有 1 个，左边一列 1 个。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 120\" width=\"344\" height=\"120\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"344\" height=\"120\" fill=\"#fff\"/><polygon points=\"80,46 94,32 120,32 106,46\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"106,72 120,58 120,32 106,46\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"80\" y=\"46\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"14,60 28,46 54,46 40,60\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"40,86 54,72 54,46 40,60\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"60\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"40,60 54,46 80,46 66,60\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"66,86 80,72 80,46 66,60\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"60\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"66,60 80,46 106,46 92,60\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"92,86 106,72 106,46 92,60\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"66\" y=\"60\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"66,34 80,20 106,20 92,34\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"92,60 106,46 106,20 92,34\" fill=\"#64b5f6\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"66\" y=\"34\" width=\"26\" height=\"26\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"53\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c62828\" font-weight=\"normal\">↑ 前面</text><rect x=\"146\" y=\"68\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"164\" y=\"68\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"164\" y=\"50\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"164\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">A</text><rect x=\"212\" y=\"68\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"212\" y=\"50\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"230\" y=\"68\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"230\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">B</text><rect x=\"278\" y=\"68\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"296\" y=\"68\" width=\"18\" height=\"18\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"296\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">C</text></svg>",
+     "id": "5-1"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "instruction": "只填得数。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一盒彩笔 8 元，小芳买了 6 盒，付了 50 元，应找回多少元？",
+     "answers": [
+      "2"
+     ],
+     "score": 6,
+     "explanation": "50－8×6＝50－48＝2（元）。",
+     "unit": "元",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "图书室有 240 本书，借出 75 本，又还回 38 本。图书室现在有多少本书？",
+     "answers": [
+      "203"
+     ],
+     "score": 6,
+     "explanation": "240－75＋38＝165＋38＝203（本）。",
+     "unit": "本",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "小明家到学校有 650 米，他从家到学校走一个来回，一共走多少米？",
+     "answers": [
+      "1300"
+     ],
+     "score": 7,
+     "explanation": "一个来回是 2 个 650 米：650＋650＝1300（米），也就是 1 千米 300 米。",
+     "unit": "米",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一根彩带长 3 米，先剪下 12 分米，再剪下 9 分米，还剩多少分米？",
+     "answers": [
+      "9"
+     ],
+     "score": 7,
+     "explanation": "3 米＝30 分米，30－12－9＝9（分米）。",
+     "unit": "分米",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题；人物和情境是虚构的。",
+   "期中卷范围：第一单元 观察物体、第二单元 混合运算、第三单元 毫米、分米和千米。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "NAS 原始物料/数学/三年级下册：三年级数学下册预习知识点",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3、symmove、div1、perim、cover、tally、decimal3、decimals）"
+  ]
+ }
+}

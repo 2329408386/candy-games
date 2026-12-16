@@ -1,0 +1,378 @@
+{
+ "id": "math-g3t1-rj-u6",
+ "subject": "math",
+ "term": "g3-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 6,
+ "unitName": "分数的初步认识",
+ "title": "三年级上册 第六单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "每空 2 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "把一个西瓜平均分成 8 份，每份是它的[0]，3 份是它的[1]。",
+     "answers": [
+      [
+       "1/8",
+       "八分之一"
+      ],
+      [
+       "3/8",
+       "八分之三"
+      ]
+     ],
+     "score": 4,
+     "explanation": "平均分成 8 份，分母是 8；取 1 份是 1/8，取 3 份是 3/8。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "5/7 读作[0]，它的分母是[1]，分子是[2]。",
+     "answers": [
+      [
+       "七分之五"
+      ],
+      [
+       "7"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 6,
+     "explanation": "先读分母再读分子：七分之五。分数线下面是分母 7，上面是分子 5。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "比大小（填 >、< 或 =）：1/5[0]1/8；4/9[1]7/9；1[2]6/6；1/6[3]1/9。",
+     "answers": [
+      [
+       ">"
+      ],
+      [
+       "<"
+      ],
+      [
+       "="
+      ],
+      [
+       ">"
+      ]
+     ],
+     "score": 8,
+     "explanation": "分子都是 1，分母越大分数越小；分母相同，分子大的分数大；6/6 就是 1。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "12 个苹果的 1/4 是[0]个，3/4 是[1]个。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "9"
+      ]
+     ],
+     "score": 4,
+     "explanation": "12÷4＝3，1/4 是 3 个；3/4 是 3 个 3，就是 9 个。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "涂色部分占整个长方形的[0]。",
+     "answers": [
+      [
+       "2/5",
+       "五分之二"
+      ]
+     ],
+     "score": 2,
+     "explanation": "长方形平均分成 5 份，涂了 2 份，是 2/5。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 70\" width=\"220\" height=\"70\" font-family=\"sans-serif\"><rect width=\"220\" height=\"70\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"50\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"50\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"90\" y=\"10\" width=\"40\" height=\"50\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"130\" y=\"10\" width=\"40\" height=\"50\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"170\" y=\"10\" width=\"40\" height=\"50\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+     "id": "1-5"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "把一张纸分成 4 份，每份是它的 1/4。",
+     "answer": false,
+     "score": 2,
+     "explanation": "必须是“平均分”成 4 份，每份才是 1/4。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "1/3 比 1/2 大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "分子都是 1，分母越大分数越小，1/3＜1/2。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "2/7＋3/7＝5/14。",
+     "answer": false,
+     "score": 2,
+     "explanation": "同分母分数相加，分母不变，分子相加：2/7＋3/7＝5/7。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "一根绳子用去了它的 1/3，还剩下它的 2/3。",
+     "answer": true,
+     "score": 2,
+     "explanation": "把整根绳子看成 3/3，3/3－1/3＝2/3。",
+     "id": "2-4"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 3 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面图形中，涂色部分能用 1/4 表示的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "A",
+     "score": 3,
+     "explanation": "A 是平均分成 4 份，涂了 1 份，是 1/4；B 不是平均分；C 涂了 2 份，是 2/4。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 120\" width=\"330\" height=\"120\" font-family=\"sans-serif\"><rect width=\"330\" height=\"120\" fill=\"#fff\"/><circle cx=\"55\" cy=\"52\" r=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M55,52 L55.0,12.0 A40,40 0 0,1 95.0,52.0 Z\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M55,52 L95.0,52.0 A40,40 0 0,1 55.0,92.0 Z\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M55,52 L55.0,92.0 A40,40 0 0,1 15.0,52.0 Z\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M55,52 L15.0,52.0 A40,40 0 0,1 55.0,12.0 Z\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"120\" y=\"22\" width=\"12\" height=\"60\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"132\" y=\"22\" width=\"18\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"150\" y=\"22\" width=\"25\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"175\" y=\"22\" width=\"35\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"235\" y=\"22\" width=\"20\" height=\"60\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"255\" y=\"22\" width=\"20\" height=\"60\" fill=\"#81c784\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"275\" y=\"22\" width=\"20\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"295\" y=\"22\" width=\"20\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"55\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">A</text><text x=\"165\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">B</text><text x=\"275\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "小明吃了一个蛋糕的 3/8，小红吃了同样一个蛋糕的 5/8，谁吃得多？",
+     "options": [
+      "小明",
+      "一样多",
+      "小红"
+     ],
+     "answer": "小红",
+     "score": 3,
+     "explanation": "分母相同，5/8＞3/8，小红吃得多。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "把 15 个苹果平均分成 5 份，2 份是这些苹果的（　）。",
+     "options": [
+      "2/15",
+      "2/5",
+      "1/5"
+     ],
+     "answer": "2/5",
+     "score": 3,
+     "explanation": "把 15 个苹果看作一个整体，平均分成 5 份，2 份就是 2/5。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "一根绳子长 18 米，用去了它的 1/3，用去了（　）米。",
+     "options": [
+      "12",
+      "3",
+      "6"
+     ],
+     "answer": "6",
+     "score": 3,
+     "explanation": "18÷3＝6，1/3 就是 6 米。",
+     "id": "3-4"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "每题 4 分。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "计算：2/7＋3/7",
+     "answers": [
+      "5/7",
+      "七分之五"
+     ],
+     "score": 4,
+     "explanation": "分母不变，分子相加：2＋3＝5，得 5/7。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：7/9－2/9",
+     "answers": [
+      "5/9",
+      "九分之五"
+     ],
+     "score": 4,
+     "explanation": "分母不变，分子相减：7－2＝5，得 5/9。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：1－3/8",
+     "answers": [
+      "5/8",
+      "八分之五"
+     ],
+     "score": 4,
+     "explanation": "把 1 看成 8/8，8/8－3/8＝5/8。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：1/5＋4/5",
+     "answers": [
+      "1",
+      "5/5"
+     ],
+     "score": 4,
+     "explanation": "分母不变，分子相加：1＋4＝5，得 5/5，也就是 1。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：5/6－4/6",
+     "answers": [
+      "1/6",
+      "六分之一"
+     ],
+     "score": 4,
+     "explanation": "分母不变，分子相减：5－4＝1，得 1/6。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：3/10＋4/10",
+     "answers": [
+      "7/10",
+      "十分之七"
+     ],
+     "score": 4,
+     "explanation": "分母不变，分子相加：3＋4＝7，得 7/10。",
+     "id": "4-6"
+    }
+   ]
+  },
+  {
+   "title": "五、看图填空",
+   "instruction": "每题 4 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "涂色部分是这个圆的[0]，空白部分是这个圆的[1]。",
+     "answers": [
+      [
+       "5/6",
+       "六分之五"
+      ],
+      [
+       "1/6",
+       "六分之一"
+      ]
+     ],
+     "score": 4,
+     "explanation": "圆平均分成 6 份，涂了 5 份是 5/6，空白 1 份是 1/6。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" width=\"120\" height=\"110\" font-family=\"sans-serif\"><rect width=\"120\" height=\"110\" fill=\"#fff\"/><circle cx=\"60\" cy=\"55\" r=\"48\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M60,55 L60.0,7.0 A48,48 0 0,1 101.6,31.0 Z\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M60,55 L101.6,31.0 A48,48 0 0,1 101.6,79.0 Z\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M60,55 L101.6,79.0 A48,48 0 0,1 60.0,103.0 Z\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M60,55 L60.0,103.0 A48,48 0 0,1 18.4,79.0 Z\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M60,55 L18.4,79.0 A48,48 0 0,1 18.4,31.0 Z\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M60,55 L18.4,31.0 A48,48 0 0,1 60.0,7.0 Z\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "把 10 颗星星平均分成 5 份（如图），涂色的有[0]颗，是这些星星的[1]。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "2/5",
+       "五分之二"
+      ]
+     ],
+     "score": 4,
+     "explanation": "每份 10÷5＝2（颗），涂了 2 份，是 4 颗；平均分成 5 份取 2 份，是 2/5。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 70\" width=\"340\" height=\"70\" font-family=\"sans-serif\"><rect width=\"340\" height=\"70\" fill=\"#fff\"/><rect x=\"10\" y=\"8\" width=\"58\" height=\"52\" rx=\"10\" fill=\"none\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><polygon points=\"26.0,22.0 29.2,29.6 37.4,30.3 31.1,35.7 33.1,43.7 26.0,39.4 18.9,43.7 20.9,35.7 14.6,30.3 22.8,29.6\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"1.2\"/><polygon points=\"52.0,22.0 55.2,29.6 63.4,30.3 57.1,35.7 59.1,43.7 52.0,39.4 44.9,43.7 46.9,35.7 40.6,30.3 48.8,29.6\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"1.2\"/><rect x=\"76\" y=\"8\" width=\"58\" height=\"52\" rx=\"10\" fill=\"none\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><polygon points=\"92.0,22.0 95.2,29.6 103.4,30.3 97.1,35.7 99.1,43.7 92.0,39.4 84.9,43.7 86.9,35.7 80.6,30.3 88.8,29.6\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"1.2\"/><polygon points=\"118.0,22.0 121.2,29.6 129.4,30.3 123.1,35.7 125.1,43.7 118.0,39.4 110.9,43.7 112.9,35.7 106.6,30.3 114.8,29.6\" fill=\"#ffca28\" stroke=\"#333\" stroke-width=\"1.2\"/><rect x=\"142\" y=\"8\" width=\"58\" height=\"52\" rx=\"10\" fill=\"none\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><polygon points=\"158.0,22.0 161.2,29.6 169.4,30.3 163.1,35.7 165.1,43.7 158.0,39.4 150.9,43.7 152.9,35.7 146.6,30.3 154.8,29.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.2\"/><polygon points=\"184.0,22.0 187.2,29.6 195.4,30.3 189.1,35.7 191.1,43.7 184.0,39.4 176.9,43.7 178.9,35.7 172.6,30.3 180.8,29.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"8\" width=\"58\" height=\"52\" rx=\"10\" fill=\"none\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><polygon points=\"224.0,22.0 227.2,29.6 235.4,30.3 229.1,35.7 231.1,43.7 224.0,39.4 216.9,43.7 218.9,35.7 212.6,30.3 220.8,29.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.2\"/><polygon points=\"250.0,22.0 253.2,29.6 261.4,30.3 255.1,35.7 257.1,43.7 250.0,39.4 242.9,43.7 244.9,35.7 238.6,30.3 246.8,29.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.2\"/><rect x=\"274\" y=\"8\" width=\"58\" height=\"52\" rx=\"10\" fill=\"none\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><polygon points=\"290.0,22.0 293.2,29.6 301.4,30.3 295.1,35.7 297.1,43.7 290.0,39.4 282.9,43.7 284.9,35.7 278.6,30.3 286.8,29.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.2\"/><polygon points=\"316.0,22.0 319.2,29.6 327.4,30.3 321.1,35.7 323.1,43.7 316.0,39.4 308.9,43.7 310.9,35.7 304.6,30.3 312.8,29.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.2\"/></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "instruction": "每题 6 分（只填得数，分数写成 2/9 的形式）。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一块蛋糕，哥哥吃了它的 2/9，妹妹吃了它的 5/9。两人一共吃了这块蛋糕的几分之几？",
+     "answers": [
+      "7/9",
+      "九分之七"
+     ],
+     "score": 6,
+     "explanation": "2/9＋5/9＝7/9。",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一块蛋糕，哥哥吃了它的 2/9，妹妹吃了它的 5/9。这块蛋糕还剩下几分之几？",
+     "answers": [
+      "2/9",
+      "九分之二"
+     ],
+     "score": 6,
+     "explanation": "两人一共吃了 2/9＋5/9＝7/9；把整块蛋糕看作 1，也就是 9/9：9/9－7/9＝2/9。",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "三年级有 24 名同学参加兴趣小组，其中 3/8 参加美术组。参加美术组的有多少人？",
+     "answers": [
+      "9"
+     ],
+     "score": 6,
+     "explanation": "先求 1/8：24÷8＝3（人），再求 3/8：3×3＝9（人）。",
+     "unit": "人",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一条小路长 40 米，已经修了它的 1/5。还剩多少米没有修？",
+     "answers": [
+      "32"
+     ],
+     "score": 6,
+     "explanation": "已修 40÷5＝8（米），还剩 40－8＝32（米）。",
+     "unit": "米",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题；人物和情境是虚构的。",
+   "分数写成 3/4 的形式；三年级不学约分，题目得数都已是最简分数。",
+   "填分数时写 3/4 或“四分之三”都算对。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "NAS 原始物料/数学/三年级下册：三年级数学下册预习知识点",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3、symmove、div1、perim、cover、tally、decimal3、decimals）"
+  ]
+ }
+}

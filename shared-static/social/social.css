@@ -177,3 +177,11 @@
 .board-switch a.home{border-color:var(--line);color:var(--muted);font-weight:700}
 @media(max-width:640px){.board-switch{gap:8px}.board-switch a{padding:8px 13px;font-size:15px;gap:5px;white-space:nowrap}}
 .podium-head .me-tag{font-size:14px}
+/* 🏠 首页 and 🔔 消息 in the header of every game-site page */
+.header-home{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 16px;border-radius:999px;background:var(--green);color:#fff;font-size:15px;font-weight:800;white-space:nowrap;box-shadow:0 6px 14px #344b3826}
+.header-home:hover{background:var(--green-dark);color:#fff}
+.header-bell{position:relative;display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--white);font-size:19px;text-decoration:none}
+.header-bell:hover{border-color:#cfdac6}
+.bell-count{position:absolute;top:-4px;right:-6px;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:#e0533f;color:#fff;font-size:12px;font-weight:800;line-height:20px;text-align:center;box-shadow:0 0 0 2px var(--paper,#faf7ef)}
+@media(max-width:600px){.header-home .label{display:none}.header-home{padding:6px 12px}}
+

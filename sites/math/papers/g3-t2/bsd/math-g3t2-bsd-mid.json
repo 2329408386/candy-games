@@ -1,0 +1,384 @@
+{
+ "id": "math-g3t2-bsd-mid",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "bsd",
+ "kind": "mid",
+ "title": "三年级下册 期中自测卷",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "0×9＝[0]　　130×6＝[1]",
+     "answers": [
+      [
+       "0"
+      ],
+      [
+       "780"
+      ]
+     ],
+     "score": 3,
+     "explanation": "0 乘任何数都得 0；13×6＝78，再添一个 0 得 780。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "估算 403×7 时，把 403 看成 400，积大约是[0]。",
+     "answers": [
+      [
+       "2800"
+      ]
+     ],
+     "score": 2,
+     "explanation": "400×7＝2800。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "46×5 的积末尾有[0]个 0。",
+     "answers": [
+      [
+       "1"
+      ]
+     ],
+     "score": 3,
+     "explanation": "46×5＝230，末尾有 1 个 0。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形长 12 厘米、宽 7 厘米，周长是[0]厘米。",
+     "answers": [
+      [
+       "38"
+      ]
+     ],
+     "score": 3,
+     "explanation": "(12＋7)×2＝38（厘米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个正方形的周长是 36 厘米，边长是[0]厘米。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "score": 3,
+     "explanation": "36÷4＝9（厘米）。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "正方形有[0]条对称轴。",
+     "answers": [
+      [
+       "4"
+      ]
+     ],
+     "score": 3,
+     "explanation": "横着、竖着、沿两条对角线对折，共 4 条。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "图形平移后，[0]和[1]都不变，只是位置变了。",
+     "answers": [
+      [
+       "形状",
+       "大小"
+      ],
+      [
+       "大小",
+       "形状"
+      ]
+     ],
+     "score": 4,
+     "explanation": "平移不改变图形的形状和大小。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "用一根 40 厘米长的铁丝正好围成一个正方形，正方形的边长是[0]厘米。",
+     "answers": [
+      [
+       "10"
+      ]
+     ],
+     "score": 3,
+     "explanation": "40÷4＝10（厘米）。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "三位数乘一位数，积一定是四位数。",
+     "answer": false,
+     "score": 2,
+     "explanation": "比如 112×3＝336，是三位数。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "推拉窗打开时的运动是平移。",
+     "answer": true,
+     "score": 2,
+     "explanation": "推拉窗沿直线滑动，是平移。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方形是轴对称图形。",
+     "answer": true,
+     "score": 2,
+     "explanation": "长方形上下对折、左右对折都能完全重合。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "周长相等的长方形和正方形，形状一定相同。",
+     "answer": false,
+     "score": 2,
+     "explanation": "长方形和正方形形状不同，周长可以相等，比如长 5 宽 3 和边长 4。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方形的周长＝长＋宽×2。",
+     "answer": false,
+     "score": 2,
+     "explanation": "长方形有两条长、两条宽，周长＝(长＋宽)×2，或长×2＋宽×2。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "120×5 的积末尾有几个 0？",
+     "options": [
+      "1 个",
+      "2 个",
+      "3 个"
+     ],
+     "answer": "2 个",
+     "score": 2,
+     "explanation": "120×5＝600，末尾有 2 个 0。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个图形不是轴对称图形？",
+     "options": [
+      "长方形",
+      "正方形",
+      "平行四边形"
+     ],
+     "answer": "平行四边形",
+     "score": 2,
+     "explanation": "平行四边形怎么对折都不能完全重合。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "转动的风扇叶片是什么运动？",
+     "options": [
+      "平移",
+      "旋转"
+     ],
+     "answer": "旋转",
+     "score": 2,
+     "explanation": "叶片绕着中心转动，是旋转。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "两个边长 2 厘米的正方形拼成一个长方形，这个长方形的周长是多少？",
+     "options": [
+      "12 厘米",
+      "16 厘米",
+      "8 厘米"
+     ],
+     "answer": "12 厘米",
+     "score": 2,
+     "explanation": "拼成长 4 厘米、宽 2 厘米的长方形：(4＋2)×2＝12（厘米）。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "估算 99×6 的结果，下面哪个最合理？",
+     "options": [
+      "大约 600",
+      "大约 500",
+      "大约 700"
+     ],
+     "answer": "大约 600",
+     "score": 2,
+     "explanation": "把 99 看成 100，100×6＝600。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "34×3＝",
+     "answers": [
+      "102"
+     ],
+     "score": 3,
+     "explanation": "34×3＝102。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "76×4＝",
+     "answers": [
+      "304"
+     ],
+     "score": 3,
+     "explanation": "76×4＝304。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "207×6＝",
+     "answers": [
+      "1242"
+     ],
+     "score": 3,
+     "explanation": "207×6＝1242。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "350×4＝",
+     "answers": [
+      "1400"
+     ],
+     "score": 3,
+     "explanation": "350×4＝1400。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "128×5＝",
+     "answers": [
+      "640"
+     ],
+     "score": 3,
+     "explanation": "128×5＝640。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "419×2＝",
+     "answers": [
+      "838"
+     ],
+     "score": 3,
+     "explanation": "419×2＝838。",
+     "id": "4-6"
+    },
+    {
+     "type": "fill",
+     "text": "每个小方格的边长是 1 厘米，这个图形的周长是[0]厘米。",
+     "answers": [
+      [
+       "16"
+      ]
+     ],
+     "score": 6,
+     "explanation": "把凹进去的边移出去，正好是长 5 厘米、宽 3 厘米的长方形的周长：(5＋3)×2＝16（厘米）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 150\" width=\"228\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"228\" height=\"150\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"218\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"218\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"218\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"218\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"218\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"36,36 166,36 166,114 114,114 114,62 36,62\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+     "id": "4-7"
+    }
+   ],
+   "instruction": "第 1～6 题列竖式计算，只填得数；第 7 题看图填空。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "每套校服 148 元，买 5 套要多少元？",
+     "answers": [
+      "740"
+     ],
+     "score": 6,
+     "explanation": "148×5＝740（元）。",
+     "unit": "元",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个长方形操场长 85 米、宽 40 米，小明沿操场的边跑了 2 圈，跑了多少米？",
+     "answers": [
+      "500"
+     ],
+     "score": 6,
+     "explanation": "一圈：(85＋40)×2＝250（米），2 圈：250×2＝500（米）。",
+     "unit": "米",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "每箱有 24 瓶水，每瓶 4 元，买 3 箱要多少元？",
+     "answers": [
+      "288"
+     ],
+     "score": 6,
+     "explanation": "3 箱有 24×3＝72（瓶），72×4＝288（元）。",
+     "unit": "元",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一块正方形手帕边长 25 厘米，在它的四周缝一圈花边，花边长多少厘米？",
+     "answers": [
+      "100"
+     ],
+     "score": 7,
+     "explanation": "求正方形的周长：25×4＝100（厘米）。",
+     "unit": "厘米",
+     "id": "5-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "仓库有 600 袋大米，一辆货车每次运 125 袋，运了 4 次后还剩多少袋？",
+     "answers": [
+      "100"
+     ],
+     "score": 7,
+     "explanation": "4 次运走 125×4＝500（袋），600－500＝100（袋）。",
+     "unit": "袋",
+     "id": "5-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中范围：第一单元 整数乘法（一）、第二单元 图形的运动（二）、第三单元 周长。"
+  ],
+  "sources": [
+   "北师大版（2024）数学三年级下册：单元与课时目录（网上教学设计目录：武术表演…怎样买最省钱、轴对称…小小设计师、什么是周长…相等的周长、分松果…讲故事、折盒子/叠盒子、不计算城堡/相等城堡/欢庆节日、小小护旗手/抓得住吗）及北师大版新教材三下内容结构解读文章",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构"
+  ]
+ }
+}

@@ -92,7 +92,7 @@ def test_start_checks_questions(alice, bob, site, db):
     st = alice.post(f"/api/rooms/{code}/start", json={"questions": ids(alice, site)}).get_json()
     assert st["status"] == "running" and st["startsAt"] == st["now"] + 3 and st["deadline"] == st["startsAt"] + 120
     assert st["questions"] == ids(alice, site)
-    assert SiteClient(site).get("/").status_code == 200
+    assert SiteClient(site).get("/").status_code in (200, 302)  # math and English send home to / (the 学习首页)
     assert alice.post(f"/api/rooms/{code}/start", json={"questions": ids(alice, site)}).status_code == 409
     assert answer(bob, code, 0, True, db, site).status_code == 409, "not before the countdown ends"
 

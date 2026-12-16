@@ -25,17 +25,20 @@ PRONOUNCE = {"A": "[A](/ˈA/)", "he": "[he](/hˈi/)", "she": "[she](/ʃˈi/)", "
 
 
 def wanted():
-    """{file name: transcript} for every recording the English banks use."""
+    """{file name: transcript} for every recording the English banks and papers use."""
     sys.path.insert(0, str(ROOT))
     from sites import SITES
 
-    files = {}
+    questions = []
     for game in SITES[SITE].games:
-        bank = json.loads((ROOT / "sites" / SITE / "banks" / f"{game}.json").read_text(encoding="utf-8"))
-        for q in bank["questions"]:
-            if "audio" in q:
-                if files.setdefault(q["audio"], q["audioText"]) != q["audioText"]:
-                    raise SystemExit(f"{q['audio']} 对应了两段不同的文字")
+        questions += json.loads((ROOT / "sites" / SITE / "banks" / f"{game}.json").read_text(encoding="utf-8"))["questions"]
+    for path in sorted((ROOT / "sites" / SITE / "papers").rglob("*.json")):  # 自测 papers (tools/papers.py)
+        questions += [it for sec in json.loads(path.read_text(encoding="utf-8"))["sections"] for it in sec["items"]]
+    files = {}
+    for q in questions:
+        if "audio" in q:
+            if files.setdefault(q["audio"], q["audioText"]) != q["audioText"]:
+                raise SystemExit(f"{q['audio']} 对应了两段不同的文字")
     return files
 
 

@@ -1,0 +1,356 @@
+{
+ "id": "math-g3t2-rj-u3",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 3,
+ "unitName": "长方形和正方形",
+ "title": "三年级下册 第三单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "由一些线段首尾顺次连接组成的封闭图形叫作[0]。",
+     "answers": [
+      [
+       "多边形"
+      ]
+     ],
+     "score": 2,
+     "explanation": "线段首尾相连、围成封闭图形，就是多边形。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "长方形的对边[0]，4 个角都是[1]角。",
+     "answers": [
+      [
+       "相等"
+      ],
+      [
+       "直",
+       "直角"
+      ]
+     ],
+     "score": 4,
+     "explanation": "长方形对边相等，4 个角都是直角。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "封闭图形一周边线的长度，叫作它的[0]。",
+     "answers": [
+      [
+       "周长"
+      ]
+     ],
+     "score": 2,
+     "explanation": "一周边线的长度就是周长。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "长方形的周长＝（长＋宽）×[0]，正方形的周长＝边长×[1]。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 4,
+     "explanation": "长方形有 2 条长、2 条宽；正方形 4 条边一样长。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个正方形的边长是 9 厘米，它的周长是[0]厘米。",
+     "answers": [
+      [
+       "36"
+      ]
+     ],
+     "score": 3,
+     "explanation": "9×4＝36（厘米）。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形长 8 厘米、宽 5 厘米，它的周长是[0]厘米。",
+     "answers": [
+      [
+       "26"
+      ]
+     ],
+     "score": 3,
+     "explanation": "（8＋5）×2＝26（厘米）。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形的周长是 30 厘米，长是 9 厘米，宽是[0]厘米。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 3,
+     "explanation": "长＋宽＝30÷2＝15（厘米），宽＝15－9＝6（厘米）。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "用一根长 24 厘米的铁丝正好围成一个正方形，正方形的边长是[0]厘米。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 3,
+     "explanation": "24÷4＝6（厘米）。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "4 个角都是直角的四边形一定是正方形。",
+     "answer": false,
+     "score": 2,
+     "explanation": "长方形的 4 个角也都是直角，还要 4 条边都相等才是正方形。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "周长相等的两个长方形，形状一定相同。",
+     "answer": false,
+     "score": 2,
+     "explanation": "比如长 5 宽 1 和长 4 宽 2 的长方形，周长都是 12，形状不同。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方形的周长一定比正方形的周长长。",
+     "answer": false,
+     "score": 2,
+     "explanation": "要看具体大小，比如边长 10 厘米的正方形比长 3 宽 2 的长方形周长长。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "三角形是多边形。",
+     "answer": true,
+     "score": 2,
+     "explanation": "三角形由 3 条线段首尾相连围成，是多边形。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个图形的周长，就是它一周边线的长度。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这是周长的意思。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的图形中，不是多边形的是（　）。",
+     "options": [
+      "圆",
+      "三角形",
+      "五边形"
+     ],
+     "answer": "圆",
+     "score": 2,
+     "explanation": "圆的边是曲线，不是由线段围成的，不是多边形。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "用 4 个边长 1 厘米的小正方形拼成一个大正方形，大正方形的周长是（　）厘米。",
+     "options": [
+      "16",
+      "4",
+      "8"
+     ],
+     "answer": "8",
+     "score": 2,
+     "explanation": "拼成边长 2 厘米的大正方形，2×4＝8（厘米）；里面的线不算周长。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "把一个长 8 厘米、宽 4 厘米的长方形剪成两个同样大的正方形，每个正方形的周长是（　）厘米。",
+     "options": [
+      "24",
+      "16",
+      "12"
+     ],
+     "answer": "16",
+     "score": 2,
+     "explanation": "每个正方形边长 4 厘米，4×4＝16（厘米）。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "要知道一棵树树干一周有多长，合适的方法是（　）。",
+     "options": [
+      "用绳子绕树干一周，再量绳子的长",
+      "用三角尺量",
+      "直接用直尺量"
+     ],
+     "answer": "用绳子绕树干一周，再量绳子的长",
+     "score": 2,
+     "explanation": "树干是弯的，用绳子绕一周再把绳子拉直量。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "用 12 个边长 1 厘米的小正方形拼成一个长方形，周长最短的拼法是（　）。",
+     "options": [
+      "每排 4 个，拼 3 排",
+      "每排 12 个，拼 1 排",
+      "每排 6 个，拼 2 排"
+     ],
+     "answer": "每排 4 个，拼 3 排",
+     "score": 2,
+     "explanation": "4×3 的周长是 14 厘米，6×2 是 16 厘米，12×1 是 26 厘米；长和宽越接近，周长越短。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、求下面图形的周长",
+   "instruction": "每题 6 分（只填得数）。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "求这个长方形的周长。",
+     "answers": [
+      "20"
+     ],
+     "score": 6,
+     "explanation": "（7＋3）×2＝20（厘米）。",
+     "unit": "厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 216 104\" width=\"216\" height=\"104\" font-family=\"sans-serif\"><rect width=\"216\" height=\"104\" fill=\"#fff\"/><rect x=\"20\" y=\"15\" width=\"126\" height=\"54\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"83.0\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">7厘米</text><text x=\"154\" y=\"47.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#333\" font-weight=\"normal\">3厘米</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "求这个正方形的周长。",
+     "answers": [
+      "24"
+     ],
+     "score": 6,
+     "explanation": "6×4＝24（厘米）。",
+     "unit": "厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"180\" height=\"140\" font-family=\"sans-serif\"><rect width=\"180\" height=\"140\" fill=\"#fff\"/><rect x=\"20\" y=\"15\" width=\"90\" height=\"90\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"65.0\" y=\"127\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">6厘米</text><text x=\"118\" y=\"65.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#333\" font-weight=\"normal\">6厘米</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "方格纸上每个小方格的边长是 1 厘米。求这个图形的周长。",
+     "answers": [
+      "14"
+     ],
+     "score": 6,
+     "explanation": "把缺口的两条边移出去，正好补成一个长 4 厘米、宽 3 厘米的长方形：（4＋3）×2＝14（厘米）。",
+     "unit": "厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152 130\" width=\"152\" height=\"130\" font-family=\"sans-serif\"><rect width=\"152\" height=\"130\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"32\" y1=\"10\" x2=\"32\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"54\" y1=\"10\" x2=\"54\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"98\" y1=\"10\" x2=\"98\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"142\" y1=\"10\" x2=\"142\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"142\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"32\" x2=\"142\" y2=\"32\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"54\" x2=\"142\" y2=\"54\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"76\" x2=\"142\" y2=\"76\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"98\" x2=\"142\" y2=\"98\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"120\" x2=\"142\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"32,32 76,32 76,76 120,76 120,98 32,98\" fill=\"#ffe0b2\" fill-opacity=\"0.7\" stroke=\"#333\" stroke-width=\"2.5\"/></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "方格纸上每个小方格的边长是 1 厘米。求这个图形的周长。",
+     "answers": [
+      "22"
+     ],
+     "score": 6,
+     "explanation": "大长方形长 6 厘米、宽 4 厘米，周长（6＋4）×2＝20（厘米）；缺口里多出两条 1 厘米的边：20＋2＝22（厘米）。",
+     "unit": "厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 196 152\" width=\"196\" height=\"152\" font-family=\"sans-serif\"><rect width=\"196\" height=\"152\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"32\" y1=\"10\" x2=\"32\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"54\" y1=\"10\" x2=\"54\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"98\" y1=\"10\" x2=\"98\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"142\" y1=\"10\" x2=\"142\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"164\" y1=\"10\" x2=\"164\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"186\" y1=\"10\" x2=\"186\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"186\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"32\" x2=\"186\" y2=\"32\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"54\" x2=\"186\" y2=\"54\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"76\" x2=\"186\" y2=\"76\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"98\" x2=\"186\" y2=\"98\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"120\" x2=\"186\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"142\" x2=\"186\" y2=\"142\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"32,32 76,32 76,54 120,54 120,32 164,32 164,120 32,120\" fill=\"#ffe0b2\" fill-opacity=\"0.7\" stroke=\"#333\" stroke-width=\"2.5\"/></svg>",
+     "id": "4-4"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "instruction": "每题 8 分（只填得数）。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一个正方形花坛的边长是 7 米。在花坛四周围一圈栅栏，栅栏长多少米？",
+     "answers": [
+      "28"
+     ],
+     "score": 8,
+     "explanation": "7×4＝28（米）。",
+     "unit": "米",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "用一根铁丝正好围成一个长 9 厘米、宽 7 厘米的长方形。如果用这根铁丝改围成一个正方形，正方形的边长是多少厘米？",
+     "answers": [
+      "8"
+     ],
+     "score": 8,
+     "explanation": "铁丝长（9＋7）×2＝32（厘米），正方形边长 32÷4＝8（厘米）。",
+     "unit": "厘米",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一块长方形菜地长 15 米、宽 8 米，一条长边靠墙。在另外三边围上篱笆，篱笆至少长多少米？",
+     "answers": [
+      "31"
+     ],
+     "score": 8,
+     "explanation": "靠墙的长边不用围，只围 1 条长和 2 条宽：15＋8×2＝31（米）。",
+     "unit": "米",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "把两个长 5 厘米、宽 3 厘米的长方形的长边拼在一起，拼成一个大长方形。大长方形的周长是多少厘米？",
+     "answers": [
+      "22"
+     ],
+     "score": 8,
+     "explanation": "长边拼在一起，大长方形长 5 厘米、宽 3＋3＝6（厘米），周长（5＋6）×2＝22（厘米）。",
+     "unit": "厘米",
+     "id": "5-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题；人物和情境是虚构的。",
+   "本单元：认识多边形，长方形、正方形的特点，周长的含义和计算，用小正方形拼图形比周长。",
+   "方格图中每个小方格的边长是 1 厘米。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "NAS 原始物料/数学/三年级下册：三年级数学下册预习知识点",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3、symmove、div1、perim、cover、tally、decimal3、decimals）"
+  ]
+ }
+}

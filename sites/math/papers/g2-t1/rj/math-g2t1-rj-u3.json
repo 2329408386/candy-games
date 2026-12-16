@@ -1,0 +1,419 @@
+{
+ "id": "math-g2t1-rj-u3",
+ "subject": "math",
+ "term": "g2-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 3,
+ "unitName": "1～6 的表内除法",
+ "title": "二年级上册 第三单元 1～6 的表内除法 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "把 12 个桃平均分成 3 份，每份[0]个；把 12 个桃每 4 个分一份，可以分成[1]份。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "平均分成 3 份求每份：12÷3＝4（个）；每 4 个一份求份数：12÷4＝3（份）。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "18÷3＝6 读作[0]，其中 18 是[1]，3 是[2]，6 是[3]。",
+     "answers": [
+      [
+       "18 除以 3 等于 6",
+       "十八除以三等于六"
+      ],
+      [
+       "被除数"
+      ],
+      [
+       "除数"
+      ],
+      [
+       "商"
+      ]
+     ],
+     "score": 8,
+     "explanation": "“÷”读作除以；÷前面的数是被除数，后面的数是除数，得数是商。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "计算 24÷6＝[0]，用的口诀是“[1]”。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "四六二十四"
+      ]
+     ],
+     "score": 6,
+     "explanation": "想：6×（4）＝24，口诀“四六二十四”。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "每份分得同样多，叫作[0]。",
+     "answers": [
+      [
+       "平均分"
+      ]
+     ],
+     "score": 2,
+     "explanation": "每份分得同样多，叫平均分。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "填一填：[0]÷5＝4，30÷[1]＝6，[2]×3＝18。",
+     "answers": [
+      [
+       "20"
+      ],
+      [
+       "5"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 6,
+     "explanation": "被除数＝除数×商：4×5＝20；除数＝被除数÷商：30÷6＝5；求一个乘数：18÷3＝6。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "把 10 块糖分成 2 份，一份 3 块，一份 7 块，这是平均分。",
+     "answer": false,
+     "score": 2,
+     "explanation": "两份不一样多，不是平均分；平均分要每份同样多。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "12÷2＝6 和 2×6＝12 可以用同一句口诀计算。",
+     "answer": true,
+     "score": 2,
+     "explanation": "都用口诀“二六十二”。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "求 20 里面有几个 5，用除法计算。",
+     "answer": true,
+     "score": 2,
+     "explanation": "20 里面有几个 5：20÷5＝4。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "24÷4＝6 读作“24 除 4 等于 6”。",
+     "answer": false,
+     "score": 2,
+     "explanation": "应读作“24 除以 4 等于 6”。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "6÷6＝0。",
+     "answer": false,
+     "score": 2,
+     "explanation": "6 里面有 1 个 6，6÷6＝1。"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "把 6 个苹果分成 3 份，哪种分法是平均分？",
+     "options": [
+      "3 个、3 个、0 个",
+      "4 个、1 个、1 个",
+      "2 个、2 个、2 个",
+      "1 个、2 个、3 个"
+     ],
+     "answer": "2 个、2 个、2 个",
+     "score": 3,
+     "explanation": "平均分要每份同样多，只有 2 个、2 个、2 个每份一样多。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "下面算式中，商是 4 的是哪一个？",
+     "options": [
+      "12÷4",
+      "24÷6",
+      "18÷3",
+      "20÷4"
+     ],
+     "answer": "24÷6",
+     "score": 3,
+     "explanation": "24÷6＝4；18÷3＝6，20÷4＝5，12÷4＝3。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "有 15 本书，每人分 5 本，可以分给几人？列式正确的是哪一个？",
+     "options": [
+      "15÷5",
+      "15÷3",
+      "15－5",
+      "5×3"
+     ],
+     "answer": "15÷5",
+     "score": 3,
+     "explanation": "求 15 里面有几个 5，用除法：15÷5＝3（人）。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "□÷4＝5，□里应该填几？",
+     "options": [
+      "9",
+      "1",
+      "25",
+      "20"
+     ],
+     "answer": "20",
+     "score": 3,
+     "explanation": "被除数＝除数×商，4×5＝20。"
+    }
+   ]
+  },
+  {
+   "title": "四、口算",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "12÷3＝",
+     "answers": [
+      "4"
+     ],
+     "score": 1,
+     "explanation": "想：3×（4）＝12，口诀“三四十二”，所以 12÷3＝4。"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "30÷6＝",
+     "answers": [
+      "5"
+     ],
+     "score": 1,
+     "explanation": "想：6×（5）＝30，口诀“五六三十”，所以 30÷6＝5。"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "24÷4＝",
+     "answers": [
+      "6"
+     ],
+     "score": 1,
+     "explanation": "想：4×（6）＝24，口诀“四六二十四”，所以 24÷4＝6。"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "18÷6＝",
+     "answers": [
+      "3"
+     ],
+     "score": 1,
+     "explanation": "想：6×（3）＝18，口诀“三六十八”，所以 18÷6＝3。"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "25÷5＝",
+     "answers": [
+      "5"
+     ],
+     "score": 1,
+     "explanation": "想：5×（5）＝25，口诀“五五二十五”，所以 25÷5＝5。"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "6÷1＝",
+     "answers": [
+      "6"
+     ],
+     "score": 1,
+     "explanation": "想：1×（6）＝6，口诀“一六得六”，所以 6÷1＝6。"
+    },
+    {
+     "id": "4-7",
+     "type": "calc",
+     "prompt": "16÷4＝",
+     "answers": [
+      "4"
+     ],
+     "score": 1,
+     "explanation": "想：4×（4）＝16，口诀“四四十六”，所以 16÷4＝4。"
+    },
+    {
+     "id": "4-8",
+     "type": "calc",
+     "prompt": "36÷6＝",
+     "answers": [
+      "6"
+     ],
+     "score": 1,
+     "explanation": "想：6×（6）＝36，口诀“六六三十六”，所以 36÷6＝6。"
+    },
+    {
+     "id": "4-9",
+     "type": "calc",
+     "prompt": "3×5＝",
+     "answers": [
+      "15"
+     ],
+     "score": 1,
+     "explanation": "口诀“三五十五”，3×5＝15。"
+    },
+    {
+     "id": "4-10",
+     "type": "calc",
+     "prompt": "15÷3＝",
+     "answers": [
+      "5"
+     ],
+     "score": 1,
+     "explanation": "想：3×（5）＝15，口诀“三五十五”，所以 15÷3＝5。"
+    }
+   ]
+  },
+  {
+   "title": "五、看图填一填",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "text": "一共 15 个圆点，每 3 个圈一圈，圈了[0]圈。列式：15÷3＝[1]。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "数一数有 5 个圈，说明 15 里面有 5 个 3：15÷3＝5。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 386 76\" width=\"386\" height=\"76\" font-family=\"sans-serif\"><rect x=\"6\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"50\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"26\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"82\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"102\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"126\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"102\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"158\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"178\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"202\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"178\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"234\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"254\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"278\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"254\" cy=\"50\" r=\"9\" fill=\"#e53935\"/><rect x=\"310\" y=\"6\" width=\"64\" height=\"64\" rx=\"12\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"354\" cy=\"26\" r=\"9\" fill=\"#e53935\"/><circle cx=\"330\" cy=\"50\" r=\"9\" fill=\"#e53935\"/></svg>"
+    },
+    {
+     "id": "5-2",
+     "type": "fill",
+     "text": "一共 24 个圆点。按行平均分成 4 份，每份[0]个；每 6 个分一份，可以分成[1]份。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 4,
+     "explanation": "图中有 4 行，每行 6 个：24÷4＝6（个），24÷6＝4（份）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 130\" width=\"190\" height=\"130\" font-family=\"sans-serif\"><circle cx=\"20.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"170.0\" cy=\"20.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"20.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"170.0\" cy=\"50.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"20.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"170.0\" cy=\"80.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"20.0\" cy=\"110.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"50.0\" cy=\"110.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"80.0\" cy=\"110.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"110.0\" cy=\"110.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"140.0\" cy=\"110.0\" r=\"10\" fill=\"#1e88e5\"/><circle cx=\"170.0\" cy=\"110.0\" r=\"10\" fill=\"#1e88e5\"/></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "把 30 个苹果平均放在 6 个篮子里，每个篮子放几个？",
+     "answers": [
+      "5"
+     ],
+     "unit": "个",
+     "score": 6,
+     "explanation": "平均分成 6 份，求每份是多少：30÷6＝5（个）。"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "有 18 名同学，每 3 人一组，可以分成几组？",
+     "answers": [
+      "6"
+     ],
+     "unit": "组",
+     "score": 6,
+     "explanation": "求 18 里面有几个 3：18÷3＝6（组）。"
+    },
+    {
+     "id": "6-3",
+     "type": "calc",
+     "prompt": "一根彩带长 24 米，每 4 米剪一段，可以剪成几段？",
+     "answers": [
+      "6"
+     ],
+     "unit": "段",
+     "score": 6,
+     "explanation": "求 24 里面有几个 4：24÷4＝6（段）。"
+    },
+    {
+     "id": "6-4",
+     "type": "calc",
+     "prompt": "小明买了 4 本同样的书，一共花了 20 元。每本书多少元？",
+     "answers": [
+      "5"
+     ],
+     "unit": "元",
+     "score": 6,
+     "explanation": "20 元平均分成 4 份：20÷4＝5（元）。"
+    },
+    {
+     "id": "6-5",
+     "type": "calc",
+     "prompt": "老师买了 3 盒乒乓球，每盒 4 个，平均分给 2 个班。每个班分到几个？",
+     "answers": [
+      "6"
+     ],
+     "unit": "个",
+     "score": 8,
+     "explanation": "先算一共有 4×3＝12（个），再平均分给 2 个班：12÷2＝6（个）。"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "考查平均分（每份同样多、两种分法）、除法的读写和各部分名称、用 2～6 的乘法口诀求商、用除法解决问题。"
+  ],
+  "sources": [
+   "人教版（2024）二年级上册数学目录：仓库 sites/math/units.json（rj / g2-t1）",
+   "知识点：NAS 数学/二年级上册《26秋二年级上册重点知识必备课课贴》，经仓库题库 sites/math/banks 与 docs/math/*题库.md 整理",
+   "题目全部自编，情境虚构"
+  ]
+ }
+}

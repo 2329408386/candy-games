@@ -1,0 +1,87 @@
+/* 学习首页 (core/templates/portal.html), on top of home.css. */
+/* the student card */
+.portal .me-card{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"face main stats" "subjects subjects subjects";gap:18px 26px;align-items:center;margin:4px 0 26px;padding:30px 34px;border:1px solid #fff;border-radius:32px;background:linear-gradient(115deg,#fff6de 0%,#fdf9ee 45%,var(--tint) 100%);box-shadow:0 20px 60px #344b3814}
+.portal .me-card::after{content:'';position:absolute;z-index:-1;width:320px;height:320px;right:-90px;top:-150px;border-radius:50%;background:var(--tint-strong);opacity:.8}
+.portal .me-face{grid-area:face}
+.portal .me-face .av{--av:92px;box-shadow:0 0 0 5px #fff,0 12px 30px #344b3826}
+.portal .me-main{grid-area:main;min-width:0}
+.portal .me-hello{margin:0;color:var(--muted);font-size:15px}
+.portal .me-name{margin:0 0 8px;font-size:clamp(26px,3vw,36px);line-height:1.2;font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.portal .me-grade{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.portal .grade-chip{padding:5px 16px;border-radius:999px;background:var(--green);color:#fff;font-weight:800;letter-spacing:1px}
+.portal .wx-chip{padding:4px 12px;border-radius:999px;background:#e3f5e1;color:#2f7a33;font-size:13px;font-weight:700}
+.portal .me-grade .text-button{min-height:0;font-weight:700;color:var(--green-dark);text-decoration:underline;text-underline-offset:3px}
+.portal .me-stats{grid-area:stats;display:flex;gap:10px;margin:0;padding:0;list-style:none}
+.portal .me-stats li{min-width:96px;padding:12px 14px;border-radius:20px;background:#ffffffc7;text-align:center}
+.portal .me-stats strong{display:block;font-size:26px;line-height:1.2;color:var(--green-dark)}
+.portal .me-stats span{font-size:12px;color:var(--muted)}
+.portal .me-subjects{grid-area:subjects;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.portal .me-subjects li{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px;border-radius:18px;background:#ffffffb3}
+.portal .sub-name{font-weight:800}
+.portal .sub-name span{margin-right:4px}
+.portal .me-subjects .tier{font-size:12px;padding:2px 10px}
+.portal .sub-class{font-size:12px;color:var(--muted)}
+.portal .sub-links{display:flex;gap:12px;margin-left:auto;font-size:13px}
+.portal .sub-links a{color:var(--green-dark);font-weight:650}
+.portal .mcount{color:#c0392b;font-weight:800}
+
+/* subject tabs */
+.portal .subject-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:28px 0 18px;padding:6px;border-radius:24px;background:var(--tint)}
+.portal .subject-tabs button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;border:0;border-radius:18px;background:transparent;color:var(--green-dark);font-size:19px;font-weight:800;cursor:pointer}
+.portal .subject-tabs button[aria-selected="true"]{background:var(--white);color:var(--ink);box-shadow:0 8px 20px #344b3820}
+.portal .tab-emoji{font-size:22px}
+.portal .tab-lock{padding:1px 8px;border-radius:999px;background:#f3ead2;color:#8a6a1c;font-size:12px;font-weight:700}
+
+/* the two parts of a term: games and self-tests */
+.portal .part{margin:0 0 34px}
+.portal .part-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0 16px}
+.portal .part-head h2{display:flex;align-items:center;gap:10px;margin:0;font-size:26px;font-weight:800}
+.portal .part-icon{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--tint);font-size:22px}
+.portal .count-label{padding:6px 16px;border-radius:999px;background:var(--tint);color:var(--green-dark);font-weight:650;white-space:nowrap}
+.portal .unit-title{display:flex;align-items:center;gap:14px;margin:26px 0 14px;font-size:16px;color:var(--muted);letter-spacing:1px}
+.portal .unit-title::before{content:'';width:6px;height:18px;border-radius:3px;background:var(--green)}
+.portal .unit-title::after{content:'';flex:1;height:1px;background:var(--line)}
+.portal .math-icon,.portal .en-icon{font-size:18px!important;letter-spacing:0;font-weight:800}
+.portal .math-icon svg,.portal .en-icon svg{width:26px;height:26px}
+.portal .locked-note{display:flex;align-items:center;gap:16px;margin:0 0 20px;padding:18px 22px;border:1px dashed #e6cf8f;border-radius:22px;background:#fffaf0}
+.portal .locked-note>span{font-size:28px}
+.portal .locked-note div{flex:1}
+.portal .locked-note p{margin:4px 0 0;color:var(--muted)}
+.portal .selftest .essay-entry{margin-bottom:16px}
+.portal .paper-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.portal .paper-card{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border:1px solid var(--line);border-radius:20px;background:var(--white);color:var(--ink);text-decoration:none;transition:transform .18s,box-shadow .18s}
+.portal a.paper-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #344b381c}
+.portal .paper-kind{width:fit-content;padding:2px 10px;border-radius:999px;background:#e1ecf6;color:#3e6a8c;font-size:12px;font-weight:800}
+.portal .k-mid .paper-kind{background:#fcefd2;color:#8a6516}
+.portal .k-final .paper-kind{background:#fbe2d9;color:#b0503a}
+.portal .paper-card strong{font-size:17px;line-height:1.4}
+.portal .paper-meta{font-size:13px;color:var(--muted)}
+.portal .paper-score{margin-top:4px;font-size:13px;font-weight:700;color:var(--green-dark)}
+.portal .paper-score.todo{color:#a3a89c;font-weight:600}
+.portal .paper-card.locked{opacity:.65}
+.portal .soon{padding:16px 20px;border:1px dashed var(--line);border-radius:18px}
+
+.grade-dialog{width:min(92vw,440px);border:0;border-radius:26px;padding:28px;box-shadow:0 30px 80px #0003}
+.grade-dialog::backdrop{background:#2a35304d}
+.grade-dialog h2{margin:0 0 6px}
+.grade-dialog p{color:var(--muted);margin:0 0 16px}
+.grade-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grade-choices button{min-height:52px;border:1px solid var(--line);border-radius:16px;background:var(--white);font-size:17px;font-weight:700;cursor:pointer}
+.grade-choices button.on{border-color:var(--green);background:var(--green);color:#fff}
+
+@media(max-width:950px){
+.portal .me-card{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"face main" "stats stats" "subjects subjects";padding:24px}
+.portal .me-stats li{flex:1}
+.portal .me-subjects{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+.portal .me-card{gap:14px 16px;padding:20px 18px;border-radius:26px}
+.portal .me-face .av{--av:64px}
+.portal .me-stats li{min-width:0;padding:10px 6px}
+.portal .me-stats strong{font-size:21px}
+.portal .subject-tabs{margin-top:20px;border-radius:20px}
+.portal .subject-tabs button{min-height:50px;font-size:17px;flex-direction:column;gap:0}
+.portal .part-head h2{font-size:22px}
+.portal .locked-note{flex-wrap:wrap}
+.portal .paper-grid{grid-template-columns:1fr 1fr}
+}

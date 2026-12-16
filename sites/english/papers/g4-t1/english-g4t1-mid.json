@@ -1,0 +1,581 @@
+{
+ "id": "english-g4t1-mid",
+ "subject": "english",
+ "term": "g4-t1",
+ "edition": null,
+ "kind": "mid",
+ "title": "四年级上册 期中自测卷",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、听录音，选出相应的图片",
+   "instruction": "听录音，选出与录音内容相符的图片。录音可以重复播放。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "football",
+     "options": [
+      "⚽ 足球",
+      "🏀 篮球",
+      "🏐 排球"
+     ],
+     "answer": "⚽ 足球",
+     "explanation": "录音读的是 football，意思是“足球”。",
+     "id": "1-1",
+     "score": 2,
+     "audio": "en-football.1ef77269.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "take out the rubbish",
+     "options": [
+      "🧹 扫地",
+      "🗑️ 倒垃圾",
+      "🍽️ 洗碗"
+     ],
+     "answer": "🗑️ 倒垃圾",
+     "explanation": "录音读的是 take out the rubbish，意思是“倒垃圾”。",
+     "id": "1-2",
+     "score": 2,
+     "audio": "en-take-out-the-rubbish.e2401554.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "snow",
+     "options": [
+      "🌧️ 雨",
+      "☁️ 云",
+      "❄️ 雪"
+     ],
+     "answer": "❄️ 雪",
+     "explanation": "录音读的是 snow，意思是“雪”。",
+     "id": "1-3",
+     "score": 2,
+     "audio": "en-snow.ac565cd7.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "pig",
+     "options": [
+      "🐄 奶牛",
+      "🐶 狗",
+      "🐷 猪"
+     ],
+     "answer": "🐷 猪",
+     "explanation": "录音读的是 pig，意思是“猪”。",
+     "id": "1-4",
+     "score": 2,
+     "audio": "en-pig.e14e3891.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "ice cream",
+     "options": [
+      "🧥 外套",
+      "🍦 冰淇淋",
+      "📺 电视"
+     ],
+     "answer": "🍦 冰淇淋",
+     "explanation": "录音读的是 ice cream，意思是“冰淇淋”。",
+     "id": "1-5",
+     "score": 2,
+     "audio": "en-ice-cream.c57cf4d5.mp3"
+    }
+   ]
+  },
+  {
+   "title": "二、听录音，选出你听到的句子",
+   "instruction": "听录音，选出你听到的句子。录音可以重复播放。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "I can jump far.",
+     "options": [
+      "I can jump far.",
+      "I can jump high.",
+      "I can't jump far."
+     ],
+     "answer": "I can jump far.",
+     "explanation": "录音读的是“I can jump far.”。jump far 是“跳得远”，注意和 jump high、can't 区分。",
+     "id": "2-1",
+     "score": 2,
+     "audio": "en-i-can-jump-far.fa1b46c2.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "May I help you?",
+     "options": [
+      "May I help you?",
+      "Can I help you?",
+      "May I go outside?"
+     ],
+     "answer": "May I help you?",
+     "explanation": "录音读的是“May I help you?”。注意 May 和 Can、help you 和 go outside 的区别。",
+     "id": "2-2",
+     "score": 2,
+     "audio": "en-may-i-help-you.17f91d16.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "It's windy today.",
+     "options": [
+      "It's windy today.",
+      "It's sunny today.",
+      "It's rainy today."
+     ],
+     "answer": "It's windy today.",
+     "explanation": "录音读的是“It's windy today.”。windy 是“刮风的”。",
+     "id": "2-3",
+     "score": 2,
+     "audio": "en-it-s-windy-today.059ecf78.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "She can't play volleyball.",
+     "options": [
+      "She can play volleyball.",
+      "He can't play volleyball.",
+      "She can't play volleyball."
+     ],
+     "answer": "She can't play volleyball.",
+     "explanation": "录音读的是“She can't play volleyball.”。注意听 she 和 he、can 和 can't。",
+     "id": "2-4",
+     "score": 2,
+     "audio": "en-she-can-t-play-volleyball.5a964ea3.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "Let's turn on the TV.",
+     "options": [
+      "Let's turn off the TV.",
+      "Let's turn on the TV.",
+      "Let's watch the weather report."
+     ],
+     "answer": "Let's turn on the TV.",
+     "explanation": "录音读的是“Let's turn on the TV.”。turn on 是“打开”，turn off 是“关上”。",
+     "id": "2-5",
+     "score": 2,
+     "audio": "en-let-s-turn-on-the-tv.a44f4455.mp3"
+    }
+   ]
+  },
+  {
+   "title": "三、听录音，选出合适的答语",
+   "instruction": "听问句或句子，选出最合适的答语。录音可以重复播放。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "Can you swim?",
+     "options": [
+      "No, I can't.",
+      "No, I don't.",
+      "No, it isn't."
+     ],
+     "answer": "No, I can't.",
+     "explanation": "录音问的是“Can you swim?”。Can you …? 用 Yes, I can. / No, I can't. 回答。",
+     "id": "3-1",
+     "score": 2,
+     "audio": "en-can-you-swim.06157ee8.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "May I help you feed the pigs?",
+     "options": [
+      "Good morning.",
+      "It's a pig.",
+      "Sure. Thank you."
+     ],
+     "answer": "Sure. Thank you.",
+     "explanation": "录音问的是“May I help you feed the pigs?”。别人主动帮忙，回答“当然可以，谢谢。”",
+     "id": "3-2",
+     "score": 2,
+     "audio": "en-may-i-help-you-feed-the-pigs.f9b8992d.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "What's the weather like today?",
+     "options": [
+      "It's cloudy.",
+      "It's a cloud.",
+      "I like the weather."
+     ],
+     "answer": "It's cloudy.",
+     "explanation": "录音问的是“What's the weather like today?”。问天气，回答 It's + 天气。",
+     "id": "3-3",
+     "score": 2,
+     "audio": "en-what-s-the-weather-like-today.b70a49da.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "What's your favourite sport?",
+     "options": [
+      "Red.",
+      "Basketball.",
+      "Bananas."
+     ],
+     "answer": "Basketball.",
+     "explanation": "录音问的是“What's your favourite sport?”。问最喜欢的运动，回答一项运动。",
+     "id": "3-4",
+     "score": 2,
+     "audio": "en-what-s-your-favourite-sport.2633fa72.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "Is it rainy or sunny?",
+     "options": [
+      "It's rainy.",
+      "Yes, it is.",
+      "No, it isn't."
+     ],
+     "answer": "It's rainy.",
+     "explanation": "录音问的是“Is it rainy or sunny?”。or 选择问句要从两个里选一个回答，不能用 Yes / No。",
+     "id": "3-5",
+     "score": 2,
+     "audio": "en-is-it-rainy-or-sunny.fde06b57.mp3"
+    }
+   ]
+  },
+  {
+   "title": "四、单项选择",
+   "instruction": "选出最合适的一项填空。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "He ___ play ping-pong. He's a good player.",
+     "options": [
+      "can't",
+      "can",
+      "is"
+     ],
+     "answer": "can",
+     "explanation": "他是好选手，所以他会打乒乓球：can。",
+     "id": "4-1",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "Can she run fast? — No, ___ can't.",
+     "options": [
+      "he",
+      "she",
+      "I"
+     ],
+     "answer": "she",
+     "explanation": "问的是 she，回答也用 she。",
+     "id": "4-2",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "I love sports. Sports ___ fun.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": "are",
+     "explanation": "sports 是复数，用 are。",
+     "id": "4-3",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "May I help you ___ the floor?",
+     "options": [
+      "sweep",
+      "sweeps",
+      "sweeping"
+     ],
+     "answer": "sweep",
+     "explanation": "help you 后面跟动词原形 sweep。",
+     "id": "4-4",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "Your hands are dirty. You ___ wash them.",
+     "options": [
+      "must",
+      "are",
+      "do"
+     ],
+     "answer": "must",
+     "explanation": "must（必须）后面跟动词原形。",
+     "id": "4-5",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "Can you help ___? — Sure.",
+     "options": [
+      "I",
+      "my",
+      "me"
+     ],
+     "answer": "me",
+     "explanation": "help 后面用 me（我）。",
+     "id": "4-6",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "Is it hot today? — No, ___ isn't.",
+     "options": [
+      "it",
+      "he",
+      "they"
+     ],
+     "answer": "it",
+     "explanation": "说天气用 it 回答：No, it isn't.",
+     "id": "4-7",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "There are many clouds in the sky. It's ___.",
+     "options": [
+      "cloudy",
+      "snowy",
+      "hot"
+     ],
+     "answer": "cloudy",
+     "explanation": "天上有很多云，是多云的 cloudy。",
+     "id": "4-8",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "It's cold. Put ___ your coat.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": "on",
+     "explanation": "put on 是“穿上”。",
+     "id": "4-9",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "I'm ___. I want to sit down.（我累了。）",
+     "options": [
+      "helpful",
+      "tidy",
+      "tired"
+     ],
+     "answer": "tired",
+     "explanation": "tired 是“累的”。",
+     "id": "4-10",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "五、情景交际",
+   "instruction": "根据情景，选出最合适的一项。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "朋友比赛前很紧张，你鼓励他：",
+     "options": [
+      "Thank you!",
+      "I'm tired.",
+      "Try your best!"
+     ],
+     "answer": "Try your best!",
+     "explanation": "Try your best! 尽你最大的努力！",
+     "id": "5-1",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "你想问同学会不会打排球，你说：",
+     "options": [
+      "Let's play volleyball.",
+      "It's a volleyball.",
+      "Can you play volleyball?"
+     ],
+     "answer": "Can you play volleyball?",
+     "explanation": "问会不会用 Can you …?",
+     "id": "5-2",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "妈妈在洗碗，你想帮忙，你说：",
+     "options": [
+      "Can you help me, Mum?",
+      "Good job, Mum!",
+      "May I help you, Mum?"
+     ],
+     "answer": "May I help you, Mum?",
+     "explanation": "主动帮忙说 May I help you?",
+     "id": "5-3",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "你想知道上海的天气，你问：",
+     "options": [
+      "What's the weather like in Shanghai?",
+      "Where is Shanghai?",
+      "Do you like Shanghai?"
+     ],
+     "answer": "What's the weather like in Shanghai?",
+     "explanation": "问天气用 What's the weather like …?",
+     "id": "5-4",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "你尝了妈妈做的蛋糕，觉得很好吃，你说：",
+     "options": [
+      "It tastes good.",
+      "It's cold.",
+      "It's tidy."
+     ],
+     "answer": "It tastes good.",
+     "explanation": "tastes good 尝起来很好。",
+     "id": "5-5",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "六、补全对话",
+   "instruction": "从方框里选词补全对话，每个词只用一次，注意句首字母大写。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "选词填空（weather, sunny, May, help, can）：\nAmy: What's the [0] like today, Dad?\nDad: It's [1].\nAmy: [2] I go outside and play football?\nDad: Yes, you can. But first, can you [3] me wash the dishes?\nAmy: Sure. I [4] wash the dishes.",
+     "answers": [
+      [
+       "weather",
+       "Weather"
+      ],
+      [
+       "sunny",
+       "Sunny"
+      ],
+      [
+       "May",
+       "may",
+       "Can",
+       "can"
+      ],
+      [
+       "help",
+       "Help"
+      ],
+      [
+       "can",
+       "Can"
+      ]
+     ],
+     "explanation": "问天气 What's the weather like；可以出去玩说明天气好，填 sunny；请求许可 May I …?；help me 帮我；I can … 我会……",
+     "id": "6-1",
+     "score": 10
+    }
+   ]
+  },
+  {
+   "title": "七、阅读理解",
+   "instruction": "读短文，判断句子是否正确，或选出正确答案。",
+   "passage": "Hello, I'm Daming. It's sunny and warm today.\nIn the morning, I help my mum at home. I sweep the floor and feed the cat. Mum says, \"Good job!\"\nIn the afternoon, I play basketball with my friends in the park. I can run fast and jump high. My friend Sam can't play basketball, but he can play ping-pong very well.\nIn the evening, it's windy and cold. We go home.",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "It's rainy in the morning.",
+     "answer": false,
+     "explanation": "短文说 It's sunny and warm today.",
+     "id": "7-1",
+     "score": 3
+    },
+    {
+     "type": "choice",
+     "prompt": "In the morning, Daming ___.",
+     "options": [
+      "sweeps the floor",
+      "washes the dishes",
+      "waters the flowers"
+     ],
+     "answer": "sweeps the floor",
+     "explanation": "短文说 I sweep the floor and feed the cat.",
+     "id": "7-2",
+     "score": 3
+    },
+    {
+     "type": "choice",
+     "prompt": "What does Daming play in the afternoon?",
+     "options": [
+      "Ping-pong.",
+      "Football.",
+      "Basketball."
+     ],
+     "answer": "Basketball.",
+     "explanation": "短文说 In the afternoon, I play basketball …",
+     "id": "7-3",
+     "score": 3
+    },
+    {
+     "type": "judge",
+     "prompt": "Sam can play ping-pong very well.",
+     "answer": true,
+     "explanation": "短文说 he can play ping-pong very well.",
+     "id": "7-4",
+     "score": 3
+    },
+    {
+     "type": "judge",
+     "prompt": "It's windy and cold in the evening.",
+     "answer": true,
+     "explanation": "短文说 In the evening, it's windy and cold.",
+     "id": "7-5",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "八、书面表达",
+   "instruction": "根据提示写一段话。",
+   "items": [
+    {
+     "type": "writing",
+     "prompt": "以“My favourite sport”为题，写一写你最喜欢的运动：是什么运动、你能做什么、常和谁一起、在什么天气里做。",
+     "requirement": "不少于 4 句话；句子通顺，单词拼写正确，句首字母大写，句末有标点。",
+     "reference": "My favourite sport\nMy favourite sport is football. I can run fast. I often play football with my friends after school. We play when it's sunny. When it's rainy, we can't play outside. Sports are fun!",
+     "id": "8-1",
+     "score": 15
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷考 Unit 1–Unit 3（运动、做家务、天气）。",
+   "听力 30 分（选图、选句、选答语），书面表达 15 分自评，其余自动判分。"
+  ],
+  "sources": [
+   "外研版（三年级起点）四年级上册（2025 秋新教材）目录与单元词表：dzkbw.com sq4s_2025 目录、51jiaoxi 外研版三起四上单词表",
+   "本站四年级上册英语题库 sites/english/banks/g4t1-*.json（各单元词汇与句型）",
+   "题目与短文均为自编"
+  ]
+ }
+}

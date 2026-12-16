@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block title %}授权码 · 管理{% endblock %}
+{% block content %}
+  <div class="page-heading">
+    <div>
+      <span class="eyebrow">管理工作台</span>
+      <h1>授权码</h1>
+      <p>一个授权码通用语文、数学、英语，按「学科 × 学期」开通。家长加购时，直接在原来的码上添加。</p>
+    </div>
+    <div class="heading-actions"><a class="button" href="{{url_for('accounts_new')}}">＋ 新增授权码</a></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><span>全部授权码</span><strong>{{stats.total}}</strong></div>
+    <div class="stat highlight"><span>可分配</span><strong>{{stats.available}}</strong></div>
+    <div class="stat"><span>已使用</span><strong>{{stats.used}}</strong></div>
+    <div class="stat"><span>已绑定微信</span><strong>{{stats.wechat}}</strong></div>
+    <div class="stat"><span>已停用</span><strong>{{stats.disabled}}</strong></div>
+  </div>
+  <section class="panel">
+    <form class="filters">
+      {% if request.args.get('batch') %}<input type="hidden" name="batch" value="{{request.args.get('batch')}}">{% endif %}
+      <div class="filter search"><label for="q">搜索</label><input id="q" name="q" value="{{request.args.get('q','')}}" placeholder="授权码、编号或买家备注"></div>
+      <div class="filter"><label for="subject">学科</label><select id="subject" name="subject"><option value="">全部学科</option>{% for s, name in subjects.items() %}<option value="{{s}}"{{' selected' if request.args.get('subject') == s}}>{{name}}</option>{% endfor %}</select></div>
+      <div class="filter"><label for="term">学期</label><select id="term" name="term"><option value="">全部学期</option>{% for id, name in grades.items() %}<option value="{{id}}"{{' selected' if request.args.get('term') == id}}>{{name}}</option>{% endfor %}</select></div>
+      <div class="filter"><label for="state">状态</label><select id="state" name="state">{% for id, name in [('','全部'),('unassigned','未分配'),('assigned','已分配'),('used','已使用'),('wechat','已绑定微信'),('disabled','已停用'),('archived','历史归档')] %}<option value="{{id}}"{{' selected' if request.args.get('state','') == id}}>{{name}}</option>{% endfor %}</select></div>
+      <button>查询</button><a class="text-button" href="{{url_for('accounts_admin')}}">重置</a>
+    </form>
+  </section>
+  <section class="panel">
+    <div class="toolbar">
+      <div><h2>授权码列表 <span class="tag">{{total}} 条</span></h2>{% if request.args.get('batch') %}<p>本次生成的一批授权码。</p>{% endif %}</div>
+      <a class="button secondary" href="{{export_url}}">↓ 导出当前结果（Excel）</a>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>编号</th><th>授权码</th><th>开通学科和学期</th><th>设备</th><th>状态 / 买家</th><th>操作</th></tr></thead>
+        <tbody>
+          {% for r in rows %}
+          <tr>
+            <td>#{{r.id}}</td>
+            <td style="white-space:nowrap"><code>{{r.code or '（无）'}}</code>{% if r.code %} <button type="button" class="text-button copy-key" data-copy="{{r.code}}">复制</button>{% endif %}</td>
+            <td>{% for s, name in subjects.items() if held[r.id][s] %}<span class="tag">{{name}} {% for t in held[r.id][s] %}{{grades[t]|replace('年级','')}}{{'、' if not loop.last}}{% endfor %}</span>{% else %}<span class="hint">无</span>{% endfor %}</td>
+            <td style="white-space:nowrap">{{r.devices}} / {{r.device_limit}}{% if r.wx_openid %} <span title="已绑定微信">💬</span>{% endif %}</td>
+            <td><span class="tag {{'off' if not r.enabled or r.archived_at else ''}}">{{'已归档' if r.archived_at else ('启用' if r.enabled else '停用')}}</span><span class="buyer">{{r.buyer if r.assigned_at or r.buyer else '未分配'}}</span></td>
+            <td><a class="row-action" href="{{url_for('account_detail', aid=r.id)}}">管理 →</a></td>
+          </tr>
+          {% else %}
+          <tr><td colspan="6" class="empty">没有符合条件的授权码。</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="pagination">
+      <span>共 {{total}} 条 · 每页50条</span>
+      <nav aria-label="分页">{% if page>1 %}<a href="{{previous}}">← 上一页</a>{% endif %}<span>{{page}} / {{pages}}</span>{% if page<pages %}<a href="{{next}}">下一页 →</a>{% endif %}</nav>
+    </div>
+  </section>
+  <script>
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const text=b.dataset.copy;let ok=false;try{if(window.isSecureContext&&navigator.clipboard){await navigator.clipboard.writeText(text);ok=true;}}catch{}if(!ok){const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{ok=document.execCommand('copy');}catch{}a.remove();}b.textContent=ok?'已复制 ✓':'复制失败';clearTimeout(b._t);b._t=setTimeout(()=>b.textContent='复制',2000);});
+  </script>
+{% endblock %}

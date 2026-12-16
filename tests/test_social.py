@@ -99,20 +99,20 @@ def test_everything_needs_a_license(client, site):
     assert client.post("/api/class/create", json={"name": "x"}).status_code == 403
     assert client.get("/avatars/1.webp").status_code == 403
     assert client.post(f"/api/rounds/{game}/start", json={}).status_code == 403
-    html = client.get("/").get_data(as_text=True)
+    html = client.get("/mistakes").get_data(as_text=True)
     assert "header-avatar" not in html and "header-contact" in html, "unlicensed header is unchanged"
     assert '"score"' not in client.get("/games/" + game).get_data(as_text=True), "trial rounds never score"
 
 
 def test_nickname_and_header_chip(alice, site):
-    html = alice.get("/").get_data(as_text=True)
+    html = alice.get("/mistakes").get_data(as_text=True)
     assert "header-avatar" in html and "同学1" in html and "header-contact" not in html
     assert alice.get("/me").status_code == 200
     assert alice.post("/api/me/nickname", json={"nickname": "这个昵称实在是太长了"}).status_code == 400
     assert alice.post("/api/me/nickname", json={"nickname": "  \u0007 "}).status_code == 400
     r = alice.post("/api/me/nickname", json={"nickname": " 小 明\n"})
     assert r.status_code == 200 and r.get_json()["name"] == "小 明"
-    assert "小 明" in alice.get("/").get_data(as_text=True)
+    assert "小 明" in alice.get("/mistakes").get_data(as_text=True)
 
 
 def test_avatar_is_reencoded_small(alice, bob, admin, site, db):
@@ -277,21 +277,21 @@ def test_site_ranking_top_20(alice, bob, site, db, extra_users):
 
 def test_ranking_page_and_header_links(client, alice, bob, site):
     assert client.get("/ranking").status_code == 302
-    home = client.get("/").get_data(as_text=True)
+    home = client.get("/mistakes").get_data(as_text=True)
     assert "header-rank" not in home, "no boards without a license"
-    home = alice.get("/").get_data(as_text=True)
+    home = alice.get("/mistakes").get_data(as_text=True)
     assert "🏆" in home and "总榜" in home and "班级榜" not in home
     page = alice.get("/ranking").get_data(as_text=True)
     assert "/api/ranking" in page and "加入班级，看班级榜" in page
     assert '"board": "top"' in alice.get("/ranking?board=class").get_data(as_text=True), "no class yet: the top board"
     code = alice.post("/api/class/create", json={"name": "三年级二班"}).get_json()["klass"]["code"]
-    home = alice.get("/").get_data(as_text=True)
+    home = alice.get("/mistakes").get_data(as_text=True)
     assert "班级榜" in home and "board=class" in home
     page = alice.get("/ranking?board=class").get_data(as_text=True)
     assert '"board": "class"' in page and "/api/class/ranking" in page and "三年级二班 · 班级榜" in page
-    assert "班级榜" not in bob.get("/").get_data(as_text=True).split("</header>")[0]
+    assert "班级榜" not in bob.get("/mistakes").get_data(as_text=True).split("</header>")[0]
     bob.post("/api/class/join", json={"code": code})
-    assert "班级榜" in bob.get("/").get_data(as_text=True).split("</header>")[0]
+    assert "班级榜" in bob.get("/mistakes").get_data(as_text=True).split("</header>")[0]
     assert "查看班级榜" in alice.get("/me").get_data(as_text=True)
 
 

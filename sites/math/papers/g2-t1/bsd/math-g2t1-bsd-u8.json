@@ -1,0 +1,340 @@
+{
+ "id": "math-g2t1-bsd-u8",
+ "subject": "math",
+ "term": "g2-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 8,
+ "unitName": "乘除法的应用（一）",
+ "title": "二年级上册 第八单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "看图填空：黄花里有 [0] 个 3，黄花的朵数是红花的 [1] 倍。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 4,
+     "explanation": "红花 3 朵，黄花每 3 朵圈一圈，圈了 4 圈，就是 4 个 3，黄花是红花的 4 倍。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 100\" width=\"420\" height=\"100\"><text x=\"10\" y=\"32\" font-size=\"16\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">红花</text><text x=\"10\" y=\"82\" font-size=\"16\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">黄花</text><circle cx=\"90\" cy=\"27\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"114\" cy=\"27\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"138\" cy=\"27\" r=\"9\" fill=\"#d9534f\"/><rect x=\"80\" y=\"62\" width=\"72\" height=\"30\" rx=\"10\" fill=\"none\" stroke=\"#555\"/><circle cx=\"90\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"114\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"138\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><rect x=\"160\" y=\"62\" width=\"72\" height=\"30\" rx=\"10\" fill=\"none\" stroke=\"#555\"/><circle cx=\"170\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"194\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"218\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><rect x=\"240\" y=\"62\" width=\"72\" height=\"30\" rx=\"10\" fill=\"none\" stroke=\"#555\"/><circle cx=\"250\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"274\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"298\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><rect x=\"320\" y=\"62\" width=\"72\" height=\"30\" rx=\"10\" fill=\"none\" stroke=\"#555\"/><circle cx=\"330\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"354\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/><circle cx=\"378\" cy=\"77\" r=\"9\" fill=\"#e8b23a\"/></svg>",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "6 的 4 倍是 [0]；24 是 6 的 [1] 倍。",
+     "answers": [
+      [
+       "24"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 4,
+     "explanation": "求 6 的 4 倍用乘法：6×4＝24；求 24 是 6 的几倍用除法：24÷6＝4。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "8 是 2 的 [0] 倍；2 的 8 倍是 [1]。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "16"
+      ]
+     ],
+     "score": 4,
+     "explanation": "8÷2＝4；2×8＝16。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "小红有 5 本书，小明的本数是小红的 3 倍，小明有 [0] 本。",
+     "answers": [
+      [
+       "15"
+      ]
+     ],
+     "score": 2,
+     "explanation": "求 5 的 3 倍，用乘法：5×3＝15。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "45 里面有 [0] 个 9，45 是 9 的 [1] 倍。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "45÷9＝5，45 里有 5 个 9，就是 9 的 5 倍。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "一个数的 7 倍是 56，这个数是 [0]。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "几乘 7 等于 56？七八五十六，这个数是 8。",
+     "id": "1-6"
+    }
+   ],
+   "instruction": "每空 2 分。"
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "求一个数的几倍是多少，用乘法计算。",
+     "answer": true,
+     "score": 2,
+     "explanation": "一个数的几倍就是几个这个数，用乘法。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "12 是 3 的 4 倍，也可以说 3 是 12 的 4 倍。",
+     "answer": false,
+     "score": 2,
+     "explanation": "3 比 12 小，不能说 3 是 12 的 4 倍。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "9 的 2 倍是 11。",
+     "answer": false,
+     "score": 2,
+     "explanation": "9 的 2 倍是 9×2＝18；9＋2 才是 11。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "小狗有 4 只，小猫的只数是小狗的 2 倍，小猫有 8 只。",
+     "answer": true,
+     "score": 2,
+     "explanation": "4×2＝8。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "红花有 6 朵，黄花比红花多 2 朵，黄花的朵数是红花的 2 倍。",
+     "answer": false,
+     "score": 2,
+     "explanation": "黄花有 6＋2＝8 朵；红花的 2 倍是 12 朵。“多 2 朵”和“2 倍”不一样。",
+     "id": "2-5"
+    }
+   ],
+   "instruction": "每题 2 分。"
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "苹果有 18 个，梨有 6 个，苹果的个数是梨的几倍？列式正确的是（　）。",
+     "options": [
+      "18－6",
+      "18÷6",
+      "18×6",
+      "18＋6"
+     ],
+     "answer": "18÷6",
+     "score": 2,
+     "explanation": "求一个数是另一个数的几倍，用除法：18÷6＝3。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "小兰 7 岁，爸爸的年龄是小兰的 5 倍，爸爸（　）。",
+     "options": [
+      "12 岁",
+      "35 岁",
+      "2 岁"
+     ],
+     "answer": "35 岁",
+     "score": 2,
+     "explanation": "求 7 的 5 倍：7×5＝35。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "一支铅笔 4 元，一个文具盒的价钱是铅笔的 6 倍。求文具盒多少元，列式是（　）。",
+     "options": [
+      "4＋6",
+      "4×6",
+      "6－4"
+     ],
+     "answer": "4×6",
+     "score": 2,
+     "explanation": "求 4 的 6 倍是多少，用乘法。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "□ 是 8 的 3 倍，□ 里是（　）。",
+     "options": [
+      "11",
+      "24",
+      "5"
+     ],
+     "answer": "24",
+     "score": 2,
+     "explanation": "8×3＝24。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "有 30 个桃，每只猴子分 5 个，可以分给（　）。",
+     "options": [
+      "6 只",
+      "25 只",
+      "35 只"
+     ],
+     "answer": "6 只",
+     "score": 2,
+     "explanation": "30 里面有几个 5：30÷5＝6。",
+     "id": "3-5"
+    }
+   ],
+   "instruction": "每题 2 分。"
+  },
+  {
+   "title": "四、直接写得数",
+   "items": [
+    {
+     "type": "fill",
+     "text": "7×8＝[0]　36÷4＝[1]　9×3＝[2]　42÷6＝[3]　5×8＝[4]　64÷8＝[5]　6×9＝[6]　35÷7＝[7]　8×3＝[8]　81÷9＝[9]",
+     "answers": [
+      [
+       "56"
+      ],
+      [
+       "9"
+      ],
+      [
+       "27"
+      ],
+      [
+       "7"
+      ],
+      [
+       "40"
+      ],
+      [
+       "8"
+      ],
+      [
+       "54"
+      ],
+      [
+       "5"
+      ],
+      [
+       "24"
+      ],
+      [
+       "9"
+      ]
+     ],
+     "score": 10,
+     "explanation": "用口算或乘法口诀直接算出得数。",
+     "id": "4-1"
+    }
+   ],
+   "instruction": "每空 1 分。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "小明有 4 个气球，小红的气球个数是小明的 3 倍。小红有多少个气球？",
+     "answers": [
+      "12"
+     ],
+     "unit": "个",
+     "score": 10,
+     "explanation": "求 4 的 3 倍是多少，用乘法。 列式：4×3＝12（个）。",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "学校有 8 棵柳树、32 棵杨树。杨树的棵数是柳树的几倍？",
+     "answers": [
+      "4"
+     ],
+     "unit": "倍",
+     "score": 10,
+     "explanation": "求 32 是 8 的几倍，用除法。 列式：32÷8＝4。",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "王老师买了 6 个篮球，买的足球个数是篮球的 2 倍。足球比篮球多多少个？",
+     "answers": [
+      "6"
+     ],
+     "unit": "个",
+     "score": 10,
+     "explanation": "先算足球有几个：6×2＝12，再算多多少：12－6＝6。 列式：6×2－6＝6（个）。",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "有 48 盆花，每排摆 8 盆，可以摆几排？",
+     "answers": [
+      "6"
+     ],
+     "unit": "排",
+     "score": 10,
+     "explanation": "求 48 里面有几个 8，用除法（六八四十八）。 列式：48÷8＝6（排）。",
+     "id": "5-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "妈妈买了 3 盒鸡蛋，每盒 6 个，吃了 5 个。还剩多少个？",
+     "answers": [
+      "13"
+     ],
+     "unit": "个",
+     "score": 10,
+     "explanation": "先算一共有几个：6×3＝18，再减去吃了的：18－5＝13。 列式：6×3－5＝13（个）。",
+     "id": "5-5"
+    }
+   ],
+   "instruction": "每题 10 分。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖第八单元乘除法的应用（一）：倍的认识，求一个数的几倍是多少（乘法），求一个数是另一个数的几倍（除法），用乘除法解决两步问题。",
+   "不确定：新教材本单元的具体课题未能核对，按“倍的认识 + 乘除法解决问题”出题；“一个数的 7 倍是 56”一题略超（已知几倍求一个数），作为拔高题。",
+   "题目自编，情境虚构，非教材或现成试卷原题。"
+  ],
+  "sources": [
+   "北师大版二年级上册数学（2025 新教材）单元目录：sites/math/units.json",
+   "知识点参考：仓库题库 sites/math/banks/multdiv.json"
+  ]
+ }
+}

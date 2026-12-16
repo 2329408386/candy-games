@@ -110,8 +110,11 @@
   let presentOn = settings.present === true;
   let duration = validSeconds(settings.durations?.[cfg.id]) ? settings.durations[cfg.id] : cfg.defaultSeconds;
   let questionCount = validCount(settings.counts?.[cfg.id]) ? settings.counts[cfg.id] : DEFAULT_COUNT;
-  // Banks with ui.units can be played one unit at a time ('' = every unit, the 期末综合 draw).
-  let unit = typeof settings.units?.[cfg.id] === 'string' ? settings.units[cfg.id] : '';
+  // Banks with ui.units can be played on some units only: the ones learnt so far. The choice is shared by every game
+  // of the same subject and term (PAGE.term), so 「学到第 5 单元」 is set once. null = every unit (the default).
+  // Questions without a unit (课外, 综合) are always in.
+  const UNIT_KEY = PAGE.term ? `${cfg.site}:${PAGE.term}` : cfg.id;
+  let chosenUnits = Array.isArray(settings.unitSel?.[UNIT_KEY]) ? settings.unitSel[UNIT_KEY] : null;
   function saveSettings() {
     settings = readStore(SETTINGS_KEY, {});
     settings.music = musicOn;
@@ -125,9 +128,10 @@
     if (!settings.counts || typeof settings.counts !== 'object' || Array.isArray(settings.counts)) settings.counts = {};
     if (questionCount === DEFAULT_COUNT) delete settings.counts[cfg.id];
     else settings.counts[cfg.id] = questionCount;
-    if (!settings.units || typeof settings.units !== 'object' || Array.isArray(settings.units)) settings.units = {};
-    if (unit) settings.units[cfg.id] = unit;
-    else delete settings.units[cfg.id];
+    if (!settings.unitSel || typeof settings.unitSel !== 'object' || Array.isArray(settings.unitSel)) settings.unitSel = {};
+    if (chosenUnits) settings.unitSel[UNIT_KEY] = chosenUnits;
+    else delete settings.unitSel[UNIT_KEY];
+    delete settings.units; // the single-unit choice of earlier versions
     writeStore(SETTINGS_KEY, settings);
   }
 
@@ -306,16 +310,16 @@
   const modeLabel = { pk: '双人PK', solo: '单人练习', mistakes: '错题重练', online: '联网PK' };
 
   function drawQuestions(count) {
-    const questions = bank.questions;
     if (round.mode === 'mistakes') {
       const wanted = new Set(mistakes.ids());
-      return [shuffle(questions.filter(q => wanted.has(q.id))).slice(0, questionCount)];
+      return [shuffle(bank.questions.filter(q => wanted.has(q.id))).slice(0, questionCount)];
     }
     const per = perPlayer(count);
-    if (!per) throw Error(unit ? '本单元题目不足，请换一个单元。' : '题库题目不足，请刷新页面。');
+    if (!per) throw Error(unitFilter() ? '所选单元的题目不足，请多选几个单元。' : '题库题目不足，请刷新页面。');
     const draw = bank.draw;
-    if (unit || draw.count) {
-      const pool = shuffle(unit ? unitPool() : questions);
+    const questions = unitPool();
+    if (draw.count) {
+      const pool = shuffle(questions);
       return Array.from({ length: count }, (_, p) => pool.slice(p * per, (p + 1) * per));
     }
     // Quotas per category keep both players' rounds alike; the same pool is split, so nobody repeats a question.
@@ -349,33 +353,79 @@
     return Object.fromEntries(parts.map(part => [part.key, part.take]));
   }
 
-  // Each player gets the chosen number of questions, fewer when the bank (or a unit) cannot give everybody that many.
-  const unitPool = () => bank.questions.filter(q => q.unit === unit);
-  const perPlayer = count => (bank ? Math.min(questionCount, Math.floor((unit ? unitPool() : bank.questions).length / count)) : questionCount);
+  // The units in play: a Set, or null for every unit (also when the bank has no units, or for a trial bank).
+  const bankUnits = () => (bank && bank.total === undefined && bank.ui?.units?.length ? bank.ui.units : null);
+  // 学到第 N 单元 is kept as ['<=N'], so every game of the term opens its own units up to N; other picks as the list.
+  const unitNo = u => +((String(u).match(/\d+/) || [0])[0]);
+  function unitFilter() {
+    const units = bankUnits();
+    if (!units || !chosenUnits) return null;
+    const upTo = chosenUnits.length === 1 && String(chosenUnits[0]).startsWith('<=') ? unitNo(chosenUnits[0]) : null;
+    const set = new Set(upTo === null ? chosenUnits.filter(u => units.includes(u)) : units.filter(u => unitNo(u) <= upTo));
+    return set.size && set.size < units.length ? set : null;
+  }
+  // Each player gets the chosen number of questions, fewer when the bank (or the units) cannot give everybody that many.
+  function unitPool() {
+    const set = unitFilter();
+    return set ? bank.questions.filter(q => q.unit == null || set.has(q.unit)) : bank.questions;
+  }
+  const perPlayer = count => (bank ? Math.min(questionCount, Math.floor(unitPool().length / count)) : questionCount);
+  // From 全部单元 (the default) or on a unit that is off, a tap turns on every unit up to it (学到第 N 单元); a tap on a
+  // picked unit turns just it off (one always stays on). 全部 turns every unit on.
+  function toggleUnit(value) {
+    const units = bankUnits();
+    const picked = unitFilter();
+    const on = new Set(picked || units);
+    if (value === '') on.clear(), units.forEach(u => on.add(u));
+    else if (!picked) {
+      // from 全部单元, a unit means 学到这个单元: it and every unit before it
+      on.clear();
+      units.slice(0, units.indexOf(value) + 1).forEach(u => on.add(u));
+    } else if (on.has(value)) {
+      if (on.size > 1) on.delete(value);
+    } else units.slice(0, units.indexOf(value) + 1).forEach(u => on.add(u));
+    const list = units.filter(u => on.has(u));
+    if (list.length === units.length) chosenUnits = null;
+    else if (list.every((u, i) => u === units[i])) chosenUnits = ['<=' + unitNo(list[list.length - 1])];
+    else {
+      // keep what other games of this term chose for units this bank does not have
+      const others = (chosenUnits || []).filter(u => !units.includes(u) && !String(u).startsWith('<='));
+      chosenUnits = [...others, ...list];
+    }
+    saveSettings();
+    showUnits();
+    selectMode(round.mode);
+  }
+  function unitSummary() {
+    const set = unitFilter(), units = bankUnits();
+    if (!set) return '';
+    const list = units.filter(u => set.has(u));
+    const prefix = list.every((u, i) => u === units[i]);
+    const name = u => bank.ui.unitNames?.[u] || u;
+    return prefix ? `学到 ${name(list[list.length - 1])}` : list.every(u => /^\d+$/.test(u)) ? `第${list.join('、')}单元` : list.join('、');
+  }
   function showUnits() {
-    const units = bank.ui?.units;
-    // A trial bank only holds one round's questions, so it always plays the 期末综合 draw.
-    if (!units?.length || bank.total !== undefined) {
-      unit = '';
+    const units = bankUnits();
+    if (!units) {
+      unitPicker.hidden = unitNote.hidden = true;
       return;
     }
-    if (unit && !units.includes(unit)) unit = '';
+    const set = unitFilter();
     unitPicker.replaceChildren();
-    for (const value of ['', ...units]) {
-      const b = button(value ? value : (bank.ui.allUnitsLabel || '期末综合'), () => {
-        unit = value;
-        saveSettings();
-        showUnits();
-        selectMode(round.mode);
-      }, 'pk-unit');
-      b.setAttribute('role', 'radio');
-      b.setAttribute('aria-checked', String(value === unit));
-      if (value) b.title = bank.ui.unitNames?.[value] || value;
+    const all = button(bank.ui.allUnitsLabel || '全部单元', () => toggleUnit(''), 'pk-unit');
+    all.setAttribute('aria-pressed', String(!set));
+    unitPicker.append(all);
+    for (const value of units) {
+      const b = button(value.replace(/^U(\d+)$/, 'U$1').replace(/^(\d+)$/, '第$1单元'), () => toggleUnit(value), 'pk-unit');
+      b.setAttribute('aria-pressed', String(!set || set.has(value)));
+      b.title = bank.ui.unitNames?.[value] || value;
       unitPicker.append(b);
     }
     unitPicker.hidden = false;
     unitNote.hidden = false;
-    unitNote.textContent = unit ? `单元闯关：${bank.ui.unitNames?.[unit] || unit}（只抽本单元的题）` : '期末综合：各单元的题按比例混合抽取，适合期末复习。';
+    unitNote.textContent = set
+      ? `只抽所选单元的题（${unitSummary()}）。点一个单元会把它前面的单元一起选上，再点一下取消。`
+      : '全部单元按比例混合抽题，适合期末复习。学到哪儿了？点那个单元，前面的单元会一起选上。';
   }
 
   // ---------- page skeleton ----------
@@ -400,10 +450,12 @@
 
   // start screen
   const top = el('div', 'pk-top');
+  // 🏠 首页 is the 学习首页 (/?s=<subject>&grade=…) the server names; a page without it falls back to the site's own home.
+  const HOME = PAGE.home || url('./');
   const homeLink = () => {
-    const a = el('a', 'pk-home', '← ');
-    a.append(el('span', '', '返回游戏首页'));
-    a.href = url('./');
+    const a = el('a', 'pk-home', '🏠 ');
+    a.append(el('span', '', '首页'));
+    a.href = HOME;
     return a;
   };
   top.append(homeLink(), tools);
@@ -419,7 +471,7 @@
     stats.append(box);
   }
   const unitPicker = el('div', 'pk-units');
-  unitPicker.setAttribute('role', 'radiogroup');
+  unitPicker.setAttribute('role', 'group');
   unitPicker.setAttribute('aria-label', '练习范围');
   unitPicker.hidden = true;
   const unitNote = el('p', 'pk-unit-note');
@@ -651,8 +703,8 @@
   contactHead.append(el('h2', '', '获取授权码'), button('×', () => contact.close(), 'pk-close'));
   contactHead.lastChild.setAttribute('aria-label', '关闭');
   const contactActions = el('div', 'pk-actions');
-  const contactHome = el('a', 'secondary pk-home-button', '返回游戏首页');
-  contactHome.href = url('./');
+  const contactHome = el('a', 'secondary pk-home-button', '🏠 返回首页');
+  contactHome.href = HOME;
   contactActions.append(contactHome);
   contact.append(contactHead, contactText, qr, el('p', 'pk-help', '在手机上可以长按二维码识别。'), contactActions);
   contact.addEventListener('click', e => e.target === contact && contact.close());
@@ -746,7 +798,7 @@
       score.id = 'score-' + p;
       head.append(el('h2', '', round.players.length === 1 ? modeLabel[round.mode] : NAMES[p]), score);
       if (round.mode === 'online') head.firstChild.textContent = `联网PK · 房间 ${online.code}`;
-      else if (unit && round.mode !== 'mistakes') head.firstChild.textContent += ' · ' + unit;
+      else if (unitFilter() && round.mode !== 'mistakes') head.firstChild.textContent += ' · ' + unitSummary();
       const body = el('div', 'pk-body');
       body.id = 'body-' + p;
       panel.append(head, body);
@@ -1003,8 +1055,8 @@
     if (players.some(s => s.wrong.length)) resultScreen.append(note);
     const actions = el('div', 'pk-result-actions');
     if (TRIAL) {
-      const back = el('a', 'secondary pk-home-button', '返回游戏首页');
-      back.href = url('./');
+      const back = el('a', 'secondary pk-home-button', '🏠 返回首页');
+      back.href = HOME;
       actions.append(button('获取授权码', () => showContact(), 'primary'), back);
       resultScreen.append(actions);
       resultScreen.hidden = false;
@@ -1030,6 +1082,9 @@
       selectMode(round.mode === 'mistakes' && !mistakes.ids().length ? 'solo' : round.mode);
       window.scrollTo(0, 0);
     }, 'secondary'));
+    const home = el('a', 'secondary pk-home-button', '🏠 返回首页');
+    home.href = HOME;
+    actions.append(home);
     resultScreen.append(actions);
     resultScreen.hidden = false;
     resultScreen.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1465,7 +1520,7 @@
     renderer = renderers[cfg.type];
     try {
       const response = await fetch(url(`games/${cfg.id}/bank.json`), { cache: 'no-store' });
-      if (response.status === 403) throw Error(TRIAL ? '本游戏的试玩已经结束，扫码添加管理员微信获取授权码。' : '授权已失效，请返回游戏首页重新激活。');
+      if (response.status === 403) throw Error(TRIAL ? '本游戏的试玩已经结束，扫码添加管理员微信获取授权码。' : '授权已失效，请返回首页重新激活。');
       if (!response.ok) throw Error('题目加载失败，请刷新页面重试。');
       bank = await response.json();
       if (!renderer || bank.type !== cfg.type) throw Error('游戏组件版本不一致，请刷新页面重试。');

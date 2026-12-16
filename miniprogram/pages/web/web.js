@@ -5,16 +5,31 @@ function safe(url) {
   return typeof url === 'string' && url.startsWith(origin + '/') ? url : origin + '/';
 }
 
+// The first address carries ?wxcode= (a one-off wx.login code): the site exchanges it for the user's openid and signs
+// in the code bound to this WeChat, or binds it when a code is activated (core/accounts.py). The site then reloads the
+// page without wxcode, so shared links never carry it.
+function withCode(url, code) {
+  if (!code) return url;
+  const [path, hash] = url.split('#');
+  return path + (path.includes('?') ? '&' : '?') + 'wxcode=' + encodeURIComponent(code) + (hash ? '#' + hash : '');
+}
+
 Page({
   data: { url: '' },
   onLoad(options) {
-    this.setData({ url: safe(decodeURIComponent(options.url || '')) });
+    const target = safe(decodeURIComponent(options.url || ''));
+    this.target = target;
+    wx.login({
+      timeout: 4000,
+      success: res => this.setData({ url: withCode(target, res.code) }),
+      fail: () => this.setData({ url: target }),
+    });
   },
   // Sharing passes the page the user is on (e.g. an online PK room ?room=123456), so a classmate lands right in it.
   onShareAppMessage({ webViewUrl }) {
-    return { title: '来和我一起练习吧', path: '/pages/web/web?url=' + encodeURIComponent(safe(webViewUrl || this.data.url)) };
+    return { title: '来和我一起练习吧', path: '/pages/web/web?url=' + encodeURIComponent(safe(webViewUrl || this.target)) };
   },
   onShareTimeline() {
-    return { title: '语文 · 数学 · 英语 一起来练习', query: 'url=' + encodeURIComponent(this.data.url) };
+    return { title: '语文 · 数学 · 英语 一起来练习', query: 'url=' + encodeURIComponent(this.target || origin + '/') };
   },
 });

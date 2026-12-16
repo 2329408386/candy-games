@@ -1,0 +1,370 @@
+{
+ "id": "math-g3t1-bsd-u3",
+ "subject": "math",
+ "term": "g3-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 3,
+ "unitName": "大数加与减（二）",
+ "title": "三年级上册 第三单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "计算 850－256－280，也可以先算 256＋280＝[0]，再算 850－[1]＝[2]。",
+     "answers": [
+      [
+       "536"
+      ],
+      [
+       "536"
+      ],
+      [
+       "314"
+      ]
+     ],
+     "score": 3,
+     "explanation": "连续减去两个数，等于减去这两个数的和：256＋280＝536，850－536＝314。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "估算 298＋405 时，可以把 298 看成 300，把 405 看成 400，和大约是[0]。",
+     "answers": [
+      [
+       "700"
+      ]
+     ],
+     "score": 2,
+     "explanation": "300＋400＝700。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "一个数减去 245 得 386，这个数是[0]。",
+     "answers": [
+      [
+       "631"
+      ]
+     ],
+     "score": 2,
+     "explanation": "被减数＝差＋减数：386＋245＝631。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "汽车出发时里程表的读数是 356 千米，到达时是 703 千米，这次行驶了[0]千米。",
+     "answers": [
+      [
+       "347"
+      ]
+     ],
+     "score": 3,
+     "explanation": "行驶的路程＝到达时读数－出发时读数：703－356＝347（千米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "比 508 多 296 的数是[0]；508 比 296 多[1]。",
+     "answers": [
+      [
+       "804"
+      ],
+      [
+       "212"
+      ]
+     ],
+     "score": 4,
+     "explanation": "求比一个数多几的数用加法，求一个数比另一个数多多少用减法。",
+     "id": "1-5"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "1000－372 的得数是 628。",
+     "answer": true,
+     "score": 2,
+     "explanation": "1000－372：可以把 1000 看成 999＋1，999－372＝627，627＋1＝628。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "520－(120＋180) 和 520－120－180 的得数相同。",
+     "answer": true,
+     "score": 2,
+     "explanation": "两个都等于 220：520－300＝220；400－180＝220。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "两个三位数相加，和一定是三位数。",
+     "answer": false,
+     "score": 2,
+     "explanation": "比如 600＋500＝1100，和是四位数。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "验算 467＋285＝752 时，可以用 752－285，看得数是不是 467。",
+     "answer": true,
+     "score": 2,
+     "explanation": "加法可以用减法验算：和－一个加数＝另一个加数。",
+     "id": "2-4"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面哪两个数相加，和最接近 500？",
+     "options": [
+      "198 和 305",
+      "216 和 245",
+      "330 和 260"
+     ],
+     "answer": "198 和 305",
+     "score": 3,
+     "explanation": "198＋305＝503，216＋245＝461，330＋260＝590，503 最接近 500。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面算式中，得数大于 600 的是哪一个？",
+     "options": [
+      "832－245",
+      "318＋299",
+      "1000－406"
+     ],
+     "answer": "318＋299",
+     "score": 3,
+     "explanation": "832－245＝587，318＋299＝617，1000－406＝594，只有 617 大于 600。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "704－358 的得数是多少？",
+     "options": [
+      "346",
+      "456",
+      "356"
+     ],
+     "answer": "346",
+     "score": 3,
+     "explanation": "个位 4 减 8 不够，向十位借；十位 0 要向百位借。704－358＝346。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "一本书 268 页，已经看了 129 页，还剩多少页？下面估算最合理的是哪一个？",
+     "options": [
+      "大约 140 页",
+      "大约 400 页",
+      "大约 40 页"
+     ],
+     "answer": "大约 140 页",
+     "score": 3,
+     "explanation": "268 接近 270，129 接近 130，270－130＝140。",
+     "id": "3-4"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "476＋358＝",
+     "answers": [
+      "834"
+     ],
+     "score": 3,
+     "explanation": "476＋358＝834。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "703－268＝",
+     "answers": [
+      "435"
+     ],
+     "score": 3,
+     "explanation": "703－268＝435。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "1000－472＝",
+     "answers": [
+      "528"
+     ],
+     "score": 3,
+     "explanation": "1000－472＝528。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "365＋248＋197＝",
+     "answers": [
+      "810"
+     ],
+     "score": 3,
+     "explanation": "先算 365＋248＝613，再算 613＋197＝810。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "900－186－314＝",
+     "answers": [
+      "400"
+     ],
+     "score": 4,
+     "explanation": "先算 900－186＝714，再算 714－314＝400。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "527＋（300－168）＝",
+     "answers": [
+      "659"
+     ],
+     "score": 4,
+     "explanation": "先算 300－168＝132，再算 527＋132＝659。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "628－（128＋250）＝",
+     "answers": [
+      "250"
+     ],
+     "score": 4,
+     "explanation": "先算 128＋250＝378，再算 628－378＝250。",
+     "id": "4-7"
+    }
+   ],
+   "instruction": "第 1～4 题列竖式计算，第 5～7 题脱式计算，只填最后的得数。"
+  },
+  {
+   "title": "五、看里程表解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "从南湖站到西岭站有多少千米？",
+     "answers": [
+      "241"
+     ],
+     "score": 4,
+     "explanation": "两站都从东山站算起，相减就是两站之间的路程：427－186＝241（千米）。",
+     "unit": "千米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 150\" width=\"264\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"264\" height=\"150\" fill=\"#fff\"/><text x=\"132\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">东山—北港铁路里程表</text><rect x=\"2\" y=\"26\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">车站</text><rect x=\"92\" y=\"26\" width=\"170\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">离东山站的里程/千米</text><rect x=\"2\" y=\"56\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">南湖站</text><rect x=\"92\" y=\"56\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">186</text><rect x=\"2\" y=\"86\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">西岭站</text><rect x=\"92\" y=\"86\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">427</text><rect x=\"2\" y=\"116\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">北港站</text><rect x=\"92\" y=\"116\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">705</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "从西岭站到北港站有多少千米？",
+     "answers": [
+      "278"
+     ],
+     "score": 4,
+     "explanation": "705－427＝278（千米）。",
+     "unit": "千米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 150\" width=\"264\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"264\" height=\"150\" fill=\"#fff\"/><text x=\"132\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">东山—北港铁路里程表</text><rect x=\"2\" y=\"26\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">车站</text><rect x=\"92\" y=\"26\" width=\"170\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">离东山站的里程/千米</text><rect x=\"2\" y=\"56\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">南湖站</text><rect x=\"92\" y=\"56\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">186</text><rect x=\"2\" y=\"86\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">西岭站</text><rect x=\"92\" y=\"86\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">427</text><rect x=\"2\" y=\"116\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">北港站</text><rect x=\"92\" y=\"116\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">705</text></svg>",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "从南湖站到北港站有多少千米？",
+     "answers": [
+      "519"
+     ],
+     "score": 4,
+     "explanation": "705－186＝519（千米）。",
+     "unit": "千米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 150\" width=\"264\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"264\" height=\"150\" fill=\"#fff\"/><text x=\"132\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">东山—北港铁路里程表</text><rect x=\"2\" y=\"26\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">车站</text><rect x=\"92\" y=\"26\" width=\"170\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">离东山站的里程/千米</text><rect x=\"2\" y=\"56\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">南湖站</text><rect x=\"92\" y=\"56\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">186</text><rect x=\"2\" y=\"86\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">西岭站</text><rect x=\"92\" y=\"86\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">427</text><rect x=\"2\" y=\"116\" width=\"90\" height=\"30\" fill=\"#eef4fb\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"47\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">北港站</text><rect x=\"92\" y=\"116\" width=\"170\" height=\"30\" fill=\"#fff\" stroke=\"#555\" stroke-width=\"1\"/><text x=\"177\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\">705</text></svg>",
+     "id": "5-3"
+    }
+   ],
+   "instruction": "火车从东山站开往北港站，依次经过南湖站、西岭站。表中是各站离东山站的里程。"
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "三个班为图书角捐书，三（1）班捐了 134 本，三（2）班捐了 98 本，三（3）班捐了 127 本。一共捐了多少本？",
+     "answers": [
+      "359"
+     ],
+     "score": 6,
+     "explanation": "134＋98＋127＝232＋127＝359（本）。",
+     "unit": "本",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "果园摘了 900 千克苹果，上午运走 365 千克，下午运走 287 千克，还剩多少千克？",
+     "answers": [
+      "248"
+     ],
+     "score": 6,
+     "explanation": "900－365－287＝535－287＝248（千克）；也可以 900－(365＋287)＝900－652＝248（千克）。",
+     "unit": "千克",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "图书室原有故事书 560 本，借出 238 本，又还回 145 本，现在有多少本？",
+     "answers": [
+      "467"
+     ],
+     "score": 6,
+     "explanation": "560－238＝322（本），322＋145＝467（本）。",
+     "unit": "本",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "王阿姨十月节余 345 元，十一月比十月少节余 80 元。两个月一共节余多少元？",
+     "answers": [
+      "610"
+     ],
+     "score": 6,
+     "explanation": "先求十一月节余：345－80＝265（元），再求两个月：345＋265＝610（元）。",
+     "unit": "元",
+     "id": "6-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "一台洗衣机 780 元，小林家平均每月节余 215 元，至少要节余几个月才够买这台洗衣机？",
+     "answers": [
+      "4"
+     ],
+     "score": 6,
+     "explanation": "215＋215＋215＝645（元），645＜780，3 个月不够；645＋215＝860（元），860＞780，所以至少要 4 个月。",
+     "unit": "个月",
+     "id": "6-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "单元：大数加与减（二）（捐书、小小养殖场、节余多少钱、身高的增长、里程表、整理与复习）：三位数连加、连减、加减混合、估算、验算和里程表。"
+  ],
+  "sources": [
+   "北师大版（2024）《义务教育教科书·数学》三年级上册（课本网 keben.szxuexiao.com 逐页核对目录、例题与练习范围）",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构"
+  ]
+ }
+}

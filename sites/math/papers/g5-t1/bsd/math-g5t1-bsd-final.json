@@ -1,0 +1,518 @@
+{
+ "id": "math-g5t1-bsd-final",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "bsd",
+ "kind": "final",
+ "unit": null,
+ "title": "五年级上册 期末自测卷",
+ "unitName": null,
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1.1",
+     "type": "fill",
+     "text": "2.6÷0.13 的商是[0]。",
+     "answers": [
+      [
+       "20"
+      ]
+     ],
+     "explanation": "转化成 260÷13＝20。",
+     "score": 2
+    },
+    {
+     "id": "1.2",
+     "type": "fill",
+     "text": "4.3232… 的循环节是[0]，保留两位小数约是[1]。",
+     "answers": [
+      [
+       "32"
+      ],
+      [
+       "4.32"
+      ]
+     ],
+     "explanation": "32 依次重复出现；看千分位 3，舍去，约是 4.32。",
+     "score": 2
+    },
+    {
+     "id": "1.3",
+     "type": "fill",
+     "text": "36 的因数中，是质数的有[0]个。",
+     "answers": [
+      [
+       "2"
+      ]
+     ],
+     "explanation": "36 的因数是 1、2、3、4、6、9、12、18、36，其中质数只有 2 和 3。",
+     "score": 2
+    },
+    {
+     "id": "1.4",
+     "type": "fill",
+     "text": "18 和 24 的最大公因数是[0]，最小公倍数是[1]。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "72"
+      ]
+     ],
+     "explanation": "18＝6×3，24＝6×4，最大公因数 6，最小公倍数 6×3×4＝72。",
+     "score": 2
+    },
+    {
+     "id": "1.5",
+     "type": "fill",
+     "text": "5/9 的分数单位是[0]，再加上[1]个这样的分数单位就等于 1。",
+     "answers": [
+      [
+       "1/9"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "explanation": "1＝9/9，9－5＝4。",
+     "score": 2
+    },
+    {
+     "id": "1.6",
+     "type": "fill",
+     "text": "3÷8＝[0]（填分数）＝15/[1]。",
+     "answers": [
+      [
+       "3/8"
+      ],
+      [
+       "40"
+      ]
+     ],
+     "explanation": "被除数作分子，除数作分母；分子 3 乘 5 得 15，分母 8 也乘 5 得 40。",
+     "score": 2
+    },
+    {
+     "id": "1.7",
+     "type": "fill",
+     "text": "15/20 约成最简分数是[0]；2/3 和 3/4 通分时，公分母最小是[1]。",
+     "answers": [
+      [
+       "3/4"
+      ],
+      [
+       "12"
+      ]
+     ],
+     "explanation": "15 和 20 同时除以 5；3 和 4 的最小公倍数是 12。",
+     "score": 2
+    },
+    {
+     "id": "1.8",
+     "type": "fill",
+     "text": "2.5 公顷＝[0]平方米；3 平方千米＝[1]公顷。",
+     "answers": [
+      [
+       "25000"
+      ],
+      [
+       "300"
+      ]
+     ],
+     "explanation": "1 公顷＝10000 平方米，1 平方千米＝100 公顷。",
+     "score": 2
+    },
+    {
+     "id": "1.9",
+     "type": "fill",
+     "text": "一个平行四边形的底是 6.5 分米，高是 4 分米，它的面积是[0]平方分米；与它等底等高的三角形面积是[1]平方分米。",
+     "answers": [
+      [
+       "26"
+      ],
+      [
+       "13"
+      ]
+     ],
+     "explanation": "6.5×4＝26，三角形是它的一半 13。",
+     "score": 2
+    },
+    {
+     "id": "1.10",
+     "type": "fill",
+     "text": "一个梯形的上底是 5 厘米，下底是 9 厘米，面积是 35 平方厘米，它的高是[0]厘米。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "explanation": "高＝35×2÷(5＋9)＝5（厘米）。",
+     "score": 2
+    },
+    {
+     "id": "1.11",
+     "type": "fill",
+     "text": "等腰梯形有[0]条对称轴，正方形有[1]条对称轴。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "explanation": "等腰梯形只有 1 条对称轴，正方形有 4 条。",
+     "score": 2
+    },
+    {
+     "id": "1.12",
+     "type": "fill",
+     "text": "盒子里有 3 个红球、7 个白球，任意摸一个，摸到[0]球的可能性大。",
+     "answers": [
+      [
+       "白"
+      ]
+     ],
+     "explanation": "白球比红球多，摸到白球的可能性大。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2.1",
+     "type": "judge",
+     "prompt": "一个数（0 除外）除以 0.5，商是这个数的 2 倍。",
+     "answer": true,
+     "explanation": "1÷0.5＝2，除以 0.5 相当于乘 2。",
+     "score": 2
+    },
+    {
+     "id": "2.2",
+     "type": "judge",
+     "prompt": "所有的质数都是奇数。",
+     "answer": false,
+     "explanation": "2 是质数，但它是偶数。",
+     "score": 2
+    },
+    {
+     "id": "2.3",
+     "type": "judge",
+     "prompt": "真分数都小于 1，假分数都大于 1。",
+     "answer": false,
+     "explanation": "假分数大于或等于 1，如 4/4＝1。",
+     "score": 2
+    },
+    {
+     "id": "2.4",
+     "type": "judge",
+     "prompt": "两个面积相等的三角形一定等底等高。",
+     "answer": false,
+     "explanation": "如底 6、高 4 和底 8、高 3 的三角形面积都是 12，但底和高不同。",
+     "score": 2
+    },
+    {
+     "id": "2.5",
+     "type": "judge",
+     "prompt": "游戏规则公平，就是双方获胜的可能性相等。",
+     "answer": true,
+     "explanation": "双方获胜的可能性相等，规则才公平。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3.1",
+     "type": "choice",
+     "prompt": "0.47÷0.4 的商是 1.1，余数是（　）。",
+     "options": [
+      "0.03",
+      "0.003",
+      "0.3",
+      "3"
+     ],
+     "answer": "0.03",
+     "explanation": "余数＝被除数－商×除数＝0.47－1.1×0.4＝0.03。",
+     "score": 2
+    },
+    {
+     "id": "3.2",
+     "type": "choice",
+     "prompt": "12 的因数中，既是偶数又是合数的有（　）个。",
+     "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+     ],
+     "answer": "3",
+     "explanation": "12 的因数：1、2、3、4、6、12，偶数中的合数是 4、6、12。",
+     "score": 2
+    },
+    {
+     "id": "3.3",
+     "type": "choice",
+     "prompt": "一个三角形和一个平行四边形面积相等、高也相等，平行四边形的底是 8 厘米，三角形的底是（　）厘米。",
+     "options": [
+      "8",
+      "32",
+      "16",
+      "4"
+     ],
+     "answer": "16",
+     "explanation": "面积和高都相等时，三角形的底是平行四边形底的 2 倍：8×2＝16。",
+     "score": 2
+    },
+    {
+     "id": "3.4",
+     "type": "choice",
+     "prompt": "把一个平行四边形框架拉成一个长方形，它的面积（　）。",
+     "options": [
+      "变小",
+      "无法确定",
+      "不变",
+      "变大"
+     ],
+     "answer": "变大",
+     "explanation": "边长不变，拉成长方形后高变成了原来的斜边，比原来的高长，面积变大。",
+     "score": 2
+    },
+    {
+     "id": "3.5",
+     "type": "choice",
+     "prompt": "a/8 是真分数，a/7 是假分数，a 是（　）。",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "6"
+     ],
+     "answer": "7",
+     "explanation": "a/8 是真分数，a 小于 8；a/7 是假分数，a 大于或等于 7，所以 a＝7。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "四、直接写出得数",
+   "items": [
+    {
+     "id": "4.1",
+     "type": "calc",
+     "prompt": "0.32÷0.8",
+     "answers": [
+      "0.4"
+     ],
+     "explanation": "3.2÷8＝0.4。",
+     "score": 1
+    },
+    {
+     "id": "4.2",
+     "type": "calc",
+     "prompt": "1÷4",
+     "answers": [
+      "0.25"
+     ],
+     "explanation": "1÷4＝0.25。",
+     "score": 1
+    },
+    {
+     "id": "4.3",
+     "type": "calc",
+     "prompt": "2.1÷0.03",
+     "answers": [
+      "70"
+     ],
+     "explanation": "210÷3＝70。",
+     "score": 1
+    },
+    {
+     "id": "4.4",
+     "type": "calc",
+     "prompt": "0.9÷0.15",
+     "answers": [
+      "6"
+     ],
+     "explanation": "90÷15＝6。",
+     "score": 1
+    },
+    {
+     "id": "4.5",
+     "type": "calc",
+     "prompt": "9.6÷3",
+     "answers": [
+      "3.2"
+     ],
+     "explanation": "9.6÷3＝3.2。",
+     "score": 1
+    },
+    {
+     "id": "4.6",
+     "type": "calc",
+     "prompt": "5.5÷11",
+     "answers": [
+      "0.5"
+     ],
+     "explanation": "5.5÷11＝0.5。",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "title": "五、脱式计算",
+   "items": [
+    {
+     "id": "5.1",
+     "type": "calc",
+     "prompt": "15.6÷(1.3×0.4)",
+     "answers": [
+      "30"
+     ],
+     "explanation": "先算括号里 1.3×0.4＝0.52，再算 15.6÷0.52＝30。",
+     "score": 3
+    },
+    {
+     "id": "5.2",
+     "type": "calc",
+     "prompt": "9.2÷2.3-0.8",
+     "answers": [
+      "3.2"
+     ],
+     "explanation": "先算除法 9.2÷2.3＝4，再算 4－0.8＝3.2。",
+     "score": 3
+    },
+    {
+     "id": "5.3",
+     "type": "calc",
+     "prompt": "(7.5-2.1)÷0.36",
+     "answers": [
+      "15"
+     ],
+     "explanation": "先算括号里 7.5－2.1＝5.4，再算 5.4÷0.36＝15。",
+     "score": 3
+    },
+    {
+     "id": "5.4",
+     "type": "calc",
+     "prompt": "1.25×3.2÷0.5",
+     "answers": [
+      "8"
+     ],
+     "explanation": "从左往右：1.25×3.2＝4，4÷0.5＝8。",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "六、看图解答",
+   "items": [
+    {
+     "id": "6.1",
+     "type": "calc",
+     "prompt": "求这个平行四边形的面积（单位：平方厘米）。",
+     "answers": [
+      "96"
+     ],
+     "explanation": "底 12 cm 对应的高是 8 cm，10 cm 是斜边：12×8＝96。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 324 154\" width=\"324\" height=\"154\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"50,124 206,124 284,20 128,20\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"154\" y1=\"20\" x2=\"154\" y2=\"124\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polygon points=\"154,124 162,124 162,116 154,116\" fill=\"none\" stroke=\"#222\" stroke-width=\"1\"/><text x=\"128\" y=\"139.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">12 cm</text><text x=\"83.8\" y=\"66.8\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">10 cm</text><text x=\"159.2\" y=\"72\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">8 cm</text></svg>",
+     "score": 4
+    },
+    {
+     "id": "6.2",
+     "type": "calc",
+     "prompt": "求这个组合图形的面积（单位：平方米）。",
+     "answers": [
+      "64"
+     ],
+     "explanation": "分成下面的长方形和上面的梯形：10×4＝40，(6＋10)×3÷2＝24，40＋24＝64。",
+     "unit": "平方米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 162\" width=\"250\" height=\"162\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"50,132 210,132 210,68 178,20 82,20 50,68\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"82\" y1=\"20\" x2=\"82\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polygon points=\"82,68 90,68 90,60 82,60\" fill=\"none\" stroke=\"#222\" stroke-width=\"1\"/><line x1=\"50\" y1=\"68\" x2=\"210\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"130\" y=\"149.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">10 m</text><text x=\"45.2\" y=\"100\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">4 m</text><text x=\"130\" y=\"13.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">6 m</text><text x=\"86.8\" y=\"44\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">3 m</text></svg>",
+     "score": 4
+    },
+    {
+     "id": "6.3",
+     "type": "fill",
+     "text": "长方形被平均分成 8 份，涂色部分占整个长方形的[0]。",
+     "answers": [
+      [
+       "3/8"
+      ]
+     ],
+     "explanation": "平均分成 8 份，涂了 3 份，是 3/8。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 140\" width=\"240\" height=\"140\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"20,20 70,20 70,70 20,70\" fill=\"#9ec5f8\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"70,20 120,20 120,70 70,70\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"120,20 170,20 170,70 120,70\" fill=\"#9ec5f8\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"170,20 220,20 220,70 170,70\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"20,70 70,70 70,120 20,120\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"70,70 120,70 120,120 70,120\" fill=\"#9ec5f8\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"120,70 170,70 170,120 120,120\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"170,70 220,70 220,120 170,120\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/></svg>",
+     "score": 4
+    }
+   ]
+  },
+  {
+   "title": "七、解决问题",
+   "items": [
+    {
+     "id": "7.1",
+     "type": "calc",
+     "prompt": "王阿姨买了 3.5 千克葡萄，付给售货员 50 元，找回 1 元。每千克葡萄多少元？",
+     "answers": [
+      "14"
+     ],
+     "explanation": "实际花了 50－1＝49（元），49÷3.5＝14（元）。",
+     "unit": "元",
+     "score": 6
+    },
+    {
+     "id": "7.2",
+     "type": "calc",
+     "prompt": "一块梯形菜地，上底 28 米，下底 42 米，高 20 米。在这块地里种白菜，每棵占地 0.25 平方米，一共能种多少棵？",
+     "answers": [
+      "2800"
+     ],
+     "explanation": "面积 (28＋42)×20÷2＝700（平方米），700÷0.25＝2800（棵）。",
+     "unit": "棵",
+     "score": 6
+    },
+    {
+     "id": "7.3",
+     "type": "calc",
+     "prompt": "有 48 支铅笔和 36 块橡皮，分别平均分给一些小朋友，都正好分完。最多可以分给几个小朋友？",
+     "answers": [
+      "12"
+     ],
+     "explanation": "人数是 48 和 36 的公因数，最多是最大公因数 12。",
+     "unit": "个",
+     "score": 7
+    },
+    {
+     "id": "7.4",
+     "type": "calc",
+     "prompt": "五年级有学生 120 人，参加科技小组的有 45 人。参加科技小组的人数占五年级人数的几分之几？",
+     "answers": [
+      "3/8"
+     ],
+     "explanation": "45÷120＝45/120＝3/8。",
+     "score": 7
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册七个单元：小数除法、轴对称和平移、倍数与因数、多边形的面积、分数的意义、组合图形的面积、可能性。",
+   "图中 cm 即厘米、m 即米。分数写成 3/8 的形式。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书 数学》五年级上册、下册目录（单元与课题），以 sites/math/units.json 的北师大版单元为准",
+   "本站数学题库（sites/math/banks/ 与 docs/math/*题库.md）中对应知识点",
+   "题目、情境和数据均为自编，答案由生成脚本用分数精确计算核对"
+  ]
+ }
+}

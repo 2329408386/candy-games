@@ -1,0 +1,477 @@
+{
+ "id": "math-g6t1-bsd-u6",
+ "subject": "math",
+ "term": "g6-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 6,
+ "unitName": "确定位置",
+ "title": "六年级上册 第六单元 确定位置 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "在平面图上，一般按照“上 [0] 下南，左西右东”来确定方向。",
+     "answers": [
+      [
+       "北"
+      ]
+     ],
+     "score": 2,
+     "explanation": "地图通常上面是北，下面是南，左面是西，右面是东。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "与“北偏东 30°”方向正好相反的方向是 [0]。",
+     "answers": [
+      [
+       "南偏西30°",
+       "南偏西30度"
+      ]
+     ],
+     "score": 2,
+     "explanation": "相反方向：北变南，东变西，角度不变，是南偏西 30°。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "图上 1 cm 表示实际距离 200 m，图上 3.5 cm 表示实际距离 [0] m。",
+     "answers": [
+      [
+       "700"
+      ]
+     ],
+     "score": 2,
+     "explanation": "200 × 3.5 ＝ 700（m）。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "从正北方向开始，逆时针旋转 90° 是正 [0] 方向。",
+     "answers": [
+      [
+       "西"
+      ]
+     ],
+     "score": 2,
+     "explanation": "面向北，向左（逆时针）转 90° 就面向西。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "电影院在小明家北偏东 50° 方向 600 m 处，那么小明家在电影院 [0] 方向 [1] m 处。",
+     "answers": [
+      [
+       "南偏西50°",
+       "南偏西50度"
+      ],
+      [
+       "600"
+      ]
+     ],
+     "score": 2,
+     "explanation": "观测点换了，方向相反（北↔南，东↔西），角度和距离都不变。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "教室里第 4 列第 2 行用数对 (4,2) 表示，第 3 列第 5 行用数对表示是 [0]。",
+     "answers": [
+      [
+       "(3,5)",
+       "（3,5）",
+       "3,5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "数对先写列、后写行：(3,5)。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "A 地在 B 地的正东方向，C 地在 B 地的正北方向，∠ABC ＝ [0]°。",
+     "answers": [
+      [
+       "90"
+      ]
+     ],
+     "score": 2,
+     "explanation": "正东和正北之间的夹角是 90°。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "北偏东 30° 和东偏北 30° 是同一个方向。",
+     "answer": false,
+     "score": 2,
+     "explanation": "北偏东 30° 是从北向东偏 30°，东偏北 30° 是从东向北偏 30°，相当于北偏东 60°。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "A 在 B 的北偏东 40° 方向，那么 B 在 A 的南偏西 40° 方向。",
+     "answer": true,
+     "score": 2,
+     "explanation": "两个物体的位置是相对的：方向相反，角度相同。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "只要知道方向，就能确定一个物体的位置。",
+     "answer": false,
+     "score": 2,
+     "explanation": "还要知道距离，方向和距离两个条件才能确定位置。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "数对 (3,5) 和 (5,3) 表示的是同一个位置。",
+     "answer": false,
+     "score": 2,
+     "explanation": "(3,5) 是第 3 列第 5 行，(5,3) 是第 5 列第 3 行，不同。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "从学校向东走 200 m 到书店，再向东走 300 m 到超市，学校到超市的距离是 500 m。",
+     "answer": true,
+     "score": 2,
+     "explanation": "都向正东走，在同一条直线上：200 ＋ 300 ＝ 500（m）。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "灯塔在轮船的南偏西 25° 方向，那么轮船在灯塔的（　　）方向。",
+     "options": [
+      "北偏东 25°",
+      "南偏东 25°",
+      "北偏西 25°",
+      "东偏北 25°"
+     ],
+     "answer": "北偏东 25°",
+     "score": 2,
+     "explanation": "方向相反：南↔北，西↔东，角度不变。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "要确定一个物体的位置，需要知道（　　）。",
+     "options": [
+      "方向",
+      "距离",
+      "方向和距离",
+      "方向或距离"
+     ],
+     "answer": "方向和距离",
+     "score": 2,
+     "explanation": "只知道一个条件确定不了，两个都要知道。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "在一幅图上，每格代表 50 m，3 格代表（　　）。",
+     "options": [
+      "150 m",
+      "53 m",
+      "100 m",
+      "200 m"
+     ],
+     "answer": "150 m",
+     "score": 2,
+     "explanation": "50 × 3 ＝ 150（m）。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "从正东方向开始，顺时针旋转 90° 是（　　）方向。",
+     "options": [
+      "正南",
+      "正北",
+      "正西",
+      "东南"
+     ],
+     "answer": "正南",
+     "score": 2,
+     "explanation": "东 → 顺时针转 90° → 南。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "东北方向也就是（　　）方向。",
+     "options": [
+      "北偏东 45°",
+      "北偏西 45°",
+      "南偏东 45°",
+      "北偏东 90°"
+     ],
+     "answer": "北偏东 45°",
+     "score": 2,
+     "explanation": "东北方向正好在北和东的中间，北偏东 45°。"
+    }
+   ]
+  },
+  {
+   "title": "四、看图填空",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "fill",
+     "text": "图书馆在学校的 [0] 方向 [1] m 处。",
+     "answers": [
+      [
+       "北偏东40°",
+       "北偏东40度",
+       "东偏北50°",
+       "东偏北50度"
+      ],
+      [
+       "300"
+      ]
+     ],
+     "score": 4,
+     "explanation": "从学校看，图书馆从正北向东偏 40°，距离 300 m。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 380\" width=\"400\" height=\"380\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"360\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><line x1=\"10\" y1=\"190\" x2=\"390\" y2=\"190\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><path d=\"M370,30 L376,48 L370,44 L364,48 Z\" fill=\"#333\"/><line x1=\"370\" y1=\"44\" x2=\"370\" y2=\"70\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"370\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">北</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#222\"/><text x=\"190\" y=\"182\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">学校</text><line x1=\"200\" y1=\"190\" x2=\"273.3\" y2=\"102.7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"273.3\" cy=\"102.7\" r=\"4.5\" fill=\"#222\"/><text x=\"281.3\" y=\"107.7\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">图书馆</text><path d=\"M200.0,150.0 A40,40 0 0,1 225.7,159.4\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"218.5\" y=\"144.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">40°</text><text x=\"248.9\" y=\"160.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">300 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"58.4\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"58.4\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"63.4\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">公园</text><path d=\"M200.0,138.0 A52,52 0 0,0 174.0,145.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"182.9\" y=\"131.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">30°</text><text x=\"144.7\" y=\"138.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">400 m</text><line x1=\"200\" y1=\"190\" x2=\"265.8\" y2=\"228.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"265.8\" cy=\"228.0\" r=\"4.5\" fill=\"#222\"/><text x=\"273.8\" y=\"233.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">医院</text><path d=\"M200.0,230.0 A40,40 0 0,0 234.6,210.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"227.0\" y=\"241.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">60°</text><text x=\"241.9\" y=\"197.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"190.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"190.0\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"195.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">超市</text><text x=\"162.0\" y=\"206.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text></svg>"
+    },
+    {
+     "id": "4-2",
+     "type": "fill",
+     "text": "公园在学校的 [0] 方向 [1] m 处。",
+     "answers": [
+      [
+       "北偏西30°",
+       "北偏西30度",
+       "西偏北60°",
+       "西偏北60度"
+      ],
+      [
+       "400"
+      ]
+     ],
+     "score": 4,
+     "explanation": "从正北向西偏 30°，距离 400 m。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 380\" width=\"400\" height=\"380\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"360\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><line x1=\"10\" y1=\"190\" x2=\"390\" y2=\"190\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><path d=\"M370,30 L376,48 L370,44 L364,48 Z\" fill=\"#333\"/><line x1=\"370\" y1=\"44\" x2=\"370\" y2=\"70\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"370\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">北</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#222\"/><text x=\"190\" y=\"182\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">学校</text><line x1=\"200\" y1=\"190\" x2=\"273.3\" y2=\"102.7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"273.3\" cy=\"102.7\" r=\"4.5\" fill=\"#222\"/><text x=\"281.3\" y=\"107.7\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">图书馆</text><path d=\"M200.0,150.0 A40,40 0 0,1 225.7,159.4\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"218.5\" y=\"144.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">40°</text><text x=\"248.9\" y=\"160.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">300 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"58.4\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"58.4\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"63.4\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">公园</text><path d=\"M200.0,138.0 A52,52 0 0,0 174.0,145.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"182.9\" y=\"131.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">30°</text><text x=\"144.7\" y=\"138.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">400 m</text><line x1=\"200\" y1=\"190\" x2=\"265.8\" y2=\"228.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"265.8\" cy=\"228.0\" r=\"4.5\" fill=\"#222\"/><text x=\"273.8\" y=\"233.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">医院</text><path d=\"M200.0,230.0 A40,40 0 0,0 234.6,210.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"227.0\" y=\"241.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">60°</text><text x=\"241.9\" y=\"197.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"190.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"190.0\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"195.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">超市</text><text x=\"162.0\" y=\"206.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text></svg>"
+    },
+    {
+     "id": "4-3",
+     "type": "fill",
+     "text": "医院在学校的 [0] 方向 [1] m 处。",
+     "answers": [
+      [
+       "南偏东60°",
+       "南偏东60度",
+       "东偏南30°",
+       "东偏南30度"
+      ],
+      [
+       "200"
+      ]
+     ],
+     "score": 4,
+     "explanation": "从正南向东偏 60°，距离 200 m。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 380\" width=\"400\" height=\"380\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"360\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><line x1=\"10\" y1=\"190\" x2=\"390\" y2=\"190\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><path d=\"M370,30 L376,48 L370,44 L364,48 Z\" fill=\"#333\"/><line x1=\"370\" y1=\"44\" x2=\"370\" y2=\"70\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"370\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">北</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#222\"/><text x=\"190\" y=\"182\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">学校</text><line x1=\"200\" y1=\"190\" x2=\"273.3\" y2=\"102.7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"273.3\" cy=\"102.7\" r=\"4.5\" fill=\"#222\"/><text x=\"281.3\" y=\"107.7\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">图书馆</text><path d=\"M200.0,150.0 A40,40 0 0,1 225.7,159.4\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"218.5\" y=\"144.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">40°</text><text x=\"248.9\" y=\"160.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">300 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"58.4\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"58.4\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"63.4\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">公园</text><path d=\"M200.0,138.0 A52,52 0 0,0 174.0,145.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"182.9\" y=\"131.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">30°</text><text x=\"144.7\" y=\"138.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">400 m</text><line x1=\"200\" y1=\"190\" x2=\"265.8\" y2=\"228.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"265.8\" cy=\"228.0\" r=\"4.5\" fill=\"#222\"/><text x=\"273.8\" y=\"233.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">医院</text><path d=\"M200.0,230.0 A40,40 0 0,0 234.6,210.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"227.0\" y=\"241.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">60°</text><text x=\"241.9\" y=\"197.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"190.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"190.0\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"195.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">超市</text><text x=\"162.0\" y=\"206.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text></svg>"
+    },
+    {
+     "id": "4-4",
+     "type": "fill",
+     "text": "学校在医院的 [0] 方向 [1] m 处。",
+     "answers": [
+      [
+       "北偏西60°",
+       "北偏西60度",
+       "西偏北30°",
+       "西偏北30度"
+      ],
+      [
+       "200"
+      ]
+     ],
+     "score": 4,
+     "explanation": "观测点换成医院：南↔北、东↔西，角度和距离不变。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 380\" width=\"400\" height=\"380\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"360\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><line x1=\"10\" y1=\"190\" x2=\"390\" y2=\"190\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><path d=\"M370,30 L376,48 L370,44 L364,48 Z\" fill=\"#333\"/><line x1=\"370\" y1=\"44\" x2=\"370\" y2=\"70\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"370\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">北</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#222\"/><text x=\"190\" y=\"182\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">学校</text><line x1=\"200\" y1=\"190\" x2=\"273.3\" y2=\"102.7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"273.3\" cy=\"102.7\" r=\"4.5\" fill=\"#222\"/><text x=\"281.3\" y=\"107.7\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">图书馆</text><path d=\"M200.0,150.0 A40,40 0 0,1 225.7,159.4\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"218.5\" y=\"144.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">40°</text><text x=\"248.9\" y=\"160.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">300 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"58.4\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"58.4\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"63.4\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">公园</text><path d=\"M200.0,138.0 A52,52 0 0,0 174.0,145.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"182.9\" y=\"131.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">30°</text><text x=\"144.7\" y=\"138.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">400 m</text><line x1=\"200\" y1=\"190\" x2=\"265.8\" y2=\"228.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"265.8\" cy=\"228.0\" r=\"4.5\" fill=\"#222\"/><text x=\"273.8\" y=\"233.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">医院</text><path d=\"M200.0,230.0 A40,40 0 0,0 234.6,210.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"227.0\" y=\"241.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">60°</text><text x=\"241.9\" y=\"197.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"190.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"190.0\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"195.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">超市</text><text x=\"162.0\" y=\"206.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text></svg>"
+    },
+    {
+     "id": "4-5",
+     "type": "fill",
+     "text": "从学校向正 [0] 方向走 [1] m 就到超市。",
+     "answers": [
+      [
+       "西"
+      ],
+      [
+       "200"
+      ]
+     ],
+     "score": 4,
+     "explanation": "超市在学校的正西方向 200 m 处。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 380\" width=\"400\" height=\"380\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"360\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><line x1=\"10\" y1=\"190\" x2=\"390\" y2=\"190\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5,4\"/><path d=\"M370,30 L376,48 L370,44 L364,48 Z\" fill=\"#333\"/><line x1=\"370\" y1=\"44\" x2=\"370\" y2=\"70\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"370\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">北</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#222\"/><text x=\"190\" y=\"182\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">学校</text><line x1=\"200\" y1=\"190\" x2=\"273.3\" y2=\"102.7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"273.3\" cy=\"102.7\" r=\"4.5\" fill=\"#222\"/><text x=\"281.3\" y=\"107.7\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">图书馆</text><path d=\"M200.0,150.0 A40,40 0 0,1 225.7,159.4\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"218.5\" y=\"144.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">40°</text><text x=\"248.9\" y=\"160.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">300 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"58.4\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"58.4\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"63.4\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">公园</text><path d=\"M200.0,138.0 A52,52 0 0,0 174.0,145.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"182.9\" y=\"131.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">30°</text><text x=\"144.7\" y=\"138.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">400 m</text><line x1=\"200\" y1=\"190\" x2=\"265.8\" y2=\"228.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"265.8\" cy=\"228.0\" r=\"4.5\" fill=\"#222\"/><text x=\"273.8\" y=\"233.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">医院</text><path d=\"M200.0,230.0 A40,40 0 0,0 234.6,210.0\" stroke=\"#c33\" stroke-width=\"1.5\" fill=\"none\"/><text x=\"227.0\" y=\"241.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c33\">60°</text><text x=\"241.9\" y=\"197.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text><line x1=\"200\" y1=\"190\" x2=\"124.0\" y2=\"190.0\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"124.0\" cy=\"190.0\" r=\"4.5\" fill=\"#222\"/><text x=\"116.0\" y=\"195.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">超市</text><text x=\"162.0\" y=\"206.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#06c\">200 m</text></svg>"
+    }
+   ],
+   "instruction": "图中的角度和距离已标出。北偏东 40° 也可以说成东偏北 50°，两种写法都算对。"
+  },
+  {
+   "title": "五、看方格图回答（数对先写列，再写行）",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "text": "点 A 的位置用数对表示是 [0]。",
+     "answers": [
+      [
+       "(2,3)",
+       "2,3"
+      ]
+     ],
+     "score": 3,
+     "explanation": "A 在第 2 列、第 3 行：(2,3)。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 198\" width=\"270\" height=\"198\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"30\" y1=\"170\" x2=\"30\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"30\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"60\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"90\" y1=\"170\" x2=\"90\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"90\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"120\" y1=\"170\" x2=\"120\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"120\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"150\" y1=\"170\" x2=\"150\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"150\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"180\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"210\" y1=\"170\" x2=\"210\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"210\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"240\" y1=\"170\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"240\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">7</text><line x1=\"30\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"30\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"30\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"30\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"30\" y1=\"50\" x2=\"240\" y2=\"50\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"30\" y1=\"20\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><polygon points=\"90,80 180,80 180,140\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"96\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">A</text><circle cx=\"180\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">B</text><circle cx=\"180\" cy=\"140\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"134\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">C</text></svg>"
+    },
+    {
+     "id": "5-2",
+     "type": "fill",
+     "text": "点 C 的位置用数对表示是 [0]。",
+     "answers": [
+      [
+       "(5,1)",
+       "5,1"
+      ]
+     ],
+     "score": 3,
+     "explanation": "C 在第 5 列、第 1 行：(5,1)。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 198\" width=\"270\" height=\"198\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"30\" y1=\"170\" x2=\"30\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"30\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"60\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"90\" y1=\"170\" x2=\"90\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"90\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"120\" y1=\"170\" x2=\"120\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"120\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"150\" y1=\"170\" x2=\"150\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"150\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"180\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"210\" y1=\"170\" x2=\"210\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"210\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"240\" y1=\"170\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"240\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">7</text><line x1=\"30\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"30\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"30\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"30\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"30\" y1=\"50\" x2=\"240\" y2=\"50\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"30\" y1=\"20\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><polygon points=\"90,80 180,80 180,140\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"96\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">A</text><circle cx=\"180\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">B</text><circle cx=\"180\" cy=\"140\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"134\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">C</text></svg>"
+    },
+    {
+     "id": "5-3",
+     "type": "choice",
+     "prompt": "三角形 ABC 是（　　）三角形。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角",
+      "等边"
+     ],
+     "answer": "直角",
+     "score": 3,
+     "explanation": "AB 是横线，BC 是竖线，∠B 是直角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 198\" width=\"270\" height=\"198\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"30\" y1=\"170\" x2=\"30\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"30\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"60\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"90\" y1=\"170\" x2=\"90\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"90\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"120\" y1=\"170\" x2=\"120\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"120\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"150\" y1=\"170\" x2=\"150\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"150\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"180\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"210\" y1=\"170\" x2=\"210\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"210\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"240\" y1=\"170\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"240\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">7</text><line x1=\"30\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"30\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"30\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"30\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"30\" y1=\"50\" x2=\"240\" y2=\"50\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"30\" y1=\"20\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><polygon points=\"90,80 180,80 180,140\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"96\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">A</text><circle cx=\"180\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">B</text><circle cx=\"180\" cy=\"140\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"134\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">C</text></svg>"
+    },
+    {
+     "id": "5-4",
+     "type": "fill",
+     "text": "把三角形 ABC 向右平移 2 格，点 A 的位置变成 [0]。",
+     "answers": [
+      [
+       "(4,3)",
+       "4,3"
+      ]
+     ],
+     "score": 3,
+     "explanation": "向右平移，列数加 2，行数不变：(2＋2, 3) ＝ (4,3)。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 198\" width=\"270\" height=\"198\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"30\" y1=\"170\" x2=\"30\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"30\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"60\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"90\" y1=\"170\" x2=\"90\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"90\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"120\" y1=\"170\" x2=\"120\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"120\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"150\" y1=\"170\" x2=\"150\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"150\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"180\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"210\" y1=\"170\" x2=\"210\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"210\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"240\" y1=\"170\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"240\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">7</text><line x1=\"30\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"30\" y1=\"140\" x2=\"240\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"144\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"30\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"30\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"30\" y1=\"50\" x2=\"240\" y2=\"50\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"30\" y1=\"20\" x2=\"240\" y2=\"20\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"20\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><polygon points=\"90,80 180,80 180,140\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"96\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">A</text><circle cx=\"180\" cy=\"80\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"74\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">B</text><circle cx=\"180\" cy=\"140\" r=\"4.5\" fill=\"#c33\"/><text x=\"186\" y=\"134\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">C</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "小红从家出发，向正东走 300 m 到超市，再向北偏东 30° 方向走 500 m 到学校。她一共走了多少米？",
+     "answers": [
+      "800"
+     ],
+     "score": 6,
+     "explanation": "路程相加：300 ＋ 500 ＝ 800（m）。",
+     "unit": "m"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "学校到公园的距离是 400 m，小军每分钟走 80 m，从学校走到公园要几分钟？",
+     "answers": [
+      "5"
+     ],
+     "score": 7,
+     "explanation": "时间 ＝ 路程 ÷ 速度：400 ÷ 80 ＝ 5（分钟）。",
+     "unit": "分钟"
+    },
+    {
+     "id": "6-3",
+     "type": "fill",
+     "text": "一艘轮船从 A 港出发，向北偏东 30° 方向以每小时 30 km 的速度航行 2.5 小时到达 B 港。B 港在 A 港的 [0] 方向 [1] km 处。",
+     "answers": [
+      [
+       "北偏东30°",
+       "北偏东30度",
+       "东偏北60°",
+       "东偏北60度"
+      ],
+      [
+       "75"
+      ]
+     ],
+     "score": 7,
+     "explanation": "方向就是航行的方向；距离 30 × 2.5 ＝ 75（km）。"
+    },
+    {
+     "id": "6-4",
+     "type": "fill",
+     "text": "接上题，轮船从 B 港按原路返回 A 港，应向 [0] 方向航行。",
+     "answers": [
+      [
+       "南偏西30°",
+       "南偏西30度",
+       "西偏南60°",
+       "西偏南60度"
+      ]
+     ],
+     "score": 7,
+     "explanation": "返回时方向相反：北偏东 30° 变成南偏西 30°。"
+    },
+    {
+     "id": "6-5",
+     "type": "fill",
+     "text": "小明从学校出发，向北偏西 30° 方向每分钟走 60 m，走了 8 分钟到达图书馆。学校到图书馆 [0] m；在 1 cm 表示 120 m 的图上，要画 [1] cm。",
+     "answers": [
+      [
+       "480"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 7,
+     "explanation": "距离 60 × 8 ＝ 480（m）；图上 480 ÷ 120 ＝ 4（cm）。"
+    }
+   ],
+   "instruction": "只填得数或方向（单位已写好）。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "本卷只考第六单元 确定位置：用方向（北偏东××°等）和距离确定位置、位置的相对性、描述简单路线，并复习用数对确定位置。",
+   "方向的写法：以“北偏东/北偏西/南偏东/南偏西 ＋ 角度”为主，填空同时接受等价的“东偏北”等说法，“°”也可写成“度”。",
+   "题目全部自编，平面图上已标出角度和距离，不需要量。"
+  ],
+  "sources": [
+   "sites/math/units.json（北师大版六年级上册单元）",
+   "sites/math/banks/seats.json（本站数对与方向题库，作内容范围参考）"
+  ]
+ }
+}

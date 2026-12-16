@@ -5,21 +5,18 @@
   <nav aria-label="管理导航" class="admin-nav">
     <div class="admin-nav-row">
       <a href="/admin/stats"{% if on_stats %} class="on" aria-current="page"{% endif %}>统计</a>
-      {% for key, label in (('chinese', '语文'), ('math', '数学'), ('english', '英语'), ('teacher', '工作台')) %}
-        <a href="{{all_sites[key].url}}admin"{% if site.key == key and not on_stats %} class="on"{% endif %}>{{label}}</a>
-      {% endfor %}
+      {% set on_accounts = request.script_root == '' and request.path.startswith('/admin/accounts') %}
+      <a href="/admin/accounts"{% if on_accounts %} class="on" aria-current="page"{% endif %}>授权码</a>
+      <a href="{{all_sites['teacher'].url}}admin"{% if site.key == 'teacher' %} class="on"{% endif %}>工作台</a>
       <a href="/workspace/chinese/admin/feedback">用户建议{% if waiting %} <span class="tag">{{waiting}}</span>{% endif %}</a>
       <a href="/workspace/chinese/admin/models">模型设置</a>
       <a href="/admin/password">修改密码</a>
       <form method="post" action="{{url_for('admin_logout')}}"><input type="hidden" name="csrf" value="{{csrf()}}"><button class="text-button">退出</button></form>
     </div>
-    {% if not on_stats %}
-      <div class="admin-nav-row sub">
-        <a href="{{site.url}}">{{'工作台首页' if site.kind == 'workbench' else '游戏首页'}} <span aria-hidden="true">↗</span></a>
-        <a href="{{site.url}}admin">授权管理</a>
-        {% if site.kind == 'games' %}<a href="{{site.url}}admin/games">游戏目录</a><a href="{{site.url}}admin/groups">游戏分组</a>{% endif %}
-      </div>
-    {% endif %}
+    <div class="admin-nav-row sub">
+      {% if site.kind == 'workbench' %}<a href="{{site.url}}">工作台首页 <span aria-hidden="true">↗</span></a><a href="{{site.url}}admin">工作台授权</a>
+      {% else %}<a href="/">学习首页 <span aria-hidden="true">↗</span></a>{% for key, label in (('chinese', '语文'), ('math', '数学'), ('english', '英语')) %}<a href="{{all_sites[key].url}}admin/games"{% if site.key == key and request.path.endswith('/admin/games') %} class="on"{% endif %}>{{label}}游戏目录</a>{% endfor %}{% endif %}
+    </div>
   </nav>
   <style>
     .site-header nav.admin-nav{flex-direction:column;align-items:flex-end;gap:6px}

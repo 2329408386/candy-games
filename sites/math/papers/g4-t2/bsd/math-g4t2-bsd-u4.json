@@ -1,0 +1,232 @@
+{
+ "id": "math-g4t2-bsd-u4",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 4,
+ "unitName": "观察物体",
+ "title": "四年级下册 第四单元 观察物体 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "meta": {
+  "notes": [
+   "只考第四单元：从正面、左面、上面观察由小正方体搭成的立体图形，根据看到的形状推测小正方体个数。",
+   "立体图按斜二测画法：看得到前面、上面和右面；从左面看时后排在左、前排在右。每一摞都看得见，没有悬空的小正方体。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ },
+ "sections": [
+  {
+   "title": "一、选择（看立体图形，选出看到的形状）",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "这个立体图形用 7 个小正方体搭成：前排 3 个，后排左边、中间各叠 2 个。从正面看，看到的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 8,
+     "explanation": "从正面看有 3 列：左边、中间两列最高 2 层，右边一列 1 层。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 161\" width=\"508\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,33.6 94.2,12 130.2,12 108.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,69.6 108.6,33.6 130.2,12 130.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,91.2 72.6,69.6 108.6,69.6 87,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,127.2 87,91.2 108.6,69.6 108.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"87\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"87,91.2 108.6,69.6 144.6,69.6 123,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"123,127.2 123,91.2 144.6,69.6 144.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"232.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"184.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"208.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"232.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"208.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"220.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"292.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"292.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"316.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"340.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"316.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"328.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"400.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"424.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"448.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"400.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"436.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "1-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "这个立体图形用 7 个小正方体搭成：前排 3 个，后排左边、中间各叠 2 个。从左面看，看到的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "A",
+     "score": 8,
+     "explanation": "从左面看有前、后两排：后排最高 2 层，在左边；前排 1 层，在右边。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 436 161\" width=\"436\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,33.6 94.2,12 130.2,12 108.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,69.6 108.6,33.6 130.2,12 130.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,91.2 72.6,69.6 108.6,69.6 87,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,127.2 87,91.2 108.6,69.6 108.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"87\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"87,91.2 108.6,69.6 144.6,69.6 123,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"123,127.2 123,91.2 144.6,69.6 144.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"184.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"208.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"184.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"208.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"292.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"292.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"268.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"292.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"352.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"376.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"376.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"352.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"376.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "1-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "这个立体图形用 7 个小正方体搭成：前排 3 个，后排左边、中间各叠 2 个。从上面看，看到的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "C",
+     "score": 8,
+     "explanation": "从上面看：前排 3 个（在下面一行），后排 2 个靠左（在上面一行）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 161\" width=\"508\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,33.6 94.2,12 130.2,12 108.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,69.6 108.6,33.6 130.2,12 130.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,91.2 72.6,69.6 108.6,69.6 87,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,127.2 87,91.2 108.6,69.6 108.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"87\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"87,91.2 108.6,69.6 144.6,69.6 123,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"123,127.2 123,91.2 144.6,69.6 144.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"232.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"184.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"208.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"208.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"232.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"220.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"292.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"340.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"292.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"316.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"316.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"328.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"400.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"400.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"424.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"448.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"424.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"436.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "1-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "左边的立体图形用 5 个小正方体搭成：前排左边 1 个；后排从左到右分别是 1 个、2 个（叠起来）、1 个。右边的形状是从（　）看到的。",
+     "options": [
+      "正面",
+      "左面",
+      "上面"
+     ],
+     "answer": "左面",
+     "score": 8,
+     "explanation": "从正面看是 3 列（1、2、1 层），从上面看是 4 个正方形；从左面看是后排 2 层在左、前排 1 层在右，就是右边的形状。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 161\" width=\"268\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,33.6 94.2,12 130.2,12 108.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,69.6 108.6,33.6 130.2,12 130.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,69.6 130.2,48 166.2,48 144.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,105.6 144.6,69.6 166.2,48 166.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"184.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"208.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"184.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"208.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\"> </text></svg>",
+     "id": "1-4"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "从不同的方向观察同一个物体，看到的形状可能不同。",
+     "answer": true,
+     "score": 4,
+     "explanation": "如上面的立体图形，从正面、左面、上面看到的形状都不一样。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "从正面看到的形状相同的两个立体图形，一定是同一种摆法。",
+     "answer": false,
+     "score": 4,
+     "explanation": "后面可能多摆或少摆小正方体，从正面看不出来，摆法不一定相同。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "站在一个位置观察一个长方体，最多能同时看到它的 3 个面。",
+     "answer": true,
+     "score": 4,
+     "explanation": "长方体相对的面不能同时看到，最多看到 3 个面。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "从上面看到的是一排 3 个正方形，这个立体图形一定只用了 3 个小正方体。",
+     "answer": false,
+     "score": 4,
+     "explanation": "上面可能还叠着小正方体，从上面看不出有几层。",
+     "id": "2-4"
+    }
+   ]
+  },
+  {
+   "title": "三、数一数，填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "这个立体图形由[0]个小正方体搭成。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "score": 6,
+     "explanation": "后排 3 摞，每摞 2 个；前排左、右各 1 个：2×3＋2＝8（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 184 161\" width=\"184\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,33.6 94.2,12 130.2,12 108.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,69.6 108.6,33.6 130.2,12 130.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,69.6 130.2,48 166.2,48 144.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,105.6 144.6,69.6 166.2,48 166.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,33.6 130.2,12 166.2,12 144.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,69.6 144.6,33.6 166.2,12 166.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"87\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"87,91.2 108.6,69.6 144.6,69.6 123,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"123,127.2 123,91.2 144.6,69.6 144.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "fill",
+     "text": "这个立体图形由[0]个小正方体搭成。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "score": 6,
+     "explanation": "后排从左到右 3、2、1 个，前排 1、1 个：3＋2＋1＋1＋1＝8（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 184 197\" width=\"184\" height=\"197\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,105.6 58.2,84 94.2,84 72.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,141.6 72.6,105.6 94.2,84 94.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,105.6 94.2,84 130.2,84 108.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,141.6 108.6,105.6 130.2,84 130.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,105.6 130.2,84 166.2,84 144.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,141.6 144.6,105.6 166.2,84 166.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"127.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,127.2 36.6,105.6 72.6,105.6 51,127.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,163.2 51,127.2 72.6,105.6 72.6,141.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"127.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,127.2 72.6,105.6 108.6,105.6 87,127.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,163.2 87,127.2 108.6,105.6 108.6,141.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+     "id": "3-2"
+    },
+    {
+     "type": "fill",
+     "text": "这个立体图形从正面看有[0]个正方形，从上面看有[1]个正方形。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 6,
+     "explanation": "从正面看：每列最高 3、2、1 层，3＋2＋1＝6 个正方形；从上面看：后排 3 个、前排 2 个，共 5 个正方形。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 184 197\" width=\"184\" height=\"197\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,105.6 58.2,84 94.2,84 72.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,141.6 72.6,105.6 94.2,84 94.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,105.6 94.2,84 130.2,84 108.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,141.6 108.6,105.6 130.2,84 130.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,105.6 130.2,84 166.2,84 144.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,141.6 144.6,105.6 166.2,84 166.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"127.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,127.2 36.6,105.6 72.6,105.6 51,127.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,163.2 51,127.2 72.6,105.6 72.6,141.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"127.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,127.2 72.6,105.6 108.6,105.6 87,127.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,163.2 87,127.2 108.6,105.6 108.6,141.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+     "id": "3-3"
+    },
+    {
+     "type": "fill",
+     "text": "这个立体图形从左面看有[0]个正方形。",
+     "answers": [
+      [
+       "4"
+      ]
+     ],
+     "score": 6,
+     "explanation": "从左面看：后排最高 3 层在左边，前排最高 1 层在右边，3＋1＝4 个正方形。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 184 197\" width=\"184\" height=\"197\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,105.6 58.2,84 94.2,84 72.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,141.6 72.6,105.6 94.2,84 94.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,105.6 94.2,84 130.2,84 108.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,141.6 108.6,105.6 130.2,84 130.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"105.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,105.6 130.2,84 166.2,84 144.6,105.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,141.6 144.6,105.6 166.2,84 166.2,120\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"127.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,127.2 36.6,105.6 72.6,105.6 51,127.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,163.2 51,127.2 72.6,105.6 72.6,141.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"127.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,127.2 72.6,105.6 108.6,105.6 87,127.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,163.2 87,127.2 108.6,105.6 108.6,141.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+     "id": "3-4"
+    }
+   ]
+  },
+  {
+   "title": "四、解决问题",
+   "items": [
+    {
+     "type": "fill",
+     "text": "用同样大的小正方体搭一个立体图形，从正面和上面看到的形状如图。最少要用[0]个小正方体，最多可以用[1]个。",
+     "answers": [
+      [
+       "7"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "score": 10,
+     "explanation": "从上面看有 6 格，每格至少 1 个。从正面看左边一列有 2 层：最少只在其中一格上再加 1 个，6＋1＝7（个）；最多两格都加，6＋2＝8（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 120\" width=\"330\" height=\"120\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"20\" y=\"36\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"42\" y=\"58\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"64\" y=\"58\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"20\" y=\"58\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"53\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">从正面看</text><rect x=\"170\" y=\"36\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"214\" y=\"36\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"58\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"192\" y=\"36\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"214\" y=\"58\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"192\" y=\"58\" width=\"22\" height=\"22\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"203\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">从上面看</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "用小正方体搭一个立体图形，从正面看是一排 3 个正方形，从左面看是一排 2 个正方形。最少要用[0]个小正方体，最多可以用[1]个。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 8,
+     "explanation": "都只有 1 层。从上面看最多是 3 列 2 排共 6 格，每格 1 个，最多 6 个；最少要让 3 列、2 排都有，3 个就够（如前排 2 个、后排 1 个错开摆）。",
+     "id": "4-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "用 4 个同样的小正方体搭成的立体图形，从正面看是 3 个正方形排成一排，从上面看是“L”形（前排 3 个，后排左边 1 个）。从左面看是（　）。",
+     "options": [
+      "一排 2 个正方形",
+      "一列 2 个正方形（上下叠）",
+      "一排 3 个正方形"
+     ],
+     "answer": "一排 2 个正方形",
+     "score": 10,
+     "explanation": "都只有 1 层，有前、后两排，从左面看就是并排的 2 个正方形。",
+     "id": "4-3"
+    }
+   ]
+  }
+ ]
+}

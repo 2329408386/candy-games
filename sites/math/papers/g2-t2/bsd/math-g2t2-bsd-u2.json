@@ -1,0 +1,322 @@
+{
+ "id": "math-g2t2-bsd-u2",
+ "subject": "math",
+ "term": "g2-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "图形大变身（二）",
+ "title": "二年级下册 第二单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "正方体有 [0] 个面，每个面都是 [1]。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "正方形"
+      ]
+     ],
+     "score": 6,
+     "explanation": "正方体 6 个面，都是一样大的正方形。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "长方体有 [0] 个面。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 3,
+     "explanation": "长方体有上下、前后、左右 6 个面。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "用圆柱的底面在纸上印一印，能印出 [0]。",
+     "answers": [
+      [
+       "圆",
+       "圆形"
+      ]
+     ],
+     "score": 3,
+     "explanation": "圆柱上下两个面都是圆。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "把一张长方形纸卷起来，两边粘在一起，做成的纸筒的形状像 [0]。",
+     "answers": [
+      [
+       "圆柱"
+      ]
+     ],
+     "score": 3,
+     "explanation": "长方形纸卷起来围成的纸筒是圆柱的形状。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "图中 A 的形状是 [0]，C 的形状是 [1]。",
+     "answers": [
+      [
+       "正方体"
+      ],
+      [
+       "球"
+      ]
+     ],
+     "score": 6,
+     "explanation": "A 每个面都是正方形，是正方体；C 圆圆的，是球。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 138\" width=\"450\" height=\"138\"><g transform=\"translate(10,4)\"><polygon points=\"20,40 65,40 65,85 20,85\" fill=\"#9cc7f0\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"20,40 38,22 83,22 65,40\" fill=\"#c7e0f7\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"65,40 83,22 83,67 65,85\" fill=\"#6fa8dc\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"60\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><g transform=\"translate(120,4)\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"58\" fill=\"#9fd39f\" stroke=\"none\"/><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"83\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"75\" y1=\"25\" x2=\"75\" y2=\"83\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M25,83 A25,8 0 0 0 75,83\" fill=\"#9fd39f\" stroke=\"#333\" stroke-width=\"2\"/><ellipse cx=\"50\" cy=\"25\" rx=\"25\" ry=\"8\" fill=\"#c8ecc8\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"170\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><g transform=\"translate(230,4)\"><circle cx=\"50\" cy=\"52\" r=\"32\" fill=\"#f29b9b\" stroke=\"#333\" stroke-width=\"2\"/><ellipse cx=\"50\" cy=\"52\" rx=\"32\" ry=\"9\" fill=\"none\" stroke=\"#333\" stroke-dasharray=\"4,3\"/></g><text x=\"280\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text><g transform=\"translate(340,4)\"><polygon points=\"8,50 72,50 72,85 8,85\" fill=\"#f6c26b\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"8,50 24,34 88,34 72,50\" fill=\"#f9dba3\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"72,50 88,34 88,69 72,85\" fill=\"#e0a743\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"390\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">D</text></svg>",
+     "id": "1-5"
+    }
+   ],
+   "instruction": "每空 3 分。"
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "用球蘸上印泥印一印，能印出一个圆。",
+     "answer": false,
+     "score": 3,
+     "explanation": "球的面是弯曲的，只能印出一个小点，印不出圆。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方体的面都是长方形，不可能有正方形。",
+     "answer": false,
+     "score": 3,
+     "explanation": "有的长方体有两个相对的面是正方形。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "正方形的四条边一样长。",
+     "answer": true,
+     "score": 3,
+     "explanation": "正方形四条边都相等。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "圆柱上下两个面是一样大的圆。",
+     "answer": true,
+     "score": 3,
+     "explanation": "圆柱的两个底面是同样大的圆。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "把一个正方体纸盒拆开，能得到 6 个同样大的正方形。",
+     "answer": true,
+     "score": 3,
+     "explanation": "正方体 6 个面都是同样大的正方形。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "三角形有 3 条边、3 个角。",
+     "answer": true,
+     "score": 3,
+     "explanation": "三角形由 3 条边围成，有 3 个角。",
+     "id": "2-6"
+    }
+   ],
+   "instruction": "每题 3 分。"
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "用下面哪个物体的一个面在纸上描一描，能画出三角形？",
+     "options": [
+      "魔方",
+      "易拉罐",
+      "三角尺"
+     ],
+     "answer": "三角尺",
+     "score": 4,
+     "explanation": "三角尺的面是三角形；魔方的面是正方形，易拉罐的底面是圆。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的图形中，是正方形的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": "B",
+     "score": 4,
+     "explanation": "B 的四条边一样长，是正方形；A 是长方形，C 是平行四边形，D 是三角形。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 138\" width=\"450\" height=\"138\"><g transform=\"translate(10,4)\"><polygon points=\"8,30 92,30 92,75 8,75\" fill=\"#f9dba3\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"60\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><g transform=\"translate(120,4)\"><polygon points=\"20,20 80,20 80,80 20,80\" fill=\"#9fd39f\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"170\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><g transform=\"translate(230,4)\"><polygon points=\"28,25 95,25 72,80 5,80\" fill=\"#d7c4f0\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"280\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text><g transform=\"translate(340,4)\"><polygon points=\"50,15 90,85 10,85\" fill=\"#c7e0f7\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"390\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">D</text></svg>",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "易拉罐的形状像（　）。",
+     "options": [
+      "长方体",
+      "圆柱",
+      "球"
+     ],
+     "answer": "圆柱",
+     "score": 4,
+     "explanation": "易拉罐上下是圆，直直的身子，像圆柱。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "从长方体纸盒上不可能描出的图形是（　）。",
+     "options": [
+      "长方形",
+      "正方形",
+      "圆"
+     ],
+     "answer": "圆",
+     "score": 4,
+     "explanation": "长方体的面是长方形或正方形，没有圆。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "图中一共有（　）个三角形。",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "score": 4,
+     "explanation": "两个小三角形，再加上合起来的大三角形，一共 3 个。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 110\" width=\"130\" height=\"110\"><polygon points=\"65,10 120,100 10,100\" fill=\"#c7e0f7\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"65\" y1=\"10\" x2=\"50\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "用 2 个同样大的正方形拼在一起，能拼成一个（　）。",
+     "options": [
+      "长方形",
+      "三角形",
+      "圆"
+     ],
+     "answer": "长方形",
+     "score": 4,
+     "explanation": "两个正方形并排拼起来是一个长方形。",
+     "id": "3-6"
+    }
+   ],
+   "instruction": "每题 4 分。"
+  },
+  {
+   "title": "四、数一数",
+   "items": [
+    {
+     "type": "fill",
+     "text": "这座小房子里，正方形有 [0] 个，三角形有 [1] 个，长方形有 [2] 个，圆有 [3] 个。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 12,
+     "explanation": "墙是正方形，屋顶是三角形，门是长方形，两个窗户是圆。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 190\" width=\"200\" height=\"190\"><polygon points=\"40,80 160,80 160,180 40,180\" fill=\"#f9dba3\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"30,80 100,15 170,80\" fill=\"#e88\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"85\" y=\"120\" width=\"30\" height=\"60\" fill=\"#a0784f\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"112\" r=\"13\" fill=\"#bfe3f5\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"138\" cy=\"112\" r=\"13\" fill=\"#bfe3f5\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "图中，长方体有 [0] 个，圆柱有 [1] 个。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 6,
+     "explanation": "A、F 是长方体，C、E 是圆柱；B 是正方体，D 是球。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 670 138\" width=\"670\" height=\"138\"><g transform=\"translate(10,4)\"><polygon points=\"8,50 72,50 72,85 8,85\" fill=\"#f6c26b\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"8,50 24,34 88,34 72,50\" fill=\"#f9dba3\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"72,50 88,34 88,69 72,85\" fill=\"#e0a743\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"60\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><g transform=\"translate(120,4)\"><polygon points=\"20,40 65,40 65,85 20,85\" fill=\"#9cc7f0\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"20,40 38,22 83,22 65,40\" fill=\"#c7e0f7\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"65,40 83,22 83,67 65,85\" fill=\"#6fa8dc\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"170\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><g transform=\"translate(230,4)\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"58\" fill=\"#9fd39f\" stroke=\"none\"/><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"83\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"75\" y1=\"25\" x2=\"75\" y2=\"83\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M25,83 A25,8 0 0 0 75,83\" fill=\"#9fd39f\" stroke=\"#333\" stroke-width=\"2\"/><ellipse cx=\"50\" cy=\"25\" rx=\"25\" ry=\"8\" fill=\"#c8ecc8\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"280\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text><g transform=\"translate(340,4)\"><circle cx=\"50\" cy=\"52\" r=\"32\" fill=\"#f29b9b\" stroke=\"#333\" stroke-width=\"2\"/><ellipse cx=\"50\" cy=\"52\" rx=\"32\" ry=\"9\" fill=\"none\" stroke=\"#333\" stroke-dasharray=\"4,3\"/></g><text x=\"390\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">D</text><g transform=\"translate(450,4)\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"58\" fill=\"#f6c26b\" stroke=\"none\"/><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"83\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"75\" y1=\"25\" x2=\"75\" y2=\"83\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M25,83 A25,8 0 0 0 75,83\" fill=\"#f6c26b\" stroke=\"#333\" stroke-width=\"2\"/><ellipse cx=\"50\" cy=\"25\" rx=\"25\" ry=\"8\" fill=\"#c8ecc8\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"500\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">E</text><g transform=\"translate(560,4)\"><polygon points=\"8,50 72,50 72,85 8,85\" fill=\"#9cc7f0\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"8,50 24,34 88,34 72,50\" fill=\"#f9dba3\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"72,50 88,34 88,69 72,85\" fill=\"#e0a743\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"610\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">F</text></svg>",
+     "id": "4-2"
+    }
+   ],
+   "instruction": "每空 3 分。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "用 4 根同样长的小棒能摆一个正方形。摆 3 个分开的正方形，要用多少根小棒？",
+     "answers": [
+      "12"
+     ],
+     "unit": "根",
+     "score": 6,
+     "explanation": "每个正方形 4 根，3 个就是 3 个 4。 列式：4×3＝12（根）。",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "摆一个三角形要 3 根小棒。18 根小棒能摆几个分开的三角形？",
+     "answers": [
+      "6"
+     ],
+     "unit": "个",
+     "score": 6,
+     "explanation": "求 18 里面有几个 3，用除法。 列式：18÷3＝6（个）。",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个正方体纸盒有 6 个面。把 4 个这样的纸盒拆开，一共能得到多少个正方形？",
+     "answers": [
+      "24"
+     ],
+     "unit": "个",
+     "score": 7,
+     "explanation": "每个纸盒 6 个正方形，4 个纸盒就是 4 个 6。 列式：6×4＝24（个）。",
+     "id": "5-3"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖第二单元图形大变身（二）：从立体图形上印一印、描一描得到平面图形，认识长方形、正方形、三角形、圆，拆纸盒、卷纸筒，数图形。",
+   "依据仓库游戏 foldshape 的说明（北师大版 2024 新教材本单元：校园一角、小蜗牛慢慢爬、蜗牛的家）。",
+   "题目自编，情境虚构，非教材或现成试卷原题。"
+  ],
+  "sources": [
+   "北师大版二年级下册数学（2025 新教材）单元目录：sites/math/units.json",
+   "知识点参考：仓库题库 sites/math/banks/foldshape.json"
+  ]
+ }
+}

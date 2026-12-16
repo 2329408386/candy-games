@@ -1,0 +1,362 @@
+{
+ "id": "math-g2t1-bsd-u2",
+ "subject": "math",
+ "term": "g2-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "测量（一）",
+ "title": "二年级上册 第二单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "量比较短的物体，常用 [0] 作单位；量比较长的物体，常用 [1] 作单位。",
+     "answers": [
+      [
+       "厘米",
+       "cm"
+      ],
+      [
+       "米",
+       "m"
+      ]
+     ],
+     "score": 4,
+     "explanation": "短的用厘米量，长的用米量。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "1 米＝[0] 厘米；300 厘米＝[1] 米。",
+     "answers": [
+      [
+       "100"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1 米＝100 厘米，300 厘米里有 3 个 100 厘米，就是 3 米。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "填上合适的单位：一支铅笔长 18 [0]；教室的门高 2 [1]；小明的身高是 1 [2] 30 厘米。",
+     "answers": [
+      [
+       "厘米",
+       "cm"
+      ],
+      [
+       "米",
+       "m"
+      ],
+      [
+       "米",
+       "m"
+      ]
+     ],
+     "score": 6,
+     "explanation": "铅笔短，用厘米；门高 2 米；1 米 30 厘米是二年级小朋友的身高。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "直尺上从刻度 0 到刻度 1 是 [0] 厘米；从刻度 3 到刻度 8 是 [1] 厘米。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "相邻两个数字刻度之间是 1 厘米；从 3 到 8 有 5 个 1 厘米。",
+     "id": "1-4"
+    }
+   ],
+   "instruction": "每空 2 分。"
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "用直尺量物体时，物体的左端一定要对准刻度 0。",
+     "answer": false,
+     "score": 2,
+     "explanation": "不一定。左端没对准 0 也能量，用右端的刻度减左端的刻度就行。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "线段是直直的，有两个端点。",
+     "answer": true,
+     "score": 2,
+     "explanation": "线段直直的，两头各有一个端点，可以量出长度。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "一张课桌高约 70 米。",
+     "answer": false,
+     "score": 2,
+     "explanation": "课桌高约 70 厘米，70 米比楼房还高。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "1 米长的绳子和 100 厘米长的绳子一样长。",
+     "answer": true,
+     "score": 2,
+     "explanation": "1 米＝100 厘米，所以一样长。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "用不同长短的物体作标准去量同一张桌子，量得的数可能不一样。",
+     "answer": true,
+     "score": 2,
+     "explanation": "标准不同，量出的数就不同，所以要用统一的长度单位。",
+     "id": "2-5"
+    }
+   ],
+   "instruction": "每题 2 分。"
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的长度最接近 1 米的是（　）。",
+     "options": [
+      "一支铅笔的长",
+      "数学书的长",
+      "教室门的宽",
+      "黑板的长"
+     ],
+     "answer": "教室门的宽",
+     "score": 2,
+     "explanation": "铅笔和数学书都只有十几、二十几厘米，黑板有好几米，教室门宽大约 1 米。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "一根绳子长 2 米，它比 150 厘米（　）。",
+     "options": [
+      "长",
+      "短",
+      "一样长"
+     ],
+     "answer": "长",
+     "score": 2,
+     "explanation": "2 米＝200 厘米，200 厘米比 150 厘米长。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "画一条 6 厘米长的线段，从直尺的刻度 2 开始画，应该画到刻度（　）。",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": "8",
+     "score": 2,
+     "explanation": "从 2 往后数 6 个 1 厘米，到 8；2＋6＝8。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的线中，是线段的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 2,
+     "explanation": "线段是直的，两头有端点。A 是弯的，C 是折的。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 138\" width=\"340\" height=\"138\"><g transform=\"translate(10,4)\"><path d=\"M10,70 C30,10 60,100 90,30\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/></g><text x=\"60\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><g transform=\"translate(120,4)\"><line x1=\"10\" y1=\"55\" x2=\"90\" y2=\"55\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"10\" y1=\"45\" x2=\"10\" y2=\"65\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"90\" y1=\"45\" x2=\"90\" y2=\"65\" stroke=\"#333\" stroke-width=\"2\"/></g><text x=\"170\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><g transform=\"translate(230,4)\"><polyline points=\"10,80 35,25 60,80 90,25\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/></g><text x=\"280\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "小东的一步长约 50 厘米，他从教室前面走到后面走了 16 步。教室长约（　）。",
+     "options": [
+      "8 厘米",
+      "8 米",
+      "80 米",
+      "16 米"
+     ],
+     "answer": "8 米",
+     "score": 2,
+     "explanation": "两步约 100 厘米，也就是 1 米；16 步是 8 个两步，约 8 米。",
+     "id": "3-5"
+    }
+   ],
+   "instruction": "每题 2 分。"
+  },
+  {
+   "title": "四、量一量",
+   "items": [
+    {
+     "type": "fill",
+     "text": "这支铅笔长 [0] 厘米。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "score": 5,
+     "explanation": "铅笔左端对着 0，右端对着 7，长 7 厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 96\" width=\"370\" height=\"96\"><rect x=\"20\" y=\"18\" width=\"192\" height=\"18\" fill=\"#f5c542\" stroke=\"#333\"/><polygon points=\"212,18 230,27 212,36\" fill=\"#f3dcb0\" stroke=\"#333\"/><line x1=\"20\" y1=\"36\" x2=\"20\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><line x1=\"230\" y1=\"36\" x2=\"230\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><rect x=\"8\" y=\"46\" width=\"354\" height=\"44\" fill=\"#fffbe8\" stroke=\"#333\"/><line x1=\"20\" y1=\"46\" x2=\"20\" y2=\"62\" stroke=\"#333\"/><text x=\"20\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"35.0\" y1=\"46\" x2=\"35.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"50\" y1=\"46\" x2=\"50\" y2=\"62\" stroke=\"#333\"/><text x=\"50\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">1</text><line x1=\"65.0\" y1=\"46\" x2=\"65.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"80\" y1=\"46\" x2=\"80\" y2=\"62\" stroke=\"#333\"/><text x=\"80\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"95.0\" y1=\"46\" x2=\"95.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"62\" stroke=\"#333\"/><text x=\"110\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">3</text><line x1=\"125.0\" y1=\"46\" x2=\"125.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"140\" y1=\"46\" x2=\"140\" y2=\"62\" stroke=\"#333\"/><text x=\"140\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"155.0\" y1=\"46\" x2=\"155.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"170\" y1=\"46\" x2=\"170\" y2=\"62\" stroke=\"#333\"/><text x=\"170\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text><line x1=\"185.0\" y1=\"46\" x2=\"185.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"200\" y1=\"46\" x2=\"200\" y2=\"62\" stroke=\"#333\"/><text x=\"200\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"215.0\" y1=\"46\" x2=\"215.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"230\" y1=\"46\" x2=\"230\" y2=\"62\" stroke=\"#333\"/><text x=\"230\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">7</text><line x1=\"245.0\" y1=\"46\" x2=\"245.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"260\" y1=\"46\" x2=\"260\" y2=\"62\" stroke=\"#333\"/><text x=\"260\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"275.0\" y1=\"46\" x2=\"275.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"290\" y1=\"46\" x2=\"290\" y2=\"62\" stroke=\"#333\"/><text x=\"290\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">9</text><line x1=\"305.0\" y1=\"46\" x2=\"305.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"320\" y1=\"46\" x2=\"320\" y2=\"62\" stroke=\"#333\"/><text x=\"320\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">10</text><text x=\"348\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">厘米</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "这条线段长 [0] 厘米。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "score": 5,
+     "explanation": "左端对着 2，右端对着 9，9－2＝7，长 7 厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 96\" width=\"400\" height=\"96\"><line x1=\"80\" y1=\"30\" x2=\"290\" y2=\"30\" stroke=\"#c0392b\" stroke-width=\"3\"/><line x1=\"80\" y1=\"22\" x2=\"80\" y2=\"38\" stroke=\"#c0392b\" stroke-width=\"2\"/><line x1=\"290\" y1=\"22\" x2=\"290\" y2=\"38\" stroke=\"#c0392b\" stroke-width=\"2\"/><line x1=\"80\" y1=\"36\" x2=\"80\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><line x1=\"290\" y1=\"36\" x2=\"290\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><rect x=\"8\" y=\"46\" width=\"384\" height=\"44\" fill=\"#fffbe8\" stroke=\"#333\"/><line x1=\"20\" y1=\"46\" x2=\"20\" y2=\"62\" stroke=\"#333\"/><text x=\"20\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"35.0\" y1=\"46\" x2=\"35.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"50\" y1=\"46\" x2=\"50\" y2=\"62\" stroke=\"#333\"/><text x=\"50\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">1</text><line x1=\"65.0\" y1=\"46\" x2=\"65.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"80\" y1=\"46\" x2=\"80\" y2=\"62\" stroke=\"#333\"/><text x=\"80\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"95.0\" y1=\"46\" x2=\"95.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"62\" stroke=\"#333\"/><text x=\"110\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">3</text><line x1=\"125.0\" y1=\"46\" x2=\"125.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"140\" y1=\"46\" x2=\"140\" y2=\"62\" stroke=\"#333\"/><text x=\"140\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"155.0\" y1=\"46\" x2=\"155.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"170\" y1=\"46\" x2=\"170\" y2=\"62\" stroke=\"#333\"/><text x=\"170\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text><line x1=\"185.0\" y1=\"46\" x2=\"185.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"200\" y1=\"46\" x2=\"200\" y2=\"62\" stroke=\"#333\"/><text x=\"200\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"215.0\" y1=\"46\" x2=\"215.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"230\" y1=\"46\" x2=\"230\" y2=\"62\" stroke=\"#333\"/><text x=\"230\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">7</text><line x1=\"245.0\" y1=\"46\" x2=\"245.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"260\" y1=\"46\" x2=\"260\" y2=\"62\" stroke=\"#333\"/><text x=\"260\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"275.0\" y1=\"46\" x2=\"275.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"290\" y1=\"46\" x2=\"290\" y2=\"62\" stroke=\"#333\"/><text x=\"290\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">9</text><line x1=\"305.0\" y1=\"46\" x2=\"305.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"320\" y1=\"46\" x2=\"320\" y2=\"62\" stroke=\"#333\"/><text x=\"320\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">10</text><line x1=\"335.0\" y1=\"46\" x2=\"335.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"350\" y1=\"46\" x2=\"350\" y2=\"62\" stroke=\"#333\"/><text x=\"350\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">11</text><text x=\"378\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">厘米</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "fill",
+     "text": "这张纸条长 [0] 厘米。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "score": 5,
+     "explanation": "左端对着 3，右端对着 8，8－3＝5，长 5 厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 96\" width=\"370\" height=\"96\"><rect x=\"110\" y=\"20\" width=\"150\" height=\"16\" fill=\"#8fc0e8\" stroke=\"#333\"/><line x1=\"110\" y1=\"36\" x2=\"110\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><line x1=\"260\" y1=\"36\" x2=\"260\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><rect x=\"8\" y=\"46\" width=\"354\" height=\"44\" fill=\"#fffbe8\" stroke=\"#333\"/><line x1=\"20\" y1=\"46\" x2=\"20\" y2=\"62\" stroke=\"#333\"/><text x=\"20\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"35.0\" y1=\"46\" x2=\"35.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"50\" y1=\"46\" x2=\"50\" y2=\"62\" stroke=\"#333\"/><text x=\"50\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">1</text><line x1=\"65.0\" y1=\"46\" x2=\"65.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"80\" y1=\"46\" x2=\"80\" y2=\"62\" stroke=\"#333\"/><text x=\"80\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"95.0\" y1=\"46\" x2=\"95.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"62\" stroke=\"#333\"/><text x=\"110\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">3</text><line x1=\"125.0\" y1=\"46\" x2=\"125.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"140\" y1=\"46\" x2=\"140\" y2=\"62\" stroke=\"#333\"/><text x=\"140\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"155.0\" y1=\"46\" x2=\"155.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"170\" y1=\"46\" x2=\"170\" y2=\"62\" stroke=\"#333\"/><text x=\"170\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text><line x1=\"185.0\" y1=\"46\" x2=\"185.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"200\" y1=\"46\" x2=\"200\" y2=\"62\" stroke=\"#333\"/><text x=\"200\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"215.0\" y1=\"46\" x2=\"215.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"230\" y1=\"46\" x2=\"230\" y2=\"62\" stroke=\"#333\"/><text x=\"230\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">7</text><line x1=\"245.0\" y1=\"46\" x2=\"245.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"260\" y1=\"46\" x2=\"260\" y2=\"62\" stroke=\"#333\"/><text x=\"260\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"275.0\" y1=\"46\" x2=\"275.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"290\" y1=\"46\" x2=\"290\" y2=\"62\" stroke=\"#333\"/><text x=\"290\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">9</text><line x1=\"305.0\" y1=\"46\" x2=\"305.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"320\" y1=\"46\" x2=\"320\" y2=\"62\" stroke=\"#333\"/><text x=\"320\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">10</text><text x=\"348\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">厘米</text></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "fill",
+     "text": "这支铅笔长 [0] 厘米。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "score": 5,
+     "explanation": "左端对着 1，右端对着 10，10－1＝9，长 9 厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 96\" width=\"430\" height=\"96\"><rect x=\"50\" y=\"18\" width=\"252\" height=\"18\" fill=\"#f5c542\" stroke=\"#333\"/><polygon points=\"302,18 320,27 302,36\" fill=\"#f3dcb0\" stroke=\"#333\"/><line x1=\"50\" y1=\"36\" x2=\"50\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><line x1=\"320\" y1=\"36\" x2=\"320\" y2=\"46\" stroke=\"#999\" stroke-dasharray=\"2,2\"/><rect x=\"8\" y=\"46\" width=\"414\" height=\"44\" fill=\"#fffbe8\" stroke=\"#333\"/><line x1=\"20\" y1=\"46\" x2=\"20\" y2=\"62\" stroke=\"#333\"/><text x=\"20\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"35.0\" y1=\"46\" x2=\"35.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"50\" y1=\"46\" x2=\"50\" y2=\"62\" stroke=\"#333\"/><text x=\"50\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">1</text><line x1=\"65.0\" y1=\"46\" x2=\"65.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"80\" y1=\"46\" x2=\"80\" y2=\"62\" stroke=\"#333\"/><text x=\"80\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"95.0\" y1=\"46\" x2=\"95.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"62\" stroke=\"#333\"/><text x=\"110\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">3</text><line x1=\"125.0\" y1=\"46\" x2=\"125.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"140\" y1=\"46\" x2=\"140\" y2=\"62\" stroke=\"#333\"/><text x=\"140\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"155.0\" y1=\"46\" x2=\"155.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"170\" y1=\"46\" x2=\"170\" y2=\"62\" stroke=\"#333\"/><text x=\"170\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text><line x1=\"185.0\" y1=\"46\" x2=\"185.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"200\" y1=\"46\" x2=\"200\" y2=\"62\" stroke=\"#333\"/><text x=\"200\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"215.0\" y1=\"46\" x2=\"215.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"230\" y1=\"46\" x2=\"230\" y2=\"62\" stroke=\"#333\"/><text x=\"230\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">7</text><line x1=\"245.0\" y1=\"46\" x2=\"245.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"260\" y1=\"46\" x2=\"260\" y2=\"62\" stroke=\"#333\"/><text x=\"260\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"275.0\" y1=\"46\" x2=\"275.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"290\" y1=\"46\" x2=\"290\" y2=\"62\" stroke=\"#333\"/><text x=\"290\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">9</text><line x1=\"305.0\" y1=\"46\" x2=\"305.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"320\" y1=\"46\" x2=\"320\" y2=\"62\" stroke=\"#333\"/><text x=\"320\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">10</text><line x1=\"335.0\" y1=\"46\" x2=\"335.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"350\" y1=\"46\" x2=\"350\" y2=\"62\" stroke=\"#333\"/><text x=\"350\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">11</text><line x1=\"365.0\" y1=\"46\" x2=\"365.0\" y2=\"54\" stroke=\"#333\"/><line x1=\"380\" y1=\"46\" x2=\"380\" y2=\"62\" stroke=\"#333\"/><text x=\"380\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">12</text><text x=\"408\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">厘米</text></svg>",
+     "id": "4-4"
+    }
+   ],
+   "instruction": "每题 5 分。看直尺，量出长度。"
+  },
+  {
+   "title": "五、比一比",
+   "items": [
+    {
+     "type": "fill",
+     "text": "在 ○ 里填“＞”“＜”或“＝”。60 厘米 ○ 1 米：[0]；100 厘米 ○ 1 米：[1]；3 米 ○ 30 厘米：[2]；2 米 ○ 200 厘米：[3]；85 厘米 ○ 8 米：[4]。",
+     "answers": [
+      [
+       "＜",
+       "小于"
+      ],
+      [
+       "＝",
+       "等于"
+      ],
+      [
+       "＞",
+       "大于"
+      ],
+      [
+       "＝",
+       "等于"
+      ],
+      [
+       "＜",
+       "小于"
+      ]
+     ],
+     "score": 10,
+     "explanation": "先把米化成厘米再比：1 米＝100 厘米，2 米＝200 厘米，3 米＝300 厘米，8 米＝800 厘米。",
+     "id": "5-1"
+    }
+   ],
+   "instruction": "每空 2 分。"
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一根绳子长 1 米，剪下 35 厘米，还剩多少厘米？",
+     "answers": [
+      "65"
+     ],
+     "unit": "厘米",
+     "score": 8,
+     "explanation": "1 米＝100 厘米，从 100 厘米里去掉 35 厘米。 列式：100－35＝65（厘米）。",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一根红彩带长 80 厘米，比一根黄彩带短 15 厘米。黄彩带长多少厘米？",
+     "answers": [
+      "95"
+     ],
+     "unit": "厘米",
+     "score": 8,
+     "explanation": "红彩带比黄彩带短，黄彩带就比红彩带长 15 厘米，用加法。 列式：80＋15＝95（厘米）。",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "小明从家去学校，先走了 45 米到路口，又走了 38 米到校门口。他一共走了多少米？",
+     "answers": [
+      "83"
+     ],
+     "unit": "米",
+     "score": 8,
+     "explanation": "把两段路合起来，用加法。 列式：45＋38＝83（米）。",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一根 1 米长的木条比一根 68 厘米长的木条长多少厘米？",
+     "answers": [
+      "32"
+     ],
+     "unit": "厘米",
+     "score": 8,
+     "explanation": "先把 1 米化成 100 厘米，求长多少用减法。 列式：100－68＝32（厘米）。",
+     "id": "6-4"
+    }
+   ],
+   "instruction": "每题 8 分。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖第二单元测量（一）：统一长度单位、认识厘米和米、用直尺量（含左端不对 0）、画线段、身体上的尺子、米和厘米的换算与比较。",
+   "题目自编，情境虚构，非教材或现成试卷原题。"
+  ],
+  "sources": [
+   "北师大版二年级上册数学（2025 新教材）单元目录：sites/math/units.json",
+   "知识点参考：仓库题库 sites/math/banks/cm.json"
+  ]
+ }
+}

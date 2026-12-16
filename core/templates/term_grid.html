@@ -1,0 +1,18 @@
+{# subject × term boxes (name "st", value "<subject>:<term>"); `checked` is a set of (subject, term) pairs. #}
+<div class="term-grid">
+  <table>
+    <thead><tr><th></th>{% for s, name in subjects.items() %}<th><label><input type="checkbox" data-col="{{s}}"> {{name}}</label></th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for t, tname in grades.items() %}
+      <tr><th><label><input type="checkbox" data-row="{{t}}"> {{tname}}</label></th>{% for s in subjects %}<td><input type="checkbox" name="st" value="{{s}}:{{t}}" aria-label="{{subjects[s]}} {{tname}}" data-s="{{s}}" data-t="{{t}}"{{' checked' if (s, t) in checked}}></td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+<style>.term-grid table{border-collapse:collapse;width:auto}.term-grid th,.term-grid td{padding:6px 14px;text-align:center;border-bottom:1px solid var(--line)}.term-grid tbody th{text-align:left;font-weight:600}.term-grid input{width:18px;height:18px;min-height:0}</style>
+<script>
+document.querySelectorAll('.term-grid [data-col],.term-grid [data-row]').forEach(box => box.addEventListener('change', () => {
+  const sel = box.dataset.col ? `[data-s="${box.dataset.col}"]` : `[data-t="${box.dataset.row}"]`;
+  box.closest('.term-grid').querySelectorAll('input[name=st]' + sel).forEach(i => { i.checked = box.checked; });
+}));
+</script>

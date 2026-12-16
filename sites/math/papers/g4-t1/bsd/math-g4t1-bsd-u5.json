@@ -1,0 +1,301 @@
+{
+ "id": "math-g4t1-bsd-u5",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 5,
+ "unitName": "方向与位置",
+ "title": "四年级上册 第五单元 方向与位置 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "meta": {
+  "notes": [
+   "只考第五单元：用方向（八个方向）和距离描述位置与路线，用数对（先列后行）确定位置。",
+   "方向只用东、南、西、北、东北、东南、西北、西南，不考“北偏东××°”。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ },
+ "sections": [
+  {
+   "title": "一、看图填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "图书馆在学校的[0]方向，距离学校[1]米。",
+     "answers": [
+      [
+       "东北"
+      ],
+      [
+       "400"
+      ]
+     ],
+     "score": 6,
+     "explanation": "图上北在上方，图书馆在学校的右上方，是东北方向；线上标着 400m。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" fill=\"#fbfbf7\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"380,22 383.505,30.2895 376.495,30.2895\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">北</text><line x1=\"200\" y1=\"190\" x2=\"313.137\" y2=\"76.8629\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"276.569\" y=\"145.431\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">400m</text><circle cx=\"313.137\" cy=\"76.8629\" r=\"4\" fill=\"#2a6\"/><text x=\"345.137\" y=\"81.8629\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">图书馆</text><line x1=\"200\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"140\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"80\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"48\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">邮局</text><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"224\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"200\" cy=\"270\" r=\"4\" fill=\"#2a6\"/><text x=\"200\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">体育馆</text><line x1=\"200\" y1=\"190\" x2=\"115.147\" y2=\"105.147\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"135.574\" y=\"141.574\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"115.147\" cy=\"105.147\" r=\"4\" fill=\"#2a6\"/><text x=\"83.1472\" y=\"110.147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">少年宫</text><line x1=\"200\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"240\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"280\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"312\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">超市</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#c0392b\"/><text x=\"170\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">学校</text></svg>",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "从学校向[0]走[1]米到邮局。",
+     "answers": [
+      [
+       "西"
+      ],
+      [
+       "300"
+      ]
+     ],
+     "score": 6,
+     "explanation": "邮局在学校的正左边，是西面，线上标着 300m。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" fill=\"#fbfbf7\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"380,22 383.505,30.2895 376.495,30.2895\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">北</text><line x1=\"200\" y1=\"190\" x2=\"313.137\" y2=\"76.8629\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"276.569\" y=\"145.431\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">400m</text><circle cx=\"313.137\" cy=\"76.8629\" r=\"4\" fill=\"#2a6\"/><text x=\"345.137\" y=\"81.8629\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">图书馆</text><line x1=\"200\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"140\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"80\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"48\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">邮局</text><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"224\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"200\" cy=\"270\" r=\"4\" fill=\"#2a6\"/><text x=\"200\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">体育馆</text><line x1=\"200\" y1=\"190\" x2=\"115.147\" y2=\"105.147\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"135.574\" y=\"141.574\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"115.147\" cy=\"105.147\" r=\"4\" fill=\"#2a6\"/><text x=\"83.1472\" y=\"110.147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">少年宫</text><line x1=\"200\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"240\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"280\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"312\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">超市</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#c0392b\"/><text x=\"170\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">学校</text></svg>",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "学校在图书馆的[0]方向。",
+     "answers": [
+      [
+       "西南"
+      ]
+     ],
+     "score": 5,
+     "explanation": "图书馆在学校的东北方向，反过来，学校就在图书馆的西南方向。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" fill=\"#fbfbf7\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"380,22 383.505,30.2895 376.495,30.2895\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">北</text><line x1=\"200\" y1=\"190\" x2=\"313.137\" y2=\"76.8629\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"276.569\" y=\"145.431\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">400m</text><circle cx=\"313.137\" cy=\"76.8629\" r=\"4\" fill=\"#2a6\"/><text x=\"345.137\" y=\"81.8629\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">图书馆</text><line x1=\"200\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"140\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"80\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"48\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">邮局</text><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"224\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"200\" cy=\"270\" r=\"4\" fill=\"#2a6\"/><text x=\"200\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">体育馆</text><line x1=\"200\" y1=\"190\" x2=\"115.147\" y2=\"105.147\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"135.574\" y=\"141.574\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"115.147\" cy=\"105.147\" r=\"4\" fill=\"#2a6\"/><text x=\"83.1472\" y=\"110.147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">少年宫</text><line x1=\"200\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"240\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"280\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"312\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">超市</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#c0392b\"/><text x=\"170\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">学校</text></svg>",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "少年宫在学校的[0]方向，体育馆在学校的[1]方向。",
+     "answers": [
+      [
+       "西北"
+      ],
+      [
+       "南"
+      ]
+     ],
+     "score": 6,
+     "explanation": "少年宫在左上方，是西北；体育馆在正下方，是南。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" fill=\"#fbfbf7\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"380,22 383.505,30.2895 376.495,30.2895\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">北</text><line x1=\"200\" y1=\"190\" x2=\"313.137\" y2=\"76.8629\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"276.569\" y=\"145.431\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">400m</text><circle cx=\"313.137\" cy=\"76.8629\" r=\"4\" fill=\"#2a6\"/><text x=\"345.137\" y=\"81.8629\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">图书馆</text><line x1=\"200\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"140\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"80\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"48\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">邮局</text><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"224\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"200\" cy=\"270\" r=\"4\" fill=\"#2a6\"/><text x=\"200\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">体育馆</text><line x1=\"200\" y1=\"190\" x2=\"115.147\" y2=\"105.147\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"135.574\" y=\"141.574\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"115.147\" cy=\"105.147\" r=\"4\" fill=\"#2a6\"/><text x=\"83.1472\" y=\"110.147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">少年宫</text><line x1=\"200\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"240\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"280\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"312\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">超市</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#c0392b\"/><text x=\"170\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">学校</text></svg>",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "公园的位置用数对表示是 ([0],[1])。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 6,
+     "explanation": "先看列（竖排，从左往右数）是第 5 列，再看行（横排，从下往上数）是第 4 行：(5,4)。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"300\" height=\"225\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"74\" y1=\"200\" x2=\"74\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"74\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"108\" y1=\"200\" x2=\"108\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"108\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"142\" y1=\"200\" x2=\"142\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"142\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"176\" y1=\"200\" x2=\"176\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"176\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"210\" y1=\"200\" x2=\"210\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"210\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"244\" y1=\"200\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"244\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"40\" y1=\"200\" x2=\"244\" y2=\"200\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"40\" y1=\"166\" x2=\"244\" y2=\"166\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"171\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"40\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"40\" y1=\"98\" x2=\"244\" y2=\"98\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"103\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"40\" y1=\"64\" x2=\"244\" y2=\"64\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"69\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"40\" y1=\"30\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"26\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><circle cx=\"108\" cy=\"98\" r=\"5\" fill=\"#c0392b\"/><text x=\"116\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">小明家</text><circle cx=\"210\" cy=\"64\" r=\"5\" fill=\"#c0392b\"/><text x=\"218\" y=\"56\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">公园</text><circle cx=\"176\" cy=\"166\" r=\"5\" fill=\"#c0392b\"/><text x=\"184\" y=\"158\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">书店</text><circle cx=\"74\" cy=\"30\" r=\"5\" fill=\"#c0392b\"/><text x=\"82\" y=\"22\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">医院</text></svg>",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "数对 (4,1) 表示的地方是[0]。",
+     "answers": [
+      [
+       "书店"
+      ]
+     ],
+     "score": 5,
+     "explanation": "第 4 列、第 1 行的点是书店。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"300\" height=\"225\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"74\" y1=\"200\" x2=\"74\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"74\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"108\" y1=\"200\" x2=\"108\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"108\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"142\" y1=\"200\" x2=\"142\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"142\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"176\" y1=\"200\" x2=\"176\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"176\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"210\" y1=\"200\" x2=\"210\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"210\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"244\" y1=\"200\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"244\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"40\" y1=\"200\" x2=\"244\" y2=\"200\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"40\" y1=\"166\" x2=\"244\" y2=\"166\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"171\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"40\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"40\" y1=\"98\" x2=\"244\" y2=\"98\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"103\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"40\" y1=\"64\" x2=\"244\" y2=\"64\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"69\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"40\" y1=\"30\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"26\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><circle cx=\"108\" cy=\"98\" r=\"5\" fill=\"#c0392b\"/><text x=\"116\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">小明家</text><circle cx=\"210\" cy=\"64\" r=\"5\" fill=\"#c0392b\"/><text x=\"218\" y=\"56\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">公园</text><circle cx=\"176\" cy=\"166\" r=\"5\" fill=\"#c0392b\"/><text x=\"184\" y=\"158\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">书店</text><circle cx=\"74\" cy=\"30\" r=\"5\" fill=\"#c0392b\"/><text x=\"82\" y=\"22\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">医院</text></svg>",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "小明家向右平移 3 格，到达的位置用数对表示是 ([0],[1])。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "向右平移，列数加 3，行数不变：(2＋3, 3)＝(5,3)。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"300\" height=\"225\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"74\" y1=\"200\" x2=\"74\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"74\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"108\" y1=\"200\" x2=\"108\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"108\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"142\" y1=\"200\" x2=\"142\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"142\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"176\" y1=\"200\" x2=\"176\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"176\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"210\" y1=\"200\" x2=\"210\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"210\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"244\" y1=\"200\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"244\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"40\" y1=\"200\" x2=\"244\" y2=\"200\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"40\" y1=\"166\" x2=\"244\" y2=\"166\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"171\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"40\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"40\" y1=\"98\" x2=\"244\" y2=\"98\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"103\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"40\" y1=\"64\" x2=\"244\" y2=\"64\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"69\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"40\" y1=\"30\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"26\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><circle cx=\"108\" cy=\"98\" r=\"5\" fill=\"#c0392b\"/><text x=\"116\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">小明家</text><circle cx=\"210\" cy=\"64\" r=\"5\" fill=\"#c0392b\"/><text x=\"218\" y=\"56\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">公园</text><circle cx=\"176\" cy=\"166\" r=\"5\" fill=\"#c0392b\"/><text x=\"184\" y=\"158\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">书店</text><circle cx=\"74\" cy=\"30\" r=\"5\" fill=\"#c0392b\"/><text x=\"82\" y=\"22\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">医院</text></svg>",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "电影院在小明家正上方 2 格的地方，电影院的位置用数对表示是 ([0],[1])。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "正上方：列数不变还是 2，行数加 2：3＋2＝5，(2,5)。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"300\" height=\"225\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"74\" y1=\"200\" x2=\"74\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"74\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"108\" y1=\"200\" x2=\"108\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"108\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"142\" y1=\"200\" x2=\"142\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"142\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"176\" y1=\"200\" x2=\"176\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"176\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"210\" y1=\"200\" x2=\"210\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"210\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"244\" y1=\"200\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"244\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"40\" y1=\"200\" x2=\"244\" y2=\"200\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"40\" y1=\"166\" x2=\"244\" y2=\"166\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"171\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"40\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"40\" y1=\"98\" x2=\"244\" y2=\"98\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"103\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"40\" y1=\"64\" x2=\"244\" y2=\"64\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"69\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"40\" y1=\"30\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"26\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><circle cx=\"108\" cy=\"98\" r=\"5\" fill=\"#c0392b\"/><text x=\"116\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">小明家</text><circle cx=\"210\" cy=\"64\" r=\"5\" fill=\"#c0392b\"/><text x=\"218\" y=\"56\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">公园</text><circle cx=\"176\" cy=\"166\" r=\"5\" fill=\"#c0392b\"/><text x=\"184\" y=\"158\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">书店</text><circle cx=\"74\" cy=\"30\" r=\"5\" fill=\"#c0392b\"/><text x=\"82\" y=\"22\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">医院</text></svg>",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "数对 (3,5) 和 (5,3) 表示的是同一个位置。",
+     "answer": false,
+     "score": 3,
+     "explanation": "数对先写列再写行，(3,5) 是第 3 列第 5 行，(5,3) 是第 5 列第 3 行，不一样。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "(3,2) 和 (3,6) 这两个位置在同一列。",
+     "answer": true,
+     "score": 3,
+     "explanation": "数对里第一个数相同，就在同一列。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "东北方向的相反方向是西南方向。",
+     "answer": true,
+     "score": 3,
+     "explanation": "东对西，北对南，所以东北对西南。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "小华在小丽的西面，那么小丽在小华的西面。",
+     "answer": false,
+     "score": 3,
+     "explanation": "两人的位置是相对的：小华在小丽的西面，小丽就在小华的东面。",
+     "id": "2-4"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "小红坐在教室第 4 列第 2 行，用数对表示是（　）。",
+     "options": [
+      "(4,2)",
+      "(2,4)",
+      "(4,4)"
+     ],
+     "answer": "(4,2)",
+     "score": 3,
+     "explanation": "先列后行：(4,2)。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "面朝北站立，向右转后面朝（　）。",
+     "options": [
+      "东",
+      "西",
+      "南"
+     ],
+     "answer": "东",
+     "score": 3,
+     "explanation": "面朝北时右手边是东，向右转就面朝东。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的数对中，和 (2,5) 在同一行的是（　）。",
+     "options": [
+      "(2,3)",
+      "(5,2)",
+      "(4,5)"
+     ],
+     "answer": "(4,5)",
+     "score": 3,
+     "explanation": "同一行，数对的第二个数相同，都是 5。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "在地图上，通常是（　）。",
+     "options": [
+      "上北下南，左西右东",
+      "上南下北，左东右西",
+      "上北下南，左东右西"
+     ],
+     "answer": "上北下南，左西右东",
+     "score": 3,
+     "explanation": "地图通常按“上北下南，左西右东”绘制。",
+     "id": "3-4"
+    }
+   ]
+  },
+  {
+   "title": "四、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "看地图。小明从邮局出发，经过学校走到体育馆，一共走了多少米？",
+     "answers": [
+      "500"
+     ],
+     "score": 8,
+     "explanation": "邮局到学校 300 米，学校到体育馆 200 米：300＋200＝500（米）。",
+     "unit": "米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" fill=\"#fbfbf7\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"380,22 383.505,30.2895 376.495,30.2895\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">北</text><line x1=\"200\" y1=\"190\" x2=\"313.137\" y2=\"76.8629\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"276.569\" y=\"145.431\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">400m</text><circle cx=\"313.137\" cy=\"76.8629\" r=\"4\" fill=\"#2a6\"/><text x=\"345.137\" y=\"81.8629\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">图书馆</text><line x1=\"200\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"140\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"80\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"48\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">邮局</text><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"224\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"200\" cy=\"270\" r=\"4\" fill=\"#2a6\"/><text x=\"200\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">体育馆</text><line x1=\"200\" y1=\"190\" x2=\"115.147\" y2=\"105.147\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"135.574\" y=\"141.574\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"115.147\" cy=\"105.147\" r=\"4\" fill=\"#2a6\"/><text x=\"83.1472\" y=\"110.147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">少年宫</text><line x1=\"200\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"240\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"280\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"312\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">超市</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#c0392b\"/><text x=\"170\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">学校</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "看方格图。从医院 (1,5) 出发，先向右走到第 4 列，再向下走到书店 (4,1)，一共走了多少格？",
+     "answers": [
+      "7"
+     ],
+     "score": 8,
+     "explanation": "向右从第 1 列到第 4 列走 3 格，向下从第 5 行到第 1 行走 4 格：3＋4＝7（格）。",
+     "unit": "格",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 225\" width=\"300\" height=\"225\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"74\" y1=\"200\" x2=\"74\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"74\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"108\" y1=\"200\" x2=\"108\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"108\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"142\" y1=\"200\" x2=\"142\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"142\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"176\" y1=\"200\" x2=\"176\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"176\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"210\" y1=\"200\" x2=\"210\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"210\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><line x1=\"244\" y1=\"200\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"244\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">6</text><line x1=\"40\" y1=\"200\" x2=\"244\" y2=\"200\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"40\" y1=\"166\" x2=\"244\" y2=\"166\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"171\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"40\" y1=\"132\" x2=\"244\" y2=\"132\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"40\" y1=\"98\" x2=\"244\" y2=\"98\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"103\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"40\" y1=\"64\" x2=\"244\" y2=\"64\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"69\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"40\" y1=\"30\" x2=\"244\" y2=\"30\" stroke=\"#999\" stroke-width=\"1\"/><text x=\"28\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"26\" y=\"216\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><circle cx=\"108\" cy=\"98\" r=\"5\" fill=\"#c0392b\"/><text x=\"116\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">小明家</text><circle cx=\"210\" cy=\"64\" r=\"5\" fill=\"#c0392b\"/><text x=\"218\" y=\"56\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">公园</text><circle cx=\"176\" cy=\"166\" r=\"5\" fill=\"#c0392b\"/><text x=\"184\" y=\"158\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">书店</text><circle cx=\"74\" cy=\"30\" r=\"5\" fill=\"#c0392b\"/><text x=\"82\" y=\"22\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">医院</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "看地图。小明从学校向东走到超市，再回到学校，又向西北走到少年宫。他一共走了多少米？",
+     "answers": [
+      "700"
+     ],
+     "score": 8,
+     "explanation": "200＋200＋300＝700（米）。",
+     "unit": "米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" fill=\"#fbfbf7\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"380,22 383.505,30.2895 376.495,30.2895\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">北</text><line x1=\"200\" y1=\"190\" x2=\"313.137\" y2=\"76.8629\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"276.569\" y=\"145.431\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">400m</text><circle cx=\"313.137\" cy=\"76.8629\" r=\"4\" fill=\"#2a6\"/><text x=\"345.137\" y=\"81.8629\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">图书馆</text><line x1=\"200\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"140\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"80\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"48\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">邮局</text><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"224\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"200\" cy=\"270\" r=\"4\" fill=\"#2a6\"/><text x=\"200\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">体育馆</text><line x1=\"200\" y1=\"190\" x2=\"115.147\" y2=\"105.147\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"135.574\" y=\"141.574\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"115.147\" cy=\"105.147\" r=\"4\" fill=\"#2a6\"/><text x=\"83.1472\" y=\"110.147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">少年宫</text><line x1=\"200\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"240\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"280\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"312\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">超市</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#c0392b\"/><text x=\"170\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">学校</text></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "看地图。超市在体育馆的（　）方向。",
+     "options": [
+      "东北",
+      "西北",
+      "东南"
+     ],
+     "answer": "东北",
+     "score": 8,
+     "explanation": "超市在学校东面 200 米，体育馆在学校南面 200 米。从体育馆看，超市在右上方，是东北方向。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" fill=\"#fbfbf7\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"70\" x2=\"380\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"380,22 383.505,30.2895 376.495,30.2895\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">北</text><line x1=\"200\" y1=\"190\" x2=\"313.137\" y2=\"76.8629\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"276.569\" y=\"145.431\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">400m</text><circle cx=\"313.137\" cy=\"76.8629\" r=\"4\" fill=\"#2a6\"/><text x=\"345.137\" y=\"81.8629\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">图书馆</text><line x1=\"200\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"140\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"80\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"48\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">邮局</text><line x1=\"200\" y1=\"190\" x2=\"200\" y2=\"270\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"224\" y=\"235\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"200\" cy=\"270\" r=\"4\" fill=\"#2a6\"/><text x=\"200\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">体育馆</text><line x1=\"200\" y1=\"190\" x2=\"115.147\" y2=\"105.147\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"135.574\" y=\"141.574\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">300m</text><circle cx=\"115.147\" cy=\"105.147\" r=\"4\" fill=\"#2a6\"/><text x=\"83.1472\" y=\"110.147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">少年宫</text><line x1=\"200\" y1=\"190\" x2=\"280\" y2=\"190\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"240\" y=\"208\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">200m</text><circle cx=\"280\" cy=\"190\" r=\"4\" fill=\"#2a6\"/><text x=\"312\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">超市</text><circle cx=\"200\" cy=\"190\" r=\"5\" fill=\"#c0392b\"/><text x=\"170\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">学校</text></svg>",
+     "id": "4-4"
+    }
+   ]
+  }
+ ]
+}

@@ -62,6 +62,9 @@ def _seed():
         d.execute("INSERT INTO license_keys VALUES('teacher',?,?)", (lid, code))
         d.execute("INSERT INTO license_groups VALUES('teacher',?,'g1-t1-a')", (lid,))
         d.execute("INSERT INTO ws_entitlements(license_id,feature,days) VALUES(?,'essay',365)", (lid,))
+    from core.account_store import import_licenses  # every game-site code is an account (core/accounts.py)
+
+    import_licenses(d)
     d.commit()
     d.close()
 
@@ -136,4 +139,15 @@ def db():
     d = sqlite3.connect(Path(TMP.name) / schema.DB_NAME)
     d.row_factory = sqlite3.Row
     yield d
+    d.close()
+
+
+@pytest.fixture(autouse=True)
+def fresh_account_devices():
+    """Each test starts with no browsers bound to the seed accounts (they allow three each)."""
+    import sqlite3
+
+    d = sqlite3.connect(Path(TMP.name) / schema.DB_NAME)
+    d.execute("DELETE FROM account_devices")
+    d.commit()
     d.close()

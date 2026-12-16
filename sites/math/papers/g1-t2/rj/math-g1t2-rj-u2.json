@@ -1,0 +1,382 @@
+{
+ "id": "math-g1t2-rj-u2",
+ "subject": "math",
+ "term": "g1-t2",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "20 以内的退位减法",
+ "title": "一年级下册 第二单元 20 以内的退位减法 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "计算 15－9：把 15 分成 10 和[0]，先算 10－9＝[1]，再算 1＋5＝[2]。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "1"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 6,
+     "explanation": "破十法：从 10 里减去 9 剩 1，再和 5 合起来是 6。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "计算 13－5：把 5 分成 3 和[0]，先算 13－3＝[1]，再算 10－2＝[2]。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "10"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "score": 6,
+     "explanation": "平十法：先减 3 得到 10，再减剩下的 2，得 8。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "想：9＋[0]＝16，所以 16－9＝[1]。",
+     "answers": [
+      [
+       "7"
+      ],
+      [
+       "7"
+      ]
+     ],
+     "score": 4,
+     "explanation": "想加算减：9 加 7 得 16，所以 16 减 9 得 7。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "比 12 少 5 的数是[0]。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "score": 3,
+     "explanation": "求比 12 少 5 的数，用减法：12－5＝7。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "16 减去 7 得[0]。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "score": 3,
+     "explanation": "想：7＋9＝16，所以 16－7＝9。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "填“＞”“＜”或“＝”：12－5[0]8，15－6[1]9，11－3[2]13－5。",
+     "answers": [
+      [
+       "<"
+      ],
+      [
+       "="
+      ],
+      [
+       "="
+      ]
+     ],
+     "score": 3,
+     "explanation": "先算：12－5＝7，15－6＝9，11－3 和 13－5 都等于 8。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "填上合适的数：[0]－8＝5。",
+     "answers": [
+      [
+       "13"
+      ]
+     ],
+     "score": 3,
+     "explanation": "想：8＋5＝13，所以 13－8＝5。"
+    }
+   ]
+  },
+  {
+   "title": "二、选一选，判一判",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "choice",
+     "prompt": "得数是 8 的算式是哪一个？",
+     "options": [
+      "17－9",
+      "15－8",
+      "12－3"
+     ],
+     "answer": "17－9",
+     "score": 4,
+     "explanation": "17－9＝8，15－8＝7，12－3＝9。"
+    },
+    {
+     "id": "2-2",
+     "type": "choice",
+     "prompt": "下面哪个算式的得数最大？",
+     "options": [
+      "13－6",
+      "15－7",
+      "11－2"
+     ],
+     "answer": "11－2",
+     "score": 4,
+     "explanation": "11－2＝9，13－6＝7，15－7＝8，9 最大。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "15－8＝7。",
+     "answer": true,
+     "score": 4,
+     "explanation": "想：8＋7＝15，所以 15－8＝7。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "13－4＝8。",
+     "answer": false,
+     "score": 4,
+     "explanation": "13－3＝10，10－1＝9，13－4＝9。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "十几减 9，得数比十几个位上的数多 1。",
+     "answer": true,
+     "score": 4,
+     "explanation": "如 15－9＝6，比 5 多 1；因为 10－9＝1，再加上个位的数。"
+    }
+   ]
+  },
+  {
+   "title": "三、口算",
+   "instruction": "直接写出得数。",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "calc",
+     "prompt": "11－9＝",
+     "answers": [
+      "2"
+     ],
+     "score": 2,
+     "explanation": "破十：10－9＝1，1＋1＝2。"
+    },
+    {
+     "id": "3-2",
+     "type": "calc",
+     "prompt": "13－8＝",
+     "answers": [
+      "5"
+     ],
+     "score": 2,
+     "explanation": "破十：10－8＝2，2＋3＝5。"
+    },
+    {
+     "id": "3-3",
+     "type": "calc",
+     "prompt": "15－7＝",
+     "answers": [
+      "8"
+     ],
+     "score": 2,
+     "explanation": "破十：10－7＝3，3＋5＝8。"
+    },
+    {
+     "id": "3-4",
+     "type": "calc",
+     "prompt": "12－6＝",
+     "answers": [
+      "6"
+     ],
+     "score": 2,
+     "explanation": "破十：10－6＝4，4＋2＝6。"
+    },
+    {
+     "id": "3-5",
+     "type": "calc",
+     "prompt": "14－5＝",
+     "answers": [
+      "9"
+     ],
+     "score": 2,
+     "explanation": "破十：10－5＝5，5＋4＝9。"
+    },
+    {
+     "id": "3-6",
+     "type": "calc",
+     "prompt": "16－8＝",
+     "answers": [
+      "8"
+     ],
+     "score": 2,
+     "explanation": "破十：10－8＝2，2＋6＝8。"
+    },
+    {
+     "id": "3-7",
+     "type": "calc",
+     "prompt": "11－4＝",
+     "answers": [
+      "7"
+     ],
+     "score": 2,
+     "explanation": "破十：10－4＝6，6＋1＝7。"
+    },
+    {
+     "id": "3-8",
+     "type": "calc",
+     "prompt": "17－9＝",
+     "answers": [
+      "8"
+     ],
+     "score": 2,
+     "explanation": "破十：10－9＝1，1＋7＝8。"
+    },
+    {
+     "id": "3-9",
+     "type": "calc",
+     "prompt": "12－3＝",
+     "answers": [
+      "9"
+     ],
+     "score": 2,
+     "explanation": "破十：10－3＝7，7＋2＝9。"
+    },
+    {
+     "id": "3-10",
+     "type": "calc",
+     "prompt": "13－7＝",
+     "answers": [
+      "6"
+     ],
+     "score": 2,
+     "explanation": "破十：10－7＝3，3＋3＝6。"
+    },
+    {
+     "id": "3-11",
+     "type": "calc",
+     "prompt": "18－9＝",
+     "answers": [
+      "9"
+     ],
+     "score": 2,
+     "explanation": "破十：10－9＝1，1＋8＝9。"
+    },
+    {
+     "id": "3-12",
+     "type": "calc",
+     "prompt": "11－6＝",
+     "answers": [
+      "5"
+     ],
+     "score": 2,
+     "explanation": "破十：10－6＝4，4＋1＝5。"
+    }
+   ]
+  },
+  {
+   "title": "四、看图列式",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "看图：划掉的苹果被吃掉了，还剩几个？",
+     "answers": [
+      "7"
+     ],
+     "unit": "个",
+     "score": 6,
+     "explanation": "一共 12 个，吃掉 5 个，用减法。 列式：12－5＝7（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 102\" width=\"240\" height=\"102\"><circle cx=\"32.0\" cy=\"34\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"32.0\" y1=\"22\" x2=\"34.0\" y2=\"17\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"39.0\" cy=\"19\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><circle cx=\"68.0\" cy=\"34\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"68.0\" y1=\"22\" x2=\"70.0\" y2=\"17\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"75.0\" cy=\"19\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><circle cx=\"104.0\" cy=\"34\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"104.0\" y1=\"22\" x2=\"106.0\" y2=\"17\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"111.0\" cy=\"19\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><circle cx=\"140.0\" cy=\"34\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"140.0\" y1=\"22\" x2=\"142.0\" y2=\"17\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"147.0\" cy=\"19\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><circle cx=\"176.0\" cy=\"34\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"176.0\" y1=\"22\" x2=\"178.0\" y2=\"17\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"183.0\" cy=\"19\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><circle cx=\"212.0\" cy=\"34\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"212.0\" y1=\"22\" x2=\"214.0\" y2=\"17\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"219.0\" cy=\"19\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><circle cx=\"32.0\" cy=\"78\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"32.0\" y1=\"66\" x2=\"34.0\" y2=\"61\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"39.0\" cy=\"63\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><circle cx=\"68.0\" cy=\"78\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"68.0\" y1=\"66\" x2=\"70.0\" y2=\"61\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"75.0\" cy=\"63\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><line x1=\"55.0\" y1=\"89\" x2=\"81.0\" y2=\"63\" stroke=\"#333\" stroke-width=\"2.5\"/><circle cx=\"104.0\" cy=\"78\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"104.0\" y1=\"66\" x2=\"106.0\" y2=\"61\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"111.0\" cy=\"63\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><line x1=\"91.0\" y1=\"89\" x2=\"117.0\" y2=\"63\" stroke=\"#333\" stroke-width=\"2.5\"/><circle cx=\"140.0\" cy=\"78\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"140.0\" y1=\"66\" x2=\"142.0\" y2=\"61\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"147.0\" cy=\"63\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><line x1=\"127.0\" y1=\"89\" x2=\"153.0\" y2=\"63\" stroke=\"#333\" stroke-width=\"2.5\"/><circle cx=\"176.0\" cy=\"78\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"176.0\" y1=\"66\" x2=\"178.0\" y2=\"61\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"183.0\" cy=\"63\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><line x1=\"163.0\" y1=\"89\" x2=\"189.0\" y2=\"63\" stroke=\"#333\" stroke-width=\"2.5\"/><circle cx=\"212.0\" cy=\"78\" r=\"12\" fill=\"#e5483d\" stroke=\"#a52a22\"/><line x1=\"212.0\" y1=\"66\" x2=\"214.0\" y2=\"61\" stroke=\"#6b3d1f\" stroke-width=\"2\"/><ellipse cx=\"219.0\" cy=\"63\" rx=\"5\" ry=\"2.5\" fill=\"#4fae5a\"/><line x1=\"199.0\" y1=\"89\" x2=\"225.0\" y2=\"63\" stroke=\"#333\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "看图：一共有 13 个星星，盒子里藏着几个？",
+     "answers": [
+      "7"
+     ],
+     "unit": "个",
+     "score": 6,
+     "explanation": "外面露出 6 个，知道一共和一部分，求另一部分用减法。 列式：13－6＝7（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 276 84\" width=\"276\" height=\"84\"><polygon points=\"32.0,20.0 35.2,28.6 44.4,29.0 37.2,34.7 39.6,43.5 32.0,38.5 24.4,43.5 26.8,34.7 19.6,29.0 28.8,28.6\" fill=\"#f7c531\" stroke=\"#c99a10\"/><polygon points=\"68.0,20.0 71.2,28.6 80.4,29.0 73.2,34.7 75.6,43.5 68.0,38.5 60.4,43.5 62.8,34.7 55.6,29.0 64.8,28.6\" fill=\"#f7c531\" stroke=\"#c99a10\"/><polygon points=\"104.0,20.0 107.2,28.6 116.4,29.0 109.2,34.7 111.6,43.5 104.0,38.5 96.4,43.5 98.8,34.7 91.6,29.0 100.8,28.6\" fill=\"#f7c531\" stroke=\"#c99a10\"/><polygon points=\"140.0,20.0 143.2,28.6 152.4,29.0 145.2,34.7 147.6,43.5 140.0,38.5 132.4,43.5 134.8,34.7 127.6,29.0 136.8,28.6\" fill=\"#f7c531\" stroke=\"#c99a10\"/><polygon points=\"176.0,20.0 179.2,28.6 188.4,29.0 181.2,34.7 183.6,43.5 176.0,38.5 168.4,43.5 170.8,34.7 163.6,29.0 172.8,28.6\" fill=\"#f7c531\" stroke=\"#c99a10\"/><polygon points=\"212.0,20.0 215.2,28.6 224.4,29.0 217.2,34.7 219.6,43.5 212.0,38.5 204.4,43.5 206.8,34.7 199.6,29.0 208.8,28.6\" fill=\"#f7c531\" stroke=\"#c99a10\"/><rect x=\"233.0\" y=\"18\" width=\"30\" height=\"28\" rx=\"3\" fill=\"#c9a26b\" stroke=\"#7a5a2e\" stroke-width=\"1.5\"/><text x=\"248.0\" y=\"39\" font-size=\"18\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"bold\">?</text><path d=\"M18,52 L18,58 L262,58 L262,52\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"140.0\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">13 个</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "calc",
+     "prompt": "停车场有 14 辆车，开走了 6 辆，还剩几辆？",
+     "answers": [
+      "8"
+     ],
+     "unit": "辆",
+     "score": 5,
+     "explanation": "列式：14－6＝8（辆）。"
+    },
+    {
+     "id": "5-2",
+     "type": "calc",
+     "prompt": "小明有 15 张画片，送给同学 7 张，还剩几张？",
+     "answers": [
+      "8"
+     ],
+     "unit": "张",
+     "score": 5,
+     "explanation": "列式：15－7＝8（张）。"
+    },
+    {
+     "id": "5-3",
+     "type": "calc",
+     "prompt": "16 个小朋友玩捉迷藏，已经找到了 9 人，还有几人没找到？",
+     "answers": [
+      "7"
+     ],
+     "unit": "人",
+     "score": 6,
+     "explanation": "一共 16 人，找到的是一部分，没找到的是另一部分，用减法。 列式：16－9＝7（人）。"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖：十几减 9，十几减 8、7、6，十几减 5、4、3、2（破十法、平十法、想加算减），比大小，用减法解决问题。"
+  ],
+  "sources": [
+   "人教版（2024）数学一年级上册、下册教材目录与单元重点",
+   "sites/math/units.json（rj）与本站数学题库（同单元游戏）",
+   "NAS：原始物料/数学/一年级上册、一年级下册 单元知识梳理"
+  ]
+ }
+}

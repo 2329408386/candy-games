@@ -1,0 +1,368 @@
+{
+ "id": "math-g5t2-bsd-u2",
+ "subject": "math",
+ "term": "g5-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 2,
+ "title": "五年级下册 第二单元 长方体（一） 自测卷",
+ "unitName": "长方体（一）",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1.1",
+     "type": "fill",
+     "text": "长方体有[0]个面，[1]条棱，[2]个顶点。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "12"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "explanation": "长方体和正方体都有 6 个面、12 条棱、8 个顶点。",
+     "score": 3
+    },
+    {
+     "id": "1.2",
+     "type": "fill",
+     "text": "一个正方体的棱长是 5 厘米，它的表面积是[0]平方厘米。",
+     "answers": [
+      [
+       "150"
+      ]
+     ],
+     "explanation": "5×5×6＝150（平方厘米）。",
+     "score": 3
+    },
+    {
+     "id": "1.3",
+     "type": "fill",
+     "text": "一个长方体长 6 厘米、宽 4 厘米、高 3 厘米，它的棱长总和是[0]厘米，表面积是[1]平方厘米。",
+     "answers": [
+      [
+       "52"
+      ],
+      [
+       "108"
+      ]
+     ],
+     "explanation": "棱长总和：(6＋4＋3)×4＝52；表面积：(6×4＋6×3＋4×3)×2＝108。",
+     "score": 3
+    },
+    {
+     "id": "1.4",
+     "type": "fill",
+     "text": "用一根长 48 厘米的铁丝正好焊成一个正方体框架，这个正方体的棱长是[0]厘米。",
+     "answers": [
+      [
+       "4"
+      ]
+     ],
+     "explanation": "正方体有 12 条相等的棱：48÷12＝4。",
+     "score": 3
+    },
+    {
+     "id": "1.5",
+     "type": "fill",
+     "text": "把两个棱长 2 分米的正方体拼成一个长方体，长方体的表面积是[0]平方分米，比两个正方体的表面积之和减少了[1]平方分米。",
+     "answers": [
+      [
+       "40"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "explanation": "拼起来后少了 2 个面：2×2×2＝8；两个正方体共 2×2×6×2＝48，48－8＝40。",
+     "score": 3
+    },
+    {
+     "id": "1.6",
+     "type": "fill",
+     "text": "长方体中，相对的面[0]，相对的棱长度[1]。",
+     "answers": [
+      [
+       "完全相同",
+       "相同",
+       "完全一样"
+      ],
+      [
+       "相等"
+      ]
+     ],
+     "explanation": "这是长方体的特征。",
+     "score": 3
+    },
+    {
+     "id": "1.7",
+     "type": "fill",
+     "text": "把一个正方体的表面展开，得到的展开图由[0]个正方形组成。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "explanation": "正方体有 6 个面，都是正方形。",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2.1",
+     "type": "judge",
+     "prompt": "正方体是特殊的长方体。",
+     "answer": true,
+     "explanation": "长、宽、高都相等的长方体是正方体。",
+     "score": 2
+    },
+    {
+     "id": "2.2",
+     "type": "judge",
+     "prompt": "长方体的 6 个面一定都是长方形。",
+     "answer": false,
+     "explanation": "长方体可能有两个相对的面是正方形。",
+     "score": 2
+    },
+    {
+     "id": "2.3",
+     "type": "judge",
+     "prompt": "一个正方体的棱长扩大到原来的 2 倍，它的表面积也扩大到原来的 2 倍。",
+     "answer": false,
+     "explanation": "每个面的面积扩大到原来的 2×2＝4 倍，表面积也扩大到 4 倍。",
+     "score": 2
+    },
+    {
+     "id": "2.4",
+     "type": "judge",
+     "prompt": "做一个无盖的长方体鱼缸，求要用多少玻璃，就是求 5 个面的面积之和。",
+     "answer": true,
+     "explanation": "无盖，少了上面，算 5 个面。",
+     "score": 2
+    },
+    {
+     "id": "2.5",
+     "type": "judge",
+     "prompt": "任意 6 个正方形都能围成一个正方体。",
+     "answer": false,
+     "explanation": "6 个正方形要大小相同，而且要按正方体展开图的样子摆，才能围成正方体。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3.1",
+     "type": "choice",
+     "prompt": "下面是一个正方体的展开图，把它折成正方体后，与“1”相对的面是（　）。",
+     "options": [
+      "3",
+      "5",
+      "2",
+      "6"
+     ],
+     "answer": "3",
+     "explanation": "一行连着的四个面中，隔一个的两个面相对：1 和 3 相对，2 和 4 相对，5 和 6 相对。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 216 172\" width=\"216\" height=\"172\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"20,64 64,64 64,108 20,108\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"42\" y=\"92\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">1</text><polygon points=\"64,64 108,64 108,108 64,108\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"86\" y=\"92\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">2</text><polygon points=\"108,64 152,64 152,108 108,108\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"130\" y=\"92\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">3</text><polygon points=\"152,64 196,64 196,108 152,108\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"174\" y=\"92\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">4</text><polygon points=\"64,20 108,20 108,64 64,64\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"86\" y=\"48\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">5</text><polygon points=\"64,108 108,108 108,152 64,152\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"86\" y=\"136\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">6</text></svg>",
+     "score": 2
+    },
+    {
+     "id": "3.2",
+     "type": "choice",
+     "prompt": "一个长方体长 5 分米，宽和高都是 3 分米，它的 6 个面中，最多有（　）个面完全相同。",
+     "options": [
+      "4",
+      "3",
+      "2",
+      "6"
+     ],
+     "answer": "4",
+     "explanation": "宽和高相等，左右两个面是正方形，其余 4 个面都是长 5、宽 3 的长方形，完全相同。",
+     "score": 2
+    },
+    {
+     "id": "3.3",
+     "type": "choice",
+     "prompt": "粉刷教室的四壁和屋顶，要求粉刷的面积，就是求长方体（　）个面的面积之和。",
+     "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+     ],
+     "answer": "5",
+     "explanation": "地面不刷，6－1＝5 个面。",
+     "score": 2
+    },
+    {
+     "id": "3.4",
+     "type": "choice",
+     "prompt": "从一个长 5 厘米、宽 4 厘米、高 3 厘米的长方体木块上切下一个最大的正方体，这个正方体的棱长是（　）厘米。",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "3",
+     "explanation": "正方体的棱长不能超过长方体最短的一条边 3 厘米。",
+     "score": 2
+    },
+    {
+     "id": "3.5",
+     "type": "choice",
+     "prompt": "一个长方体纸盒长 8 厘米、宽 5 厘米、高 10 厘米，在它的四周贴一圈商标纸（上下两个面不贴），商标纸的面积是（　）平方厘米。",
+     "options": [
+      "400",
+      "340",
+      "260",
+      "130"
+     ],
+     "answer": "260",
+     "explanation": "四周是前后左右 4 个面：(8×10＋5×10)×2＝260。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "四、看图解答",
+   "items": [
+    {
+     "id": "4.1",
+     "type": "fill",
+     "text": "把 3 个棱长 1 分米的正方体摆成一排放在地面上（如图），露在外面的面有[0]个，面积是[1]平方分米。",
+     "answers": [
+      [
+       "11"
+      ],
+      [
+       "11"
+      ]
+     ],
+     "explanation": "3 个正方体共 18 个面，贴着地面的 3 个看不见，两处相贴的地方各遮住 2 个面：18－3－4＝11（个），每个面 1 平方分米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 110\" width=\"220\" height=\"110\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"20,40 70,40 70,90 20,90\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"20,40 40,20 90,20 70,40\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"70,40 120,40 120,90 70,90\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"70,40 90,20 140,20 120,40\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"120,40 170,40 170,90 120,90\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"120,40 140,20 190,20 170,40\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"170,40 190,20 190,70 170,90\" fill=\"#a9cdf5\" stroke=\"#222\" stroke-width=\"1.5\"/></svg>",
+     "score": 5
+    },
+    {
+     "id": "4.2",
+     "type": "fill",
+     "text": "如果把这一排正方体靠墙放（后面贴着墙），露在外面的面有[0]个。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "explanation": "在 11 个面的基础上，后面 3 个面也贴着墙看不见了：11－3＝8（个）。",
+     "score": 5
+    },
+    {
+     "id": "4.3",
+     "type": "calc",
+     "prompt": "求这个长方体的表面积（单位：平方厘米）。",
+     "answers": [
+      "184"
+     ],
+     "explanation": "(长×宽＋长×高＋宽×高)×2＝(40＋32＋20)×2＝184。",
+     "unit": "平方厘米",
+     "score": 6,
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 331 193\" width=\"331\" height=\"193\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"30,75 206,75 206,163 30,163\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"30,75 85,20 261,20 206,75\" fill=\"#e8f1ff\" stroke=\"#222\" stroke-width=\"1.5\"/><polygon points=\"206,75 261,20 261,108 206,163\" fill=\"#a9cdf5\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"163\" x2=\"85\" y2=\"108\" stroke=\"#222\" stroke-width=\"1\" stroke-dasharray=\"4,3\"/><line x1=\"85\" y1=\"108\" x2=\"85\" y2=\"20\" stroke=\"#222\" stroke-width=\"1\" stroke-dasharray=\"4,3\"/><line x1=\"85\" y1=\"108\" x2=\"261\" y2=\"108\" stroke=\"#222\" stroke-width=\"1\" stroke-dasharray=\"4,3\"/><text x=\"118\" y=\"181\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">8 cm</text><text x=\"241.5\" y=\"149.5\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">5 cm</text><text x=\"267\" y=\"64\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">4 cm</text></svg>"
+    },
+    {
+     "id": "4.4",
+     "type": "calc",
+     "prompt": "一个正方体的棱长是 0.5 米，它的表面积是多少平方米？",
+     "answers": [
+      "1.5"
+     ],
+     "explanation": "0.5×0.5×6＝1.5（平方米）。",
+     "unit": "平方米",
+     "score": 6
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5.1",
+     "type": "calc",
+     "prompt": "做一个长 60 厘米、宽 40 厘米、高 50 厘米的无盖玻璃鱼缸，至少需要玻璃多少平方厘米？",
+     "answers": [
+      "12400"
+     ],
+     "explanation": "无盖，算下面和前后左右 5 个面：60×40＋(60×50＋40×50)×2＝2400＋10000＝12400。",
+     "unit": "平方厘米",
+     "score": 7
+    },
+    {
+     "id": "5.2",
+     "type": "calc",
+     "prompt": "教室长 8 米、宽 6 米、高 3 米。要粉刷教室的四壁和屋顶，门窗面积共 24 平方米，粉刷的面积是多少平方米？",
+     "answers": [
+      "108"
+     ],
+     "explanation": "屋顶 8×6＝48，四壁 (8×3＋6×3)×2＝84，再减去门窗：48＋84－24＝108。",
+     "unit": "平方米",
+     "score": 7
+    },
+    {
+     "id": "5.3",
+     "type": "calc",
+     "prompt": "一个长方体通风管，横截面是边长 2 分米的正方形，长 15 分米。做 10 个这样的通风管至少需要铁皮多少平方分米？",
+     "answers": [
+      "1200"
+     ],
+     "explanation": "通风管没有两端的面，只算 4 个面：2×15×4＝120，120×10＝1200。",
+     "unit": "平方分米",
+     "score": 7
+    },
+    {
+     "id": "5.4",
+     "type": "calc",
+     "prompt": "一个长方体礼盒长 30 厘米、宽 20 厘米、高 10 厘米。用彩带十字捆扎（沿长和高绕一圈，再沿宽和高绕一圈），打结用去 25 厘米，彩带一共长多少厘米？",
+     "answers": [
+      "165"
+     ],
+     "explanation": "沿长和高一圈 (30＋10)×2＝80，沿宽和高一圈 (20＋10)×2＝60，80＋60＋25＝165。",
+     "unit": "厘米",
+     "score": 8
+    },
+    {
+     "id": "5.5",
+     "type": "calc",
+     "prompt": "把一个长 12 厘米、宽 6 厘米、高 4 厘米的长方体木块锯成两个完全一样的小长方体，表面积最多增加多少平方厘米？",
+     "answers": [
+      "144"
+     ],
+     "explanation": "锯一次多出 2 个面，要增加最多，就沿着最大的面（12×6）锯开：12×6×2＝144。",
+     "unit": "平方厘米",
+     "score": 8
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "考第二单元 长方体（一）：长方体和正方体的特征、展开与折叠、表面积的计算和实际应用（无盖、四壁、通风管等）、露在外面的面。",
+   "图中 cm 即厘米。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书 数学》五年级上册、下册目录（单元与课题），以 sites/math/units.json 的北师大版单元为准",
+   "本站数学题库（sites/math/banks/ 与 docs/math/*题库.md）中对应知识点",
+   "题目、情境和数据均为自编，答案由生成脚本用分数精确计算核对"
+  ]
+ }
+}

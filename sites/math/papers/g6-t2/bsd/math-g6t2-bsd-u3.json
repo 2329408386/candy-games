@@ -1,0 +1,433 @@
+{
+ "id": "math-g6t2-bsd-u3",
+ "subject": "math",
+ "term": "g6-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 3,
+ "unitName": "图形的运动",
+ "title": "六年级下册 第三单元 图形的运动 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "钟面上的分针从 12 走到 3，绕中心按顺时针方向旋转了 [0]°。",
+     "answers": [
+      [
+       "90"
+      ]
+     ],
+     "score": 2,
+     "explanation": "每一大格是 360° ÷ 12 ＝ 30°，3 大格是 90°。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "时针从 2 走到 5，按顺时针方向旋转了 [0]°。",
+     "answers": [
+      [
+       "90"
+      ]
+     ],
+     "score": 2,
+     "explanation": "走了 3 大格：30° × 3 ＝ 90°。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "图形旋转后，形状和 [0] 都不变，只有位置变了。",
+     "answers": [
+      [
+       "大小"
+      ]
+     ],
+     "score": 2,
+     "explanation": "旋转不改变图形的形状和大小。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "分针走了 20 分钟，绕中心旋转了 [0]°。",
+     "answers": [
+      [
+       "120"
+      ]
+     ],
+     "score": 2,
+     "explanation": "分针每分钟转 360° ÷ 60 ＝ 6°，20 分钟转 6° × 20 ＝ 120°。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "描述一次旋转，要说清旋转中心、旋转方向和旋转 [0]。",
+     "answers": [
+      [
+       "角度",
+       "的角度",
+       "度数"
+      ]
+     ],
+     "score": 2,
+     "explanation": "旋转三要素：旋转中心、旋转方向、旋转角度。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "等边三角形绕它的中心至少旋转 [0]°，才能和原来的图形重合。",
+     "answers": [
+      [
+       "120"
+      ]
+     ],
+     "score": 2,
+     "explanation": "等边三角形有 3 个相同的部分：360° ÷ 3 ＝ 120°。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "正方形绕它的中心至少旋转 [0]°，才能和原来的图形重合。",
+     "answers": [
+      [
+       "90"
+      ]
+     ],
+     "score": 2,
+     "explanation": "360° ÷ 4 ＝ 90°。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "一个图形先绕点 O 顺时针旋转 90°，再绕点 O 逆时针旋转 90°，图形回到 [0] 的位置。",
+     "answers": [
+      [
+       "原来",
+       "原来的",
+       "原"
+      ]
+     ],
+     "score": 2,
+     "explanation": "两次旋转方向相反、角度相同，正好转回原来的位置。"
+    },
+    {
+     "id": "1-9",
+     "type": "fill",
+     "text": "正八边形绕它的中心至少旋转 [0]° 能和原来的图形重合。",
+     "answers": [
+      [
+       "45"
+      ]
+     ],
+     "score": 2,
+     "explanation": "360° ÷ 8 ＝ 45°。"
+    },
+    {
+     "id": "1-10",
+     "type": "fill",
+     "text": "平移和旋转都只改变图形的 [0]，不改变图形的形状和大小。",
+     "answers": [
+      [
+       "位置"
+      ]
+     ],
+     "score": 2,
+     "explanation": "平移和旋转后，图形的形状、大小不变，位置改变。"
+    },
+    {
+     "id": "1-11",
+     "type": "fill",
+     "text": "时针旋转一周是 [0]°，经过了 [1] 小时。",
+     "answers": [
+      [
+       "360"
+      ],
+      [
+       "12"
+      ]
+     ],
+     "score": 2,
+     "explanation": "时针走一圈是 360°，要 12 小时。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "图形旋转后，形状和大小都不变，位置变了。",
+     "answer": true,
+     "score": 2,
+     "explanation": "旋转只改变位置（和方向），不改变形状和大小。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "图形平移后，它的方向会发生改变。",
+     "answer": false,
+     "score": 2,
+     "explanation": "平移时图形只是沿直线移动，方向不变。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "绕同一点顺时针旋转 90° 和逆时针旋转 270°，得到的图形位置相同。",
+     "answer": true,
+     "score": 2,
+     "explanation": "顺时针 90° 和逆时针 270° 合起来正好一周 360°，结果相同。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "风车的转动是旋转现象。",
+     "answer": true,
+     "score": 2,
+     "explanation": "风车绕中心转动，是旋转。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "电梯的上下运动是旋转现象。",
+     "answer": false,
+     "score": 2,
+     "explanation": "电梯沿直线上下移动，是平移。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "下面的现象中，属于平移的是（　　）。",
+     "options": [
+      "推拉窗户",
+      "钟摆摆动",
+      "电风扇转动",
+      "转动方向盘"
+     ],
+     "answer": "推拉窗户",
+     "score": 2,
+     "explanation": "推拉窗户沿直线移动，是平移；其他都是旋转。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "时针从 12 按顺时针方向走到 9，旋转了（　　）。",
+     "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "answer": "270°",
+     "score": 2,
+     "explanation": "走了 9 大格：30° × 9 ＝ 270°。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "大写字母“N”绕它的中心旋转 180° 后，看起来是（　　）。",
+     "options": [
+      "N",
+      "Z",
+      "И",
+      "U"
+     ],
+     "answer": "N",
+     "score": 2,
+     "explanation": "N 转半圈后上下左右都颠倒，样子不变，还是 N。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "下面的图形中，绕中心旋转 180° 后能和原来的图形重合的是（　　）。",
+     "options": [
+      "平行四边形",
+      "等边三角形",
+      "梯形",
+      "直角三角形"
+     ],
+     "answer": "平行四边形",
+     "score": 2,
+     "explanation": "平行四边形绕对角线交点旋转 180° 能和原图重合。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "把一个图形绕一点旋转，旋转前后对应点到旋转中心的距离（　　）。",
+     "options": [
+      "相等",
+      "变大",
+      "变小",
+      "无法确定"
+     ],
+     "answer": "相等",
+     "score": 2,
+     "explanation": "旋转时每个点都绕中心转，到中心的距离不变。"
+    }
+   ]
+  },
+  {
+   "title": "四、看方格图回答",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "choice",
+     "prompt": "三角形 OAB 绕点 O 按顺时针方向旋转 90°，点 A 转到了哪个位置？",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "①",
+     "score": 6,
+     "explanation": "OA 原来竖直向上 3 格，顺时针转 90° 后水平向右 3 格，是①。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 236 236\" width=\"236\" height=\"236\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"226\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"226\" y2=\"34\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"226\" y2=\"58\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"226\" y2=\"82\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"226\" y2=\"106\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"226\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"178\" x2=\"226\" y2=\"178\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"202\" x2=\"226\" y2=\"202\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"226\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"106,106 106,34 154,34\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">O</text><circle cx=\"106\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">A</text><circle cx=\"154\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"159\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">B</text><circle cx=\"178\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"183\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">①</text><circle cx=\"34\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"39\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">②</text><circle cx=\"106\" cy=\"178\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"173\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">③</text><circle cx=\"178\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"183\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">④</text></svg>"
+    },
+    {
+     "id": "4-2",
+     "type": "choice",
+     "prompt": "三角形 OAB 绕点 O 按逆时针方向旋转 90°，点 A 转到了哪个位置？",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "②",
+     "score": 6,
+     "explanation": "OA 原来向上 3 格，逆时针转 90° 后向左 3 格，是②。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 236 236\" width=\"236\" height=\"236\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"226\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"226\" y2=\"34\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"226\" y2=\"58\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"226\" y2=\"82\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"226\" y2=\"106\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"226\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"178\" x2=\"226\" y2=\"178\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"202\" x2=\"226\" y2=\"202\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"226\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"106,106 106,34 154,34\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">O</text><circle cx=\"106\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">A</text><circle cx=\"154\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"159\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">B</text><circle cx=\"178\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"183\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">①</text><circle cx=\"34\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"39\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">②</text><circle cx=\"106\" cy=\"178\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"173\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">③</text><circle cx=\"178\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"183\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">④</text></svg>"
+    },
+    {
+     "id": "4-3",
+     "type": "choice",
+     "prompt": "三角形 OAB 绕点 O 旋转 180°，点 B 转到了哪个位置？",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "②",
+     "score": 6,
+     "explanation": "B 在 O 的右边 2 格、上面 3 格，转 180° 后在 O 的左边 2 格、下面 3 格，是②。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 236 236\" width=\"236\" height=\"236\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"226\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"226\" y2=\"34\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"226\" y2=\"58\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"226\" y2=\"82\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"226\" y2=\"106\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"226\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"178\" x2=\"226\" y2=\"178\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"202\" x2=\"226\" y2=\"202\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"226\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"106,106 106,34 154,34\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"106\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">O</text><circle cx=\"106\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">A</text><circle cx=\"154\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"159\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">B</text><circle cx=\"154\" cy=\"178\" r=\"4\" fill=\"#c33\"/><text x=\"159\" y=\"173\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">①</text><circle cx=\"58\" cy=\"178\" r=\"4\" fill=\"#c33\"/><text x=\"63\" y=\"173\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">②</text><circle cx=\"178\" cy=\"154\" r=\"4\" fill=\"#c33\"/><text x=\"183\" y=\"149\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">③</text><circle cx=\"58\" cy=\"34\" r=\"4\" fill=\"#c33\"/><text x=\"63\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">④</text></svg>"
+    },
+    {
+     "id": "4-4",
+     "type": "fill",
+     "text": "图形①向 [0] 平移了 [1] 格得到图形②。",
+     "answers": [
+      [
+       "右",
+       "右边",
+       "东"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 6,
+     "explanation": "看一组对应点（如左上角），从第 1 格移到第 6 格，向右平移 5 格。别数两个图形之间的空格。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 164\" width=\"260\" height=\"164\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"250\" y1=\"10\" x2=\"250\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"250\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"250\" y2=\"34\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"250\" y2=\"58\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"250\" y2=\"82\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"250\" y2=\"106\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"250\" y2=\"130\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"250\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"34,34 58,34 58,82 82,82 82,106 34,106\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"46\" y=\"71\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">①</text><polygon points=\"154,34 178,34 178,82 202,82 202,106 154,106\" fill=\"#f6d7b0\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"166\" y=\"71\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">②</text></svg>"
+    },
+    {
+     "id": "4-5",
+     "type": "fill",
+     "text": "图形②是图形①绕点 O 按 [0] 时针方向旋转 [1]° 得到的（旋转角小于 180°）。",
+     "answers": [
+      [
+       "顺"
+      ],
+      [
+       "90"
+      ]
+     ],
+     "score": 6,
+     "explanation": "OA 从竖直向上转到水平向右，是顺时针旋转 90°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 236 236\" width=\"236\" height=\"236\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"226\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"226\" y2=\"34\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"226\" y2=\"58\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"226\" y2=\"82\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"226\" y2=\"106\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"226\" y2=\"154\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"178\" x2=\"226\" y2=\"178\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"202\" x2=\"226\" y2=\"202\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"226\" x2=\"226\" y2=\"226\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"106,106 106,34 154,34\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"119\" y=\"69\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">①</text><polygon points=\"106,106 178,106 178,154\" fill=\"#f6d7b0\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"154\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">②</text><circle cx=\"106\" cy=\"106\" r=\"4\" fill=\"#c33\"/><text x=\"111\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#c33\">O</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "calc",
+     "prompt": "钟面上从 3 时到 6 时，时针旋转了多少度？",
+     "answers": [
+      "90"
+     ],
+     "score": 5,
+     "explanation": "走了 3 大格：30° × 3 ＝ 90°。",
+     "unit": "°"
+    },
+    {
+     "id": "5-2",
+     "type": "calc",
+     "prompt": "从 1 时到 1 时 30 分，分针旋转了多少度？",
+     "answers": [
+      "180"
+     ],
+     "score": 5,
+     "explanation": "30 分钟：6° × 30 ＝ 180°。",
+     "unit": "°"
+    },
+    {
+     "id": "5-3",
+     "type": "calc",
+     "prompt": "一扇门宽 0.8 m，开门时绕门轴旋转了 90°。门的外边缘扫过的路线长多少米？（π 取 3.14）",
+     "answers": [
+      "1.256"
+     ],
+     "score": 6,
+     "explanation": "路线是半径 0.8 m 的圆的 1/4：2 × 3.14 × 0.8 ÷ 4 ＝ 1.256（m）。",
+     "unit": "m"
+    },
+    {
+     "id": "5-4",
+     "type": "calc",
+     "prompt": "把一个直角边是 5 cm 的等腰直角三角形，绕直角顶点每次旋转 90°，转三次，四个位置正好拼成一个正方形。这个正方形的面积是多少平方厘米？",
+     "answers": [
+      "50"
+     ],
+     "score": 6,
+     "explanation": "正方形由 4 个这样的三角形组成：5 × 5 ÷ 2 × 4 ＝ 50（cm²）。",
+     "unit": "cm²"
+    },
+    {
+     "id": "5-5",
+     "type": "calc",
+     "prompt": "一个风车有 6 片完全相同的叶片（均匀分布），绕中心至少旋转多少度才能和原来的图形重合？",
+     "answers": [
+      "60"
+     ],
+     "score": 6,
+     "explanation": "360° ÷ 6 ＝ 60°。",
+     "unit": "°"
+    }
+   ],
+   "instruction": "只填得数（单位已写好）。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "本卷只考第三单元 图形的运动：图形的旋转（旋转中心、方向、角度）、在方格纸上画出或找出旋转后的图形、平移与旋转的区别、旋转在生活中的应用。",
+   "题目和方格图全部自编。"
+  ],
+  "sources": [
+   "sites/math/units.json（北师大版六年级下册单元）",
+   "sites/math/banks/motion.json（本站图形的运动题库，作内容范围参考）"
+  ]
+ }
+}

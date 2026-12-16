@@ -1,0 +1,459 @@
+{
+ "id": "math-g6t2-rj-u3",
+ "subject": "math",
+ "term": "g6-t2",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 3,
+ "unitName": "圆柱与圆锥",
+ "title": "六年级下册 第三单元 圆柱与圆锥 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "圆柱的上、下两个底面是完全相同的[0]；圆锥的侧面展开是一个[1]。",
+     "answers": [
+      [
+       "圆"
+      ],
+      [
+       "扇形"
+      ]
+     ],
+     "score": 2,
+     "explanation": "圆柱两个底面是相同的圆；圆锥侧面展开后是扇形。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "把圆柱的侧面沿高展开，得到一个长方形，长方形的长等于圆柱的[0]，宽等于圆柱的[1]。",
+     "answers": [
+      [
+       "底面周长"
+      ],
+      [
+       "高"
+      ]
+     ],
+     "score": 2,
+     "explanation": "展开后，长是底面周长，宽是高。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "一个圆柱的底面半径是3分米，高是5分米，它的侧面积是[0]平方分米，表面积是[1]平方分米，体积是[2]立方分米。",
+     "answers": [
+      [
+       "94.2"
+      ],
+      [
+       "150.72"
+      ],
+      [
+       "141.3"
+      ]
+     ],
+     "score": 3,
+     "explanation": "侧面积2×3.14×3×5=94.2；底面积3.14×3²=28.26，表面积94.2+28.26×2=150.72；体积28.26×5=141.3。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "圆锥的体积是与它等底等高的圆柱体积的[0]。",
+     "answers": [
+      [
+       "1/3"
+      ]
+     ],
+     "score": 2,
+     "explanation": "用圆锥装满沙倒进等底等高的圆柱，3次正好倒满。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "等底等高的圆柱和圆锥，体积相差12立方厘米，圆柱的体积是[0]立方厘米，圆锥的体积是[1]立方厘米。",
+     "answers": [
+      [
+       "18"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "相差的是圆锥的2倍：圆锥12÷2=6，圆柱6×3=18。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "一个圆锥的底面积是15平方分米，高是4分米，它的体积是[0]立方分米。",
+     "answers": [
+      [
+       "20"
+      ]
+     ],
+     "score": 2,
+     "explanation": "V=1/3Sh=1/3×15×4=20。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "一个圆锥的底面半径是2厘米，高是6厘米，它的体积是[0]立方厘米；与它等底等高的圆柱的体积是[1]立方厘米。",
+     "answers": [
+      [
+       "25.12"
+      ],
+      [
+       "75.36"
+      ]
+     ],
+     "score": 3,
+     "explanation": "圆锥：1/3×3.14×2²×6=25.12；圆柱是它的3倍：75.36。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "3.5升=[0]立方分米=[1]立方厘米。",
+     "answers": [
+      [
+       "3.5"
+      ],
+      [
+       "3500"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1升=1立方分米=1000立方厘米。"
+    },
+    {
+     "id": "1-9",
+     "type": "fill",
+     "text": "把一个圆柱削成一个最大的圆锥，削去部分的体积是圆锥体积的[0]倍。",
+     "answers": [
+      [
+       "2"
+      ]
+     ],
+     "score": 2,
+     "explanation": "圆柱是圆锥的3倍，削去3-1=2份。"
+    },
+    {
+     "id": "1-10",
+     "type": "fill",
+     "text": "一个圆柱的底面周长是12.56厘米，高是10厘米，它的侧面积是[0]平方厘米。",
+     "answers": [
+      [
+       "125.6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "侧面积=底面周长×高=12.56×10=125.6。"
+    },
+    {
+     "id": "1-11",
+     "type": "fill",
+     "text": "一个圆柱的体积是30立方分米，与它等底等高的圆锥的体积是[0]立方分米。",
+     "answers": [
+      [
+       "10"
+      ]
+     ],
+     "score": 2,
+     "explanation": "30×1/3=10。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "圆柱有无数条高。",
+     "answer": true,
+     "score": 2,
+     "explanation": "两个底面之间的距离处处相等，可以画无数条高。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "圆锥的体积等于圆柱体积的1/3。",
+     "answer": false,
+     "score": 2,
+     "explanation": "必须是等底等高的圆柱和圆锥才成立。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "圆柱的侧面展开后可能是一个正方形。",
+     "answer": true,
+     "score": 2,
+     "explanation": "当底面周长和高相等时，展开就是正方形。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "两个圆柱的侧面积相等，它们的体积也一定相等。",
+     "answer": false,
+     "score": 2,
+     "explanation": "侧面积相等，底面半径和高可以不同，体积不一定相等。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "圆柱的高不变，底面半径扩大到原来的2倍，体积就扩大到原来的4倍。",
+     "answer": true,
+     "score": 2,
+     "explanation": "底面积扩大到原来的2×2=4倍，高不变，体积也是4倍。"
+    },
+    {
+     "id": "2-6",
+     "type": "judge",
+     "prompt": "从圆锥的顶点到底面圆心的距离是圆锥的高。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这是圆锥高的意义；圆锥只有一条高。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "一个圆柱的侧面展开是一个正方形，这个圆柱的高是底面直径的（　）。",
+     "options": [
+      "π倍",
+      "2倍",
+      "3倍",
+      "1/π"
+     ],
+     "answer": "π倍",
+     "score": 2,
+     "explanation": "高=底面周长=π×直径。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "等底等高的圆柱和圆锥，圆柱的体积是27立方分米，圆锥的体积是（　）立方分米。",
+     "options": [
+      "9",
+      "81",
+      "27",
+      "18"
+     ],
+     "answer": "9",
+     "score": 2,
+     "explanation": "27×1/3=9。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "看图，这个圆锥的体积是（　）立方厘米。",
+     "options": [
+      "37.68",
+      "113.04",
+      "12.56",
+      "18.84"
+     ],
+     "answer": "37.68",
+     "score": 3,
+     "explanation": "1/3×3.14×3²×4=37.68。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 226 186\" width=\"226\" height=\"186\"><path d=\"M136.0,16 L76,146 A60.0,14 0 0 0 196,146 Z\" fill=\"#fff3bf\" stroke=\"#e8590c\" stroke-width=\"2\"/><path d=\"M76,146 A60.0,14 0 0 1 196,146\" fill=\"none\" stroke=\"#e8590c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"136\" y1=\"16\" x2=\"136\" y2=\"146\" stroke=\"#2f9e44\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"64\" y1=\"16\" x2=\"64\" y2=\"146\" stroke=\"#2f9e44\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"16\" x2=\"136\" y2=\"16\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><text x=\"58\" y=\"86\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f9e44\" font-weight=\"normal\" font-family=\"sans-serif\">h=4厘米</text><circle cx=\"136.0\" cy=\"146\" r=\"2.5\" fill=\"#222\"/><line x1=\"136\" y1=\"146\" x2=\"196\" y2=\"146\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"166\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">r=3厘米</text></svg>"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "一根圆柱形木料截成3段后，表面积增加了12.56平方分米。这根木料的底面积是（　）平方分米。",
+     "options": [
+      "3.14",
+      "6.28",
+      "4.19",
+      "12.56"
+     ],
+     "answer": "3.14",
+     "score": 3,
+     "explanation": "截成3段要截2次，每截一次增加2个底面，共增加4个底面：12.56÷4=3.14。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "一个圆柱和一个圆锥的体积相等，底面积也相等。圆锥的高是9厘米，圆柱的高是（　）厘米。",
+     "options": [
+      "3",
+      "9",
+      "27",
+      "6"
+     ],
+     "answer": "3",
+     "score": 2,
+     "explanation": "圆柱的高是圆锥的1/3。"
+    },
+    {
+     "id": "3-6",
+     "type": "choice",
+     "prompt": "长方形绕它的一条边旋转一周，得到的立体图形是（　）。",
+     "options": [
+      "圆柱",
+      "圆锥",
+      "球"
+     ],
+     "answer": "圆柱",
+     "score": 2,
+     "explanation": "长方形旋转一周得到圆柱，直角三角形绕直角边旋转得到圆锥。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算（看图计算，π取3.14）",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "求这个圆柱的侧面积。",
+     "answers": [
+      "62.8"
+     ],
+     "score": 3,
+     "explanation": "2×3.14×2×5=62.8。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 190\" width=\"210\" height=\"190\"><path d=\"M20,20 L20,150 A55.0,14 0 0 0 130,150 L130,20\" fill=\"#e7f0ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><ellipse cx=\"75.0\" cy=\"20\" rx=\"55.0\" ry=\"14\" fill=\"#cfe3ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M20,150 A55.0,14 0 0 1 130,150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"75.0\" cy=\"150\" r=\"2.5\" fill=\"#222\"/><line x1=\"75\" y1=\"150\" x2=\"130\" y2=\"150\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"102.5\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">r=2厘米</text><line x1=\"144\" y1=\"20\" x2=\"144\" y2=\"150\" stroke=\"#2f9e44\" stroke-width=\"1.5\"/><text x=\"150\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f9e44\" font-weight=\"normal\" font-family=\"sans-serif\">h=5厘米</text></svg>"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "求这个圆柱的表面积。",
+     "answers": [
+      "87.92"
+     ],
+     "score": 4,
+     "explanation": "侧面积62.8+两个底面3.14×2²×2=25.12，共87.92。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 190\" width=\"210\" height=\"190\"><path d=\"M20,20 L20,150 A55.0,14 0 0 0 130,150 L130,20\" fill=\"#e7f0ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><ellipse cx=\"75.0\" cy=\"20\" rx=\"55.0\" ry=\"14\" fill=\"#cfe3ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M20,150 A55.0,14 0 0 1 130,150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"75.0\" cy=\"150\" r=\"2.5\" fill=\"#222\"/><line x1=\"75\" y1=\"150\" x2=\"130\" y2=\"150\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"102.5\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">r=2厘米</text><line x1=\"144\" y1=\"20\" x2=\"144\" y2=\"150\" stroke=\"#2f9e44\" stroke-width=\"1.5\"/><text x=\"150\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f9e44\" font-weight=\"normal\" font-family=\"sans-serif\">h=5厘米</text></svg>"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "求这个圆柱的体积。",
+     "answers": [
+      "62.8"
+     ],
+     "score": 3,
+     "explanation": "3.14×2²×5=62.8。",
+     "unit": "立方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 190\" width=\"210\" height=\"190\"><path d=\"M20,20 L20,150 A55.0,14 0 0 0 130,150 L130,20\" fill=\"#e7f0ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><ellipse cx=\"75.0\" cy=\"20\" rx=\"55.0\" ry=\"14\" fill=\"#cfe3ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><path d=\"M20,150 A55.0,14 0 0 1 130,150\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"75.0\" cy=\"150\" r=\"2.5\" fill=\"#222\"/><line x1=\"75\" y1=\"150\" x2=\"130\" y2=\"150\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"102.5\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">r=2厘米</text><line x1=\"144\" y1=\"20\" x2=\"144\" y2=\"150\" stroke=\"#2f9e44\" stroke-width=\"1.5\"/><text x=\"150\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#2f9e44\" font-weight=\"normal\" font-family=\"sans-serif\">h=5厘米</text></svg>"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "求这个圆锥的体积。",
+     "answers": [
+      "47.1"
+     ],
+     "score": 4,
+     "explanation": "1/3×3.14×3²×5=47.1。",
+     "unit": "立方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 226 186\" width=\"226\" height=\"186\"><path d=\"M136.0,16 L76,146 A60.0,14 0 0 0 196,146 Z\" fill=\"#fff3bf\" stroke=\"#e8590c\" stroke-width=\"2\"/><path d=\"M76,146 A60.0,14 0 0 1 196,146\" fill=\"none\" stroke=\"#e8590c\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"136\" y1=\"16\" x2=\"136\" y2=\"146\" stroke=\"#2f9e44\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"64\" y1=\"16\" x2=\"64\" y2=\"146\" stroke=\"#2f9e44\" stroke-width=\"1.5\"/><line x1=\"58\" y1=\"16\" x2=\"136\" y2=\"16\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><text x=\"58\" y=\"86\" font-size=\"13\" text-anchor=\"end\" fill=\"#2f9e44\" font-weight=\"normal\" font-family=\"sans-serif\">h=5厘米</text><circle cx=\"136.0\" cy=\"146\" r=\"2.5\" fill=\"#222\"/><line x1=\"136\" y1=\"146\" x2=\"196\" y2=\"146\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"166\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">r=3厘米</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "calc",
+     "prompt": "一个圆柱形水桶，从里面量底面半径是3分米，高是4分米。它能装水多少升？",
+     "answers": [
+      "113.04"
+     ],
+     "score": 5,
+     "explanation": "3.14×3²×4=113.04（立方分米），就是113.04升。",
+     "unit": "升"
+    },
+    {
+     "id": "5-2",
+     "type": "calc",
+     "prompt": "做一个无盖的圆柱形铁皮水桶，底面直径4分米，高6分米。至少需要铁皮多少平方分米？",
+     "answers": [
+      "87.92"
+     ],
+     "score": 5,
+     "explanation": "无盖只算一个底面：3.14×2²=12.56；侧面3.14×4×6=75.36；共87.92平方分米。",
+     "unit": "平方分米"
+    },
+    {
+     "id": "5-3",
+     "type": "calc",
+     "prompt": "一个圆锥形沙堆，底面周长是12.56米，高是1.5米。这堆沙的体积是多少立方米？",
+     "answers": [
+      "6.28"
+     ],
+     "score": 5,
+     "explanation": "r=12.56÷3.14÷2=2（米），V=1/3×3.14×2²×1.5=6.28（立方米）。",
+     "unit": "立方米"
+    },
+    {
+     "id": "5-4",
+     "type": "calc",
+     "prompt": "接上题，每立方米沙重1.5吨，这堆沙重多少吨？",
+     "answers": [
+      "9.42"
+     ],
+     "score": 4,
+     "explanation": "6.28×1.5=9.42（吨）。",
+     "unit": "吨"
+    },
+    {
+     "id": "5-5",
+     "type": "calc",
+     "prompt": "一个圆柱形玻璃杯底面半径是5厘米，放入一块石头（完全浸没）后，水面上升了2厘米。这块石头的体积是多少立方厘米？",
+     "answers": [
+      "157"
+     ],
+     "score": 5,
+     "explanation": "上升的水的体积就是石头的体积：3.14×5²×2=157。",
+     "unit": "立方厘米"
+    },
+    {
+     "id": "5-6",
+     "type": "calc",
+     "prompt": "压路机前轮是圆柱形，直径1米，长2米。前轮滚动10周，压过的路面面积是多少平方米？",
+     "answers": [
+      "62.8"
+     ],
+     "score": 5,
+     "explanation": "滚动一周压过一个侧面积：3.14×1×2=6.28，10周62.8平方米。",
+     "unit": "平方米"
+    },
+    {
+     "id": "5-7",
+     "type": "calc",
+     "prompt": "把一个底面半径3分米、高4分米的圆锥形铁块熔铸成一个底面半径2分米的圆柱，圆柱的高是多少分米？",
+     "answers": [
+      "3"
+     ],
+     "score": 7,
+     "explanation": "体积不变：圆锥1/3×3.14×9×4=37.68，圆柱高37.68÷(3.14×2²)=3（分米）。",
+     "unit": "分米"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目按人教版数学六年级下册知识点自编，非教材或练习册原题；情境、人物、数据都是虚构的。",
+   "π 一律取 3.14；容积按从里面量的数据计算，1立方分米=1升。"
+  ],
+  "sources": [
+   "NAS 原始物料/数学/六年级下册/六年级下册数学知识点汇总+必背公式.pdf",
+   "仓库 sites/math/units.json（rj g6-t2 单元顺序）与对应游戏题库 sites/math/banks/*.json"
+  ]
+ }
+}

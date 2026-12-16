@@ -1,0 +1,392 @@
+{
+ "id": "math-g3t1-rj-u3",
+ "subject": "math",
+ "term": "g3-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 3,
+ "unitName": "毫米、分米和千米",
+ "title": "三年级上册 第三单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "每空 2 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "1 分米＝[0]厘米，1 厘米＝[1]毫米。",
+     "answers": [
+      [
+       "10"
+      ],
+      [
+       "10"
+      ]
+     ],
+     "score": 4,
+     "explanation": "相邻的两个单位：1 分米＝10 厘米，1 厘米＝10 毫米。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "1 米＝[0]分米＝[1]厘米＝[2]毫米。",
+     "answers": [
+      [
+       "10"
+      ],
+      [
+       "100"
+      ],
+      [
+       "1000"
+      ]
+     ],
+     "score": 6,
+     "explanation": "1 米＝10 分米＝100 厘米＝1000 毫米。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "1 千米＝[0]米。千米也叫[1]，用字母 km 表示。",
+     "answers": [
+      [
+       "1000"
+      ],
+      [
+       "公里"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1 千米＝1000 米，千米也叫公里。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "填上合适的单位：一枚硬币厚约 2[0]；一张课桌高约 7[1]；小明身高 135[2]；高铁每小时约行驶 300[3]。",
+     "answers": [
+      [
+       "毫米",
+       "mm"
+      ],
+      [
+       "分米",
+       "dm"
+      ],
+      [
+       "厘米",
+       "cm"
+      ],
+      [
+       "千米",
+       "公里",
+       "km"
+      ]
+     ],
+     "score": 8,
+     "explanation": "硬币很薄用毫米；课桌高约 70 厘米，就是 7 分米；身高 135 厘米；高铁走的路程很长用千米。",
+     "id": "1-4"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "1 千米和 1000 米一样长。",
+     "answer": true,
+     "score": 2,
+     "explanation": "1 千米＝1000 米。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "一张纸厚约 1 厘米。",
+     "answer": false,
+     "score": 2,
+     "explanation": "一张纸很薄，不到 1 毫米，1 厘米太厚了。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "5 分米比 48 厘米长。",
+     "answer": true,
+     "score": 2,
+     "explanation": "5 分米＝50 厘米，50 厘米比 48 厘米长。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "量比较短的物体，或者要量得比较精确时，可以用毫米作单位。",
+     "answer": true,
+     "score": 2,
+     "explanation": "毫米比厘米更小，量得更精确。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "相邻两个长度单位之间的进率都是 10，所以 1 千米＝10 米。",
+     "answer": false,
+     "score": 2,
+     "explanation": "米和千米之间的进率是 1000，1 千米＝1000 米。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "一辆小汽车每小时大约行驶 80（　）。",
+     "options": [
+      "米",
+      "分米",
+      "千米"
+     ],
+     "answer": "千米",
+     "score": 2,
+     "explanation": "汽车一小时走得很远，用千米。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "3 厘米 2 毫米＝（　）毫米。",
+     "options": [
+      "302",
+      "5",
+      "32"
+     ],
+     "answer": "32",
+     "score": 2,
+     "explanation": "3 厘米＝30 毫米，30＋2＝32（毫米）。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的长度中，最长的是（　）。",
+     "options": [
+      "2 千米",
+      "1999 米",
+      "20 分米"
+     ],
+     "answer": "2 千米",
+     "score": 2,
+     "explanation": "2 千米＝2000 米，20 分米＝2 米，2000 米最长。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "量铅笔时，铅笔左端对着直尺上的 2 厘米，右端对着 15 厘米，铅笔长（　）。",
+     "options": [
+      "15 厘米",
+      "17 厘米",
+      "13 厘米"
+     ],
+     "answer": "13 厘米",
+     "score": 2,
+     "explanation": "没从 0 开始量，用右端刻度减左端刻度：15－2＝13（厘米）。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "小华走一步的长度大约是 5（　）。",
+     "options": [
+      "厘米",
+      "米",
+      "分米"
+     ],
+     "answer": "分米",
+     "score": 2,
+     "explanation": "一步大约 50 厘米，也就是 5 分米。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、换算与计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "6 分米＝[0]厘米；4000 米＝[1]千米；70 毫米＝[2]厘米。",
+     "answers": [
+      [
+       "60"
+      ],
+      [
+       "4"
+      ],
+      [
+       "7"
+      ]
+     ],
+     "score": 6,
+     "explanation": "大单位换小单位乘进率：6×10＝60；小单位换大单位除以进率：4000÷1000＝4，70÷10＝7。",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "2 千米 500 米＝[0]米；3080 米＝[1]千米[2]米。",
+     "answers": [
+      [
+       "2500"
+      ],
+      [
+       "3"
+      ],
+      [
+       "80"
+      ]
+     ],
+     "score": 6,
+     "explanation": "2 千米＝2000 米，2000＋500＝2500；3080 米里有 3 个 1000 米，还剩 80 米。",
+     "id": "4-2"
+    },
+    {
+     "type": "fill",
+     "text": "5 米－32 分米＝[0]分米。",
+     "answers": [
+      [
+       "18"
+      ]
+     ],
+     "score": 4,
+     "explanation": "先化成同一单位：5 米＝50 分米，50－32＝18（分米）。",
+     "id": "4-3"
+    },
+    {
+     "type": "fill",
+     "text": "45 毫米＋55 毫米＝[0]厘米。",
+     "answers": [
+      [
+       "10"
+      ]
+     ],
+     "score": 4,
+     "explanation": "45＋55＝100（毫米），100 毫米＝10 厘米。",
+     "id": "4-4"
+    },
+    {
+     "type": "fill",
+     "text": "比大小（填 >、< 或 =）：3 米[0]29 分米；1 千米[1]999 米；60 毫米[2]6 厘米。",
+     "answers": [
+      [
+       ">"
+      ],
+      [
+       ">"
+      ],
+      [
+       "="
+      ]
+     ],
+     "score": 6,
+     "explanation": "3 米＝30 分米＞29 分米；1 千米＝1000 米＞999 米；6 厘米＝60 毫米。",
+     "id": "4-5"
+    }
+   ]
+  },
+  {
+   "title": "五、量一量",
+   "instruction": "图中直尺上每一大格是 1 厘米，每一小格是 1 毫米。每题 4 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "这根木条长[0]毫米。",
+     "answers": [
+      [
+       "34"
+      ]
+     ],
+     "score": 4,
+     "explanation": "左端对着 0，右端过了 3 厘米又多 4 小格，3 厘米 4 毫米＝34 毫米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 110\" width=\"340\" height=\"110\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"110\" fill=\"#fff\"/><rect x=\"20\" y=\"18\" width=\"204\" height=\"22\" rx=\"4\" fill=\"#ef6c00\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"52\" stroke=\"#c62828\" stroke-dasharray=\"3 2\" stroke-width=\"1.5\"/><line x1=\"224\" y1=\"40\" x2=\"224\" y2=\"52\" stroke=\"#c62828\" stroke-dasharray=\"3 2\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"52\" width=\"316\" height=\"44\" fill=\"#fff8e1\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"52\" x2=\"20\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"20\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">0</text><line x1=\"26\" y1=\"52\" x2=\"26\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"32\" y1=\"52\" x2=\"32\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"38\" y1=\"52\" x2=\"38\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"44\" y1=\"52\" x2=\"44\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"50\" y1=\"52\" x2=\"50\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"56\" y1=\"52\" x2=\"56\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"62\" y1=\"52\" x2=\"62\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"68\" y1=\"52\" x2=\"68\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"74\" y1=\"52\" x2=\"74\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"80\" y1=\"52\" x2=\"80\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"80\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">1</text><line x1=\"86\" y1=\"52\" x2=\"86\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"92\" y1=\"52\" x2=\"92\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"98\" y1=\"52\" x2=\"98\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"104\" y1=\"52\" x2=\"104\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"110\" y1=\"52\" x2=\"110\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"116\" y1=\"52\" x2=\"116\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"122\" y1=\"52\" x2=\"122\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"128\" y1=\"52\" x2=\"128\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"134\" y1=\"52\" x2=\"134\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"140\" y1=\"52\" x2=\"140\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"140\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">2</text><line x1=\"146\" y1=\"52\" x2=\"146\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"152\" y1=\"52\" x2=\"152\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"158\" y1=\"52\" x2=\"158\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"164\" y1=\"52\" x2=\"164\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"170\" y1=\"52\" x2=\"170\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"176\" y1=\"52\" x2=\"176\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"182\" y1=\"52\" x2=\"182\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"188\" y1=\"52\" x2=\"188\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"194\" y1=\"52\" x2=\"194\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"200\" y1=\"52\" x2=\"200\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"200\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">3</text><line x1=\"206\" y1=\"52\" x2=\"206\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"212\" y1=\"52\" x2=\"212\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"218\" y1=\"52\" x2=\"218\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"230\" y1=\"52\" x2=\"230\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"236\" y1=\"52\" x2=\"236\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"242\" y1=\"52\" x2=\"242\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"248\" y1=\"52\" x2=\"248\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"254\" y1=\"52\" x2=\"254\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"260\" y1=\"52\" x2=\"260\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"260\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">4</text><line x1=\"266\" y1=\"52\" x2=\"266\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"272\" y1=\"52\" x2=\"272\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"278\" y1=\"52\" x2=\"278\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"284\" y1=\"52\" x2=\"284\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"290\" y1=\"52\" x2=\"290\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"296\" y1=\"52\" x2=\"296\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"302\" y1=\"52\" x2=\"302\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"308\" y1=\"52\" x2=\"308\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"314\" y1=\"52\" x2=\"314\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"320\" y1=\"52\" x2=\"320\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"320\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">5</text><text x=\"326\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">厘米</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "这根木条长[0]厘米[1]毫米。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 4,
+     "explanation": "左端对着 1 厘米，右端在 5 厘米过 6 小格：5 厘米 6 毫米－1 厘米＝4 厘米 6 毫米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 110\" width=\"400\" height=\"110\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"400\" height=\"110\" fill=\"#fff\"/><rect x=\"80\" y=\"18\" width=\"276\" height=\"22\" rx=\"4\" fill=\"#ef6c00\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"52\" stroke=\"#c62828\" stroke-dasharray=\"3 2\" stroke-width=\"1.5\"/><line x1=\"356\" y1=\"40\" x2=\"356\" y2=\"52\" stroke=\"#c62828\" stroke-dasharray=\"3 2\" stroke-width=\"1.5\"/><rect x=\"12\" y=\"52\" width=\"376\" height=\"44\" fill=\"#fff8e1\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"20\" y1=\"52\" x2=\"20\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"20\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">0</text><line x1=\"26\" y1=\"52\" x2=\"26\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"32\" y1=\"52\" x2=\"32\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"38\" y1=\"52\" x2=\"38\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"44\" y1=\"52\" x2=\"44\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"50\" y1=\"52\" x2=\"50\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"56\" y1=\"52\" x2=\"56\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"62\" y1=\"52\" x2=\"62\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"68\" y1=\"52\" x2=\"68\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"74\" y1=\"52\" x2=\"74\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"80\" y1=\"52\" x2=\"80\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"80\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">1</text><line x1=\"86\" y1=\"52\" x2=\"86\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"92\" y1=\"52\" x2=\"92\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"98\" y1=\"52\" x2=\"98\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"104\" y1=\"52\" x2=\"104\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"110\" y1=\"52\" x2=\"110\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"116\" y1=\"52\" x2=\"116\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"122\" y1=\"52\" x2=\"122\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"128\" y1=\"52\" x2=\"128\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"134\" y1=\"52\" x2=\"134\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"140\" y1=\"52\" x2=\"140\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"140\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">2</text><line x1=\"146\" y1=\"52\" x2=\"146\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"152\" y1=\"52\" x2=\"152\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"158\" y1=\"52\" x2=\"158\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"164\" y1=\"52\" x2=\"164\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"170\" y1=\"52\" x2=\"170\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"176\" y1=\"52\" x2=\"176\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"182\" y1=\"52\" x2=\"182\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"188\" y1=\"52\" x2=\"188\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"194\" y1=\"52\" x2=\"194\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"200\" y1=\"52\" x2=\"200\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"200\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">3</text><line x1=\"206\" y1=\"52\" x2=\"206\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"212\" y1=\"52\" x2=\"212\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"218\" y1=\"52\" x2=\"218\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"224\" y1=\"52\" x2=\"224\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"230\" y1=\"52\" x2=\"230\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"236\" y1=\"52\" x2=\"236\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"242\" y1=\"52\" x2=\"242\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"248\" y1=\"52\" x2=\"248\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"254\" y1=\"52\" x2=\"254\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"260\" y1=\"52\" x2=\"260\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"260\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">4</text><line x1=\"266\" y1=\"52\" x2=\"266\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"272\" y1=\"52\" x2=\"272\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"278\" y1=\"52\" x2=\"278\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"284\" y1=\"52\" x2=\"284\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"290\" y1=\"52\" x2=\"290\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"296\" y1=\"52\" x2=\"296\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"302\" y1=\"52\" x2=\"302\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"308\" y1=\"52\" x2=\"308\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"314\" y1=\"52\" x2=\"314\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"320\" y1=\"52\" x2=\"320\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"320\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">5</text><line x1=\"326\" y1=\"52\" x2=\"326\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"332\" y1=\"52\" x2=\"332\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"338\" y1=\"52\" x2=\"338\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"344\" y1=\"52\" x2=\"344\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"350\" y1=\"52\" x2=\"350\" y2=\"63\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"356\" y1=\"52\" x2=\"356\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"362\" y1=\"52\" x2=\"362\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"368\" y1=\"52\" x2=\"368\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"374\" y1=\"52\" x2=\"374\" y2=\"59\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"380\" y1=\"52\" x2=\"380\" y2=\"68\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"380\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">6</text><text x=\"386\" y=\"106\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">厘米</text></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "instruction": "每题 6 分（只填得数）。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "甲、乙两地之间有一条公路。一辆汽车从甲地开往乙地，上午行驶了 186 千米，下午行驶了 214 千米，正好到达乙地。甲、乙两地相距多少千米？",
+     "answers": [
+      "400"
+     ],
+     "score": 6,
+     "explanation": "186＋214＝400（千米）。",
+     "unit": "千米",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "学校到少年宫的路长 1 千米。乐乐从学校出发，已经走了 650 米，还要走多少米？",
+     "answers": [
+      "350"
+     ],
+     "score": 6,
+     "explanation": "1 千米＝1000 米，1000－650＝350（米）。",
+     "unit": "米",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一根绳子长 5 米，剪下 18 分米做跳绳，还剩多少分米？",
+     "answers": [
+      "32"
+     ],
+     "score": 6,
+     "explanation": "5 米＝50 分米，50－18＝32（分米）。",
+     "unit": "分米",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一块木板长 1 米，第一次锯下 35 厘米，第二次锯下 4 分米。还剩多少厘米？",
+     "answers": [
+      "25"
+     ],
+     "score": 6,
+     "explanation": "1 米＝100 厘米，4 分米＝40 厘米，100－35－40＝25（厘米）。",
+     "unit": "厘米",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题；人物和情境是虚构的。",
+   "长度单位：毫米、厘米、分米、米、千米；1 千米＝1000 米，1 米＝10 分米，1 分米＝10 厘米，1 厘米＝10 毫米。",
+   "量长度的图里，每个大格是 1 厘米，每个小格是 1 毫米。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "NAS 原始物料/数学/三年级下册：三年级数学下册预习知识点",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3、symmove、div1、perim、cover、tally、decimal3、decimals）"
+  ]
+ }
+}

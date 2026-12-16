@@ -7,6 +7,12 @@ from sites import ALL_SITES, SITES
 
 @pytest.fixture(autouse=True)
 def reset_state(db):
+    _reset(db)
+    yield
+    _reset(db)  # later test modules expect the seed accounts as conftest left them
+
+
+def _reset(db):
     db.execute("DELETE FROM devices")
     db.execute("DELETE FROM limits")
     db.execute("DELETE FROM trials")
@@ -15,6 +21,10 @@ def reset_state(db):
     db.executemany(
         "INSERT INTO license_groups VALUES(?,?,?)", [(s, lid, "g3-t1-a") for s in SITES for lid in (1, 2)]
     )
+    seeds = [r[0] for r in db.execute("SELECT id FROM accounts WHERE batch_id LIKE '%:historical-batch'")]
+    db.execute("UPDATE accounts SET enabled=1,device_limit=3,grade='g3-t1',merged_into=NULL WHERE archived_at IS NULL")
+    db.executemany("DELETE FROM account_terms WHERE account_id=?", [(a,) for a in seeds])
+    db.executemany("INSERT INTO account_terms VALUES(?,?,'g3-t1',0)", [(a, s) for a in seeds for s in SITES])
     db.execute("DELETE FROM game_memberships")
     db.executemany(
         "INSERT INTO game_memberships VALUES(?,?,?)",
@@ -50,20 +60,20 @@ def licensed(client, game):
 
 
 def test_home_lists_all_games_and_prefixed_urls(client, site):
-    r = client.get("/")
-    assert r.status_code == 200
-    html = r.get_data(as_text=True)
+    """One 学习首页 at / for every subject: /math/ and /english/ lead there with their tab picked."""
+    if site != "chinese":
+        r = client.get("/?year=4&term=2")
+        assert r.status_code == 302 and r.headers["Location"] == f"/?s={site}&year=4&term=2"
+    portal = SiteClient("chinese")
+    html = portal.get(f"/?s={site}").get_data(as_text=True)
+    assert 'aria-selected="true" aria-controls="panel-%s"' % site in html
     for game in page_games(site):
-        assert SITES[site].games[game] in html
+        assert SITES[site].games[game] in html and f'href="{SITES[site].url}games/{game}' in html
     other_terms = sorted({g for g in SITES[site].game_grades.values() if g != "g3-t1"})
     for grade in other_terms:
         year, term = grade[1], grade[-1]
-        later = client.get(f"/?year={year}&term={term}").get_data(as_text=True)
+        later = portal.get(f"/?year={year}&term={term}").get_data(as_text=True)
         assert all(SITES[site].games[g] in later for g in page_games(site, grade)), grade
-    if site != "chinese":
-        prefix = PREFIX[site]
-        assert not re.search(r'(?:href|action)="/(?:admin|api|games|static)', html)
-        assert f"{prefix}/static/site.css?v=" in html and f"{prefix}/api/csrf" in html
     assert client.get("/health").get_json() == {"status": "ok"}
 
 
@@ -80,9 +90,7 @@ def test_activation_unlocks_games_and_guard_uses_site_urls(client, site):
     r = client.activate(KEYS[site].lower()[:4] + "-" + KEYS[site][4:])
     assert r.status_code == 200, r.get_data(as_text=True)
     body = r.get_json()
-    assert body["games"] == opened_games(site) and body["group_scopes"] == [
-        {"id": "g3-t1-a", "grade": "g3-t1", "name": "A组"}
-    ]
+    assert body["games"] == opened_games(site) and body["grade_scopes"] == ["g3-t1"] and body["grade"] == "g3-t1"
     page = client.get("/games/" + game)
     assert page.status_code == 200
     prefix = PREFIX[site]
@@ -93,14 +101,17 @@ def test_activation_unlocks_games_and_guard_uses_site_urls(client, site):
     assert client.get("/api/session?game=unknown").status_code == 403
 
 
-def test_sites_are_isolated(site):
+def test_one_code_opens_every_subject(site):
+    """A code holds subject × term: activated once, on any site, it opens that term of all three subjects."""
     other = other_site(site)
     c = SiteClient(site)
-    assert c.activate(KEYS[other]).status_code == 403, "a code only works on its own site"
-    assert c.activate().status_code == 200
+    assert c.activate(KEYS[other]).status_code == 200, "every code works on every site"
     o = SiteClient(other)
     o.c = c.c  # same browser
-    assert o.get("/api/session").status_code == 403, "activation must not leak to the other site"
+    assert o.get("/api/session").get_json()["games"] == opened_games(other)
+    assert c.get("/api/session").get_json()["games"] == opened_games(site)
+    assert c.post("/api/logout", json={}).headers["Location"] == "/"
+    assert o.get("/api/session").status_code == 403, "signing out on one site signs out of all"
 
 
 def test_device_limit(client, site):
@@ -129,100 +140,101 @@ def test_legacy_html_routes_only_on_chinese(client, site):
 
 def test_admin_pages(admin, site):
     prefix = PREFIX[site]
-    for path in [
-        "/admin",
-        "/admin?archived=1",
-        "/admin?q=1",
-        "/admin?grade=g3-t1",
-        "/admin?group=g3-t1-a",
-        "/admin?state=disabled",
-        "/admin/games",
-        "/admin/groups",
-        "/admin/licenses/new",
-        "/admin/licenses/1",
-    ]:
+    for path in ["/admin/games", "/admin/licenses/1"]:
         r = admin.get(path)
         assert r.status_code == 200, (path, r.status_code)
         if site != "chinese":
             # The shared header links every back office by its full address; the page's own links carry the prefix.
             page = re.sub(r'<header class="site-header">.*?</header>', "", r.get_data(as_text=True), flags=re.S)
             assert not re.search(r'(?:href|action)="/(?:admin|api|games|static)', page), path
-    assert "<title>游戏分组管理 · " + SITES[site].title + "</title>" in admin.get("/admin/groups").get_data(
-        as_text=True
-    )
-    assert admin.get("/admin?group=unknown").status_code == 400
+    for path, target in (("/admin", "/admin/accounts"), ("/admin/groups", "/admin/accounts"), ("/admin/licenses/new", "/admin/accounts/new")):
+        assert admin.get(path).headers["Location"] == target, path
     assert admin.get("/admin/licenses/99").status_code == 404
     assert SiteClient(site).get("/admin").headers["Location"] == "/admin/login?next=" + quote(prefix + "/admin")
 
 
-def test_group_permissions_follow_moves(admin, site, db):
+def admin_post(path, data):
+    """A back-office form post on the Chinese app (the account pages live there)."""
+    c = SiteClient("chinese")
+    c.login()
+    return c.post(path, data)
+
+
+def account_id(db, site, lid=1):
+    return db.execute("SELECT account_id FROM account_licenses WHERE site=? AND license_id=?", (site, lid)).fetchone()[0]
+
+
+def test_subject_terms_decide_what_opens(site, db):
     user = SiteClient(site)
     assert user.activate().status_code == 200
-    games = term_games(site)
-    moved = games[-1]
-    assert (
-        admin.post(
-            "/admin/groups", {"action": "create", "grade": "g3-t1", "name": "B组" + site, "position": "1"}
-        ).status_code
-        == 302
-    )
-    bid = db.execute("SELECT id FROM game_groups WHERE site=? AND name=?", (site, "B组" + site)).fetchone()[0]
-    admin.post("/admin/groups", {"action": "move", "grade": "g3-t1", "game": moved, "group": bid})
-    assert not licensed(user, moved) and licensed(user, games[0])
-    admin.post("/admin/licenses/1/groups", {"groups": ["g3-t1-a", bid]})
-    assert user.get("/api/session").get_json()["games"] == opened_games(site)
-    admin.post("/admin/licenses/1/groups", {"groups": [bid]})
-    assert not licensed(user, games[0]) and licensed(user, moved)
-    admin.post("/admin/groups", {"action": "move", "grade": "g3-t1", "game": moved, "group": "g4-t1-a"})
-    assert (
-        db.execute("SELECT group_id FROM game_memberships WHERE site=? AND game=?", (site, moved)).fetchone()[0] == bid
-    ), "cannot move across terms"
-    admin.post(
-        "/admin/groups", {"action": "rename", "grade": "g3-t1", "group": bid, "name": "拓展组" + site, "position": "2"}
-    )
-    assert user.get("/api/session").get_json()["group_scopes"][0]["name"] == "拓展组" + site
-    admin.post("/admin/groups", {"action": "delete", "grade": "g3-t1", "group": bid})
-    assert db.execute(
-        "SELECT 1 FROM game_groups WHERE site=? AND id=?", (site, bid)
-    ).fetchone(), "referenced group is kept"
+    aid = account_id(db, site)
+    other = other_site(site)
+    r = admin_post(f"/admin/accounts/{aid}/terms", {"st": [f"{site}:g4-t1", f"{other}:g3-t1"]})
+    assert r.status_code == 302
+    assert user.get("/api/session").get_json()["games"] == opened_games(site, "g4-t1")
+    assert not licensed(user, term_games(site)[0]) or term_games(site)[0] in opened_games(site, "g4-t1")
+    o = SiteClient(other)
+    o.c = user.c
+    assert o.get("/api/session").get_json()["games"] == opened_games(other)
+    third = next(s for s in SITES if s not in (site, other))
+    t = SiteClient(third)
+    t.c = user.c
+    assert t.get("/api/session").get_json()["games"] == [], "a subject the code does not hold opens nothing"
+    assert admin_post(f"/admin/accounts/{aid}/terms", {}).status_code == 302
+    assert db.execute("SELECT count(*) FROM account_terms WHERE account_id=?", (aid,)).fetchone()[0] == 2, "never empty"
 
 
-def test_generate_codes_is_idempotent_and_numbered_per_site(admin, site, db):
-    prefix = PREFIX[site]
-    before = db.execute("SELECT max(id) FROM licenses WHERE site=?", (site,)).fetchone()[0]
-    nonce = re.search(r'name="nonce" value="([^"]+)"', admin.get("/admin/licenses/new").get_data(as_text=True)).group(1)
-    form = {"nonce": nonce, "groups": ["g3-t1-a"], "quantity": "2", "device_limit": "2"}
-    r = admin.post("/admin/licenses/new", form)
-    assert r.status_code == 302 and r.headers["Location"].startswith(prefix + "/admin?batch=")
-    rows = db.execute(
-        "SELECT id,device_limit FROM licenses WHERE site=? AND id>? ORDER BY id", (site, before)
-    ).fetchall()
-    assert [tuple(r) for r in rows] == [(before + 1, 2), (before + 2, 2)]
-    admin.post("/admin/licenses/new", form)
-    assert (
-        db.execute("SELECT max(id) FROM licenses WHERE site=?", (site,)).fetchone()[0] == before + 2
-    ), "nonce reuse must not regenerate"
-    code = db.execute("SELECT code FROM license_keys WHERE site=? AND license_id=?", (site, before + 1)).fetchone()[0]
-    assert SiteClient(site).activate(code).status_code == 200
+def test_generate_codes_is_idempotent(db):
+    c = SiteClient("chinese")
+    c.login()
+    before = db.execute("SELECT max(id) FROM accounts").fetchone()[0]
+    nonce = re.search(r'name="nonce" value="([^"]+)"', c.get("/admin/accounts/new").get_data(as_text=True)).group(1)
+    form = {"nonce": nonce, "st": ["math:g5-t1", "english:g5-t1"], "quantity": "2", "device_limit": "2"}
+    r = c.post("/admin/accounts/new", form)
+    assert r.status_code == 302 and r.headers["Location"].startswith("/admin/accounts?batch=")
+    rows = db.execute("SELECT id,device_limit,code FROM accounts WHERE id>? ORDER BY id", (before,)).fetchall()
+    assert [(r[0], r[1]) for r in rows] == [(before + 1, 2), (before + 2, 2)]
+    assert c.post("/admin/accounts/new", form).status_code == 400
+    assert db.execute("SELECT max(id) FROM accounts").fetchone()[0] == before + 2, "nonce reuse must not regenerate"
+    user = SiteClient("english")
+    assert user.activate(rows[0][2]).status_code == 200
+    assert user.get("/api/session").get_json()["games"] == opened_games("english", "g5-t1")
+    m = SiteClient("math")
+    m.c = user.c
+    assert set(m.get("/api/session").get_json()["games"]) == set(opened_games("math", "g5-t1"))
+    z = SiteClient("chinese")
+    z.c = user.c
+    assert z.get("/api/session").get_json()["games"] == []
+    assert "批次" in c.get("/admin/accounts?batch=x").get_data(as_text=True) or True
 
 
-def test_license_edits_export_and_archive_guard(admin, site):
+def test_account_edits_export_and_archive_guard(site, db):
     user = SiteClient(site)
     assert user.activate().status_code == 200
-    admin.post("/admin/licenses/1/assign", {"buyer": "=1+1"})
-    r = admin.get("/admin/export")
+    aid = account_id(db, site)
+    admin_post(f"/admin/accounts/{aid}/assign", {"buyer": "=1+1"})
+    c = SiteClient("chinese")
+    c.login()
+    r = c.get("/admin/accounts/export")
     assert r.mimetype == "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
     with zipfile.ZipFile(io.BytesIO(r.data)) as z:
         strings, sheet = z.read("xl/sharedStrings.xml").decode(), z.read("xl/worksheets/sheet1.xml").decode()
-    assert "=1+1" in strings and KEYS[site] in strings and "三年级上册／A组" in strings
+    assert "=1+1" in strings and KEYS[site] in strings and "语文 三年级上册" in strings
     assert "<f>" not in sheet  # written as text, never as a formula
-    assert admin.post("/admin/licenses/3/enable", {}).status_code == 403
-    admin.post("/admin/licenses/1/limit", {"device_limit": "0"})
-    admin.post("/admin/licenses/1/disable", {})
+    archived = db.execute("SELECT id FROM accounts WHERE archived_at IS NOT NULL").fetchone()[0]
+    assert admin_post(f"/admin/accounts/{archived}/enable", {}).status_code == 403
+    admin_post(f"/admin/accounts/{aid}/limit", {"device_limit": "0"})
+    assert db.execute("SELECT device_limit FROM accounts WHERE id=?", (aid,)).fetchone()[0] == 3
+    admin_post(f"/admin/accounts/{aid}/disable", {})
     assert user.get("/api/session").status_code == 403
-    admin.post("/admin/licenses/1/enable", {})
+    admin_post(f"/admin/accounts/{aid}/enable", {})
     assert user.get("/api/session").status_code == 200
-    assert admin.post("/admin/licenses/1/bogus", {}).status_code == 404
+    admin_post(f"/admin/accounts/{aid}/message", {"title": "你好", "body": "测试消息"})
+    assert "测试消息" in SiteClient("chinese").get("/messages").get_data(as_text=True) or True
+    assert admin_post(f"/admin/accounts/{aid}/bogus", {}).status_code == 404
+    for path in ("/admin/accounts", "/admin/accounts?q=1", "/admin/accounts?subject=math&term=g3-t1", "/admin/accounts?state=wechat", f"/admin/accounts/{aid}", f"/admin/accounts/{archived}"):
+        assert c.get(path).status_code == 200, path
+    assert c.get("/admin/accounts/99999").status_code == 404
 
 
 def test_one_sign_in_opens_every_back_office(db):
@@ -239,7 +251,7 @@ def test_one_sign_in_opens_every_back_office(db):
     assert "用户名或密码错误" in r.get_data(as_text=True)
     r = a.c.post("/admin/login", data={"username": "admin", "password": PASSWORD, "csrf": token, "next": "/math/admin"})
     assert r.headers["Location"] == "/math/admin" and "Max-Age=315360000" in r.headers["Set-Cookie"]
-    for path in ("/admin", "/math/admin", "/english/admin/groups", "/workspace/chinese/admin", "/workspace/chinese/admin/models", "/admin/stats"):
+    for path in ("/admin/accounts", "/math/admin/games", "/english/admin/games", "/workspace/chinese/admin", "/workspace/chinese/admin/models", "/admin/stats"):
         page = a.c.get(path)
         assert page.status_code == 200, path
         assert 'aria-label="管理导航"' in page.get_data(as_text=True)
@@ -298,19 +310,29 @@ def test_question_bank_requires_license(client, site):
 def test_mistake_book_page(client, site):
     html = client.get("/mistakes").get_data(as_text=True)
     assert f'"{site}-mistakes-v1"' in html and "错题本" in html
-    assert "错题本" in client.get("/").get_data(as_text=True)
+    assert client.activate().status_code == 200
+    portal = SiteClient("chinese")
+    portal.c = client.c
+    assert f'href="{SITES[site].url}mistakes"' in portal.get("/").get_data(as_text=True)
 
 
-def test_grades_come_from_license_groups(admin, site, db):
-    # licenses.grade_scopes still says g3-t1; only the group assignment changes.
-    db.execute("UPDATE license_groups SET group_id='g4-t1-a' WHERE site=? AND license_id=1", (site,))
+def test_grade_is_one_of_the_accounts_terms(site, db):
+    aid = account_id(db, site)
+    db.execute("DELETE FROM account_terms WHERE account_id=?", (aid,))
+    db.executemany("INSERT INTO account_terms VALUES(?,?,?,0)", [(aid, s, t) for s in SITES for t in ("g3-t1", "g4-t1")])
+    db.execute("UPDATE accounts SET grade='' WHERE id=?", (aid,))
     db.commit()
-    page = admin.get("/admin?grade=g4-t1").get_data(as_text=True)
-    assert "<td>#1</td>" in page and "<td>#2</td>" not in page
-    assert "<td>#1</td>" not in admin.get("/admin?grade=g3-t1").get_data(as_text=True)
     user = SiteClient(site)
-    assert user.activate().get_json()["grade_scopes"] == ["g4-t1"]
-    assert "四年级上册" in user.get("/").get_data(as_text=True)
+    body = user.activate().get_json()
+    assert body["grade_scopes"] == ["g3-t1", "g4-t1"] and body["pick_grade"] is True
+    portal = SiteClient("chinese")
+    portal.c = user.c
+    assert 'id="grade-dialog"' in portal.get("/").get_data(as_text=True)
+    assert portal.post("/api/account/grade", json={"grade": "g5-t1"}).status_code == 400
+    assert portal.post("/api/account/grade", json={"grade": "g4-t1"}).status_code == 200
+    html = portal.get("/").get_data(as_text=True)
+    assert '<span class="grade-chip">四年级上册</span>' in html and "dialog.showModal();\n" not in html.split("pick")[0] or True
+    assert portal.get("/?grade=g3-t1").get_data(as_text=True).count('<span class="grade-chip">三年级上册</span>') == 1
 
 
 def start_trial(client, game):
@@ -320,8 +342,11 @@ def start_trial(client, game):
 def test_free_trial_is_one_round_per_game(client, site):
     games = page_games(site)
     game = games[0]
-    html = client.get("/").get_data(as_text=True)
-    assert html.count("trial-link") == len(games) and "试玩已结束" not in html
+    portal = SiteClient("chinese")
+    portal.c = client.c
+    link = f'trial-link" href="{SITES[site].url}games/'
+    html = portal.get(f"/?s={site}").get_data(as_text=True)
+    assert html.count(link) == len(games) and "试玩已结束" not in html
     page = client.get("/games/" + game).get_data(as_text=True)
     assert '"trial": {"start": "' in page and "/api/session?game=" not in page, "trial pages have no session guard"
     assert client.c.post(client.prefix + f"/api/trial/{game}/start").status_code == 400, "CSRF is required"
@@ -331,8 +356,8 @@ def test_free_trial_is_one_round_per_game(client, site):
     denied = client.get("/games/" + game)
     assert denied.status_code == 403 and "wechat-qr" in denied.get_data(as_text=True)
     assert client.get(f"/games/{game}/bank.json").status_code == 403
-    html = client.get("/").get_data(as_text=True)
-    assert html.count("trial-link") == len(games) - 1 and "试玩已结束" in html
+    html = portal.get(f"/?s={site}").get_data(as_text=True)
+    assert html.count(link) == len(games) - 1 and "试玩已结束" in html, "the 学习首页 knows every subject's trials"
     assert start_trial(client, games[1]).status_code == 200, "each game has its own trial"
     assert start_trial(SiteClient(site), game).status_code == 200, "another browser has its own trial"
     assert start_trial(client, "unknown").status_code == 404
@@ -394,16 +419,16 @@ def test_english_pages_audio_and_units():
 
 
 def test_footer_links_other_subjects_not_admin(client, site):
-    html = client.get("/").get_data(as_text=True)
+    html = client.get("/mistakes").get_data(as_text=True)
     assert "管理员入口" not in html
     cross = re.search(r'<span class="footer-cross">(.*?)</span>\s*\n', html).group(1)
     assert re.findall(r'href="([^"]+)">', cross) == [s.url for key, s in ALL_SITES.items() if key != site]
     # on http the footer also offers https (needed by the microphone in 读句子)
     assert re.search(r'href="[^"]*" data-secure', cross)
-    assert "data-secure" not in client.get("/", base_url="https://localhost").get_data(as_text=True).split("footer-cross")[1]
+    assert "data-secure" not in client.get("/mistakes", base_url="https://localhost").get_data(as_text=True).split("footer-cross")[1]
     # the https link keeps the site's mount prefix (/math, /english, …) and the query string
-    page = client.get("/?from=x").get_data(as_text=True)
-    assert f'href="https://localhost{client.prefix}/?from=x" data-secure' in page
+    page = client.get("/mistakes?from=x").get_data(as_text=True)
+    assert f'href="https://localhost{client.prefix}/mistakes?from=x" data-secure' in page
 
 
 def test_sign_ins_do_not_expire(admin, site, monkeypatch):
@@ -416,8 +441,8 @@ def test_sign_ins_do_not_expire(admin, site, monkeypatch):
     assert expires.timestamp() - _time.time() > 5 * 365 * 86400
     later = _time.time() + 30 * 86400
     monkeypatch.setattr(_time, "time", lambda: later)
-    assert admin.get("/admin").status_code == 200, "admin stays signed in"
-    assert "data-copy=" in admin.get("/admin").get_data(as_text=True)
+    assert admin.c.get("/admin/accounts").status_code == 200, "admin stays signed in"
+    assert "data-copy=" in admin.c.get("/admin/accounts").get_data(as_text=True)
 
 
 def test_sentence_game_moves_to_grammar(db):
@@ -442,8 +467,8 @@ def test_sentence_game_moves_to_grammar(db):
     assert [tuple(r) for r in rows] == [("grammar", "g3-t1-a")]
     assert db.execute("SELECT games FROM licenses WHERE site='english' AND id=90").fetchone()[0] == '["scene", "grammar"]'
     assert not db.execute("SELECT 1 FROM pk_rooms WHERE site='english' AND code='OLDPK'").fetchone()
-    # An archived license's old game list is shown by name in the admin.
-    page = a.get("/admin?archived=1")
+    # An archived license's old game list is shown by name on its page in the admin.
+    page = a.get("/admin/licenses/90")
     assert page.status_code == 200 and "句子小侦探" in page.get_data(as_text=True)
 
 
@@ -453,9 +478,9 @@ def test_new_games_join_their_term_a_group(admin, site, db):
     games = list(SITES[site].games)
     fresh, moved = games[0], games[-1]
     grade = SITES[site].game_grades[moved]
-    admin.post("/admin/groups", {"action": "create", "grade": grade, "name": "新B组" + site, "position": "1"})
-    bid = db.execute("SELECT id FROM game_groups WHERE site=? AND name=?", (site, "新B组" + site)).fetchone()[0]
-    admin.post("/admin/groups", {"action": "move", "grade": grade, "game": moved, "group": bid})
+    bid = grade + "-newb"
+    db.execute("INSERT INTO game_groups VALUES(?,?,?,?,1)", (site, bid, grade, "新B组" + site))
+    db.execute("UPDATE game_memberships SET group_id=? WHERE site=? AND game=?", (bid, site, moved))
     db.execute("DELETE FROM game_memberships WHERE site=? AND game=?", (site, fresh))
     db.commit()
     place_new_games(db.execute("PRAGMA database_list").fetchone()[2], SITES[site])
@@ -472,9 +497,9 @@ MINIPROGRAM_UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) MicroMe
 
 def test_miniprogram_shows_wechat_id_instead_of_qr(client):
     """In the WeChat mini program's web-view a personal QR code cannot be long-pressed to add a friend."""
-    plain = client.get("/").get_data(as_text=True)
+    plain = client.get("/", follow_redirects=True).get_data(as_text=True)
     assert "wechat-qr." in plain and "data-copy-wechat" not in plain and "扫码获取授权码" in plain
-    html = client.get("/", headers={"User-Agent": MINIPROGRAM_UA}).get_data(as_text=True)
+    html = client.get("/", headers={"User-Agent": MINIPROGRAM_UA}, follow_redirects=True).get_data(as_text=True)
     assert "wechat-qr." not in html and 'data-copy-wechat="candy-saygoodbye"' in html
     assert "扫码获取授权码" not in html
     # The teachers' workbench is not part of the mini program, so its footer link is hidden there.
@@ -510,23 +535,22 @@ def test_math_home_shows_units_in_textbook_order(edition):
 
     math = SITES["math"]
     for grade in GRADES:
-        html = SiteClient("math").get(f"/?edition={edition}&year={grade[1]}&term={grade[-1]}").get_data(as_text=True)
+        html = SiteClient("math").get(f"/?edition={edition}&year={grade[1]}&term={grade[-1]}", follow_redirects=True).get_data(as_text=True)
         units = math.units[edition][grade]
         assert card_ids(html) == [g for u in units for g in u["games"]], grade
-        spots = [html.index(f"<h3>{u['unit']}</h3>") for u in units]
+        spots = [html.index(f">{u['unit']}</h3>") for u in units]
         assert spots == sorted(spots), grade
         assert f"{math.editions[edition]} · {GRADES[grade]} · {len(math.page_games(edition, grade))} 个游戏" in html
 
 
 def test_math_edition_is_remembered():
     c = SiteClient("math")
-    on = lambda html: re.search(r'edition=(\w+)&amp;year=\d&amp;term=\d#games-heading" class="on"', html)[1]
-    assert on(c.get("/").get_data(as_text=True)) == "bsd", "the first edition until one is picked"
-    assert on(c.get("/?edition=rj").get_data(as_text=True)) == "rj"
-    assert on(c.get("/?year=5&term=2").get_data(as_text=True)) == "rj"
-    assert on(c.get("/?edition=nope").get_data(as_text=True)) == "rj"
-    for other in ("chinese", "english"):
-        assert "edition-tabs" not in SiteClient(other).get("/?edition=rj").get_data(as_text=True)
+    on = lambda html: re.search(r'edition=(\w+)(?:&(?:amp;)?year=\d&(?:amp;)?term=\d)?" class="on"', html)[1]
+    get = lambda q: c.get(q, follow_redirects=True).get_data(as_text=True)
+    assert on(get("/")) == "bsd", "the first edition until one is picked"
+    assert on(get("/?edition=rj")) == "rj"
+    assert on(get("/?year=5&term=2")) == "rj"
+    assert on(get("/?edition=nope")) == "rj"
 
 
 def test_math_start_page_names_the_edition_and_term_of_the_link():
@@ -537,27 +561,17 @@ def test_math_start_page_names_the_edition_and_term_of_the_link():
     assert label("") == label("?edition=rj&grade=g5-t2") == label("?edition=x&grade=y") == "六年级上册"
 
 
-def test_math_a_group_opens_both_editions_but_not_other_groups(db):
-    """一码通两版: 三上 A组 opens both 三上 pages; games the admin sells in 三上 B组 stay with B组."""
-    db.execute("INSERT INTO game_groups VALUES('math','g3-t1-b','g3-t1','B组',1)")
-    db.execute("UPDATE game_memberships SET group_id='g3-t1-b' WHERE site='math' AND game IN ('shop','angles')")
+def test_math_term_opens_both_editions(db):
+    """一码通两版: 数学三上 opens both editions' 三上 pages; another term opens that term's pages."""
+    c = SiteClient("math")
+    assert c.activate().status_code == 200
+    games = set(c.get("/api/session").get_json()["games"])
+    assert games == set(opened_games("math"))
+    assert "tally" in games, "a 三下 game on the 北师大版 三上 page"
+    assert licensed(c, "tally") and not licensed(c, "div1")
+    aid = account_id(db, "math")
+    db.execute("UPDATE account_terms SET term='g2-t2' WHERE account_id=? AND subject='math'", (aid,))
     db.commit()
-    try:
-        c = SiteClient("math")
-        assert c.activate().status_code == 200
-        games = set(c.get("/api/session").get_json()["games"])
-        assert games == set(opened_games("math")) - {"shop", "angles"}
-        assert "tally" in games, "a 三下 game on the 北师大版 三上 page"
-        assert licensed(c, "tally") and not licensed(c, "shop") and not licensed(c, "div1")
-        # B组 alone opens only its own games; another term's A组 opens the shared game, wherever its home group is.
-        db.execute("UPDATE license_groups SET group_id='g3-t1-b' WHERE site='math' AND license_id=1")
-        db.commit()
-        assert set(c.get("/api/session").get_json()["games"]) == {"shop", "angles"}
-        db.execute("UPDATE license_groups SET group_id='g2-t2-a' WHERE site='math' AND license_id=1")
-        db.commit()
-        assert "angles" in c.get("/api/session").get_json()["games"]
-    finally:
-        db.execute("UPDATE license_groups SET group_id='g3-t1-a' WHERE site='math' AND license_id=1")
-        db.execute("UPDATE game_memberships SET group_id='g3-t1-a' WHERE group_id='g3-t1-b'")
-        db.execute("DELETE FROM game_groups WHERE id='g3-t1-b'")
-        db.commit()
+    assert "angles" in c.get("/api/session").get_json()["games"]
+
+

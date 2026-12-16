@@ -1,0 +1,271 @@
+{
+ "id": "math-g1t2-rj-u6",
+ "subject": "math",
+ "term": "g1-t2",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 6,
+ "unitName": "数量间的加减关系",
+ "title": "一年级下册 第六单元 数量间的加减关系 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "知道两个部分的数量，求总数，用[0]法。",
+     "answers": [
+      [
+       "加"
+      ]
+     ],
+     "score": 3,
+     "explanation": "两部分合起来是总数，用加法。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "知道总数和其中一部分，求另一部分，用[0]法。",
+     "answers": [
+      [
+       "减"
+      ]
+     ],
+     "score": 3,
+     "explanation": "从总数里去掉知道的一部分，用减法。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "求一个数比另一个数多几或少几，用[0]数减[1]数。",
+     "answers": [
+      [
+       "大"
+      ],
+      [
+       "小"
+      ]
+     ],
+     "score": 4,
+     "explanation": "比多少，都是大数减小数。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "32 比 25 多[0]；25 比 32 少[1]。",
+     "answers": [
+      [
+       "7"
+      ],
+      [
+       "7"
+      ]
+     ],
+     "score": 4,
+     "explanation": "相差的数都是 32－25＝7。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "比 40 多 15 的数是[0]；比 40 少 15 的数是[1]。",
+     "answers": [
+      [
+       "55"
+      ],
+      [
+       "25"
+      ]
+     ],
+     "score": 4,
+     "explanation": "多 15 用加法：40＋15＝55；少 15 用减法：40－15＝25。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "看图，“？”表示的数是[0]。",
+     "answers": [
+      [
+       "22"
+      ]
+     ],
+     "score": 4,
+     "explanation": "总数 52，一部分 30，另一部分是 52－30＝22。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 96\" width=\"300\" height=\"96\"><rect x=\"20\" y=\"40\" width=\"150\" height=\"18\" fill=\"#a9c8f0\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"40\" width=\"110\" height=\"18\" fill=\"#f7d36b\" stroke=\"#333\" stroke-width=\"1.5\"/><path d=\"M20,38 L20,32 L280,32 L280,38\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"150.0\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">52</text><path d=\"M20,60 L20,66 L170,66 L170,60\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"95.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">30</text><path d=\"M170,60 L170,66 L280,66 L280,60\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"225.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">？</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "二、选一选，判一判",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "choice",
+     "prompt": "男生有 18 人，女生比男生多 5 人。女生有几人？正确的算式是哪一个？",
+     "options": [
+      "5＋5",
+      "18＋5",
+      "18－5"
+     ],
+     "answer": "18＋5",
+     "score": 4,
+     "explanation": "女生多，女生＝男生的人数＋多的 5 人。"
+    },
+    {
+     "id": "2-2",
+     "type": "choice",
+     "prompt": "苹果有 45 个，梨比苹果少 9 个。梨有几个？正确的算式是哪一个？",
+     "options": [
+      "45－9",
+      "45＋9",
+      "9＋9"
+     ],
+     "answer": "45－9",
+     "score": 4,
+     "explanation": "梨少，梨＝苹果的个数－少的 9 个。"
+    },
+    {
+     "id": "2-3",
+     "type": "choice",
+     "prompt": "小明有 36 张邮票，小红有 50 张。小红比小明多几张？正确的算式是哪一个？",
+     "options": [
+      "50＋36",
+      "36＋14",
+      "50－36"
+     ],
+     "answer": "50－36",
+     "score": 4,
+     "explanation": "求多几，用大数减小数。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "比较两个数相差多少时，用小数减大数。",
+     "answer": false,
+     "score": 4,
+     "explanation": "要用大数减小数。"
+    },
+    {
+     "id": "2-5",
+     "type": "choice",
+     "prompt": "看图，要求的“？”是什么？",
+     "options": [
+      "求黄花有几朵",
+      "求两种花一共有几朵",
+      "求红花比黄花多几朵"
+     ],
+     "answer": "求红花比黄花多几朵",
+     "score": 5,
+     "explanation": "两条线一样的部分对齐，红花多出来的那一段就是“？”，是求相差数。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 346 104\" width=\"346\" height=\"104\"><text x=\"8\" y=\"34\" font-size=\"15\" text-anchor=\"start\" fill=\"#333\" font-family=\"sans-serif\">红花</text><rect x=\"56\" y=\"20\" width=\"220\" height=\"18\" fill=\"#a9c8f0\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"282\" y=\"34\" font-size=\"15\" text-anchor=\"start\" fill=\"#333\" font-family=\"sans-serif\">34 朵</text><text x=\"8\" y=\"84\" font-size=\"15\" text-anchor=\"start\" fill=\"#333\" font-family=\"sans-serif\">黄花</text><rect x=\"56\" y=\"70\" width=\"140\" height=\"18\" fill=\"#f7d36b\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"202\" y=\"84\" font-size=\"15\" text-anchor=\"start\" fill=\"#333\" font-family=\"sans-serif\">21 朵</text><line x1=\"196\" y1=\"20\" x2=\"196\" y2=\"88\" stroke=\"#888\" stroke-dasharray=\"4 3\"/><path d=\"M196,40 L196,46 L276,46 L276,40\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"236.0\" y=\"64\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">？朵</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "三、解决问题",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "calc",
+     "prompt": "一年级有男生 27 人，女生 25 人，一共有几人？",
+     "answers": [
+      "52"
+     ],
+     "unit": "人",
+     "score": 7,
+     "explanation": "求总数，用加法。 列式：27＋25＝52（人）。"
+    },
+    {
+     "id": "3-2",
+     "type": "calc",
+     "prompt": "一盒有 48 块饼干，吃了一些后还剩 30 块，吃了几块？",
+     "answers": [
+      "18"
+     ],
+     "unit": "块",
+     "score": 7,
+     "explanation": "知道总数和剩下的部分，求吃掉的部分，用减法。 列式：48－30＝18（块）。"
+    },
+    {
+     "id": "3-3",
+     "type": "calc",
+     "prompt": "停车场开走了 16 辆车后，还剩 28 辆，原来有几辆？",
+     "answers": [
+      "44"
+     ],
+     "unit": "辆",
+     "score": 8,
+     "explanation": "开走的和剩下的合起来就是原来的，用加法。 列式：16＋28＝44（辆）。"
+    },
+    {
+     "id": "3-4",
+     "type": "calc",
+     "prompt": "红花有 34 朵，黄花有 21 朵，红花比黄花多几朵？",
+     "answers": [
+      "13"
+     ],
+     "unit": "朵",
+     "score": 7,
+     "explanation": "求多几，大数减小数。 列式：34－21＝13（朵）。"
+    },
+    {
+     "id": "3-5",
+     "type": "calc",
+     "prompt": "小华跳绳跳了 56 下，小明比小华多跳 18 下，小明跳了几下？",
+     "answers": [
+      "74"
+     ],
+     "unit": "下",
+     "score": 7,
+     "explanation": "小明跳得多，用加法。 列式：56＋18＝74（下）。"
+    },
+    {
+     "id": "3-6",
+     "type": "calc",
+     "prompt": "哥哥有 65 本书，弟弟比哥哥少 27 本，弟弟有几本？",
+     "answers": [
+      "38"
+     ],
+     "unit": "本",
+     "score": 7,
+     "explanation": "弟弟的少，用减法。 列式：65－27＝38（本）。"
+    },
+    {
+     "id": "3-7",
+     "type": "calc",
+     "prompt": "看图：一共有 70 个气球，红气球 45 个，其余是黄气球。黄气球有几个？",
+     "answers": [
+      "25"
+     ],
+     "unit": "个",
+     "score": 7,
+     "explanation": "知道总数和一部分，求另一部分，用减法。 列式：70－45＝25（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 96\" width=\"290\" height=\"96\"><rect x=\"20\" y=\"40\" width=\"160\" height=\"18\" fill=\"#a9c8f0\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"180\" y=\"40\" width=\"90\" height=\"18\" fill=\"#f7d36b\" stroke=\"#333\" stroke-width=\"1.5\"/><path d=\"M20,38 L20,32 L270,32 L270,38\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"145.0\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">一共 70 个</text><path d=\"M20,60 L20,66 L180,66 L180,60\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"100.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">红 45 个</text><path d=\"M180,60 L180,66 L270,66 L270,60\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><text x=\"225.0\" y=\"84\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-family=\"sans-serif\">黄 ？个</text></svg>"
+    },
+    {
+     "id": "3-8",
+     "type": "calc",
+     "prompt": "小军有 25 张卡片，小东比小军多 9 张，小红比小东少 6 张。小红有几张？",
+     "answers": [
+      "28"
+     ],
+     "unit": "张",
+     "score": 7,
+     "explanation": "先求小东：25＋9＝34（张）；再求小红：34－6＝28（张）。 列式：25＋9－6＝28（张）。"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖：部分与整体（求总数、求部分），比多少（求相差数，求比一个数多几、少几的数），画图（线段图）分析数量关系。"
+  ],
+  "sources": [
+   "人教版（2024）数学一年级上册、下册教材目录与单元重点",
+   "sites/math/units.json（rj）与本站数学题库（同单元游戏）",
+   "NAS：原始物料/数学/一年级上册、一年级下册 单元知识梳理"
+  ]
+ }
+}

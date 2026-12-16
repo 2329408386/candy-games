@@ -10,7 +10,7 @@ counts towards the user's 段位 (core/ranks.py). The site-wide leaderboard (top
 import io, secrets, time
 from flask import abort, jsonify, redirect, render_template, request, url_for
 from PIL import Image, ImageOps, UnidentifiedImageError
-from . import devices, feedback, ranks
+from . import account_store, accounts, devices, feedback, ranks
 from .app import current, db, image_response, json_body, json_fail as fail, limited, log_play, site
 
 AVATAR_SIZE = 96
@@ -98,7 +98,22 @@ def header_profile():
         in_class=bool(p and p["class_id"]),
         tier=ranks.badge(p["rank_stars"] if p else 0),
         feedback_unread=feedback.unread(row["id"]),
+        messages_unread=accounts.unread(),
     )
+
+
+def account_profile(lid, **fields):
+    """A nickname or avatar change goes to the account and from there to its profile on every subject."""
+    acct = accounts.account_of_license(lid)
+    if not acct:
+        return
+    if "nickname" in fields:
+        db().execute("UPDATE accounts SET nickname=? WHERE id=?", (fields["nickname"], acct["id"]))
+    if "avatar" in fields:
+        db().execute(
+            "UPDATE accounts SET avatar=?,avatar_ver=avatar_ver+1 WHERE id=?", (fields["avatar"], acct["id"])
+        )
+    account_store.sync_profile(db(), acct["id"])
 
 
 def class_row(cid):
@@ -314,6 +329,7 @@ def register_social(app):
         if not 1 <= len(name) <= NAME_MAX:
             return fail(f"昵称需要1到{NAME_MAX}个字")
         db().execute("UPDATE profiles SET nickname=? WHERE site=? AND license_id=?", (name, site().key, lid))
+        account_profile(lid, nickname=name)
         db().commit()
         return jsonify(me_payload(lid))
 
@@ -330,6 +346,7 @@ def register_social(app):
             "UPDATE profiles SET avatar=?,avatar_ver=avatar_ver+1 WHERE site=? AND license_id=?",
             (data, site().key, lid),
         )
+        account_profile(lid, avatar=data)
         db().commit()
         return jsonify(me_payload(lid))
 
@@ -337,6 +354,7 @@ def register_social(app):
     def clear_avatar():
         lid = user()
         reset_profile(lid, "avatar")
+        account_profile(lid, avatar=None)
         db().commit()
         return jsonify(me_payload(lid))
 

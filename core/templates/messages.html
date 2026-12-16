@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}消息 · 语数英小游戏{% endblock %}
+{% block brand_title %}语数英小游戏{% endblock %}
+{% block content %}
+  <div class="messages-page">
+    <div class="section-heading" style="margin:4px 0 18px">
+      <div><h2>🔔 消息</h2><p>来自小游戏团队的通知和信件。</p></div>
+      <a class="button secondary" href="/">🏠 返回首页</a>
+    </div>
+    {% for m in rows %}
+    <article class="letter kind-{{m.kind or 'note'}}{{' unread' if m.read_at is none}}">
+      <header><h3>{% if m.read_at is none %}<span class="new-dot" aria-label="新消息"></span>{% endif %}{{m.title}}</h3><time>{{m.created_at|datetime}}</time></header>
+      <div class="letter-body">{% for para in m.body.split('\n\n') %}<p>{{para|replace('\n', ' ')}}</p>{% endfor %}</div>
+    </article>
+    {% else %}
+    <p class="hint">还没有消息。</p>
+    {% endfor %}
+  </div>
+  <style>
+    .messages-page{max-width:760px;margin:0 auto}
+    .letter{margin:0 0 18px;padding:28px 32px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,#fffdf6,#fffefa);box-shadow:var(--shadow)}
+    .letter.unread{border-color:#f0d99a}
+    .letter header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+    .letter h3{margin:0;font-size:20px;display:flex;align-items:center;gap:8px}
+    .letter time{font-size:13px;color:var(--muted)}
+    .letter-body p{margin:0 0 12px;line-height:1.95}
+    .kind-thanks .letter-body p{text-indent:2em}
+    .kind-thanks .letter-body p:first-child,.kind-thanks .letter-body p:nth-last-child(-n+2){text-indent:0}
+    .kind-thanks .letter-body p:last-child{text-align:right;font-weight:650}
+    .new-dot{width:9px;height:9px;border-radius:50%;background:#e0533f;display:inline-block}
+    @media(max-width:600px){.letter{padding:20px 18px}}
+  </style>
+{% endblock %}

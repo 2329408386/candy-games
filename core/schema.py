@@ -12,6 +12,10 @@ DB_NAME = "games.sqlite3"
 # license has and until when (core/essay/features.py); the clock starts when the teacher activates the code.
 # feedback: 改进建议 from licensed users of every site, answered on the workbench's back office (core/feedback.py).
 # migrations: one-off data changes already applied (see initialize).
+# accounts: one code for every subject (core/accounts.py). account_terms says which subject × term it may use;
+# account_licenses links it to its row in each game site's licenses (created when first needed), which keeps scores,
+# classes, rooms and profiles working per site; account_devices are its browsers; messages its 消息;
+# paper_attempts its 自测 papers. Game-site permissions no longer use license_groups (kept for older releases).
 # trials records the one free round each browser (session device token) may play per game.
 # profiles/classes/scores/rounds: see core/social.py (one license = one user, in at most one class); pk_rooms/pk_seats: core/rooms.py (rooms/room_players are the unused, license-keyed predecessors).
 SCHEMA = """
@@ -79,6 +83,14 @@ CREATE INDEX IF NOT EXISTS feedback_author ON feedback(site,license_id,created_a
 CREATE INDEX IF NOT EXISTS feedback_queue ON feedback(replied_at,created_at);
 CREATE TABLE IF NOT EXISTS plays(id INTEGER PRIMARY KEY,site TEXT NOT NULL,game TEXT NOT NULL,mode TEXT NOT NULL,license_id INTEGER NOT NULL,created_at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS plays_time ON plays(created_at);
+CREATE TABLE IF NOT EXISTS accounts(id INTEGER PRIMARY KEY,key_hash TEXT NOT NULL UNIQUE,code TEXT UNIQUE,buyer TEXT NOT NULL DEFAULT '',enabled INTEGER NOT NULL DEFAULT 1,device_limit INTEGER NOT NULL DEFAULT 3 CHECK(device_limit BETWEEN 1 AND 100),created_at INTEGER NOT NULL,assigned_at INTEGER,archived_at INTEGER,batch_id TEXT,grade TEXT NOT NULL DEFAULT '',math_edition TEXT NOT NULL DEFAULT '',nickname TEXT NOT NULL DEFAULT '',avatar BLOB,avatar_ver INTEGER NOT NULL DEFAULT 0,wx_openid TEXT UNIQUE,merged_into INTEGER);
+CREATE TABLE IF NOT EXISTS account_terms(account_id INTEGER NOT NULL REFERENCES accounts(id),subject TEXT NOT NULL,term TEXT NOT NULL,created_at INTEGER NOT NULL,PRIMARY KEY(account_id,subject,term));
+CREATE TABLE IF NOT EXISTS account_devices(account_id INTEGER NOT NULL REFERENCES accounts(id),token_hash TEXT NOT NULL,label TEXT NOT NULL DEFAULT '',created_at INTEGER NOT NULL,last_seen INTEGER NOT NULL,PRIMARY KEY(account_id,token_hash));
+CREATE TABLE IF NOT EXISTS account_licenses(account_id INTEGER NOT NULL REFERENCES accounts(id),site TEXT NOT NULL,license_id INTEGER NOT NULL,PRIMARY KEY(account_id,site),UNIQUE(site,license_id));
+CREATE TABLE IF NOT EXISTS messages(id INTEGER PRIMARY KEY,account_id INTEGER NOT NULL REFERENCES accounts(id),kind TEXT NOT NULL DEFAULT '',title TEXT NOT NULL,body TEXT NOT NULL,created_at INTEGER NOT NULL,read_at INTEGER);
+CREATE INDEX IF NOT EXISTS messages_account ON messages(account_id,read_at);
+CREATE TABLE IF NOT EXISTS paper_attempts(id INTEGER PRIMARY KEY,account_id INTEGER NOT NULL REFERENCES accounts(id),paper_id TEXT NOT NULL,score REAL NOT NULL,total REAL NOT NULL,auto_score REAL NOT NULL DEFAULT 0,answers TEXT NOT NULL,created_at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS paper_attempts_account ON paper_attempts(account_id,paper_id);
 """
 
 
@@ -284,6 +296,13 @@ def migrate(d):
             (now,),
         )
         d.execute("INSERT INTO migrations VALUES('disable_full_trials',?)", (now,))
+    if "accounts_from_licenses" not in done:
+        # One code for every subject: each game-site code becomes an account with the same code, holding all three
+        # subjects for the terms the code held, its browsers, nickname and avatar, and a thank-you letter.
+        from .account_store import import_licenses
+
+        import_licenses(d, letter=True)
+        d.execute("INSERT INTO migrations VALUES('accounts_from_licenses',?)", (int(time.time()),))
     if "solo_scope_terms" not in done:
         # The workbench's free essay first recorded only the grade ("3"); it now has a grade and term like 语文小游戏.
         d.execute("UPDATE ess_solo SET scope='g'||scope||'-t1' WHERE scope NOT LIKE 'g%'")

@@ -14220,13 +14220,21 @@ def check_bank(site, game, bank):
                     problems.append(f"source.{key} 不能写单元号、年级册次或教材版本（游戏在两个版本、几个学期里通用）")
         if site == "english":
             problems += check_english(q, bank, site)
+        elif site == "chinese" and "unit" in q and q["unit"] not in (bank["ui"].get("units") or []):
+            # 语文: a question of a textbook unit (written from sites/chinese/units.json); 课外 questions have none
+            problems.append(f"unit 不在 ui.units 中：{q['unit']}")
         errors += [f"{q.get('id')}：{p}" for p in problems]
     units = bank["ui"].get("units")
     if units:
+        # a unit alone is drawn with the questions of no unit (课外), which are in every draw
         pools = Counter(q.get("unit") for q in questions)
+        # 语文 units are smaller (and only some questions belong to one): a round of one unit may be shorter
+        least = PER_PLAYER // 2 if site == "chinese" else PER_PLAYER
         for unit in units:
-            if pools[unit] < PER_PLAYER:
-                errors.append(f"单元 {unit} 只有 {pools[unit]} 题，单元闯关不够一人20题")
+            if pools[unit] + pools[None] < least:
+                errors.append(f"单元 {unit} 只有 {pools[unit] + pools[None]} 题（含不分单元的题），单元闯关不够一人{least}题")
+        if set(units) - set(bank["ui"].get("unitNames") or units):
+            errors.append("ui.unitNames 缺少单元名")
     for plan in draw_plans(bank):
         if plan is None:
             if len(questions) < 2 * PER_PLAYER:

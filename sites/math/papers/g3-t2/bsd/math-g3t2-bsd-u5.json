@@ -1,0 +1,285 @@
+{
+ "id": "math-g3t2-bsd-u5",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 5,
+ "unitName": "动手做",
+ "title": "三年级下册 第五单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "正方体有[0]个面，每个面都是[1]，6 个面的大小[2]。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "正方形"
+      ],
+      [
+       "相同",
+       "相等",
+       "一样",
+       "完全相同"
+      ]
+     ],
+     "score": 6,
+     "explanation": "正方体 6 个面都是同样大的正方形。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "长方体有[0]个面，相对的两个面形状、大小[1]。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "相同",
+       "完全相同",
+       "一样"
+      ]
+     ],
+     "score": 4,
+     "explanation": "长方体有 6 个面，相对的面完全相同。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "骰子相对两个面上的点数和是 7，1 点的对面是[0]点，2 点的对面是[1]点。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "7－1＝6，7－2＝5。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "把一个正方体纸盒沿着棱剪开，展开成一个展开图，一共要剪开[0]条棱。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "score": 6,
+     "explanation": "正方体有 12 条棱，展开后 6 个面还有 5 处连在一起，所以剪开 12－5＝7（条）。",
+     "id": "1-4"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "正方体的 6 个面完全相同。",
+     "answer": true,
+     "score": 3,
+     "explanation": "正方体 6 个面都是同样大的正方形。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方体的 6 个面一定都是长方形。",
+     "answer": false,
+     "score": 3,
+     "explanation": "有的长方体有两个相对的面是正方形。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方体相对的面形状、大小完全相同。",
+     "answer": true,
+     "score": 3,
+     "explanation": "相对的面完全相同。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "在正方体的展开图中，相对的两个面一定连在一起。",
+     "answer": false,
+     "score": 3,
+     "explanation": "相对的面在展开图中不相邻，一般隔着一个面。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "像“田”字一样有 2 行 2 列的展开图，不能折成正方体。",
+     "answer": true,
+     "score": 3,
+     "explanation": "“田”字部分折起来会重叠，折不成正方体。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "正方体的展开图只有一种。",
+     "answer": false,
+     "score": 3,
+     "explanation": "正方体的展开图有很多种（共 11 种）。",
+     "id": "2-6"
+    }
+   ]
+  },
+  {
+   "title": "三、看展开图选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面哪个图形能折成一个正方体？",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "A",
+     "score": 7,
+     "explanation": "A 中间一行 4 个，上下各 1 个，折起来正好 6 个面不重叠；B 有“田”字，C 一行有 5 个，都不行。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 374 110\" width=\"374\" height=\"110\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"374\" height=\"110\" fill=\"#fff\"/><rect x=\"32\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"10\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"32\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"76\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"32\" y=\"54\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"54\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"124\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"146\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"124\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"146\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"190\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"168\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"238\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"238\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"260\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"282\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"304\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"326\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"293\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个图形能折成一个正方体？",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 7,
+     "explanation": "B 折起来 6 个面正好围成正方体；A 一行有 5 个，C 有 2 行 2 列的“田”字部分。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 374 110\" width=\"374\" height=\"110\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"374\" height=\"110\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"10\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"32\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"76\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"65\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"146\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"190\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"190\" y=\"54\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"190\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"260\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"282\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"304\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"326\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"282\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"304\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"304\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个图形不能折成正方体？",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "C",
+     "score": 7,
+     "explanation": "C 里有 2 行 2 列的“田”字部分，折起来会重叠。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 374 110\" width=\"374\" height=\"110\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"374\" height=\"110\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"32\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"76\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"98\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"65\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"168\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"146\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"190\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"54\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"190\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"260\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"282\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"304\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"326\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"282\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"304\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"304\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "把这个展开图折成正方体，与 1 相对的面是几？",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "6",
+     "score": 7,
+     "explanation": "1 在中间一行第 2 个的上面，6 在它的下面，中间隔着 3，折起来 1 和 6 相对。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 156 122\" width=\"156\" height=\"122\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"156\" height=\"122\" fill=\"#fff\"/><rect x=\"44\" y=\"10\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">1</text><rect x=\"10\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"27\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">2</text><rect x=\"44\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">3</text><rect x=\"78\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"95\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">4</text><rect x=\"112\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"129\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">5</text><rect x=\"44\" y=\"78\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">6</text></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "把这个展开图折成正方体，与 2 相对的面是几？",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "4",
+     "score": 7,
+     "explanation": "中间一行的 2、3、4、5 围成一圈，隔一个的面相对：2 和 4 相对，3 和 5 相对。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 156 122\" width=\"156\" height=\"122\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"156\" height=\"122\" fill=\"#fff\"/><rect x=\"44\" y=\"10\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">1</text><rect x=\"10\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"27\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">2</text><rect x=\"44\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">3</text><rect x=\"78\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"95\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">4</text><rect x=\"112\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"129\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">5</text><rect x=\"44\" y=\"78\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">6</text></svg>",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "把这个展开图折成正方体，与 1 相对的面是几？",
+     "options": [
+      "2",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "4",
+     "score": 8,
+     "explanation": "同一行里隔一个的面相对，3 和 5 相对；2 和 6 也相对；剩下的 1 和 4 相对。可以剪下来折一折验证。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 156 122\" width=\"156\" height=\"122\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"156\" height=\"122\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"27\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">1</text><rect x=\"44\" y=\"10\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">2</text><rect x=\"44\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">3</text><rect x=\"78\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"95\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">4</text><rect x=\"112\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"129\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">5</text><rect x=\"78\" y=\"78\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"95\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">6</text></svg>",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、解决问题",
+   "items": [
+    {
+     "type": "fill",
+     "text": "做一个有盖的正方体纸盒，需要[0]个同样大的正方形纸板；做一个无盖的，需要[1]个。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 6,
+     "explanation": "有盖的 6 个面，无盖的少上面 1 个面。",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方体纸盒长 5 厘米、宽 3 厘米、高 2 厘米。它的上、下两个面都是长[0]厘米、宽[1]厘米的长方形。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "上、下两个面由长和宽围成：长 5 厘米，宽 3 厘米。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个骰子放在桌上，能看到的三个面上是 1 点、2 点、3 点。看不到的三个面上一共有多少点？",
+     "answers": [
+      "15"
+     ],
+     "score": 7,
+     "explanation": "看不到的是这三个面的对面：6 点、5 点、4 点，6＋5＋4＝15（点）。",
+     "unit": "点",
+     "id": "4-3"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "单元：动手做（折盒子、叠盒子）：长方体和正方体的面，正方体展开图，相对的面。展开图能否折成正方体、相对的面都用程序模拟折叠核对。"
+  ],
+  "sources": [
+   "北师大版（2024）数学三年级下册：单元与课时目录（网上教学设计目录：武术表演…怎样买最省钱、轴对称…小小设计师、什么是周长…相等的周长、分松果…讲故事、折盒子/叠盒子、不计算城堡/相等城堡/欢庆节日、小小护旗手/抓得住吗）及北师大版新教材三下内容结构解读文章",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构"
+  ]
+ }
+}

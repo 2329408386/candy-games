@@ -1,0 +1,382 @@
+{
+ "id": "math-g4t2-bsd-u2",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "认识三角形和四边形",
+ "title": "四年级下册 第二单元 认识三角形和四边形 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "meta": {
+  "notes": [
+   "只考第二单元：图形分类，三角形按角和按边分类，三角形内角和，三角形三边关系，四边形分类（平行四边形、梯形）。",
+   "配图中的三角形按标注的角度画。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ },
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "有一个角是直角的三角形叫[0]三角形；有一个角是钝角的三角形叫[1]三角形。",
+     "answers": [
+      [
+       "直角"
+      ],
+      [
+       "钝角"
+      ]
+     ],
+     "score": 4,
+     "explanation": "三角形按角分：三个角都是锐角的是锐角三角形，有一个直角的是直角三角形，有一个钝角的是钝角三角形。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "三角形的内角和是[0]°。",
+     "answers": [
+      [
+       "180"
+      ]
+     ],
+     "score": 2,
+     "explanation": "任何三角形三个内角的和都是 180°。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "一个三角形的两个角是 40° 和 75°，第三个角是[0]°，这是一个[1]三角形。",
+     "answers": [
+      [
+       "65"
+      ],
+      [
+       "锐角"
+      ]
+     ],
+     "score": 4,
+     "explanation": "180°－40°－75°＝65°，三个角都小于 90°，是锐角三角形。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "等边三角形的每个角都是[0]°。",
+     "answers": [
+      [
+       "60"
+      ]
+     ],
+     "score": 2,
+     "explanation": "三个角相等，180°÷3＝60°。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个等腰三角形的顶角是 80°，它的一个底角是[0]°。",
+     "answers": [
+      [
+       "50"
+      ]
+     ],
+     "score": 3,
+     "explanation": "两个底角相等：(180°－80°)÷2＝50°。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "直角三角形中，一个锐角是 35°，另一个锐角是[0]°。",
+     "answers": [
+      [
+       "55"
+      ]
+     ],
+     "score": 3,
+     "explanation": "两个锐角合起来是 90°：90°－35°＝55°。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "一个三角形的两条边分别是 3 厘米和 7 厘米，第三条边（整厘米数）最长是[0]厘米，最短是[1]厘米。",
+     "answers": [
+      [
+       "9"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "第三边要小于 3＋7＝10，最长 9 厘米；还要大于 7－3＝4，最短 5 厘米。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "只有一组对边平行的四边形叫作[0]；两组对边分别平行的四边形叫作[1]。",
+     "answers": [
+      [
+       "梯形"
+      ],
+      [
+       "平行四边形"
+      ]
+     ],
+     "score": 4,
+     "explanation": "梯形只有一组对边平行，平行四边形两组对边分别平行。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "三角形按边分，有不等边三角形和[0]三角形，等边三角形是特殊的[1]三角形。",
+     "answers": [
+      [
+       "等腰"
+      ],
+      [
+       "等腰"
+      ]
+     ],
+     "score": 4,
+     "explanation": "有两条边相等的是等腰三角形；三条边都相等的等边三角形是特殊的等腰三角形。",
+     "id": "1-9"
+    },
+    {
+     "type": "fill",
+     "text": "一个三角形中有两个角都是 45°，按角分它是[0]三角形，按边分它是[1]三角形。",
+     "answers": [
+      [
+       "直角"
+      ],
+      [
+       "等腰"
+      ]
+     ],
+     "score": 4,
+     "explanation": "第三个角是 180°－45°－45°＝90°，是直角三角形；两个角相等，对着的两条边也相等，是等腰三角形。",
+     "id": "1-10"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "一个三角形中最多只有一个钝角。",
+     "answer": true,
+     "score": 2,
+     "explanation": "两个钝角加起来就超过 180°了，所以最多一个钝角。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "等边三角形一定是等腰三角形。",
+     "answer": true,
+     "score": 2,
+     "explanation": "等边三角形三条边都相等，当然有两条边相等，是特殊的等腰三角形。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "用 2 厘米、3 厘米、5 厘米的三根小棒能围成一个三角形。",
+     "answer": false,
+     "score": 2,
+     "explanation": "2＋3＝5，两条短边的和等于第三边，围不成。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "大三角形的内角和比小三角形的内角和大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "三角形的内角和都是 180°，和大小无关。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方形和正方形都是特殊的平行四边形。",
+     "answer": true,
+     "score": 2,
+     "explanation": "它们的两组对边都分别平行，是特殊的平行四边形。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "钝角三角形中，两个锐角的和小于 90°。",
+     "answer": true,
+     "score": 2,
+     "explanation": "钝角大于 90°，另外两个角的和就是 180° 减去钝角，一定小于 90°。",
+     "id": "2-6"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "看图，这个三角形是（　）三角形。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角"
+     ],
+     "answer": "钝角",
+     "score": 2,
+     "explanation": "有一个角是 110°，是钝角，所以是钝角三角形。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"40,170 260,170 170.327,94.7556\" fill=\"#eef5fc\" stroke=\"#333\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"105.508\" y=\"157.447\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">30°</text><text x=\"210.402\" y=\"156.948\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">40°</text><text x=\"168.102\" y=\"125.191\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">110°</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "在一个三角形中，∠1＝∠2＋∠3，这个三角形是（　）。",
+     "options": [
+      "锐角三角形",
+      "直角三角形",
+      "钝角三角形"
+     ],
+     "answer": "直角三角形",
+     "score": 2,
+     "explanation": "∠1 是另外两个角的和，∠1＋∠1＝180°，∠1＝90°，是直角三角形。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面各组小棒（单位：厘米）中，能围成三角形的是（　）。",
+     "options": [
+      "2、3、6",
+      "4、5、8",
+      "3、4、8"
+     ],
+     "answer": "4、5、8",
+     "score": 2,
+     "explanation": "两条短边的和要大于最长边：4＋5＝9＞8，能围成；2＋3＜6，3＋4＜8，都不能。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个等腰三角形的顶角是 100°，它的底角是（　）。",
+     "options": [
+      "40°",
+      "50°",
+      "80°"
+     ],
+     "answer": "40°",
+     "score": 2,
+     "explanation": "(180°－100°)÷2＝40°。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面说法正确的是（　）。",
+     "options": [
+      "梯形有两组对边平行",
+      "正方形是特殊的长方形",
+      "平行四边形的四个角都是直角"
+     ],
+     "answer": "正方形是特殊的长方形",
+     "score": 2,
+     "explanation": "正方形四个角都是直角，两组对边平行且相等，是特殊的长方形；梯形只有一组对边平行；平行四边形的角不一定是直角。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、看图计算",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "如图，求 ∠1 的度数。",
+     "answers": [
+      "90"
+     ],
+     "score": 6,
+     "explanation": "180°－52°－38°＝90°，∠1 是直角。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"40,170 260,170 123.389,63.2675\" fill=\"#eef5fc\" stroke=\"#333\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"78.1976\" y=\"156.37\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">52°</text><text x=\"207.86\" y=\"157.047\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">38°</text><text x=\"126.877\" y=\"96.6815\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">∠1</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "如图，这是一个直角三角形，求 ∠1 的度数。",
+     "answers": [
+      "62"
+     ],
+     "score": 6,
+     "explanation": "直角三角形两个锐角的和是 90°：90°－28°＝62°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 154 190\" width=\"154\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"40,170 114.439,170 114.439,30\" fill=\"#eef5fc\" stroke=\"#333\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"71.7715\" y=\"155.91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">∠1</text><text x=\"97.5048\" y=\"102.921\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">28°</text><polyline points=\"104.439,170 104.439,160 114.439,160\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "如图，这是一个等腰三角形，两个底角都是 70°，求顶角 ∠1 的度数。",
+     "answers": [
+      "40"
+     ],
+     "score": 6,
+     "explanation": "180°－70°－70°＝40°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 181 190\" width=\"181\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"40,170 141.912,170 90.9558,30\" fill=\"#eef5fc\" stroke=\"#333\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"67.7653\" y=\"155.559\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">70°</text><text x=\"114.146\" y=\"155.559\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">70°</text><text x=\"90.9558\" y=\"87.7809\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">∠1</text></svg>",
+     "id": "4-3"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一个等腰三角形的腰长 8 厘米，底边长 5 厘米。它的周长是多少厘米？",
+     "answers": [
+      "21"
+     ],
+     "score": 6,
+     "explanation": "两条腰一样长：8×2＋5＝21（厘米）。",
+     "unit": "厘米",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个等腰三角形的两条边长分别是 4 厘米和 9 厘米，它的周长是多少厘米？",
+     "answers": [
+      "22"
+     ],
+     "score": 6,
+     "explanation": "如果腰是 4 厘米，4＋4＜9，围不成；所以腰是 9 厘米：9＋9＋4＝22（厘米）。",
+     "unit": "厘米",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "把一个三角形沿一条线剪成两个小三角形，每个小三角形的内角和是多少度？",
+     "answers": [
+      "180"
+     ],
+     "score": 6,
+     "explanation": "不管大小，三角形的内角和都是 180°。",
+     "unit": "°",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个四边形可以分成两个三角形。四边形的内角和是多少度？",
+     "answers": [
+      "360"
+     ],
+     "score": 8,
+     "explanation": "两个三角形的内角和：180°×2＝360°。",
+     "unit": "°",
+     "id": "5-4"
+    }
+   ]
+  }
+ ]
+}

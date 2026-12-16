@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}新增授权码 · 管理{% endblock %}
+{% block content %}
+  <a class="back" href="{{url_for('accounts_admin')}}">← 返回授权码</a>
+  <div class="page-heading"><div><h1>新增授权码</h1><p>勾选要开通的学科和学期，比如「语文 三年级上册」，一个码可以同时开通多个学科、多个学期。</p></div></div>
+  <section class="panel">
+    {% if error %}<p class="notice error" role="alert">{{error}}</p>{% endif %}
+    <form method="post" id="generate-form">
+      <input type="hidden" name="csrf" value="{{csrf()}}"><input type="hidden" name="nonce" value="{{nonce}}">
+      <div class="form-field"><label>开通学科和学期</label>{% with checked=pairs %}{% include 'term_grid.html' %}{% endwith %}<small>点表头可以整列、整行勾选。</small></div>
+      <div class="fields-row">
+        <div class="form-field"><label for="quantity">生成数量</label><input id="quantity" name="quantity" type="number" min="1" max="1000" required value="{{request.form.get('quantity','1')}}"></div>
+        <div class="form-field"><label for="device_limit">每码设备上限</label><input id="device_limit" name="device_limit" type="number" min="1" max="100" required value="{{request.form.get('device_limit','3')}}"><small>三个学科共用。</small></div>
+        <div class="form-field"><label for="buyer">买家备注（可不填）</label><input id="buyer" name="buyer" maxlength="500" value="{{request.form.get('buyer','')}}"></div>
+      </div>
+      <div class="form-actions"><button id="generate-button">生成授权码 ↗</button><a class="button secondary" href="{{url_for('accounts_admin')}}">取消</a></div>
+    </form>
+  </section>
+  <script>document.getElementById('generate-form').addEventListener('submit',function(e){if(!this.querySelector('input[name=st]:checked')){e.preventDefault();alert('请至少勾选一个学科和学期');return;}document.getElementById('generate-button').disabled=true;});</script>
+{% endblock %}

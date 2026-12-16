@@ -1,0 +1,430 @@
+{
+ "id": "english-g3t1-u1",
+ "subject": "english",
+ "term": "g3-t1",
+ "edition": null,
+ "kind": "unit",
+ "unit": "U1",
+ "unitName": "Unit 1 Let's be friends! · 交朋友",
+ "title": "三年级上册 Unit 1 Let's be friends! 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、听录音，选出你听到的单词",
+   "instruction": "每小题读两遍。",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "choice",
+     "score": 2,
+     "prompt": "听录音，选出你听到的单词。",
+     "audioText": "she",
+     "audio": "en-she.ae4755cc.mp3",
+     "options": [
+      "she",
+      "he",
+      "hi"
+     ],
+     "answer": "she",
+     "explanation": "录音读的是 she，意思是“她”。注意和 he、hi 区分。"
+    },
+    {
+     "id": "1-2",
+     "type": "choice",
+     "score": 2,
+     "prompt": "听录音，选出你听到的单词。",
+     "audioText": "friend",
+     "audio": "en-friend.466ec830.mp3",
+     "options": [
+      "friend",
+      "nine",
+      "hello"
+     ],
+     "answer": "friend",
+     "explanation": "录音读的是 friend，意思是“朋友”。注意和 nine、hello 区分。"
+    },
+    {
+     "id": "1-3",
+     "type": "choice",
+     "score": 2,
+     "prompt": "听录音，选出你听到的单词。",
+     "audioText": "nine",
+     "audio": "en-nine.c48fabec.mp3",
+     "options": [
+      "name",
+      "nine",
+      "hi"
+     ],
+     "answer": "nine",
+     "explanation": "录音读的是 nine，意思是“九”。注意和 name、hi 区分。"
+    },
+    {
+     "id": "1-4",
+     "type": "choice",
+     "score": 2,
+     "prompt": "听录音，选出你听到的单词。",
+     "audioText": "goodbye",
+     "audio": "en-goodbye.a833eb53.mp3",
+     "options": [
+      "good",
+      "hello",
+      "goodbye"
+     ],
+     "answer": "goodbye",
+     "explanation": "录音读的是 goodbye，意思是“再见”。注意和 good、hello 区分。"
+    },
+    {
+     "id": "1-5",
+     "type": "choice",
+     "score": 2,
+     "prompt": "听录音，选出你听到的单词。",
+     "audioText": "name",
+     "audio": "en-name.e8f3847e.mp3",
+     "options": [
+      "nine",
+      "my",
+      "name"
+     ],
+     "answer": "name",
+     "explanation": "录音读的是 name，意思是“名字”。注意和 nine、my 区分。"
+    }
+   ]
+  },
+  {
+   "title": "二、听录音，选出你听到的句子",
+   "instruction": "每小题读两遍。",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "choice",
+     "score": 3,
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "Hi, I'm Tom.",
+     "audio": "en-hi-i-m-tom.3b345244.mp3",
+     "options": [
+      "He's Tom.",
+      "Hi, I'm Sam.",
+      "Hi, I'm Tom."
+     ],
+     "answer": "Hi, I'm Tom.",
+     "explanation": "录音读的是 Hi, I'm Tom. 意思是“你好，我是汤姆。”"
+    },
+    {
+     "id": "2-2",
+     "type": "choice",
+     "score": 3,
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "Nice to meet you, too.",
+     "audio": "en-nice-to-meet-you-too.024d8cf4.mp3",
+     "options": [
+      "Goodbye, Amy!",
+      "Nice to meet you.",
+      "Nice to meet you, too."
+     ],
+     "answer": "Nice to meet you, too.",
+     "explanation": "录音读的是 Nice to meet you, too. 意思是“我也很高兴认识你。”"
+    },
+    {
+     "id": "2-3",
+     "type": "choice",
+     "score": 3,
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "She's my friend Lily.",
+     "audio": "en-she-s-my-friend-lily.b1e27e38.mp3",
+     "options": [
+      "She's Amy.",
+      "She's my friend Lily.",
+      "He's my friend Sam."
+     ],
+     "answer": "She's my friend Lily.",
+     "explanation": "录音读的是 She's my friend Lily. 意思是“她是我的朋友莉莉。”"
+    },
+    {
+     "id": "2-4",
+     "type": "choice",
+     "score": 3,
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "We're friends.",
+     "audio": "en-we-re-friends.89340baf.mp3",
+     "options": [
+      "Let's be friends!",
+      "He's my friend.",
+      "We're friends."
+     ],
+     "answer": "We're friends.",
+     "explanation": "录音读的是 We're friends. 意思是“我们是朋友。”"
+    }
+   ]
+  },
+  {
+   "title": "三、听录音，判断下面的说法与录音是否相符",
+   "instruction": "每小题读两遍。相符选“对”，不相符选“错”。",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "judge",
+     "score": 3,
+     "prompt": "说话的人叫莉莉。",
+     "audioText": "Hello, I'm Lily.",
+     "audio": "en-hello-i-m-lily.cb5b92b4.mp3",
+     "answer": true,
+     "explanation": "录音说的是 Hello, I'm Lily. 意思是“你好，我是莉莉”，与题目相符。"
+    },
+    {
+     "id": "3-2",
+     "type": "judge",
+     "score": 3,
+     "prompt": "他十岁。",
+     "audioText": "He's nine.",
+     "audio": "en-he-s-nine.b0930326.mp3",
+     "answer": false,
+     "explanation": "录音说的是 He's nine. 意思是“他九岁”，与题目不符。"
+    },
+    {
+     "id": "3-3",
+     "type": "judge",
+     "score": 3,
+     "prompt": "说话的人叫萨姆。",
+     "audioText": "My name is Sam.",
+     "audio": "en-my-name-is-sam.412ca2ac.mp3",
+     "answer": true,
+     "explanation": "录音说的是 My name is Sam. 意思是“我的名字是萨姆”，与题目相符。"
+    },
+    {
+     "id": "3-4",
+     "type": "judge",
+     "score": 3,
+     "prompt": "说话的人在和埃米打招呼问好。",
+     "audioText": "Goodbye, Amy!",
+     "audio": "en-goodbye-amy.efdcff62.mp3",
+     "answer": false,
+     "explanation": "录音说的是 Goodbye, Amy! 意思是“再见，埃米！”，这是道别时说的话，与题目不符。"
+    }
+   ]
+  },
+  {
+   "title": "四、选择题（单项选择和情景交际）",
+   "instruction": "读一读，选出正确的一项。",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "choice",
+     "score": 3,
+     "prompt": "I ___ Amy.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": "am",
+     "explanation": "I 后面用 am：I am Amy.（我是埃米。）"
+    },
+    {
+     "id": "4-2",
+     "type": "choice",
+     "score": 3,
+     "prompt": "（介绍一个女孩）___'s my friend Amy.",
+     "options": [
+      "I",
+      "She",
+      "He"
+     ],
+     "answer": "She",
+     "explanation": "介绍女孩用 she（她）：She's my friend Amy."
+    },
+    {
+     "id": "4-3",
+     "type": "choice",
+     "score": 3,
+     "prompt": "What's ___ name?",
+     "options": [
+      "I",
+      "your",
+      "you"
+     ],
+     "answer": "your",
+     "explanation": "问“你的名字”要用 your（你的）：What's your name?"
+    },
+    {
+     "id": "4-4",
+     "type": "choice",
+     "score": 3,
+     "prompt": "We ___ friends.",
+     "options": [
+      "are",
+      "am",
+      "is"
+     ],
+     "answer": "are",
+     "explanation": "we 后面用 are：We are friends. 也可以说 We're friends."
+    },
+    {
+     "id": "4-5",
+     "type": "choice",
+     "score": 3,
+     "prompt": "—Hello! I'm Sam.\n—___",
+     "options": [
+      "Nice to meet you, too.",
+      "Goodbye!",
+      "Hi! I'm Lily."
+     ],
+     "answer": "Hi! I'm Lily.",
+     "explanation": "别人问好并介绍自己，我们也先问好，再介绍自己。"
+    },
+    {
+     "id": "4-6",
+     "type": "choice",
+     "score": 3,
+     "prompt": "你想问新同学叫什么名字，你说：",
+     "options": [
+      "I'm Tom.",
+      "What's your name?",
+      "Nice to meet you, too."
+     ],
+     "answer": "What's your name?",
+     "explanation": "问别人的名字用 What's your name?"
+    },
+    {
+     "id": "4-7",
+     "type": "choice",
+     "score": 3,
+     "prompt": "第一次见到新朋友，你可以说：",
+     "options": [
+      "Goodbye!",
+      "Bye!",
+      "Nice to meet you."
+     ],
+     "answer": "Nice to meet you.",
+     "explanation": "初次见面说 Nice to meet you.（很高兴认识你。）Goodbye! 和 Bye! 是道别的话。"
+    },
+    {
+     "id": "4-8",
+     "type": "choice",
+     "score": 3,
+     "prompt": "放学了，你和朋友分开，你说：",
+     "options": [
+      "Bye!",
+      "Hello!",
+      "Hi!"
+     ],
+     "answer": "Bye!",
+     "explanation": "道别用 Goodbye! 或 Bye!；Hello! 和 Hi! 是打招呼的话。"
+    }
+   ]
+  },
+  {
+   "title": "五、补全对话",
+   "instruction": "从下面的词中选出合适的填空，每个词只用一次（括号里是提示）：friends / Goodbye / I'm / meet / name / too",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "score": 18,
+     "text": "A: Hello! [0] Lily. What's your [1]?\nB: My name is Tom. Nice to [2] you.\nA: Nice to meet you, [3].\nB: Let's be [4]!\nA: OK! [5], Tom!\nB: Bye, Lily!",
+     "answers": [
+      [
+       "I'm"
+      ],
+      [
+       "name"
+      ],
+      [
+       "meet"
+      ],
+      [
+       "too"
+      ],
+      [
+       "friends"
+      ],
+      [
+       "Goodbye"
+      ]
+     ],
+     "explanation": "I'm Lily 我是莉莉；What's your name? 问名字；Nice to meet you. 很高兴认识你，回答要加 too；Let's be friends! 让我们做朋友吧；最后道别说 Goodbye。"
+    }
+   ]
+  },
+  {
+   "title": "六、阅读理解",
+   "instruction": "读短文，完成练习。判断题相符选“对”，不相符选“错”。",
+   "passage": "Hello! My name is Amy. I'm nine. Sam is my friend. He's nine, too. Lily is my friend, too. She's nine. We're good friends.",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "judge",
+     "score": 4,
+     "prompt": "Amy 今年九岁。",
+     "answer": true,
+     "explanation": "短文说 I'm nine.，Amy 九岁。"
+    },
+    {
+     "id": "6-2",
+     "type": "judge",
+     "score": 4,
+     "prompt": "Sam 是 Amy 的朋友。",
+     "answer": true,
+     "explanation": "短文说 Sam is my friend.，Sam 是 Amy 的朋友。"
+    },
+    {
+     "id": "6-3",
+     "type": "judge",
+     "score": 4,
+     "prompt": "Sam 今年十岁。",
+     "answer": false,
+     "explanation": "短文说 He's nine, too.，Sam 也是九岁。"
+    },
+    {
+     "id": "6-4",
+     "type": "choice",
+     "score": 4,
+     "prompt": "Lily 是男孩还是女孩？",
+     "options": [
+      "女孩",
+      "男孩"
+     ],
+     "answer": "女孩",
+     "explanation": "短文介绍 Lily 时用的是 She's nine.，she 指女孩。"
+    },
+    {
+     "id": "6-5",
+     "type": "choice",
+     "score": 4,
+     "prompt": "短文里一共提到几个好朋友（算上 Amy）？",
+     "options": [
+      "两个",
+      "三个",
+      "四个"
+     ],
+     "answer": "三个",
+     "explanation": "Amy、Sam、Lily，一共三个好朋友。"
+    },
+    {
+     "id": "6-6",
+     "type": "choice",
+     "score": 4,
+     "prompt": "We're good friends. 的意思是：",
+     "options": [
+      "我是好朋友。",
+      "她是我的好朋友。",
+      "我们是好朋友。"
+     ],
+     "answer": "我们是好朋友。",
+     "explanation": "We're = We are（我们是），good friends 好朋友。"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "只考 Unit 1 Let's be friends! · 交朋友 的词汇和句型（三下单元卷可用到本册前面单元的少量常用词）。",
+   "题目全部依据单元词汇、句型自编；听力录音文字见各题 audioText。",
+   "三年级不考写作；听力约占三分之一。"
+  ],
+  "sources": [
+   "外研版（三年级起点）英语三年级上册教材单元目录与核心词汇、句型",
+   "本站三年级上册英语题库 sites/english/banks/listen-word.json、grammar.json、scene.json、read.json（单元词汇、句型与考点）"
+  ]
+ }
+}

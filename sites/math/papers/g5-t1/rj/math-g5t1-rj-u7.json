@@ -1,0 +1,347 @@
+{
+ "id": "math-g5t1-rj-u7",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 7,
+ "title": "五年级上册 第七单元 自测卷",
+ "unitName": "可能性",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "用“一定”“可能”或“不可能”填空：太阳从西边升起，[0]；明天下雨，[1]；一年有 12 个月，[2]。",
+     "answers": [
+      [
+       "不可能"
+      ],
+      [
+       "可能"
+      ],
+      [
+       "一定"
+      ]
+     ],
+     "score": 3,
+     "explanation": "按常识判断：太阳不会从西边升起；明天可能下雨也可能不下；一年一定有 12 个月。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "袋子里有 5 个红球、3 个黄球、1 个蓝球，任意摸一个，摸到[0]球的可能性最大，摸到[1]球的可能性最小。",
+     "answers": [
+      [
+       "红",
+       "红色"
+      ],
+      [
+       "蓝",
+       "蓝色"
+      ]
+     ],
+     "score": 4,
+     "explanation": "哪种球的个数多，摸到它的可能性就大；个数少，可能性就小。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "盒子里只有 6 个黄球，任意摸一个，[0]是黄球，[1]是红球。（填“一定”“可能”或“不可能”）",
+     "answers": [
+      [
+       "一定"
+      ],
+      [
+       "不可能"
+      ]
+     ],
+     "score": 4,
+     "explanation": "盒子里全是黄球，摸出的一定是黄球，不可能是红球。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "盒子里有 4 个红球和一些白球，要使摸到红球和白球的可能性相等，应放[0]个白球。",
+     "answers": [
+      [
+       "4"
+      ]
+     ],
+     "score": 3,
+     "explanation": "两种球个数相同，可能性就相等。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "掷一个写着 1～6 的正方体骰子，掷出 6，[0]；掷出 7，[1]。（填“一定”“可能”或“不可能”）",
+     "answers": [
+      [
+       "可能"
+      ],
+      [
+       "不可能"
+      ]
+     ],
+     "score": 4,
+     "explanation": "骰子上有 6，所以可能掷出 6；骰子上没有 7，不可能掷出 7。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "一个转盘平均分成 6 份，3 份涂红色，2 份涂黄色，1 份涂蓝色。转动转盘，指针停在[0]色区域的可能性最大，停在[1]色区域的可能性最小。",
+     "answers": [
+      [
+       "红"
+      ],
+      [
+       "蓝"
+      ]
+     ],
+     "score": 4,
+     "explanation": "红色占的份数最多，蓝色最少。",
+     "id": "1-6"
+    }
+   ]
+  },
+  {
+   "title": "二、判断。（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "可能性很小的事情，就不可能发生。",
+     "answer": false,
+     "score": 2,
+     "explanation": "可能性小也有可能发生，只是不容易发生。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "袋子里有 9 个红球、1 个白球，任意摸一个，一定是红球。",
+     "answer": false,
+     "score": 2,
+     "explanation": "也可能摸到那个白球，只能说摸到红球的可能性大。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "抛一枚硬币，正面朝上和反面朝上的可能性相等。",
+     "answer": true,
+     "score": 2,
+     "explanation": "硬币只有两面，两种情况的可能性相等。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "连续摸了 10 次都是红球，第 11 次一定还是红球。",
+     "answer": false,
+     "score": 2,
+     "explanation": "每次摸球都是随机的，第 11 次不一定是红球。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "盒子里只有红球，任意摸一个，摸出的一定是红球。",
+     "answer": true,
+     "score": 2,
+     "explanation": "没有别的颜色，只能摸到红球。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "从下面的袋子里任意摸一个球，摸到（　）球的可能性最大。",
+     "options": [
+      "红",
+      "黄",
+      "蓝"
+     ],
+     "answer": "黄",
+     "score": 3,
+     "explanation": "黄球有 6 个，比红球、蓝球都多。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 244 108\" width=\"244\" height=\"108\"><rect x=\"8\" y=\"8\" width=\"228\" height=\"92\" fill=\"#fafafa\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"34\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"68\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"68\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"102\" cy=\"34\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"102\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"136\" cy=\"34\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"136\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"170\" cy=\"34\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"170\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"204\" cy=\"34\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"204\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"34\" cy=\"68\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"34\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"68\" cy=\"68\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"68\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"102\" cy=\"68\" r=\"14\" fill=\"#a9c8f0\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"102\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">蓝</text><circle cx=\"136\" cy=\"68\" r=\"14\" fill=\"#a9c8f0\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"136\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">蓝</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的事情中，一定会发生的是（　）。",
+     "options": [
+      "明天会下雨",
+      "太阳从东方升起",
+      "抛硬币正面朝上",
+      "掷骰子掷出 7"
+     ],
+     "answer": "太阳从东方升起",
+     "score": 3,
+     "explanation": "太阳每天都从东方升起；下雨、正面朝上只是可能；骰子上没有 7。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "摸到红球算甲赢，摸到黄球算乙赢。用哪个袋子做游戏是公平的？",
+     "options": [
+      "3 个红球、3 个黄球",
+      "4 个红球、2 个黄球",
+      "2 个红球、5 个黄球",
+      "1 个红球、4 个黄球"
+     ],
+     "answer": "3 个红球、3 个黄球",
+     "score": 3,
+     "explanation": "红球和黄球个数相等，两人赢的可能性相等，游戏才公平。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "要使摸到红球的可能性最大，袋子里应该放（　）。",
+     "options": [
+      "5 个红球、3 个黄球、2 个蓝球",
+      "3 个红球、5 个黄球、2 个蓝球",
+      "2 个红球、2 个黄球、6 个蓝球",
+      "4 个红球、4 个黄球、2 个蓝球"
+     ],
+     "answer": "5 个红球、3 个黄球、2 个蓝球",
+     "score": 3,
+     "explanation": "红球要比其他每种颜色的球都多。最后一项红球和黄球一样多，不是最大。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "掷一个写着 1～6 的骰子，掷出单数小明赢，掷出双数小华赢。这个游戏（　）。",
+     "options": [
+      "公平",
+      "不公平",
+      "无法确定"
+     ],
+     "answer": "公平",
+     "score": 3,
+     "explanation": "单数 1、3、5 和双数 2、4、6 都是 3 个，两人赢的可能性相等。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、看图填一填、选一选。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "从下面的袋子里任意摸一个球，摸到红球和黄球的可能性[0]，摸到[1]球的可能性最小。",
+     "answers": [
+      [
+       "相等"
+      ],
+      [
+       "蓝",
+       "蓝色"
+      ]
+     ],
+     "score": 5,
+     "explanation": "红球、黄球都是 4 个，可能性相等；蓝球只有 1 个，可能性最小。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 244 108\" width=\"244\" height=\"108\"><rect x=\"8\" y=\"8\" width=\"228\" height=\"92\" fill=\"#fafafa\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"34\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"68\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"68\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"102\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"102\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"136\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"136\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"170\" cy=\"34\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"170\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"204\" cy=\"34\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"204\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"34\" cy=\"68\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"34\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"68\" cy=\"68\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"68\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text><circle cx=\"102\" cy=\"68\" r=\"14\" fill=\"#a9c8f0\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"102\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">蓝</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "用下面的袋子做游戏：摸到红球小东赢，摸到黄球小西赢。这个游戏公平吗？",
+     "options": [
+      "公平",
+      "不公平"
+     ],
+     "answer": "不公平",
+     "score": 5,
+     "explanation": "红球 3 个、黄球 1 个，小东赢的可能性大，不公平。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 244 74\" width=\"244\" height=\"74\"><rect x=\"8\" y=\"8\" width=\"228\" height=\"58\" fill=\"#fafafa\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"34\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"68\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"68\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"102\" cy=\"34\" r=\"14\" fill=\"#f4b4b4\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"102\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">红</text><circle cx=\"136\" cy=\"34\" r=\"14\" fill=\"#f7e58a\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"136\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">黄</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "上一题的袋子里，至少再放几个黄球，游戏才公平？",
+     "answers": [
+      "2"
+     ],
+     "score": 5,
+     "explanation": "红球 3 个，黄球也要 3 个，3－1＝2（个）。",
+     "unit": "个",
+     "id": "4-3"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "袋子里有 5 个红球、2 个黄球。至少再放进几个黄球，摸到黄球的可能性才会比红球大？",
+     "answers": [
+      "4"
+     ],
+     "score": 8,
+     "explanation": "黄球要比红球多，至少要 6 个，6－2＝4（个）。",
+     "unit": "个",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "往盒子里放 8 个球，有红、白、黄三种颜色，每种至少 1 个。要使摸到红球的可能性最大，白球次之，黄球最小，红球至少要放几个？",
+     "answers": [
+      "4"
+     ],
+     "score": 8,
+     "explanation": "红＞白＞黄，个数和是 8。如果红球是 3 个，白球最多 2 个、黄球最多 1 个，只有 6 个，不够 8 个；红球 4 个、白球 3 个、黄球 1 个正好。",
+     "unit": "个",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "盒子里有 6 个红球、4 个黄球。要使摸到两种球的可能性相等，要拿走几个红球？",
+     "answers": [
+      "2"
+     ],
+     "score": 7,
+     "explanation": "两种球要一样多：6－4＝2（个）。",
+     "unit": "个",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "盒子里有 10 个球，有红、黄、白三种，每种都有。红球比黄球多，黄球比白球多，白球最多有几个？",
+     "answers": [
+      "2"
+     ],
+     "score": 7,
+     "explanation": "白球 3 个时，黄球至少 4 个、红球至少 5 个，一共要 12 个，超过 10 个；白球 2 个、黄球 3 个、红球 5 个正好 10 个。",
+     "unit": "个",
+     "id": "5-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "袋子里有 3 个红球和 5 个黄球，每次摸一个，看完颜色放回去，一共摸 40 次。摸到哪种颜色的球可能多一些？（填颜色）",
+     "answers": [
+      "黄",
+      "黄球",
+      "黄色"
+     ],
+     "score": 8,
+     "explanation": "黄球个数多，摸到黄球的可能性大，摸 40 次时摸到黄球的次数可能多一些。",
+     "id": "5-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "只用“一定、可能、不可能”和“可能性大、小、相等”描述，不用分数表示可能性（与本单元游戏题库一致）。",
+   "“至少、最多放几个”由 gen 脚本枚举核对。"
+  ],
+  "sources": [
+   "NAS：26秋五年级上册数学《单元重点知识必备课课贴》人教（第七单元：一定、不可能、可能；可能性大小；游戏公平性）",
+   "sites/math/banks/chance.json（本单元游戏题库）"
+  ]
+ }
+}

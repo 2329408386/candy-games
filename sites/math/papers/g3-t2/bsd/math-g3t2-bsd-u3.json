@@ -1,0 +1,279 @@
+{
+ "id": "math-g3t2-bsd-u3",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 3,
+ "unitName": "周长",
+ "title": "三年级下册 第三单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "封闭图形一周边线的长度，叫作它的[0]。",
+     "answers": [
+      [
+       "周长"
+      ]
+     ],
+     "score": 3,
+     "explanation": "图形一周边线的长度就是周长。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "长方形的周长＝([0]＋[1])×2；正方形的周长＝[2]×4。",
+     "answers": [
+      [
+       "长",
+       "宽"
+      ],
+      [
+       "宽",
+       "长"
+      ],
+      [
+       "边长"
+      ]
+     ],
+     "score": 4,
+     "explanation": "长方形有两条长、两条宽；正方形 4 条边都相等。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "一个正方形的边长是 9 厘米，它的周长是[0]厘米。",
+     "answers": [
+      [
+       "36"
+      ]
+     ],
+     "score": 3,
+     "explanation": "9×4＝36（厘米）。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形长 8 厘米、宽 5 厘米，它的周长是[0]厘米。",
+     "answers": [
+      [
+       "26"
+      ]
+     ],
+     "score": 4,
+     "explanation": "(8＋5)×2＝13×2＝26（厘米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个正方形的周长是 24 厘米，它的边长是[0]厘米。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 4,
+     "explanation": "正方形 4 条边一样长：24÷4＝6（厘米）。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "4 个边长 1 厘米的小正方形排成一排拼成长方形，这个长方形的周长是[0]厘米。",
+     "answers": [
+      [
+       "10"
+      ]
+     ],
+     "score": 4,
+     "explanation": "拼成长 4 厘米、宽 1 厘米的长方形：(4＋1)×2＝10（厘米）。",
+     "id": "1-6"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "周长相等的两个长方形，形状一定相同。",
+     "answer": false,
+     "score": 3,
+     "explanation": "比如长 5 宽 1 和长 4 宽 2 的长方形，周长都是 12，形状不同。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "边长 4 厘米的正方形，周长是 16 厘米。",
+     "answer": true,
+     "score": 3,
+     "explanation": "4×4＝16（厘米）。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "长方形的周长一定比正方形的周长长。",
+     "answer": false,
+     "score": 3,
+     "explanation": "要看具体的长、宽和边长，比如长 3 宽 1 的长方形周长 8，边长 5 的正方形周长 20。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "两个同样的正方形拼成一个长方形，长方形的周长等于两个正方形周长的和。",
+     "answer": false,
+     "score": 3,
+     "explanation": "拼的时候中间有两条边合在一起，不算在周长里，周长变短了。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个图形的周长，就是围成它的所有边的长度之和。",
+     "answer": true,
+     "score": 3,
+     "explanation": "把一周的每条边加起来就是周长。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "从长方形纸上剪去一个角，剩下图形的周长一定比原来短。",
+     "answer": false,
+     "score": 3,
+     "explanation": "如果剪去的是一个小正方形缺口，周长可能不变；剪法不同，结果不同。",
+     "id": "2-6"
+    }
+   ]
+  },
+  {
+   "title": "三、看图做一做",
+   "items": [
+    {
+     "type": "fill",
+     "text": "每个小方格的边长是 1 厘米，这个图形的周长是[0]厘米。",
+     "answers": [
+      [
+       "12"
+      ]
+     ],
+     "score": 6,
+     "explanation": "沿着边线数一圈：3＋1＋2＋2＋1＋3＝12（厘米）。也可以把凹进去的边移出去，看成边长 3 厘米的正方形，周长 3×4＝12（厘米）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 176 150\" width=\"176\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"176\" height=\"150\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"166\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"166\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"166\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"166\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"166\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"166\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"36,36 114,36 114,62 62,62 62,114 36,114\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "fill",
+     "text": "每个小方格的边长是 1 厘米，图形甲的周长是[0]厘米。",
+     "answers": [
+      [
+       "10"
+      ]
+     ],
+     "score": 6,
+     "explanation": "甲是长 3 厘米、宽 2 厘米的长方形：(3＋2)×2＝10（厘米）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 124\" width=\"280\" height=\"124\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"124\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244\" y1=\"10\" x2=\"244\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"270\" y1=\"10\" x2=\"270\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"270\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"270\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"270\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"270\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"270\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"36,36 114,36 114,88 36,88\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><polygon points=\"166,36 244,36 244,88 218,88 218,62 192,62 192,88 166,88\" fill=\"#f7c0c0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"75\" y=\"72.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">甲</text><text x=\"179\" y=\"60.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">乙</text></svg>",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "图形甲和图形乙，哪个的周长长？",
+     "options": [
+      "甲",
+      "乙",
+      "一样长"
+     ],
+     "answer": "乙",
+     "score": 6,
+     "explanation": "乙是在甲那样的长方形上挖去一个小方格，挖进去的地方多了两条竖边：乙的周长是 10＋2＝12（厘米），比甲长。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 124\" width=\"280\" height=\"124\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"124\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244\" y1=\"10\" x2=\"244\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"270\" y1=\"10\" x2=\"270\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"270\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"270\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"270\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"270\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"270\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"36,36 114,36 114,88 36,88\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><polygon points=\"166,36 244,36 244,88 218,88 218,62 192,62 192,88 166,88\" fill=\"#f7c0c0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"75\" y=\"72.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">甲</text><text x=\"179\" y=\"60.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">乙</text></svg>",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "用 4 个边长 1 厘米的小正方形拼图形，拼成下面哪种图形周长最短？",
+     "options": [
+      "排成一排的长方形",
+      "2 行 2 列的正方形"
+     ],
+     "answer": "2 行 2 列的正方形",
+     "score": 6,
+     "explanation": "排成一排：(4＋1)×2＝10（厘米）；拼成正方形：2×4＝8（厘米）。长和宽越接近，周长越短。",
+     "id": "3-4"
+    }
+   ]
+  },
+  {
+   "title": "四、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一个篮球场长 28 米、宽 15 米，小明沿着篮球场的边跑了一圈，跑了多少米？",
+     "answers": [
+      "86"
+     ],
+     "score": 7,
+     "explanation": "(28＋15)×2＝43×2＝86（米）。",
+     "unit": "米",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个正方形花坛的边长是 12 米，在它的四周围上篱笆，篱笆长多少米？",
+     "answers": [
+      "48"
+     ],
+     "score": 7,
+     "explanation": "12×4＝48（米）。",
+     "unit": "米",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "用一根 36 厘米长的铁丝正好围成一个长方形，长是 10 厘米，宽是多少厘米？",
+     "answers": [
+      "8"
+     ],
+     "score": 7,
+     "explanation": "长＋宽＝36÷2＝18（厘米），宽＝18－10＝8（厘米）。",
+     "unit": "厘米",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "两个长 6 厘米、宽 3 厘米的长方形拼成一个正方形，这个正方形的周长是多少厘米？",
+     "answers": [
+      "24"
+     ],
+     "score": 7,
+     "explanation": "两个长方形的长边靠在一起，拼成边长 6 厘米的正方形：6×4＝24（厘米）。",
+     "unit": "厘米",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "用 20 米长的篱笆靠墙围一块长方形菜地（靠墙的一边不用篱笆）。菜地的两条宽各是 4 米，菜地的长是多少米？",
+     "answers": [
+      "12"
+     ],
+     "score": 8,
+     "explanation": "篱笆围了两条宽和一条长：20－4×2＝20－8＝12（米）。",
+     "unit": "米",
+     "id": "4-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "单元：周长（什么是周长、长方形周长、相等的周长）：认识周长、长方形和正方形的周长计算、拼图中的周长。"
+  ],
+  "sources": [
+   "北师大版（2024）数学三年级下册：单元与课时目录（网上教学设计目录：武术表演…怎样买最省钱、轴对称…小小设计师、什么是周长…相等的周长、分松果…讲故事、折盒子/叠盒子、不计算城堡/相等城堡/欢庆节日、小小护旗手/抓得住吗）及北师大版新教材三下内容结构解读文章",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构"
+  ]
+ }
+}

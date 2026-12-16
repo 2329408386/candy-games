@@ -11,7 +11,11 @@
   ]
  },
  "draw": {"count": 20},
- "ui": {"instruction": "看括号里的拼音，选出空格里该填的字。"},
+ "ui": {
+  "instruction": "看括号里的拼音，选出空格里该填的字。",
+  "units": ["1", "3", "4", "5", "6", "7", "8"],
+  "unitNames": {"1": "第一单元·识字", "3": "第三单元·阅读", "4": "第四单元·阅读", "5": "第五单元·识字", "6": "第六单元·阅读", "7": "第七单元·阅读", "8": "第八单元·阅读"}
+ },
  "questions": [
   {
    "id": "g1t2-literacy-001",
@@ -21,7 +25,8 @@
    "options": ["霜", "双", "雪", "相"],
    "answer": "霜",
    "explanation": "“秋霜”的“霜”读 shuāng，雨字头，和天气有关。“双”也读 shuāng，是“一双手”的“双”；“雪”读 xuě。",
-   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "秋霜降"}
+   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "秋霜降"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-002",
@@ -31,7 +36,8 @@
    "options": ["飘", "漂", "票", "风"],
    "answer": "飘",
    "explanation": "“飘”是风字旁，雪花被风吹着在空中飘。“漂”也读 piāo，是三点水，说的是在水上漂。",
-   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "冬雪飘"}
+   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "冬雪飘"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-003",
@@ -41,7 +47,8 @@
    "options": ["池", "地", "他", "迟"],
    "answer": "池",
    "explanation": "“池草”的“池”读 chí，三点水，池子里有水。“迟”也读 chí，是“迟到”的“迟”；“地”读 dì，“他”读 tā。",
-   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "池草青"}
+   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "池草青"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-004",
@@ -51,7 +58,8 @@
    "options": ["入", "人", "八", "如"],
    "answer": "入",
    "explanation": "“鸟入林”的“入”读 rù，意思是进去，撇短捺长。“人”读 rén，撇长捺短。",
-   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "鸟入林"}
+   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "鸟入林"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-005",
@@ -61,7 +69,8 @@
    "options": ["红", "江", "工", "虹"],
    "answer": "红",
    "explanation": "“红”读 hóng，绞丝旁，是一种颜色。“虹”也读 hóng，是“彩虹”的“虹”；“江”读 jiāng。",
-   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "山花红"}
+   "source": {"lesson": "春夏秋冬", "type": "课文原句", "label": "《春夏秋冬》 · 课文原句", "detailTitle": "查看课文原句", "detail": "山花红"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-006",
@@ -71,7 +80,8 @@
    "options": ["姓", "性", "星", "生"],
    "answer": "姓",
    "explanation": "“姓”读 xìng，女字旁，说的是一家人的姓。“性”也读 xìng，是竖心旁，意思不一样；“星”读 xīng。",
-   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我姓李。"}
+   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我姓李。"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-007",
@@ -81,7 +91,8 @@
    "options": ["胡", "湖", "古", "故"],
    "answer": "胡",
    "explanation": "“古月胡”就是“古”加“月”，读 hú。“湖”也读 hú，三点水，是“湖水”的“湖”。",
-   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "古月胡，"}
+   "source": {"lesson": "姓氏歌", "type": "课文原句", "label": "《姓氏歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "古月胡，"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-008",
@@ -91,7 +102,8 @@
    "options": ["晴", "清", "请", "情"],
    "answer": "晴",
    "explanation": "“天气晴”的“晴”读 qíng，日字旁，天上有太阳就是晴天。“清”是三点水，“请”是言字旁，“情”是竖心旁。",
-   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "河水清清天气晴，"}
+   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "河水清清天气晴，"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-009",
@@ -101,7 +113,8 @@
    "options": ["睛", "晴", "请", "精"],
    "answer": "睛",
    "explanation": "“眼睛”的“睛”读 jīng，目字旁，和眼睛有关。“精”也读 jīng，是米字旁；“晴”读 qíng。",
-   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小小青蛙大眼睛。"}
+   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小小青蛙大眼睛。"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-010",
@@ -111,7 +124,8 @@
    "options": ["苗", "田", "猫", "描"],
    "answer": "苗",
    "explanation": "“禾苗”的“苗”读 miáo，草字头，和植物有关。“描”也读 miáo，是提手旁；“猫”读 māo。",
-   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "保护禾苗吃害虫，"}
+   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "保护禾苗吃害虫，"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-011",
@@ -121,7 +135,8 @@
    "options": ["少", "小", "沙", "步"],
    "answer": "少",
    "explanation": "“不少”的“少”读 shǎo，比“小”多一撇。“小”读 xiǎo，“沙”读 shā。",
-   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "做了不少好事情。"}
+   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "做了不少好事情。"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-012",
@@ -131,7 +146,8 @@
    "options": ["凉", "京", "亮", "粮"],
    "answer": "凉",
    "explanation": "“凉风”的“凉”读 liáng，两点水，和冷有关。“粮”也读 liáng，是“粮食”的“粮”；“亮”读 liàng。",
-   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "左右相遇起凉风。"}
+   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "左右相遇起凉风。"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-013",
@@ -141,7 +157,8 @@
    "options": ["喜", "洗", "吉", "喝"],
    "answer": "喜",
    "explanation": "“喜欢”的“喜”读 xǐ。“洗”也读 xǐ，是三点水的“洗手”的“洗”；“吉”读 jí。",
-   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "绿的喜欢及时雨，"}
+   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "绿的喜欢及时雨，"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-014",
@@ -151,7 +168,8 @@
    "options": ["万", "方", "力", "玩"],
    "answer": "万",
    "explanation": "“万里”的“万”读 wàn。“方”读 fāng，第一笔是点；“力”读 lì，“玩”读 wán。",
-   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“日”出万里无云，"}
+   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“日”出万里无云，"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-015",
@@ -161,7 +179,8 @@
    "options": ["感", "敢", "咸", "赶"],
    "answer": "感",
    "explanation": "“感动”的“感”读 gǎn，下面是心字底，和心情有关。“敢”“赶”读音一样，意思不同；“咸”读 xián。",
-   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“心”至令人感动，"}
+   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“心”至令人感动，"},
+   "unit": "1"
   },
   {
    "id": "g1t2-literacy-016",
@@ -285,7 +304,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小公鸡和小鸭子一块儿出去玩。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-026",
@@ -295,7 +315,8 @@
    "options": ["地", "他", "池", "也"],
    "answer": "地",
    "explanation": "“草地”的“地”读 dì，土字旁，和土地有关。“他”读 tā，“池”读 chí。",
-   "source": {"lesson": "小公鸡和小鸭子", "type": "课文原句", "label": "《小公鸡和小鸭子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他们走进草地里。"}
+   "source": {"lesson": "小公鸡和小鸭子", "type": "课文原句", "label": "《小公鸡和小鸭子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他们走进草地里。"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-027",
@@ -311,7 +332,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小公鸡找到了许多虫子，吃得很欢。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-028",
@@ -327,7 +349,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小鸭子捉不到虫子，急得直哭。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-029",
@@ -343,7 +366,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "公鸡弟弟，我到河里捉鱼给你吃。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-030",
@@ -359,7 +383,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他飞快地游到小公鸡身边，"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-031",
@@ -375,7 +400,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "让小公鸡坐在自己的背上。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-032",
@@ -385,7 +411,8 @@
    "options": ["邻", "林", "令", "领"],
    "answer": "邻",
    "explanation": "“邻居”的“邻”读 lín。“林”也读 lín，是“树林”的“林”；“令”读 lìng。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "树有了邻居，"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "树有了邻居，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-033",
@@ -395,7 +422,8 @@
    "options": ["睡", "垂", "睛", "水"],
    "answer": "睡",
    "explanation": "“睡觉”的“睡”读 shuì，目字旁，睡觉要闭上眼睛。“垂”读 chuí，“睛”读 jīng，“水”读 shuǐ。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "安安静静地睡觉了。"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "安安静静地睡觉了。"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-034",
@@ -405,7 +433,8 @@
    "options": ["独", "读", "烛", "虫"],
    "answer": "独",
    "explanation": "“独自”的“独”读 dú，反犬旁。“读”也读 dú，是“读书”的“读”；“虫”读 chóng。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "独自一人，静悄悄的，"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "独自一人，静悄悄的，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-035",
@@ -415,7 +444,8 @@
    "options": ["纸", "只", "低", "氏"],
    "answer": "纸",
    "explanation": "“纸”读 zhǐ，绞丝旁。“只”也读 zhǐ，是“只有”的“只”；“低”读 dī。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "正好用纸折船，折马……"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "正好用纸折船，折马……"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-036",
@@ -425,7 +455,8 @@
    "options": ["跳", "桃", "挑", "逃"],
    "answer": "跳",
    "explanation": "“跳绳”的“跳”读 tiào，足字旁，和脚有关。“桃”“逃”读 táo，“挑”读 tiāo。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "踢毽子，跳绳，搭积木，"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "踢毽子，跳绳，搭积木，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-037",
@@ -441,7 +472,8 @@
     "label": "《怎么都快乐》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "还有下象棋，打羽毛球，坐跷跷板……"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-038",
@@ -451,7 +483,8 @@
    "options": ["流", "六", "留", "柳"],
    "answer": "流",
    "explanation": "“轮流”的“流”读 liú，三点水。“留”也读 liú，是“留下”的“留”；“六”读 liù。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你跳，我跳，轮流跳。"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你跳，我跳，轮流跳。"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-039",
@@ -461,7 +494,8 @@
    "options": ["拔", "拨", "八", "把"],
    "answer": "拔",
    "explanation": "“拔河”的“拔”读 bá。“拨”和它很像，读 bō，是“拨水”的“拨”；“把”读 bǎ。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "拔河，老鹰捉小鸡，"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "拔河，老鹰捉小鸡，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-040",
@@ -471,7 +505,8 @@
    "options": ["运", "远", "云", "进"],
    "answer": "运",
    "explanation": "“运动会”的“运”读 yùn，走之里面是“云”。“远”读 yuǎn，走之里面是“元”。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "连开运动会也可以。"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "连开运动会也可以。"},
+   "unit": "3"
   },
   {
    "id": "g1t2-literacy-041",
@@ -481,7 +516,8 @@
    "options": ["床", "窗", "庄", "广"],
    "answer": "床",
    "explanation": "“床前”的“床”读 chuáng，广字头下面一个“木”。“窗”读 chuāng，是“窗户”的“窗”；“广”读 guǎng。",
-   "source": {"lesson": "静夜思", "type": "课文原句", "label": "《静夜思》 · 课文原句", "detailTitle": "查看课文原句", "detail": "床前明月光，"}
+   "source": {"lesson": "静夜思", "type": "课文原句", "label": "《静夜思》 · 课文原句", "detailTitle": "查看课文原句", "detail": "床前明月光，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-042",
@@ -491,7 +527,8 @@
    "options": ["望", "忘", "往", "王"],
    "answer": "望",
    "explanation": "“望明月”的“望”读 wàng，意思是往远处看。“忘”也读 wàng，是“忘记”的“忘”；“往”读 wǎng。",
-   "source": {"lesson": "静夜思", "type": "课文原句", "label": "《静夜思》 · 课文原句", "detailTitle": "查看课文原句", "detail": "举头望明月，"}
+   "source": {"lesson": "静夜思", "type": "课文原句", "label": "《静夜思》 · 课文原句", "detailTitle": "查看课文原句", "detail": "举头望明月，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-043",
@@ -501,7 +538,8 @@
    "options": ["故", "古", "做", "姑"],
    "answer": "故",
    "explanation": "“故乡”的“故”读 gù，右边是反文旁。“古”读 gǔ，“做”读 zuò，“姑”读 gū。",
-   "source": {"lesson": "静夜思", "type": "课文原句", "label": "《静夜思》 · 课文原句", "detailTitle": "查看课文原句", "detail": "低头思故乡。"}
+   "source": {"lesson": "静夜思", "type": "课文原句", "label": "《静夜思》 · 课文原句", "detailTitle": "查看课文原句", "detail": "低头思故乡。"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-044",
@@ -511,7 +549,8 @@
    "options": ["敢", "感", "赶", "取"],
    "answer": "敢",
    "explanation": "“不敢”的“敢”读 gǎn，右边是反文旁。“感”“赶”读音一样，意思不同；“取”读 qǔ。",
-   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天一黑就不敢往外瞧。"}
+   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天一黑就不敢往外瞧。"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-045",
@@ -521,7 +560,8 @@
    "options": ["窗", "床", "穿", "空"],
    "answer": "窗",
    "explanation": "“窗外”的“窗”读 chuāng，穴宝盖。“床”读 chuáng，“穿”读 chuān。",
-   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "可我一看窗外心就乱跳……"}
+   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "可我一看窗外心就乱跳……"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-046",
@@ -531,7 +571,8 @@
    "options": ["晚", "碗", "免", "完"],
    "answer": "晚",
    "explanation": "“晚上”的“晚”读 wǎn，日字旁。“碗”也读 wǎn，是石字旁的“饭碗”；“完”读 wán。",
-   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "爸爸晚上偏要拉我去散步，"}
+   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "爸爸晚上偏要拉我去散步，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-047",
@@ -541,7 +582,8 @@
    "options": ["午", "牛", "五", "千"],
    "answer": "午",
    "explanation": "“端午”的“午”读 wǔ，竖不出头。“牛”的竖出头，读 niú；“五”也读 wǔ，是数字。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一到端午节，外婆总会煮好一锅粽子，"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一到端午节，外婆总会煮好一锅粽子，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-048",
@@ -551,7 +593,8 @@
    "options": ["包", "抱", "跑", "句"],
    "answer": "包",
    "explanation": "“包粽子”的“包”读 bāo。“抱”读 bào，“跑”读 pǎo，“句”读 jù。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "粽子是用青青的箬竹叶包的，"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "粽子是用青青的箬竹叶包的，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-049",
@@ -567,7 +610,8 @@
     "label": "《端午粽》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "里面裹着白白的糯米，中间有一颗红红的枣。"
-   }
+   },
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-050",
@@ -577,7 +621,8 @@
    "options": ["甜", "田", "填", "话"],
    "answer": "甜",
    "explanation": "“又黏又甜”的“甜”读 tián，左边是“舌”。“田”“填”读音一样，意思不同；“话”读 huà。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "剥开粽叶，咬一口粽子，真是又黏又甜。"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "剥开粽叶，咬一口粽子，真是又黏又甜。"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-051",
@@ -587,7 +632,8 @@
    "options": ["诗", "时", "师", "特"],
    "answer": "诗",
    "explanation": "“诗人”的“诗”读 shī，言字旁。“师”也读 shī，是“老师”的“师”；“时”读 shí。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "传说是为了纪念爱国诗人屈原。"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "传说是为了纪念爱国诗人屈原。"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-052",
@@ -597,7 +643,8 @@
    "options": ["篮", "蓝", "兰", "监"],
    "answer": "篮",
    "explanation": "“一小篮”的“篮”读 lán，竹字头，篮子是用竹子编的。“蓝”是草字头，表示颜色。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "外婆还会装一小篮粽子要我们带回去，"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "外婆还会装一小篮粽子要我们带回去，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-literacy-053",
@@ -607,7 +654,8 @@
    "options": ["蜻", "清", "晴", "请"],
    "answer": "蜻",
    "explanation": "“蜻蜓”的“蜻”读 qīng，虫字旁，和小虫子有关。“清”也读 qīng，是三点水；“晴”读 qíng。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜻蜓半空展翅飞，"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜻蜓半空展翅飞，"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-054",
@@ -617,7 +665,8 @@
    "options": ["捉", "足", "桌", "促"],
    "answer": "捉",
    "explanation": "“捉迷藏”的“捉”读 zhuō，提手旁，和手有关。“桌”也读 zhuō，是“桌子”的“桌”；“足”读 zú。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蝴蝶花间捉迷藏。"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蝴蝶花间捉迷藏。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-055",
@@ -627,7 +676,8 @@
    "options": ["游", "油", "由", "有"],
    "answer": "游",
    "explanation": "“游得欢”的“游”读 yóu，三点水，在水里游。“油”“由”读音一样，意思不同；“有”读 yǒu。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蝌蚪池中游得欢，"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蝌蚪池中游得欢，"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-056",
@@ -637,7 +687,8 @@
    "options": ["网", "往", "肉", "冈"],
    "answer": "网",
    "explanation": "“结网”的“网”读 wǎng。“往”也读 wǎng，是“来往”的“往”；“肉”读 ròu。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜘蛛房前结网忙。"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜘蛛房前结网忙。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-057",
@@ -647,7 +698,8 @@
    "options": ["夕", "多", "西", "名"],
    "answer": "夕",
    "explanation": "“夕阳”的“夕”读 xī，是傍晚的太阳。“西”也读 xī，是方向；“多”是两个“夕”，读 duō。",
-   "source": {"lesson": "古对今", "type": "课文原句", "label": "《古对今》 · 课文原句", "detailTitle": "查看课文原句", "detail": "朝霞对夕阳。"}
+   "source": {"lesson": "古对今", "type": "课文原句", "label": "《古对今》 · 课文原句", "detailTitle": "查看课文原句", "detail": "朝霞对夕阳。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-058",
@@ -657,7 +709,8 @@
    "options": ["语", "雨", "鱼", "话"],
    "answer": "语",
    "explanation": "“鸟语”的“语”读 yǔ，言字旁，和说话有关。“雨”也读 yǔ，是下雨的“雨”；“鱼”读 yú。",
-   "source": {"lesson": "古对今", "type": "课文原句", "label": "《古对今》 · 课文原句", "detailTitle": "查看课文原句", "detail": "鸟语对花香。"}
+   "source": {"lesson": "古对今", "type": "课文原句", "label": "《古对今》 · 课文原句", "detailTitle": "查看课文原句", "detail": "鸟语对花香。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-059",
@@ -667,7 +720,8 @@
    "options": ["铃", "玲", "冷", "领"],
    "answer": "铃",
    "explanation": "“铃声”的“铃”读 líng，金字旁，铃是金属做的。“玲”也读 líng；“冷”读 lěng。",
-   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "铃声响，下课了。"}
+   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "铃声响，下课了。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-060",
@@ -677,7 +731,8 @@
    "options": ["体", "休", "本", "题"],
    "answer": "体",
    "explanation": "“身体”的“体”读 tǐ，单人旁加“本”。“休”是单人旁加“木”，读 xiū；“本”读 běn。",
-   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天天锻炼身体好。"}
+   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天天锻炼身体好。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-literacy-061",
@@ -687,7 +742,8 @@
    "options": ["娃", "蛙", "挂", "哇"],
    "answer": "娃",
    "explanation": "“小娃”的“娃”读 wá，女字旁，指小孩子。“蛙”读 wā，是“青蛙”的“蛙”；“挂”读 guà。",
-   "source": {"lesson": "池上", "type": "课文原句", "label": "《池上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小娃撑小艇，"}
+   "source": {"lesson": "池上", "type": "课文原句", "label": "《池上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小娃撑小艇，"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-062",
@@ -697,7 +753,8 @@
    "options": ["采", "菜", "彩", "米"],
    "answer": "采",
    "explanation": "“偷采”的“采”读 cǎi，意思是摘。“彩”也读 cǎi，是“彩色”的“彩”；“菜”读 cài。",
-   "source": {"lesson": "池上", "type": "课文原句", "label": "《池上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "偷采白莲回。"}
+   "source": {"lesson": "池上", "type": "课文原句", "label": "《池上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "偷采白莲回。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-063",
@@ -707,7 +764,8 @@
    "options": ["道", "到", "首", "刀"],
    "answer": "道",
    "explanation": "“一道”的“道”读 dào。“到”也读 dào，是“到家”的“到”；“首”读 shǒu。",
-   "source": {"lesson": "池上", "type": "课文原句", "label": "《池上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "浮萍一道开。"}
+   "source": {"lesson": "池上", "type": "课文原句", "label": "《池上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "浮萍一道开。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-064",
@@ -717,7 +775,8 @@
    "options": ["露", "路", "雷", "落"],
    "answer": "露",
    "explanation": "“露”读 lù，雨字头。“路”也读 lù，是“小路”的“路”；“雷”读 léi。",
-   "source": {"lesson": "小池", "type": "课文原句", "label": "《小池》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小荷才露尖尖角，"}
+   "source": {"lesson": "小池", "type": "课文原句", "label": "《小池》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小荷才露尖尖角，"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-065",
@@ -727,7 +786,8 @@
    "options": ["立", "力", "位", "粒"],
    "answer": "立",
    "explanation": "“立上头”的“立”读 lì，意思是站。“力”“粒”读音一样，意思不同；“位”读 wèi。",
-   "source": {"lesson": "小池", "type": "课文原句", "label": "《小池》 · 课文原句", "detailTitle": "查看课文原句", "detail": "早有蜻蜓立上头。"}
+   "source": {"lesson": "小池", "type": "课文原句", "label": "《小池》 · 课文原句", "detailTitle": "查看课文原句", "detail": "早有蜻蜓立上头。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-066",
@@ -737,7 +797,8 @@
    "options": ["脚", "角", "叫", "却"],
    "answer": "脚",
    "explanation": "“脚丫”的“脚”读 jiǎo，月字旁，和身体有关。“角”也读 jiǎo，是“牛角”的“角”；“叫”读 jiào。",
-   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悄悄地挠我的小脚丫。"}
+   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悄悄地挠我的小脚丫。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-067",
@@ -747,7 +808,8 @@
    "options": ["贝", "见", "背", "页"],
    "answer": "贝",
    "explanation": "“贝壳”的“贝”读 bèi，最后一笔是点。“见”的最后一笔是竖弯钩，读 jiàn；“背”也读 bèi。",
-   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "它给我捧来雪白的贝壳、青青的小虾。"}
+   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "它给我捧来雪白的贝壳、青青的小虾。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-068",
@@ -757,7 +819,8 @@
    "options": ["像", "象", "向", "相"],
    "answer": "像",
    "explanation": "“就像”的“像”读 xiàng，单人旁。“象”是“大象”的“象”，“向”是“方向”的“向”，读音一样，意思不同。",
-   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "就像淘气的小娃娃。"}
+   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "就像淘气的小娃娃。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-069",
@@ -767,7 +830,8 @@
    "options": ["淋", "林", "临", "邻"],
    "answer": "淋",
    "explanation": "“淋着雨”的“淋”读 lín，三点水，和水有关。“林”“临”“邻”读音一样，意思不同。",
-   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小心淋着雨。"}
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小心淋着雨。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-070",
@@ -777,7 +841,8 @@
    "options": ["忙", "忘", "芒", "亡"],
    "answer": "忙",
    "explanation": "“连忙”的“忙”读 máng，竖心旁。“忘”读 wàng，“亡”读 wáng。",
-   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小白兔连忙挎起篮子往家跑。"}
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小白兔连忙挎起篮子往家跑。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-literacy-071",
@@ -793,7 +858,8 @@
     "label": "《文具的家》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "橡皮，只擦了一回，再想擦，就找不着了。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-072",
@@ -803,7 +869,8 @@
    "options": ["双", "又", "霜", "对"],
    "answer": "双",
    "explanation": "“一双”的“双”读 shuāng，是两个“又”。“霜”也读 shuāng，是“秋霜”的“霜”；“对”读 duì。",
-   "source": {"lesson": "文具的家", "type": "课文原句", "label": "《文具的家》 · 课文原句", "detailTitle": "查看课文原句", "detail": "贝贝眨着一双大眼睛，"}
+   "source": {"lesson": "文具的家", "type": "课文原句", "label": "《文具的家》 · 课文原句", "detailTitle": "查看课文原句", "detail": "贝贝眨着一双大眼睛，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-073",
@@ -819,7 +886,8 @@
     "label": "《文具的家》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "你有一个家，每天放学后，你都平平安安地回家。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-074",
@@ -829,7 +897,8 @@
    "options": ["洗", "喜", "先", "西"],
    "answer": "洗",
    "explanation": "“洗脸”的“洗”读 xǐ，三点水。“喜”也读 xǐ，是“喜欢”的“喜”；“先”读 xiān。",
-   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他很快地洗了脸，吃了早饭，"}
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他很快地洗了脸，吃了早饭，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-075",
@@ -839,7 +908,8 @@
    "options": ["灯", "登", "订", "火"],
    "answer": "灯",
    "explanation": "“绿灯”的“灯”读 dēng，火字旁。“登”也读 dēng；“订”读 dìng。",
-   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "到了十字路口，他看见前面是绿灯，"}
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "到了十字路口，他看见前面是绿灯，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-076",
@@ -849,7 +919,8 @@
    "options": ["站", "战", "占", "立"],
    "answer": "站",
    "explanation": "“车站”的“站”读 zhàn，立字旁。“战”也读 zhàn，是“战士”的“战”。",
-   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他向停在车站的公共汽车跑去，"}
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他向停在车站的公共汽车跑去，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-077",
@@ -865,7 +936,8 @@
     "label": "《一分钟》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "元元红着脸，低着头，坐到了自己的座位上。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-078",
@@ -875,7 +947,8 @@
    "options": ["迟", "池", "尺", "驰"],
    "answer": "迟",
    "explanation": "“迟到”的“迟”读 chí，走之旁。“池”也读 chí，是“水池”的“池”；“尺”读 chǐ。",
-   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "今天你迟到了二十分钟。"}
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "今天你迟到了二十分钟。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-079",
@@ -885,7 +958,8 @@
    "options": ["知", "只", "支", "织"],
    "answer": "知",
    "explanation": "“通知”的“知”读 zhī。“支”“织”读音一样，意思不同。",
-   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "老虎让狗熊通知大家。"}
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "老虎让狗熊通知大家。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-080",
@@ -895,7 +969,8 @@
    "options": ["问", "间", "闪", "门"],
    "answer": "问",
    "explanation": "“问”读 wèn，门字框里面是“口”，问话要用嘴。“间”读 jiān，“闪”读 shǎn。",
-   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“为什么？”狗熊问。"}
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“为什么？”狗熊问。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-081",
@@ -911,7 +986,8 @@
     "label": "《动物王国开大会》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "动物们都来到森林广场，准时参加了大会。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-082",
@@ -921,7 +997,8 @@
    "options": ["往", "住", "网", "主"],
    "answer": "往",
    "explanation": "“往前走”的“往”读 wǎng，双人旁。“住”是单人旁，读 zhù；“网”也读 wǎng。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "扛着往前走。"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "扛着往前走。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-083",
@@ -931,7 +1008,8 @@
    "options": ["桃", "挑", "逃", "跳"],
    "answer": "桃",
    "explanation": "“桃树”的“桃”读 táo，木字旁。“逃”也读 táo，是“逃走”的“逃”；“跳”读 tiào。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "走到一棵桃树下。"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "走到一棵桃树下。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-084",
@@ -941,7 +1019,8 @@
    "options": ["抱", "包", "跑", "报"],
    "answer": "抱",
    "explanation": "“抱着”的“抱”读 bào，提手旁，要用手抱。“报”也读 bào，是“报纸”的“报”；“跑”读 pǎo。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子抱着一个大西瓜往回走。"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子抱着一个大西瓜往回走。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-085",
@@ -957,7 +1036,8 @@
     "label": "《小猴子下山》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他看见一只小兔子蹦蹦跳跳的，真可爱，"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-086",
@@ -967,7 +1047,8 @@
    "options": ["进", "近", "井", "这"],
    "answer": "进",
    "explanation": "“跑进”的“进”读 jìn，走之里面是“井”。“近”也读 jìn，是“远近”的“近”。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小兔子跑进树林里，不见了。"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小兔子跑进树林里，不见了。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-087",
@@ -977,7 +1058,8 @@
    "options": ["手", "首", "毛", "守"],
    "answer": "手",
    "explanation": "“空着手”的“手”读 shǒu。“首”也读 shǒu，是“一首诗”的“首”；“毛”读 máo。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子只好空着手回家去。"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子只好空着手回家去。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-literacy-088",
@@ -987,7 +1069,8 @@
    "options": ["干", "千", "午", "赶"],
    "answer": "干",
    "explanation": "“树干”的“干”读 gàn，第一笔是横。“千”的第一笔是撇，读 qiān；“午”读 wǔ。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉树干里的害虫，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉树干里的害虫，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-089",
@@ -997,7 +1080,8 @@
    "options": ["田", "由", "电", "甜"],
    "answer": "田",
    "explanation": "“水田”的“田”读 tián。“由”读 yóu，“电”读 diàn；“甜”也读 tián，是味道甜。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉水田里的害虫，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉水田里的害虫，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-090",
@@ -1007,7 +1091,8 @@
    "options": ["久", "九", "欠", "又"],
    "answer": "久",
    "explanation": "“不久”的“久”读 jiǔ。“九”也读 jiǔ，是数字；“欠”读 qiàn。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "不久，棉花姑娘的病好了，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "不久，棉花姑娘的病好了，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-091",
@@ -1017,7 +1102,8 @@
    "options": ["湖", "胡", "糊", "河"],
    "answer": "湖",
    "explanation": "“湖里”的“湖”读 hú，三点水。“胡”也读 hú，是“胡子”的“胡”；“河”读 hé。",
-   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一个木瓜从高高的树上掉进湖里，咕咚！"}
+   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一个木瓜从高高的树上掉进湖里，咕咚！"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-092",
@@ -1027,7 +1113,8 @@
    "options": ["吓", "下", "虾", "叫"],
    "answer": "吓",
    "explanation": "“吓了一跳”的“吓”读 xià，口字旁加“下”。“下”也读 xià；“虾”读 xiā。",
-   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "兔子吓了一跳，拔腿就跑。"}
+   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "兔子吓了一跳，拔腿就跑。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-093",
@@ -1037,7 +1124,8 @@
    "options": ["象", "像", "向", "家"],
    "answer": "象",
    "explanation": "“大象”的“象”读 xiàng。“像”是“好像”的“像”，“向”是“方向”的“向”，读音一样，意思不同。",
-   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "大象看见了，也跟着跑起来。"}
+   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "大象看见了，也跟着跑起来。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-094",
@@ -1047,7 +1135,8 @@
    "options": ["拦", "栏", "兰", "拉"],
    "answer": "拦",
    "explanation": "“拦住”的“拦”读 lán，提手旁，要用手拦。“栏”是木字旁，“兰”读音也一样，意思不同；“拉”读 lā。",
-   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "野牛拦住他，"}
+   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "野牛拦住他，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-095",
@@ -1057,7 +1146,8 @@
    "options": ["边", "过", "力", "变"],
    "answer": "边",
    "explanation": "“湖边”的“边”读 biān，走之里面是“力”。“过”读 guò，“变”读 biàn。",
-   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "兔子领着大家来到湖边。"}
+   "source": {"lesson": "咕咚", "type": "课文原句", "label": "《咕咚》 · 课文原句", "detailTitle": "查看课文原句", "detail": "兔子领着大家来到湖边。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-096",
@@ -1067,7 +1157,8 @@
    "options": ["角", "脚", "用", "鱼"],
    "answer": "角",
    "explanation": "“墙角”的“角”读 jiǎo。“脚”也读 jiǎo，是“小脚丫”的“脚”；“用”读 yòng。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小壁虎在墙角捉蚊子，"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小壁虎在墙角捉蚊子，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-097",
@@ -1077,7 +1168,8 @@
    "options": ["难", "南", "男", "准"],
    "answer": "难",
    "explanation": "“难看”的“难”读 nán。“南”“男”读音一样，意思不同；“准”读 zhǔn。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "没有尾巴多难看哪！"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "没有尾巴多难看哪！"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-098",
@@ -1087,7 +1179,8 @@
    "options": ["拨", "拔", "波", "发"],
    "answer": "拨",
    "explanation": "“拨水”的“拨”读 bō，提手旁加“发”。“拔”读 bá，是“拔河”的“拔”；“波”也读 bō。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我要用尾巴拨水呢。"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我要用尾巴拨水呢。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-099",
@@ -1097,7 +1190,8 @@
    "options": ["赶", "起", "敢", "感"],
    "answer": "赶",
    "explanation": "“赶蝇子”的“赶”读 gǎn，走字旁。“起”读 qǐ；“敢”“感”读音一样，意思不同。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我要用尾巴赶蝇子呢。"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我要用尾巴赶蝇子呢。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-literacy-100",
@@ -1107,7 +1201,8 @@
    "options": ["向", "象", "像", "问"],
    "answer": "向",
    "explanation": "“方向”的“向”读 xiàng。“象”“像”读音一样，意思不同；“问”读 wèn。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我要用尾巴掌握方向呢。"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我要用尾巴掌握方向呢。"},
+   "unit": "8"
   }
  ]
 }

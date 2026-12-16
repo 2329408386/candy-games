@@ -1,0 +1,367 @@
+{
+ "id": "math-g2t1-bsd-u5",
+ "subject": "math",
+ "term": "g2-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 5,
+ "unitName": "分一分与除法",
+ "title": "二年级上册 第五单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "把 12 个圆片平均分成 3 份，每份 [0] 个；如果每 4 个一份，可以分成 [1] 份。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 4,
+     "explanation": "平均分成 3 份：三四十二，每份 4 个；每 4 个一份：12 里面有 3 个 4，分成 3 份。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 274 66\" width=\"274\" height=\"66\"><circle cx=\"20\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"46\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"72\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"98\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"124\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"150\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"176\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"202\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"228\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"254\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"20\" cy=\"46\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"46\" cy=\"46\" r=\"9\" fill=\"#d9534f\"/></svg>",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "15÷3＝5 读作 [0]；其中 15 叫 [1]，3 叫 [2]，5 叫 [3]。",
+     "answers": [
+      [
+       "15 除以 3 等于 5",
+       "十五除以三等于五"
+      ],
+      [
+       "被除数"
+      ],
+      [
+       "除数"
+      ],
+      [
+       "商"
+      ]
+     ],
+     "score": 8,
+     "explanation": "“÷”读作除以；除号前面的数是被除数，后面的是除数，得数叫商。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "计算 20÷5，想口诀“[0]”，商是 [1]。",
+     "answers": [
+      [
+       "四五二十"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 4,
+     "explanation": "想几乘 5 等于 20：四五二十，所以商是 4。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "8 个苹果平均放在 2 个盘里，每盘放 [0] 个。",
+     "answers": [
+      [
+       "4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "8÷2＝4，想口诀“二四得八”。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "每份分得同样多，叫作 [0]。",
+     "answers": [
+      [
+       "平均分"
+      ]
+     ],
+     "score": 2,
+     "explanation": "每份同样多的分法叫平均分。",
+     "id": "1-5"
+    }
+   ],
+   "instruction": "每空 2 分。"
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "把 10 块糖分成 2 份，一份 4 块，一份 6 块，这是平均分。",
+     "answer": false,
+     "score": 2,
+     "explanation": "两份不一样多，不是平均分；平均分每份都是 5 块。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "12÷4＝3 读作：12 除 4 等于 3。",
+     "answer": false,
+     "score": 2,
+     "explanation": "应读作“12 除以 4 等于 3”。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "把 6 个桃平均分给 3 只猴子，每只猴子分到 2 个。",
+     "answer": true,
+     "score": 2,
+     "explanation": "6÷3＝2，想口诀“二三得六”。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "求 20 里面有几个 5，可以用除法 20÷5 计算。",
+     "answer": true,
+     "score": 2,
+     "explanation": "求一个数里面有几个几，用除法。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "由口诀“三四十二”可以写出 12÷3＝4 和 12÷4＝3。",
+     "answer": true,
+     "score": 2,
+     "explanation": "一句口诀一般可以写两个除法算式。",
+     "id": "2-5"
+    }
+   ],
+   "instruction": "每题 2 分。"
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的分法中，是平均分的是（　）。",
+     "options": [
+      "8 根小棒分成 3 根和 5 根",
+      "8 根小棒分成 4 根和 4 根",
+      "8 根小棒分成 2 根和 6 根"
+     ],
+     "answer": "8 根小棒分成 4 根和 4 根",
+     "score": 2,
+     "explanation": "每份同样多才是平均分：4 根和 4 根一样多。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "15 里面有几个 3？列式正确的是（　）。",
+     "options": [
+      "15－3",
+      "15÷3",
+      "15×3",
+      "15＋3"
+     ],
+     "answer": "15÷3",
+     "score": 2,
+     "explanation": "求 15 里面有几个 3，用除法：15÷3＝5。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "计算 16÷4，要用口诀（　）。",
+     "options": [
+      "四四十六",
+      "三四十二",
+      "四五二十"
+     ],
+     "answer": "四四十六",
+     "score": 2,
+     "explanation": "想几乘 4 等于 16：四四十六，商是 4。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "把 20 本书平均分给 5 个小组，每组分（　）。",
+     "options": [
+      "4 本",
+      "5 本",
+      "15 本",
+      "25 本"
+     ],
+     "answer": "4 本",
+     "score": 2,
+     "explanation": "20÷5＝4，想口诀“四五二十”。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的算式中，商最大的是（　）。",
+     "options": [
+      "10÷2",
+      "12÷3",
+      "20÷5",
+      "8÷4"
+     ],
+     "answer": "10÷2",
+     "score": 2,
+     "explanation": "10÷2＝5，12÷3＝4，20÷5＝4，8÷4＝2，5 最大。",
+     "id": "3-5"
+    }
+   ],
+   "instruction": "每题 2 分。"
+  },
+  {
+   "title": "四、直接写得数",
+   "items": [
+    {
+     "type": "fill",
+     "text": "10÷2＝[0]　15÷5＝[1]　12÷4＝[2]　9÷3＝[3]　25÷5＝[4]　8÷2＝[5]　4÷1＝[6]　20÷4＝[7]　6÷3＝[8]　16÷4＝[9]",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "3"
+      ],
+      [
+       "3"
+      ],
+      [
+       "3"
+      ],
+      [
+       "5"
+      ],
+      [
+       "4"
+      ],
+      [
+       "4"
+      ],
+      [
+       "5"
+      ],
+      [
+       "2"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 10,
+     "explanation": "想乘法口诀求商，比如 12÷4，想“三四十二”，商是 3。",
+     "id": "4-1"
+    }
+   ],
+   "instruction": "每空 1 分。"
+  },
+  {
+   "title": "五、看图填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "15 个圆片平均分成 [0] 份，每份 [1] 个。除法算式：15÷3＝[2]。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "5"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 9,
+     "explanation": "图中圈了 3 份，每份 5 个；15÷3＝5。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 418 56\" width=\"418\" height=\"56\"><rect x=\"10\" y=\"10\" width=\"126\" height=\"36\" rx=\"12\" fill=\"none\" stroke=\"#555\"/><circle cx=\"29\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"51\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"73\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"95\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"117\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><rect x=\"146\" y=\"10\" width=\"126\" height=\"36\" rx=\"12\" fill=\"none\" stroke=\"#555\"/><circle cx=\"165\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"187\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"209\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"231\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"253\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><rect x=\"282\" y=\"10\" width=\"126\" height=\"36\" rx=\"12\" fill=\"none\" stroke=\"#555\"/><circle cx=\"301\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"323\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"345\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"367\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/><circle cx=\"389\" cy=\"28\" r=\"8\" fill=\"#e67e22\"/></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "10 个圆片，每 2 个圈一圈，能圈 [0] 圈，说明 10 里面有 [1] 个 2。除法算式：10÷2＝[2]。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "5"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 9,
+     "explanation": "10 里面有 5 个 2，想口诀“二五一十”。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 274 40\" width=\"274\" height=\"40\"><circle cx=\"20\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"46\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"72\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"98\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"124\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"150\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"176\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"202\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"228\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/><circle cx=\"254\" cy=\"20\" r=\"9\" fill=\"#d9534f\"/></svg>",
+     "id": "5-2"
+    }
+   ],
+   "instruction": "每空 3 分。"
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "有 20 个气球，平均分给 4 个小朋友，每人分几个？",
+     "answers": [
+      "5"
+     ],
+     "unit": "个",
+     "score": 8,
+     "explanation": "平均分成 4 份，求每份是多少，用除法。 列式：20÷4＝5（个）。",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "有 15 个苹果，每盘放 5 个，可以放几盘？",
+     "answers": [
+      "3"
+     ],
+     "unit": "盘",
+     "score": 8,
+     "explanation": "求 15 里面有几个 5，用除法。 列式：15÷5＝3（盘）。",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "同学们去划船，每条船坐 4 人。16 人要坐几条船？",
+     "answers": [
+      "4"
+     ],
+     "unit": "条",
+     "score": 8,
+     "explanation": "求 16 里面有几个 4，用除法。 列式：16÷4＝4（条）。",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "小林用 25 元买了 5 个同样的本子，正好用完。每个本子多少元？",
+     "answers": [
+      "5"
+     ],
+     "unit": "元",
+     "score": 8,
+     "explanation": "把 25 元平均分成 5 份，用除法。 列式：25÷5＝5（元）。",
+     "id": "6-4"
+    }
+   ],
+   "instruction": "每题 8 分。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖第五单元分一分与除法：平均分（每份几个、每几个一份）、除法的意义、读写除法算式、被除数除数商、用 1—5 的乘法口诀求商。",
+   "所有除法的除数和商都不超过 5，没有余数（第四单元按 1—5 的口诀出题）。",
+   "题目自编，情境虚构，非教材或现成试卷原题。"
+  ],
+  "sources": [
+   "北师大版二年级上册数学（2025 新教材）单元目录：sites/math/units.json",
+   "知识点参考：仓库题库 sites/math/banks/share.json"
+  ]
+ }
+}

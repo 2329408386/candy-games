@@ -1,0 +1,276 @@
+{
+ "id": "math-g3t2-bsd-u2",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "图形的运动（二）",
+ "title": "三年级下册 第二单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "把一个图形沿着一条直线对折，折痕两侧的图形能完全重合，这样的图形叫作[0]图形，折痕所在的直线叫作[1]。",
+     "answers": [
+      [
+       "轴对称"
+      ],
+      [
+       "对称轴"
+      ]
+     ],
+     "score": 5,
+     "explanation": "对折后两边完全重合的是轴对称图形，折痕所在的直线是对称轴。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "长方形有[0]条对称轴，正方形有[1]条对称轴。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 5,
+     "explanation": "长方形：上下对折、左右对折，2 条；正方形还能沿两条对角线对折，4 条。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "图形平移时，图形上每个点移动的格数都[0]。",
+     "answers": [
+      [
+       "相同",
+       "一样",
+       "相等"
+      ]
+     ],
+     "score": 5,
+     "explanation": "平移时整个图形一起移动，每个点移动的方向和距离都一样。",
+     "id": "1-3"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "电梯上上下下的运动是平移。",
+     "answer": true,
+     "score": 3,
+     "explanation": "电梯沿直线上下移动，是平移。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "风车转动是平移。",
+     "answer": false,
+     "score": 3,
+     "explanation": "风车绕着中心转，是旋转。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "钟面上指针的转动是旋转。",
+     "answer": true,
+     "score": 3,
+     "explanation": "指针绕着中心点转动，是旋转。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "图形平移后，形状和大小都不变。",
+     "answer": true,
+     "score": 3,
+     "explanation": "平移只改变位置。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "平行四边形是轴对称图形。",
+     "answer": false,
+     "score": 3,
+     "explanation": "平行四边形不管怎样对折，两边都不能完全重合。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "升国旗时，国旗沿旗杆上升是平移。",
+     "answer": true,
+     "score": 3,
+     "explanation": "国旗沿直线向上移动，方向不变，是平移。",
+     "id": "2-6"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面哪个图形是轴对称图形？",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": "A",
+     "score": 6,
+     "explanation": "A 是两条腰一样长的三角形，沿中间的竖线对折能完全重合。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 130\" width=\"470\" height=\"130\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"470\" height=\"130\" fill=\"#fff\"/><polygon points=\"60,15 105,85 15,85\" fill=\"#e3f0fb\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"60\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><polygon points=\"150,85 175,20 245,20 220,85\" fill=\"#e3f0fb\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"197\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><polygon points=\"275,20 320,20 350,85 275,85\" fill=\"#e3f0fb\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"310\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text><polygon points=\"380,85 460,85 400,20\" fill=\"#e3f0fb\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"420\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">D</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个字不是轴对称图形？",
+     "options": [
+      "中",
+      "王",
+      "田",
+      "书"
+     ],
+     "answer": "书",
+     "score": 5,
+     "explanation": "中、王、田左右对折都能重合，“书”不能。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "拉开抽屉，抽屉的运动是什么？",
+     "options": [
+      "平移",
+      "旋转"
+     ],
+     "answer": "平移",
+     "score": 5,
+     "explanation": "抽屉沿直线移动，是平移。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "汽车行驶时，转动的方向盘是什么运动？",
+     "options": [
+      "平移",
+      "旋转"
+     ],
+     "answer": "旋转",
+     "score": 5,
+     "explanation": "方向盘绕着中心转动，是旋转。",
+     "id": "3-4"
+    }
+   ]
+  },
+  {
+   "title": "四、方格纸上的平移",
+   "items": [
+    {
+     "type": "fill",
+     "text": "三角形 A 向右平移[0]格得到三角形 B。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "score": 6,
+     "explanation": "找一组对应点，比如两个三角形的直角顶点，从 A 的直角顶点数到 B 的直角顶点，正好 5 格。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"280\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"150\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244\" y1=\"10\" x2=\"244\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"270\" y1=\"10\" x2=\"270\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"270\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"270\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"270\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"270\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"270\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"36,114 88,114 36,62\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><polygon points=\"166,114 218,114 166,62\" fill=\"#f7c0c0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"51.6\" y=\"108.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><text x=\"181.6\" y=\"108.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "长方形甲向下平移[0]格得到长方形乙。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "找一组对应点，比如两个长方形的左上角，从甲的左上角往下数到乙的左上角，正好 3 格。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 202 176\" width=\"202\" height=\"176\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"202\" height=\"176\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"192\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"192\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"192\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"192\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"192\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"192\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"166\" x2=\"192\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"62,36 114,36 114,62 62,62\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><polygon points=\"62,114 114,114 114,140 62,140\" fill=\"#f7c0c0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"88\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">甲</text><text x=\"88\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">乙</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "fill",
+     "text": "三角形 B 要移回到 A 的位置，应该向[0]平移[1]格。",
+     "answers": [
+      [
+       "左"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 8,
+     "explanation": "A 向右 5 格得到 B，反过来 B 向左平移 5 格就能移回去。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 150\" width=\"280\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"280\" height=\"150\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244\" y1=\"10\" x2=\"244\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"270\" y1=\"10\" x2=\"270\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"270\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"270\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"270\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"270\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"270\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"36,114 88,114 36,62\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><polygon points=\"166,114 218,114 166,62\" fill=\"#f7c0c0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"51.6\" y=\"108.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><text x=\"181.6\" y=\"108.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "fill",
+     "text": "如果每个小方格的边长是 1 厘米，长方形甲平移到乙的位置，它的每个顶点都移动了[0]厘米。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "向下平移 3 格，每格 1 厘米，每个顶点都移动 3 厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 202 176\" width=\"202\" height=\"176\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"202\" height=\"176\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"192\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"192\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"192\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"192\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"192\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"192\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"166\" x2=\"192\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"62,36 114,36 114,62 62,62\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><polygon points=\"62,114 114,114 114,140 62,140\" fill=\"#f7c0c0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"88\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">甲</text><text x=\"88\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">乙</text></svg>",
+     "id": "4-4"
+    }
+   ]
+  },
+  {
+   "title": "五、补全轴对称图形",
+   "items": [
+    {
+     "type": "fill",
+     "text": "以红色虚线为对称轴，补全这个轴对称图形。补全后，整个图形一共占[0]个小方格。",
+     "answers": [
+      [
+       "16"
+      ]
+     ],
+     "score": 10,
+     "explanation": "左边已画出 8 个小方格，右边对称的部分也是 8 个，8＋8＝16（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 150\" width=\"228\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"228\" height=\"150\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"218\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"218\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"218\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"218\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"218\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"114,36 62,36 62,62 36,62 36,114 114,114\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#c0392b\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "补全后，这个图形最下面一行一共有[0]个小方格。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 10,
+     "explanation": "左半边最下面一行有 3 格，对称过去右边也有 3 格，3＋3＝6（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 150\" width=\"228\" height=\"150\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"228\" height=\"150\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"218\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"218\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"218\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"218\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"218\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"218\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"114,36 62,36 62,62 36,62 36,114 114,114\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"140\" stroke=\"#c0392b\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/></svg>",
+     "id": "5-2"
+    }
+   ],
+   "instruction": "对称轴两边的图形，对应的点到对称轴的格数相同。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "单元：图形的运动（二）（轴对称（一）（二）、平移和旋转、能移回去吗、小小设计师）：认识轴对称图形和对称轴、补全轴对称图形、辨认平移和旋转、在方格纸上描述平移的方向和格数。"
+  ],
+  "sources": [
+   "北师大版（2024）数学三年级下册：单元与课时目录（网上教学设计目录：武术表演…怎样买最省钱、轴对称…小小设计师、什么是周长…相等的周长、分松果…讲故事、折盒子/叠盒子、不计算城堡/相等城堡/欢庆节日、小小护旗手/抓得住吗）及北师大版新教材三下内容结构解读文章",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构"
+  ]
+ }
+}

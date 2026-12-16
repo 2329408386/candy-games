@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}{{paper.title}} · 自测{% endblock %}
+{% block brand_title %}语数英小游戏{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/shared/paper/paper.css?v={{shared_version('paper/paper.css')}}">{% endblock %}
+{% block content %}
+  <div class="paper-page">
+    <div class="paper-tools no-print">
+      <a class="button secondary" href="/?s={{paper.subject}}&grade={{paper.term}}{% if paper.edition %}&edition={{paper.edition}}{% endif %}#selftest">🏠 返回首页</a>
+      <span class="spacer"></span>
+      <a class="button secondary" href="?print=paper" target="_blank" rel="noopener">🖨 打印试卷</a>
+      <a class="button secondary" href="?print=answers" target="_blank" rel="noopener">🖨 打印答案</a>
+    </div>
+    <header class="paper-head">
+      <p class="paper-eyebrow">{{meta.subject}} · {{meta.term}}{% if meta.edition %} · {{meta.edition}}{% endif %}</p>
+      <h1>{{paper.title}}</h1>
+      <p class="paper-sub">满分 {{paper.total}} 分 · 建议用时 {{paper.minutes}} 分钟{% if last %} · 上次得分 {{last.score|round(1)}} 分{% endif %}</p>
+      <p class="paper-timer no-print" aria-live="off">已用时 <strong id="paper-clock">0:00</strong></p>
+    </header>
+    <form id="paper-form" novalidate>
+      <div id="paper-body"></div>
+      <div class="paper-submit no-print">
+        {% if can_submit %}<button id="paper-submit" type="submit">交卷，看看得分</button>{% else %}<p class="hint">管理员预览：交卷需要用学生的授权码登录。</p>{% endif %}
+      </div>
+    </form>
+    <section id="paper-result" class="paper-result" hidden aria-live="polite"></section>
+  </div>
+  <script>window.PAPER = {{ data|tojson }}; window.PAPER_CFG = {{ {"submit": "/api/papers/" ~ paper.id ~ "/submit", "self": "/api/papers/attempts/", "audio": audio_root, "subject": paper.subject, "essay": "/solo" if paper.subject == "chinese" else ""}|tojson }};</script>
+  <script src="/static/shared/paper/paper.js?v={{shared_version('paper/paper.js')}}" defer></script>
+{% endblock %}

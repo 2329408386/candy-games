@@ -1,0 +1,362 @@
+{
+ "id": "math-g5t1-rj-u6",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 6,
+ "title": "五年级上册 第六单元 自测卷",
+ "unitName": "多边形的面积",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "1 公顷＝[0]平方米；3 平方千米＝[1]公顷；50000 平方米＝[2]公顷。",
+     "answers": [
+      [
+       "10000"
+      ],
+      [
+       "300"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 3,
+     "explanation": "1 公顷＝10000 平方米，1 平方千米＝100 公顷。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "一个平行四边形的底是 6 厘米，高是 4.5 厘米，面积是[0]平方厘米；与它等底等高的三角形面积是[1]平方厘米。",
+     "answers": [
+      [
+       "27"
+      ],
+      [
+       "13.5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "平行四边形面积＝底×高＝27；等底等高的三角形面积是它的一半：13.5。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "一个梯形的上底是 3 厘米，下底是 7 厘米，高是 5 厘米，面积是[0]平方厘米。",
+     "answers": [
+      [
+       "25"
+      ]
+     ],
+     "score": 4,
+     "explanation": "（3＋7）×5÷2＝25（平方厘米）。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "把一个长方形框架拉成平行四边形，它的周长[0]，面积[1]。（填“变大”“变小”或“不变”）",
+     "answers": [
+      [
+       "不变"
+      ],
+      [
+       "变小"
+      ]
+     ],
+     "score": 4,
+     "explanation": "四条边的长度没变，所以周长不变；高变短了，所以面积变小。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个三角形的面积是 24 平方厘米，底是 8 厘米，高是[0]厘米。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "三角形的高＝面积×2÷底：24×2÷8＝6。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "两个完全一样的梯形，可以拼成一个[0]。",
+     "answers": [
+      [
+       "平行四边形"
+      ]
+     ],
+     "score": 2,
+     "explanation": "把一个梯形倒过来和另一个拼在一起，就是平行四边形。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "填上合适的单位：一个县的面积约 1800[0]；一个足球场的面积约 0.7[1]。",
+     "answers": [
+      [
+       "平方千米"
+      ],
+      [
+       "公顷"
+      ]
+     ],
+     "score": 4,
+     "explanation": "县城很大，用平方千米；足球场约 7000 平方米，就是 0.7 公顷。",
+     "id": "1-7"
+    }
+   ]
+  },
+  {
+   "title": "二、判断。（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "两个面积相等的三角形，一定能拼成一个平行四边形。",
+     "answer": false,
+     "score": 2,
+     "explanation": "要两个完全一样的三角形才能拼成平行四边形。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "平行四边形的面积一定是三角形面积的 2 倍。",
+     "answer": false,
+     "score": 2,
+     "explanation": "只有等底等高时，平行四边形面积才是三角形的 2 倍。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "梯形的上底与下底的和不变、高不变，面积就不变。",
+     "answer": true,
+     "score": 2,
+     "explanation": "梯形面积＝（上底＋下底）×高÷2，这两项不变面积就不变。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "面积是 1 公顷的正方形土地，边长是 100 米。",
+     "answer": true,
+     "score": 2,
+     "explanation": "100×100＝10000（平方米）＝1 公顷。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "三角形的底乘 2，高不变，面积就乘 4。",
+     "answer": false,
+     "score": 2,
+     "explanation": "底乘 2、高不变，面积只乘 2。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面平行四边形的面积是（　）平方厘米。",
+     "options": [
+      "48",
+      "40",
+      "30",
+      "24"
+     ],
+     "answer": "40",
+     "score": 3,
+     "explanation": "面积＝底×高，要用底 8 厘米和它对应的高 5 厘米：8×5＝40。6 厘米是斜边，不是高。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 155\" width=\"316\" height=\"155\"><polygon points=\"20,120 180,120 246,20 86,20\" fill=\"#eef\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"86\" y1=\"20\" x2=\"86\" y2=\"120\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"86,112 94,112 94,120\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"100\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">8 cm</text><text x=\"92\" y=\"70\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">5 cm</text><text x=\"221\" y=\"70\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">6 cm</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个三角形和一个平行四边形等底等高，三角形的面积是 18 平方分米，平行四边形的面积是（　）平方分米。",
+     "options": [
+      "9",
+      "18",
+      "36",
+      "54"
+     ],
+     "answer": "36",
+     "score": 3,
+     "explanation": "等底等高时，平行四边形面积是三角形的 2 倍：18×2＝36。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "推导梯形面积公式时，把两个完全一样的梯形拼成一个（　）。",
+     "options": [
+      "长方形",
+      "正方形",
+      "平行四边形",
+      "三角形"
+     ],
+     "answer": "平行四边形",
+     "score": 3,
+     "explanation": "拼成的平行四边形的底是梯形上底与下底的和，高就是梯形的高。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "在方格纸上估算树叶的面积时，不满一格的通常（　）。",
+     "options": [
+      "都不算",
+      "都按一格算",
+      "都按半格算",
+      "都按两格算"
+     ],
+     "answer": "都按半格算",
+     "score": 3,
+     "explanation": "整格按一格算，不满一格的都按半格算。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个平行四边形和一个三角形面积相等，底也相等。三角形的高是平行四边形的高的（　）。",
+     "options": [
+      "一半",
+      "2 倍",
+      "相等",
+      "4 倍"
+     ],
+     "answer": "2 倍",
+     "score": 3,
+     "explanation": "三角形面积要除以 2，面积和底都一样，三角形的高就要是平行四边形的 2 倍。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算下面图形的面积。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "求下面平行四边形的面积。（单位：厘米）",
+     "answers": [
+      "90"
+     ],
+     "score": 5,
+     "explanation": "底×高：12×7.5＝90（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 160\" width=\"314\" height=\"160\"><polygon points=\"20,125 188,125 244,20 76,20\" fill=\"#eef\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"76\" y1=\"20\" x2=\"76\" y2=\"125\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"76,117 84,117 84,125\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"104\" y=\"145\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">12</text><text x=\"82\" y=\"72.5\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">7.5</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "求下面三角形的面积。（单位：厘米）",
+     "answers": [
+      "28.8"
+     ],
+     "score": 5,
+     "explanation": "底×高÷2：9×6.4÷2＝28.8（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 222 170.2\" width=\"222\" height=\"170.2\"><polygon points=\"20,135.2 182,135.2 83,20\" fill=\"#efe\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"83\" y1=\"20\" x2=\"83\" y2=\"135.2\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"83,127.2 91,127.2 91,135.2\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"101\" y=\"155.2\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">9</text><text x=\"89\" y=\"96.8\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">6.4</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "求下面梯形的面积。（单位：厘米）",
+     "answers": [
+      "37.5"
+     ],
+     "score": 5,
+     "explanation": "（上底＋下底）×高÷2：（4.5＋8）×6÷2＝37.5（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 204 173\" width=\"204\" height=\"173\"><polygon points=\"20,138 164,138 128,30 47,30\" fill=\"#fee\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"47\" y1=\"30\" x2=\"47\" y2=\"138\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"47,130 55,130 55,138\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"87.5\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">4.5</text><text x=\"92\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">8</text><text x=\"53\" y=\"84\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">6</text></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "求下面组合图形的面积。",
+     "answers": [
+      "80"
+     ],
+     "score": 5,
+     "explanation": "分成长方形和三角形：10×6＝60，10×4÷2＝20，60＋20＝80（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"240\" height=\"210\"><polygon points=\"20,180 180,180 180,84 20,84\" fill=\"#eef\" stroke=\"#333\" stroke-width=\"1.8\"/><polygon points=\"20,84 180,84 100,20\" fill=\"#fee\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"84\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"100\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">10 cm</text><text x=\"210\" y=\"137\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">6 cm</text><text x=\"76\" y=\"72\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">4 cm</text></svg>",
+     "id": "4-4"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一块平行四边形菜地，底是 25 米，高是 16 米。每平方米收白菜 8.5 千克，这块地一共收白菜多少千克？",
+     "answers": [
+      "3400"
+     ],
+     "score": 7,
+     "explanation": "先算面积：25×16＝400（平方米），再算产量：400×8.5＝3400（千克）。",
+     "unit": "千克",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一块梯形稻田，上底 120 米，下底 180 米，高 80 米。这块稻田的面积是多少公顷？",
+     "answers": [
+      "1.2"
+     ],
+     "score": 7,
+     "explanation": "（120＋180）×80÷2＝12000（平方米），12000 平方米＝1.2 公顷。",
+     "unit": "公顷",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一条三角形彩旗的底是 0.3 米，高是 0.5 米。做 40 条这样的彩旗至少需要布多少平方米？",
+     "answers": [
+      "3"
+     ],
+     "score": 6,
+     "explanation": "一条：0.3×0.5÷2＝0.075（平方米），40 条：0.075×40＝3（平方米）。",
+     "unit": "平方米",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一堆圆木，最上层有 4 根，最下层有 12 根，每相邻两层相差 1 根，一共有 9 层。这堆圆木一共有多少根？",
+     "answers": [
+      "72"
+     ],
+     "score": 6,
+     "explanation": "像梯形一样算：（顶层根数＋底层根数）×层数÷2＝（4＋12）×9÷2＝72（根）。",
+     "unit": "根",
+     "id": "5-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "一块长方形空地长 20 米、宽 12 米，中间修了一条平行四边形小路，小路的底是 2 米，高是 12 米（和空地的宽一样）。剩下的地方种草，种草的面积是多少平方米？",
+     "answers": [
+      "216"
+     ],
+     "score": 6,
+     "explanation": "空地面积 20×12＝240，小路面积 2×12＝24，种草面积 240－24＝216（平方米）。",
+     "unit": "平方米",
+     "id": "5-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "图中标的长度和画出来的比例一致；面积全部由 gen 脚本计算。"
+  ],
+  "sources": [
+   "NAS：26秋五年级上册数学《单元重点知识必备课课贴》人教（第六单元：多边形的面积、计算圆木根数、公顷和平方千米、组合图形、不规则图形估算）",
+   "sites/math/banks/area.json（本单元游戏题库）",
+   "网上教材对比报道：公顷和平方千米从四年级上册移到五年级上册"
+  ]
+ }
+}

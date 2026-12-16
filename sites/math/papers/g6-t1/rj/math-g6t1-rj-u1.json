@@ -1,0 +1,443 @@
+{
+ "id": "math-g6t1-rj-u1",
+ "subject": "math",
+ "term": "g6-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 1,
+ "unitName": "确定位置",
+ "title": "六年级上册 第一单元 确定位置 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "乐乐坐在教室第3列第5行，用数对表示是[0]；数对(6,2)表示第[1]列第[2]行。",
+     "answers": [
+      [
+       "(3,5)",
+       "3,5"
+      ],
+      [
+       "6"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 3,
+     "explanation": "数对先写列，再写行，中间用逗号隔开，外面加括号。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "数对(4,7)和(4,2)表示的位置在同一[0]；(5,3)和(1,3)表示的位置在同一[1]。",
+     "answers": [
+      [
+       "列"
+      ],
+      [
+       "行"
+      ]
+     ],
+     "score": 2,
+     "explanation": "第一个数相同就在同一列，第二个数相同就在同一行。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "点A(2,3)向右平移4格后的位置是[0]，再向上平移2格后的位置是[1]。",
+     "answers": [
+      [
+       "(6,3)",
+       "6,3"
+      ],
+      [
+       "(6,5)",
+       "6,5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "左右平移只改变列数（右加左减），上下平移只改变行数（上加下减）。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "一个长方形的三个顶点是(1,1)、(5,1)、(5,4)，第四个顶点是[0]。",
+     "answers": [
+      [
+       "(1,4)",
+       "1,4"
+      ]
+     ],
+     "score": 3,
+     "explanation": "长方形对边平行：第四个顶点和(1,1)在同一列，和(5,4)在同一行。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "以公园为观测点，学校在北偏东30°方向800米处。以学校为观测点，公园在[0]偏[1][2]°方向[3]米处。",
+     "answers": [
+      [
+       "南"
+      ],
+      [
+       "西"
+      ],
+      [
+       "30"
+      ],
+      [
+       "800"
+      ]
+     ],
+     "score": 4,
+     "explanation": "观测点换了，方向正好相反（北↔南，东↔西），角度和距离都不变。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "用方向和距离确定位置时，除了要知道方向，还要知道[0]。",
+     "answers": [
+      [
+       "距离"
+      ]
+     ],
+     "score": 2,
+     "explanation": "方向和距离两个条件才能确定一个点的位置。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "地图上1厘米表示200米，从小红家到学校的图上距离是3.5厘米，实际距离是[0]米。",
+     "answers": [
+      [
+       "700"
+      ]
+     ],
+     "score": 3,
+     "explanation": "3.5个1厘米，就是3.5个200米：3.5×200=700（米）。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "如果点(a,4)和点(3,b)是同一个点，那么a=[0]，b=[1]。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 3,
+     "explanation": "同一个点，列数相同，行数也相同。"
+    },
+    {
+     "id": "1-9",
+     "type": "fill",
+     "text": "小军的位置是(4,3)。和他同一行、坐在第6列的小丽，位置是[0]；和他同一列、坐在第1行的同学，位置是[1]。",
+     "answers": [
+      [
+       "(6,3)",
+       "6,3"
+      ],
+      [
+       "(4,1)",
+       "4,1"
+      ]
+     ],
+     "score": 4,
+     "explanation": "同一行，第二个数（行数）相同；同一列，第一个数（列数）相同。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "数对(3,5)和(5,3)表示的是同一个位置。",
+     "answer": false,
+     "score": 2,
+     "explanation": "(3,5)是第3列第5行，(5,3)是第5列第3行，列和行不能颠倒。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "数对中第二个数相同的点，都在同一行。",
+     "answer": true,
+     "score": 2,
+     "explanation": "数对的第二个数表示行，相同就在同一行。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "甲在乙的北偏东40°方向，那么乙在甲的南偏西40°方向。",
+     "answer": true,
+     "score": 2,
+     "explanation": "观测点交换，方向相反、角度不变。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "点(2,6)向下平移3格后的位置是(2,3)。",
+     "answer": true,
+     "score": 2,
+     "explanation": "向下平移列数不变，行数减3：6-3=3。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "只要知道一个物体在什么方向，就能确定它的位置。",
+     "answer": false,
+     "score": 2,
+     "explanation": "同一个方向上有很多点，还要知道距离。"
+    },
+    {
+     "id": "2-6",
+     "type": "judge",
+     "prompt": "在方格图上，数对(x,3)中的x越大，这个点越靠右。",
+     "answer": true,
+     "score": 2,
+     "explanation": "第一个数是列数，列从左往右数，越大越靠右。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "点(4,3)向左平移2格后的位置是（　）。",
+     "options": [
+      "(6,3)",
+      "(4,1)",
+      "(2,3)",
+      "(4,5)"
+     ],
+     "answer": "(2,3)",
+     "score": 3,
+     "explanation": "向左平移，列数减2，行数不变：4-2=2。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "三角形三个顶点是A(1,1)、B(5,1)、C(3,4)，这个三角形是（　）。",
+     "options": [
+      "等腰三角形",
+      "等边三角形",
+      "直角三角形"
+     ],
+     "answer": "等腰三角形",
+     "score": 3,
+     "explanation": "C在AB中间那一列的正上方，AC和BC一样长，所以是等腰三角形；AB长4格，AC比4格短，不是等边三角形。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "与“南偏东50°”正好相反的方向是（　）。",
+     "options": [
+      "北偏东50°",
+      "北偏西50°",
+      "南偏西50°",
+      "北偏西40°"
+     ],
+     "answer": "北偏西50°",
+     "score": 3,
+     "explanation": "相反方向：南变北，东变西，角度不变。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "看图，点M的位置用数对表示是（　）。",
+     "options": [
+      "(3,5)",
+      "(5,3)",
+      "(5,4)",
+      "(4,3)"
+     ],
+     "answer": "(5,3)",
+     "score": 3,
+     "explanation": "从下面的数找列：M在第5列；从左边的数找行：M在第3行，所以是(5,3)。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 282 206\" width=\"282\" height=\"206\"><line x1=\"34\" y1=\"176\" x2=\"34\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"34\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"66\" y1=\"176\" x2=\"66\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"66\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"98\" y1=\"176\" x2=\"98\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"98\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"130\" y1=\"176\" x2=\"130\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"130\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"162\" y1=\"176\" x2=\"162\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"162\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><line x1=\"194\" y1=\"176\" x2=\"194\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"194\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">5</text><line x1=\"226\" y1=\"176\" x2=\"226\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"226\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">6</text><line x1=\"258\" y1=\"176\" x2=\"258\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"258\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">7</text><line x1=\"34\" y1=\"176\" x2=\"258\" y2=\"176\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"34\" y1=\"144\" x2=\"258\" y2=\"144\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"149\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"34\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"117\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"34\" y1=\"80\" x2=\"258\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"34\" y1=\"48\" x2=\"258\" y2=\"48\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><line x1=\"34\" y1=\"16\" x2=\"258\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"21\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">5</text><circle cx=\"194\" cy=\"80\" r=\"5\" fill=\"#d9480f\"/><text x=\"204\" y=\"73\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">M</text></svg>"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "下面的数对中，和(2,5)在同一列的是（　）。",
+     "options": [
+      "(5,2)",
+      "(3,5)",
+      "(2,1)",
+      "(1,5)"
+     ],
+     "answer": "(2,1)",
+     "score": 3,
+     "explanation": "同一列，第一个数相同，(2,1)的第一个数也是2。"
+    }
+   ]
+  },
+  {
+   "title": "四、操作",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "fill",
+     "text": "看图写出各点的位置。A[0]　B[1]　C[2]",
+     "answers": [
+      [
+       "(1,2)",
+       "1,2"
+      ],
+      [
+       "(4,5)",
+       "4,5"
+      ],
+      [
+       "(6,1)",
+       "6,1"
+      ]
+     ],
+     "score": 6,
+     "explanation": "先看点在第几列（下面的数），再看第几行（左边的数）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 238\" width=\"314\" height=\"238\"><line x1=\"34\" y1=\"208\" x2=\"34\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"34\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"66\" y1=\"208\" x2=\"66\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"66\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"98\" y1=\"208\" x2=\"98\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"98\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"130\" y1=\"208\" x2=\"130\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"130\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"162\" y1=\"208\" x2=\"162\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"162\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><line x1=\"194\" y1=\"208\" x2=\"194\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"194\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">5</text><line x1=\"226\" y1=\"208\" x2=\"226\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"226\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">6</text><line x1=\"258\" y1=\"208\" x2=\"258\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"258\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">7</text><line x1=\"290\" y1=\"208\" x2=\"290\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"290\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">8</text><line x1=\"34\" y1=\"208\" x2=\"290\" y2=\"208\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"213\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"34\" y1=\"176\" x2=\"290\" y2=\"176\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"34\" y1=\"144\" x2=\"290\" y2=\"144\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"149\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"34\" y1=\"112\" x2=\"290\" y2=\"112\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"117\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"34\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><line x1=\"34\" y1=\"48\" x2=\"290\" y2=\"48\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">5</text><line x1=\"34\" y1=\"16\" x2=\"290\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"21\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">6</text><circle cx=\"66\" cy=\"144\" r=\"5\" fill=\"#d9480f\"/><text x=\"76\" y=\"137\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">A</text><circle cx=\"162\" cy=\"48\" r=\"5\" fill=\"#d9480f\"/><text x=\"172\" y=\"41\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">B</text><circle cx=\"226\" cy=\"176\" r=\"5\" fill=\"#d9480f\"/><text x=\"236\" y=\"169\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">C</text></svg>"
+    },
+    {
+     "id": "4-2",
+     "type": "fill",
+     "text": "看图填空：图书馆在学校[0]偏[1][2]°方向[3]米处；邮局在学校[4]偏[5][6]°方向[7]米处。",
+     "answers": [
+      [
+       "北"
+      ],
+      [
+       "东"
+      ],
+      [
+       "50"
+      ],
+      [
+       "300"
+      ],
+      [
+       "南"
+      ],
+      [
+       "西"
+      ],
+      [
+       "30"
+      ],
+      [
+       "400"
+      ]
+     ],
+     "score": 8,
+     "explanation": "从北（或南）方向线量起，转向东（或西）多少度；距离数一数有几段，每段100米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 324\" width=\"300\" height=\"324\"><line x1=\"150\" y1=\"18\" x2=\"150\" y2=\"282\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"18\" y1=\"150\" x2=\"282\" y2=\"150\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polygon points=\"150.0,8 144.0,22 156.0,22\" fill=\"#333\"/><text x=\"166\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">北</text><line x1=\"150\" y1=\"150\" x2=\"228.137\" y2=\"84.4357\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"172.832\" y1=\"124.315\" x2=\"179.259\" y2=\"131.975\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"198.877\" y1=\"102.46\" x2=\"205.305\" y2=\"110.121\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"228.1\" cy=\"84.4\" r=\"5\" fill=\"#d9480f\"/><text x=\"242.137\" y=\"76.4357\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">图书馆</text><path d=\"M150.0,120.0 A30,30 0 0 1 173.0,130.7\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"170.286\" y=\"111.497\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">50°</text><line x1=\"150\" y1=\"150\" x2=\"82\" y2=\"267.779\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"137.33\" y1=\"181.945\" x2=\"128.67\" y2=\"176.945\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"120.33\" y1=\"211.39\" x2=\"111.67\" y2=\"206.39\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"103.33\" y1=\"240.835\" x2=\"94.6699\" y2=\"235.835\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"82.0\" cy=\"267.8\" r=\"5\" fill=\"#d9480f\"/><text x=\"68\" y=\"283.779\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">邮局</text><path d=\"M150.0,180.0 A30,30 0 0 1 135.0,176.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"137.577\" y=\"201.364\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">30°</text><circle cx=\"150.0\" cy=\"150.0\" r=\"4\" fill=\"#222\"/><text x=\"142\" y=\"142\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" font-weight=\"bold\" font-family=\"sans-serif\">学校</text><line x1=\"20\" y1=\"308\" x2=\"54\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"304\" x2=\"20\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"54\" y1=\"308\" x2=\"88\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"54\" y1=\"304\" x2=\"54\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"88\" y1=\"308\" x2=\"122\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"88\" y1=\"304\" x2=\"88\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"122\" y1=\"304\" x2=\"122\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"130\" y=\"313\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">每段表示 100米</text></svg>"
+    },
+    {
+     "id": "4-3",
+     "type": "fill",
+     "text": "把图中的三角形ABC向右平移3格，平移后A、B、C三点的位置分别是[0]、[1]、[2]。",
+     "answers": [
+      [
+       "(4,1)",
+       "4,1"
+      ],
+      [
+       "(6,1)",
+       "6,1"
+      ],
+      [
+       "(4,3)",
+       "4,3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "向右平移3格，每个顶点的列数都加3，行数不变。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 174\" width=\"314\" height=\"174\"><line x1=\"34\" y1=\"144\" x2=\"34\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"34\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"66\" y1=\"144\" x2=\"66\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"66\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"98\" y1=\"144\" x2=\"98\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"98\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"130\" y1=\"144\" x2=\"130\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"130\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"162\" y1=\"144\" x2=\"162\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"162\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><line x1=\"194\" y1=\"144\" x2=\"194\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"194\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">5</text><line x1=\"226\" y1=\"144\" x2=\"226\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"226\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">6</text><line x1=\"258\" y1=\"144\" x2=\"258\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"258\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">7</text><line x1=\"290\" y1=\"144\" x2=\"290\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"290\" y=\"162\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">8</text><line x1=\"34\" y1=\"144\" x2=\"290\" y2=\"144\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"149\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"34\" y1=\"112\" x2=\"290\" y2=\"112\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"117\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"34\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"34\" y1=\"48\" x2=\"290\" y2=\"48\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"34\" y1=\"16\" x2=\"290\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"21\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><polygon points=\"66,112 130,112 66,48\" fill=\"#cfe3ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"112\" r=\"5\" fill=\"#d9480f\"/><text x=\"76\" y=\"105\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">A</text><circle cx=\"130\" cy=\"112\" r=\"5\" fill=\"#d9480f\"/><text x=\"140\" y=\"105\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">B</text><circle cx=\"66\" cy=\"48\" r=\"5\" fill=\"#d9480f\"/><text x=\"76\" y=\"41\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">C</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "calc",
+     "prompt": "一艘小船从码头出发，向北偏东45°方向航行，每小时行驶12千米，3小时后小船离码头多少千米？",
+     "answers": [
+      "36"
+     ],
+     "score": 5,
+     "explanation": "一直朝同一个方向行驶，距离=速度×时间：12×3=36（千米）。",
+     "unit": "千米"
+    },
+    {
+     "id": "5-2",
+     "type": "fill",
+     "text": "棋盘上一枚棋子在(2,3)，先向右平移5格，再向上平移4格，它到达的位置是[0]。",
+     "answers": [
+      [
+       "(7,7)",
+       "7,7"
+      ]
+     ],
+     "score": 5,
+     "explanation": "向右平移：2+5=7；向上平移：3+4=7。"
+    },
+    {
+     "id": "5-3",
+     "type": "calc",
+     "prompt": "地图上1厘米表示50千米。A城在B城北偏西30°方向，图上距离是4.6厘米，两城实际相距多少千米？",
+     "answers": [
+      "230"
+     ],
+     "score": 5,
+     "explanation": "实际距离=图上厘米数×50：4.6×50=230（千米）。",
+     "unit": "千米"
+    },
+    {
+     "id": "5-4",
+     "type": "calc",
+     "prompt": "乐乐从家出发，先向东走600米到超市，再向北偏东30°方向走900米到少年宫。乐乐一共走了多少米？",
+     "answers": [
+      "1500"
+     ],
+     "score": 5,
+     "explanation": "把两段路程加起来：600+900=1500（米）。",
+     "unit": "米"
+    },
+    {
+     "id": "5-5",
+     "type": "calc",
+     "prompt": "接上题，乐乐每分钟走75米，从家走到少年宫要多少分钟？",
+     "answers": [
+      "20"
+     ],
+     "score": 5,
+     "explanation": "时间=路程÷速度：1500÷75=20（分钟）。",
+     "unit": "分钟"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目按人教版数学六年级上册知识点自编，非教材或练习册原题；情境、人物、数据都是虚构的。",
+   "方格图中数对写作(列,行)：列从左往右数，行从下往上（教室里从前往后）数；方向用“北偏东/北偏西/南偏东/南偏西 + 角度”。"
+  ],
+  "sources": [
+   "NAS 原始物料/数学/六年级上册/26秋六年级上册数学重点知识必备课课贴《人教版》.pdf（新教材各单元知识点）",
+   "仓库 sites/math/units.json（rj g6-t1 单元顺序）与对应游戏题库 sites/math/banks/*.json"
+  ]
+ }
+}

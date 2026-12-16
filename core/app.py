@@ -19,7 +19,7 @@ from jinja2 import ChoiceLoader, FileSystemLoader
 from werkzeug.security import generate_password_hash, check_password_hash
 from werkzeug.exceptions import HTTPException
 from itsdangerous import URLSafeSerializer, BadSignature
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 import xlsxwriter
 from . import schema
 from sites import ALL_SITES
@@ -79,6 +79,11 @@ def audit(action, lid=None, details=""):
 
 
 def device_count(lid):
+    if site().kind == "games":
+        from . import accounts
+
+        acct = accounts.account_of_license(lid)
+        return accounts.device_count(acct["id"]) if acct else 0
     return db().execute("SELECT count(*) FROM devices WHERE site=? AND license_id=?", (site().key, lid)).fetchone()[0]
 
 
@@ -153,6 +158,17 @@ def games_for_grades(scopes):
 
 
 def allowed_games(row):
+    """The games a license opens. On the game sites: what its account's terms for this subject open
+    (core/accounts.py). On the workbench: the games of the license's groups."""
+    if site().kind == "games":
+        from . import accounts
+
+        acct = accounts.account_of_license(row["id"])
+        return accounts.site_games(site(), set(accounts.terms(acct, site().key))) if acct else []
+    return group_allowed_games(row)
+
+
+def group_allowed_games(row):
     """The games of the license's groups. On a site with textbook editions, a term's A组 also opens every game on that
     term's pages (all editions), except games the admin keeps in another group of the same term (sold separately)."""
     held = set(license_group_ids(row["id"]))
@@ -170,12 +186,20 @@ def allowed_games(row):
 
 
 def license_grades(lid):
-    """Grades a license covers, derived from its groups (licenses.grade_scopes is a legacy mirror, never read)."""
+    """Grades a license covers: its account's terms for this subject on the game sites, else from its groups
+    (licenses.grade_scopes is a legacy mirror, never read)."""
+    if site().kind == "games":
+        from . import accounts
+
+        acct = accounts.account_of_license(lid)
+        return accounts.terms(acct, site().key) if acct else []
     catalog = group_map()
     return list(dict.fromkeys(catalog[gid]["grade"] for gid in license_group_ids(lid)))
 
 
 def group_scopes_payload(lid):
+    if site().kind == "games":
+        return [{"id": t, "grade": t, "name": GRADES[t]} for t in license_grades(lid)]
     catalog = group_map()
     return [{k: catalog[gid][k] for k in ("id", "grade", "name")} for gid in license_group_ids(lid)]
 
@@ -191,6 +215,17 @@ def csrf():
 
 
 def current(game=None):
+    """The signed-in license row on this site (opening `game`, when given), or None. On the game sites it is the
+    account's row (core/accounts.py); on the workbench the session's license."""
+    if site().kind == "games":
+        from . import accounts
+
+        acct = accounts.current_account()
+        if "current_row" not in g or g.current_key != (acct and acct["id"]):
+            row = accounts.site_license(acct) if acct else None
+            g.current_key, g.current_row, g.account_lid = (acct and acct["id"]), row, row and row["id"]
+        row = g.current_row
+        return row if row and (not game or game in allowed_games(row)) else None
     key = (session.get("license"), session.get("device"))
     if g.get("current_key") != key:
         row = None
@@ -253,7 +288,17 @@ def limited(kind, maximum, window):
 
 
 # ---- free trial: one round per game per browser (session device token); clearing cookies is not guarded ----
+VISITOR_COOKIE = "candy_visitor"
+
+
 def device_hash():
+    """This browser, for free trials. The game sites share one cookie (path /), so the 学习首页 knows the trials of
+    every subject; the workbench uses its session's device token."""
+    if site().kind == "games":
+        token = request.cookies.get(VISITOR_COOKIE) or g.get("new_visitor")
+        if not token or len(token) > 64:
+            token = g.new_visitor = secrets.token_urlsafe(24)
+        return digest("visitor:" + token)
     csrf()  # makes sure the browser has a device token
     return digest(session["device"])
 
@@ -502,6 +547,25 @@ def grade_label(game):
     return GRADES[site().game_grades[game]]
 
 
+def game_term(game):
+    """The term a game page belongs to: the term of the home page's link when the game is on that page (math games are
+    shared by terms), else the game's own. The unit picks of pk-core are kept per subject and term."""
+    edition, grade = request.args.get("edition"), request.args.get("grade")
+    if grade in GRADES and (
+        game in site().page_games(edition, grade) if edition in site().editions else site().game_grades[game] == grade
+    ):
+        return grade
+    return site().game_grades[game]
+
+
+def portal_url(game):
+    """The 🏠 首页 of a game: the 学习首页 on this subject's tab, at the term (and math edition) the game was opened from."""
+    args = {"s": site().key, "grade": game_term(game)}
+    if request.args.get("edition") in site().editions:
+        args["edition"] = request.args["edition"]
+    return "/?" + urlencode(args)
+
+
 _files = {}
 
 
@@ -667,7 +731,7 @@ def create_app(site_config):
     @app.after_request
     def headers(r):
         # Static files are fingerprinted, so only dynamic responses must bypass caches.
-        if request.endpoint not in ("static", "shared_static", "shared_audio", "avatar", "essay_image", "solo_image"):
+        if request.endpoint not in ("static", "shared_static", "shared_audio", "avatar", "account_avatar", "essay_image", "solo_image"):
             r.headers["Cache-Control"] = "no-store"
         r.headers["X-Content-Type-Options"] = "nosniff"
         r.headers["X-Frame-Options"] = "SAMEORIGIN"
@@ -693,10 +757,16 @@ def create_app(site_config):
 
     register_social(app)
     register_rooms(app)
+    from . import accounts
+
+    accounts.register(app)
     if site_config.key == "chinese":
         from .essay import solo  # 作文批改 on 语文小游戏: the pages of the workbench's free trial
 
         solo.register(app)
+        from . import papers  # 自测 mock papers of every subject
+
+        papers.register(app)
     if site_config.key == "english":
         from .speech import register_speech
 
@@ -735,23 +805,12 @@ def register_public(app):
 
     @app.get("/")
     def home():
-        row = current()
-        year, term = picked_term()
-        grade = f"g{year}-t{term}"
-        edition = picked_edition()
-        return render_template(
-            "home.html",
-            selected_edition=edition,
-            units=site().units[edition][grade] if edition else None,
-            license=row,
-            device_count=device_count(row["id"]) if row else 0,
-            selected_year=year,
-            selected_term=term,
-            selected_grade=grade,
-            grade_games=site().page_games(edition, grade) if edition else games_for_grades([grade]),
-            unlocked=allowed_games(row) if row else [],
-            trials_used=trials_used(),
-        )
+        from . import portal  # 学习首页 of all three subjects, at "/" (the Chinese app)
+
+        if site().key != "chinese":
+            query = {"s": site().key, **{k: v for k, v in request.args.items() if k in ("year", "term", "edition")}}
+            return redirect("/?" + "&".join(f"{k}={quote(v)}" for k, v in query.items()))
+        return portal.render()
 
     @app.get("/mistakes")
     def mistakes():
@@ -762,7 +821,7 @@ def register_public(app):
     def game_page(game):
         if game not in site().games:
             abort(404)
-        page = {"grade": grade_label(game), "trial": None}
+        page = {"grade": grade_label(game), "term": game_term(game), "home": portal_url(game), "trial": None}
         if current(game):
             extra = GUARD.replace("SESSION_URL", url_for("status", game=game)).replace("HOME_URL", url_for("home"))
             # Solo rounds report their score for the class rankings (core/social.py).
@@ -832,6 +891,19 @@ def register_api(app):
         payload = request.get_json(silent=True)
         if not isinstance(payload, dict):
             return jsonify(error="请求格式不正确"), 400
+        if site().kind == "games":  # one code for every subject (core/accounts.py)
+            from . import accounts
+
+            acct, error = accounts.activate(payload.get("key", ""))
+            if error:
+                return error
+            row = current()
+            return jsonify(
+                **accounts.activation_payload(acct),
+                games=allowed_games(row),
+                grade_scopes=license_grades(row["id"]),
+                group_scopes=group_scopes_payload(row["id"]),
+            )
         key = payload.get("key", "")
         if not isinstance(key, str):
             return jsonify(error="授权码格式不正确"), 400
@@ -893,6 +965,10 @@ def register_api(app):
         from .devices import touch  # keeps 我的设备 → 最近使用 current while a game page is open
 
         touch(row["id"])
+        if site().kind == "games":
+            from . import accounts
+
+            accounts.touch()
         return jsonify(
             games=allowed_games(row),
             grade_scopes=license_grades(row["id"]),
@@ -921,6 +997,11 @@ def register_api(app):
     @app.post("/api/logout")
     def logout():
         session.pop("license", None)
+        if site().kind == "games":
+            from . import accounts
+
+            accounts.sign_out()
+            return redirect("/")
         return redirect(url_for("home"))
 
 
@@ -991,10 +1072,15 @@ def register_admin(app):
 
     if app.site.key == "chinese":
         register_admin_account(app)
+        from .account_admin import register as register_accounts
+
+        register_accounts(app)
 
     @app.get("/admin")
     @admin_only
     def dashboard():
+        if site().kind == "games":  # one code for every subject: core/account_admin.py
+            return redirect("/admin/accounts")
         where, params = filtered()
         d = db()
         s = site().key
@@ -1038,6 +1124,8 @@ def register_admin(app):
     @app.route("/admin/licenses/new", methods=["GET", "POST"])
     @admin_only
     def new_licenses():
+        if site().kind == "games":
+            return redirect("/admin/accounts/new")
         signer = URLSafeSerializer(current_app.secret_key, salt="group-license-generation-v1")
         nonce = request.form.get("nonce", "") if request.method == "POST" else signer.dumps(secrets.token_hex(16))
         selected = request.form.getlist("groups") if request.method == "POST" else []
@@ -1142,7 +1230,7 @@ def register_admin(app):
             row=row,
             profile=profile,
             klass=profile and profile["class_id"] and class_row(profile["class_id"]),
-            key=license_codes([lid])[row["key_hash"]],
+            key=license_codes([lid]).get(row["key_hash"], "（无）"),
             devices=db().execute("SELECT * FROM devices WHERE site=? AND license_id=?", (s, lid)).fetchall(),
             events=db()
             .execute("SELECT * FROM audit WHERE site=? AND license_id=? ORDER BY id DESC LIMIT 30", (s, lid))
@@ -1251,6 +1339,8 @@ def register_admin(app):
     @app.route("/admin/groups", methods=["GET", "POST"])
     @admin_only
     def group_admin():
+        if site().kind == "games":  # games are sold by subject × term now, not in groups
+            return redirect("/admin/accounts")
         if request.method == "POST":
             d = db()
             d.execute("BEGIN IMMEDIATE")

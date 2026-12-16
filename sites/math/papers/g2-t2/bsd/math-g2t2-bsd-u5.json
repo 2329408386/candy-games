@@ -1,0 +1,324 @@
+{
+ "id": "math-g2t2-bsd-u5",
+ "subject": "math",
+ "term": "g2-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 5,
+ "unitName": "有趣的平面图形（二）",
+ "title": "二年级下册 第五单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "一个角有 [0] 个顶点、[1] 条边。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 4,
+     "explanation": "角由一个顶点和从顶点出发的两条边组成。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "比直角小的角是 [0]，比直角大的角是 [1]。",
+     "answers": [
+      [
+       "锐角"
+      ],
+      [
+       "钝角"
+      ]
+     ],
+     "score": 4,
+     "explanation": "以直角为标准：小的是锐角，大的是钝角。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "长方形有 [0] 个角，都是 [1]。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "直角"
+      ]
+     ],
+     "score": 4,
+     "explanation": "长方形 4 个角都是直角。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一副三角尺上一共有 [0] 个直角。",
+     "answers": [
+      [
+       "2"
+      ]
+     ],
+     "score": 2,
+     "explanation": "一副三角尺有 2 块，每块上有 1 个直角。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "钟面上 3 时整，时针和分针成 [0]。",
+     "answers": [
+      [
+       "直角"
+      ]
+     ],
+     "score": 2,
+     "explanation": "3 时整，分针指 12，时针指 3，两针成直角。",
+     "id": "1-5"
+    }
+   ],
+   "instruction": "每空 2 分。"
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "角的两条边画得越长，角就越大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "角的大小看两条边张开的大小，和边画多长没有关系。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "所有的直角都一样大。",
+     "answer": true,
+     "score": 2,
+     "explanation": "直角都一样大。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "用放大镜看一个角，这个角会变大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "放大镜把边放大了，但两条边张开的大小不变，角不变。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "三角形有 3 个角。",
+     "answer": true,
+     "score": 2,
+     "explanation": "三角形有 3 条边、3 个角。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "钝角比直角大。",
+     "answer": true,
+     "score": 2,
+     "explanation": "比直角大的角是钝角。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "把一张正方形纸剪去一个角，一定还剩 3 个角。",
+     "answer": false,
+     "score": 2,
+     "explanation": "不一定。斜着剪掉一个角，通常还剩 5 个角，也可能剩 4 个或 3 个。",
+     "id": "2-6"
+    }
+   ],
+   "instruction": "每题 2 分。"
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的角中，是直角的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 3,
+     "explanation": "B 的两条边一条横、一条竖，和三角尺的直角正好重合。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 138\" width=\"340\" height=\"138\"><g transform=\"translate(10,4)\"><polyline points=\"83.0,85.0 8,85 69.4,42.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"60\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><g transform=\"translate(120,4)\"><polyline points=\"83.0,85.0 8,85 8.0,10.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"170\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><g transform=\"translate(230,4)\"><polyline points=\"95.0,85.0 40,85 8.5,39.9\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"280\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的角中，是钝角的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 3,
+     "explanation": "B 比直角大，是钝角；A 是锐角，C 是直角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 138\" width=\"340\" height=\"138\"><g transform=\"translate(10,4)\"><polyline points=\"83.0,85.0 8,85 45.5,20.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"60\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><g transform=\"translate(120,4)\"><polyline points=\"92.0,85.0 47,85 8.0,62.5\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"47\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"170\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><g transform=\"translate(230,4)\"><polyline points=\"83.0,85.0 8,85 8.0,10.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"280\" y=\"126\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text></svg>",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的时刻中，时针和分针成锐角的是（　）。",
+     "options": [
+      "3 时整",
+      "1 时整",
+      "4 时整"
+     ],
+     "answer": "1 时整",
+     "score": 3,
+     "explanation": "1 时整两针张开得比直角小，是锐角；3 时整是直角；4 时整比直角大，是钝角。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的图形中，4 个角都是直角的是（　）。",
+     "options": [
+      "长方形",
+      "三角形",
+      "平行四边形"
+     ],
+     "answer": "长方形",
+     "score": 3,
+     "explanation": "长方形和正方形的 4 个角都是直角。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "图中一共有（　）个角。",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "score": 3,
+     "explanation": "两个小角，再加上它们合起来的大角，一共 3 个。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 110\" width=\"130\" height=\"110\"><polyline points=\"115,95 15,95 60,10\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"15\" y1=\"95\" x2=\"110\" y2=\"45\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"15\" cy=\"95\" r=\"3\"/></svg>",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "红领巾有 3 个角，其中最大的那个角是（　）。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角"
+     ],
+     "answer": "钝角",
+     "score": 3,
+     "explanation": "红领巾顶上的角比直角大，是钝角；另外两个是锐角。",
+     "id": "3-6"
+    }
+   ],
+   "instruction": "每题 3 分。"
+  },
+  {
+   "title": "四、数一数",
+   "items": [
+    {
+     "type": "fill",
+     "text": "图中的 6 个角里，锐角有 [0] 个，直角有 [1] 个，钝角有 [2] 个。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "2"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 12,
+     "explanation": "A、D 是锐角；B、E 是直角（画了直角标记）；C、F 是钝角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 610 138\" width=\"610\" height=\"138\"><g transform=\"translate(10,4)\"><polyline points=\"83.0,85.0 8,85 65.5,36.8\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"60\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><g transform=\"translate(110,4)\"><polyline points=\"83.0,85.0 8,85 8.0,10.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/><polyline points=\"20,85 20,73 8,73\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.5\"/></g><text x=\"160\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><g transform=\"translate(210,4)\"><polyline points=\"98.0,85.0 43,85 7.6,42.9\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"43\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"260\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text><g transform=\"translate(310,4)\"><polyline points=\"83.0,85.0 8,85 33.7,14.5\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"360\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">D</text><g transform=\"translate(410,4)\"><polyline points=\"83.0,85.0 8,85 8.0,10.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"8\" cy=\"85\" r=\"3\" fill=\"#333\"/><polyline points=\"20,85 20,73 8,73\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.5\"/></g><text x=\"460\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">E</text><g transform=\"translate(510,4)\"><polyline points=\"95.0,85.0 50,85 7.7,69.6\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"85\" r=\"3\" fill=\"#333\"/></g><text x=\"560\" y=\"126\" font-size=\"22\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">F</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "这个图形有 [0] 个直角、[1] 个锐角、[2] 个钝角。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "1"
+      ],
+      [
+       "1"
+      ]
+     ],
+     "score": 12,
+     "explanation": "左边两个角有直角标记，是直角；右下角比直角小，是锐角；右上角比直角大，是钝角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" width=\"120\" height=\"110\"><polygon points=\"15,15 65,15 105,95 15,95\" fill=\"#d7c4f0\" stroke=\"#333\" stroke-width=\"2\"/><polyline points=\"27,15 27,27 15,27\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.5\"/><polyline points=\"27,95 27,83 15,83\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.5\"/></svg>",
+     "id": "4-2"
+    }
+   ],
+   "instruction": "每空 4 分。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一张长方形纸有 4 个角，5 张这样的纸一共有多少个角？",
+     "answers": [
+      "20"
+     ],
+     "unit": "个",
+     "score": 10,
+     "explanation": "5 个 4，用乘法。 列式：4×5＝20（个）。",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个三角形有 3 个角，6 个三角形一共有多少个角？",
+     "answers": [
+      "18"
+     ],
+     "unit": "个",
+     "score": 10,
+     "explanation": "6 个 3，用乘法。 列式：3×6＝18（个）。",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "用 2 根小棒能摆一个角，16 根小棒最多能摆几个分开的角？",
+     "answers": [
+      "8"
+     ],
+     "unit": "个",
+     "score": 10,
+     "explanation": "求 16 里面有几个 2，用除法。 列式：16÷2＝8（个）。",
+     "id": "5-3"
+    }
+   ],
+   "instruction": "每题 10 分。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖第五单元有趣的平面图形（二）：认识角（顶点和边）、直角、锐角、钝角及大小比较，长方形和三角形的角，数角。",
+   "不确定：新教材本单元是否还包括长方形、正方形边的特征和平行四边形，未能核对；本卷以角为主，只在选择题里涉及长方形的直角。",
+   "题目自编，情境虚构，非教材或现成试卷原题。"
+  ],
+  "sources": [
+   "北师大版二年级下册数学（2025 新教材）单元目录：sites/math/units.json",
+   "知识点参考：仓库题库 sites/math/banks/angles.json"
+  ]
+ }
+}

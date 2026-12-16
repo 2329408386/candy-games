@@ -1,0 +1,316 @@
+{
+ "id": "math-g4t1-bsd-u7",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 7,
+ "unitName": "生活中的负数",
+ "title": "四年级上册 第七单元 生活中的负数 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "meta": {
+  "notes": [
+   "只考第七单元：用正负数表示意义相反的量，认识温度计和数轴，比较正负数的大小，跨过 0 的温差（借助数轴数一数）。",
+   "负号可以写 “−” 或 “-”，两种都算对。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ },
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "零下 5 摄氏度写作[0]℃。",
+     "answers": [
+      [
+       "−5",
+       "-5"
+      ]
+     ],
+     "score": 3,
+     "explanation": "零下的温度用负数表示：零下 5 摄氏度写作 −5℃。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "如果收入 200 元记作 ＋200 元，那么支出 80 元记作[0]元。",
+     "answers": [
+      [
+       "−80",
+       "-80"
+      ]
+     ],
+     "score": 3,
+     "explanation": "收入和支出意义相反，收入用正数，支出就用负数：−80 元。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "0 既不是[0]数，也不是[1]数。",
+     "answers": [
+      [
+       "正"
+      ],
+      [
+       "负"
+      ]
+     ],
+     "score": 4,
+     "explanation": "0 是正数和负数的分界，它既不是正数，也不是负数。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "在 −3、＋7、0、12、−8、4 中，正数有[0]个，负数有[1]个。",
+     "answers": [
+      [
+       "3",
+       "三"
+      ],
+      [
+       "2",
+       "两",
+       "二"
+      ]
+     ],
+     "score": 4,
+     "explanation": "正数：＋7、12、4，共 3 个；负数：−3、−8，共 2 个；0 不算。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "数轴上，点 A 表示[0]，点 B 表示[1]。",
+     "answers": [
+      [
+       "−4",
+       "-4"
+      ],
+      [
+       "3",
+       "+3",
+       "＋3"
+      ]
+     ],
+     "score": 4,
+     "explanation": "0 左边是负数：A 在 0 左边第 4 格，表示 −4；B 在 0 右边第 3 格，表示 3。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 85\" width=\"340\" height=\"85\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"15\" y1=\"50\" x2=\"315\" y2=\"50\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"315,50 306.71,53.5048 306.71,46.4952\" fill=\"#333\" stroke=\"#333\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"30\" y1=\"44\" x2=\"30\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"30\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">−5</text><line x1=\"56\" y1=\"44\" x2=\"56\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"56\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">−4</text><line x1=\"82\" y1=\"44\" x2=\"82\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"82\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">−3</text><line x1=\"108\" y1=\"44\" x2=\"108\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"108\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">−2</text><line x1=\"134\" y1=\"44\" x2=\"134\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"134\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">−1</text><line x1=\"160\" y1=\"44\" x2=\"160\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"160\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"186\" y1=\"44\" x2=\"186\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"186\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">1</text><line x1=\"212\" y1=\"44\" x2=\"212\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"212\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2</text><line x1=\"238\" y1=\"44\" x2=\"238\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"238\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3</text><line x1=\"264\" y1=\"44\" x2=\"264\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"264\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">4</text><line x1=\"290\" y1=\"44\" x2=\"290\" y2=\"50\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"290\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">5</text><circle cx=\"56\" cy=\"50\" r=\"5\" fill=\"#c0392b\"/><text x=\"56\" y=\"36\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><circle cx=\"238\" cy=\"50\" r=\"5\" fill=\"#c0392b\"/><text x=\"238\" y=\"36\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text></svg>",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "在括号里填“＞”或“＜”：−5 [0] −2；0 [1] −1。",
+     "answers": [
+      [
+       "<"
+      ],
+      [
+       ">"
+      ]
+     ],
+     "score": 6,
+     "explanation": "在数轴上，右边的数总比左边的大。−5 在 −2 左边，所以 −5＜−2；负数都比 0 小，0＞−1。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "向东走 50 米记作 ＋50 米，那么 −30 米表示向[0]走 30 米。",
+     "answers": [
+      [
+       "西"
+      ]
+     ],
+     "score": 3,
+     "explanation": "负数表示和东相反的方向：向西走 30 米。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "在数轴上，从 0 向左数 6 个单位长度，这个点表示[0]。",
+     "answers": [
+      [
+       "−6",
+       "-6"
+      ]
+     ],
+     "score": 4,
+     "explanation": "0 的左边是负数，向左 6 个单位长度是 −6。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "在数轴上，从 −1 向右移动 3 个单位长度，到达的点表示[0]。",
+     "answers": [
+      [
+       "2",
+       "+2",
+       "＋2"
+      ]
+     ],
+     "score": 4,
+     "explanation": "从 −1 向右 1 格到 0，再向右 2 格到 2。",
+     "id": "1-9"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "负数都比 0 小。",
+     "answer": true,
+     "score": 3,
+     "explanation": "数轴上负数都在 0 的左边，都比 0 小。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "−8 比 −3 大。",
+     "answer": false,
+     "score": 3,
+     "explanation": "−8 在 −3 的左边，−8 比 −3 小。可以想温度：零下 8 度比零下 3 度更冷。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "0 是正数。",
+     "answer": false,
+     "score": 3,
+     "explanation": "0 既不是正数，也不是负数。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "−2℃ 比 2℃ 低 4℃。",
+     "answer": true,
+     "score": 3,
+     "explanation": "从 −2℃ 升到 0℃ 是 2℃，再升到 2℃ 又是 2℃，一共相差 4℃。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "正数前面的“＋”号可以省略不写。",
+     "answer": true,
+     "score": 3,
+     "explanation": "如 ＋7 可以写成 7，负数前面的“−”号不能省略。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "温度计上显示的温度是（　）。",
+     "options": [
+      "−4℃",
+      "4℃",
+      "−6℃"
+     ],
+     "answer": "−4℃",
+     "score": 5,
+     "explanation": "红色液柱的顶端在 0 下面第 4 小格，每小格 1℃，是零下 4℃，写作 −4℃。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 330\" width=\"160\" height=\"330\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"72\" y=\"12\" width=\"16\" height=\"276\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"302\" r=\"16\" fill=\"#e74c3c\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"76\" y=\"202\" width=\"8\" height=\"86\" fill=\"#e74c3c\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"88\" y1=\"280\" x2=\"102\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"285\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">−10</text><line x1=\"88\" y1=\"267\" x2=\"95\" y2=\"267\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"254\" x2=\"95\" y2=\"254\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"241\" x2=\"95\" y2=\"241\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"228\" x2=\"95\" y2=\"228\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"215\" x2=\"102\" y2=\"215\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"220\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">−5</text><line x1=\"88\" y1=\"202\" x2=\"95\" y2=\"202\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"189\" x2=\"95\" y2=\"189\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"176\" x2=\"95\" y2=\"176\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"163\" x2=\"95\" y2=\"163\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"150\" x2=\"102\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"155\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">0</text><line x1=\"88\" y1=\"137\" x2=\"95\" y2=\"137\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"124\" x2=\"95\" y2=\"124\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"111\" x2=\"95\" y2=\"111\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"98\" x2=\"95\" y2=\"98\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"85\" x2=\"102\" y2=\"85\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">5</text><line x1=\"88\" y1=\"72\" x2=\"95\" y2=\"72\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"59\" x2=\"95\" y2=\"59\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"46\" x2=\"95\" y2=\"46\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"33\" x2=\"95\" y2=\"33\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"20\" x2=\"102\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"25\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">10</text><text x=\"110\" y=\"10\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">℃</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的数中，最小的是（　）。",
+     "options": [
+      "−9",
+      "−1",
+      "0",
+      "5"
+     ],
+     "answer": "−9",
+     "score": 4,
+     "explanation": "负数比 0 和正数都小；两个负数，−9 在数轴上更靠左，最小。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "海平面以上 300 米记作 ＋300 米，海平面以下 50 米记作（　）。",
+     "options": [
+      "＋50 米",
+      "−50 米",
+      "−300 米"
+     ],
+     "answer": "−50 米",
+     "score": 5,
+     "explanation": "海平面以下和以上意义相反，用负数：−50 米。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "在数轴上，−2 和 3 之间（不包括这两个数）的整数有（　）个。",
+     "options": [
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "4",
+     "score": 4,
+     "explanation": "它们之间有 −1、0、1、2，一共 4 个。",
+     "id": "3-4"
+    }
+   ]
+  },
+  {
+   "title": "四、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "某地一天的最高气温是 3℃，最低气温是 −6℃。这天的最高气温比最低气温高多少摄氏度？",
+     "answers": [
+      "9"
+     ],
+     "score": 8,
+     "explanation": "从 −6℃ 升到 0℃ 是 6℃，再升到 3℃ 又是 3℃：6＋3＝9（℃）。",
+     "unit": "℃",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "中午气温是 8℃，到了半夜，气温下降了 10℃。半夜的气温是多少摄氏度？",
+     "answers": [
+      "−2",
+      "-2"
+     ],
+     "score": 8,
+     "explanation": "从 8℃ 降 8℃ 到 0℃，还要再降 2℃，所以是 −2℃。",
+     "unit": "℃",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个冰箱冷藏室的温度是 4℃，冷冻室的温度是 −18℃。冷藏室比冷冻室高多少摄氏度？",
+     "answers": [
+      "22"
+     ],
+     "score": 8,
+     "explanation": "从 −18℃ 到 0℃ 是 18℃，从 0℃ 到 4℃ 是 4℃：18＋4＝22（℃）。",
+     "unit": "℃",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "小明以学校为起点，向北走 200 米记作 ＋200 米。他先走了 ＋200 米，又走了 −500 米。这时他在学校的南面多少米？",
+     "answers": [
+      "300"
+     ],
+     "score": 8,
+     "explanation": "先向北 200 米，再向南 500 米：走回学校用去 200 米，还要向南走 500－200＝300（米）。",
+     "unit": "米",
+     "id": "4-4"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "id": "math-g4t2-bsd-u5",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 5,
+ "unitName": "认识方程",
+ "title": "四年级下册 第五单元 认识方程 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "meta": {
+  "notes": [
+   "只考第五单元：用字母表示数和数量关系，求含字母式子的值，方程的意义，等式的性质，解方程（含两步），列方程解决问题。",
+   "解方程和列方程题只填未知数的值（如 7 或 x＝7）。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ },
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "小明今年 a 岁，爸爸比小明大 28 岁，爸爸今年[0]岁。",
+     "answers": [
+      [
+       "a+28",
+       "28+a"
+      ]
+     ],
+     "score": 3,
+     "explanation": "求比 a 多 28 的数，用加法：a＋28。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "每本练习本 x 元，买 5 本需要[0]元。",
+     "answers": [
+      [
+       "5x",
+       "5×x",
+       "x×5"
+      ]
+     ],
+     "score": 3,
+     "explanation": "单价×数量＝总价：x×5，通常写成 5x。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "正方形的边长是 a，它的周长用式子表示是[0]。",
+     "answers": [
+      [
+       "4a",
+       "4×a",
+       "a×4"
+      ]
+     ],
+     "score": 3,
+     "explanation": "正方形周长＝边长×4，写成 4a。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "当 x＝6 时，3x＋4＝[0]。",
+     "answers": [
+      [
+       "22"
+      ]
+     ],
+     "score": 3,
+     "explanation": "把 x＝6 代进去：3×6＋4＝18＋4＝22。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "含有未知数的[0]叫作方程。",
+     "answers": [
+      [
+       "等式"
+      ]
+     ],
+     "score": 3,
+     "explanation": "方程要同时满足两点：是等式，含有未知数。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "等式两边同时加上或减去同一个数，等式[0]。",
+     "answers": [
+      [
+       "仍然成立",
+       "成立"
+      ]
+     ],
+     "score": 3,
+     "explanation": "等式的性质：两边同时加、减同一个数，等式仍然成立。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "方程 x＋8＝15 的解是 x＝[0]。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "score": 3,
+     "explanation": "两边同时减 8：x＝15－8＝7。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "如果 x－3＝10，那么 x＋5＝[0]。",
+     "answers": [
+      [
+       "18"
+      ]
+     ],
+     "score": 3,
+     "explanation": "先求 x：x＝10＋3＝13，再算 13＋5＝18。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "等式都是方程。",
+     "answer": false,
+     "score": 2,
+     "explanation": "像 2＋3＝5 是等式，但没有未知数，不是方程。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "方程都是等式。",
+     "answer": true,
+     "score": 2,
+     "explanation": "方程是含有未知数的等式，所以方程一定是等式。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "3x 表示 3 个 x 相加。",
+     "answer": true,
+     "score": 2,
+     "explanation": "3x＝x＋x＋x。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "6＋x 是方程。",
+     "answer": false,
+     "score": 2,
+     "explanation": "6＋x 不是等式，没有“＝”，不是方程。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "x＋5＞12 是方程。",
+     "answer": false,
+     "score": 2,
+     "explanation": "它是不等式，不是等式，所以不是方程。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面是方程的是（　）。",
+     "options": [
+      "2x＋3",
+      "2x＋3＞11",
+      "2x＋3＝11",
+      "2＋3＝5"
+     ],
+     "answer": "2x＋3＝11",
+     "score": 2,
+     "explanation": "既是等式，又含有未知数 x，才是方程。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "方程 4x＝20 的解是（　）。",
+     "options": [
+      "x＝5",
+      "x＝16",
+      "x＝80"
+     ],
+     "answer": "x＝5",
+     "score": 2,
+     "explanation": "两边同时除以 4：x＝5。检验：4×5＝20。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "解方程 x÷3＝12 时，方程两边要同时（　）。",
+     "options": [
+      "乘 3",
+      "除以 3",
+      "减 3"
+     ],
+     "answer": "乘 3",
+     "score": 2,
+     "explanation": "x÷3 要变回 x，两边同时乘 3：x＝36。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "a＋a＋a 可以写成（　）。",
+     "options": [
+      "a＋3",
+      "3a",
+      "a×a×a"
+     ],
+     "answer": "3a",
+     "score": 2,
+     "explanation": "3 个 a 相加是 3×a，写成 3a。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "“x 的 3 倍再加上 2 等于 20”，列成方程是（　）。",
+     "options": [
+      "3x＋2＝20",
+      "3x－2＝20",
+      "3(x＋2)＝20"
+     ],
+     "answer": "3x＋2＝20",
+     "score": 2,
+     "explanation": "先算 x 的 3 倍 3x，再加 2，等于 20：3x＋2＝20。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、解方程（填 x 的值）",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "解方程：x＋3.5＝10，x＝？",
+     "answers": [
+      "6.5",
+      "x=6.5"
+     ],
+     "score": 4,
+     "explanation": "两边同时减 3.5：x＝10－3.5＝6.5。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：x－27＝45，x＝？",
+     "answers": [
+      "72",
+      "x=72"
+     ],
+     "score": 4,
+     "explanation": "两边同时加 27：x＝45＋27＝72。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：6x＝48，x＝？",
+     "answers": [
+      "8",
+      "x=8"
+     ],
+     "score": 4,
+     "explanation": "两边同时除以 6：x＝48÷6＝8。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：x÷4＝12，x＝？",
+     "answers": [
+      "48",
+      "x=48"
+     ],
+     "score": 4,
+     "explanation": "两边同时乘 4：x＝12×4＝48。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：3x＋5＝26，x＝？",
+     "answers": [
+      "7",
+      "x=7"
+     ],
+     "score": 4,
+     "explanation": "两边同时减 5：3x＝21；两边再同时除以 3：x＝7。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：2x－8＝12，x＝？",
+     "answers": [
+      "10",
+      "x=10"
+     ],
+     "score": 4,
+     "explanation": "两边同时加 8：2x＝20；两边再同时除以 2：x＝10。",
+     "id": "4-6"
+    }
+   ]
+  },
+  {
+   "title": "五、列方程解决问题（填未知数的值）",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "小红有一些邮票，送给小明 15 张后，还剩 38 张。小红原来有多少张邮票？",
+     "answers": [
+      "53"
+     ],
+     "score": 8,
+     "explanation": "设原来有 x 张：x－15＝38，x＝38＋15＝53。",
+     "unit": "张",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个数的 4 倍是 96，这个数是多少？",
+     "answers": [
+      "24"
+     ],
+     "score": 8,
+     "explanation": "设这个数是 x：4x＝96，x＝96÷4＝24。",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "妈妈买 3 支同样的钢笔，付了 50 元，找回 8 元。每支钢笔多少元？",
+     "answers": [
+      "14"
+     ],
+     "score": 8,
+     "explanation": "设每支 x 元：3x＋8＝50，3x＝42，x＝14。",
+     "unit": "元",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个长方形的周长是 36 厘米，长是 11 厘米，宽是多少厘米？",
+     "answers": [
+      "7"
+     ],
+     "score": 8,
+     "explanation": "设宽是 x 厘米：2×11＋2x＝36，2x＝14，x＝7。",
+     "unit": "厘米",
+     "id": "5-4"
+    }
+   ]
+  }
+ ]
+}

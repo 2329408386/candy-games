@@ -1,0 +1,440 @@
+{
+ "id": "math-g4t1-rj-u5",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 5,
+ "unitName": "平行四边形和梯形",
+ "title": "四年级上册 第五单元 平行四边形和梯形 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "在同一平面内，不相交的两条直线叫作[0]，也可以说这两条直线互相[1]。",
+     "answers": [
+      [
+       "平行线"
+      ],
+      [
+       "平行"
+      ]
+     ],
+     "explanation": "这是平行线的定义，要注意“在同一平面内”。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 3,
+     "text": "两条直线相交成直角，就说这两条直线互相[0]，其中一条直线叫作另一条直线的[1]，这两条直线的交点叫作[2]。",
+     "answers": [
+      [
+       "垂直"
+      ],
+      [
+       "垂线"
+      ],
+      [
+       "垂足"
+      ]
+     ],
+     "explanation": "相交成直角就是互相垂直，一条是另一条的垂线，交点叫作垂足。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "从直线外一点到这条直线所画的线段中，[0]最短，它的长度叫作这点到直线的[1]。",
+     "answers": [
+      [
+       "垂直线段",
+       "垂线段"
+      ],
+      [
+       "距离"
+      ]
+     ],
+     "explanation": "垂直线段最短，垂直线段的长度叫作点到直线的距离。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 2,
+     "text": "两组对边分别平行的四边形叫作[0]；只有一组对边平行的四边形叫作[1]。",
+     "answers": [
+      [
+       "平行四边形"
+      ],
+      [
+       "梯形"
+      ]
+     ],
+     "explanation": "按对边是否平行来分。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "梯形中不平行的一组对边叫作梯形的[0]；两腰相等的梯形叫作[1]梯形。",
+     "answers": [
+      [
+       "腰"
+      ],
+      [
+       "等腰"
+      ]
+     ],
+     "explanation": "平行的一组对边是上底和下底，不平行的是腰。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "平行四边形容易变形，这是它的[0]性。",
+     "answers": [
+      [
+       "不稳定"
+      ]
+     ],
+     "explanation": "平行四边形具有不稳定性，所以能做成伸缩门。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "过直线外一点，能画[0]条直线与已知直线垂直。",
+     "answers": [
+      [
+       "1",
+       "一"
+      ]
+     ],
+     "explanation": "过直线外一点，有且只有一条直线与已知直线垂直。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "score": 2,
+     "text": "平行四边形有[0]条高。",
+     "answers": [
+      [
+       "无数"
+      ]
+     ],
+     "explanation": "从一条边上任意一点都能向对边作垂线，所以有无数条高。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "score": 2,
+     "text": "长方形和正方形都是特殊的[0]。",
+     "answers": [
+      [
+       "平行四边形"
+      ]
+     ],
+     "explanation": "长方形、正方形的两组对边分别平行，都是特殊的平行四边形。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "score": 2,
+     "text": "两条平行线之间的距离处处[0]。",
+     "answers": [
+      [
+       "相等"
+      ]
+     ],
+     "explanation": "平行线之间画的垂直线段长度都一样。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q11",
+     "type": "judge",
+     "score": 2,
+     "prompt": "不相交的两条直线叫作平行线。",
+     "answer": false,
+     "explanation": "少了“在同一平面内”这个条件。"
+    },
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "梯形只有一组对边平行。",
+     "answer": true,
+     "explanation": "这是梯形的定义。"
+    },
+    {
+     "id": "q13",
+     "type": "judge",
+     "score": 2,
+     "prompt": "正方形是特殊的长方形。",
+     "answer": true,
+     "explanation": "正方形的四个角都是直角，又四条边都相等，是特殊的长方形。"
+    },
+    {
+     "id": "q14",
+     "type": "judge",
+     "score": 2,
+     "prompt": "平行四边形的四个角都是直角。",
+     "answer": false,
+     "explanation": "只有长方形、正方形这样的平行四边形四个角才是直角，一般的平行四边形不是。"
+    },
+    {
+     "id": "q15",
+     "type": "judge",
+     "score": 2,
+     "prompt": "有一个角是直角的梯形叫作直角梯形。",
+     "answer": true,
+     "explanation": "这是直角梯形的定义。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q16",
+     "type": "choice",
+     "score": 2,
+     "prompt": "在两条平行线之间画三条垂直线段，它们的长度（　）。",
+     "options": [
+      "相等",
+      "不相等",
+      "中间一条最长",
+      "无法确定"
+     ],
+     "answer": "相等",
+     "explanation": "两条平行线之间的垂直线段都一样长。"
+    },
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "把一个长方形框架拉成平行四边形，它的周长（　）。",
+     "options": [
+      "变大",
+      "变小",
+      "不变",
+      "无法确定"
+     ],
+     "answer": "不变",
+     "explanation": "四根边框的长度都没有变，所以周长不变（但高变短了）。"
+    },
+    {
+     "id": "q18",
+     "type": "choice",
+     "score": 2,
+     "prompt": "下面说法正确的是（　）。",
+     "options": [
+      "长方形是特殊的正方形",
+      "平行四边形是特殊的长方形",
+      "正方形是特殊的平行四边形",
+      "梯形是特殊的平行四边形"
+     ],
+     "answer": "正方形是特殊的平行四边形",
+     "explanation": "正方形是特殊的长方形，长方形是特殊的平行四边形，所以正方形也是特殊的平行四边形。"
+    },
+    {
+     "id": "q19",
+     "type": "choice",
+     "score": 2,
+     "prompt": "两条直线相交成直角时，这两条直线（　）。",
+     "options": [
+      "互相平行",
+      "互相垂直",
+      "不相交",
+      "长度相等"
+     ],
+     "answer": "互相垂直",
+     "explanation": "相交成直角就是互相垂直。"
+    },
+    {
+     "id": "q20",
+     "type": "choice",
+     "score": 2,
+     "prompt": "用一副三角尺画平行线，需要（　）。",
+     "options": [
+      "一块三角尺沿另一块（或直尺）平移",
+      "两块三角尺拼在一起转一转",
+      "只用量角器",
+      "随便画两条线"
+     ],
+     "answer": "一块三角尺沿另一块（或直尺）平移",
+     "explanation": "画平行线：一靠、二推、三画，三角尺沿直尺平移。"
+    }
+   ]
+  },
+  {
+   "title": "四、看图做题",
+   "instruction": "方格纸每格边长 1 厘米。",
+   "items": [
+    {
+     "id": "q21",
+     "type": "choice",
+     "score": 4,
+     "prompt": "过点 P 画直线 AB 的平行线，应该把 P 和哪个点连起来？",
+     "options": [
+      "M",
+      "N",
+      "K"
+     ],
+     "answer": "M",
+     "explanation": "AB 是向右 3 格、向上 1 格；从 P 也向右 3 格、向上 1 格就到 M，PM 和 AB 平行。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 196\" width=\"252\" height=\"196\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"238.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"238.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"238.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"238.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"238.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"182.0\" x2=\"238.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"154.0\" x2=\"126.0\" y2=\"126.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"42.0\" cy=\"154.0\" r=\"4\" fill=\"#222\"/><text x=\"51.0\" y=\"148.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">A</text><circle cx=\"126.0\" cy=\"126.0\" r=\"4\" fill=\"#222\"/><text x=\"135.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">B</text><circle cx=\"70.0\" cy=\"70.0\" r=\"4\" fill=\"#222\"/><text x=\"79.0\" y=\"64.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">P</text><circle cx=\"154.0\" cy=\"42.0\" r=\"4\" fill=\"#222\"/><text x=\"163.0\" y=\"36.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">M</text><circle cx=\"126.0\" cy=\"98.0\" r=\"4\" fill=\"#222\"/><text x=\"135.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">N</text><circle cx=\"182.0\" cy=\"70.0\" r=\"4\" fill=\"#222\"/><text x=\"191.0\" y=\"64.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">K</text></svg>"
+    },
+    {
+     "id": "q22",
+     "type": "choice",
+     "score": 4,
+     "prompt": "过点 P 画直线 AB 的垂线，应该把 P 和哪个点连起来？",
+     "options": [
+      "M",
+      "N",
+      "K"
+     ],
+     "answer": "N",
+     "explanation": "AB 是向右 2 格、向上 1 格这样斜着走的；和它垂直的方向是向右 1 格、向下 2 格。从 P 向右 1 格、向下 2 格就到 N。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 224\" width=\"252\" height=\"224\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"238.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"238.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"238.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"238.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"238.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"182.0\" x2=\"238.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"210.0\" x2=\"238.0\" y2=\"210.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"98.0\" x2=\"154.0\" y2=\"42.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"42.0\" cy=\"98.0\" r=\"4\" fill=\"#222\"/><text x=\"51.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">A</text><circle cx=\"154.0\" cy=\"42.0\" r=\"4\" fill=\"#222\"/><text x=\"163.0\" y=\"36.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">B</text><circle cx=\"98.0\" cy=\"126.0\" r=\"4\" fill=\"#222\"/><text x=\"107.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">P</text><circle cx=\"154.0\" cy=\"98.0\" r=\"4\" fill=\"#222\"/><text x=\"163.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">M</text><circle cx=\"126.0\" cy=\"182.0\" r=\"4\" fill=\"#222\"/><text x=\"135.0\" y=\"176.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">N</text><circle cx=\"70.0\" cy=\"182.0\" r=\"4\" fill=\"#222\"/><text x=\"79.0\" y=\"176.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">K</text></svg>"
+    },
+    {
+     "id": "q23",
+     "type": "fill",
+     "score": 5,
+     "text": "点 A 到直线的距离是线段[0]的长度，是[1]厘米。",
+     "answers": [
+      [
+       "AC"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "explanation": "从 A 到直线的线段里，和直线垂直的 AC 最短，它有 3 格长，就是 3 厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 168\" width=\"252\" height=\"168\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"238.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"238.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"238.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"238.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"238.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"238.0\" y2=\"126.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"98.0\" y1=\"42.0\" x2=\"42.0\" y2=\"126.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"98.0\" y1=\"42.0\" x2=\"98.0\" y2=\"126.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"98.0\" y1=\"42.0\" x2=\"182.0\" y2=\"126.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"98.0\" cy=\"42.0\" r=\"4\" fill=\"#222\"/><text x=\"107.0\" y=\"36.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">A</text><circle cx=\"42.0\" cy=\"126.0\" r=\"4\" fill=\"#222\"/><text x=\"51.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">B</text><circle cx=\"98.0\" cy=\"126.0\" r=\"4\" fill=\"#222\"/><text x=\"107.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">C</text><circle cx=\"182.0\" cy=\"126.0\" r=\"4\" fill=\"#222\"/><text x=\"191.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">D</text></svg>"
+    },
+    {
+     "id": "q24",
+     "type": "fill",
+     "score": 4,
+     "text": "以下面的边为底，这个平行四边形的底是[0]厘米，高是[1]厘米。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "explanation": "底是下面的边，有 5 格长；高是两条底之间的垂直距离，有 3 格。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 168\" width=\"280\" height=\"168\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"266.0\" y1=\"14.0\" x2=\"266.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"266.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"266.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"266.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"266.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"266.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"266.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"42.0,126.0 182.0,126.0 238.0,42.0 98.0,42.0\" stroke=\"#222\" fill=\"#fff3c4\" stroke-width=\"2\"/><line x1=\"98.0\" y1=\"42.0\" x2=\"98.0\" y2=\"126.0\" stroke=\"#d22\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/></svg>"
+    },
+    {
+     "id": "q25",
+     "type": "fill",
+     "score": 6,
+     "text": "这个梯形的上底是[0]厘米，下底是[1]厘米，高是[2]厘米。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "7"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "explanation": "上底是上面的边 3 格，下底是下面的边 7 格，高是上底和下底之间的垂直距离 4 格。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 196\" width=\"280\" height=\"196\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"266.0\" y1=\"14.0\" x2=\"266.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"266.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"266.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"266.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"266.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"266.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"266.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"182.0\" x2=\"266.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"42.0,154.0 238.0,154.0 182.0,42.0 98.0,42.0\" stroke=\"#222\" fill=\"#fff3c4\" stroke-width=\"2\"/><line x1=\"98.0\" y1=\"42.0\" x2=\"98.0\" y2=\"154.0\" stroke=\"#d22\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/></svg>"
+    },
+    {
+     "id": "q26",
+     "type": "choice",
+     "score": 4,
+     "prompt": "下面的图形中，是梯形的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": "B",
+     "explanation": "A 是长方形，C 是平行四边形（两组对边分别平行），D 一组平行的对边也没有，只有 B 只有一组对边平行，是梯形。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 116\" width=\"468\" height=\"116\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36.0\" y1=\"14.0\" x2=\"36.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58.0\" y1=\"14.0\" x2=\"58.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"14.0\" x2=\"80.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"102.0\" y1=\"14.0\" x2=\"102.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"124.0\" y1=\"14.0\" x2=\"124.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"146.0\" y1=\"14.0\" x2=\"146.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"168.0\" y1=\"14.0\" x2=\"168.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"14.0\" x2=\"190.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"212.0\" y1=\"14.0\" x2=\"212.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"234.0\" y1=\"14.0\" x2=\"234.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"256.0\" y1=\"14.0\" x2=\"256.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"278.0\" y1=\"14.0\" x2=\"278.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"14.0\" x2=\"300.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322.0\" y1=\"14.0\" x2=\"322.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"344.0\" y1=\"14.0\" x2=\"344.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"366.0\" y1=\"14.0\" x2=\"366.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"388.0\" y1=\"14.0\" x2=\"388.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"410.0\" y1=\"14.0\" x2=\"410.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"432.0\" y1=\"14.0\" x2=\"432.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"454.0\" y1=\"14.0\" x2=\"454.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"454.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"36.0\" x2=\"454.0\" y2=\"36.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"58.0\" x2=\"454.0\" y2=\"58.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"80.0\" x2=\"454.0\" y2=\"80.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"102.0\" x2=\"454.0\" y2=\"102.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"36.0,36.0 102.0,36.0 102.0,80.0 36.0,80.0\" stroke=\"#222\" fill=\"#fff3c4\" stroke-width=\"2\"/><polygon points=\"146.0,36.0 190.0,36.0 212.0,80.0 124.0,80.0\" stroke=\"#222\" fill=\"#fff3c4\" stroke-width=\"2\"/><polygon points=\"256.0,36.0 322.0,36.0 300.0,80.0 234.0,80.0\" stroke=\"#222\" fill=\"#fff3c4\" stroke-width=\"2\"/><polygon points=\"366.0,80.0 388.0,36.0 432.0,58.0 410.0,80.0\" stroke=\"#222\" fill=\"#fff3c4\" stroke-width=\"2\"/><text x=\"69.0\" y=\"98.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">A</text><text x=\"168.0\" y=\"98.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">B</text><text x=\"278.0\" y=\"98.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">C</text><text x=\"399.0\" y=\"98.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">D</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "q27",
+     "type": "calc",
+     "score": 8,
+     "prompt": "一块平行四边形菜地，相邻的两条边分别长 25 米和 18 米。沿菜地四周围一圈篱笆，篱笆长多少米？",
+     "answers": [
+      "86"
+     ],
+     "explanation": "平行四边形的对边相等，周长是相邻两边和的 2 倍：（25＋18）×2＝86（米）。",
+     "unit": "米"
+    },
+    {
+     "id": "q28",
+     "type": "calc",
+     "score": 8,
+     "prompt": "一个等腰梯形，上底 6 厘米，下底 12 厘米，一条腰长 5 厘米。它的周长是多少厘米？",
+     "answers": [
+      "28"
+     ],
+     "explanation": "等腰梯形两条腰相等：6＋12＋5＋5＝28（厘米）。",
+     "unit": "厘米"
+    },
+    {
+     "id": "q29",
+     "type": "calc",
+     "score": 8,
+     "prompt": "用 30 厘米长的铁丝正好围成一个平行四边形，其中一条边长 9 厘米，和它相邻的边长多少厘米？",
+     "answers": [
+      "6"
+     ],
+     "explanation": "两条相邻的边合起来是周长的一半：30÷2＝15（厘米），15－9＝6（厘米）。",
+     "unit": "厘米"
+    },
+    {
+     "id": "q30",
+     "type": "calc",
+     "score": 8,
+     "prompt": "一个平行四边形中有一个角是 65°，和它相对的角是多少度？",
+     "answers": [
+      "65"
+     ],
+     "explanation": "平行四边形的对角相等，相对的角也是 65°。",
+     "unit": "°"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目全部自编；方格图每格边长按 1 厘米计，答案由格点坐标算出。"
+  ],
+  "sources": [
+   "人教版四年级上册数学 第五单元 平行四边形和梯形（重点知识点卡片，NAS 原始物料/数学/四年级上册）",
+   "仓库题库 sites/math/banks/lines.json（同单元知识点）"
+  ]
+ }
+}

@@ -11,7 +11,11 @@
   ]
  },
  "draw": {"by": ["origin"], "counts": {"textbook": 14, "extension": 6}},
- "ui": {"instruction": "选择合适的汉字，补全句子。"},
+ "ui": {
+  "instruction": "选择合适的汉字，补全句子。",
+  "units": ["1", "2", "6", "7", "8"],
+  "unitNames": {"1": "第一单元·阅读", "2": "第二单元·识字", "6": "第六单元·阅读", "7": "第七单元·阅读", "8": "第八单元·阅读"}
+ },
  "questions": [
   {
    "id": "g2t1-similar-char-001",
@@ -22,7 +26,8 @@
    "options": ["群", "裙", "君"],
    "answer": "群",
    "explanation": "“一群”的“群”：是“君”加“羊”，表示很多聚在一起，如一群。“裙”衣字旁，和衣服有关，如裙子；“君”如君子。",
-   "source": {"lesson": "小蝌蚪找妈妈", "type": "课文原句", "label": "《小蝌蚪找妈妈》 · 课文原句", "detailTitle": "查看课文原句", "detail": "池塘里有一群小蝌蚪，"}
+   "source": {"lesson": "小蝌蚪找妈妈", "type": "课文原句", "label": "《小蝌蚪找妈妈》 · 课文原句", "detailTitle": "查看课文原句", "detail": "池塘里有一群小蝌蚪，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-002",
@@ -33,7 +38,8 @@
    "options": ["披", "被", "坡", "波"],
    "answer": "披",
    "explanation": "“披着”的“披”：提手旁，是搭在肩背上，如披着。“被”衣字旁，如被子；“坡”土字旁，如山坡；“波”三点水，如波浪。",
-   "source": {"lesson": "小蝌蚪找妈妈", "type": "课文原句", "label": "《小蝌蚪找妈妈》 · 课文原句", "detailTitle": "查看课文原句", "detail": "披着碧绿的衣裳，"}
+   "source": {"lesson": "小蝌蚪找妈妈", "type": "课文原句", "label": "《小蝌蚪找妈妈》 · 课文原句", "detailTitle": "查看课文原句", "detail": "披着碧绿的衣裳，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-003",
@@ -44,7 +50,8 @@
    "options": ["肚", "牡", "杜"],
    "answer": "肚",
    "explanation": "“肚皮”的“肚”：月字旁，和身体有关，如肚皮。“牡”牛字旁，如牡丹；“杜”木字旁，如杜鹃花。",
-   "source": {"lesson": "小蝌蚪找妈妈", "type": "课文原句", "label": "《小蝌蚪找妈妈》 · 课文原句", "detailTitle": "查看课文原句", "detail": "露着雪白的肚皮，"}
+   "source": {"lesson": "小蝌蚪找妈妈", "type": "课文原句", "label": "《小蝌蚪找妈妈》 · 课文原句", "detailTitle": "查看课文原句", "detail": "露着雪白的肚皮，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-004",
@@ -61,7 +68,8 @@
     "label": "《小蝌蚪找妈妈》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "好孩子，你们已经长成青蛙了，快跳上来吧！"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-005",
@@ -72,7 +80,8 @@
    "options": ["作", "昨", "怎"],
    "answer": "作",
    "explanation": "“工作”的“作”：单人旁，如工作。“昨”日字旁，和日子有关，如昨天；“怎”下面是心字底，如怎么。",
-   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "帮助人们工作。"}
+   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "帮助人们工作。"},
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-006",
@@ -83,7 +92,8 @@
    "options": ["飘", "漂", "瓢"],
    "answer": "飘",
    "explanation": "“飘下来”的“飘”：风字旁，在空中随风飘动，如飘浮。“漂”三点水，浮在水面上，如漂流；“瓢”如水瓢。",
-   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我变成小花朵飘下来，"}
+   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我变成小花朵飘下来，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-007",
@@ -100,7 +110,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "就得告别妈妈，四海为家。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-008",
@@ -117,7 +128,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "孩子们就能去田野、山洼。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-009",
@@ -128,7 +140,8 @@
    "options": ["胆", "但", "担"],
    "answer": "胆",
    "explanation": "“胆子”的“胆”：月字旁，如胆子。“但”单人旁，如但是；“担”提手旁，如扁担。",
-   "source": {"lesson": "植物妈妈有办法", "type": "课文原句", "label": "《植物妈妈有办法》 · 课文原句", "detailTitle": "查看课文原句", "detail": "石榴妈妈的胆子挺大，"}
+   "source": {"lesson": "植物妈妈有办法", "type": "课文原句", "label": "《植物妈妈有办法》 · 课文原句", "detailTitle": "查看课文原句", "detail": "石榴妈妈的胆子挺大，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-010",
@@ -145,7 +158,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "她让豆荚晒在太阳底下。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-011",
@@ -162,7 +176,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "那里有许许多多的知识，"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-similar-char-012",
@@ -173,7 +188,8 @@
    "options": ["塘", "糖", "唐"],
    "answer": "塘",
    "explanation": "“鱼塘”的“塘”：土字旁，如池塘、鱼塘。“糖”米字旁，如白糖；“唐”如唐朝。",
-   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一方鱼塘，一块稻田。"}
+   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一方鱼塘，一块稻田。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-013",
@@ -184,7 +200,8 @@
    "options": ["园", "圆", "远"],
    "answer": "园",
    "explanation": "“花园”的“园”：全包围，里面是“元”，如花园。“圆”全包围，里面是“员”，如圆形；“远”走之旁，如远方。",
-   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一行垂柳，一座花园。"}
+   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一行垂柳，一座花园。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-014",
@@ -195,7 +212,8 @@
    "options": ["铜", "桐", "洞"],
    "answer": "铜",
    "explanation": "“铜号”的“铜”：金字旁，和金属有关，如铜号。“桐”木字旁，和树木有关，如梧桐；“洞”三点水，如山洞。",
-   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一面队旗，一把铜号。"}
+   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一面队旗，一把铜号。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-015",
@@ -206,7 +224,8 @@
    "options": ["桥", "轿", "娇"],
    "answer": "桥",
    "explanation": "“石桥”的“桥”：木字旁，如石桥。“轿”车字旁，如轿车；“娇”女字旁，如娇气。",
-   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一道小溪，一孔石桥。"}
+   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一道小溪，一孔石桥。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-016",
@@ -217,7 +236,8 @@
    "options": ["杨", "扬", "场"],
    "answer": "杨",
    "explanation": "“杨树”的“杨”：木字旁，是一种树，如杨树。“扬”提手旁，如飘扬；“场”土字旁，如操场。",
-   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "杨树高，榕树壮，"}
+   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "杨树高，榕树壮，"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-017",
@@ -228,7 +248,8 @@
    "options": ["柏", "伯", "怕", "拍"],
    "answer": "柏",
    "explanation": "“松柏”的“柏”：木字旁，是一种树，如松柏。“伯”单人旁，如伯伯；“怕”竖心旁，如害怕；“拍”提手旁，如拍手。",
-   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "松柏四季披绿装。"}
+   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "松柏四季披绿装。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-018",
@@ -239,7 +260,8 @@
    "options": ["棉", "绵", "锦"],
    "answer": "棉",
    "explanation": "“木棉”的“棉”：木字旁，如木棉、棉花。“绵”绞丝旁，如绵羊；“锦”金字旁，如锦鸡。",
-   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "木棉喜暖在南方，"}
+   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "木棉喜暖在南方，"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-019",
@@ -250,7 +272,8 @@
    "options": ["桂", "挂", "佳"],
    "answer": "桂",
    "explanation": "“金桂”的“桂”：木字旁，是一种树，如桂花。“挂”提手旁，如挂住；“佳”单人旁，如佳节。",
-   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "金桂开花满院香。"}
+   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "金桂开花满院香。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-020",
@@ -261,7 +284,8 @@
    "options": ["伴", "半", "拌"],
    "answer": "伴",
    "explanation": "“伙伴”的“伴”：单人旁，和人有关，如伙伴。“半”如一半；“拌”提手旁，如拌菜。",
-   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "孔雀锦鸡是伙伴儿。"}
+   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "孔雀锦鸡是伙伴儿。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-021",
@@ -272,7 +296,8 @@
    "options": ["翔", "祥", "详"],
    "answer": "翔",
    "explanation": "“飞翔”的“翔”：羽字旁，和飞有关，如飞翔。“祥”示字旁，如吉祥、慈祥；“详”言字旁，如详细。",
-   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雄鹰飞翔云彩间。"}
+   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雄鹰飞翔云彩间。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-022",
@@ -283,7 +308,8 @@
    "options": ["休", "体", "木"],
    "answer": "休",
    "explanation": "“不休”的“休”：单人旁加“木”，人靠着树休息，如休息、不休。“体”单人旁加“本”，如身体；“木”如树木。",
-   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "黄鹂百灵唱不休。"}
+   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "黄鹂百灵唱不休。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-023",
@@ -294,7 +320,8 @@
    "options": ["戴", "载", "栽"],
    "answer": "戴",
    "explanation": "“戴月光”的“戴”：把东西加在头、脸、手上，如戴帽子、戴月光。“载”车字在里面，如装载；“栽”木字在里面，如栽树。",
-   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "早起勤耕作，归来戴月光。"}
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "早起勤耕作，归来戴月光。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-024",
@@ -305,7 +332,8 @@
    "options": ["辛", "幸", "亲"],
    "answer": "辛",
    "explanation": "“辛苦”的“辛”：如辛苦。“幸”如幸福；“亲”如亲人。",
-   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "身体虽辛苦，心里喜洋洋。"}
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "身体虽辛苦，心里喜洋洋。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-025",
@@ -316,7 +344,8 @@
    "options": ["忙", "芒", "忘"],
    "answer": "忙",
    "explanation": "“农事忙”的“忙”：竖心旁，如农忙。“芒”草字头，如光芒；“忘”心字底，如忘记。",
-   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "夏季里，农事忙，"}
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "夏季里，农事忙，"},
+   "unit": "2"
   },
   {
    "id": "g2t1-similar-char-026",
@@ -577,7 +606,8 @@
     "label": "《八角楼上》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "在井冈山艰苦斗争的年代，毛主席住在茅坪村的八角楼。"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-047",
@@ -588,7 +618,8 @@
    "options": ["视", "现", "观"],
    "answer": "视",
    "explanation": "“凝视”的“视”：示字旁，如凝视、电视。“现”王字旁，如出现；“观”又字旁，如观看。",
-   "source": {"lesson": "八角楼上", "type": "课文原句", "label": "《八角楼上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "凝视着这星星之火，"}
+   "source": {"lesson": "八角楼上", "type": "课文原句", "label": "《八角楼上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "凝视着这星星之火，"},
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-048",
@@ -599,7 +630,8 @@
    "options": ["够", "狗", "购"],
    "answer": "够",
    "explanation": "“足够”的“够”：如足够。“狗”反犬旁，如小狗；“购”贝字旁，如购物。",
-   "source": {"lesson": "朱德的扁担", "type": "课文原句", "label": "《朱德的扁担》 · 课文原句", "detailTitle": "查看课文原句", "detail": "需要储备足够的粮食。"}
+   "source": {"lesson": "朱德的扁担", "type": "课文原句", "label": "《朱德的扁担》 · 课文原句", "detailTitle": "查看课文原句", "detail": "需要储备足够的粮食。"},
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-049",
@@ -616,7 +648,8 @@
     "label": "《朱德的扁担》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "朱德同志也跟战士们一块儿去挑粮。"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-050",
@@ -627,7 +660,8 @@
    "options": ["泼", "拔", "拨", "波"],
    "answer": "泼",
    "explanation": "“泼水”的“泼”：三点水，和水有关，如泼水。“拔”提手旁，如拔草；“拨”提手旁，如拨开；“波”三点水，如波浪。",
-   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "开始泼水了。"}
+   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "开始泼水了。"},
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-051",
@@ -638,7 +672,8 @@
    "options": ["福", "副", "富", "幅"],
    "answer": "福",
    "explanation": "“祝福”的“福”：示字旁，如祝福。“副”立刀旁，如副手；“富”宝盖头，如富有；“幅”巾字旁，如一幅画。",
-   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "祝福他健康长寿。"}
+   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "祝福他健康长寿。"},
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-052",
@@ -649,7 +684,8 @@
    "options": ["由", "田", "甲"],
    "answer": "由",
    "explanation": "“由于”的“由”：中间一竖出头在上，如由于。“田”如田地；“甲”中间一竖出头在下，如盔甲。",
-   "source": {"lesson": "刘胡兰", "type": "课文原句", "label": "《刘胡兰》 · 课文原句", "detailTitle": "查看课文原句", "detail": "由于叛徒的出卖，"}
+   "source": {"lesson": "刘胡兰", "type": "课文原句", "label": "《刘胡兰》 · 课文原句", "detailTitle": "查看课文原句", "detail": "由于叛徒的出卖，"},
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-053",
@@ -660,7 +696,8 @@
    "options": ["买", "卖", "实"],
    "answer": "买",
    "explanation": "“收买”的“买”：如买东西、收买。“卖”上面有“十”，如卖东西；“实”宝盖头，如诚实。",
-   "source": {"lesson": "刘胡兰", "type": "课文原句", "label": "《刘胡兰》 · 课文原句", "detailTitle": "查看课文原句", "detail": "敌人想收买刘胡兰，对她说："}
+   "source": {"lesson": "刘胡兰", "type": "课文原句", "label": "《刘胡兰》 · 课文原句", "detailTitle": "查看课文原句", "detail": "敌人想收买刘胡兰，对她说："},
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-054",
@@ -671,7 +708,8 @@
    "options": ["牲", "性", "姓"],
    "answer": "牲",
    "explanation": "“牺牲”的“牲”：牛字旁，如牺牲。“性”竖心旁，如性格；“姓”女字旁，如姓名。",
-   "source": {"lesson": "刘胡兰", "type": "课文原句", "label": "《刘胡兰》 · 课文原句", "detailTitle": "查看课文原句", "detail": "刘胡兰光荣地牺牲了，"}
+   "source": {"lesson": "刘胡兰", "type": "课文原句", "label": "《刘胡兰》 · 课文原句", "detailTitle": "查看课文原句", "detail": "刘胡兰光荣地牺牲了，"},
+   "unit": "6"
   },
   {
    "id": "g2t1-similar-char-055",
@@ -682,7 +720,8 @@
    "options": ["孤", "狐", "瓜"],
    "answer": "孤",
    "explanation": "“孤舟”的“孤”：子字旁，如孤单。“狐”反犬旁，如狐狸；“瓜”如西瓜。",
-   "source": {"lesson": "江雪", "type": "课文原句", "label": "《江雪》 · 课文原句", "detailTitle": "查看课文原句", "detail": "孤舟蓑笠翁，"}
+   "source": {"lesson": "江雪", "type": "课文原句", "label": "《江雪》 · 课文原句", "detailTitle": "查看课文原句", "detail": "孤舟蓑笠翁，"},
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-056",
@@ -693,7 +732,8 @@
    "options": ["钓", "钩", "约"],
    "answer": "钓",
    "explanation": "“独钓”的“钓”：金字旁，如钓鱼。“钩”金字旁，如钩子；“约”绞丝旁，如约定。",
-   "source": {"lesson": "江雪", "type": "课文原句", "label": "《江雪》 · 课文原句", "detailTitle": "查看课文原句", "detail": "独钓寒江雪。"}
+   "source": {"lesson": "江雪", "type": "课文原句", "label": "《江雪》 · 课文原句", "detailTitle": "查看课文原句", "detail": "独钓寒江雪。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-057",
@@ -704,7 +744,8 @@
    "options": ["低", "纸", "底"],
    "answer": "低",
    "explanation": "“草低”的“低”：单人旁，如低头。“纸”绞丝旁，如纸船；“底”广字头，如底下。",
-   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "风吹草低见牛羊。"}
+   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "风吹草低见牛羊。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-058",
@@ -715,7 +756,8 @@
    "options": ["孩", "该", "刻"],
    "answer": "孩",
    "explanation": "“孩子”的“孩”：子字旁，如孩子。“该”言字旁，如应该；“刻”立刀旁，如刻苦。",
-   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从前有一片雾，他是个淘气的孩子。"}
+   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从前有一片雾，他是个淘气的孩子。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-059",
@@ -732,7 +774,8 @@
     "label": "《雾在哪里》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "无论是海水、船只，还是蓝色的远方，都看不见了。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-060",
@@ -743,7 +786,8 @@
    "options": ["闲", "闭", "间"],
    "answer": "闲",
    "explanation": "“悠闲”的“闲”：门里有“木”，如悠闲。“闭”门里有“才”，如关闭；“间”门里有“日”，如中间。",
-   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悠闲地散步。"}
+   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悠闲地散步。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-061",
@@ -760,7 +804,8 @@
     "label": "《雪孩子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "兔妈妈在门外的空地上给小白兔堆了个雪孩子。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-062",
@@ -771,7 +816,8 @@
    "options": ["救", "求", "球"],
    "answer": "救",
    "explanation": "“得救”的“救”：反文旁，如救火。“求”如请求；“球”王字旁，如皮球。",
-   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小白兔得救了，"}
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小白兔得救了，"},
+   "unit": "7"
   },
   {
    "id": "g2t1-similar-char-063",
@@ -782,7 +828,8 @@
    "options": ["粗", "组", "祖"],
    "answer": "粗",
    "explanation": "“粗糙”的“粗”：米字旁，如粗糙。“组”绞丝旁，如组长；“祖”示字旁，如祖国。",
-   "source": {"lesson": "称赞", "type": "课文原句", "label": "《称赞》 · 课文原句", "detailTitle": "查看课文原句", "detail": "板凳做得很粗糙，"}
+   "source": {"lesson": "称赞", "type": "课文原句", "label": "《称赞》 · 课文原句", "detailTitle": "查看课文原句", "detail": "板凳做得很粗糙，"},
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-064",
@@ -793,7 +840,8 @@
    "options": ["采", "菜", "彩"],
    "answer": "采",
    "explanation": "“采果子”的“采”：上面是爪字头，用手摘，如采果子。“菜”草字头，如青菜；“彩”右边是三撇，如彩虹。",
-   "source": {"lesson": "称赞", "type": "课文原句", "label": "《称赞》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小刺猬去森林里采果子。"}
+   "source": {"lesson": "称赞", "type": "课文原句", "label": "《称赞》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小刺猬去森林里采果子。"},
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-065",
@@ -804,7 +852,8 @@
    "options": ["座", "坐", "庄"],
    "answer": "座",
    "explanation": "“一座山”的“座”：广字头，如一座山。“坐”如坐下；“庄”广字头，如村庄。",
-   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "松鼠和小熊住在一座山上。"}
+   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "松鼠和小熊住在一座山上。"},
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-066",
@@ -815,7 +864,8 @@
    "options": ["莓", "梅", "每"],
    "answer": "莓",
    "explanation": "“草莓”的“莓”：草字头，如草莓。“梅”木字旁，如梅花；“每”如每天。",
-   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "风筝上挂着一个草莓，"}
+   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "风筝上挂着一个草莓，"},
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-067",
@@ -832,7 +882,8 @@
     "label": "《纸船和风筝》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他们俩为了一点儿小事吵了一架。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-068",
@@ -843,7 +894,8 @@
    "options": ["爬", "吧", "把"],
    "answer": "爬",
    "explanation": "“爬上”的“爬”：爪字旁，如爬山。“吧”口字旁，如走吧；“把”提手旁，如一把。",
-   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他连忙爬上屋顶，取下纸船，"}
+   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他连忙爬上屋顶，取下纸船，"},
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-069",
@@ -854,7 +906,8 @@
    "options": ["瀑", "暴", "爆"],
    "answer": "瀑",
    "explanation": "“瀑布”的“瀑”：三点水，如瀑布。“暴”日字头，如暴雨；“爆”火字旁，如爆炸。",
-   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "瀑布比我更勇敢。"}
+   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "瀑布比我更勇敢。"},
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-070",
@@ -871,7 +924,8 @@
     "label": "《快乐的小河》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "可是他唱着快乐的歌，勇敢地向前奔跑，从来不叫苦。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-similar-char-071",

@@ -1,0 +1,548 @@
+{
+ "id": "math-g4t1-rj-final",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "rj",
+ "kind": "final",
+ "title": "四年级上册 期末自测卷",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "405003000 读作[0]。",
+     "answers": [
+      [
+       "四亿零五百万三千"
+      ]
+     ],
+     "explanation": "分级：4｜0500｜3000，读作四亿零五百万三千。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 2,
+     "text": "六十亿零三百万写作[0]。",
+     "answers": [
+      [
+       "6003000000"
+      ]
+     ],
+     "explanation": "亿级写 60，万级写 0300，个级写 0000：6003000000。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "39602000 省略万位后面的尾数约是[0]万。",
+     "answers": [
+      [
+       "3960"
+      ]
+     ],
+     "explanation": "千位是 2，要“舍”，约是 3960 万。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 2,
+     "text": "从个位起，第九位是[0]位。",
+     "answers": [
+      [
+       "亿"
+      ]
+     ],
+     "explanation": "个、十、百、千、万、十万、百万、千万、亿，第九位是亿位。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "钟面上 1 时整，时针和分针所成的角是[0]°，是[1]角。",
+     "answers": [
+      [
+       "30"
+      ],
+      [
+       "锐"
+      ]
+     ],
+     "explanation": "相隔 1 大格是 30°，小于 90°，是锐角。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "A×B＝1200，如果 A 除以 4，B 不变，积是[0]。",
+     "answers": [
+      [
+       "300"
+      ]
+     ],
+     "explanation": "一个乘数除以 4，积也除以 4：1200÷4＝300。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "一个篮球 85 元，买 6 个要[0]元。",
+     "answers": [
+      [
+       "510"
+      ]
+     ],
+     "explanation": "总价＝单价×数量：85×6＝510（元）。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "score": 2,
+     "text": "一辆汽车 3 时行驶了 195 千米，它的速度是[0]千米/时。",
+     "answers": [
+      [
+       "65"
+      ]
+     ],
+     "explanation": "速度＝路程÷时间：195÷3＝65。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "score": 2,
+     "text": "在同一平面内，两条直线相交成直角，这两条直线互相[0]。",
+     "answers": [
+      [
+       "垂直"
+      ]
+     ],
+     "explanation": "相交成直角就是互相垂直。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "score": 2,
+     "text": "只有一组对边平行的四边形叫作[0]。",
+     "answers": [
+      [
+       "梯形"
+      ]
+     ],
+     "explanation": "两组对边分别平行的是平行四边形，只有一组对边平行的是梯形。"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "score": 2,
+     "text": "要表示两个班各项活动的人数，并且便于比较，可以用[0]条形统计图，它要有[1]。",
+     "answers": [
+      [
+       "复式"
+      ],
+      [
+       "图例"
+      ]
+     ],
+     "explanation": "两组数据用复式条形统计图，用图例区分两组数据。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "万级包括万位、十万位、百万位和千万位。",
+     "answer": true,
+     "explanation": "四位一级，万级有万位、十万位、百万位、千万位。"
+    },
+    {
+     "id": "q13",
+     "type": "judge",
+     "score": 2,
+     "prompt": "一个数的近似数是 5 万，这个数一定比 5 万大。",
+     "answer": false,
+     "explanation": "也可能比 5 万小，例如 49800≈5 万。"
+    },
+    {
+     "id": "q14",
+     "type": "judge",
+     "score": 2,
+     "prompt": "大于 90° 的角都是钝角。",
+     "answer": false,
+     "explanation": "钝角还要小于 180°，平角、周角都大于 90°，但不是钝角。"
+    },
+    {
+     "id": "q15",
+     "type": "judge",
+     "score": 2,
+     "prompt": "在同一平面内，两条直线不是平行就是相交。",
+     "answer": true,
+     "explanation": "同一平面内两条直线的位置关系只有平行和相交两种。"
+    },
+    {
+     "id": "q16",
+     "type": "judge",
+     "score": 2,
+     "prompt": "梯形的两条腰一定相等。",
+     "answer": false,
+     "explanation": "只有等腰梯形的两条腰相等。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "下面各数中，只读一个“零”的是（　）。",
+     "options": [
+      "60070000",
+      "6700000",
+      "60070070",
+      "6007000"
+     ],
+     "answer": "60070000",
+     "explanation": "60070000 读作六千零七万；6700000 读作六百七十万；60070070 读作六千零七万零七十；6007000 读作六百万七千。"
+    },
+    {
+     "id": "q18",
+     "type": "choice",
+     "score": 2,
+     "prompt": "用一副三角尺的两个角拼角，不能拼出的是（　）。",
+     "options": [
+      "75°",
+      "110°",
+      "120°",
+      "135°"
+     ],
+     "answer": "110°",
+     "explanation": "75°＝45°＋30°，120°＝90°＋30°，135°＝90°＋45°，110° 拼不出来。"
+    },
+    {
+     "id": "q19",
+     "type": "choice",
+     "score": 2,
+     "prompt": "一辆汽车 4 时行驶了 280 千米，它的速度是（　）。",
+     "options": [
+      "70 千米",
+      "70 千米/时",
+      "1120 千米/时",
+      "284 千米/时"
+     ],
+     "answer": "70 千米/时",
+     "explanation": "速度＝路程÷时间：280÷4＝70（千米/时），速度的单位是千米/时。"
+    },
+    {
+     "id": "q20",
+     "type": "choice",
+     "score": 2,
+     "prompt": "过直线外一点画已知直线的平行线，可以画（　）条。",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "无数"
+     ],
+     "answer": "1",
+     "explanation": "过直线外一点只能画一条直线和已知直线平行。"
+    },
+    {
+     "id": "q21",
+     "type": "choice",
+     "score": 2,
+     "prompt": "四个数据是 18、36、24、42，画条形统计图时纵轴每格代表（　）最合适。",
+     "options": [
+      "1",
+      "6",
+      "50"
+     ],
+     "answer": "6",
+     "explanation": "每格代表 6，直条分别是 3、6、4、7 格，都是整格；每格代表 1 格数太多，代表 50 一格都不满。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "口算每题 1 分，笔算每题 3 分。",
+   "items": [
+    {
+     "id": "q22",
+     "type": "calc",
+     "score": 1,
+     "prompt": "70×40＝",
+     "answers": [
+      "2800"
+     ],
+     "explanation": "口算：70×40＝2800。"
+    },
+    {
+     "id": "q23",
+     "type": "calc",
+     "score": 1,
+     "prompt": "230×3＝",
+     "answers": [
+      "690"
+     ],
+     "explanation": "口算：230×3＝690。"
+    },
+    {
+     "id": "q24",
+     "type": "calc",
+     "score": 1,
+     "prompt": "13×30＝",
+     "answers": [
+      "390"
+     ],
+     "explanation": "口算：13×30＝390。"
+    },
+    {
+     "id": "q25",
+     "type": "calc",
+     "score": 1,
+     "prompt": "400×25＝",
+     "answers": [
+      "10000"
+     ],
+     "explanation": "口算：400×25＝10000。"
+    },
+    {
+     "id": "q26",
+     "type": "calc",
+     "score": 1,
+     "prompt": "80×50＝",
+     "answers": [
+      "4000"
+     ],
+     "explanation": "口算：80×50＝4000。"
+    },
+    {
+     "id": "q27",
+     "type": "calc",
+     "score": 1,
+     "prompt": "210×4＝",
+     "answers": [
+      "840"
+     ],
+     "explanation": "口算：210×4＝840。"
+    },
+    {
+     "id": "q28",
+     "type": "calc",
+     "score": 1,
+     "prompt": "33×30＝",
+     "answers": [
+      "990"
+     ],
+     "explanation": "口算：33×30＝990。"
+    },
+    {
+     "id": "q29",
+     "type": "calc",
+     "score": 1,
+     "prompt": "150×6＝",
+     "answers": [
+      "900"
+     ],
+     "explanation": "口算：150×6＝900。"
+    },
+    {
+     "id": "q30",
+     "type": "calc",
+     "score": 3,
+     "prompt": "214×36＝",
+     "answers": [
+      "7704"
+     ],
+     "explanation": "列竖式：先算 214×6＝1284，再算 214×30＝6420，相加得 7704。"
+    },
+    {
+     "id": "q31",
+     "type": "calc",
+     "score": 3,
+     "prompt": "507×18＝",
+     "answers": [
+      "9126"
+     ],
+     "explanation": "列竖式：先算 507×8＝4056，再算 507×10＝5070，相加得 9126。"
+    },
+    {
+     "id": "q32",
+     "type": "calc",
+     "score": 3,
+     "prompt": "380×25＝",
+     "answers": [
+      "9500"
+     ],
+     "explanation": "列竖式：先算 38×25＝950，再在末尾添上 1 个 0，得 9500。"
+    },
+    {
+     "id": "q33",
+     "type": "calc",
+     "score": 3,
+     "prompt": "129×64＝",
+     "answers": [
+      "8256"
+     ],
+     "explanation": "列竖式：先算 129×4＝516，再算 129×60＝7740，相加得 8256。"
+    }
+   ]
+  },
+  {
+   "title": "五、操作",
+   "instruction": "看图做题。方格纸每格边长 1 厘米。",
+   "items": [
+    {
+     "id": "q34",
+     "type": "fill",
+     "score": 3,
+     "text": "∠AOB＝[0]°，它是[1]角。",
+     "answers": [
+      [
+       "145"
+      ],
+      [
+       "钝"
+      ]
+     ],
+     "explanation": "OA 对着左边的 0°，读外圈：OB 对着 145，∠AOB＝145°，是钝角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" width=\"440\" height=\"245\" font-family=\"sans-serif\" font-size=\"14\"><path d=\"M50,215 A170,170 0 0 1 390,215 Z\" fill=\"#eef5ff\" stroke=\"#36c\" stroke-width=\"1.5\"/><line x1=\"390.0\" y1=\"215.0\" x2=\"376.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"389.4\" y1=\"200.2\" x2=\"382.4\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"387.4\" y1=\"185.5\" x2=\"373.6\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"384.2\" y1=\"171.0\" x2=\"377.4\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"379.7\" y1=\"156.9\" x2=\"366.6\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"374.1\" y1=\"143.2\" x2=\"367.7\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"367.2\" y1=\"130.0\" x2=\"355.1\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"359.3\" y1=\"117.5\" x2=\"353.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"350.2\" y1=\"105.7\" x2=\"339.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"340.2\" y1=\"94.8\" x2=\"335.3\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"329.3\" y1=\"84.8\" x2=\"320.3\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"317.5\" y1=\"75.7\" x2=\"313.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"305.0\" y1=\"67.8\" x2=\"298.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"291.8\" y1=\"60.9\" x2=\"288.9\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"278.1\" y1=\"55.3\" x2=\"273.4\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"50.8\" x2=\"262.2\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"249.5\" y1=\"47.6\" x2=\"247.1\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"234.8\" y1=\"45.6\" x2=\"234.2\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"45.0\" x2=\"220.0\" y2=\"59.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"205.2\" y1=\"45.6\" x2=\"205.8\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"190.5\" y1=\"47.6\" x2=\"192.9\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"50.8\" x2=\"177.8\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"161.9\" y1=\"55.3\" x2=\"166.6\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"148.2\" y1=\"60.9\" x2=\"151.1\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"135.0\" y1=\"67.8\" x2=\"142.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"122.5\" y1=\"75.7\" x2=\"126.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"110.7\" y1=\"84.8\" x2=\"119.7\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"99.8\" y1=\"94.8\" x2=\"104.7\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"89.8\" y1=\"105.7\" x2=\"100.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"80.7\" y1=\"117.5\" x2=\"86.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"72.8\" y1=\"130.0\" x2=\"84.9\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"65.9\" y1=\"143.2\" x2=\"72.3\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"60.3\" y1=\"156.9\" x2=\"73.4\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"55.8\" y1=\"171.0\" x2=\"62.6\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"52.6\" y1=\"185.5\" x2=\"66.4\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.6\" y1=\"200.2\" x2=\"57.6\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"64.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><text x=\"364.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">180</text><text x=\"344.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">0</text><text x=\"361.8\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">170</text><text x=\"342.1\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">10</text><text x=\"355.3\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">160</text><text x=\"336.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">20</text><text x=\"344.7\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">150</text><text x=\"327.4\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">30</text><text x=\"330.3\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">140</text><text x=\"315.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">40</text><text x=\"312.6\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">130</text><text x=\"299.7\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">50</text><text x=\"292.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">120</text><text x=\"282.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">60</text><text x=\"269.3\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">110</text><text x=\"262.4\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">70</text><text x=\"245.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">100</text><text x=\"241.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">80</text><text x=\"220.0\" y=\"75.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">90</text><text x=\"220.0\" y=\"95.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">90</text><text x=\"195.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">80</text><text x=\"198.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">100</text><text x=\"170.7\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">70</text><text x=\"177.6\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">110</text><text x=\"148.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">60</text><text x=\"158.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">120</text><text x=\"127.4\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">50</text><text x=\"140.3\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">130</text><text x=\"109.7\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">40</text><text x=\"125.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">140</text><text x=\"95.3\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">30</text><text x=\"112.6\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">150</text><text x=\"84.7\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">20</text><text x=\"103.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">160</text><text x=\"78.2\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">10</text><text x=\"97.9\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">170</text><text x=\"76.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">0</text><text x=\"96.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">180</text><circle cx=\"220.0\" cy=\"215.0\" r=\"3\" fill=\"#222\"/><line x1=\"220.0\" y1=\"215.0\" x2=\"32.0\" y2=\"215.0\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"22.0\" y=\"220.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">A</text><line x1=\"220.0\" y1=\"215.0\" x2=\"374.0\" y2=\"107.2\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"382.2\" y=\"106.4\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">B</text><text x=\"220.0\" y=\"235.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">O</text></svg>"
+    },
+    {
+     "id": "q35",
+     "type": "fill",
+     "score": 3,
+     "text": "这个直角梯形的高是[0]厘米。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "explanation": "直角梯形中和底垂直的那条腰就是高，有 3 格，是 3 厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 168\" width=\"308\" height=\"168\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"266.0\" y1=\"14.0\" x2=\"266.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"294.0\" y1=\"14.0\" x2=\"294.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"294.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"294.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"294.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"294.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"294.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"294.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"70.0,126.0 266.0,126.0 182.0,42.0 70.0,42.0\" stroke=\"#222\" fill=\"#fff3c4\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q36",
+     "type": "choice",
+     "score": 3,
+     "prompt": "过点 P 画直线 AB 的平行线，应该把 P 和哪个点连起来？",
+     "options": [
+      "M",
+      "N",
+      "K"
+     ],
+     "answer": "N",
+     "explanation": "AB 是向右 2 格、向上 1 格这样斜着走的；从 P 向右 2 格、向上 1 格就到 N，PN 和 AB 平行。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 196\" width=\"252\" height=\"196\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"238.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"238.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"238.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"238.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"238.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"182.0\" x2=\"238.0\" y2=\"182.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"154.0\" x2=\"154.0\" y2=\"98.0\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"42.0\" cy=\"154.0\" r=\"4\" fill=\"#222\"/><text x=\"51.0\" y=\"148.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">A</text><circle cx=\"154.0\" cy=\"98.0\" r=\"4\" fill=\"#222\"/><text x=\"163.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">B</text><circle cx=\"70.0\" cy=\"70.0\" r=\"4\" fill=\"#222\"/><text x=\"79.0\" y=\"64.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">P</text><circle cx=\"182.0\" cy=\"42.0\" r=\"4\" fill=\"#222\"/><text x=\"191.0\" y=\"36.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">M</text><circle cx=\"126.0\" cy=\"42.0\" r=\"4\" fill=\"#222\"/><text x=\"135.0\" y=\"36.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">N</text><circle cx=\"154.0\" cy=\"70.0\" r=\"4\" fill=\"#222\"/><text x=\"163.0\" y=\"64.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">K</text></svg>"
+    },
+    {
+     "id": "q37",
+     "type": "fill",
+     "score": 3,
+     "text": "四月卖出[0]台，三月比二月多卖出[1]台。",
+     "answers": [
+      [
+       "35"
+      ],
+      [
+       "30"
+      ]
+     ],
+     "explanation": "每格代表 5 台：四月 7 格是 35 台；三月 55 台，二月 25 台，55－25＝30（台）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">某商店空调销售情况统计图</text><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"224.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"50.0\" y1=\"205.0\" x2=\"370.0\" y2=\"205.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"209.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">5</text><line x1=\"50.0\" y1=\"190.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"194.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">10</text><line x1=\"50.0\" y1=\"175.0\" x2=\"370.0\" y2=\"175.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"179.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">15</text><line x1=\"50.0\" y1=\"160.0\" x2=\"370.0\" y2=\"160.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"164.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"50.0\" y1=\"145.0\" x2=\"370.0\" y2=\"145.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"149.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">25</text><line x1=\"50.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"134.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">30</text><line x1=\"50.0\" y1=\"115.0\" x2=\"370.0\" y2=\"115.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"119.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">35</text><line x1=\"50.0\" y1=\"100.0\" x2=\"370.0\" y2=\"100.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"104.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">40</text><line x1=\"50.0\" y1=\"85.0\" x2=\"370.0\" y2=\"85.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"89.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">45</text><line x1=\"50.0\" y1=\"70.0\" x2=\"370.0\" y2=\"70.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"74.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">50</text><line x1=\"50.0\" y1=\"55.0\" x2=\"370.0\" y2=\"55.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"59.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">55</text><line x1=\"50.0\" y1=\"40.0\" x2=\"370.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"44.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">60</text><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"30.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"46.0\" y=\"24.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">数量/台</text><rect x=\"73.0\" y=\"100.0\" width=\"34.0\" height=\"120.0\" fill=\"#4a86e8\"/><rect x=\"153.0\" y=\"145.0\" width=\"34.0\" height=\"75.0\" fill=\"#4a86e8\"/><rect x=\"233.0\" y=\"55.0\" width=\"34.0\" height=\"165.0\" fill=\"#4a86e8\"/><rect x=\"313.0\" y=\"115.0\" width=\"34.0\" height=\"105.0\" fill=\"#4a86e8\"/><text x=\"90.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">一月</text><text x=\"170.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">二月</text><text x=\"250.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">三月</text><text x=\"330.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">四月</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "q38",
+     "type": "calc",
+     "score": 5,
+     "prompt": "学校买了 36 套科普书，每套 128 元。一共要付多少元？",
+     "answers": [
+      "4608"
+     ],
+     "explanation": "总价＝单价×数量：128×36＝4608（元）。",
+     "unit": "元"
+    },
+    {
+     "id": "q39",
+     "type": "calc",
+     "score": 5,
+     "prompt": "一辆旅游车的速度是 75 千米/时，早上 8 时出发，中午 12 时到达目的地。一共行驶了多少千米？",
+     "answers": [
+      "300"
+     ],
+     "explanation": "先算时间：12－8＝4（时），路程＝速度×时间：75×4＝300（千米）。",
+     "unit": "千米"
+    },
+    {
+     "id": "q40",
+     "type": "calc",
+     "score": 4,
+     "prompt": "妈妈带了 1000 元，买了一个 368 元的电饭锅和一盏 159 元的台灯。还剩多少元？",
+     "answers": [
+      "473"
+     ],
+     "explanation": "1000－368－159＝473（元）。",
+     "unit": "元"
+    },
+    {
+     "id": "q41",
+     "type": "calc",
+     "score": 4,
+     "prompt": "一个平行四边形相邻的两条边分别长 18 厘米和 12 厘米，它的周长是多少厘米？",
+     "answers": [
+      "60"
+     ],
+     "explanation": "平行四边形对边相等：（18＋12）×2＝60（厘米）。",
+     "unit": "厘米"
+    },
+    {
+     "id": "q42",
+     "type": "calc",
+     "score": 4,
+     "prompt": "∠1 和∠2 合起来是一个平角，∠1 是∠2 的 3 倍。∠1 是多少度？",
+     "answers": [
+      "135"
+     ],
+     "explanation": "把∠2 看作 1 份，∠1 是 3 份，一共 4 份是 180°：180°÷4＝45°，∠1＝45°×3＝135°。",
+     "unit": "°"
+    },
+    {
+     "id": "q43",
+     "type": "calc",
+     "score": 4,
+     "prompt": "一列火车 5 时行驶了 600 千米。照这样的速度，8 时可以行驶多少千米？",
+     "answers": [
+      "960"
+     ],
+     "explanation": "先求速度：600÷5＝120（千米/时），再求路程：120×8＝960（千米）。",
+     "unit": "千米"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册第一至六单元（数学广角不单独出题）；题目全部自编，统计数据是虚构的。"
+  ],
+  "sources": [
+   "人教版四年级上册数学 第一至六单元（重点知识点卡片，NAS 原始物料/数学/四年级上册）",
+   "仓库题库 sites/math/banks/bignum.json、protractor.json、multiply.json、models.json、lines.json、barchart.json"
+  ]
+ }
+}

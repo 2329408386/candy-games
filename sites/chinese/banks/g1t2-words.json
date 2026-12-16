@@ -12,7 +12,11 @@
   ]
  },
  "draw": {"by": ["category"], "counts": {"量词": 5, "反义词": 5, "词语搭配": 5, "词语归类": 5}},
- "ui": {"instruction": "读题后选择答案，再提交。"},
+ "ui": {
+  "instruction": "读题后选择答案，再提交。",
+  "units": ["2", "3", "4", "5", "6", "7", "8"],
+  "unitNames": {"2": "第二单元·阅读", "3": "第三单元·阅读", "4": "第四单元·阅读", "5": "第五单元·识字", "6": "第六单元·阅读", "7": "第七单元·阅读", "8": "第八单元·阅读"}
+ },
  "questions": [
   {
    "id": "g1t2-words-001",
@@ -23,7 +27,8 @@
    "options": ["棵", "朵", "只", "本"],
    "answer": "棵",
    "explanation": "树、小草这样长在地上的植物用“棵”：一棵树。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从前，这里只有一棵树，"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从前，这里只有一棵树，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-002",
@@ -40,7 +45,8 @@
     "label": "《树和喜鹊》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "从前，这里只有一棵树，树上只有一个鸟窝，鸟窝里只有一只喜鹊。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-words-003",
@@ -57,7 +63,8 @@
     "label": "《吃水不忘挖井人》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "毛主席就带领战士和乡亲们挖了一口井。"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-words-004",
@@ -74,7 +81,8 @@
     "label": "《吃水不忘挖井人》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "乡亲们在井旁边立了一块石碑，"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-words-005",
@@ -91,7 +99,8 @@
     "label": "《我多想去看看》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "遥远的北京，有一座雄伟的天安门，"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-words-006",
@@ -108,7 +117,8 @@
     "label": "《端午粽》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "里面裹着白白的糯米，中间有一颗红红的枣。"
-   }
+   },
+   "unit": "4"
   },
   {
    "id": "g1t2-words-007",
@@ -125,7 +135,8 @@
     "label": "《端午粽》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "外婆一掀开锅盖，煮熟的粽子就飘出一股清香来。"
-   }
+   },
+   "unit": "4"
   },
   {
    "id": "g1t2-words-008",
@@ -136,7 +147,8 @@
    "options": ["锅", "朵", "本", "条"],
    "answer": "锅",
    "explanation": "用锅煮的东西可以说“一锅”：一锅粽子、一锅饭。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一到端午节，外婆总会煮好一锅粽子，"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一到端午节，外婆总会煮好一锅粽子，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-009",
@@ -147,7 +159,8 @@
    "options": ["群", "棵", "本", "朵"],
    "answer": "群",
    "explanation": "很多聚在一起用“群”：一群蚂蚁、一群小鸟。",
-   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见路边有一大群蚂蚁，"}
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见路边有一大群蚂蚁，"},
+   "unit": "6"
   },
   {
    "id": "g1t2-words-010",
@@ -158,7 +171,8 @@
    "options": ["阵", "朵", "棵", "本"],
    "answer": "阵",
    "explanation": "一下子来、一下子停的声音、风雨用“阵”：一阵雷声、一阵风。",
-   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "轰隆隆，天空响起了一阵雷声。"}
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "轰隆隆，天空响起了一阵雷声。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-words-011",
@@ -169,7 +183,8 @@
    "options": ["双", "本", "棵", "座"],
    "answer": "双",
    "explanation": "成对的东西用“双”：一双眼睛、一双手、一双鞋。",
-   "source": {"lesson": "文具的家", "type": "课文原句", "label": "《文具的家》 · 课文原句", "detailTitle": "查看课文原句", "detail": "贝贝眨着一双大眼睛，"}
+   "source": {"lesson": "文具的家", "type": "课文原句", "label": "《文具的家》 · 课文原句", "detailTitle": "查看课文原句", "detail": "贝贝眨着一双大眼睛，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-words-012",
@@ -180,7 +195,8 @@
    "options": ["个", "本", "朵", "棵"],
    "answer": "个",
    "explanation": "西瓜用“个”：一个大西瓜。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子抱着一个大西瓜往回走。"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子抱着一个大西瓜往回走。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-words-013",
@@ -197,7 +213,8 @@
     "label": "《小猴子下山》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小猴子捧着几个桃子，走到一片瓜地里。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-words-014",
@@ -214,7 +231,8 @@
     "label": "《棉花姑娘》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "我们身上有七个斑点，就像七颗星星，大家叫我们七星瓢虫。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g1t2-words-015",
@@ -231,7 +249,8 @@
     "label": "《小壁虎借尾巴》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小壁虎在墙角捉蚊子，一条蛇咬住了他的尾巴。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g1t2-words-016",
@@ -242,7 +261,8 @@
    "options": ["部", "朵", "本", "棵"],
    "answer": "部",
    "explanation": "手机用“部”：一部手机。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-017",
@@ -253,7 +273,8 @@
    "options": ["台", "朵", "条", "本"],
    "answer": "台",
    "explanation": "电视、电脑这样的机器用“台”：一台电视。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-018",
@@ -264,7 +285,8 @@
    "options": ["床", "朵", "本", "只"],
    "answer": "床",
    "explanation": "被子可以说“一床棉被”。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-019",
@@ -275,7 +297,8 @@
    "options": ["条", "朵", "本", "座"],
    "answer": "条",
    "explanation": "裤子、裙子用“条”：一条裤子。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语搭配"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-020",
@@ -377,7 +400,8 @@
    "options": ["双", "个", "一", "孤"],
    "answer": "双",
    "explanation": "“单”是一个，“双”是两个、一对，单—双是一对反义词。",
-   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"}
+   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-030",
@@ -386,7 +410,8 @@
    "options": ["慢", "飞", "跑", "急"],
    "answer": "慢",
    "explanation": "快—慢是一对反义词。",
-   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"}
+   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-031",
@@ -395,7 +420,8 @@
    "options": ["伤心", "高兴", "开心", "欢乐"],
    "answer": "伤心",
    "explanation": "“快乐”的反义词是“伤心”。“高兴”“开心”“欢乐”和“快乐”意思差不多，是近义词。",
-   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"}
+   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-032",
@@ -404,7 +430,8 @@
    "options": ["后", "左", "上", "中"],
    "answer": "后",
    "explanation": "前—后是一对反义词。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-033",
@@ -413,7 +440,8 @@
    "options": ["地", "日", "空", "上"],
    "answer": "地",
    "explanation": "天在上面，地在下面，天—地是一对反义词。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-034",
@@ -422,7 +450,8 @@
    "options": ["合", "开", "散", "离"],
    "answer": "合",
    "explanation": "“分”是分开，“合”是合起来，意思相反。“开”“散”“离”都有分开的意思。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-035",
@@ -431,7 +460,8 @@
    "options": ["哭", "叫", "唱", "说"],
    "answer": "哭",
    "explanation": "笑—哭是一对反义词。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 反义词"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-036",
@@ -440,7 +470,8 @@
    "options": ["今", "老", "远", "旧"],
    "answer": "今",
    "explanation": "“古”是很久以前，“今”是现在，课文里说“古对今”。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-037",
@@ -449,7 +480,8 @@
    "options": ["暮", "早", "朝", "日"],
    "answer": "暮",
    "explanation": "“晨”是早上，“暮”是傍晚，课文里说“晨对暮”。“早”“朝”和“晨”意思差不多。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-038",
@@ -458,7 +490,8 @@
    "options": ["夕", "晨", "早", "阳"],
    "answer": "夕",
    "explanation": "“朝”（zhāo）是早晨，“夕”是傍晚，课文里有“朝霞对夕阳”。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-039",
@@ -467,7 +500,8 @@
    "options": ["凉", "热", "温", "和"],
    "answer": "凉",
    "explanation": "课文里说“春暖对秋凉”，暖—凉是一对反义词。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-040",
@@ -476,7 +510,8 @@
    "options": ["近", "长", "高", "大"],
    "answer": "近",
    "explanation": "远—近是一对反义词。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-041",
@@ -485,7 +520,8 @@
    "options": ["粗", "小", "长", "软"],
    "answer": "粗",
    "explanation": "细—粗是一对反义词，比如细细的线、粗粗的绳子。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-042",
@@ -494,7 +530,8 @@
    "options": ["恶", "好", "美", "乖"],
    "answer": "恶",
    "explanation": "“善”是善良、好心，“恶”是凶恶、坏心，意思相反。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-043",
@@ -503,7 +540,8 @@
    "options": ["老", "小", "少", "童"],
    "answer": "老",
    "explanation": "“幼”是年纪小，“老”是年纪大。《人之初》里说“幼不学，老何为”。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-044",
@@ -512,7 +550,8 @@
    "options": ["酷暑", "寒冷", "冰雪", "秋凉"],
    "answer": "酷暑",
    "explanation": "“严寒”是非常冷，“酷暑”是非常热，课文里说“严寒对酷暑”。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-045",
@@ -521,7 +560,8 @@
    "options": ["减", "多", "增", "和"],
    "answer": "减",
    "explanation": "加—减是一对反义词，像做加法、减法。",
-   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"}
+   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"},
+   "unit": "6"
   },
   {
    "id": "g1t2-words-046",
@@ -530,7 +570,8 @@
    "options": ["丑", "好", "丽", "坏"],
    "answer": "丑",
    "explanation": "美—丑是一对反义词。",
-   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"}
+   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"},
+   "unit": "6"
   },
   {
    "id": "g1t2-words-047",
@@ -539,7 +580,8 @@
    "options": ["那", "哪", "个", "些"],
    "answer": "那",
    "explanation": "“这”指近处的，“那”指远处的，是一对反义词。",
-   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"}
+   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"},
+   "unit": "6"
   },
   {
    "id": "g1t2-words-048",
@@ -548,7 +590,8 @@
    "options": ["方", "弯", "长", "尖"],
    "answer": "方",
    "explanation": "课文里说“圆对方”，圆—方是一对反义词。",
-   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"}
+   "source": {"lesson": "第五单元", "type": "单元必背知识", "label": "第五单元 · 反义词"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-049",
@@ -557,7 +600,8 @@
    "options": ["低", "大", "长", "远"],
    "answer": "低",
    "explanation": "高—低是一对反义词。课文里小白兔问燕子“为什么飞得这么低”。",
-   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"}
+   "source": {"lesson": "第六单元", "type": "单元必背知识", "label": "第六单元 · 反义词"},
+   "unit": "6"
   },
   {
    "id": "g1t2-words-050",
@@ -566,7 +610,8 @@
    "options": ["天亮", "天空", "天气", "天晴"],
    "answer": "天亮",
    "explanation": "“天一亮”喜鹊们飞出去，“天一黑”又飞回窝里，天黑—天亮是一对反义词。",
-   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"}
+   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 反义词"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-051",
@@ -627,7 +672,8 @@
     "label": "《我多想去看看》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "沿着弯弯的小路，就会走出天山。"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-words-056",
@@ -644,7 +690,8 @@
     "label": "《我多想去看看》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "沿着宽宽的公路，就会走出北京。"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-words-057",
@@ -655,7 +702,8 @@
    "options": ["雄伟", "弯弯", "洁白", "青青"],
    "answer": "雄伟",
    "explanation": "天安门又高又大，很有气势，是雄伟的天安门。",
-   "source": {"lesson": "我多想去看看", "type": "课文原句", "label": "《我多想去看看》 · 课文原句", "detailTitle": "查看课文原句", "detail": "有一座雄伟的天安门，"}
+   "source": {"lesson": "我多想去看看", "type": "课文原句", "label": "《我多想去看看》 · 课文原句", "detailTitle": "查看课文原句", "detail": "有一座雄伟的天安门，"},
+   "unit": "2"
   },
   {
    "id": "g1t2-words-058",
@@ -666,7 +714,8 @@
    "options": ["洁白", "雄伟", "壮观", "宽宽"],
    "answer": "洁白",
    "explanation": "雪莲又白又干净，是洁白的雪莲。",
-   "source": {"lesson": "我多想去看看", "type": "课文原句", "label": "《我多想去看看》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雪山上盛开着洁白的雪莲。"}
+   "source": {"lesson": "我多想去看看", "type": "课文原句", "label": "《我多想去看看》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雪山上盛开着洁白的雪莲。"},
+   "unit": "2"
   },
   {
    "id": "g1t2-words-059",
@@ -683,7 +732,8 @@
     "label": "《我多想去看看》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "广场上的升旗仪式非常壮观。"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-words-060",
@@ -694,7 +744,8 @@
    "options": ["讲", "踢", "搭", "拍"],
    "answer": "讲",
    "explanation": "故事是讲的：讲故事。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "讲故事"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "讲故事"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-061",
@@ -705,7 +756,8 @@
    "options": ["看", "踢", "拍", "跳"],
    "answer": "看",
    "explanation": "书是看的：看书。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "看书"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "看书"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-062",
@@ -716,7 +768,8 @@
    "options": ["搭", "踢", "听", "讲"],
    "answer": "搭",
    "explanation": "积木是一块一块搭起来的：搭积木。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "搭积木"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "搭积木"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-063",
@@ -727,7 +780,8 @@
    "options": ["听", "踢", "搭", "跳"],
    "answer": "听",
    "explanation": "音乐要用耳朵听：听音乐。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "听音乐"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "听音乐"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-064",
@@ -738,7 +792,8 @@
    "options": ["打", "搭", "听", "讲"],
    "answer": "打",
    "explanation": "排球、篮球是打的：打排球。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "打排球"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "打排球"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-065",
@@ -749,7 +804,8 @@
    "options": ["偷偷", "雪白", "圆圆", "红红"],
    "answer": "偷偷",
    "explanation": "小公鸡不想让小鸭子知道，偷偷地跟在后面。",
-   "source": {"lesson": "小公鸡和小鸭子", "type": "课文原句", "label": "《小公鸡和小鸭子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "偷偷地跟在小鸭子后面"}
+   "source": {"lesson": "小公鸡和小鸭子", "type": "课文原句", "label": "《小公鸡和小鸭子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "偷偷地跟在小鸭子后面"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-066",
@@ -766,7 +822,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他飞快地游到小公鸡身边，"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-words-067",
@@ -777,7 +834,8 @@
    "options": ["结网", "展翅", "游泳", "飘落"],
    "answer": "结网",
    "explanation": "蜘蛛会结网。蜻蜓展翅飞，蝌蚪在水里游。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜘蛛房前结网忙。"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜘蛛房前结网忙。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-068",
@@ -788,7 +846,8 @@
    "options": ["展翅", "结网", "游泳", "松土"],
    "answer": "展翅",
    "explanation": "蜻蜓张开翅膀飞：展翅飞。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜻蜓半空展翅飞，"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜻蜓半空展翅飞，"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-069",
@@ -799,7 +858,8 @@
    "options": ["蚯蚓", "蜻蜓", "蝴蝶", "蜘蛛"],
    "answer": "蚯蚓",
    "explanation": "蚯蚓住在土里，在土里钻来钻去，就像在造宫殿。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蚯蚓土里造宫殿，"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蚯蚓土里造宫殿，"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-070",
@@ -810,7 +870,8 @@
    "options": ["蝌蚪", "蝴蝶", "蚂蚁", "蜻蜓"],
    "answer": "蝌蚪",
    "explanation": "蝌蚪住在水里，在池中游得欢。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蝌蚪池中游得欢，"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蝌蚪池中游得欢，"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-071",
@@ -821,7 +882,8 @@
    "options": ["踢", "拍", "搭", "讲"],
    "answer": "踢",
    "explanation": "毽子是用脚踢的：踢毽子。",
-   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "跳绳踢毽丢沙包，"}
+   "source": {"lesson": "操场上", "type": "课文原句", "label": "《操场上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "跳绳踢毽丢沙包，"},
+   "unit": "5"
   },
   {
    "id": "g1t2-words-072",
@@ -832,7 +894,8 @@
    "options": ["捉", "搭", "讲", "拍"],
    "answer": "捉",
    "explanation": "害虫是捉的：捉害虫。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉空中飞的害虫，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉空中飞的害虫，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-073",
@@ -843,7 +906,8 @@
    "options": ["碧绿碧绿", "雪白雪白", "叽叽喳喳", "笑嘻嘻"],
    "answer": "碧绿碧绿",
    "explanation": "叶子是绿的：碧绿碧绿的叶子。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "长出了碧绿碧绿的叶子，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "长出了碧绿碧绿的叶子，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-074",
@@ -854,7 +918,8 @@
    "options": ["雪白雪白", "碧绿碧绿", "火红火红", "叽叽喳喳"],
    "answer": "雪白雪白",
    "explanation": "棉花是白的：雪白雪白的棉花。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "吐出了雪白雪白的棉花。"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "吐出了雪白雪白的棉花。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-075",
@@ -871,7 +936,8 @@
     "label": "《荷叶圆圆》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小蜻蜓立在荷叶上，展开透明的翅膀。"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g1t2-words-076",
@@ -880,7 +946,8 @@
    "options": ["美滋滋", "叽叽喳喳", "雪白雪白", "又黏又甜"],
    "answer": "美滋滋",
    "explanation": "“静悄悄”“美滋滋”都是 ABB 式：后面两个字一样。",
-   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 词语归类"}
+   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 词语归类"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-077",
@@ -889,7 +956,8 @@
    "options": ["亮晶晶", "安安静静", "碧绿碧绿", "游来游去"],
    "answer": "亮晶晶",
    "explanation": "“胖乎乎”“亮晶晶”都是 ABB 式：后面两个字一样。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语归类"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语归类"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-078",
@@ -898,7 +966,8 @@
    "options": ["笑嘻嘻", "平平安安", "火红火红", "飞来飞去"],
    "answer": "笑嘻嘻",
    "explanation": "“红润润”“笑嘻嘻”都是 ABB 式：后面两个字一样。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语归类"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语归类"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-079",
@@ -907,7 +976,8 @@
    "options": ["安安静静", "静悄悄", "碧绿碧绿", "又大又多"],
    "answer": "安安静静",
    "explanation": "“叽叽喳喳”“安安静静”都是 AABB 式：前两个字一样，后两个字也一样。",
-   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 词语归类"}
+   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 词语归类"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-080",
@@ -916,7 +986,8 @@
    "options": ["蹦蹦跳跳", "美滋滋", "雪白雪白", "游来游去"],
    "answer": "蹦蹦跳跳",
    "explanation": "“平平安安”“蹦蹦跳跳”都是 AABB 式。",
-   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 词语归类"}
+   "source": {"lesson": "第三单元", "type": "单元必背知识", "label": "第三单元 · 词语归类"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-081",
@@ -925,7 +996,8 @@
    "options": ["雪白雪白", "叽叽喳喳", "亮晶晶", "又大又红"],
    "answer": "雪白雪白",
    "explanation": "“碧绿碧绿”“雪白雪白”都是 ABAB 式：把一个词说两遍。",
-   "source": {"lesson": "第八单元", "type": "单元必背知识", "label": "第八单元 · 词语归类"}
+   "source": {"lesson": "第八单元", "type": "单元必背知识", "label": "第八单元 · 词语归类"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-082",
@@ -934,7 +1006,8 @@
    "options": ["碧绿碧绿", "安安静静", "胖乎乎", "又大又圆"],
    "answer": "碧绿碧绿",
    "explanation": "“火红火红”“碧绿碧绿”都是 ABAB 式：把一个词说两遍。",
-   "source": {"lesson": "第八单元", "type": "单元必背知识", "label": "第八单元 · 词语归类"}
+   "source": {"lesson": "第八单元", "type": "单元必背知识", "label": "第八单元 · 词语归类"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-083",
@@ -943,7 +1016,8 @@
    "options": ["又大又多", "美滋滋", "蹦蹦跳跳", "飞来飞去"],
    "answer": "又大又多",
    "explanation": "“又黏又甜”“又大又多”都是“又×又×”式。",
-   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语归类"}
+   "source": {"lesson": "第四单元", "type": "单元必背知识", "label": "第四单元 · 词语归类"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-084",
@@ -952,7 +1026,8 @@
    "options": ["又黏又甜", "游来游去", "碧绿碧绿", "静悄悄"],
    "answer": "又黏又甜",
    "explanation": "“又大又红”“又黏又甜”都是“又×又×”式。",
-   "source": {"lesson": "第七单元", "type": "单元必背知识", "label": "第七单元 · 词语归类"}
+   "source": {"lesson": "第七单元", "type": "单元必背知识", "label": "第七单元 · 词语归类"},
+   "unit": "7"
   },
   {
    "id": "g1t2-words-085",
@@ -961,7 +1036,8 @@
    "options": ["飞来飞去", "又大又圆", "叽叽喳喳", "亮晶晶"],
    "answer": "飞来飞去",
    "explanation": "“游来游去”“飞来飞去”都是“×来×去”式。",
-   "source": {"lesson": "第八单元", "type": "单元必背知识", "label": "第八单元 · 词语归类"}
+   "source": {"lesson": "第八单元", "type": "单元必背知识", "label": "第八单元 · 词语归类"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-086",
@@ -978,7 +1054,8 @@
     "label": "《树和喜鹊》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "每天天一亮，喜鹊们叽叽喳喳叫几声，"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-words-087",
@@ -989,7 +1066,8 @@
    "options": ["安安静静", "蹦蹦跳跳", "美滋滋", "火红火红"],
    "answer": "安安静静",
    "explanation": "睡觉的时候不吵不闹，是“安安静静”地睡觉。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "安安静静地睡觉了。"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "安安静静地睡觉了。"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-088",
@@ -1000,7 +1078,8 @@
    "options": ["静悄悄", "叽叽喳喳", "蹦蹦跳跳", "火红火红"],
    "answer": "静悄悄",
    "explanation": "一个人玩，没有声音，是“静悄悄”的。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "独自一人，静悄悄的，"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "独自一人，静悄悄的，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-words-089",
@@ -1011,7 +1090,8 @@
    "options": ["美滋滋", "碧绿碧绿", "亮晶晶", "雪白雪白"],
    "answer": "美滋滋",
    "explanation": "吃到好吃的粽子，心里很高兴，是“美滋滋”地吃。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "在外婆家美滋滋地吃了之后，"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "在外婆家美滋滋地吃了之后，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-090",
@@ -1028,7 +1108,8 @@
     "label": "《荷叶圆圆》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小水珠躺在荷叶上，眨着亮晶晶的眼睛。"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g1t2-words-091",
@@ -1039,7 +1120,8 @@
    "options": ["笑嘻嘻", "碧绿碧绿", "亮晶晶", "雪白雪白"],
    "answer": "笑嘻嘻",
    "explanation": "小鱼儿很开心，是“笑嘻嘻”地游来游去。",
-   "source": {"lesson": "荷叶圆圆", "type": "课文原句", "label": "《荷叶圆圆》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鱼儿在荷叶下笑嘻嘻地游来游去，"}
+   "source": {"lesson": "荷叶圆圆", "type": "课文原句", "label": "《荷叶圆圆》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鱼儿在荷叶下笑嘻嘻地游来游去，"},
+   "unit": "6"
   },
   {
    "id": "g1t2-words-092",
@@ -1050,7 +1132,8 @@
    "options": ["游来游去", "飞来飞去", "跑来跑去", "爬来爬去"],
    "answer": "游来游去",
    "explanation": "小鱼在河里是游的：游来游去。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "在河里游来游去。"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "在河里游来游去。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-093",
@@ -1061,7 +1144,8 @@
    "options": ["飞来飞去", "游来游去", "跑来跑去", "爬来爬去"],
    "answer": "飞来飞去",
    "explanation": "燕子在空中是飞的：飞来飞去。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "在空中飞来飞去。"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "在空中飞来飞去。"},
+   "unit": "8"
   },
   {
    "id": "g1t2-words-094",
@@ -1078,7 +1162,8 @@
     "label": "《小猴子下山》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他看见一只小兔子蹦蹦跳跳的，真可爱，"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-words-095",
@@ -1089,7 +1174,8 @@
    "options": ["又黏又甜", "又高又大", "又细又长", "又大又多"],
    "answer": "又黏又甜",
    "explanation": "咬一口粽子，吃起来又黏又甜。",
-   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "剥开粽叶，咬一口粽子，真是又黏又甜。"}
+   "source": {"lesson": "端午粽", "type": "课文原句", "label": "《端午粽》 · 课文原句", "detailTitle": "查看课文原句", "detail": "剥开粽叶，咬一口粽子，真是又黏又甜。"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-096",
@@ -1100,7 +1186,8 @@
    "options": ["又大又圆", "又黏又甜", "又细又长", "又高又瘦"],
    "answer": "又大又圆",
    "explanation": "西瓜的样子是又大又圆。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见满地的西瓜又大又圆，"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见满地的西瓜又大又圆，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-words-097",
@@ -1111,7 +1198,8 @@
    "options": ["又大又红", "又细又长", "又黏又甜", "又高又瘦"],
    "answer": "又大又红",
    "explanation": "桃子的样子是又大又红。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见满树的桃子又大又红，"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见满树的桃子又大又红，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-words-098",
@@ -1122,7 +1210,8 @@
    "options": ["又大又多", "又黏又甜", "又高又瘦", "又圆又红"],
    "answer": "又大又多",
    "explanation": "玉米结得又大又多。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见玉米结得又大又多，"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见玉米结得又大又多，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-words-099",
@@ -1133,7 +1222,8 @@
    "options": ["很小很小", "很高很高", "很长很长", "很圆很圆"],
    "answer": "很小很小",
    "explanation": "说胆子小，课文里用“很小很小”，说得更强调。",
-   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我从前胆子很小很小，"}
+   "source": {"lesson": "夜色", "type": "课文原句", "label": "《夜色》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我从前胆子很小很小，"},
+   "unit": "4"
   },
   {
    "id": "g1t2-words-100",
@@ -1144,7 +1234,8 @@
    "options": ["圆圆", "尖尖", "弯弯", "方方"],
    "answer": "圆圆",
    "explanation": "荷叶的样子是圆圆的，“圆圆的”“绿绿的”都是把一个字说两遍。",
-   "source": {"lesson": "荷叶圆圆", "type": "课文原句", "label": "《荷叶圆圆》 · 课文原句", "detailTitle": "查看课文原句", "detail": "荷叶圆圆的，绿绿的。"}
+   "source": {"lesson": "荷叶圆圆", "type": "课文原句", "label": "《荷叶圆圆》 · 课文原句", "detailTitle": "查看课文原句", "detail": "荷叶圆圆的，绿绿的。"},
+   "unit": "6"
   }
  ]
 }

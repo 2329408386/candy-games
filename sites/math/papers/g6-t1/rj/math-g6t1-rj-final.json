@@ -1,0 +1,511 @@
+{
+ "id": "math-g6t1-rj-final",
+ "subject": "math",
+ "term": "g6-t1",
+ "edition": "rj",
+ "kind": "final",
+ "title": "六年级上册 期末自测卷",
+ "minutes": 80,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "点(6,4)向左平移3格后的位置是[0]。",
+     "answers": [
+      [
+       "(3,4)",
+       "3,4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "向左平移，列数减3：6-3=3，行数不变。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "4/9的倒数是[0]；1.25的倒数是[1]。",
+     "answers": [
+      [
+       "9/4",
+       "2又1/4"
+      ],
+      [
+       "4/5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1.25=5/4，它的倒数是4/5。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "3/4时=[0]分；1/5千克=[1]克。",
+     "answers": [
+      [
+       "45"
+      ],
+      [
+       "200"
+      ]
+     ],
+     "score": 2,
+     "explanation": "60×3/4=45；1000×1/5=200。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "0.8=[0]（填百分数）=[1]（填最简分数）=[2]折。",
+     "answers": [
+      [
+       "80%"
+      ],
+      [
+       "4/5"
+      ],
+      [
+       "八",
+       "8"
+      ]
+     ],
+     "score": 3,
+     "explanation": "0.8=80%=4/5，八折就是80%。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "一个圆的半径是7厘米，它的周长是[0]厘米，面积是[1]平方厘米。",
+     "answers": [
+      [
+       "43.96"
+      ],
+      [
+       "153.86"
+      ]
+     ],
+     "score": 2,
+     "explanation": "C=2×3.14×7=43.96；S=3.14×7²=153.86。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "一个扇形的圆心角是60°，它的面积占所在圆面积的[0]。",
+     "answers": [
+      [
+       "1/6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "60°÷360°=1/6。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "如果零上8℃记作+8℃，那么零下5℃记作[0]℃。",
+     "answers": [
+      [
+       "-5",
+       "−5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "零上用正数表示，零下用负数表示。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "爸爸把10000元存入银行，存期3年，年利率按2.6%计算，到期可得利息[0]元。",
+     "answers": [
+      [
+       "780"
+      ]
+     ],
+     "score": 2,
+     "explanation": "10000×2.6%×3=780（元）。"
+    },
+    {
+     "id": "1-9",
+     "type": "fill",
+     "text": "一件商品打八折后的售价是160元，它的原价是[0]元。",
+     "answers": [
+      [
+       "200"
+      ]
+     ],
+     "score": 2,
+     "explanation": "原价的80%是160元：160÷80%=200（元）。"
+    },
+    {
+     "id": "1-10",
+     "type": "fill",
+     "text": "12是15的[0]（填百分数）；15比12多[1]（填百分数）。",
+     "answers": [
+      [
+       "80%"
+      ],
+      [
+       "25%"
+      ]
+     ],
+     "score": 2,
+     "explanation": "12÷15=80%；(15-12)÷12=25%。"
+    },
+    {
+     "id": "1-11",
+     "type": "fill",
+     "text": "一个环形，外圆半径6厘米，内圆半径4厘米，它的面积是[0]平方厘米。",
+     "answers": [
+      [
+       "62.8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "3.14×(6²-4²)=3.14×20=62.8。"
+    },
+    {
+     "id": "1-12",
+     "type": "fill",
+     "text": "a是b的3/5，b是a的[0]。",
+     "answers": [
+      [
+       "5/3",
+       "1又2/3"
+      ]
+     ],
+     "score": 1,
+     "explanation": "a是3份时b是5份，b是a的5/3。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "点(2,5)向右平移3格后的位置是(5,5)。",
+     "answer": true,
+     "score": 2,
+     "explanation": "列数加3，行数不变。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "一个数乘分数，积一定比这个数小。",
+     "answer": false,
+     "score": 2,
+     "explanation": "乘大于1的分数（如5/4），积会变大。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "圆的半径扩大到原来的3倍，面积就扩大到原来的9倍。",
+     "answer": true,
+     "score": 2,
+     "explanation": "面积=π×半径×半径，3×3=9。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "一件商品打八折出售，就是降价80%。",
+     "answer": false,
+     "score": 2,
+     "explanation": "打八折是按原价的80%出售，降价20%。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "0既不是正数，也不是负数。",
+     "answer": true,
+     "score": 2,
+     "explanation": "0是正数和负数的分界。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "甲地在乙地的北偏西20°方向，那么乙地在甲地的（　）方向。",
+     "options": [
+      "南偏东20°",
+      "南偏西20°",
+      "北偏东20°",
+      "南偏东70°"
+     ],
+     "answer": "南偏东20°",
+     "score": 2,
+     "explanation": "方向相反，角度不变。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "a是一个大于0的数，如果3/4÷a>3/4，那么（　）。",
+     "options": [
+      "a>1",
+      "a<1",
+      "a=1"
+     ],
+     "answer": "a<1",
+     "score": 2,
+     "explanation": "除以小于1的数，商大于被除数。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "两个圆的半径分别是2厘米和3厘米，它们的面积相差（　）平方厘米。",
+     "options": [
+      "15.7",
+      "3.14",
+      "6.28",
+      "31.4"
+     ],
+     "answer": "15.7",
+     "score": 2,
+     "explanation": "3.14×3²-3.14×2²=3.14×5=15.7。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "一批零件，合格的有196个，不合格的有4个，合格率是（　）。",
+     "options": [
+      "98%",
+      "2%",
+      "96%",
+      "49%"
+     ],
+     "answer": "98%",
+     "score": 2,
+     "explanation": "196÷(196+4)×100%=98%。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "一根绳子，第一次剪去全长的1/3，第二次剪去余下的1/3。两次剪去的长度相比，（　）。",
+     "options": [
+      "第一次多",
+      "第二次多",
+      "一样多"
+     ],
+     "answer": "第一次多",
+     "score": 2,
+     "explanation": "第二次剪的是余下部分（全长的2/3）的1/3，只有全长的2/9，比1/3少。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "口算每题1分，脱式每题3分，解方程每题4分。",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "5/6×12=",
+     "answers": [
+      "10"
+     ],
+     "score": 1,
+     "explanation": "12和6约分，5×2=10。"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "7/9÷7=",
+     "answers": [
+      "1/9"
+     ],
+     "score": 1,
+     "explanation": "7/9×1/7=1/9。"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "3/4÷3/8=",
+     "answers": [
+      "2"
+     ],
+     "score": 1,
+     "explanation": "3/4×8/3=2。"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "25%×8=",
+     "answers": [
+      "2"
+     ],
+     "score": 1,
+     "explanation": "25%=1/4，8×1/4=2。"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "(1/2+1/3)×6/5（写出最后得数）",
+     "answers": [
+      "1"
+     ],
+     "score": 3,
+     "explanation": "1/2+1/3=5/6，5/6×6/5=1。"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "3/5×7/8+3/5×1/8（用简便方法，写出最后得数）",
+     "answers": [
+      "3/5"
+     ],
+     "score": 3,
+     "explanation": "3/5×(7/8+1/8)=3/5×1=3/5。"
+    },
+    {
+     "id": "4-7",
+     "type": "calc",
+     "prompt": "7/12÷(3/4-1/3)（写出最后得数）",
+     "answers": [
+      "7/5",
+      "1又2/5"
+     ],
+     "score": 3,
+     "explanation": "3/4-1/3=5/12，7/12÷5/12=7/5。"
+    },
+    {
+     "id": "4-8",
+     "type": "calc",
+     "prompt": "解方程：x-2/7x=15/14，x=",
+     "answers": [
+      "3/2",
+      "1又1/2"
+     ],
+     "score": 4,
+     "explanation": "5/7x=15/14，x=15/14÷5/7=3/2。"
+    },
+    {
+     "id": "4-9",
+     "type": "calc",
+     "prompt": "解方程：40%x+0.6=2.2，x=",
+     "answers": [
+      "4"
+     ],
+     "score": 4,
+     "explanation": "0.4x=2.2-0.6=1.6，x=1.6÷0.4=4。"
+    }
+   ]
+  },
+  {
+   "title": "五、操作",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "text": "看图填空：三角形ABC三个顶点的位置是A[0]、B[1]、C[2]，它是一个[3]三角形。",
+     "answers": [
+      [
+       "(1,1)",
+       "1,1"
+      ],
+      [
+       "(5,1)",
+       "5,1"
+      ],
+      [
+       "(1,4)",
+       "1,4"
+      ],
+      [
+       "直角"
+      ]
+     ],
+     "score": 6,
+     "explanation": "先找列再找行；AB是横线，AC是竖线，在A点形成直角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 282 206\" width=\"282\" height=\"206\"><line x1=\"34\" y1=\"176\" x2=\"34\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"34\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"66\" y1=\"176\" x2=\"66\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"66\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"98\" y1=\"176\" x2=\"98\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"98\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"130\" y1=\"176\" x2=\"130\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"130\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"162\" y1=\"176\" x2=\"162\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"162\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><line x1=\"194\" y1=\"176\" x2=\"194\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"194\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">5</text><line x1=\"226\" y1=\"176\" x2=\"226\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"226\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">6</text><line x1=\"258\" y1=\"176\" x2=\"258\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"258\" y=\"194\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">7</text><line x1=\"34\" y1=\"176\" x2=\"258\" y2=\"176\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">0</text><line x1=\"34\" y1=\"144\" x2=\"258\" y2=\"144\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"149\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">1</text><line x1=\"34\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"117\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">2</text><line x1=\"34\" y1=\"80\" x2=\"258\" y2=\"80\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">3</text><line x1=\"34\" y1=\"48\" x2=\"258\" y2=\"48\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">4</text><line x1=\"34\" y1=\"16\" x2=\"258\" y2=\"16\" stroke=\"#bbb\" stroke-width=\"1\"/><text x=\"22\" y=\"21\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">5</text><polygon points=\"66,144 194,144 66,48\" fill=\"#cfe3ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"144\" r=\"5\" fill=\"#d9480f\"/><text x=\"76\" y=\"137\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">A</text><circle cx=\"194\" cy=\"144\" r=\"5\" fill=\"#d9480f\"/><text x=\"204\" y=\"137\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">B</text><circle cx=\"66\" cy=\"48\" r=\"5\" fill=\"#d9480f\"/><text x=\"76\" y=\"41\" font-size=\"15\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">C</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "王叔叔骑自行车，3/4小时行了9千米。他平均每小时行多少千米？",
+     "answers": [
+      "12"
+     ],
+     "score": 5,
+     "explanation": "9÷3/4=12（千米）。",
+     "unit": "千米"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "学校图书室有故事书600本，科技书比故事书少1/4。科技书有多少本？",
+     "answers": [
+      "450"
+     ],
+     "score": 5,
+     "explanation": "600×(1-1/4)=450（本）。",
+     "unit": "本"
+    },
+    {
+     "id": "6-3",
+     "type": "calc",
+     "prompt": "一个圆形花坛的周长是25.12米，它的面积是多少平方米？",
+     "answers": [
+      "50.24"
+     ],
+     "score": 5,
+     "explanation": "r=25.12÷3.14÷2=4（米），S=3.14×4²=50.24（平方米）。",
+     "unit": "平方米"
+    },
+    {
+     "id": "6-4",
+     "type": "calc",
+     "prompt": "一台电视机原价3000元，现在打九折，再返还现金100元。买这台电视机实际要付多少元？",
+     "answers": [
+      "2600"
+     ],
+     "score": 5,
+     "explanation": "3000×90%=2700（元），2700-100=2600（元）。",
+     "unit": "元"
+    },
+    {
+     "id": "6-5",
+     "type": "calc",
+     "prompt": "一项工程，甲队单独做20天完成，乙队单独做30天完成。两队合做，多少天完成？",
+     "answers": [
+      "12"
+     ],
+     "score": 5,
+     "explanation": "1÷(1/20+1/30)=1÷1/12=12（天）。",
+     "unit": "天"
+    },
+    {
+     "id": "6-6",
+     "type": "calc",
+     "prompt": "六年级300名学生参加体能测试，达标率是95%。达标的有多少人？",
+     "answers": [
+      "285"
+     ],
+     "score": 4,
+     "explanation": "300×95%=285（人）。",
+     "unit": "人"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目按人教版数学六年级上册知识点自编，非教材或练习册原题；情境、人物、数据都是虚构的。",
+   "期末卷考全册：确定位置、分数乘法、分数除法、圆、百分数，另有1道综合与实践“生活中的负数”的基础题。"
+  ],
+  "sources": [
+   "NAS 原始物料/数学/六年级上册/26秋六年级上册数学重点知识必备课课贴《人教版》.pdf（新教材各单元知识点）",
+   "仓库 sites/math/units.json（rj g6-t1 单元顺序）与对应游戏题库 sites/math/banks/*.json"
+  ]
+ }
+}

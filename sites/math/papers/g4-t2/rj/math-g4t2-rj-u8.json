@@ -1,0 +1,357 @@
+{
+ "id": "math-g4t2-rj-u8",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 8,
+ "unitName": "平均数与条形统计图",
+ "title": "四年级下册 第八单元 平均数与条形统计图 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "求平均数常用的方法是：总数÷[0]＝平均数。",
+     "answers": [
+      [
+       "份数"
+      ]
+     ],
+     "explanation": "先合后分：先求总数，再除以份数。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 2,
+     "text": "5、8、6、9、7 这组数据的平均数是[0]。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "explanation": "（5＋8＋6＋9＋7）÷5＝35÷5＝7。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "一组数据的平均数一定在这组数据的最大数和最小数[0]。",
+     "answers": [
+      [
+       "之间",
+       "中间"
+      ]
+     ],
+     "explanation": "平均数不会比最大的数大，也不会比最小的数小。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 2,
+     "text": "三个数的平均数是 15，这三个数的和是[0]。",
+     "answers": [
+      [
+       "45"
+      ]
+     ],
+     "explanation": "总数＝平均数×份数：15×3＝45。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "小明前两次测验的平均分是 88 分，第三次考了 94 分，三次的平均分是[0]分。",
+     "answers": [
+      [
+       "90"
+      ]
+     ],
+     "explanation": "前两次一共 88×2＝176（分），三次一共 176＋94＝270（分），270÷3＝90（分）。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "复式条形统计图要用[0]区分不同的数据。",
+     "answers": [
+      [
+       "图例"
+      ]
+     ],
+     "explanation": "图例说明每种颜色的直条表示哪一组数据。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "四堆积木分别有 5 块、9 块、6 块、8 块，移多补少后每堆有[0]块。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "explanation": "9 块的移 2 块给 5 块的，8 块的移 1 块给 6 块的，每堆都是 7 块。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "score": 2,
+     "text": "一个小组 4 人的平均身高是 140 厘米，又来了一位身高 150 厘米的同学，现在 5 人的平均身高是[0]厘米。",
+     "answers": [
+      [
+       "142"
+      ]
+     ],
+     "explanation": "原来一共 140×4＝560（厘米），现在一共 560＋150＝710（厘米），710÷5＝142（厘米）。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q9",
+     "type": "judge",
+     "score": 2,
+     "prompt": "平均数一定是这组数据中的某一个数。",
+     "answer": false,
+     "explanation": "例如 1、2、6 的平均数是 3，3 不在这组数据中。"
+    },
+    {
+     "id": "q10",
+     "type": "judge",
+     "score": 2,
+     "prompt": "一条小河的平均水深是 1.1 米，小明身高 1.4 米，他下河游泳一定没有危险。",
+     "answer": false,
+     "explanation": "平均水深 1.1 米，有的地方可能比 1.4 米深得多，有危险。"
+    },
+    {
+     "id": "q11",
+     "type": "judge",
+     "score": 2,
+     "prompt": "平均数能反映一组数据的整体水平。",
+     "answer": true,
+     "explanation": "平均数代表整体水平，不代表每一个数据。"
+    },
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "一组数据中有一个数变大了，其他数不变，平均数也会变大。",
+     "answer": true,
+     "explanation": "总数变大了，份数不变，平均数就变大。"
+    },
+    {
+     "id": "q13",
+     "type": "judge",
+     "score": 2,
+     "prompt": "复式条形统计图能同时表示两组数据。",
+     "answer": true,
+     "explanation": "复式条形统计图便于比较两组数据。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q14",
+     "type": "choice",
+     "score": 2,
+     "prompt": "四（1）班同学的平均身高是 138 厘米，小明是四（1）班的同学，他的身高（　）。",
+     "options": [
+      "一定是 138 厘米",
+      "一定比 138 厘米高",
+      "可能比 138 厘米高，也可能比 138 厘米矮"
+     ],
+     "answer": "可能比 138 厘米高，也可能比 138 厘米矮",
+     "explanation": "平均数是整体水平，每个人的身高可能高于、等于或低于它。"
+    },
+    {
+     "id": "q15",
+     "type": "choice",
+     "score": 2,
+     "prompt": "80、85、90、95、100 的平均数是（　）。",
+     "options": [
+      "85",
+      "90",
+      "95"
+     ],
+     "answer": "90",
+     "explanation": "总数 450，450÷5＝90。"
+    },
+    {
+     "id": "q16",
+     "type": "choice",
+     "score": 2,
+     "prompt": "小红语文和数学的平均分是 92 分，英语考了 98 分，三科的平均分是（　）分。",
+     "options": [
+      "94",
+      "95",
+      "93"
+     ],
+     "answer": "94",
+     "explanation": "两科一共 92×2＝184（分），三科一共 184＋98＝282（分），282÷3＝94（分）。"
+    },
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "要比较两个班每个月借书的本数，最好用（　）。",
+     "options": [
+      "单式条形统计图",
+      "复式条形统计图"
+     ],
+     "answer": "复式条形统计图",
+     "explanation": "两个班是两组数据，用复式条形统计图便于比较。"
+    },
+    {
+     "id": "q18",
+     "type": "choice",
+     "score": 2,
+     "prompt": "5 个数的平均数是 20，再添上一个数 50，这 6 个数的平均数是（　）。",
+     "options": [
+      "20",
+      "25",
+      "35"
+     ],
+     "answer": "25",
+     "explanation": "原来总数 20×5＝100，现在总数 150，150÷6＝25。"
+    }
+   ]
+  },
+  {
+   "title": "四、看图回答",
+   "instruction": "看“四年级参加课外活动人数统计图”回答问题（纵轴每格代表 2 人）。",
+   "items": [
+    {
+     "id": "q19",
+     "type": "fill",
+     "score": 3,
+     "text": "参加踢毽的女生有[0]人。",
+     "answers": [
+      [
+       "16"
+      ]
+     ],
+     "explanation": "女生踢毽的直条有 8 格，每格 2 人：2×8＝16（人）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">四年级参加课外活动人数统计图</text><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"224.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"50.0\" y1=\"205.0\" x2=\"370.0\" y2=\"205.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"209.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">2</text><line x1=\"50.0\" y1=\"190.0\" x2=\"370.0\" y2=\"190.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"194.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"50.0\" y1=\"175.0\" x2=\"370.0\" y2=\"175.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"179.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">6</text><line x1=\"50.0\" y1=\"160.0\" x2=\"370.0\" y2=\"160.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"164.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">8</text><line x1=\"50.0\" y1=\"145.0\" x2=\"370.0\" y2=\"145.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"149.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">10</text><line x1=\"50.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"134.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">12</text><line x1=\"50.0\" y1=\"115.0\" x2=\"370.0\" y2=\"115.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"119.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">14</text><line x1=\"50.0\" y1=\"100.0\" x2=\"370.0\" y2=\"100.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"104.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">16</text><line x1=\"50.0\" y1=\"85.0\" x2=\"370.0\" y2=\"85.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"89.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">18</text><line x1=\"50.0\" y1=\"70.0\" x2=\"370.0\" y2=\"70.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"74.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"50.0\" y1=\"55.0\" x2=\"370.0\" y2=\"55.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"59.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">22</text><line x1=\"50.0\" y1=\"40.0\" x2=\"370.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"44.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">24</text><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"30.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"46.0\" y=\"24.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">人数/人</text><rect x=\"63.3\" y=\"85.0\" width=\"26.7\" height=\"135.0\" fill=\"#4a86e8\"/><rect x=\"143.3\" y=\"160.0\" width=\"26.7\" height=\"60.0\" fill=\"#4a86e8\"/><rect x=\"223.3\" y=\"70.0\" width=\"26.7\" height=\"150.0\" fill=\"#4a86e8\"/><rect x=\"303.3\" y=\"55.0\" width=\"26.7\" height=\"165.0\" fill=\"#4a86e8\"/><rect x=\"90.0\" y=\"40.0\" width=\"26.7\" height=\"180.0\" fill=\"#f6a04d\"/><rect x=\"170.0\" y=\"100.0\" width=\"26.7\" height=\"120.0\" fill=\"#f6a04d\"/><rect x=\"250.0\" y=\"130.0\" width=\"26.7\" height=\"90.0\" fill=\"#f6a04d\"/><rect x=\"330.0\" y=\"160.0\" width=\"26.7\" height=\"60.0\" fill=\"#f6a04d\"/><text x=\"90.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">跳绳</text><text x=\"170.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">踢毽</text><text x=\"250.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">跑步</text><text x=\"330.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">篮球</text><rect x=\"260\" y=\"28\" width=\"12\" height=\"12\" fill=\"#4a86e8\"/><text x=\"276.0\" y=\"39.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">男生</text><rect x=\"320\" y=\"28\" width=\"12\" height=\"12\" fill=\"#f6a04d\"/><text x=\"336.0\" y=\"39.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">女生</text></svg>"
+    },
+    {
+     "id": "q20",
+     "type": "calc",
+     "score": 6,
+     "prompt": "参加这四项活动的男生一共有多少人？",
+     "answers": [
+      "68"
+     ],
+     "explanation": "18＋8＋20＋22＝68（人）。",
+     "unit": "人"
+    },
+    {
+     "id": "q21",
+     "type": "calc",
+     "score": 6,
+     "prompt": "参加这四项活动的女生平均每项有多少人？",
+     "answers": [
+      "15"
+     ],
+     "explanation": "先合：女生一共 60 人；再分：60÷4＝15（人）。",
+     "unit": "人"
+    },
+    {
+     "id": "q22",
+     "type": "choice",
+     "score": 4,
+     "prompt": "哪一项活动男生和女生的人数相差最多？（　）",
+     "options": [
+      "跳绳",
+      "踢毽",
+      "跑步",
+      "篮球"
+     ],
+     "answer": "篮球",
+     "explanation": "各项相差：跳绳 6 人，踢毽 8 人，跑步 8 人，篮球 14 人，篮球相差最多。"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "q23",
+     "type": "calc",
+     "score": 9,
+     "prompt": "王师傅 5 天做零件的个数分别是 98 个、102 个、105 个、95 个、100 个。他平均每天做多少个？",
+     "answers": [
+      "100"
+     ],
+     "explanation": "先求总数再平均分：（98＋102＋105＋95＋100）÷5＝500÷5＝100（个）。",
+     "unit": "个"
+    },
+    {
+     "id": "q24",
+     "type": "calc",
+     "score": 9,
+     "prompt": "小华前 3 次跳绳测试的平均成绩是 85 下，第 4 次跳了 93 下。这 4 次的平均成绩是多少下？",
+     "answers": [
+      "87"
+     ],
+     "explanation": "前 3 次一共 85×3＝255（下），4 次一共 255＋93＝348（下），348÷4＝87（下）。",
+     "unit": "下"
+    },
+    {
+     "id": "q25",
+     "type": "calc",
+     "score": 9,
+     "prompt": "三个班平均每班种树 32 棵，一班种了 30 棵，二班种了 35 棵。三班种了多少棵？",
+     "answers": [
+      "31"
+     ],
+     "explanation": "三个班一共种了 32×3＝96（棵），三班：96－30－35＝31（棵）。",
+     "unit": "棵"
+    },
+    {
+     "id": "q26",
+     "type": "calc",
+     "score": 9,
+     "prompt": "一辆汽车从甲地开往乙地，去时用了 4 时，返回时用了 2 时，两地相距 240 千米。这辆汽车往返的平均速度是多少千米/时？",
+     "answers": [
+      "80"
+     ],
+     "explanation": "往返的总路程 240×2＝480（千米），总时间 4＋2＝6（时），480÷6＝80（千米/时）。不能直接用两次速度相加除以 2。",
+     "unit": "千米/时"
+    },
+    {
+     "id": "q27",
+     "type": "calc",
+     "score": 9,
+     "prompt": "5 名同学的平均体重是 35 千克，小强加入后，6 人的平均体重是 36 千克。小强的体重是多少千克？",
+     "answers": [
+      "41"
+     ],
+     "explanation": "现在总体重 36×6＝216（千克），原来总体重 35×5＝175（千克），小强：216－175＝41（千克）。",
+     "unit": "千克"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目全部自编；统计数据是虚构的，平均数都是整数。"
+  ],
+  "sources": [
+   "人教版四年级下册数学 第八单元 平均数与条形统计图（知识点汇总，NAS 原始物料/数学/四年级下册）",
+   "仓库题库 sites/math/banks/average.json"
+  ]
+ }
+}

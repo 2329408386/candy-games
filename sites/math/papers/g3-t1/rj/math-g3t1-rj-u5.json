@@ -1,0 +1,386 @@
+{
+ "id": "math-g3t1-rj-u5",
+ "subject": "math",
+ "term": "g3-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 5,
+ "unitName": "线和角",
+ "title": "三年级上册 第五单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "每空 2 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "线段有[0]个端点，射线有[1]个端点，直线有[2]个端点。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "1"
+      ],
+      [
+       "0",
+       "没有",
+       "零"
+      ]
+     ],
+     "score": 6,
+     "explanation": "线段 2 个端点，射线 1 个端点，直线没有端点（0 个）。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "一个角有一个[0]和两条[1]。",
+     "answers": [
+      [
+       "顶点"
+      ],
+      [
+       "边"
+      ]
+     ],
+     "score": 4,
+     "explanation": "角由一个顶点和两条边组成。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "角的大小与两条边[0]的大小有关，与边的长短[1]。",
+     "answers": [
+      [
+       "叉开",
+       "张开",
+       "张口"
+      ],
+      [
+       "无关",
+       "没有关系",
+       "没关系"
+      ]
+     ],
+     "score": 4,
+     "explanation": "两条边叉开得越大，角越大；边画长画短，角的大小不变。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "钟面上 3 时整，时针和分针组成的角是[0]角；1 时整组成[1]角；5 时整组成[2]角。",
+     "answers": [
+      [
+       "直",
+       "直角"
+      ],
+      [
+       "锐",
+       "锐角"
+      ],
+      [
+       "钝",
+       "钝角"
+      ]
+     ],
+     "score": 6,
+     "explanation": "3 时整两针成直角；1 时整两针靠得近，是锐角；5 时整两针张得大，比直角大，是钝角。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一块三角尺上有[0]个直角和[1]个锐角。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 4,
+     "explanation": "三角尺有 3 个角：1 个直角，另外 2 个都是锐角。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "要判断一个角是不是直角，可以用三角尺上的[0]角去比一比。",
+     "answers": [
+      [
+       "直",
+       "直角"
+      ]
+     ],
+     "score": 2,
+     "explanation": "用三角尺的直角顶点对准角的顶点，一条边重合，看另一条边是否重合。",
+     "id": "1-6"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "一条直线长 10 厘米。",
+     "answer": false,
+     "score": 2,
+     "explanation": "直线可以向两端无限延伸，不能测量长度。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "射线比直线短。",
+     "answer": false,
+     "score": 2,
+     "explanation": "射线和直线都无限长，不能比较长短。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "角的两条边越长，这个角就越大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "角的大小与边的长短无关。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "所有的直角都一样大。",
+     "answer": true,
+     "score": 2,
+     "explanation": "直角的大小都相等。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "钝角比直角大，锐角比直角小。",
+     "answer": true,
+     "score": 2,
+     "explanation": "比直角小的是锐角，比直角大的是钝角。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "用放大镜看一个角，这个角会变大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "放大镜只把边看得更长，两边叉开的大小不变，角不变。",
+     "id": "2-6"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 3 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的角中，最大的是（　）。",
+     "options": [
+      "钝角",
+      "锐角",
+      "直角"
+     ],
+     "answer": "钝角",
+     "score": 3,
+     "explanation": "锐角＜直角＜钝角。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "从一点出发画两条射线，所组成的图形叫作（　）。",
+     "options": [
+      "线段",
+      "直线",
+      "角"
+     ],
+     "answer": "角",
+     "score": 3,
+     "explanation": "从一点引出两条射线组成角。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "把一个直角的两条边各延长 2 厘米，这个角（　）。",
+     "options": [
+      "还是直角",
+      "变成锐角",
+      "变成钝角"
+     ],
+     "answer": "还是直角",
+     "score": 3,
+     "explanation": "延长边不改变两边叉开的大小。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面三个钟面中，时针和分针组成钝角的是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 3,
+     "explanation": "A 是 3 时整，成直角；B 是 5 时整，比直角大，是钝角；C 是 1 时整，是锐角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 125\" width=\"320\" height=\"125\" font-family=\"sans-serif\"><rect width=\"320\" height=\"125\" fill=\"#fff\"/><circle cx=\"55\" cy=\"50\" r=\"42\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2.5\"/><text x=\"71.5\" y=\"25.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">1</text><text x=\"83.6\" y=\"37.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">2</text><text x=\"88.0\" y=\"54.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">3</text><text x=\"83.6\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">4</text><text x=\"71.5\" y=\"82.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">5</text><text x=\"55.0\" y=\"87.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">6</text><text x=\"38.5\" y=\"82.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">7</text><text x=\"26.4\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">8</text><text x=\"22.0\" y=\"54.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">9</text><text x=\"26.4\" y=\"37.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">10</text><text x=\"38.5\" y=\"25.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">11</text><text x=\"55.0\" y=\"21.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">12</text><line x1=\"55.0\" y1=\"50.0\" x2=\"77.0\" y2=\"50.0\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"55.0\" y1=\"50.0\" x2=\"55.0\" y2=\"16.0\" stroke=\"#c62828\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"55\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">A</text><circle cx=\"160\" cy=\"50\" r=\"42\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2.5\"/><text x=\"176.5\" y=\"25.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">1</text><text x=\"188.6\" y=\"37.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">2</text><text x=\"193.0\" y=\"54.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">3</text><text x=\"188.6\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">4</text><text x=\"176.5\" y=\"82.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">5</text><text x=\"160.0\" y=\"87.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">6</text><text x=\"143.5\" y=\"82.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">7</text><text x=\"131.4\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">8</text><text x=\"127.0\" y=\"54.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">9</text><text x=\"131.4\" y=\"37.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">10</text><text x=\"143.5\" y=\"25.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">11</text><text x=\"160.0\" y=\"21.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">12</text><line x1=\"160.0\" y1=\"50.0\" x2=\"171.0\" y2=\"69.1\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"160.0\" y1=\"50.0\" x2=\"160.0\" y2=\"16.0\" stroke=\"#c62828\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"160\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">B</text><circle cx=\"265\" cy=\"50\" r=\"42\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2.5\"/><text x=\"281.5\" y=\"25.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">1</text><text x=\"293.6\" y=\"37.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">2</text><text x=\"298.0\" y=\"54.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">3</text><text x=\"293.6\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">4</text><text x=\"281.5\" y=\"82.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">5</text><text x=\"265.0\" y=\"87.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">6</text><text x=\"248.5\" y=\"82.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">7</text><text x=\"236.4\" y=\"70.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">8</text><text x=\"232.0\" y=\"54.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">9</text><text x=\"236.4\" y=\"37.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">10</text><text x=\"248.5\" y=\"25.4\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">11</text><text x=\"265.0\" y=\"21.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">12</text><line x1=\"265.0\" y1=\"50.0\" x2=\"276.0\" y2=\"30.9\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"265.0\" y1=\"50.0\" x2=\"265.0\" y2=\"16.0\" stroke=\"#c62828\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"265\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面说法正确的是（　）。",
+     "options": [
+      "线段可以测量长度",
+      "射线可以测量长度",
+      "直线有一个端点"
+     ],
+     "answer": "线段可以测量长度",
+     "score": 3,
+     "explanation": "线段有两个端点，可以量出长度；射线和直线都能无限延伸，不能测量。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、看图填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "图中有[0]条线段，[1]条射线，[2]条直线（⑥是曲线）。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "2"
+      ],
+      [
+       "1"
+      ]
+     ],
+     "score": 6,
+     "explanation": "①④两端都有端点，是线段；②⑤只有一个端点，是射线；③没有端点，是直线；⑥是弯的，不是这三种线。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 170\" width=\"420\" height=\"170\" font-family=\"sans-serif\"><rect width=\"420\" height=\"170\" fill=\"#fff\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"120.0\" y2=\"40.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"20.0\" cy=\"40.0\" r=\"3.5\" fill=\"#333\"/><circle cx=\"120.0\" cy=\"40.0\" r=\"3.5\" fill=\"#333\"/><text x=\"70\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">①</text><line x1=\"160.0\" y1=\"40.0\" x2=\"290.0\" y2=\"40.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"160.0\" cy=\"40.0\" r=\"3.5\" fill=\"#333\"/><text x=\"220\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">②</text><line x1=\"320.0\" y1=\"70.0\" x2=\"410.0\" y2=\"20.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"355\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">③</text><line x1=\"20.0\" y1=\"140.0\" x2=\"110.0\" y2=\"100.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"20.0\" cy=\"140.0\" r=\"3.5\" fill=\"#333\"/><circle cx=\"110.0\" cy=\"100.0\" r=\"3.5\" fill=\"#333\"/><text x=\"55\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">④</text><line x1=\"170.0\" y1=\"150.0\" x2=\"270.0\" y2=\"95.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"270.0\" cy=\"95.0\" r=\"3.5\" fill=\"#333\"/><text x=\"210\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">⑤</text><path d=\"M310,140 Q345,90 380,140 T410,120\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"310.0\" cy=\"140.0\" r=\"3.5\" fill=\"#333\"/><circle cx=\"410.0\" cy=\"120.0\" r=\"3.5\" fill=\"#333\"/><text x=\"350\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">⑥</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "下图中，锐角有[0]个，直角有[1]个，钝角有[2]个。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "1"
+      ]
+     ],
+     "score": 6,
+     "explanation": "画了直角符号的②⑤是直角；比直角小的①④⑥是锐角；比直角大的③是钝角。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" width=\"420\" height=\"200\" font-family=\"sans-serif\"><rect width=\"420\" height=\"200\" fill=\"#fff\"/><line x1=\"49.0\" y1=\"69.9\" x2=\"111.0\" y2=\"69.9\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"49.0\" y1=\"69.9\" x2=\"96.5\" y2=\"30.1\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"49.0\" cy=\"69.9\" r=\"3.5\" fill=\"#333\"/><path d=\"M63.0,69.9 A14,14 0 0,0 59.7,60.9\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.5\"/><text x=\"14\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">①</text><line x1=\"189.0\" y1=\"81.0\" x2=\"251.0\" y2=\"81.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"189.0\" y1=\"81.0\" x2=\"189.0\" y2=\"19.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"189.0\" cy=\"81.0\" r=\"3.5\" fill=\"#333\"/><polyline points=\"201.0,81.0 201.0,69.0 189.0,69.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"154\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">②</text><line x1=\"350.9\" y1=\"71.9\" x2=\"412.9\" y2=\"71.9\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"350.9\" y1=\"71.9\" x2=\"307.1\" y2=\"28.1\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"350.9\" cy=\"71.9\" r=\"3.5\" fill=\"#333\"/><path d=\"M364.9,71.9 A14,14 0 0,0 341.0,62.0\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.5\"/><text x=\"294\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">③</text><line x1=\"53.2\" y1=\"181.0\" x2=\"106.8\" y2=\"150.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"53.2\" y1=\"181.0\" x2=\"53.2\" y2=\"119.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"53.2\" cy=\"181.0\" r=\"3.5\" fill=\"#333\"/><path d=\"M65.3,174.0 A14,14 0 0,0 53.2,167.0\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.5\"/><text x=\"14\" y=\"122\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">④</text><line x1=\"208.7\" y1=\"176.8\" x2=\"262.3\" y2=\"145.8\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"208.7\" y1=\"176.8\" x2=\"177.7\" y2=\"123.2\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"208.7\" cy=\"176.8\" r=\"3.5\" fill=\"#333\"/><polyline points=\"219.0,170.8 213.0,160.5 202.7,166.5\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"154\" y=\"122\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">⑤</text><line x1=\"375.5\" y1=\"180.9\" x2=\"370.1\" y2=\"119.1\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"375.5\" y1=\"180.9\" x2=\"344.5\" y2=\"127.2\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"375.5\" cy=\"180.9\" r=\"3.5\" fill=\"#333\"/><path d=\"M374.3,166.9 A14,14 0 0,0 368.5,168.8\" fill=\"none\" stroke=\"#c62828\" stroke-width=\"1.5\"/><text x=\"294\" y=\"122\" font-size=\"15\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">⑥</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "fill",
+     "text": "从点 O 出发画了 3 条射线（如图），图中一共有[0]个角。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "score": 5,
+     "explanation": "2 个小角，再加上合起来的 1 个大角，一共 3 个。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"200\" height=\"150\" font-family=\"sans-serif\"><rect width=\"200\" height=\"150\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"150.0\" y2=\"130.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"133.9\" y2=\"70.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"71.0\" y2=\"17.2\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"130.0\" r=\"3.5\" fill=\"#333\"/><text x=\"18\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">O</text></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "fill",
+     "text": "从点 O 出发画了 4 条射线（如图），图中一共有[0]个角。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 5,
+     "explanation": "单个的小角 3 个，两个小角合成的 2 个，三个合成的 1 个：3＋2＋1＝6（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"200\" height=\"150\" font-family=\"sans-serif\"><rect width=\"200\" height=\"150\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"150.0\" y2=\"130.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"138.8\" y2=\"79.3\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"107.1\" y2=\"38.1\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"50.8\" y2=\"11.8\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"130.0\" r=\"3.5\" fill=\"#333\"/><text x=\"18\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">O</text></svg>",
+     "id": "4-4"
+    },
+    {
+     "type": "fill",
+     "text": "一条直线上有 A、B、C、D 四个点（如图），图中一共有[0]条线段。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 5,
+     "explanation": "从 A 出发有 AB、AC、AD 3 条，从 B 出发有 BC、BD 2 条，从 C 出发有 CD 1 条：3＋2＋1＝6（条）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 60\" width=\"290\" height=\"60\" font-family=\"sans-serif\"><rect width=\"290\" height=\"60\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"30.0\" x2=\"260.0\" y2=\"30.0\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"30.0\" cy=\"30.0\" r=\"3.5\" fill=\"#333\"/><text x=\"30\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">A</text><circle cx=\"90.0\" cy=\"30.0\" r=\"3.5\" fill=\"#333\"/><text x=\"90\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">B</text><circle cx=\"200.0\" cy=\"30.0\" r=\"3.5\" fill=\"#333\"/><text x=\"200\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">C</text><circle cx=\"260.0\" cy=\"30.0\" r=\"3.5\" fill=\"#333\"/><text x=\"260\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\" font-weight=\"normal\">D</text></svg>",
+     "id": "4-5"
+    },
+    {
+     "type": "fill",
+     "text": "一张长方形纸沿虚线剪去一个角（如图，灰色部分剪掉），剩下的图形有[0]个角。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "score": 5,
+     "explanation": "长方形有 4 个角，剪去 1 个角后，剪口处多出 2 个角：4－1＋2＝5（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 130\" width=\"220\" height=\"130\" font-family=\"sans-serif\"><rect width=\"220\" height=\"130\" fill=\"#fff\"/><polygon points=\"20,20 150,20 200,60 200,110 20,110\" fill=\"#bbdefb\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"150,20 200,20 200,60\" fill=\"#eeeeee\" stroke=\"#999\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/></svg>",
+     "id": "4-6"
+    },
+    {
+     "type": "fill",
+     "text": "下图中一共有[0]个直角。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "score": 5,
+     "explanation": "三角形左下角是 1 个直角，长方形 4 个角都是直角：1＋4＝5（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 130\" width=\"300\" height=\"130\" font-family=\"sans-serif\"><rect width=\"300\" height=\"130\" fill=\"#fff\"/><polygon points=\"20,110 20,20 120,110\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"150\" y=\"35\" width=\"130\" height=\"75\" fill=\"#ffe0b2\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一条直线上有 5 个点，以这些点为端点的线段一共有多少条？",
+     "answers": [
+      "10"
+     ],
+     "score": 10,
+     "explanation": "照第四大题的方法，从第 1 个点出发有 4 条，从第 2 个点出发有 3 条……：4＋3＋2＋1＝10（条）。",
+     "unit": "条",
+     "id": "5-1"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题；人物和情境是虚构的。",
+   "本单元只比较直角、锐角、钝角的大小，不出度数；数角只数小于平角的角。",
+   "图中线段两端画圆点，射线只在一端画圆点、另一端不画（表示无限延伸），直线两端都不画圆点。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "NAS 原始物料/数学/三年级下册：三年级数学下册预习知识点",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3、symmove、div1、perim、cover、tally、decimal3、decimals）"
+  ]
+ }
+}

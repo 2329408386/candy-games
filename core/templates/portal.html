@@ -1,0 +1,233 @@
+{# 学习首页 (core/portal.py): student card, 小游戏 of the chosen term for each subject, 自测. #}
+{% extends 'base.html' %}
+{% block title %}语数英小游戏 · {{grades[grade]}}{% endblock %}
+{% block brand_title %}语数英小游戏{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="/static/shared/home/home.css?v={{shared_version('home/home.css')}}">
+<link rel="stylesheet" href="/static/shared/home/portal.css?v={{shared_version('home/portal.css')}}">
+{% endblock %}
+{% block icons %}
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="m3 15 12-12 6 6L9 21zM7 11l2 2m2-6 2 2m2-6 2 2"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15 9-2 5-4 2 2-5z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></symbol>
+  <symbol id="i-shapes" viewBox="0 0 24 24"><circle cx="8" cy="8" r="4"/><rect x="13" y="4" width="8" height="8" rx="1"/><path d="m8 14 5 8H3z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9a2 2 0 0 1 4 0"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+{% endblock %}
+{% block content %}
+{% macro game_card(gm, n) %}
+  <article class="game-card{{' is-open' if gm.open}}">
+    <div class="game-top"><span class="game-icon{{gm.icon_class}}" aria-hidden="true">{{gm.icon|safe}}</span><span class="game-number">{{'%02d'|format(n)}}</span></div>
+    <h3>{{gm.name}}</h3>
+    <p>{{gm.description}}</p>
+    <div class="card-bottom">
+      {% if gm.open %}<a class="game-link" href="{{gm.url}}"{{' data-secure' if gm.secure}}>开始游戏<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      {% elif not gm.tried %}<a class="game-link trial-link" href="{{gm.url}}"{{' data-secure' if gm.secure}}>免费试玩一局<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      {% else %}<span class="locked"><svg aria-hidden="true"><use href="#i-lock"/></svg>试玩已结束</span><button type="button" class="text-button inline-link" data-contact>获取授权码</button>{% endif %}
+    </div>
+  </article>
+{% endmacro %}
+<div class="home portal">
+  {% if wx_notice %}<div class="notice error" role="status">{{wx_notice}}</div>{% endif %}
+  {% if acct %}
+  <section class="me-card" aria-label="我的学习卡">
+    <a class="me-face" href="{{url_for('me_page')}}" title="修改昵称和头像">
+      <span class="av c{{stu.color}}" aria-hidden="true">{% if stu.avatar %}<img src="{{stu.avatar}}" alt="">{% else %}{{stu.initial}}{% endif %}</span>
+    </a>
+    <div class="me-main">
+      <p class="me-hello">你好，</p>
+      <h1 class="me-name">{{stu.name}}</h1>
+      <div class="me-grade">
+        <span class="grade-chip">{{grades[grade]}}</span>
+        {% if held_terms|length > 1 %}<button type="button" class="text-button" data-open="grade-dialog">切换年级</button>{% endif %}
+        {% if stu.wechat %}<span class="wx-chip" title="已绑定微信，在小程序里自动登录">✓ 微信已绑定</span>{% endif %}
+      </div>
+    </div>
+    <ul class="me-stats">
+      <li><strong>{{stu.week}}</strong><span>本周练习（局）</span></li>
+      <li><strong data-mistakes-total>0</strong><span>错题待复习</span></li>
+      <li><strong>{{device_count}}/{{acct.device_limit}}</strong><span>已用设备</span></li>
+    </ul>
+    <ul class="me-subjects">
+      {% for s in stu.subjects %}
+      <li>
+        <span class="sub-name"><span aria-hidden="true">{{s.emoji}}</span>{{s.name}}</span>
+        <span class="tier t-{{s.tier.key}}">{{s.tier.name}}</span>
+        {% if s.klass %}<span class="sub-class" title="班级">🏫 {{s.klass}}</span>{% endif %}
+        <span class="sub-links"><a href="{{s.url}}ranking">排行榜</a><a href="{{s.url}}mistakes">错题本<span class="mcount" data-mistakes="{{s.key}}"></span></a></span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% else %}
+  <section class="hero">
+    <div class="hero-art photo" role="img" aria-label="长颈鹿、大象、小鹅、小兔、刺猬和青蛙一起快乐奔跑"><span class="art-note">小伙伴们，准备出发！</span></div>
+    <div class="hero-copy">
+      <span class="eyebrow">语文 · 数学 · 英语</span>
+      <h1>和小伙伴一起，<br><em>玩着学，学着玩。</em></h1>
+      <p class="intro">一个授权码，三门学科一起解锁：识字古诗、口算图形、听说读写，还有单元、期中、期末自测，陪你把这一册学扎实。</p>
+      <section class="activate-panel" aria-label="激活授权码">
+        <form id="activate">
+          <label for="key">🔑 已有授权码？在这里激活</label>
+          <div class="activate-row"><input id="key" name="key" placeholder="输入你的16位授权码" maxlength="32" required autocomplete="off" autocapitalize="characters"><button id="submit">激活 <span aria-hidden="true">↗</span></button></div>
+        </form>
+        <p id="message" role="status"></p>
+        <p class="hint">只需激活一次，语文、数学、英语都会记住你。还没有授权码？每个游戏都可以免费试玩一局。<button type="button" class="text-button inline-link" data-contact>{{'获取授权码' if in_mp else '扫码获取授权码'}}</button></p>
+      </section>
+    </div>
+  </section>
+  {% endif %}
+
+  <nav class="subject-tabs" role="tablist" aria-label="选择学科">
+    {% for p in panels %}
+    <button type="button" role="tab" id="tab-{{p.key}}" data-tab="{{p.key}}" aria-selected="{{'true' if p.key == tab else 'false'}}" aria-controls="panel-{{p.key}}">
+      <span class="tab-emoji" aria-hidden="true">{{p.emoji}}</span>{{p.name}}{% if acct and not p.held %}<span class="tab-lock">未开通</span>{% endif %}
+    </button>
+    {% endfor %}
+  </nav>
+
+  {% if not acct %}
+  <nav class="grade-tabs" aria-label="选择年级和学期">
+    <div class="year-tabs">{% for y in range(1,7) %}<a href="/?year={{y}}&term={{term}}&s={{tab}}" data-keep-tab{% if y==year %} class="on" aria-current="true"{% endif %}>{{grade_names[y-1]}}年级</a>{% endfor %}</div>
+    <div class="term-tabs">{% for t, label in ((1,'上册'),(2,'下册')) %}<a href="/?year={{year}}&term={{t}}&s={{tab}}" data-keep-tab{% if t==term %} class="on" aria-current="true"{% endif %}>{{label}}</a>{% endfor %}</div>
+  </nav>
+  {% endif %}
+
+  {% for p in panels %}
+  <div class="subject-panel" id="panel-{{p.key}}" role="tabpanel" aria-labelledby="tab-{{p.key}}"{% if p.key != tab %} hidden{% endif %}>
+    {% if acct and not p.held %}
+    <div class="locked-note">
+      <span aria-hidden="true">🔒</span>
+      <div><strong>{{grades[grade]}}{{p.name}}还没有开通</strong><p>下面每个游戏都可以免费试玩一局；想全部解锁，联系管理员加购就行，还是用现在这个授权码。</p></div>
+      <button type="button" class="button" data-contact>获取授权</button>
+    </div>
+    {% endif %}
+
+    <section class="part" aria-labelledby="games-{{p.key}}">
+      <div class="part-head">
+        <h2 id="games-{{p.key}}"><span class="part-icon" aria-hidden="true">🎮</span>小游戏</h2>
+        <span class="count-label">{% if p.edition %}{{p.editions[p.edition]}} · {% endif %}{{grades[grade]}} · {{p.count}} 个游戏</span>
+      </div>
+      {% if p.edition %}
+      <nav class="edition-tabs" aria-label="选择教材版本">{% for id, label in p.editions.items() %}<a href="/?s=math&edition={{id}}{% if not acct %}&year={{year}}&term={{term}}{% endif %}"{% if id==p.edition %} class="on" aria-current="true"{% endif %}>{{label}}</a>{% endfor %}</nav>
+      {% endif %}
+      {% if not p.count %}
+        <div class="grade-empty"><h3>{{grades[grade]}} · {{p.name}}游戏准备中</h3><p>新的小挑战正在路上，敬请期待。</p></div>
+      {% else %}
+        {% set ns = namespace(n=0) %}
+        {% for sec in p.sections %}
+          {% if sec.title %}<h3 class="unit-title">{{sec.title}}</h3>{% endif %}
+          {% if sec.games %}
+          <div class="game-grid">{% for gm in sec.games %}{% set ns.n = ns.n + 1 %}{{game_card(gm, ns.n)}}{% endfor %}</div>
+          {% else %}<p class="hint unit-empty">这个单元的游戏正在准备中。</p>{% endif %}
+        {% endfor %}
+      {% endif %}
+    </section>
+
+    <section class="part selftest" aria-labelledby="test-{{p.key}}">
+      <div class="part-head">
+        <h2 id="test-{{p.key}}"><span class="part-icon" aria-hidden="true">📝</span>自测</h2>
+        <span class="count-label">{{grades[grade]}}{{p.name}}{% if p.edition %} · {{p.editions[p.edition]}}{% endif %}</span>
+      </div>
+      {% if p.key == 'chinese' %}
+      <a class="essay-entry" href="{{url_for('solo_page', year=year, term=term)}}">
+        <span class="game-icon" aria-hidden="true"><svg><use href="#i-pen"/></svg></span>
+        <div><h3>作文批改 · {{grades[grade]}}</h3><p>选本册的习作题目或自己出题，拍下作文，老师用红笔批在原稿上。{% if essay.total %}本学期可批改 {{essay.total}} 篇，已用 {{essay.used}} 篇。{% else %}没有授权码可以免费试批 1 篇。{% endif %}</p></div>
+        <span class="game-link">去批改<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      {% endif %}
+      {% set list = papers[p.key] %}
+      {% if list %}
+        <div class="paper-grid">
+        {% for x in list %}
+          {% if acct and p.held or admin_signed_in() %}
+          <a class="paper-card k-{{x.kind}}" href="/papers/{{x.id}}">
+            <span class="paper-kind">{{x.kind_name}}</span>
+            <strong>{{x.label}}</strong>
+            <span class="paper-meta">{{x.minutes}} 分钟 · 100 分</span>
+            {% if x.score %}<span class="paper-score">最好 {{x.score.best|round|int}} 分 · 做过 {{x.score.count}} 次</span>{% else %}<span class="paper-score todo">还没做过</span>{% endif %}
+          </a>
+          {% else %}
+          <div class="paper-card k-{{x.kind}} locked"><span class="paper-kind">{{x.kind_name}}</span><strong>{{x.label}}</strong><span class="paper-meta">🔒 开通后可做</span></div>
+          {% endif %}
+        {% endfor %}
+        </div>
+      {% else %}
+        <p class="hint soon">单元卷、期中卷、期末卷即将上线：在线作答、自动判分，也可以打印出来做。</p>
+      {% endif %}
+    </section>
+  </div>
+  {% endfor %}
+</div>
+
+{% if acct %}
+<dialog class="grade-dialog" id="grade-dialog" aria-labelledby="grade-title">
+  <form method="dialog"><button class="contact-close" aria-label="关闭">×</button></form>
+  <h2 id="grade-title">选择年级</h2>
+  <p>首页和小游戏只显示你选的这一册，以后随时可以在这里切换。</p>
+  <div class="grade-choices">{% for t in held_terms %}<button type="button" data-grade="{{t}}" class="{{'on' if t == grade}}">{{grades[t]}}</button>{% endfor %}</div>
+</dialog>
+{% endif %}
+
+<script>
+(() => {
+  const csrf = async () => (await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json()).csrf;
+  const post = async (url, body) => {
+    const r = await fetch(url, {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', 'X-CSRF-Token': await csrf()}, body: JSON.stringify(body)});
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || '请求失败，请稍后重试');
+    return data;
+  };
+  // subject tabs
+  const tabs = [...document.querySelectorAll('[data-tab]')];
+  function show(key) {
+    for (const t of tabs) {
+      const on = t.dataset.tab === key;
+      t.setAttribute('aria-selected', String(on));
+      document.getElementById('panel-' + t.dataset.tab).hidden = !on;
+    }
+    const u = new URL(location.href);
+    u.searchParams.set('s', key);
+    history.replaceState(null, '', u);
+    for (const a of document.querySelectorAll('[data-keep-tab]')) {
+      const v = new URL(a.href, location.href); v.searchParams.set('s', key); a.href = v.pathname + v.search;
+    }
+  }
+  for (const t of tabs) t.addEventListener('click', () => show(t.dataset.tab));
+  // mistakes waiting in each subject's mistake book (kept in this browser)
+  let total = 0;
+  for (const el of document.querySelectorAll('[data-mistakes]')) {
+    let n = 0;
+    try { n = Object.keys(JSON.parse(localStorage.getItem(el.dataset.mistakes + '-mistakes-v1') || '{}') || {}).length; } catch {}
+    total += n;
+    if (n) el.textContent = ' ' + n;
+  }
+  const sum = document.querySelector('[data-mistakes-total]');
+  if (sum) sum.textContent = total;
+  // grade picker
+  const dialog = document.getElementById('grade-dialog');
+  if (dialog) {
+    document.querySelectorAll('[data-open="grade-dialog"]').forEach(b => b.addEventListener('click', () => dialog.showModal()));
+    dialog.querySelectorAll('[data-grade]').forEach(b => b.addEventListener('click', async () => {
+      try { await post('/api/account/grade', {grade: b.dataset.grade}); location.reload(); } catch (e) { alert(e.message); }
+    }));
+    {% if pick_grade %}dialog.showModal();{% endif %}
+  }
+  // activation (signed out)
+  const form = document.getElementById('activate');
+  if (form) form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const b = document.getElementById('submit'), m = document.getElementById('message');
+    b.disabled = true; m.className = ''; m.textContent = '正在验证…';
+    try {
+      await post('/api/activate', {key: document.getElementById('key').value});
+      location.reload();
+    } catch (error) {
+      m.className = 'error';
+      m.textContent = error instanceof TypeError ? '网络连接失败，请检查网络后重试' : error.message;
+    } finally { b.disabled = false; }
+  });
+})();
+</script>
+{% endblock %}

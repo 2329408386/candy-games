@@ -1,0 +1,425 @@
+{
+ "id": "math-g3t2-rj-final",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "rj",
+ "kind": "final",
+ "title": "三年级下册 期末自测卷",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "圆有[0]条对称轴。",
+     "answers": [
+      [
+       "无数",
+       "无数条"
+      ]
+     ],
+     "score": 2,
+     "explanation": "沿任何一条直径对折都能重合，有无数条。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "480÷4＝[0]。",
+     "answers": [
+      [
+       "120"
+      ]
+     ],
+     "score": 2,
+     "explanation": "4÷4＝1，8÷4＝2，再添 0，得 120。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "一个数除以 6，商是 12，余数是 4，这个数是[0]。",
+     "answers": [
+      [
+       "76"
+      ]
+     ],
+     "score": 2,
+     "explanation": "被除数＝商×除数＋余数：12×6＋4＝76。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形长 7 厘米、宽 5 厘米，它的周长是[0]厘米，面积是[1]平方厘米。",
+     "answers": [
+      [
+       "24"
+      ],
+      [
+       "35"
+      ]
+     ],
+     "score": 4,
+     "explanation": "周长（7＋5）×2＝24（厘米）；面积 7×5＝35（平方厘米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "4 平方米＝[0]平方分米；800 平方厘米＝[1]平方分米。",
+     "answers": [
+      [
+       "400"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1 平方米＝100 平方分米，4×100＝400；1 平方分米＝100 平方厘米，800÷100＝8。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "3 元 5 角＝[0]元；0.6 米＝[1]分米。",
+     "answers": [
+      [
+       "3.5"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 4,
+     "explanation": "5 角写在小数第一位：3.5 元；0.6 米是 6 个 0.1 米，就是 6 分米。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "比大小（填 >、< 或 =）：3.08[0]3.8。",
+     "answers": [
+      [
+       "<"
+      ]
+     ],
+     "score": 2,
+     "explanation": "整数部分相同，比第一位：0＜8，所以 3.08＜3.8。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "把两个有联系的单式统计表合并成一个统计表，这样的统计表叫作[0]统计表。",
+     "answers": [
+      [
+       "复式"
+      ]
+     ],
+     "score": 2,
+     "explanation": "合并成的是复式统计表。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "估算 297÷3 时，把 297 看作 300，商大约是[0]。",
+     "answers": [
+      [
+       "100"
+      ]
+     ],
+     "score": 2,
+     "explanation": "300÷3＝100。",
+     "id": "1-9"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "平移和旋转都不改变图形的形状和大小。",
+     "answer": true,
+     "score": 2,
+     "explanation": "平移、旋转只改变位置或方向。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "0.7 元＝7 角。",
+     "answer": true,
+     "score": 2,
+     "explanation": "小数第一位对应角。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "周长相等的两个长方形，面积一定相等。",
+     "answer": false,
+     "score": 2,
+     "explanation": "长 5 宽 1 和长 3 宽 3 周长都是 12，面积 5 和 9 不同。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "三位数除以一位数，商可能是两位数。",
+     "answer": true,
+     "score": 2,
+     "explanation": "百位不够除时商是两位数，如 784÷8＝98。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "边长 4 分米的正方形，面积和周长相等。",
+     "answer": false,
+     "score": 2,
+     "explanation": "面积 16 平方分米、周长 16 分米，单位不同，不能比较。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的现象中，属于旋转的是（　）。",
+     "options": [
+      "拉开推拉门",
+      "电梯上升",
+      "风车转动"
+     ],
+     "answer": "风车转动",
+     "score": 2,
+     "explanation": "风车绕中心转动是旋转。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "用画“正”字的方法记录 18 张选票，要画（　）个完整的“正”字，再多画 3 笔。",
+     "options": [
+      "3",
+      "2",
+      "4"
+     ],
+     "answer": "3",
+     "score": 2,
+     "explanation": "一个“正”字表示 5，18 里面有 3 个 5 还多 3。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "一间卧室地面的面积大约是 15（　）。",
+     "options": [
+      "平方厘米",
+      "平方分米",
+      "平方米"
+     ],
+     "answer": "平方米",
+     "score": 2,
+     "explanation": "卧室地面比较大，用平方米。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "用 16 个边长 1 厘米的小正方形拼成一个长方形或正方形，周长最短的是（　）。",
+     "options": [
+      "每排 4 个，拼 4 排",
+      "每排 8 个，拼 2 排",
+      "每排 16 个，拼 1 排"
+     ],
+     "answer": "每排 4 个，拼 4 排",
+     "score": 2,
+     "explanation": "4×4 的正方形周长 16 厘米，8×2 是 20 厘米，16×1 是 34 厘米。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "784÷8 的商是（　）位数。",
+     "options": [
+      "一",
+      "两",
+      "三"
+     ],
+     "answer": "两",
+     "score": 2,
+     "explanation": "百位 7 比 8 小，看前两位，商是两位数（98）。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数（每空 2 分）：560÷8＝[0]；0.6＋0.4＝[1]；1.5－0.8＝[2]；900÷3＝[3]。",
+     "answers": [
+      [
+       "70"
+      ],
+      [
+       "1"
+      ],
+      [
+       "0.7"
+      ],
+      [
+       "300"
+      ]
+     ],
+     "score": 8,
+     "explanation": "56÷8＝7→70；0.6＋0.4＝1；1.5－0.8＝0.7；9÷3＝3→300。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：504÷4",
+     "answers": [
+      "126"
+     ],
+     "score": 3,
+     "explanation": "5÷4 商 1 余 1；10÷4 商 2 余 2；24÷4 商 6，商是 126。验算：126×4＝504。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：692÷6",
+     "answers": [
+      "115……2",
+      "115…2",
+      "115...2",
+      "115余2"
+     ],
+     "score": 3,
+     "explanation": "6÷6 商 1；9÷6 商 1 余 3；32÷6 商 5 余 2，得 115……2。验算：115×6＋2＝692。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：378÷9",
+     "answers": [
+      "42"
+     ],
+     "score": 3,
+     "explanation": "3 不够除 9，37÷9 商 4 余 1；18÷9 商 2，商是 42。验算：42×9＝378。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：4.6＋3.8",
+     "answers": [
+      "8.4"
+     ],
+     "score": 3,
+     "explanation": "小数点对齐：6＋8＝14 写 4 进 1，4＋3＋1＝8，得 8.4。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：10－6.3",
+     "answers": [
+      "3.7"
+     ],
+     "score": 3,
+     "explanation": "把 10 看成 10.0：10.0－6.3＝3.7。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：7.2－4.5",
+     "answers": [
+      "2.7"
+     ],
+     "score": 3,
+     "explanation": "十分位 2 不够减 5，退 1：12－5＝7，6－4＝2，得 2.7。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、看图填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "每个小方格的边长是 1 厘米。这个图形的周长是[0]厘米，面积是[1]平方厘米。",
+     "answers": [
+      [
+       "14"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "score": 8,
+     "explanation": "周长：把缺口的边移出去补成长 4 厘米、宽 3 厘米的长方形，（4＋3）×2＝14（厘米）；面积：数小方格，有 8 个，8 平方厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152 130\" width=\"152\" height=\"130\" font-family=\"sans-serif\"><rect width=\"152\" height=\"130\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"32\" y1=\"10\" x2=\"32\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"54\" y1=\"10\" x2=\"54\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"98\" y1=\"10\" x2=\"98\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"142\" y1=\"10\" x2=\"142\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"142\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"32\" x2=\"142\" y2=\"32\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"54\" x2=\"142\" y2=\"54\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"76\" x2=\"142\" y2=\"76\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"98\" x2=\"142\" y2=\"98\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"120\" x2=\"142\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><polygon points=\"32,32 76,32 76,76 120,76 120,98 32,98\" fill=\"#ffe0b2\" fill-opacity=\"0.7\" stroke=\"#333\" stroke-width=\"2.5\"/></svg>",
+     "id": "5-1"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "instruction": "只填得数。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一块长方形菜地长 9 米、宽 6 米，它的面积是多少平方米？",
+     "answers": [
+      "54"
+     ],
+     "score": 5,
+     "explanation": "9×6＝54（平方米）。",
+     "unit": "平方米",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "3 名同学一共折了 144 只纸鹤，平均每人折了多少只？",
+     "answers": [
+      "48"
+     ],
+     "score": 5,
+     "explanation": "144÷3＝48（只）。",
+     "unit": "只",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一本练习本 2.5 元，一支水笔 4.8 元。各买一样，付了 10 元，应找回多少元？",
+     "answers": [
+      "2.7"
+     ],
+     "score": 6,
+     "explanation": "先算一共用了 2.5＋4.8＝7.3（元），再算 10－7.3＝2.7（元）。",
+     "unit": "元",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "王叔叔家客厅地面长 6 米、宽 5 米，铺地面的防潮膜每平方米 8 元。铺满客厅地面要花多少元？",
+     "answers": [
+      "240"
+     ],
+     "score": 6,
+     "explanation": "先算面积 6×5＝30（平方米），再算 30×8＝240（元）。",
+     "unit": "元",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题；人物和情境是虚构的。",
+   "期末卷范围：全册六个单元（生活中的运动现象、除数是一位数的除法、长方形和正方形、图形的面积、数据的收集与整理、小数的初步认识）。",
+   "综合与实践“年、月、日的秘密”不是编号单元，本卷不出。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "NAS 原始物料/数学/三年级下册：三年级数学下册预习知识点",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3、symmove、div1、perim、cover、tally、decimal3、decimals）"
+  ]
+ }
+}

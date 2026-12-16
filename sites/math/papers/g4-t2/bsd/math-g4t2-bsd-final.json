@@ -1,0 +1,467 @@
+{
+ "id": "math-g4t2-bsd-final",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "bsd",
+ "kind": "final",
+ "title": "四年级下册 期末自测卷",
+ "minutes": 90,
+ "total": 100,
+ "meta": {
+  "notes": [
+   "期末卷考全册六个单元：小数的意义和加减法、认识三角形和四边形、小数乘法、观察物体、认识方程、数据的表示和分析。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ },
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "3.405 读作[0]。",
+     "answers": [
+      [
+       "三点四零五"
+      ]
+     ],
+     "score": 2,
+     "explanation": "小数部分一位一位地读：三点四零五。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "0.36 里面有[0]个 0.01。",
+     "answers": [
+      [
+       "36"
+      ]
+     ],
+     "score": 2,
+     "explanation": "0.36 是 36 个 0.01。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "把 6.8 的小数点向左移动两位是[0]。",
+     "answers": [
+      [
+       "0.068"
+      ]
+     ],
+     "score": 2,
+     "explanation": "6.8÷100＝0.068，位数不够用 0 补足。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "4.06×0.5＝[0]",
+     "answers": [
+      [
+       "2.03"
+      ]
+     ],
+     "score": 2,
+     "explanation": "406×5＝2030，因数一共 3 位小数：2.030＝2.03。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "三角形的内角和是[0]°，等边三角形的每个角是[1]°。",
+     "answers": [
+      [
+       "180"
+      ],
+      [
+       "60"
+      ]
+     ],
+     "score": 2,
+     "explanation": "180°÷3＝60°。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "一个等腰三角形的顶角是 40°，它的一个底角是[0]°。",
+     "answers": [
+      [
+       "70"
+      ]
+     ],
+     "score": 2,
+     "explanation": "(180°－40°)÷2＝70°。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "苹果每千克 a 元，买 3 千克需要[0]元。",
+     "answers": [
+      [
+       "3a",
+       "3×a",
+       "a×3"
+      ]
+     ],
+     "score": 2,
+     "explanation": "单价×数量：a×3＝3a。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "方程 3x＝27 的解是 x＝[0]。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "score": 2,
+     "explanation": "两边同时除以 3：x＝9。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "当 a＝4 时，5a－6＝[0]。",
+     "answers": [
+      [
+       "14"
+      ]
+     ],
+     "score": 2,
+     "explanation": "5×4－6＝20－6＝14。",
+     "id": "1-9"
+    },
+    {
+     "type": "fill",
+     "text": "站在一个地方观察一个长方体，最多能同时看到它的[0]个面。",
+     "answers": [
+      [
+       "3",
+       "三"
+      ]
+     ],
+     "score": 2,
+     "explanation": "相对的两个面不能同时看到，最多看到 3 个面。",
+     "id": "1-10"
+    },
+    {
+     "type": "fill",
+     "text": "5、8、11 这三个数的平均数是[0]。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "(5＋8＋11)÷3＝24÷3＝8。",
+     "id": "1-11"
+    },
+    {
+     "type": "fill",
+     "text": "要表示一个病人一天的体温变化情况，选用[0]统计图比较合适。",
+     "answers": [
+      [
+       "折线"
+      ]
+     ],
+     "score": 2,
+     "explanation": "表示变化情况，用折线统计图。",
+     "id": "1-12"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "在小数的末尾添上 0 或去掉 0，小数的大小不变。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这是小数的性质。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "钝角三角形中可以有两个钝角。",
+     "answer": false,
+     "score": 2,
+     "explanation": "两个钝角的和就超过 180°了，三角形中最多有一个钝角。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "x＋5 是方程。",
+     "answer": false,
+     "score": 2,
+     "explanation": "x＋5 不是等式，不是方程。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "4.5×0.99 的积大于 4.5。",
+     "answer": false,
+     "score": 2,
+     "explanation": "0.99 比 1 小，积比 4.5 小。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "平均数能反映一组数据的整体水平。",
+     "answer": true,
+     "score": 2,
+     "explanation": "平均数代表一组数据的一般水平。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "0.7 和 0.70 相比，（　）。",
+     "options": [
+      "大小相等，计数单位相同",
+      "大小相等，计数单位不同",
+      "大小不等"
+     ],
+     "answer": "大小相等，计数单位不同",
+     "score": 2,
+     "explanation": "0.7＝0.70；0.7 的计数单位是 0.1，0.70 的计数单位是 0.01。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面是方程的是（　）。",
+     "options": [
+      "5x＞20",
+      "5＋20＝25",
+      "5x＝20"
+     ],
+     "answer": "5x＝20",
+     "score": 2,
+     "explanation": "含有未知数的等式才是方程。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个三角形的三个角分别是 30°、60°、90°，它是（　）三角形。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角"
+     ],
+     "answer": "直角",
+     "score": 2,
+     "explanation": "有一个角是 90°，是直角三角形。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "左边的立体图形用 5 个小正方体搭成：前排左边 1 个；后排从左到右分别是 1 个、2 个（叠起来）、1 个。从上面看到的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 2,
+     "explanation": "从上面看：后排 3 个（在上面一行），前排只有左边 1 个（在下面一行左边）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 161\" width=\"508\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,33.6 94.2,12 130.2,12 108.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,69.6 108.6,33.6 130.2,12 130.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,69.6 130.2,48 166.2,48 144.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,105.6 144.6,69.6 166.2,48 166.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"208.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"232.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"184.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"184.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"220.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"292.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"316.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"340.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"292.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"328.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"424.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"424.6\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"448.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"400.6\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"436.6\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面算式中，积最大的是（　）。",
+     "options": [
+      "0.6×0.6",
+      "0.6×6",
+      "6×0.06"
+     ],
+     "answer": "0.6×6",
+     "score": 2,
+     "explanation": "0.6×0.6＝0.36，0.6×6＝3.6，6×0.06＝0.36。",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "如果 2x＋5＝15，那么 x＝（　）。",
+     "options": [
+      "5",
+      "10",
+      "20"
+     ],
+     "answer": "5",
+     "score": 2,
+     "explanation": "2x＝15－5＝10，x＝10÷2＝5。",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数：0.7＋0.33＝[0]　2－1.25＝[1]　0.4×25＝[2]　0.06×5＝[3]",
+     "answers": [
+      [
+       "1.03"
+      ],
+      [
+       "0.75"
+      ],
+      [
+       "10"
+      ],
+      [
+       "0.3"
+      ]
+     ],
+     "score": 4,
+     "explanation": "0.7＋0.33＝1.03；2－1.25＝0.75；0.4×25＝10；0.06×5＝0.30＝0.3。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：7.06＋12.8＝",
+     "answers": [
+      "19.86"
+     ],
+     "score": 4,
+     "explanation": "小数点对齐：7.06＋12.80＝19.86。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：3.5×0.24＝",
+     "answers": [
+      "0.84"
+     ],
+     "score": 4,
+     "explanation": "35×24＝840，三位小数：0.840＝0.84。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：15－7.35＝",
+     "answers": [
+      "7.65"
+     ],
+     "score": 4,
+     "explanation": "15 看作 15.00：15.00－7.35＝7.65。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：x－3.6＝4.4，x＝？",
+     "answers": [
+      "8",
+      "x=8"
+     ],
+     "score": 4,
+     "explanation": "两边同时加 3.6：x＝4.4＋3.6＝8。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：4x＋8＝36，x＝？",
+     "answers": [
+      "7",
+      "x=7"
+     ],
+     "score": 4,
+     "explanation": "两边同时减 8：4x＝28；两边同时除以 4：x＝7。",
+     "id": "4-6"
+    }
+   ]
+  },
+  {
+   "title": "五、看图解答",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "如图，求 ∠1 的度数。",
+     "answers": [
+      "50"
+     ],
+     "score": 5,
+     "explanation": "180°－55°－75°＝50°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 215 190\" width=\"215\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"40,170 175.542,170 138.029,30\" fill=\"#eef5fc\" stroke=\"#333\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"76.0578\" y=\"156.23\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">55°</text><text x=\"149.93\" y=\"155.347\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">75°</text><text x=\"130.413\" y=\"78.1929\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">∠1</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "看统计图：这天[0]的气温最高，从 8 时到 14 时气温一共上升了[1]℃。",
+     "answers": [
+      [
+       "14时",
+       "14"
+      ],
+      [
+       "10"
+      ]
+     ],
+     "score": 5,
+     "explanation": "14 时的点最高，是 22℃；22－12＝10（℃）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 285\" width=\"370\" height=\"285\" font-family=\"sans-serif\" font-size=\"16\"><text x=\"200\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">某地一天的气温变化</text><text x=\"20\" y=\"38\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\">单位：℃</text><line x1=\"60\" y1=\"262\" x2=\"350\" y2=\"262\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"266\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"60\" y1=\"228.667\" x2=\"350\" y2=\"228.667\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"232.667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"60\" y1=\"195.333\" x2=\"350\" y2=\"195.333\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"199.333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">8</text><line x1=\"60\" y1=\"162\" x2=\"350\" y2=\"162\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"166\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">12</text><line x1=\"60\" y1=\"128.667\" x2=\"350\" y2=\"128.667\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"132.667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">16</text><line x1=\"60\" y1=\"95.3333\" x2=\"350\" y2=\"95.3333\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"99.3333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"60\" y1=\"62\" x2=\"350\" y2=\"62\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"66\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">24</text><line x1=\"60\" y1=\"262\" x2=\"60\" y2=\"57\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"262\" x2=\"350\" y2=\"262\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"93.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">8时</text><text x=\"149.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">10时</text><text x=\"205.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">12时</text><text x=\"261.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">14时</text><text x=\"317.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">16时</text><polyline points=\"93.6,162 149.6,128.667 205.6,95.3333 261.6,78.6667 317.6,112\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"93.6\" cy=\"162\" r=\"4\" fill=\"#c0392b\"/><text x=\"93.6\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">12</text><circle cx=\"149.6\" cy=\"128.667\" r=\"4\" fill=\"#c0392b\"/><text x=\"149.6\" y=\"119.667\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">16</text><circle cx=\"205.6\" cy=\"95.3333\" r=\"4\" fill=\"#c0392b\"/><text x=\"205.6\" y=\"86.3333\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">20</text><circle cx=\"261.6\" cy=\"78.6667\" r=\"4\" fill=\"#c0392b\"/><text x=\"261.6\" y=\"69.6667\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">22</text><circle cx=\"317.6\" cy=\"112\" r=\"4\" fill=\"#c0392b\"/><text x=\"317.6\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">18</text></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "学校买 6 个同样的足球，付了 300 元，找回 18 元。每个足球多少元？（可以列方程解）",
+     "answers": [
+      "47"
+     ],
+     "score": 5,
+     "explanation": "设每个 x 元：6x＋18＝300，6x＝282，x＝47。",
+     "unit": "元",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "每米布 12.5 元，买 3.2 米需要多少元？",
+     "answers": [
+      "40"
+     ],
+     "score": 5,
+     "explanation": "12.5×3.2＝40（元）。",
+     "unit": "元",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "小亮四次数学测验的成绩是 92、88、95、89 分，他的平均成绩是多少分？",
+     "answers": [
+      "91"
+     ],
+     "score": 5,
+     "explanation": "(92＋88＋95＋89)÷4＝364÷4＝91（分）。",
+     "unit": "分",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "小红买一本笔记本 6.5 元，一支笔 3.85 元，付了 20 元，应找回多少元？",
+     "answers": [
+      "9.65"
+     ],
+     "score": 5,
+     "explanation": "20－6.5－3.85＝20－10.35＝9.65（元）。",
+     "unit": "元",
+     "id": "6-4"
+    }
+   ]
+  }
+ ]
+}

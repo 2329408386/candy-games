@@ -1,0 +1,291 @@
+{
+ "id": "math-g5t2-rj-u1",
+ "subject": "math",
+ "term": "g5-t2",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 1,
+ "title": "五年级下册 第一单元 自测卷",
+ "unitName": "观察物体（三）",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "要确定一个组合体的形状，一般要从[0]个方向观察；只根据从一个方向看到的图形，[1]确定组合体的形状。（第二空填“能”或“不能”）",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "不能"
+      ]
+     ],
+     "score": 4,
+     "explanation": "一般从前面、左面、上面三个方向观察；一个方向看到的图形，可以由很多种组合体得到。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "从上面看一个组合体，每格里的数表示这个位置的小正方体个数。这个组合体一共有[0]个小正方体。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "score": 3,
+     "explanation": "把各格的数加起来：2＋1＋3＋1＋2＝9（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 100\" width=\"110\" height=\"100\"><rect x=\"10\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"25\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">2</text><text x=\"55\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"85\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">3</text><text x=\"25\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"55\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">2</text><text x=\"55\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">（前）</text></svg>",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "上一题的组合体，从前面看到[0]个正方形，从左面看到[1]个正方形。",
+     "answers": [
+      [
+       "7"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "从前面看每一列取最高的：2、2、3，共 7 个；从左面看后排最高 3、前排最高 2，共 5 个。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个组合体从上面看是 2×2 的正方形，从前面看左列 2 层、右列 1 层。这个组合体最少用[0]个小正方体，最多用[1]个。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 4,
+     "explanation": "上面看有 4 个位置，各至少 1 个；左列的前后两个位置至少一个是 2 层：最少 4＋1＝5，最多 4＋2＝6。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个组合体从前面看是一行 3 个正方形，从左面看只有 1 个正方形。这个组合体由[0]个小正方体组成。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "score": 3,
+     "explanation": "从左面看只有 1 个，说明只有一排、一层；从前面看有 3 个，所以是一行 3 个。",
+     "id": "1-5"
+    }
+   ]
+  },
+  {
+   "title": "二、判断。（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "从前面看到的图形相同的组合体，用的小正方体个数一定相同。",
+     "answer": false,
+     "score": 2.5,
+     "explanation": "后面还可能藏着小正方体，个数不一定相同。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "知道从上面看到的图形和每个位置摆的个数，就能确定这个组合体。",
+     "answer": true,
+     "score": 2.5,
+     "explanation": "每个位置摆几个都知道了，组合体就确定了。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "从前面、左面、上面看到的图形都相同的组合体，只能是 1 个小正方体。",
+     "answer": false,
+     "score": 2.5,
+     "explanation": "比如 8 个小正方体搭成的大正方体，三个方向看到的都是 2×2 的正方形。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个组合体从左面看是 2 个正方形上下叠放，说明它最高有 2 层。",
+     "answer": true,
+     "score": 2.5,
+     "explanation": "从左面看能看出最高的层数。",
+     "id": "2-4"
+    }
+   ]
+  },
+  {
+   "title": "三、看图选择。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "一个组合体从前面、左面、上面看到的图形如下。这个组合体是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "③",
+     "score": 4,
+     "explanation": "从上面看后排 3 格、前排只有左边 1 格；从前面看中间一列高 2 层；从左面看后排高 2 层。只有 ③ 三个方向都对得上。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 514 197.2\" width=\"514\" height=\"197.2\"><g transform=\"translate(0,0)\"><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">前面</text><rect x=\"125\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"145\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">左面</text><rect x=\"205\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"245\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"235\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">上面</text></g><g transform=\"translate(0,86)\"><polygon points=\"27,43.6 39,34 63,34 51,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,67.6 63,58 63,34 51,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"27,67.6 51,67.6 51,43.6 27,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,43.6 63,34 87,34 75,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,67.6 87,58 87,34 75,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,67.6 75,67.6 75,43.6 51,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,43.6 87,34 111,34 99,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"99,67.6 111,58 111,34 99,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,67.6 99,67.6 99,43.6 75,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,19.6 63,10 87,10 75,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,43.6 87,34 87,10 75,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,43.6 75,43.6 75,19.6 51,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"39,53.2 51,43.6 75,43.6 63,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"63,77.2 75,67.6 75,43.6 63,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"39,77.2 63,77.2 63,53.2 39,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"63\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><polygon points=\"153,43.6 165,34 189,34 177,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,67.6 189,58 189,34 177,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"153,67.6 177,67.6 177,43.6 153,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,43.6 189,34 213,34 201,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,67.6 213,58 213,34 201,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,67.6 201,67.6 201,43.6 177,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,43.6 213,34 237,34 225,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"225,67.6 237,58 237,34 225,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,67.6 225,67.6 225,43.6 201,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,19.6 213,10 237,10 225,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"225,43.6 237,34 237,10 225,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,43.6 225,43.6 225,19.6 201,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"141,53.2 153,43.6 177,43.6 165,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"165,77.2 177,67.6 177,43.6 165,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"141,77.2 165,77.2 165,53.2 141,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"189\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><polygon points=\"279,43.6 291,34 315,34 303,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,67.6 315,58 315,34 303,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"279,67.6 303,67.6 303,43.6 279,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,43.6 315,34 339,34 327,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,67.6 339,58 339,34 327,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,67.6 327,67.6 327,43.6 303,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,43.6 339,34 363,34 351,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"351,67.6 363,58 363,34 351,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,67.6 351,67.6 351,43.6 327,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,19.6 315,10 339,10 327,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,43.6 339,34 339,10 327,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,43.6 327,43.6 327,19.6 303,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"267,53.2 279,43.6 303,43.6 291,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"291,77.2 303,67.6 303,43.6 291,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"267,77.2 291,77.2 291,53.2 267,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"315\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><polygon points=\"405,43.6 417,34 441,34 429,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,67.6 441,58 441,34 429,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"405,67.6 429,67.6 429,43.6 405,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,43.6 441,34 465,34 453,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,67.6 465,58 465,34 453,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,67.6 453,67.6 453,43.6 429,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,43.6 465,34 489,34 477,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"477,67.6 489,58 489,34 477,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,67.6 477,67.6 477,43.6 453,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,19.6 441,10 465,10 453,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,43.6 465,34 465,10 453,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,43.6 453,43.6 453,19.6 429,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"441,53.2 453,43.6 477,43.6 465,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"465,77.2 477,67.6 477,43.6 465,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"441,77.2 465,77.2 465,53.2 441,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"441\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></g></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "从上面看一个组合体，格里的数表示这个位置的小正方体个数（同第一大题第 2 题）。从前面看到的图形是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "③",
+     "score": 4,
+     "explanation": "从前面看，每一列取前后两格中较大的数：左列 2、中列 2、右列 3。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 206\" width=\"390\" height=\"206\"><g transform=\"translate(0,0)\"><rect x=\"10\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"25\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">2</text><text x=\"55\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"85\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">3</text><text x=\"25\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"55\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">2</text><text x=\"55\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">（前）</text></g><g transform=\"translate(0,106)\"><rect x=\"45\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"45\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><rect x=\"105\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"105\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"105\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"135\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><rect x=\"205\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"245\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"245\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"245\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"235\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><rect x=\"305\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"345\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"345\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"305\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"325\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"345\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"335\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></g></svg>",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "上一题的组合体，从左面看到的图形是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "②",
+     "score": 4,
+     "explanation": "从左面看，后排（画在左边）取后排最大的数 3，前排（画在右边）取前排最大的数 2。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 100\" width=\"330\" height=\"100\"><rect x=\"25\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"45\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><rect x=\"105\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"105\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"105\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"125\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><rect x=\"185\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"185\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"185\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"205\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><rect x=\"265\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"285\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"265\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"265\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"285\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></svg>",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个组合体从前面看和从左面看到的图形如下。这个组合体可能是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "②",
+     "score": 4,
+     "explanation": "从前面看右列高 2 层，从左面看前排高 2 层，所以右列前排要有 2 层，只有 ② 符合。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 514 197.2\" width=\"514\" height=\"197.2\"><g transform=\"translate(0,0)\"><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">前面</text><rect x=\"145\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"145\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">左面</text></g><g transform=\"translate(0,86)\"><polygon points=\"27,43.6 39,34 63,34 51,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,67.6 63,58 63,34 51,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"27,67.6 51,67.6 51,43.6 27,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,43.6 63,34 87,34 75,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,67.6 87,58 87,34 75,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,67.6 75,67.6 75,43.6 51,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,43.6 87,34 111,34 99,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"99,67.6 111,58 111,34 99,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,67.6 99,67.6 99,43.6 75,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,19.6 87,10 111,10 99,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"99,43.6 111,34 111,10 99,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,43.6 99,43.6 99,19.6 75,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"15,53.2 27,43.6 51,43.6 39,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"39,77.2 51,67.6 51,43.6 39,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"15,77.2 39,77.2 39,53.2 15,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"63\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><polygon points=\"153,43.6 165,34 189,34 177,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,67.6 189,58 189,34 177,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"153,67.6 177,67.6 177,43.6 153,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,43.6 189,34 213,34 201,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,67.6 213,58 213,34 201,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,67.6 201,67.6 201,43.6 177,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,43.6 213,34 237,34 225,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"225,67.6 237,58 237,34 225,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,67.6 225,67.6 225,43.6 201,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,53.2 201,43.6 225,43.6 213,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"213,77.2 225,67.6 225,43.6 213,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,77.2 213,77.2 213,53.2 189,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,29.2 201,19.6 225,19.6 213,29.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"213,53.2 225,43.6 225,19.6 213,29.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,53.2 213,53.2 213,29.2 189,29.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"189\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><polygon points=\"279,43.6 291,34 315,34 303,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,67.6 315,58 315,34 303,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"279,67.6 303,67.6 303,43.6 279,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,43.6 315,34 339,34 327,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,67.6 339,58 339,34 327,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,67.6 327,67.6 327,43.6 303,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,43.6 339,34 363,34 351,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"351,67.6 363,58 363,34 351,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,67.6 351,67.6 351,43.6 327,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"279,19.6 291,10 315,10 303,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,43.6 315,34 315,10 303,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"279,43.6 303,43.6 303,19.6 279,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"315,53.2 327,43.6 351,43.6 339,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"339,77.2 351,67.6 351,43.6 339,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"315,77.2 339,77.2 339,53.2 315,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"315\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><polygon points=\"405,43.6 417,34 441,34 429,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,67.6 441,58 441,34 429,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"405,67.6 429,67.6 429,43.6 405,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,43.6 441,34 465,34 453,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,67.6 465,58 465,34 453,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,67.6 453,67.6 453,43.6 429,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,43.6 465,34 489,34 477,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"477,67.6 489,58 489,34 477,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,67.6 477,67.6 477,43.6 453,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"393,53.2 405,43.6 429,43.6 417,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"417,77.2 429,67.6 429,43.6 417,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"393,77.2 417,77.2 417,53.2 393,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"417,53.2 429,43.6 453,43.6 441,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"441,77.2 453,67.6 453,43.6 441,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"417,77.2 441,77.2 441,53.2 417,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"417,29.2 429,19.6 453,19.6 441,29.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"441,53.2 453,43.6 453,19.6 441,29.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"417,53.2 441,53.2 441,29.2 417,29.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"441\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></g></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的组合体中，从前面看到的图形是下图的是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "②",
+     "score": 4,
+     "explanation": "从前面看：中间一列 2 层，左右两列各 1 层。② 的中间一列前排有 2 层。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 514 197.2\" width=\"514\" height=\"197.2\"><g transform=\"translate(0,0)\"><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">前面</text></g><g transform=\"translate(0,86)\"><polygon points=\"27,43.6 39,34 63,34 51,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,67.6 63,58 63,34 51,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"27,67.6 51,67.6 51,43.6 27,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,43.6 63,34 87,34 75,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,67.6 87,58 87,34 75,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"51,67.6 75,67.6 75,43.6 51,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,43.6 87,34 111,34 99,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"99,67.6 111,58 111,34 99,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,67.6 99,67.6 99,43.6 75,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,19.6 87,10 111,10 99,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"99,43.6 111,34 111,10 99,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"75,43.6 99,43.6 99,19.6 75,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"15,53.2 27,43.6 51,43.6 39,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"39,77.2 51,67.6 51,43.6 39,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"15,77.2 39,77.2 39,53.2 15,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"63,53.2 75,43.6 99,43.6 87,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"87,77.2 99,67.6 99,43.6 87,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"63,77.2 87,77.2 87,53.2 63,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"63\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><polygon points=\"153,43.6 165,34 189,34 177,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,67.6 189,58 189,34 177,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"153,67.6 177,67.6 177,43.6 153,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,43.6 189,34 213,34 201,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"201,67.6 213,58 213,34 201,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"177,67.6 201,67.6 201,43.6 177,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"141,53.2 153,43.6 177,43.6 165,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"165,77.2 177,67.6 177,43.6 165,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"141,77.2 165,77.2 165,53.2 141,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"165,53.2 177,43.6 201,43.6 189,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,77.2 201,67.6 201,43.6 189,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"165,77.2 189,77.2 189,53.2 165,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,53.2 201,43.6 225,43.6 213,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"213,77.2 225,67.6 225,43.6 213,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,77.2 213,77.2 213,53.2 189,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"165,29.2 177,19.6 201,19.6 189,29.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"189,53.2 201,43.6 201,19.6 189,29.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"165,53.2 189,53.2 189,29.2 165,29.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"189\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><polygon points=\"279,43.6 291,34 315,34 303,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,67.6 315,58 315,34 303,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"279,67.6 303,67.6 303,43.6 279,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,43.6 315,34 339,34 327,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,67.6 339,58 339,34 327,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,67.6 327,67.6 327,43.6 303,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,43.6 339,34 363,34 351,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"351,67.6 363,58 363,34 351,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"327,67.6 351,67.6 351,43.6 327,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"279,19.6 291,10 315,10 303,19.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"303,43.6 315,34 315,10 303,19.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"279,43.6 303,43.6 303,19.6 279,19.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"267,53.2 279,43.6 303,43.6 291,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"291,77.2 303,67.6 303,43.6 291,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"267,77.2 291,77.2 291,53.2 267,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"315\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><polygon points=\"405,43.6 417,34 441,34 429,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,67.6 441,58 441,34 429,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"405,67.6 429,67.6 429,43.6 405,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,43.6 441,34 465,34 453,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,67.6 465,58 465,34 453,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"429,67.6 453,67.6 453,43.6 429,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,43.6 465,34 489,34 477,43.6\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"477,67.6 489,58 489,34 477,43.6\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"453,67.6 477,67.6 477,43.6 453,43.6\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"441,53.2 453,43.6 477,43.6 465,53.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"465,77.2 477,67.6 477,43.6 465,53.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"441,77.2 465,77.2 465,53.2 441,53.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"441\" y=\"101.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></g></svg>",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、解决问题。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一个组合体从前面和上面看到的图形如下。搭这个组合体最多要用几个小正方体？",
+     "answers": [
+      "8"
+     ],
+     "score": 8,
+     "explanation": "上面看有 6 个位置；前面看右列高 2 层，右列前后两个位置最多都摆 2 层：6＋2＝8（个）。",
+     "unit": "个",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 80\" width=\"210\" height=\"80\"><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">前面</text><rect x=\"125\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"165\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"165\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"155\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">上面</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "上一题的组合体，最少要用几个小正方体？",
+     "answers": [
+      "7"
+     ],
+     "score": 8,
+     "explanation": "右列前后两个位置只要一个是 2 层：6＋1＝7（个）。",
+     "unit": "个",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个组合体从前面和左面看到的图形如下。搭这个组合体最少要用几个小正方体？",
+     "answers": [
+      "4"
+     ],
+     "score": 8,
+     "explanation": "前面看左列 2 层，左面看后排（左边那列）2 层，在左列后排摆 2 层；再在前排中间、前排右边各摆 1 个，前面看三列都有、左面看前排也有：2＋1＋1＝4（个）。",
+     "unit": "个",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 80\" width=\"190\" height=\"80\"><rect x=\"25\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">前面</text><rect x=\"125\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"145\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">左面</text></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "上一题的组合体，最多要用几个小正方体？",
+     "answers": [
+      "7"
+     ],
+     "score": 8,
+     "explanation": "两排三列 6 个位置都摆：左列后排 2 层，其他位置最多 1 层：2＋5＝7（个）。",
+     "unit": "个",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个组合体从前面、左面、上面看到的图形如下。这个组合体由几个小正方体组成？",
+     "answers": [
+      "6"
+     ],
+     "score": 10,
+     "explanation": "上面看：后排 3 格、前排左右 2 格，共 5 个位置；前面看左列 2 层，左面看后排 2 层，所以左列后排是 2 层：5＋1＝6（个）。",
+     "unit": "个",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 80\" width=\"290\" height=\"80\"><rect x=\"25\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"45\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"25\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">前面</text><rect x=\"125\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"145\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">左面</text><rect x=\"205\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"245\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"225\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"245\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"235\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">上面</text></svg>",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "第一大题第 2 题的组合体有 9 个小正方体。至少还要添几个小正方体，才能搭成一个长、宽、高都是 3 个小正方体的大正方体？",
+     "answers": [
+      "18"
+     ],
+     "score": 10,
+     "explanation": "大正方体要 3×3×3＝27（个），27－9＝18（个）。",
+     "unit": "个",
+     "id": "4-6"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "立体图按斜二测画法：看得到前面、上面和右面；从左面看时，后排在左、前排在右；俯视图前排在下。",
+   "最多、最少个数和“只有一种搭法”都由 gen 脚本枚举 2 排 3 列、每格 0～3 层的全部摆法核对。"
+  ],
+  "sources": [
+   "NAS：五年级下册数学期末复习必备（人教）",
+   "sites/math/banks/views.json（观察组合体游戏题库，画法约定相同）",
+   "人教版五年级下册第一单元 观察物体（三）：根据从不同方向看到的图形还原、搭建组合体（自编题）"
+  ]
+ }
+}

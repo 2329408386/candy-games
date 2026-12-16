@@ -1,0 +1,441 @@
+{
+ "id": "math-g4t1-rj-u2",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "角的度量",
+ "title": "四年级上册 第二单元 角的度量 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "从一点引出两条[0]所组成的图形叫作角，这个点叫作角的[1]。",
+     "answers": [
+      [
+       "射线"
+      ],
+      [
+       "顶点"
+      ]
+     ],
+     "explanation": "角由一个顶点和两条边组成，两条边都是从顶点引出的射线。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 2,
+     "text": "1 周角＝[0]平角＝[1]直角。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "explanation": "周角是 360°，平角是 180°，直角是 90°：360÷180＝2，360÷90＝4。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "计量角的大小用[0]作单位，用符号“[1]”表示。",
+     "answers": [
+      [
+       "度"
+      ],
+      [
+       "°"
+      ]
+     ],
+     "explanation": "角的计量单位是度，1 度记作 1°。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 4,
+     "text": "钟面上 3 时整，时针和分针所成的角是[0]°，是[1]角；6 时整，时针和分针所成的角是[2]°，是[3]角。",
+     "answers": [
+      [
+       "90"
+      ],
+      [
+       "直"
+      ],
+      [
+       "180"
+      ],
+      [
+       "平"
+      ]
+     ],
+     "explanation": "钟面上相邻两个数之间是 360°÷12＝30°。3 时整两针相隔 3 格，3×30°＝90°，是直角；6 时整相隔 6 格，6×30°＝180°，是平角。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "钟面上 2 时整，时针和分针所成的较小的角是[0]°。",
+     "answers": [
+      [
+       "60"
+      ]
+     ],
+     "explanation": "相隔 2 格，2×30°＝60°。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "用一副三角尺拼角：45°＋60°＝[0]°；90°＋45°＝[1]°。",
+     "answers": [
+      [
+       "105"
+      ],
+      [
+       "135"
+      ]
+     ],
+     "explanation": "把两个角的度数相加即可。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "大于 90° 而小于 180° 的角叫作[0]角；[1]° 的角叫作周角。",
+     "answers": [
+      [
+       "钝"
+      ],
+      [
+       "360"
+      ]
+     ],
+     "explanation": "按度数分：锐角小于 90°，直角等于 90°，钝角在 90° 和 180° 之间，平角 180°，周角 360°。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "score": 2,
+     "text": "把一个平角平均分成 3 份，每份是[0]°，是[1]角。",
+     "answers": [
+      [
+       "60"
+      ],
+      [
+       "锐"
+      ]
+     ],
+     "explanation": "180°÷3＝60°，60° 小于 90°，是锐角。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q9",
+     "type": "judge",
+     "score": 2,
+     "prompt": "角的两条边画得越长，角就越大。",
+     "answer": false,
+     "explanation": "角的大小只和两条边张开的程度有关，和边的长短无关。"
+    },
+    {
+     "id": "q10",
+     "type": "judge",
+     "score": 2,
+     "prompt": "平角就是一条直线。",
+     "answer": false,
+     "explanation": "平角有一个顶点和两条边，只是两条边成一条直线，它是角，不是直线。"
+    },
+    {
+     "id": "q11",
+     "type": "judge",
+     "score": 2,
+     "prompt": "钝角一定比直角大。",
+     "answer": true,
+     "explanation": "钝角大于 90°，直角等于 90°，所以钝角一定比直角大。"
+    },
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "用放大 5 倍的放大镜看一个 15° 的角，看到的角是 75°。",
+     "answer": false,
+     "explanation": "放大镜只把边放大，两条边张开的程度不变，看到的还是 15°。"
+    },
+    {
+     "id": "q13",
+     "type": "judge",
+     "score": 2,
+     "prompt": "两个锐角的和一定是钝角。",
+     "answer": false,
+     "explanation": "例如 30°＋40°＝70°，还是锐角。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q14",
+     "type": "choice",
+     "score": 2,
+     "prompt": "下面的角中，（　）是钝角。",
+     "options": [
+      "89°",
+      "90°",
+      "145°",
+      "180°"
+     ],
+     "answer": "145°",
+     "explanation": "145° 大于 90° 而小于 180°，是钝角。"
+    },
+    {
+     "id": "q15",
+     "type": "choice",
+     "score": 2,
+     "prompt": "用一副三角尺的两个角拼角，不能拼出的是（　）。",
+     "options": [
+      "75°",
+      "105°",
+      "120°",
+      "100°"
+     ],
+     "answer": "100°",
+     "explanation": "75°＝45°＋30°，105°＝45°＋60°，120°＝90°＋30°，100° 拼不出来。"
+    },
+    {
+     "id": "q16",
+     "type": "choice",
+     "score": 2,
+     "prompt": "9 时整，钟面上时针和分针所成的角是（　）。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角",
+      "平角"
+     ],
+     "answer": "直角",
+     "explanation": "相隔 3 格，3×30°＝90°，是直角。"
+    },
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "量角时，量角器的（　）要和角的顶点重合。",
+     "options": [
+      "中心",
+      "0° 刻度线",
+      "内圈刻度",
+      "外圈刻度"
+     ],
+     "answer": "中心",
+     "explanation": "量角器的中心和角的顶点重合，0° 刻度线和角的一条边重合。"
+    },
+    {
+     "id": "q18",
+     "type": "choice",
+     "score": 2,
+     "prompt": "从 3 时到 3 时 15 分，分针旋转了（　）。",
+     "options": [
+      "15°",
+      "45°",
+      "90°",
+      "180°"
+     ],
+     "answer": "90°",
+     "explanation": "分针 15 分钟走了 3 个大格，3×30°＝90°。"
+    }
+   ]
+  },
+  {
+   "title": "四、量一量",
+   "instruction": "读出量角器上∠AOB 的度数，并说出它是什么角。",
+   "items": [
+    {
+     "id": "q19",
+     "type": "fill",
+     "score": 5,
+     "text": "∠AOB＝[0]°，它是[1]角。",
+     "answers": [
+      [
+       "40"
+      ],
+      [
+       "锐"
+      ]
+     ],
+     "explanation": "边 OA 对着右边的 0° 刻度线，就读内圈：OB 对着 40，∠AOB＝40°，是锐角。先估一估是锐角还是钝角，就不会读成另一圈的 140°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" width=\"440\" height=\"245\" font-family=\"sans-serif\" font-size=\"14\"><path d=\"M50,215 A170,170 0 0 1 390,215 Z\" fill=\"#eef5ff\" stroke=\"#36c\" stroke-width=\"1.5\"/><line x1=\"390.0\" y1=\"215.0\" x2=\"376.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"389.4\" y1=\"200.2\" x2=\"382.4\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"387.4\" y1=\"185.5\" x2=\"373.6\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"384.2\" y1=\"171.0\" x2=\"377.4\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"379.7\" y1=\"156.9\" x2=\"366.6\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"374.1\" y1=\"143.2\" x2=\"367.7\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"367.2\" y1=\"130.0\" x2=\"355.1\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"359.3\" y1=\"117.5\" x2=\"353.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"350.2\" y1=\"105.7\" x2=\"339.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"340.2\" y1=\"94.8\" x2=\"335.3\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"329.3\" y1=\"84.8\" x2=\"320.3\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"317.5\" y1=\"75.7\" x2=\"313.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"305.0\" y1=\"67.8\" x2=\"298.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"291.8\" y1=\"60.9\" x2=\"288.9\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"278.1\" y1=\"55.3\" x2=\"273.4\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"50.8\" x2=\"262.2\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"249.5\" y1=\"47.6\" x2=\"247.1\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"234.8\" y1=\"45.6\" x2=\"234.2\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"45.0\" x2=\"220.0\" y2=\"59.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"205.2\" y1=\"45.6\" x2=\"205.8\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"190.5\" y1=\"47.6\" x2=\"192.9\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"50.8\" x2=\"177.8\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"161.9\" y1=\"55.3\" x2=\"166.6\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"148.2\" y1=\"60.9\" x2=\"151.1\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"135.0\" y1=\"67.8\" x2=\"142.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"122.5\" y1=\"75.7\" x2=\"126.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"110.7\" y1=\"84.8\" x2=\"119.7\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"99.8\" y1=\"94.8\" x2=\"104.7\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"89.8\" y1=\"105.7\" x2=\"100.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"80.7\" y1=\"117.5\" x2=\"86.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"72.8\" y1=\"130.0\" x2=\"84.9\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"65.9\" y1=\"143.2\" x2=\"72.3\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"60.3\" y1=\"156.9\" x2=\"73.4\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"55.8\" y1=\"171.0\" x2=\"62.6\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"52.6\" y1=\"185.5\" x2=\"66.4\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.6\" y1=\"200.2\" x2=\"57.6\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"64.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><text x=\"364.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">180</text><text x=\"344.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">0</text><text x=\"361.8\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">170</text><text x=\"342.1\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">10</text><text x=\"355.3\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">160</text><text x=\"336.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">20</text><text x=\"344.7\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">150</text><text x=\"327.4\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">30</text><text x=\"330.3\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">140</text><text x=\"315.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">40</text><text x=\"312.6\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">130</text><text x=\"299.7\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">50</text><text x=\"292.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">120</text><text x=\"282.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">60</text><text x=\"269.3\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">110</text><text x=\"262.4\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">70</text><text x=\"245.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">100</text><text x=\"241.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">80</text><text x=\"220.0\" y=\"75.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">90</text><text x=\"220.0\" y=\"95.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">90</text><text x=\"195.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">80</text><text x=\"198.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">100</text><text x=\"170.7\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">70</text><text x=\"177.6\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">110</text><text x=\"148.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">60</text><text x=\"158.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">120</text><text x=\"127.4\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">50</text><text x=\"140.3\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">130</text><text x=\"109.7\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">40</text><text x=\"125.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">140</text><text x=\"95.3\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">30</text><text x=\"112.6\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">150</text><text x=\"84.7\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">20</text><text x=\"103.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">160</text><text x=\"78.2\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">10</text><text x=\"97.9\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">170</text><text x=\"76.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">0</text><text x=\"96.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">180</text><circle cx=\"220.0\" cy=\"215.0\" r=\"3\" fill=\"#222\"/><line x1=\"220.0\" y1=\"215.0\" x2=\"408.0\" y2=\"215.0\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"418.0\" y=\"220.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">A</text><line x1=\"220.0\" y1=\"215.0\" x2=\"364.0\" y2=\"94.2\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"371.7\" y=\"92.7\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">B</text><text x=\"220.0\" y=\"235.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">O</text></svg>"
+    },
+    {
+     "id": "q20",
+     "type": "fill",
+     "score": 5,
+     "text": "∠AOB＝[0]°，它是[1]角。",
+     "answers": [
+      [
+       "125"
+      ],
+      [
+       "钝"
+      ]
+     ],
+     "explanation": "边 OA 对着左边的 0° 刻度线，就读外圈：OB 对着 125，∠AOB＝125°，是钝角。先估一估是锐角还是钝角，就不会读成另一圈的 55°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" width=\"440\" height=\"245\" font-family=\"sans-serif\" font-size=\"14\"><path d=\"M50,215 A170,170 0 0 1 390,215 Z\" fill=\"#eef5ff\" stroke=\"#36c\" stroke-width=\"1.5\"/><line x1=\"390.0\" y1=\"215.0\" x2=\"376.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"389.4\" y1=\"200.2\" x2=\"382.4\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"387.4\" y1=\"185.5\" x2=\"373.6\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"384.2\" y1=\"171.0\" x2=\"377.4\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"379.7\" y1=\"156.9\" x2=\"366.6\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"374.1\" y1=\"143.2\" x2=\"367.7\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"367.2\" y1=\"130.0\" x2=\"355.1\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"359.3\" y1=\"117.5\" x2=\"353.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"350.2\" y1=\"105.7\" x2=\"339.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"340.2\" y1=\"94.8\" x2=\"335.3\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"329.3\" y1=\"84.8\" x2=\"320.3\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"317.5\" y1=\"75.7\" x2=\"313.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"305.0\" y1=\"67.8\" x2=\"298.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"291.8\" y1=\"60.9\" x2=\"288.9\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"278.1\" y1=\"55.3\" x2=\"273.4\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"50.8\" x2=\"262.2\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"249.5\" y1=\"47.6\" x2=\"247.1\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"234.8\" y1=\"45.6\" x2=\"234.2\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"45.0\" x2=\"220.0\" y2=\"59.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"205.2\" y1=\"45.6\" x2=\"205.8\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"190.5\" y1=\"47.6\" x2=\"192.9\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"50.8\" x2=\"177.8\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"161.9\" y1=\"55.3\" x2=\"166.6\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"148.2\" y1=\"60.9\" x2=\"151.1\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"135.0\" y1=\"67.8\" x2=\"142.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"122.5\" y1=\"75.7\" x2=\"126.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"110.7\" y1=\"84.8\" x2=\"119.7\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"99.8\" y1=\"94.8\" x2=\"104.7\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"89.8\" y1=\"105.7\" x2=\"100.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"80.7\" y1=\"117.5\" x2=\"86.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"72.8\" y1=\"130.0\" x2=\"84.9\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"65.9\" y1=\"143.2\" x2=\"72.3\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"60.3\" y1=\"156.9\" x2=\"73.4\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"55.8\" y1=\"171.0\" x2=\"62.6\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"52.6\" y1=\"185.5\" x2=\"66.4\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.6\" y1=\"200.2\" x2=\"57.6\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"64.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><text x=\"364.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">180</text><text x=\"344.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">0</text><text x=\"361.8\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">170</text><text x=\"342.1\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">10</text><text x=\"355.3\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">160</text><text x=\"336.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">20</text><text x=\"344.7\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">150</text><text x=\"327.4\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">30</text><text x=\"330.3\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">140</text><text x=\"315.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">40</text><text x=\"312.6\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">130</text><text x=\"299.7\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">50</text><text x=\"292.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">120</text><text x=\"282.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">60</text><text x=\"269.3\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">110</text><text x=\"262.4\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">70</text><text x=\"245.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">100</text><text x=\"241.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">80</text><text x=\"220.0\" y=\"75.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">90</text><text x=\"220.0\" y=\"95.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">90</text><text x=\"195.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">80</text><text x=\"198.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">100</text><text x=\"170.7\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">70</text><text x=\"177.6\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">110</text><text x=\"148.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">60</text><text x=\"158.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">120</text><text x=\"127.4\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">50</text><text x=\"140.3\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">130</text><text x=\"109.7\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">40</text><text x=\"125.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">140</text><text x=\"95.3\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">30</text><text x=\"112.6\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">150</text><text x=\"84.7\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">20</text><text x=\"103.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">160</text><text x=\"78.2\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">10</text><text x=\"97.9\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">170</text><text x=\"76.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">0</text><text x=\"96.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">180</text><circle cx=\"220.0\" cy=\"215.0\" r=\"3\" fill=\"#222\"/><line x1=\"220.0\" y1=\"215.0\" x2=\"32.0\" y2=\"215.0\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"22.0\" y=\"220.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">A</text><line x1=\"220.0\" y1=\"215.0\" x2=\"327.8\" y2=\"61.0\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"333.6\" y=\"57.8\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">B</text><text x=\"220.0\" y=\"235.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">O</text></svg>"
+    },
+    {
+     "id": "q21",
+     "type": "fill",
+     "score": 5,
+     "text": "∠AOB＝[0]°，它是[1]角。",
+     "answers": [
+      [
+       "155"
+      ],
+      [
+       "钝"
+      ]
+     ],
+     "explanation": "边 OA 对着右边的 0° 刻度线，就读内圈：OB 对着 155，∠AOB＝155°，是钝角。先估一估是锐角还是钝角，就不会读成另一圈的 25°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" width=\"440\" height=\"245\" font-family=\"sans-serif\" font-size=\"14\"><path d=\"M50,215 A170,170 0 0 1 390,215 Z\" fill=\"#eef5ff\" stroke=\"#36c\" stroke-width=\"1.5\"/><line x1=\"390.0\" y1=\"215.0\" x2=\"376.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"389.4\" y1=\"200.2\" x2=\"382.4\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"387.4\" y1=\"185.5\" x2=\"373.6\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"384.2\" y1=\"171.0\" x2=\"377.4\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"379.7\" y1=\"156.9\" x2=\"366.6\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"374.1\" y1=\"143.2\" x2=\"367.7\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"367.2\" y1=\"130.0\" x2=\"355.1\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"359.3\" y1=\"117.5\" x2=\"353.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"350.2\" y1=\"105.7\" x2=\"339.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"340.2\" y1=\"94.8\" x2=\"335.3\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"329.3\" y1=\"84.8\" x2=\"320.3\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"317.5\" y1=\"75.7\" x2=\"313.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"305.0\" y1=\"67.8\" x2=\"298.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"291.8\" y1=\"60.9\" x2=\"288.9\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"278.1\" y1=\"55.3\" x2=\"273.4\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"50.8\" x2=\"262.2\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"249.5\" y1=\"47.6\" x2=\"247.1\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"234.8\" y1=\"45.6\" x2=\"234.2\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"45.0\" x2=\"220.0\" y2=\"59.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"205.2\" y1=\"45.6\" x2=\"205.8\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"190.5\" y1=\"47.6\" x2=\"192.9\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"50.8\" x2=\"177.8\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"161.9\" y1=\"55.3\" x2=\"166.6\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"148.2\" y1=\"60.9\" x2=\"151.1\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"135.0\" y1=\"67.8\" x2=\"142.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"122.5\" y1=\"75.7\" x2=\"126.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"110.7\" y1=\"84.8\" x2=\"119.7\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"99.8\" y1=\"94.8\" x2=\"104.7\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"89.8\" y1=\"105.7\" x2=\"100.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"80.7\" y1=\"117.5\" x2=\"86.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"72.8\" y1=\"130.0\" x2=\"84.9\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"65.9\" y1=\"143.2\" x2=\"72.3\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"60.3\" y1=\"156.9\" x2=\"73.4\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"55.8\" y1=\"171.0\" x2=\"62.6\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"52.6\" y1=\"185.5\" x2=\"66.4\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.6\" y1=\"200.2\" x2=\"57.6\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"64.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><text x=\"364.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">180</text><text x=\"344.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">0</text><text x=\"361.8\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">170</text><text x=\"342.1\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">10</text><text x=\"355.3\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">160</text><text x=\"336.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">20</text><text x=\"344.7\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">150</text><text x=\"327.4\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">30</text><text x=\"330.3\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">140</text><text x=\"315.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">40</text><text x=\"312.6\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">130</text><text x=\"299.7\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">50</text><text x=\"292.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">120</text><text x=\"282.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">60</text><text x=\"269.3\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">110</text><text x=\"262.4\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">70</text><text x=\"245.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">100</text><text x=\"241.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">80</text><text x=\"220.0\" y=\"75.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">90</text><text x=\"220.0\" y=\"95.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">90</text><text x=\"195.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">80</text><text x=\"198.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">100</text><text x=\"170.7\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">70</text><text x=\"177.6\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">110</text><text x=\"148.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">60</text><text x=\"158.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">120</text><text x=\"127.4\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">50</text><text x=\"140.3\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">130</text><text x=\"109.7\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">40</text><text x=\"125.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">140</text><text x=\"95.3\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">30</text><text x=\"112.6\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">150</text><text x=\"84.7\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">20</text><text x=\"103.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">160</text><text x=\"78.2\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">10</text><text x=\"97.9\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">170</text><text x=\"76.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">0</text><text x=\"96.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">180</text><circle cx=\"220.0\" cy=\"215.0\" r=\"3\" fill=\"#222\"/><line x1=\"220.0\" y1=\"215.0\" x2=\"408.0\" y2=\"215.0\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"418.0\" y=\"220.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">A</text><line x1=\"220.0\" y1=\"215.0\" x2=\"49.6\" y2=\"135.5\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"40.6\" y=\"136.3\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">B</text><text x=\"220.0\" y=\"235.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">O</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "五、算一算",
+   "instruction": "不用量角器，算出∠1 的度数（只填数）。",
+   "items": [
+    {
+     "id": "q22",
+     "type": "calc",
+     "score": 5,
+     "prompt": "图中∠1＝（　）°",
+     "answers": [
+      "130"
+     ],
+     "explanation": "∠1 和 50° 的角合起来是一个平角：180°－50°＝130°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\" width=\"320\" height=\"170\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"160.0\" y1=\"145.0\" x2=\"270.0\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"145.0\" x2=\"89.3\" y2=\"60.7\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"145.0\" x2=\"50.0\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M186.0,145.0 A26,26 0 0 0 143.3,125.1\" fill=\"none\" stroke=\"#d22\" stroke-width=\"1.5\"/><text x=\"181.1\" y=\"104.7\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d22\">∠1</text><path d=\"M138.1,119.0 A34,34 0 0 0 126.0,145.0\" fill=\"none\" stroke=\"#d22\" stroke-width=\"1.5\"/><text x=\"107.4\" y=\"125.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d22\">50°</text><circle cx=\"160.0\" cy=\"145.0\" r=\"3\" fill=\"#222\"/><text x=\"160.0\" y=\"165.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">O</text></svg>"
+    },
+    {
+     "id": "q23",
+     "type": "calc",
+     "score": 5,
+     "prompt": "图中∠1＝（　）°",
+     "answers": [
+      "55"
+     ],
+     "explanation": "∠1 和 35° 的角合起来是一个直角：90°－35°＝55°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\" width=\"320\" height=\"170\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"160.0\" y1=\"145.0\" x2=\"270.0\" y2=\"145.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"145.0\" x2=\"250.1\" y2=\"81.9\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"145.0\" x2=\"160.0\" y2=\"35.0\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M186.0,145.0 A26,26 0 0 0 181.3,130.1\" fill=\"none\" stroke=\"#d22\" stroke-width=\"1.5\"/><text x=\"207.7\" y=\"135.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d22\">35°</text><path d=\"M187.9,125.5 A34,34 0 0 0 160.0,111.0\" fill=\"none\" stroke=\"#d22\" stroke-width=\"1.5\"/><text x=\"186.8\" y=\"98.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d22\">∠1</text><circle cx=\"160.0\" cy=\"145.0\" r=\"3\" fill=\"#222\"/><text x=\"160.0\" y=\"165.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">O</text></svg>"
+    },
+    {
+     "id": "q24",
+     "type": "calc",
+     "score": 5,
+     "prompt": "图中∠1＝（　）°",
+     "answers": [
+      "140"
+     ],
+     "explanation": "三个角合起来是一个周角：360°－120°－100°＝140°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 200\" width=\"240\" height=\"200\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"120.0\" y1=\"100.0\" x2=\"120.0\" y2=\"30.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"59.4\" y2=\"135.0\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"120.0\" y1=\"100.0\" x2=\"165.0\" y2=\"153.6\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M120.0,74.0 A26,26 0 0 0 97.5,113.0\" fill=\"none\" stroke=\"#d22\" stroke-width=\"1.5\"/><text x=\"76.7\" y=\"80.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d22\">120°</text><path d=\"M90.6,117.0 A34,34 0 0 0 141.9,126.0\" fill=\"none\" stroke=\"#d22\" stroke-width=\"1.5\"/><text x=\"109.9\" y=\"162.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d22\">100°</text><path d=\"M136.7,119.9 A26,26 0 0 0 120.0,74.0\" fill=\"none\" stroke=\"#d22\" stroke-width=\"1.5\"/><text x=\"167.0\" y=\"87.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d22\">∠1</text><circle cx=\"120.0\" cy=\"100.0\" r=\"3\" fill=\"#222\"/><text x=\"120.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">O</text></svg>"
+    },
+    {
+     "id": "q25",
+     "type": "calc",
+     "score": 5,
+     "prompt": "钟面上 4 时整，时针和分针所成的较小的角是（　）°",
+     "answers": [
+      "120"
+     ],
+     "explanation": "钟面上每一大格是 30°，4 时整两针相隔 4 格：4×30°＝120°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 150 150\" width=\"150\" height=\"150\" font-family=\"sans-serif\" font-size=\"14\"><circle cx=\"75.0\" cy=\"75.0\" r=\"67.0\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"101.5\" y=\"34.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1</text><text x=\"120.9\" y=\"53.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2</text><text x=\"128.0\" y=\"80.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3</text><text x=\"120.9\" y=\"106.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4</text><text x=\"101.5\" y=\"125.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"75.0\" y=\"133.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">6</text><text x=\"48.5\" y=\"125.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">7</text><text x=\"29.1\" y=\"106.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">8</text><text x=\"22.0\" y=\"80.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">9</text><text x=\"29.1\" y=\"53.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">10</text><text x=\"48.5\" y=\"34.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">11</text><text x=\"75.0\" y=\"27.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">12</text><line x1=\"75.0\" y1=\"75.0\" x2=\"104.0\" y2=\"91.8\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"75.0\" y1=\"75.0\" x2=\"75.0\" y2=\"22.7\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"75.0\" cy=\"75.0\" r=\"3\" fill=\"#222\"/></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、画角与解决问题",
+   "items": [
+    {
+     "id": "q26",
+     "type": "choice",
+     "score": 3,
+     "prompt": "用量角器画一个 70° 的角：OA 已经画好，下一步应该在哪个点上点点，再和 O 连起来？",
+     "options": [
+      "点 P",
+      "点 Q"
+     ],
+     "answer": "点 P",
+     "explanation": "OA 对着右边的 0°，要看内圈：内圈 70 的位置是点 P；点 Q 在内圈 110（外圈 70）处，连起来是 110°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" width=\"440\" height=\"245\" font-family=\"sans-serif\" font-size=\"14\"><path d=\"M50,215 A170,170 0 0 1 390,215 Z\" fill=\"#eef5ff\" stroke=\"#36c\" stroke-width=\"1.5\"/><line x1=\"390.0\" y1=\"215.0\" x2=\"376.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"389.4\" y1=\"200.2\" x2=\"382.4\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"387.4\" y1=\"185.5\" x2=\"373.6\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"384.2\" y1=\"171.0\" x2=\"377.4\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"379.7\" y1=\"156.9\" x2=\"366.6\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"374.1\" y1=\"143.2\" x2=\"367.7\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"367.2\" y1=\"130.0\" x2=\"355.1\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"359.3\" y1=\"117.5\" x2=\"353.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"350.2\" y1=\"105.7\" x2=\"339.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"340.2\" y1=\"94.8\" x2=\"335.3\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"329.3\" y1=\"84.8\" x2=\"320.3\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"317.5\" y1=\"75.7\" x2=\"313.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"305.0\" y1=\"67.8\" x2=\"298.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"291.8\" y1=\"60.9\" x2=\"288.9\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"278.1\" y1=\"55.3\" x2=\"273.4\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"264.0\" y1=\"50.8\" x2=\"262.2\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"249.5\" y1=\"47.6\" x2=\"247.1\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"234.8\" y1=\"45.6\" x2=\"234.2\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"45.0\" x2=\"220.0\" y2=\"59.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"205.2\" y1=\"45.6\" x2=\"205.8\" y2=\"52.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"190.5\" y1=\"47.6\" x2=\"192.9\" y2=\"61.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"176.0\" y1=\"50.8\" x2=\"177.8\" y2=\"57.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"161.9\" y1=\"55.3\" x2=\"166.6\" y2=\"68.4\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"148.2\" y1=\"60.9\" x2=\"151.1\" y2=\"67.3\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"135.0\" y1=\"67.8\" x2=\"142.0\" y2=\"79.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"122.5\" y1=\"75.7\" x2=\"126.5\" y2=\"81.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"110.7\" y1=\"84.8\" x2=\"119.7\" y2=\"95.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"99.8\" y1=\"94.8\" x2=\"104.7\" y2=\"99.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"89.8\" y1=\"105.7\" x2=\"100.5\" y2=\"114.7\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"80.7\" y1=\"117.5\" x2=\"86.5\" y2=\"121.5\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"72.8\" y1=\"130.0\" x2=\"84.9\" y2=\"137.0\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"65.9\" y1=\"143.2\" x2=\"72.3\" y2=\"146.1\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"60.3\" y1=\"156.9\" x2=\"73.4\" y2=\"161.6\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"55.8\" y1=\"171.0\" x2=\"62.6\" y2=\"172.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"52.6\" y1=\"185.5\" x2=\"66.4\" y2=\"187.9\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.6\" y1=\"200.2\" x2=\"57.6\" y2=\"200.8\" stroke=\"#36c\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"64.0\" y2=\"215.0\" stroke=\"#36c\" stroke-width=\"1\"/><text x=\"364.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">180</text><text x=\"344.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">0</text><text x=\"361.8\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">170</text><text x=\"342.1\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">10</text><text x=\"355.3\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">160</text><text x=\"336.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">20</text><text x=\"344.7\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">150</text><text x=\"327.4\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">30</text><text x=\"330.3\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">140</text><text x=\"315.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">40</text><text x=\"312.6\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">130</text><text x=\"299.7\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">50</text><text x=\"292.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">120</text><text x=\"282.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">60</text><text x=\"269.3\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">110</text><text x=\"262.4\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">70</text><text x=\"245.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">100</text><text x=\"241.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">80</text><text x=\"220.0\" y=\"75.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">90</text><text x=\"220.0\" y=\"95.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">90</text><text x=\"195.0\" y=\"77.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">80</text><text x=\"198.5\" y=\"96.9\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">100</text><text x=\"170.7\" y=\"83.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">70</text><text x=\"177.6\" y=\"102.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">110</text><text x=\"148.0\" y=\"94.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">60</text><text x=\"158.0\" y=\"111.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">120</text><text x=\"127.4\" y=\"108.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">50</text><text x=\"140.3\" y=\"124.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">130</text><text x=\"109.7\" y=\"126.4\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">40</text><text x=\"125.0\" y=\"139.3\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">140</text><text x=\"95.3\" y=\"147.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">30</text><text x=\"112.6\" y=\"157.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">150</text><text x=\"84.7\" y=\"169.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">20</text><text x=\"103.5\" y=\"176.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">160</text><text x=\"78.2\" y=\"194.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">10</text><text x=\"97.9\" y=\"197.5\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">170</text><text x=\"76.0\" y=\"219.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#124\">0</text><text x=\"96.0\" y=\"219.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#a33\">180</text><circle cx=\"220.0\" cy=\"215.0\" r=\"3\" fill=\"#222\"/><circle cx=\"280.9\" cy=\"47.7\" r=\"4\" fill=\"#090\"/><text x=\"285.7\" y=\"39.6\" font-size=\"15\" text-anchor=\"middle\" fill=\"#090\" font-weight=\"bold\">P</text><circle cx=\"159.1\" cy=\"47.7\" r=\"4\" fill=\"#090\"/><text x=\"154.3\" y=\"39.6\" font-size=\"15\" text-anchor=\"middle\" fill=\"#090\" font-weight=\"bold\">Q</text><line x1=\"220.0\" y1=\"215.0\" x2=\"408.0\" y2=\"215.0\" stroke=\"#d22\" stroke-width=\"2.5\"/><text x=\"418.0\" y=\"220.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d22\" font-weight=\"bold\">A</text><text x=\"220.0\" y=\"235.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">O</text></svg>"
+    },
+    {
+     "id": "q27",
+     "type": "calc",
+     "score": 6,
+     "prompt": "钟面上分针从 12 走到 4，旋转了多少度？",
+     "answers": [
+      "120"
+     ],
+     "explanation": "每一大格是 360°÷12＝30°，走了 4 格：30°×4＝120°。",
+     "unit": "°"
+    },
+    {
+     "id": "q28",
+     "type": "calc",
+     "score": 6,
+     "prompt": "分针 1 分钟旋转 6°。从 8:00 到 8:25，分针旋转了多少度？",
+     "answers": [
+      "150"
+     ],
+     "explanation": "经过了 25 分钟：6°×25＝150°。",
+     "unit": "°"
+    },
+    {
+     "id": "q29",
+     "type": "calc",
+     "score": 6,
+     "prompt": "∠1 和∠2 拼成一个直角，∠1 是∠2 的 2 倍。∠2 是多少度？",
+     "answers": [
+      "30"
+     ],
+     "explanation": "把∠2 看作 1 份，∠1 是 2 份，一共 3 份是 90°：90°÷3＝30°。",
+     "unit": "°"
+    },
+    {
+     "id": "q30",
+     "type": "calc",
+     "score": 6,
+     "prompt": "一个平角被分成∠1、∠2、∠3 三个角，∠1＝∠2＝50°。∠3 是多少度？",
+     "answers": [
+      "80"
+     ],
+     "explanation": "平角是 180°：180°－50°－50°＝80°。",
+     "unit": "°"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目全部自编；量角器外圈 0° 在左边，内圈 0° 在右边，和常见量角器一样。",
+   "一副三角尺的角：90°、45°、45° 和 90°、60°、30°；拼角只考两个角相加。"
+  ],
+  "sources": [
+   "人教版四年级上册数学 第二单元 角的度量（重点知识点卡片，NAS 原始物料/数学/四年级上册）",
+   "仓库题库 sites/math/banks/protractor.json（同单元知识点）"
+  ]
+ }
+}

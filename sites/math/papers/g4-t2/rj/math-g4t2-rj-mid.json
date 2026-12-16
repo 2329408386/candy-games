@@ -1,0 +1,414 @@
+{
+ "id": "math-g4t2-rj-mid",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "rj",
+ "kind": "mid",
+ "title": "四年级下册 期中自测卷",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "0 不能作[0]。",
+     "answers": [
+      [
+       "除数"
+      ]
+     ],
+     "explanation": "0 作除数没有意义。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 2,
+     "text": "计算 96－36÷4，要先算[0]法，结果是[1]。",
+     "answers": [
+      [
+       "除"
+      ],
+      [
+       "87"
+      ]
+     ],
+     "explanation": "96－36÷4＝96－9＝87。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "乘法分配律：（a＋b）×c＝a×c＋[0]。",
+     "answers": [
+      [
+       "b×c",
+       "bc"
+      ]
+     ],
+     "explanation": "两个数的和与一个数相乘，可以分别相乘再相加。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 2,
+     "text": "25×44＝25×4×[0]。",
+     "answers": [
+      [
+       "11"
+      ]
+     ],
+     "explanation": "把 44 拆成 4×11，先算 25×4＝100。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "0.36 里面有[0]个 0.01。",
+     "answers": [
+      [
+       "36"
+      ]
+     ],
+     "explanation": "0.36 是百分之三十六，就是 36 个 0.01。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "4.05 读作[0]。",
+     "answers": [
+      [
+       "四点零五"
+      ]
+     ],
+     "explanation": "小数部分依次读出每个数字：四点零五。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "2.5 千克＝[0]克。",
+     "answers": [
+      [
+       "2500"
+      ]
+     ],
+     "explanation": "千克化克乘 1000：2500 克。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "score": 2,
+     "text": "3.14 扩大到原来的 100 倍是[0]。",
+     "answers": [
+      [
+       "314"
+      ]
+     ],
+     "explanation": "小数点向右移两位：314。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "score": 2,
+     "text": "7.996 保留两位小数约是[0]。",
+     "answers": [
+      [
+       "8.00"
+      ]
+     ],
+     "explanation": "看千分位 6，进一：7.996≈8.00，末尾的 0 表示精确到百分位，不能去掉。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "score": 2,
+     "text": "从正面、上面、左面看一个正方体，看到的都是[0]形。",
+     "answers": [
+      [
+       "正方"
+      ]
+     ],
+     "explanation": "正方体每个面都是正方形。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q11",
+     "type": "judge",
+     "score": 2,
+     "prompt": "125×8÷125×8＝1。",
+     "answer": false,
+     "explanation": "从左往右算：1000÷125×8＝8×8＝64。"
+    },
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "0.70 和 0.7 的大小相等。",
+     "answer": true,
+     "explanation": "小数末尾的 0 去掉，大小不变。"
+    },
+    {
+     "id": "q13",
+     "type": "judge",
+     "score": 2,
+     "prompt": "a－b－c＝a－（b＋c）。",
+     "answer": true,
+     "explanation": "连续减去两个数，等于减去这两个数的和。"
+    },
+    {
+     "id": "q14",
+     "type": "judge",
+     "score": 2,
+     "prompt": "在小数点后面添上 0，小数的大小不变。",
+     "answer": false,
+     "explanation": "要在小数的末尾添 0，大小才不变，例如 1.5 和 1.05 不相等。"
+    },
+    {
+     "id": "q15",
+     "type": "judge",
+     "score": 2,
+     "prompt": "从正面看形状相同的两个物体，一定是用同样的方法搭成的。",
+     "answer": false,
+     "explanation": "后面可能还有被挡住的小正方体，只看一面不能确定。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q16",
+     "type": "choice",
+     "score": 2,
+     "prompt": "101×45 的简便算法是（　）。",
+     "options": [
+      "100×45＋45",
+      "100×45＋1",
+      "100×45－45"
+     ],
+     "answer": "100×45＋45",
+     "explanation": "101 个 45 是 100 个 45 加 1 个 45。"
+    },
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "大于 2.1 而小于 2.2 的两位小数有（　）。",
+     "options": [
+      "9 个",
+      "10 个",
+      "无数个"
+     ],
+     "answer": "9 个",
+     "explanation": "2.11、2.12……2.19，一共 9 个。"
+    },
+    {
+     "id": "q18",
+     "type": "choice",
+     "score": 2,
+     "prompt": "下面算式的结果是 0 的是（　）。",
+     "options": [
+      "0÷5",
+      "5－0",
+      "5÷5"
+     ],
+     "answer": "0÷5",
+     "explanation": "0 除以不是 0 的数得 0。"
+    },
+    {
+     "id": "q19",
+     "type": "choice",
+     "score": 2,
+     "prompt": "4.3□≈4.3，□里最大能填（　）。",
+     "options": [
+      "4",
+      "5",
+      "9"
+     ],
+     "answer": "4",
+     "explanation": "是“舍”来的，百分位要小于 5，最大填 4。"
+    },
+    {
+     "id": "q20",
+     "type": "choice",
+     "score": 2,
+     "prompt": "把 0.5 的小数点向右移动两位是（　）。",
+     "options": [
+      "5",
+      "50",
+      "0.005"
+     ],
+     "answer": "50",
+     "explanation": "向右移两位，位数不够用 0 补：50。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "脱式计算，能简便的要简便计算，每题 4 分。",
+   "items": [
+    {
+     "id": "q21",
+     "type": "calc",
+     "score": 4,
+     "prompt": "420－20×15＝",
+     "answers": [
+      "120"
+     ],
+     "explanation": "420－20×15＝420－300＝120"
+    },
+    {
+     "id": "q22",
+     "type": "calc",
+     "score": 4,
+     "prompt": "（65＋35）×18＝",
+     "answers": [
+      "1800"
+     ],
+     "explanation": "（65＋35）×18＝100×18＝1800"
+    },
+    {
+     "id": "q23",
+     "type": "calc",
+     "score": 4,
+     "prompt": "98×25＝",
+     "answers": [
+      "2450"
+     ],
+     "explanation": "98×25＝100×25－2×25＝2500－50＝2450"
+    },
+    {
+     "id": "q24",
+     "type": "calc",
+     "score": 4,
+     "prompt": "37×4×25＝",
+     "answers": [
+      "3700"
+     ],
+     "explanation": "37×4×25＝37×（4×25）＝37×100＝3700"
+    },
+    {
+     "id": "q25",
+     "type": "calc",
+     "score": 4,
+     "prompt": "1000－367－133＝",
+     "answers": [
+      "500"
+     ],
+     "explanation": "1000－367－133＝1000－（367＋133）＝1000－500＝500"
+    },
+    {
+     "id": "q26",
+     "type": "calc",
+     "score": 4,
+     "prompt": "4800÷25÷4＝",
+     "answers": [
+      "48"
+     ],
+     "explanation": "4800÷25÷4＝4800÷（25×4）＝4800÷100＝48"
+    }
+   ]
+  },
+  {
+   "title": "五、操作",
+   "items": [
+    {
+     "id": "q27",
+     "type": "choice",
+     "score": 6,
+     "prompt": "从正面看，这个物体的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "C",
+     "explanation": "从正面看，下层有 3 个正方形，左边上面还有 1 个，是 C。后排那个小正方体被前面挡住了。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378.0 120.8\" width=\"378.0\" height=\"120.8\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"48.0,76.4 72.0,76.4 72.0,52.4 48.0,52.4\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"48.0,52.4 72.0,52.4 84.0,38.0 60.0,38.0\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"72.0,76.4 84.0,62.0 84.0,38.0 72.0,52.4\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"12.0,90.8 36.0,90.8 36.0,66.8 12.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"12.0,66.8 36.0,66.8 48.0,52.4 24.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"36.0,90.8 48.0,76.4 48.0,52.4 36.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"36.0,90.8 60.0,90.8 60.0,66.8 36.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"36.0,66.8 60.0,66.8 72.0,52.4 48.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"60.0,90.8 72.0,76.4 72.0,52.4 60.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"60.0,90.8 84.0,90.8 84.0,66.8 60.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"60.0,66.8 84.0,66.8 96.0,52.4 72.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"84.0,90.8 96.0,76.4 96.0,52.4 84.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"12.0,66.8 36.0,66.8 36.0,42.8 12.0,42.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"12.0,42.8 36.0,42.8 48.0,28.4 24.0,28.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"36.0,66.8 48.0,52.4 48.0,28.4 36.0,42.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><text x=\"62.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">物体</text><rect x=\"138.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"156.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"156.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"165.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">A</text><rect x=\"218.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"236.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"245.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">B</text><rect x=\"298.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"298.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"316.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"334.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"325.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">C</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "q28",
+     "type": "calc",
+     "score": 6,
+     "prompt": "书店运来故事书 35 包，每包 40 本，卖出 860 本。还剩多少本？",
+     "answers": [
+      "540"
+     ],
+     "explanation": "先求运来多少本：35×40＝1400（本），1400－860＝540（本）。",
+     "unit": "本"
+    },
+    {
+     "id": "q29",
+     "type": "calc",
+     "score": 6,
+     "prompt": "26 人去划船，大船每条坐 6 人，租金 36 元；小船每条坐 4 人，租金 20 元。最少要花多少元租金？",
+     "answers": [
+      "136"
+     ],
+     "explanation": "小船每人 20÷4＝5（元），大船每人 36÷6＝6（元），小船便宜。全租小船要 7 条（空 2 个座位），花 140 元；租 5 条小船坐 20 人、1 条大船坐 6 人，正好坐满：36＋20×5＝136（元），最省钱。",
+     "unit": "元"
+    },
+    {
+     "id": "q30",
+     "type": "calc",
+     "score": 6,
+     "prompt": "一头大象重 5 吨 20 千克，合多少吨？",
+     "answers": [
+      "5.02"
+     ],
+     "explanation": "20 千克＝0.02 吨，5 吨 20 千克＝5.02 吨。",
+     "unit": "吨"
+    },
+    {
+     "id": "q31",
+     "type": "calc",
+     "score": 6,
+     "prompt": "学校买了 12 套运动服，每件上衣 65 元，每条裤子 35 元。一共要付多少元？",
+     "answers": [
+      "1200"
+     ],
+     "explanation": "（65＋35）×12＝100×12＝1200（元）。",
+     "unit": "元"
+    },
+    {
+     "id": "q32",
+     "type": "calc",
+     "score": 6,
+     "prompt": "一个物体从正面看和从上面看的形状如下图，搭这个物体要用几个同样大的小正方体？",
+     "answers": [
+      "4"
+     ],
+     "explanation": "从上面看有 4 个位置，从正面看只有 1 层，每个位置放 1 个，一共 4 个。",
+     "unit": "个",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 172 76\" width=\"172\" height=\"76\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"12\" y=\"28\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"30\" y=\"28\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"48\" y=\"28\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"39.0\" y=\"68.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">从正面看</text><rect x=\"92\" y=\"28\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"28\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"128\" y=\"28\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"92\" y=\"10\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"119.0\" y=\"68.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">从上面看</text></svg>"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷考第一单元 四则运算、第二单元 观察物体（二）、第三单元 运算定律、第四单元 小数的意义和性质；题目全部自编。"
+  ],
+  "sources": [
+   "人教版四年级下册数学 第一至四单元（知识点汇总，NAS 原始物料/数学/四年级下册）",
+   "仓库题库 sites/math/banks/order4.json、viewmove.json、laws.json、decsense.json、chicken.json（租船）"
+  ]
+ }
+}

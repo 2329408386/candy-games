@@ -1,0 +1,455 @@
+{
+ "id": "math-g1t2-bsd-mid",
+ "subject": "math",
+ "term": "g1-t2",
+ "edition": "bsd",
+ "kind": "mid",
+ "title": "一年级下册 期中自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "图中一共有 [0] 根小棒。",
+     "answers": [
+      [
+       "18"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1 捆是 10 根，再加 8 根，是 18。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 187 104\" width=\"187\" height=\"104\" font-family=\"sans-serif\"><line x1=\"15\" y1=\"12\" x2=\"15\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"18\" y1=\"12\" x2=\"18\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"21\" y1=\"12\" x2=\"21\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"24\" y1=\"12\" x2=\"24\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"27\" y1=\"12\" x2=\"27\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"12\" x2=\"30\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"33\" y1=\"12\" x2=\"33\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"36\" y1=\"12\" x2=\"36\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"39\" y1=\"12\" x2=\"39\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"42\" y1=\"12\" x2=\"42\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><rect x=\"12\" y=\"46\" width=\"33\" height=\"10\" fill=\"#e53935\"/><line x1=\"65\" y1=\"12\" x2=\"65\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"79\" y1=\"12\" x2=\"79\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"93\" y1=\"12\" x2=\"93\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"107\" y1=\"12\" x2=\"107\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"121\" y1=\"12\" x2=\"121\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"135\" y1=\"12\" x2=\"135\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"149\" y1=\"12\" x2=\"149\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/><line x1=\"163\" y1=\"12\" x2=\"163\" y2=\"92\" stroke=\"#c8963e\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "计数器上表示的数是 [0]。",
+     "answers": [
+      [
+       "20"
+      ]
+     ],
+     "score": 4,
+     "explanation": "十位上 2 颗珠子是 2 个十，个位没有珠子写 0，是 20。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 195\" width=\"180\" height=\"195\" font-family=\"sans-serif\"><rect x=\"10\" y=\"150\" width=\"160\" height=\"12\" fill=\"#8d6e63\"/><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"150\" stroke=\"#555\" stroke-width=\"3\"/><ellipse cx=\"50\" cy=\"141.0\" rx=\"20\" ry=\"6\" fill=\"#ef5350\" stroke=\"#333\" stroke-width=\"1\"/><ellipse cx=\"50\" cy=\"128.5\" rx=\"20\" ry=\"6\" fill=\"#ef5350\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"50\" y=\"180\" font-size=\"18\" fill=\"#333\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">十位</text><line x1=\"120\" y1=\"15\" x2=\"120\" y2=\"150\" stroke=\"#555\" stroke-width=\"3\"/><text x=\"120\" y=\"180\" font-size=\"18\" fill=\"#333\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">个位</text></svg>"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "16 是由 [0] 个十和 [1] 个一组成的。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 4,
+     "explanation": "16 的十位是 1，个位是 6。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "用凑十法算 7＋5：把 5 分成 3 和 [0]，7＋3＝10，10＋[1]＝[2]。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "2"
+      ],
+      [
+       "12"
+      ]
+     ],
+     "score": 4,
+     "explanation": "7 差 3 凑成 10，把 5 分成 3 和 2，10＋2＝12。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 80\" width=\"340\" height=\"80\" font-family=\"sans-serif\"><rect x=\"10\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"10.0\" fill=\"#e53935\"/><rect x=\"40\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"55.0\" cy=\"25.0\" r=\"10.0\" fill=\"#e53935\"/><rect x=\"70\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"85.0\" cy=\"25.0\" r=\"10.0\" fill=\"#e53935\"/><rect x=\"100\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"115.0\" cy=\"25.0\" r=\"10.0\" fill=\"#e53935\"/><rect x=\"130\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"145.0\" cy=\"25.0\" r=\"10.0\" fill=\"#e53935\"/><rect x=\"10\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"25.0\" cy=\"55.0\" r=\"10.0\" fill=\"#e53935\"/><rect x=\"40\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"55.0\" cy=\"55.0\" r=\"10.0\" fill=\"#e53935\"/><rect x=\"70\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"175\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"190.0\" cy=\"25.0\" r=\"10.0\" fill=\"#1e88e5\"/><rect x=\"205\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"220.0\" cy=\"25.0\" r=\"10.0\" fill=\"#1e88e5\"/><rect x=\"235\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"250.0\" cy=\"25.0\" r=\"10.0\" fill=\"#1e88e5\"/><rect x=\"265\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"280.0\" cy=\"25.0\" r=\"10.0\" fill=\"#1e88e5\"/><rect x=\"295\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"310.0\" cy=\"25.0\" r=\"10.0\" fill=\"#1e88e5\"/><rect x=\"175\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"205\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"265\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"295\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/></svg>"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "比 17 少 8 的数是 [0]。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "score": 4,
+     "explanation": "17－8：10－8＝2，2＋7＝9。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "[0]－9＝6",
+     "answers": [
+      [
+       "15"
+      ]
+     ],
+     "score": 4,
+     "explanation": "想：6＋9＝15，所以 15－9＝6，填 15。"
+    }
+   ]
+  },
+  {
+   "title": "二、口算",
+   "instruction": "直接写出得数。",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "calc",
+     "prompt": "9＋7＝",
+     "answers": [
+      "16"
+     ],
+     "score": 2,
+     "explanation": "9＋7＝16。"
+    },
+    {
+     "id": "2-2",
+     "type": "calc",
+     "prompt": "8＋6＝",
+     "answers": [
+      "14"
+     ],
+     "score": 2,
+     "explanation": "8＋6＝14。"
+    },
+    {
+     "id": "2-3",
+     "type": "calc",
+     "prompt": "10＋8＝",
+     "answers": [
+      "18"
+     ],
+     "score": 2,
+     "explanation": "10＋8＝18。"
+    },
+    {
+     "id": "2-4",
+     "type": "calc",
+     "prompt": "14＋3＝",
+     "answers": [
+      "17"
+     ],
+     "score": 2,
+     "explanation": "14＋3＝17。"
+    },
+    {
+     "id": "2-5",
+     "type": "calc",
+     "prompt": "5＋7＝",
+     "answers": [
+      "12"
+     ],
+     "score": 2,
+     "explanation": "5＋7＝12。"
+    },
+    {
+     "id": "2-6",
+     "type": "calc",
+     "prompt": "6＋9＝",
+     "answers": [
+      "15"
+     ],
+     "score": 2,
+     "explanation": "6＋9＝15。"
+    },
+    {
+     "id": "2-7",
+     "type": "calc",
+     "prompt": "11－3＝",
+     "answers": [
+      "8"
+     ],
+     "score": 2,
+     "explanation": "11－3＝8。"
+    },
+    {
+     "id": "2-8",
+     "type": "calc",
+     "prompt": "16－9＝",
+     "answers": [
+      "7"
+     ],
+     "score": 2,
+     "explanation": "16－9＝7。"
+    },
+    {
+     "id": "2-9",
+     "type": "calc",
+     "prompt": "13－5＝",
+     "answers": [
+      "8"
+     ],
+     "score": 2,
+     "explanation": "13－5＝8。"
+    },
+    {
+     "id": "2-10",
+     "type": "calc",
+     "prompt": "18－9＝",
+     "answers": [
+      "9"
+     ],
+     "score": 2,
+     "explanation": "18－9＝9。"
+    },
+    {
+     "id": "2-11",
+     "type": "calc",
+     "prompt": "17－4＝",
+     "answers": [
+      "13"
+     ],
+     "score": 2,
+     "explanation": "17－4＝13。"
+    },
+    {
+     "id": "2-12",
+     "type": "calc",
+     "prompt": "12－7＝",
+     "answers": [
+      "5"
+     ],
+     "score": 2,
+     "explanation": "12－7＝5。"
+    },
+    {
+     "id": "2-13",
+     "type": "calc",
+     "prompt": "15－6＝",
+     "answers": [
+      "9"
+     ],
+     "score": 2,
+     "explanation": "15－6＝9。"
+    },
+    {
+     "id": "2-14",
+     "type": "calc",
+     "prompt": "14－8＝",
+     "answers": [
+      "6"
+     ],
+     "score": 2,
+     "explanation": "14－8＝6。"
+    }
+   ]
+  },
+  {
+   "title": "三、在空格里填 >、< 或 =",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "fill",
+     "text": "8＋8 [0] 15",
+     "answers": [
+      [
+       ">"
+      ]
+     ],
+     "score": 2,
+     "explanation": "先算出得数：8＋8＝16；16 大于 15，填“>”。"
+    },
+    {
+     "id": "3-2",
+     "type": "fill",
+     "text": "13－6 [0] 8",
+     "answers": [
+      [
+       "<"
+      ]
+     ],
+     "score": 2,
+     "explanation": "先算出得数：13－6＝7；7 小于 8，填“<”。"
+    },
+    {
+     "id": "3-3",
+     "type": "fill",
+     "text": "9＋4 [0] 4＋9",
+     "answers": [
+      [
+       "="
+      ]
+     ],
+     "score": 2,
+     "explanation": "先算出得数：9＋4＝13，4＋9＝13；13 等于 13，填“=”。"
+    },
+    {
+     "id": "3-4",
+     "type": "fill",
+     "text": "17－9 [0] 9",
+     "answers": [
+      [
+       "<"
+      ]
+     ],
+     "score": 2,
+     "explanation": "先算出得数：17－9＝8；8 小于 9，填“<”。"
+    }
+   ]
+  },
+  {
+   "title": "四、选一选",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "choice",
+     "prompt": "把这个圆柱立在纸上，沿着底面描一圈，得到的是——",
+     "options": [
+      "三角形",
+      "圆",
+      "正方形"
+     ],
+     "answer": "圆",
+     "score": 4,
+     "explanation": "圆柱的底面是圆。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 90 110\" width=\"90\" height=\"110\" font-family=\"sans-serif\"><path d=\"M19 20 L19 90 A26 9.1 0 0 0 71 90 L71 20\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/><ellipse cx=\"45\" cy=\"20\" rx=\"26\" ry=\"9.1\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"1.5\"/></svg>"
+    },
+    {
+     "id": "4-2",
+     "type": "choice",
+     "prompt": "用正方体积木印不出下面哪种图形？",
+     "options": [
+      "正方形",
+      "圆"
+     ],
+     "answer": "圆",
+     "score": 4,
+     "explanation": "正方体每个面都是正方形，印不出圆。"
+    },
+    {
+     "id": "4-3",
+     "type": "choice",
+     "prompt": "一个积木印出了一个圆，这个积木可能是——",
+     "options": [
+      "正方体",
+      "长方体",
+      "圆柱"
+     ],
+     "answer": "圆柱",
+     "score": 4,
+     "explanation": "长方体、正方体的面都是平平的方形，只有圆柱的底面是圆。"
+    },
+    {
+     "id": "4-4",
+     "type": "choice",
+     "prompt": "灯在皮球的正上方，皮球的影子是什么形状？",
+     "options": [
+      "三角形",
+      "圆",
+      "长方形"
+     ],
+     "answer": "圆",
+     "score": 4,
+     "explanation": "球的影子总是圆。"
+    }
+   ]
+  },
+  {
+   "title": "五、对的选“对”，错的选“错”",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "judge",
+     "prompt": "19 后面的一个数是 20。",
+     "answer": true,
+     "score": 3,
+     "explanation": "19 再添 1 是 20。"
+    },
+    {
+     "id": "5-2",
+     "type": "judge",
+     "prompt": "9＋6 和 6＋9 的得数一样。",
+     "answer": true,
+     "score": 3,
+     "explanation": "交换加数的位置，得数不变，都是 15。"
+    },
+    {
+     "id": "5-3",
+     "type": "judge",
+     "prompt": "14－9＝6。",
+     "answer": false,
+     "score": 3,
+     "explanation": "10－9＝1，1＋4＝5，14－9＝5。"
+    },
+    {
+     "id": "5-4",
+     "type": "judge",
+     "prompt": "十位上的 1 表示 1 个一。",
+     "answer": false,
+     "score": 3,
+     "explanation": "十位上的 1 表示 1 个十。"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "小青蛙上午吃了 9 只害虫，下午吃了 5 只。一共吃了多少只？",
+     "answers": [
+      "14"
+     ],
+     "unit": "只",
+     "score": 3,
+     "explanation": "合起来求一共，用加法。列式：9＋5＝14（只）。"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "妈妈买了 15 个橘子，吃了 8 个。还剩多少个？",
+     "answers": [
+      "7"
+     ],
+     "unit": "个",
+     "score": 3,
+     "explanation": "吃了，求还剩，用减法。列式：15－8＝7（个）。"
+    },
+    {
+     "id": "6-3",
+     "type": "calc",
+     "prompt": "小华有 13 张贴画，小红有 6 张。小华比小红多多少张？",
+     "answers": [
+      "7"
+     ],
+     "unit": "张",
+     "score": 3,
+     "explanation": "求多多少，用大数减小数。列式：13－6＝7（张）。"
+    },
+    {
+     "id": "6-4",
+     "type": "calc",
+     "prompt": "一共有 16 颗星星，露在外面 7 颗，挡住了几颗？",
+     "answers": [
+      "9"
+     ],
+     "unit": "颗",
+     "score": 3,
+     "explanation": "求一部分，用总数减去看得见的。列式：16－7＝9（颗）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 366 90\" width=\"366\" height=\"90\" font-family=\"sans-serif\"><polygon points=\"25.0,47.0 21.2,56.7 10.7,57.4 18.8,64.0 16.2,74.1 25.0,68.5 33.8,74.1 31.2,64.0 39.3,57.4 28.8,56.7\" fill=\"#f4c542\" stroke=\"#b8860b\" stroke-width=\"1.2\"/><polygon points=\"63.0,47.0 59.2,56.7 48.7,57.4 56.8,64.0 54.2,74.1 63.0,68.5 71.8,74.1 69.2,64.0 77.3,57.4 66.8,56.7\" fill=\"#f4c542\" stroke=\"#b8860b\" stroke-width=\"1.2\"/><polygon points=\"101.0,47.0 97.2,56.7 86.7,57.4 94.8,64.0 92.2,74.1 101.0,68.5 109.8,74.1 107.2,64.0 115.3,57.4 104.8,56.7\" fill=\"#f4c542\" stroke=\"#b8860b\" stroke-width=\"1.2\"/><polygon points=\"139.0,47.0 135.2,56.7 124.7,57.4 132.8,64.0 130.2,74.1 139.0,68.5 147.8,74.1 145.2,64.0 153.3,57.4 142.8,56.7\" fill=\"#f4c542\" stroke=\"#b8860b\" stroke-width=\"1.2\"/><polygon points=\"177.0,47.0 173.2,56.7 162.7,57.4 170.8,64.0 168.2,74.1 177.0,68.5 185.8,74.1 183.2,64.0 191.3,57.4 180.8,56.7\" fill=\"#f4c542\" stroke=\"#b8860b\" stroke-width=\"1.2\"/><polygon points=\"215.0,47.0 211.2,56.7 200.7,57.4 208.8,64.0 206.2,74.1 215.0,68.5 223.8,74.1 221.2,64.0 229.3,57.4 218.8,56.7\" fill=\"#f4c542\" stroke=\"#b8860b\" stroke-width=\"1.2\"/><polygon points=\"253.0,47.0 249.2,56.7 238.7,57.4 246.8,64.0 244.2,74.1 253.0,68.5 261.8,74.1 259.2,64.0 267.3,57.4 256.8,56.7\" fill=\"#f4c542\" stroke=\"#b8860b\" stroke-width=\"1.2\"/><rect x=\"276\" y=\"44\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"#333\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/><text x=\"311\" y=\"63\" font-size=\"22\" fill=\"#333\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">?</text><path d=\"M8 36 Q8 26 18 26 L175.0 26 Q183.0 26 183.0 18 Q183.0 26 191.0 26 L348 26 Q358 26 358 36\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"183.0\" y=\"8\" font-size=\"18\" fill=\"#333\" text-anchor=\"middle\" font-weight=\"normal\" dominant-baseline=\"middle\">一共 16 颗</text></svg>"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷范围：第一单元 20 以内数与加法、第二单元 图形大变身（一）、第三单元 20 以内数与减法。",
+   "按要求一年级试卷建议用时 30—40 分钟，期中卷取 40 分钟。"
+  ],
+  "sources": [
+   "北师大版（2024）一年级教材目录（dzkbw.org、21cnjy.com 等教材目录页）",
+   "仓库题库 sites/math/banks/*.json（同学期游戏题，已复核）",
+   "题目全部自编"
+  ]
+ }
+}

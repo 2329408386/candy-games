@@ -10,7 +10,12 @@
   ]
  },
  "draw": {"by": ["origin"], "counts": {"textbook": 12, "extension": 8}},
- "ui": {"instruction": "点句子里的空格，再选标点填进去。", "blankOptions": ["，", "。", "？", "！"]},
+ "ui": {
+  "instruction": "点句子里的空格，再选标点填进去。",
+  "blankOptions": ["，", "。", "？", "！"],
+  "units": ["1", "2", "5", "7"],
+  "unitNames": {"1": "第一单元·阅读", "2": "第二单元·阅读", "5": "第五单元·阅读", "7": "第七单元·阅读"}
+ },
  "questions": [
   {
    "id": "g2t2-punctuation-001",
@@ -20,7 +25,8 @@
    "acceptedAnswers": [["！", "！"], ["，", "！"]],
    "complete": "春天来了！春天来了！",
    "explanation": "“春天来了”带着很强烈的感情（高兴、惊讶、着急、赞叹），用叹号“！”。“春天来了”带着很强烈的感情（高兴、惊讶、着急、赞叹），用叹号“！”。孩子们发现春天来了，非常高兴。",
-   "source": {"lesson": "找春天", "type": "课文原句", "label": "《找春天》 · 课文原句", "detailTitle": "查看课文原句", "detail": "春天来了！春天来了！"}
+   "source": {"lesson": "找春天", "type": "课文原句", "label": "《找春天》 · 课文原句", "detailTitle": "查看课文原句", "detail": "春天来了！春天来了！"},
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-002",
@@ -35,7 +41,8 @@
     "label": "《找春天》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小草从地下探出头来，那是春天的眉毛吧？"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-003",
@@ -50,7 +57,8 @@
     "label": "《找春天》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "解冻的小溪叮叮咚咚，那是春天的琴声吧？"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-004",
@@ -65,7 +73,8 @@
     "label": "《找春天》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "我们看到了她，我们听到了她，我们闻到了她，我们触到了她。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-005",
@@ -80,7 +89,8 @@
     "label": "《找春天》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "春天像个害羞的小姑娘，遮遮掩掩，躲躲藏藏。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-006",
@@ -95,7 +105,8 @@
     "label": "《开满鲜花的小路》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他问松鼠太太：“长颈鹿大叔寄来一个包裹，请您看看是什么东西？”"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-007",
@@ -110,7 +121,8 @@
     "label": "《开满鲜花的小路》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "看到门前开着一大片绚丽多彩的鲜花，她惊奇地说：“这是谁在我家门前种的花？多美啊！”"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-008",
@@ -126,7 +138,8 @@
     "label": "《开满鲜花的小路》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "鼹鼠先生回答：“我不知道！”"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-009",
@@ -141,7 +154,8 @@
     "label": "《开满鲜花的小路》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "这是多么美好的礼物啊！”"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-010",
@@ -157,7 +171,8 @@
     "label": "《邓小平爷爷植树》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他站到几步之外仔细看看，觉得不很直，连声说：“不行，不行！”"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-011",
@@ -172,7 +187,8 @@
     "label": "《千人糕》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "“爸爸，什么是千人糕？”孩子好奇地问。"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-012",
@@ -181,7 +197,8 @@
    "answers": ["？"],
    "complete": "难道它的味道很特别吗？",
    "explanation": "“难道它的味道很特别吗”是在问问题，用问号“？”。",
-   "source": {"lesson": "千人糕", "type": "课文原句", "label": "《千人糕》 · 课文原句", "detailTitle": "查看课文原句", "detail": "难道它的味道很特别吗？"}
+   "source": {"lesson": "千人糕", "type": "课文原句", "label": "《千人糕》 · 课文原句", "detailTitle": "查看课文原句", "detail": "难道它的味道很特别吗？"},
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-013",
@@ -196,7 +213,8 @@
     "label": "《千人糕》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "爸爸说：“是的，就是平常吃的米糕。你知道这糕是怎么做成的吗？”"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-014",
@@ -211,7 +229,8 @@
     "label": "《千人糕》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "孩子说：“是把大米磨成粉做的，还加了糖。”"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-015",
@@ -226,7 +245,8 @@
     "label": "《我不是最弱小的》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "萨沙又问：“这就是说，我是最弱小的了？”"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-016",
@@ -241,7 +261,8 @@
     "label": "《我不是最弱小的》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "妈妈回答说：“我们应该保护比自己弱小的。”"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-017",
@@ -256,7 +277,8 @@
     "label": "《我不是最弱小的》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "萨沙掀起雨衣，轻轻地遮在蔷薇花上，问道：“妈妈，现在我还是最弱小的吗？”"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-018",
@@ -272,7 +294,8 @@
     "label": "《我不是最弱小的》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "妈妈笑着说：“不，不，你能保护更弱小的，你是勇敢的孩子啦！”"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g2t2-punctuation-019",
@@ -336,7 +359,8 @@
     "label": "《亡羊补牢》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "街坊劝他说：“赶紧把羊圈修一修，堵上那个窟窿吧！”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-023",
@@ -351,7 +375,8 @@
     "label": "《亡羊补牢》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他说：“羊已经丢了，还修羊圈干什么？”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-024",
@@ -366,7 +391,8 @@
     "label": "《揠苗助长》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他在田边焦急地转来转去，自言自语地说：“我得想个办法帮它们长。”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-025",
@@ -382,7 +408,8 @@
     "label": "《揠苗助长》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他回到家里，一边喘气一边说：“今天可把我累坏了！力气总算没白费，禾苗都长高了一大截。”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-026",
@@ -391,7 +418,8 @@
    "answers": ["？"],
    "complete": "“杨桃是这个样子的吗？”",
    "explanation": "“杨桃是这个样子的吗”是在问问题，用问号“？”。",
-   "source": {"lesson": "画杨桃", "type": "课文原句", "label": "《画杨桃》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“杨桃是这个样子的吗？”"}
+   "source": {"lesson": "画杨桃", "type": "课文原句", "label": "《画杨桃》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“杨桃是这个样子的吗？”"},
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-027",
@@ -406,7 +434,8 @@
     "label": "《画杨桃》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "半晌，他又问道：“画杨桃画成了五角星，好笑吗？”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-028",
@@ -421,7 +450,8 @@
     "label": "《画杨桃》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他对第一个坐下的同学说：“现在你看看那杨桃，像你平时看到的杨桃吗？”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-029",
@@ -436,7 +466,8 @@
     "label": "《画杨桃》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "老师让这几个同学回到自己的座位上，然后和颜悦色地说：“大家发现了吗？看的角度不同，杨桃的样子也就不一样。"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-030",
@@ -451,7 +482,8 @@
     "label": "《小马过河》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "有一天，老马对小马说：“你已经长大了，能帮妈妈做点儿事吗？”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-031",
@@ -467,7 +499,8 @@
     "label": "《小马过河》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小马连蹦带跳地说：“怎么不能？我很愿意帮您做事。”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-032",
@@ -482,7 +515,8 @@
     "label": "《小马过河》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小马为难了，心想：我能不能过去呢？"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-033",
@@ -497,7 +531,8 @@
     "label": "《小马过河》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "如果妈妈在身边，问问她该怎么办，那多好啊！"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-034",
@@ -512,7 +547,8 @@
     "label": "《小马过河》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "老牛说：“水很浅，刚没小腿，能蹚过去。”"
-   }
+   },
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-035",
@@ -521,7 +557,8 @@
    "answers": ["？"],
    "complete": "小马吃惊地问：“水很深吗？”",
    "explanation": "“水很深吗”是在问问题，用问号“？”。",
-   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小马吃惊地问：“水很深吗？”"}
+   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小马吃惊地问：“水很深吗？”"},
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-036",
@@ -530,7 +567,8 @@
    "answers": ["？"],
    "complete": "妈妈问：“怎么回来啦？”",
    "explanation": "“怎么回来啦”是在问问题，用问号“？”。",
-   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "妈妈问：“怎么回来啦？”"}
+   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "妈妈问：“怎么回来啦？”"},
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-037",
@@ -539,7 +577,8 @@
    "answers": ["？"],
    "complete": "妈妈说：“那条河不是很浅吗？”",
    "explanation": "“那条河不是很浅吗”是在问问题，用问号“？”。",
-   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "妈妈说：“那条河不是很浅吗？”"}
+   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "妈妈说：“那条河不是很浅吗？”"},
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-038",
@@ -549,7 +588,8 @@
    "acceptedAnswers": [["！"], ["。"]],
    "complete": "小马说：“让我试试吧！”",
    "explanation": "“让我试试吧”带着很强烈的感情（高兴、惊讶、着急、赞叹），用叹号“！”。这句话语气平和地说出来，用句号“。”也对。",
-   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小马说：“让我试试吧！”"}
+   "source": {"lesson": "小马过河", "type": "课文原句", "label": "《小马过河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小马说：“让我试试吧！”"},
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-039",
@@ -622,7 +662,8 @@
     "label": "《大象的耳朵》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小兔子说：“咦，大象啊，你的耳朵怎么耷拉下来了？”"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-045",
@@ -638,7 +679,8 @@
     "label": "《大象的耳朵》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "大象说：“我生来就是这样啊。”"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-046",
@@ -647,7 +689,8 @@
    "answers": ["？"],
    "complete": "怎么才能让耳朵竖起来呢？",
    "explanation": "“怎么才能让耳朵竖起来呢”是在问问题，用问号“？”。",
-   "source": {"lesson": "大象的耳朵", "type": "课文原句", "label": "《大象的耳朵》 · 课文原句", "detailTitle": "查看课文原句", "detail": "怎么才能让耳朵竖起来呢？"}
+   "source": {"lesson": "大象的耳朵", "type": "课文原句", "label": "《大象的耳朵》 · 课文原句", "detailTitle": "查看课文原句", "detail": "怎么才能让耳朵竖起来呢？"},
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-047",
@@ -663,7 +706,8 @@
     "label": "《大象的耳朵》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "大象说：“我还是让耳朵耷拉着吧。人家是人家，我是我。”"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-048",
@@ -678,7 +722,8 @@
     "label": "《蜘蛛开店》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "卖什么呢？就卖口罩吧，因为口罩织起来很简单。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-049",
@@ -694,7 +739,8 @@
     "label": "《蜘蛛开店》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "有一只蜘蛛，每天蹲在网上等着小飞虫落在上面，好寂寞，好无聊啊。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-050",
@@ -710,7 +756,8 @@
     "label": "《青蛙卖泥塘》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "“卖泥塘喽，卖泥塘！”青蛙站在牌子边大声吆喝起来。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-051",
@@ -725,7 +772,8 @@
     "label": "《青蛙卖泥塘》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "青蛙说到这里，突然愣住了，他想：这么好的地方，自己住挺好的，为什么要卖掉呢？"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-052",
@@ -740,7 +788,8 @@
     "label": "《小毛虫》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "“以后会怎样呢？”它在与世隔绝的茧屋里问。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t2-punctuation-053",
@@ -801,7 +850,8 @@
    "answers": ["。"],
    "complete": "一个树坑挖好了。",
    "explanation": "“一个树坑挖好了”是把一件事说清楚，用句号“。”。",
-   "source": {"lesson": "邓小平爷爷植树", "type": "课文原句", "label": "《邓小平爷爷植树》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一个树坑挖好了。"}
+   "source": {"lesson": "邓小平爷爷植树", "type": "课文原句", "label": "《邓小平爷爷植树》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一个树坑挖好了。"},
+   "unit": "1"
   },
   {
    "id": "g2t2-punctuation-059",
@@ -810,7 +860,8 @@
    "answers": ["，", "。"],
    "complete": "从此，他的羊再也没丢过。",
    "explanation": "“从此”话还没说完，中间停一停，用逗号“，”。“他的羊再也没丢过”是把一件事说清楚，用句号“。”。",
-   "source": {"lesson": "亡羊补牢", "type": "课文原句", "label": "《亡羊补牢》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从此，他的羊再也没丢过。"}
+   "source": {"lesson": "亡羊补牢", "type": "课文原句", "label": "《亡羊补牢》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从此，他的羊再也没丢过。"},
+   "unit": "5"
   },
   {
    "id": "g2t2-punctuation-060",

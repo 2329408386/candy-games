@@ -1,0 +1,391 @@
+{
+ "id": "math-g4t1-rj-u6",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 6,
+ "unitName": "条形统计图",
+ "title": "四年级上册 第六单元 条形统计图 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "条形统计图能清楚、直观地看出各种数量的[0]，便于比较。",
+     "answers": [
+      [
+       "多少",
+       "大小"
+      ]
+     ],
+     "explanation": "条形统计图用直条的长短表示数量的多少。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 3,
+     "text": "复式条形统计图要标明[0]，用来区分不同的几组数据。",
+     "answers": [
+      [
+       "图例"
+      ]
+     ],
+     "explanation": "复式条形统计图里有两种（或多种）颜色的直条，要用图例说明每种颜色表示什么。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "单式条形统计图只表示[0]组数据，复式条形统计图能同时表示[1]组或多组数据。",
+     "answers": [
+      [
+       "一",
+       "1"
+      ],
+      [
+       "两",
+       "2"
+      ]
+     ],
+     "explanation": "单式一组，复式两组或多组。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 2,
+     "text": "纵轴每格代表 5 人，表示 45 人的直条要画[0]格。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "explanation": "格数＝数量÷每格代表的数：45÷5＝9（格）。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "纵轴每格代表 20 本，一个直条高 7 格半，它表示[0]本。",
+     "answers": [
+      [
+       "150"
+      ]
+     ],
+     "explanation": "7 格是 20×7＝140（本），半格是 10 本，一共 150 本。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "画条形统计图时，先画横轴和纵轴，再根据数据的大小确定每格代表的[0]，然后画出直条。",
+     "answers": [
+      [
+       "数量",
+       "数"
+      ]
+     ],
+     "explanation": "每格代表多少要看数据的大小来定，数据大，每格代表的数就大一些。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "在同一幅条形统计图中，直条越长，表示的数量越[0]。",
+     "answers": [
+      [
+       "多",
+       "大"
+      ]
+     ],
+     "explanation": "直条的长短表示数量的多少。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q8",
+     "type": "judge",
+     "score": 2,
+     "prompt": "条形统计图中，纵轴每格只能代表 1 个单位。",
+     "answer": false,
+     "explanation": "每格可以代表 1、2、5、10……，要根据数据大小来定。"
+    },
+    {
+     "id": "q9",
+     "type": "judge",
+     "score": 2,
+     "prompt": "复式条形统计图不需要图例。",
+     "answer": false,
+     "explanation": "复式条形统计图有两组数据，必须有图例。"
+    },
+    {
+     "id": "q10",
+     "type": "judge",
+     "score": 2,
+     "prompt": "从条形统计图中能很容易看出哪个数量最多、哪个最少。",
+     "answer": true,
+     "explanation": "比一比直条的长短，就能看出最多和最少。"
+    },
+    {
+     "id": "q11",
+     "type": "judge",
+     "score": 2,
+     "prompt": "同一个数据，每格代表的数量越大，画出的直条越长。",
+     "answer": false,
+     "explanation": "每格代表的数越大，需要的格数越少，直条反而越短。"
+    },
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "同一幅条形统计图中，各直条的宽窄可以不一样。",
+     "answer": false,
+     "explanation": "直条的宽窄要一样，间隔也要一样，只比长短。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q13",
+     "type": "choice",
+     "score": 2,
+     "prompt": "四种水果的数量分别是 60 千克、140 千克、100 千克、80 千克，画条形统计图时纵轴每格代表（　）千克最合适。",
+     "options": [
+      "1",
+      "2",
+      "20",
+      "200"
+     ],
+     "answer": "20",
+     "explanation": "每格代表 20 千克，直条分别是 3、7、5、4 格，格数合适又都是整格；代表 1 或 2 千克格数太多，代表 200 千克不到一格。"
+    },
+    {
+     "id": "q14",
+     "type": "choice",
+     "score": 2,
+     "prompt": "要比较一个班男生和女生最喜欢的各种运动的人数，最好用（　）。",
+     "options": [
+      "单式条形统计图",
+      "复式条形统计图",
+      "一幅画"
+     ],
+     "answer": "复式条形统计图",
+     "explanation": "有男生、女生两组数据要比较，用复式条形统计图。"
+    },
+    {
+     "id": "q15",
+     "type": "choice",
+     "score": 2,
+     "prompt": "纵轴每格代表 10 人，一个直条高 6 格半，表示（　）人。",
+     "options": [
+      "6.5",
+      "60",
+      "65",
+      "70"
+     ],
+     "answer": "65",
+     "explanation": "6 格是 60 人，半格是 5 人，一共 65 人。"
+    },
+    {
+     "id": "q16",
+     "type": "choice",
+     "score": 2,
+     "prompt": "看图中的“四年级各班捐书情况统计图”，捐书最多的是（　）。",
+     "options": [
+      "一班",
+      "二班",
+      "三班",
+      "四班"
+     ],
+     "answer": "二班",
+     "explanation": "二班的直条最长，捐了 50 本。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">四年级各班捐书情况统计图</text><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"224.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"50.0\" y1=\"202.0\" x2=\"370.0\" y2=\"202.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"206.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">5</text><line x1=\"50.0\" y1=\"184.0\" x2=\"370.0\" y2=\"184.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"188.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">10</text><line x1=\"50.0\" y1=\"166.0\" x2=\"370.0\" y2=\"166.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"170.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">15</text><line x1=\"50.0\" y1=\"148.0\" x2=\"370.0\" y2=\"148.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"152.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"50.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"134.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">25</text><line x1=\"50.0\" y1=\"112.0\" x2=\"370.0\" y2=\"112.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"116.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">30</text><line x1=\"50.0\" y1=\"94.0\" x2=\"370.0\" y2=\"94.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"98.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">35</text><line x1=\"50.0\" y1=\"76.0\" x2=\"370.0\" y2=\"76.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"80.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">40</text><line x1=\"50.0\" y1=\"58.0\" x2=\"370.0\" y2=\"58.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"62.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">45</text><line x1=\"50.0\" y1=\"40.0\" x2=\"370.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"44.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">50</text><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"30.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"46.0\" y=\"24.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">数量/本</text><rect x=\"73.0\" y=\"112.0\" width=\"34.0\" height=\"108.0\" fill=\"#4a86e8\"/><rect x=\"153.0\" y=\"40.0\" width=\"34.0\" height=\"180.0\" fill=\"#4a86e8\"/><rect x=\"233.0\" y=\"130.0\" width=\"34.0\" height=\"90.0\" fill=\"#4a86e8\"/><rect x=\"313.0\" y=\"94.0\" width=\"34.0\" height=\"126.0\" fill=\"#4a86e8\"/><text x=\"90.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">一班</text><text x=\"170.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">二班</text><text x=\"250.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">三班</text><text x=\"330.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">四班</text></svg>"
+    },
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "看图中的“兴趣小组人数统计图”，女生比男生多得最多的是（　）小组。",
+     "options": [
+      "美术",
+      "体育",
+      "音乐"
+     ],
+     "answer": "音乐",
+     "explanation": "美术小组女生比男生多 4 人，体育小组女生比男生少，音乐小组女生比男生多 10 人，所以是音乐小组。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">兴趣小组人数统计图</text><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"224.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"50.0\" y1=\"202.0\" x2=\"370.0\" y2=\"202.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"206.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">2</text><line x1=\"50.0\" y1=\"184.0\" x2=\"370.0\" y2=\"184.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"188.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"50.0\" y1=\"166.0\" x2=\"370.0\" y2=\"166.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"170.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">6</text><line x1=\"50.0\" y1=\"148.0\" x2=\"370.0\" y2=\"148.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"152.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">8</text><line x1=\"50.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"134.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">10</text><line x1=\"50.0\" y1=\"112.0\" x2=\"370.0\" y2=\"112.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"116.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">12</text><line x1=\"50.0\" y1=\"94.0\" x2=\"370.0\" y2=\"94.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"98.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">14</text><line x1=\"50.0\" y1=\"76.0\" x2=\"370.0\" y2=\"76.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"80.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">16</text><line x1=\"50.0\" y1=\"58.0\" x2=\"370.0\" y2=\"58.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"62.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">18</text><line x1=\"50.0\" y1=\"40.0\" x2=\"370.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"44.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"30.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"46.0\" y=\"24.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">人数/人</text><rect x=\"69.3\" y=\"112.0\" width=\"34.0\" height=\"108.0\" fill=\"#4a86e8\"/><rect x=\"176.0\" y=\"40.0\" width=\"34.0\" height=\"180.0\" fill=\"#4a86e8\"/><rect x=\"282.7\" y=\"148.0\" width=\"34.0\" height=\"72.0\" fill=\"#4a86e8\"/><rect x=\"103.3\" y=\"76.0\" width=\"34.0\" height=\"144.0\" fill=\"#f6a04d\"/><rect x=\"210.0\" y=\"94.0\" width=\"34.0\" height=\"126.0\" fill=\"#f6a04d\"/><rect x=\"316.7\" y=\"58.0\" width=\"34.0\" height=\"162.0\" fill=\"#f6a04d\"/><text x=\"103.3\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">美术</text><text x=\"210.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">体育</text><text x=\"316.7\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">音乐</text><rect x=\"260\" y=\"28\" width=\"12\" height=\"12\" fill=\"#4a86e8\"/><text x=\"276.0\" y=\"39.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">男生</text><rect x=\"320\" y=\"28\" width=\"12\" height=\"12\" fill=\"#f6a04d\"/><text x=\"336.0\" y=\"39.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">女生</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "四、看图回答（捐书情况统计图）",
+   "instruction": "看“四年级各班捐书情况统计图”回答问题。",
+   "items": [
+    {
+     "id": "q18",
+     "type": "fill",
+     "score": 4,
+     "text": "纵轴每格代表[0]本，三班捐了[1]本。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "25"
+      ]
+     ],
+     "explanation": "纵轴上每格是 5 本；三班的直条有 5 格，5×5＝25（本）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">四年级各班捐书情况统计图</text><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"224.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"50.0\" y1=\"202.0\" x2=\"370.0\" y2=\"202.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"206.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">5</text><line x1=\"50.0\" y1=\"184.0\" x2=\"370.0\" y2=\"184.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"188.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">10</text><line x1=\"50.0\" y1=\"166.0\" x2=\"370.0\" y2=\"166.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"170.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">15</text><line x1=\"50.0\" y1=\"148.0\" x2=\"370.0\" y2=\"148.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"152.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"50.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"134.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">25</text><line x1=\"50.0\" y1=\"112.0\" x2=\"370.0\" y2=\"112.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"116.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">30</text><line x1=\"50.0\" y1=\"94.0\" x2=\"370.0\" y2=\"94.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"98.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">35</text><line x1=\"50.0\" y1=\"76.0\" x2=\"370.0\" y2=\"76.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"80.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">40</text><line x1=\"50.0\" y1=\"58.0\" x2=\"370.0\" y2=\"58.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"62.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">45</text><line x1=\"50.0\" y1=\"40.0\" x2=\"370.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"44.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">50</text><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"30.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"46.0\" y=\"24.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">数量/本</text><rect x=\"73.0\" y=\"112.0\" width=\"34.0\" height=\"108.0\" fill=\"#4a86e8\"/><rect x=\"153.0\" y=\"40.0\" width=\"34.0\" height=\"180.0\" fill=\"#4a86e8\"/><rect x=\"233.0\" y=\"130.0\" width=\"34.0\" height=\"90.0\" fill=\"#4a86e8\"/><rect x=\"313.0\" y=\"94.0\" width=\"34.0\" height=\"126.0\" fill=\"#4a86e8\"/><text x=\"90.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">一班</text><text x=\"170.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">二班</text><text x=\"250.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">三班</text><text x=\"330.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">四班</text></svg>"
+    },
+    {
+     "id": "q19",
+     "type": "calc",
+     "score": 7,
+     "prompt": "二班比三班多捐了多少本？",
+     "answers": [
+      "25"
+     ],
+     "explanation": "50－25＝25（本）。",
+     "unit": "本"
+    },
+    {
+     "id": "q20",
+     "type": "calc",
+     "score": 7,
+     "prompt": "四个班一共捐了多少本？",
+     "answers": [
+      "140"
+     ],
+     "explanation": "30＋50＋25＋35＝140（本）。",
+     "unit": "本"
+    },
+    {
+     "id": "q21",
+     "type": "calc",
+     "score": 7,
+     "prompt": "平均每个班捐了多少本？",
+     "answers": [
+      "35"
+     ],
+     "explanation": "先求总数 140 本，再平均分给 4 个班：140÷4＝35（本）。",
+     "unit": "本"
+    },
+    {
+     "id": "q22",
+     "type": "calc",
+     "score": 7,
+     "prompt": "一班再捐多少本就和二班同样多？",
+     "answers": [
+      "20"
+     ],
+     "explanation": "50－30＝20（本）。",
+     "unit": "本"
+    }
+   ]
+  },
+  {
+   "title": "五、看图回答（兴趣小组人数统计图）",
+   "instruction": "看“兴趣小组人数统计图”回答问题。",
+   "items": [
+    {
+     "id": "q23",
+     "type": "fill",
+     "score": 4,
+     "text": "体育小组有男生[0]人，女生[1]人。",
+     "answers": [
+      [
+       "20"
+      ],
+      [
+       "14"
+      ]
+     ],
+     "explanation": "每格代表 2 人；体育小组男生直条 10 格是 20 人，女生直条 7 格是 14 人。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\" width=\"380\" height=\"250\" font-family=\"sans-serif\" font-size=\"14\"><text x=\"190.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">兴趣小组人数统计图</text><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"224.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"50.0\" y1=\"202.0\" x2=\"370.0\" y2=\"202.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"206.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">2</text><line x1=\"50.0\" y1=\"184.0\" x2=\"370.0\" y2=\"184.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"188.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"50.0\" y1=\"166.0\" x2=\"370.0\" y2=\"166.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"170.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">6</text><line x1=\"50.0\" y1=\"148.0\" x2=\"370.0\" y2=\"148.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"152.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">8</text><line x1=\"50.0\" y1=\"130.0\" x2=\"370.0\" y2=\"130.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"134.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">10</text><line x1=\"50.0\" y1=\"112.0\" x2=\"370.0\" y2=\"112.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"116.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">12</text><line x1=\"50.0\" y1=\"94.0\" x2=\"370.0\" y2=\"94.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"98.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">14</text><line x1=\"50.0\" y1=\"76.0\" x2=\"370.0\" y2=\"76.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"80.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">16</text><line x1=\"50.0\" y1=\"58.0\" x2=\"370.0\" y2=\"58.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"62.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">18</text><line x1=\"50.0\" y1=\"40.0\" x2=\"370.0\" y2=\"40.0\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"44.0\" y=\"44.0\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"50.0\" y1=\"220.0\" x2=\"50.0\" y2=\"30.0\" stroke=\"#222\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"220.0\" x2=\"370.0\" y2=\"220.0\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"46.0\" y=\"24.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">人数/人</text><rect x=\"69.3\" y=\"112.0\" width=\"34.0\" height=\"108.0\" fill=\"#4a86e8\"/><rect x=\"176.0\" y=\"40.0\" width=\"34.0\" height=\"180.0\" fill=\"#4a86e8\"/><rect x=\"282.7\" y=\"148.0\" width=\"34.0\" height=\"72.0\" fill=\"#4a86e8\"/><rect x=\"103.3\" y=\"76.0\" width=\"34.0\" height=\"144.0\" fill=\"#f6a04d\"/><rect x=\"210.0\" y=\"94.0\" width=\"34.0\" height=\"126.0\" fill=\"#f6a04d\"/><rect x=\"316.7\" y=\"58.0\" width=\"34.0\" height=\"162.0\" fill=\"#f6a04d\"/><text x=\"103.3\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">美术</text><text x=\"210.0\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">体育</text><text x=\"316.7\" y=\"238.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">音乐</text><rect x=\"260\" y=\"28\" width=\"12\" height=\"12\" fill=\"#4a86e8\"/><text x=\"276.0\" y=\"39.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">男生</text><rect x=\"320\" y=\"28\" width=\"12\" height=\"12\" fill=\"#f6a04d\"/><text x=\"336.0\" y=\"39.0\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\">女生</text></svg>"
+    },
+    {
+     "id": "q24",
+     "type": "calc",
+     "score": 7,
+     "prompt": "体育小组一共有多少人？",
+     "answers": [
+      "34"
+     ],
+     "explanation": "20＋14＝34（人）。",
+     "unit": "人"
+    },
+    {
+     "id": "q25",
+     "type": "calc",
+     "score": 7,
+     "prompt": "三个小组的女生一共有多少人？",
+     "answers": [
+      "48"
+     ],
+     "explanation": "16＋14＋18＝48（人）。",
+     "unit": "人"
+    },
+    {
+     "id": "q26",
+     "type": "calc",
+     "score": 7,
+     "prompt": "美术小组的女生比男生多多少人？",
+     "answers": [
+      "4"
+     ],
+     "explanation": "16－12＝4（人）。",
+     "unit": "人"
+    }
+   ]
+  },
+  {
+   "title": "六、画一画",
+   "instruction": "超市某天卖出苹果 45 千克、香蕉 30 千克、梨 25 千克、橙子 40 千克。画条形统计图时纵轴每格代表 5 千克。",
+   "items": [
+    {
+     "id": "q27",
+     "type": "fill",
+     "score": 8,
+     "text": "苹果的直条画[0]格，香蕉画[1]格，梨画[2]格，橙子画[3]格。",
+     "answers": [
+      [
+       "9"
+      ],
+      [
+       "6"
+      ],
+      [
+       "5"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "explanation": "格数＝数量÷每格代表的数：45÷5＝9，30÷5＝6，25÷5＝5，40÷5＝8。"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目全部自编；统计数据是虚构的，直条都停在整格或半格上。"
+  ],
+  "sources": [
+   "人教版四年级上册数学 第六单元 条形统计图（重点知识点卡片，NAS 原始物料/数学/四年级上册）",
+   "仓库题库 sites/math/banks/barchart.json（同单元知识点）"
+  ]
+ }
+}

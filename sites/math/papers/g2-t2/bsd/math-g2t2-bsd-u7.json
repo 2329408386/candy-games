@@ -1,0 +1,297 @@
+{
+ "id": "math-g2t2-bsd-u7",
+ "subject": "math",
+ "term": "g2-t2",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 7,
+ "unitName": "分类",
+ "title": "二年级下册 第七单元 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "把同一类的物体放在一起，叫作 [0]。",
+     "answers": [
+      [
+       "分类"
+      ]
+     ],
+     "score": 3,
+     "explanation": "把同一类的放在一起就是分类。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "苹果、白菜、香蕉、萝卜、梨、黄瓜、西瓜。按水果和蔬菜分，水果有 [0] 种，蔬菜有 [1] 种。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 6,
+     "explanation": "水果：苹果、香蕉、梨、西瓜，4 种；蔬菜：白菜、萝卜、黄瓜，3 种。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "按同一个标准分类时，每样东西只能分到 [0] 类里。",
+     "answers": [
+      [
+       "一",
+       "1"
+      ]
+     ],
+     "score": 3,
+     "explanation": "标准统一，每样东西只属于其中一类，不重复、不遗漏。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "看图：按颜色分，可以分成 [0] 类，红色的有 [1] 个；按形状分，三角形有 [2] 个。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "4"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 9,
+     "explanation": "颜色有红、蓝、黄 3 种；红色的是圆、三角形、正方形、三角形，共 4 个；三角形有 3 个。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 70\" width=\"500\" height=\"70\"><circle cx=\"35\" cy=\"35\" r=\"22\" fill=\"#e74c3c\" stroke=\"#333\"/><circle cx=\"95\" cy=\"35\" r=\"22\" fill=\"#3a7bd5\" stroke=\"#333\"/><polygon points=\"155,10 178,58 132,58\" fill=\"#e74c3c\" stroke=\"#333\"/><rect x=\"194\" y=\"14\" width=\"42\" height=\"42\" fill=\"#e74c3c\" stroke=\"#333\"/><polygon points=\"275,10 298,58 252,58\" fill=\"#3a7bd5\" stroke=\"#333\"/><polygon points=\"335,10 358,58 312,58\" fill=\"#e74c3c\" stroke=\"#333\"/><circle cx=\"395\" cy=\"35\" r=\"22\" fill=\"#f1c40f\" stroke=\"#333\"/><rect x=\"434\" y=\"14\" width=\"42\" height=\"42\" fill=\"#3a7bd5\" stroke=\"#333\"/></svg>",
+     "id": "1-4"
+    }
+   ],
+   "instruction": "每空 3 分。"
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "分类时，标准不同，分的结果可能不同。",
+     "answer": true,
+     "score": 3,
+     "explanation": "比如图形可以按颜色分，也可以按形状分，结果不一样。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "铅笔、橡皮、尺子都是学习用品，可以分在同一类。",
+     "answer": true,
+     "score": 3,
+     "explanation": "按用途分，它们都是学习用品。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "同一堆东西只能有一种分法。",
+     "answer": false,
+     "score": 3,
+     "explanation": "同一堆东西可以按不同的标准分，有多种分法。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "按颜色分时，红色的圆和红色的三角形分在同一类。",
+     "answer": true,
+     "score": 3,
+     "explanation": "按颜色分只看颜色，它们都是红色。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "把全班同学分成“男生、女生、戴眼镜的同学”三类，用的是同一个标准。",
+     "answer": false,
+     "score": 3,
+     "explanation": "男生、女生是按性别分，戴眼镜是另一个标准，混在一起会有同学被分到两类里。",
+     "id": "2-5"
+    }
+   ],
+   "instruction": "每题 3 分。"
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的物品中，和其他三个不是同一类的是（　）。",
+     "options": [
+      "苹果",
+      "香蕉",
+      "西瓜",
+      "白菜"
+     ],
+     "answer": "白菜",
+     "score": 3,
+     "explanation": "苹果、香蕉、西瓜是水果，白菜是蔬菜。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "第一组：红圆、红三角形、红正方形；第二组：蓝圆、蓝三角形、蓝正方形。这是按（　）分的。",
+     "options": [
+      "颜色",
+      "形状",
+      "大小"
+     ],
+     "answer": "颜色",
+     "score": 3,
+     "explanation": "每组里形状都不同，但颜色相同，是按颜色分的。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "整理书包时，把语文书、数学书放在一起，把铅笔、尺子放在文具盒里。这是按（　）分的。",
+     "options": [
+      "用途",
+      "颜色",
+      "大小"
+     ],
+     "answer": "用途",
+     "score": 3,
+     "explanation": "书用来读，文具用来写和画，是按用途分的。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "二（2）班调查了同学们最喜欢的水果，结果如下表。最喜欢（　）的人最多。",
+     "options": [
+      "苹果",
+      "香蕉",
+      "橘子",
+      "梨"
+     ],
+     "answer": "橘子",
+     "score": 3,
+     "explanation": "比一比表里的人数，12 最大，是橘子。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 66\" width=\"352\" height=\"66\"><rect x=\"1\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"36.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">水果</text><rect x=\"71\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"106.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">苹果</text><rect x=\"141\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"176.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">香蕉</text><rect x=\"211\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"246.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">橘子</text><rect x=\"281\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"316.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">梨</text><rect x=\"1\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"36.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">人数</text><rect x=\"71\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"106.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">9</text><rect x=\"141\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"176.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><rect x=\"211\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"246.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">12</text><rect x=\"281\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"316.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的分法中，标准不统一的是（　）。",
+     "options": [
+      "红色、黄色、蓝色",
+      "圆、三角形、正方形",
+      "红色、圆、大的"
+     ],
+     "answer": "红色、圆、大的",
+     "score": 3,
+     "explanation": "第三种分法里有颜色、形状、大小三个标准，不统一。",
+     "id": "3-5"
+    }
+   ],
+   "instruction": "每题 3 分。"
+  },
+  {
+   "title": "四、整理与统计",
+   "items": [
+    {
+     "type": "fill",
+     "text": "看统计表：一共调查了 [0] 人；喜欢橘子的比喜欢梨的多 [1] 人。",
+     "answers": [
+      [
+       "32"
+      ],
+      [
+       "7"
+      ]
+     ],
+     "score": 6,
+     "explanation": "9＋6＋12＋5＝32（人）；12－5＝7（人）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 66\" width=\"352\" height=\"66\"><rect x=\"1\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"36.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">水果</text><rect x=\"71\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"106.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">苹果</text><rect x=\"141\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"176.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">香蕉</text><rect x=\"211\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"246.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">橘子</text><rect x=\"281\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"316.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">梨</text><rect x=\"1\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"36.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">人数</text><rect x=\"71\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"106.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">9</text><rect x=\"141\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"176.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><rect x=\"211\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"246.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">12</text><rect x=\"281\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"316.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "看图，先按形状分，再按颜色分：三角形里，红色的有 [0] 个，蓝色的有 [1] 个。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "1"
+      ]
+     ],
+     "score": 6,
+     "explanation": "3 个三角形里，2 个红色、1 个蓝色。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 70\" width=\"500\" height=\"70\"><circle cx=\"35\" cy=\"35\" r=\"22\" fill=\"#e74c3c\" stroke=\"#333\"/><circle cx=\"95\" cy=\"35\" r=\"22\" fill=\"#3a7bd5\" stroke=\"#333\"/><polygon points=\"155,10 178,58 132,58\" fill=\"#e74c3c\" stroke=\"#333\"/><rect x=\"194\" y=\"14\" width=\"42\" height=\"42\" fill=\"#e74c3c\" stroke=\"#333\"/><polygon points=\"275,10 298,58 252,58\" fill=\"#3a7bd5\" stroke=\"#333\"/><polygon points=\"335,10 358,58 312,58\" fill=\"#e74c3c\" stroke=\"#333\"/><circle cx=\"395\" cy=\"35\" r=\"22\" fill=\"#f1c40f\" stroke=\"#333\"/><rect x=\"434\" y=\"14\" width=\"42\" height=\"42\" fill=\"#3a7bd5\" stroke=\"#333\"/></svg>",
+     "id": "4-2"
+    }
+   ],
+   "instruction": "每空 3 分。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "看统计表，喜欢橘子的人数是喜欢香蕉的几倍？",
+     "answers": [
+      "2"
+     ],
+     "unit": "倍",
+     "score": 9,
+     "explanation": "求 12 是 6 的几倍，用除法。 列式：12÷6＝2。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 66\" width=\"352\" height=\"66\"><rect x=\"1\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"36.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">水果</text><rect x=\"71\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"106.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">苹果</text><rect x=\"141\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"176.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">香蕉</text><rect x=\"211\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"246.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">橘子</text><rect x=\"281\" y=\"1\" width=\"70\" height=\"32\" fill=\"#eef4fb\" stroke=\"#333\"/><text x=\"316.0\" y=\"23.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">梨</text><rect x=\"1\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"36.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">人数</text><rect x=\"71\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"106.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">9</text><rect x=\"141\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"176.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><rect x=\"211\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"246.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">12</text><rect x=\"281\" y=\"33\" width=\"70\" height=\"32\" fill=\"#fff\" stroke=\"#333\"/><text x=\"316.0\" y=\"55.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "图书角里有故事书 45 本、科技书 28 本、连环画 37 本。一共有多少本？",
+     "answers": [
+      "110"
+     ],
+     "unit": "本",
+     "score": 9,
+     "explanation": "45＋28＝73，73＋37＝110。 列式：45＋28＋37＝110（本）。",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "有 36 个皮球，按颜色分：红球 15 个，黄球 9 个，其余是蓝球。蓝球有多少个？",
+     "answers": [
+      "12"
+     ],
+     "unit": "个",
+     "score": 9,
+     "explanation": "36－15＝21，21－9＝12。 列式：36－15－9＝12（个）。",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "二年级同学按兴趣分组，美术组有 24 人，比音乐组多 6 人。音乐组有多少人？",
+     "answers": [
+      "18"
+     ],
+     "unit": "人",
+     "score": 10,
+     "explanation": "美术组比音乐组多 6 人，音乐组就比美术组少 6 人，用减法。 列式：24－6＝18（人）。",
+     "id": "5-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "覆盖第七单元分类：按给定标准分类、自选标准分类、标准要统一、先按一个标准再按另一个标准分，用简单统计表整理数据。",
+   "题目自编，情境虚构，非教材或现成试卷原题。"
+  ],
+  "sources": [
+   "北师大版二年级下册数学（2025 新教材）单元目录：sites/math/units.json",
+   "知识点参考：仓库题库 sites/math/banks/sorting.json"
+  ]
+ }
+}

@@ -11,7 +11,11 @@
   ]
  },
  "draw": {"by": ["category"], "counts": {"读音": 10, "多音字": 10}},
- "ui": {"instruction": "看标出的字，选出它在这里的读音。"},
+ "ui": {
+  "instruction": "看标出的字，选出它在这里的读音。",
+  "units": ["1", "2", "3", "5", "6", "7", "8"],
+  "unitNames": {"1": "第一单元·识字", "2": "第二单元·阅读", "3": "第三单元·阅读", "5": "第五单元·识字", "6": "第六单元·阅读", "7": "第七单元·阅读", "8": "第八单元·阅读"}
+ },
  "questions": [
   {
    "id": "g1t2-pinyin-001",
@@ -22,7 +26,8 @@
    "options": ["shuāng", "suāng", "shuǎng", "shāng"],
    "answer": "shuāng",
    "explanation": "“秋霜”的“霜”读 shuāng。声母是翘舌音 sh，韵母是 uang，第一声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "秋霜（shuāng）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "秋霜（shuāng）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-002",
@@ -33,7 +38,8 @@
    "options": ["piāo", "piáo", "biāo", "piào"],
    "answer": "piāo",
    "explanation": "“飘动”的“飘”读 piāo。声母是 p，第一声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "飘动（piāo）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "飘动（piāo）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-003",
@@ -44,7 +50,8 @@
    "options": ["chí", "cí", "chǐ", "shí"],
    "answer": "chí",
    "explanation": "“池子”的“池”读 chí。声母是翘舌音 ch，第二声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "池子（chí）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "池子（chí）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-004",
@@ -55,7 +62,8 @@
    "options": ["hú", "fú", "hū", "hǔ"],
    "answer": "hú",
    "explanation": "“姓胡”的“胡”读 hú。声母是 h，不是 f，第二声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "姓胡（hú）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "姓胡（hú）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-005",
@@ -66,7 +74,8 @@
    "options": ["ràng", "làng", "ràn", "rǎng"],
    "answer": "ràng",
    "explanation": "“让开”的“让”读 ràng。声母是 r，不是 l；韵母是后鼻韵母 ang，第四声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "让开（ràng）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "让开（ràng）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-006",
@@ -77,7 +86,8 @@
    "options": ["xǐ", "xī", "xì", "qǐ"],
    "answer": "xǐ",
    "explanation": "“喜欢”的“喜”读 xǐ。声母是 x，第三声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "喜欢（xǐ）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "喜欢（xǐ）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-007",
@@ -88,7 +98,8 @@
    "options": ["gǎn", "gǎng", "gàn", "kǎn"],
    "answer": "gǎn",
    "explanation": "“感动”的“感”读 gǎn。韵母是前鼻韵母 an，第三声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "感动（gǎn）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "感动（gǎn）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-008",
@@ -99,7 +110,8 @@
    "options": ["chàng", "càng", "chàn", "cháng"],
    "answer": "chàng",
    "explanation": "“合唱”的“唱”读 chàng。声母是翘舌音 ch，韵母是后鼻韵母 ang，第四声。",
-   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "合唱（chàng）"}
+   "source": {"lesson": "第一单元", "type": "易错字音", "label": "第一单元 · 易错字音", "detailTitle": "查看词语", "detail": "合唱（chàng）"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-009",
@@ -110,7 +122,8 @@
    "options": ["rè", "lè", "rě", "ruò"],
    "answer": "rè",
    "explanation": "“热爱”的“热”读 rè。声母是 r，不是 l，第四声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "热爱（rè）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "热爱（rè）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-010",
@@ -121,7 +134,8 @@
    "options": ["xìng", "xìn", "xīng", "qìng"],
    "answer": "xìng",
    "explanation": "“幸福”的“幸”读 xìng。韵母是后鼻韵母 ing，第四声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "幸福（xìng）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "幸福（xìng）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-011",
@@ -132,7 +146,8 @@
    "options": ["fú", "hú", "fù", "fǔ"],
    "answer": "fú",
    "explanation": "“福气”的“福”读 fú。声母是 f，不是 h，第二声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "福气（fú）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "福气（fú）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-012",
@@ -143,7 +158,8 @@
    "options": ["jǐng", "jǐn", "jìng", "qǐng"],
    "answer": "jǐng",
    "explanation": "“水井”的“井”读 jǐng。韵母是后鼻韵母 ing，第三声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "水井（jǐng）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "水井（jǐng）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-013",
@@ -154,7 +170,8 @@
    "options": ["qīn", "qīng", "xīn", "qìn"],
    "answer": "qīn",
    "explanation": "“乡亲”的“亲”读 qīn。韵母是前鼻韵母 in，第一声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "乡亲（qīn）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "乡亲（qīn）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-014",
@@ -165,7 +182,8 @@
    "options": ["zhàn", "zàn", "zhàng", "zhǎn"],
    "answer": "zhàn",
    "explanation": "“战士”的“战”读 zhàn。声母是翘舌音 zh，韵母是前鼻韵母 an，第四声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "战士（zhàn）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "战士（zhàn）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-015",
@@ -176,7 +194,8 @@
    "options": ["sù", "shù", "sū", "cù"],
    "answer": "sù",
    "explanation": "“诉说”的“诉”读 sù。声母是平舌音 s，不是翘舌音 sh，第四声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "诉说（sù）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "诉说（sù）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-016",
@@ -187,7 +206,8 @@
    "options": ["chǎng", "cǎng", "cháng", "chǎn"],
    "answer": "chǎng",
    "explanation": "“广场”的“场”读 chǎng。声母是翘舌音 ch，韵母是后鼻韵母 ang，第三声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "广场（chǎng）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "广场（chǎng）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-017",
@@ -198,7 +218,8 @@
    "options": ["fēi", "fěi", "huī", "féi"],
    "answer": "fēi",
    "explanation": "“非常”的“非”读 fēi。声母是 f，第一声。",
-   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "非常（fēi）"}
+   "source": {"lesson": "第二单元", "type": "易错字音", "label": "第二单元 · 易错字音", "detailTitle": "查看词语", "detail": "非常（fēi）"},
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-018",
@@ -209,7 +230,8 @@
    "options": ["hū", "fū", "hú", "hù"],
    "answer": "hū",
    "explanation": "“忽然”的“忽”读 hū。声母是 h，不是 f，第一声。",
-   "source": {"lesson": "第三单元", "type": "易错字音", "label": "第三单元 · 易错字音", "detailTitle": "查看词语", "detail": "忽然（hū）"}
+   "source": {"lesson": "第三单元", "type": "易错字音", "label": "第三单元 · 易错字音", "detailTitle": "查看词语", "detail": "忽然（hū）"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-019",
@@ -220,7 +242,8 @@
    "options": ["lín", "líng", "nín", "lǐn"],
    "answer": "lín",
    "explanation": "“邻居”的“邻”读 lín。声母是 l，韵母是前鼻韵母 in，第二声。",
-   "source": {"lesson": "第三单元", "type": "易错字音", "label": "第三单元 · 易错字音", "detailTitle": "查看词语", "detail": "邻居（lín）"}
+   "source": {"lesson": "第三单元", "type": "易错字音", "label": "第三单元 · 易错字音", "detailTitle": "查看词语", "detail": "邻居（lín）"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-020",
@@ -231,7 +254,8 @@
    "options": ["shéng", "shén", "chéng", "shēng"],
    "answer": "shéng",
    "explanation": "“跳绳”的“绳”读 shéng。声母是翘舌音 sh，韵母是后鼻韵母 eng，第二声。",
-   "source": {"lesson": "第三单元", "type": "易错字音", "label": "第三单元 · 易错字音", "detailTitle": "查看词语", "detail": "跳绳（shéng）"}
+   "source": {"lesson": "第三单元", "type": "易错字音", "label": "第三单元 · 易错字音", "detailTitle": "查看词语", "detail": "跳绳（shéng）"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-021",
@@ -275,7 +299,8 @@
    "options": ["cáng", "cán", "chán", "cāng"],
    "answer": "cáng",
    "explanation": "“捉迷藏”的“藏”读 cáng。声母是平舌音 c，韵母是后鼻韵母 ang，第二声。",
-   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "捉迷藏（cáng）"}
+   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "捉迷藏（cáng）"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-025",
@@ -286,7 +311,8 @@
    "options": ["chén", "cén", "chéng", "shén"],
    "answer": "chén",
    "explanation": "“清晨”的“晨”读 chén。声母是翘舌音 ch，韵母是前鼻韵母 en，第二声。",
-   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "清晨（chén）"}
+   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "清晨（chén）"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-026",
@@ -297,7 +323,8 @@
    "options": ["liáng", "niáng", "lián", "liàng"],
    "answer": "liáng",
    "explanation": "“粮食”的“粮”读 liáng。声母是 l，韵母是后鼻韵母 iang，第二声。",
-   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "粮食（liáng）"}
+   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "粮食（liáng）"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-027",
@@ -308,7 +335,8 @@
    "options": ["nuǎn", "luǎn", "nuàn", "nǎn"],
    "answer": "nuǎn",
    "explanation": "“暖风”的“暖”读 nuǎn。声母是 n，不是 l，韵母是 uan，第三声。",
-   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "暖风（nuǎn）"}
+   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "暖风（nuǎn）"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-028",
@@ -319,7 +347,8 @@
    "options": ["cāo", "chāo", "zāo", "cǎo"],
    "answer": "cāo",
    "explanation": "“操场”的“操”读 cāo。声母是平舌音 c，第一声。",
-   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "操场（cāo）"}
+   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "操场（cāo）"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-029",
@@ -330,7 +359,8 @@
    "options": ["líng", "lín", "níng", "lǐng"],
    "answer": "líng",
    "explanation": "“铃声”的“铃”读 líng。声母是 l，韵母是后鼻韵母 ing，第二声。",
-   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "铃声（líng）"}
+   "source": {"lesson": "第五单元", "type": "易错字音", "label": "第五单元 · 易错字音", "detailTitle": "查看词语", "detail": "铃声（líng）"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-030",
@@ -341,7 +371,8 @@
    "options": ["lù", "lǜ", "nù", "lú"],
    "answer": "lù",
    "explanation": "“露珠”的“露”读 lù。声母是 l，韵母是 u，第四声。",
-   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "露珠（lù）"}
+   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "露珠（lù）"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-031",
@@ -352,7 +383,8 @@
    "options": ["táo", "tāo", "dáo", "tóu"],
    "answer": "táo",
    "explanation": "“淘气”的“淘”读 táo。声母是 t，韵母是 ao，第二声。",
-   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "淘气（táo）"}
+   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "淘气（táo）"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-032",
@@ -363,7 +395,8 @@
    "options": ["lán", "nán", "lǎn", "láng"],
    "answer": "lán",
    "explanation": "“摇篮”的“篮”读 lán。声母是 l，韵母是前鼻韵母 an，第二声。",
-   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "摇篮（lán）"}
+   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "摇篮（lán）"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-033",
@@ -374,7 +407,8 @@
    "options": ["chì", "cì", "chí", "zhì"],
    "answer": "chì",
    "explanation": "“翅膀”的“翅”读 chì。声母是翘舌音 ch，第四声。",
-   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "翅膀（chì）"}
+   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "翅膀（chì）"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-034",
@@ -385,7 +419,8 @@
    "options": ["mēn", "mén", "měn", "bēn"],
    "answer": "mēn",
    "explanation": "“闷热”的“闷”读 mēn。“闷热”的“闷”读第一声 mēn。",
-   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "闷热（mēn）"}
+   "source": {"lesson": "第六单元", "type": "易错字音", "label": "第六单元 · 易错字音", "detailTitle": "查看词语", "detail": "闷热（mēn）"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-035",
@@ -396,7 +431,8 @@
    "options": ["chí", "cí", "qí", "zhí"],
    "answer": "chí",
    "explanation": "“迟到”的“迟”读 chí。声母是翘舌音 ch，第二声。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "迟到（chí）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "迟到（chí）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-036",
@@ -407,7 +443,8 @@
    "options": ["xióng", "xíng", "qióng", "xiōng"],
    "answer": "xióng",
    "explanation": "“狗熊”的“熊”读 xióng。声母是 x，韵母是后鼻韵母 iong，第二声。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "狗熊（xióng）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "狗熊（xióng）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-037",
@@ -418,7 +455,8 @@
    "options": ["bāi", "pāi", "bái", "bēi"],
    "answer": "bāi",
    "explanation": "“掰开”的“掰”读 bāi。声母是 b，韵母是 ai，第一声。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "掰开（bāi）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "掰开（bāi）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-038",
@@ -429,7 +467,8 @@
    "options": ["zhāi", "zāi", "zhái", "chāi"],
    "answer": "zhāi",
    "explanation": "“采摘”的“摘”读 zhāi。声母是翘舌音 zh，第一声。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "采摘（zhāi）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "采摘（zhāi）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-039",
@@ -440,7 +479,8 @@
    "options": ["zǎo", "zhǎo", "cǎo", "zào"],
    "answer": "zǎo",
    "explanation": "“洗澡”的“澡”读 zǎo。声母是平舌音 z，不是翘舌音 zh，第三声。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "洗澡（zǎo）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "洗澡（zǎo）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-040",
@@ -451,7 +491,8 @@
    "options": ["pén", "péng", "bén", "pēn"],
    "answer": "pén",
    "explanation": "“脸盆”的“盆”读 pén。韵母是前鼻韵母 en，第二声。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "脸盆（pén）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "脸盆（pén）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-041",
@@ -462,7 +503,8 @@
    "options": ["xīn", "xīng", "qīn", "xìn"],
    "answer": "xīn",
    "explanation": "“清新”的“新”读 xīn。韵母是前鼻韵母 in，第一声。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "清新（xīn）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "清新（xīn）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-042",
@@ -473,7 +515,8 @@
    "options": ["yǐ", "jǐ", "yí", "yì"],
    "answer": "yǐ",
    "explanation": "“已经”的“已”读 yǐ。“已经”的“已”读 yǐ。“自己”的“己”才读 jǐ。",
-   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "已经（yǐ）"}
+   "source": {"lesson": "第七单元", "type": "易错字音", "label": "第七单元 · 易错字音", "detailTitle": "查看词语", "detail": "已经（yǐ）"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-043",
@@ -484,7 +527,8 @@
    "options": ["niáng", "liáng", "nián", "niàng"],
    "answer": "niáng",
    "explanation": "“新娘”的“娘”读 niáng。声母是 n，不是 l，韵母是后鼻韵母 iang，第二声。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "新娘（niáng）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "新娘（niáng）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-044",
@@ -495,7 +539,8 @@
    "options": ["bìng", "bìn", "pìng", "bīng"],
    "answer": "bìng",
    "explanation": "“生病”的“病”读 bìng。韵母是后鼻韵母 ing，第四声。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "生病（bìng）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "生病（bìng）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-045",
@@ -506,7 +551,8 @@
    "options": ["lán", "nán", "láng", "lǎn"],
    "answer": "lán",
    "explanation": "“拦住”的“拦”读 lán。声母是 l，韵母是前鼻韵母 an，第二声。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "拦住（lán）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "拦住（lán）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-046",
@@ -517,7 +563,8 @@
    "options": ["lǐng", "lǐn", "nǐng", "lìng"],
    "answer": "lǐng",
    "explanation": "“领头”的“领”读 lǐng。声母是 l，韵母是后鼻韵母 ing，第三声。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "领头（lǐng）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "领头（lǐng）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-047",
@@ -528,7 +575,8 @@
    "options": ["bō", "bá", "pō", "bó"],
    "answer": "bō",
    "explanation": "“拨水”的“拨”读 bō。“拨”读 bō，第一声；“拔河”的“拔”才读 bá。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "拨水（bō）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "拨水（bō）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-048",
@@ -539,7 +587,8 @@
    "options": ["zhuǎn", "zuǎn", "chuǎn", "zhuǎng"],
    "answer": "zhuǎn",
    "explanation": "“转身”的“转”读 zhuǎn。声母是翘舌音 zh，韵母是前鼻韵母 uan，第三声。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "转身（zhuǎn）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "转身（zhuǎn）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-049",
@@ -550,7 +599,8 @@
    "options": ["chǎo", "cǎo", "chāo", "shǎo"],
    "answer": "chǎo",
    "explanation": "“吵闹”的“吵”读 chǎo。声母是翘舌音 ch，第三声。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "吵闹（chǎo）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "吵闹（chǎo）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-050",
@@ -561,7 +611,8 @@
    "options": ["dǐng", "dǐn", "tǐng", "dìng"],
    "answer": "dǐng",
    "explanation": "“山顶”的“顶”读 dǐng。韵母是后鼻韵母 ing，第三声。",
-   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "山顶（dǐng）"}
+   "source": {"lesson": "第八单元", "type": "易错字音", "label": "第八单元 · 易错字音", "detailTitle": "查看词语", "detail": "山顶（dǐng）"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-051",
@@ -572,7 +623,8 @@
    "options": ["zhī", "zhǐ"],
    "answer": "zhǐ",
    "explanation": "“只有”的“只”读 zhǐ。一只、两只，数小动物时读 zhī；只有、只会，表示“仅仅”时读 zhǐ。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从前，这里只有一棵树，"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "从前，这里只有一棵树，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-052",
@@ -583,7 +635,8 @@
    "options": ["zhī", "zhǐ"],
    "answer": "zhī",
    "explanation": "“一只”的“只”读 zhī。一只、两只，数小动物时读 zhī；只有、只会，表示“仅仅”时读 zhǐ。",
-   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一只大蚂蚁说："}
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一只大蚂蚁说："},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-053",
@@ -594,7 +647,8 @@
    "options": ["lè", "yuè"],
    "answer": "lè",
    "explanation": "“快乐”的“乐”读 lè。快乐、乐园，表示高兴时读 lè；音乐、乐器，和声音、乐曲有关时读 yuè。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "树很快乐，"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "树很快乐，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-054",
@@ -611,7 +665,8 @@
     "label": "《怎么都快乐》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "当然还有看书，画画，听音乐……"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-055",
@@ -628,7 +683,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小公鸡找到了许多虫子，吃得很欢。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-056",
@@ -639,7 +695,8 @@
    "options": ["de", "děi", "dé"],
    "answer": "děi",
    "explanation": "“得有”的“得”读 děi。跑得快、吃得很欢，放在动作后面读轻声 de；表示“必须、要”时读 děi；得到、得奖，表示“拿到”时读 dé。",
-   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "讲故事得有人听才行，"}
+   "source": {"lesson": "怎么都快乐", "type": "课文原句", "label": "《怎么都快乐》 · 课文原句", "detailTitle": "查看课文原句", "detail": "讲故事得有人听才行，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-057",
@@ -656,7 +713,8 @@
     "label": "《动物王国开大会》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "大会在哪儿开呀？你得说清楚。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-058",
@@ -689,7 +747,8 @@
    "options": ["le", "liǎo"],
    "answer": "le",
    "explanation": "“病了”的“了”读 le。放在句末或动作后面读轻声 le；了解、了不起读 liǎo。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "棉花姑娘生病了，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "棉花姑娘生病了，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-061",
@@ -700,7 +759,8 @@
    "options": ["kōng", "kòng"],
    "answer": "kōng",
    "explanation": "“半空”的“空”读 kōng。天空、半空、空着手读 kōng；有空、空地，表示有时间或没被占用时读 kòng。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜻蜓半空展翅飞，"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜻蜓半空展翅飞，"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-062",
@@ -711,7 +771,8 @@
    "options": ["kōng", "kòng"],
    "answer": "kòng",
    "explanation": "“有空”的“空”读 kòng。天空、半空、空着手读 kōng；有空、空地，表示有时间或没被占用时读 kòng。",
-   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鱼，小鱼，今天怎么有空出来呀？"}
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鱼，小鱼，今天怎么有空出来呀？"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-063",
@@ -722,7 +783,8 @@
    "options": ["kōng", "kòng"],
    "answer": "kōng",
    "explanation": "“空着手”的“空”读 kōng。天空、半空、空着手读 kōng；有空、空地，表示有时间或没被占用时读 kòng。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子只好空着手回家去。"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小猴子只好空着手回家去。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-064",
@@ -750,7 +812,8 @@
     "label": "《小公鸡和小鸭子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "让小公鸡坐在自己的背上。"
-   }
+   },
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-066",
@@ -761,7 +824,8 @@
    "options": ["bèi", "bēi"],
    "answer": "bēi",
    "explanation": "“背着”的“背”读 bēi。后背、背上，指身体的后面读 bèi；背着书包，用背驮东西时读 bēi。",
-   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "就背着书包上学去了。"}
+   "source": {"lesson": "一分钟", "type": "课文原句", "label": "《一分钟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "就背着书包上学去了。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-067",
@@ -772,7 +836,8 @@
    "options": ["yā", "ya"],
    "answer": "yā",
    "explanation": "“哎呀”的“呀”读 yā。哎呀，表示吃惊时读 yā；放在句末表示语气时读轻声 ya。",
-   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "哎呀！忘了说地点。"}
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "哎呀！忘了说地点。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-068",
@@ -783,7 +848,8 @@
    "options": ["yā", "ya"],
    "answer": "ya",
    "explanation": "“低呀”的“呀”读 ya。哎呀，表示吃惊时读 yā；放在句末表示语气时读轻声 ya。",
-   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你为什么飞得这么低呀？"}
+   "source": {"lesson": "要下雨了", "type": "课文原句", "label": "《要下雨了》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你为什么飞得这么低呀？"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-069",
@@ -794,7 +860,8 @@
    "options": ["jié", "jiē"],
    "answer": "jié",
    "explanation": "“结网”的“结”读 jié。结网、打结读 jié；结果实、玉米结得又大又多，表示长出果实时读 jiē。",
-   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜘蛛房前结网忙。"}
+   "source": {"lesson": "动物儿歌", "type": "课文原句", "label": "《动物儿歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "蜘蛛房前结网忙。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-070",
@@ -805,7 +872,8 @@
    "options": ["jié", "jiē"],
    "answer": "jiē",
    "explanation": "“结得”的“结”读 jiē。结网、打结读 jié；结果实、玉米结得又大又多，表示长出果实时读 jiē。",
-   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见玉米结得又大又多，"}
+   "source": {"lesson": "小猴子下山", "type": "课文原句", "label": "《小猴子下山》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他看见玉米结得又大又多，"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-071",
@@ -816,7 +884,8 @@
    "options": ["nǎ", "na"],
    "answer": "na",
    "explanation": "“难看哪”的“哪”读 na。哪里、哪儿，用来问的时候读 nǎ；放在句末表示语气时读轻声 na。",
-   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "没有尾巴多难看哪！"}
+   "source": {"lesson": "小壁虎借尾巴", "type": "课文原句", "label": "《小壁虎借尾巴》 · 课文原句", "detailTitle": "查看课文原句", "detail": "没有尾巴多难看哪！"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-072",
@@ -833,7 +902,8 @@
     "label": "《文具的家》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "铅笔，只用了一次，就不知丢到哪里去了。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-073",
@@ -850,7 +920,8 @@
     "label": "《热爱中国共产党》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "我们在党的怀抱里幸福成长。"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-074",
@@ -861,7 +932,8 @@
    "options": ["zhǎng", "cháng"],
    "answer": "zhǎng",
    "explanation": "“长出”的“长”读 zhǎng。长大、长出、成长，表示生长时读 zhǎng；长短的“长”读 cháng。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "长出了碧绿碧绿的叶子，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "长出了碧绿碧绿的叶子，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-075",
@@ -889,7 +961,8 @@
     "label": "《文具的家》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "橡皮，只擦了一回，再想擦，就找不着了。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-077",
@@ -906,7 +979,8 @@
     "label": "《我多想去看看》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "沿着弯弯的小路，就会走出天山。"
-   }
+   },
+   "unit": "2"
   },
   {
    "id": "g1t2-pinyin-078",
@@ -928,7 +1002,8 @@
    "options": ["hái", "huán"],
    "answer": "hái",
    "explanation": "“还是”的“还”读 hái。还有、还是读 hái；还书、归还，表示把东西给回去时读 huán。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你还是请别人帮忙吧！"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "你还是请别人帮忙吧！"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-080",
@@ -972,7 +1047,8 @@
    "options": ["shǎo", "shào"],
    "answer": "shǎo",
    "explanation": "“不少”的“少”读 shǎo。多少、不少读 shǎo；少年、少先队员读 shào。",
-   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "做了不少好事情。"}
+   "source": {"lesson": "小青蛙", "type": "课文原句", "label": "《小青蛙》 · 课文原句", "detailTitle": "查看课文原句", "detail": "做了不少好事情。"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-084",
@@ -994,7 +1070,8 @@
    "options": ["zhòng", "zhǒng"],
    "answer": "zhòng",
    "explanation": "“种了”的“种”读 zhòng。种树、种花，表示把种子埋进土里时读 zhòng；种子读 zhǒng。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "后来，这里种了好多好多树，"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "后来，这里种了好多好多树，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-086",
@@ -1016,7 +1093,8 @@
    "options": ["wèi", "wéi"],
    "answer": "wèi",
    "explanation": "“为什么”的“为”读 wèi。为什么、因为、为了读 wèi；成为、变为读 wéi。",
-   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“为什么？”狗熊问。"}
+   "source": {"lesson": "动物王国开大会", "type": "课文原句", "label": "《动物王国开大会》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“为什么？”狗熊问。"},
+   "unit": "7"
   },
   {
    "id": "g1t2-pinyin-088",
@@ -1038,7 +1116,8 @@
    "options": ["zhāo", "cháo"],
    "answer": "zhāo",
    "explanation": "“朝霞”的“朝”读 zhāo。朝霞，表示早晨时读 zhāo；朝着，表示面对着时读 cháo。",
-   "source": {"lesson": "古对今", "type": "课文原句", "label": "《古对今》 · 课文原句", "detailTitle": "查看课文原句", "detail": "朝霞对夕阳。"}
+   "source": {"lesson": "古对今", "type": "课文原句", "label": "《古对今》 · 课文原句", "detailTitle": "查看课文原句", "detail": "朝霞对夕阳。"},
+   "unit": "5"
   },
   {
    "id": "g1t2-pinyin-090",
@@ -1060,7 +1139,8 @@
    "options": ["dōu", "dū"],
    "answer": "dōu",
    "explanation": "“都有”的“都”读 dōu。都有、都来了，表示全部时读 dōu；首都读 dū。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "每棵树上都有鸟窝，"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "每棵树上都有鸟窝，"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-092",
@@ -1082,7 +1162,8 @@
    "options": ["de", "dì"],
    "answer": "de",
    "explanation": "“悄悄地”的“地”读 de。放在动作前面，像“悄悄地”，读轻声 de；草地、土地读 dì。",
-   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悄悄地挠我的小脚丫。"}
+   "source": {"lesson": "浪花", "type": "课文原句", "label": "《浪花》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悄悄地挠我的小脚丫。"},
+   "unit": "6"
   },
   {
    "id": "g1t2-pinyin-094",
@@ -1093,7 +1174,8 @@
    "options": ["de", "dì"],
    "answer": "dì",
    "explanation": "“草地”的“地”读 dì。放在动作前面，像“悄悄地”，读轻声 de；草地、土地读 dì。",
-   "source": {"lesson": "小公鸡和小鸭子", "type": "课文原句", "label": "《小公鸡和小鸭子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他们走进草地里。"}
+   "source": {"lesson": "小公鸡和小鸭子", "type": "课文原句", "label": "《小公鸡和小鸭子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他们走进草地里。"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-095",
@@ -1104,7 +1186,8 @@
    "options": ["jiào", "jué"],
    "answer": "jiào",
    "explanation": "“睡觉”的“觉”读 jiào。睡觉读 jiào；觉得读 jué。",
-   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "安安静静地睡觉了。"}
+   "source": {"lesson": "树和喜鹊", "type": "课文原句", "label": "《树和喜鹊》 · 课文原句", "detailTitle": "查看课文原句", "detail": "安安静静地睡觉了。"},
+   "unit": "3"
   },
   {
    "id": "g1t2-pinyin-096",
@@ -1126,7 +1209,8 @@
    "options": ["gàn", "gān"],
    "answer": "gàn",
    "explanation": "“树干”的“干”读 gàn。树干、干活读 gàn；干净、干燥读 gān。",
-   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉树干里的害虫，"}
+   "source": {"lesson": "棉花姑娘", "type": "课文原句", "label": "《棉花姑娘》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我只会捉树干里的害虫，"},
+   "unit": "8"
   },
   {
    "id": "g1t2-pinyin-098",
@@ -1148,7 +1232,8 @@
    "options": ["zhòng", "chóng"],
    "answer": "zhòng",
    "explanation": "“尊重”的“重”读 zhòng。尊重、很重读 zhòng；重新、重写，表示再来一次时读 chóng。",
-   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“言”来互相尊重，"}
+   "source": {"lesson": "猜字谜", "type": "课文原句", "label": "《猜字谜》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“言”来互相尊重，"},
+   "unit": "1"
   },
   {
    "id": "g1t2-pinyin-100",

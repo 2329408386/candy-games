@@ -1,0 +1,453 @@
+{
+ "id": "math-g6t1-rj-u4",
+ "subject": "math",
+ "term": "g6-t1",
+ "edition": "rj",
+ "kind": "unit",
+ "unit": 4,
+ "unitName": "圆",
+ "title": "六年级上册 第四单元 圆 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "一个圆的半径是3厘米，它的直径是[0]厘米，周长是[1]厘米，面积是[2]平方厘米。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "18.84"
+      ],
+      [
+       "28.26"
+      ]
+     ],
+     "score": 3,
+     "explanation": "d=2r=6；C=2πr=2×3.14×3=18.84；S=πr²=3.14×3²=28.26。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "用圆规画圆时，针尖固定的一点是[0]；要画直径8厘米的圆，两脚间的距离是[1]厘米。",
+     "answers": [
+      [
+       "圆心"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "针尖所在的点是圆心；两脚间的距离是半径：8÷2=4（厘米）。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "在同一个圆里，有[0]条半径，所有的直径都[1]。",
+     "answers": [
+      [
+       "无数",
+       "无数条"
+      ],
+      [
+       "相等"
+      ]
+     ],
+     "score": 2,
+     "explanation": "同一个圆里半径、直径都有无数条，长度都相等。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "圆的周长总是直径的3倍多一些，这个倍数叫作[0]，用字母[1]表示。",
+     "answers": [
+      [
+       "圆周率"
+      ],
+      [
+       "π"
+      ]
+     ],
+     "score": 2,
+     "explanation": "周长÷直径=π，π≈3.14。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "一个圆的周长是31.4分米，它的半径是[0]分米，面积是[1]平方分米。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "78.5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "r=C÷π÷2=31.4÷3.14÷2=5（分米），S=3.14×5²=78.5（平方分米）。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "把一个圆分成若干等份，拼成一个近似的长方形。长方形的长相当于圆周长的[0]，宽相当于圆的[1]。",
+     "answers": [
+      [
+       "一半",
+       "1/2"
+      ],
+      [
+       "半径"
+      ]
+     ],
+     "score": 2,
+     "explanation": "长是周长的一半（πr），宽是半径r，所以S=πr×r=πr²。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "一个扇形的圆心角是90°，它的面积是所在圆面积的[0]。",
+     "answers": [
+      [
+       "1/4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "90°是360°的1/4。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "一个扇形的圆心角是180°，所在圆的半径是2分米，这个扇形的面积是[0]平方分米。",
+     "answers": [
+      [
+       "6.28"
+      ]
+     ],
+     "score": 2,
+     "explanation": "180°是360°的一半：3.14×2²÷2=6.28。"
+    },
+    {
+     "id": "1-9",
+     "type": "fill",
+     "text": "一个圆的半径扩大到原来的2倍，周长扩大到原来的[0]倍，面积扩大到原来的[1]倍。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "周长和半径一起变成2倍；面积是半径×半径，变成2×2=4倍。"
+    },
+    {
+     "id": "1-10",
+     "type": "fill",
+     "text": "钟面上分针长6厘米，经过1小时，分针尖端走过[0]厘米，分针扫过的面积是[1]平方厘米。",
+     "answers": [
+      [
+       "37.68"
+      ],
+      [
+       "113.04"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1小时分针正好转一圈：C=2×3.14×6=37.68，S=3.14×6²=113.04。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "圆周率π=3.14。",
+     "answer": false,
+     "score": 2,
+     "explanation": "π是一个无限不循环小数，3.14只是它的近似值。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "直径是半径的2倍。",
+     "answer": false,
+     "score": 2,
+     "explanation": "要在同一个圆或相等的圆里，直径才是半径的2倍。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "半圆的周长就是圆周长的一半。",
+     "answer": false,
+     "score": 2,
+     "explanation": "半圆的周长还要加上一条直径。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "周长相等的两个圆，面积也一定相等。",
+     "answer": true,
+     "score": 2,
+     "explanation": "周长相等，半径就相等，面积也相等。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "两端都在圆上的线段中，直径最长。",
+     "answer": true,
+     "score": 2,
+     "explanation": "直径通过圆心，是圆内最长的线段。"
+    },
+    {
+     "id": "2-6",
+     "type": "judge",
+     "prompt": "圆心角越大，扇形的面积就越大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "要在同一个圆或相等的圆里才成立。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "决定圆的位置的是（　）。",
+     "options": [
+      "圆心",
+      "半径",
+      "直径"
+     ],
+     "answer": "圆心",
+     "score": 2,
+     "explanation": "圆心决定圆的位置，半径决定圆的大小。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "看图，在边长4厘米的正方形里画一个最大的圆，这个圆的面积是（　）平方厘米。",
+     "options": [
+      "12.56",
+      "50.24",
+      "16",
+      "25.12"
+     ],
+     "answer": "12.56",
+     "score": 2,
+     "explanation": "最大的圆直径等于边长4厘米，半径2厘米：3.14×2²=12.56。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"160\" height=\"160\"><rect x=\"20\" y=\"15\" width=\"120\" height=\"120\" fill=\"#fff3bf\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"75\" r=\"60\" fill=\"#e7f0ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"80\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">边长 4 厘米</text></svg>"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "看图，这个半圆的直径是10厘米，它的周长是（　）厘米。",
+     "options": [
+      "15.7",
+      "25.7",
+      "31.4",
+      "20.7"
+     ],
+     "answer": "25.7",
+     "score": 2,
+     "explanation": "半圆周长=圆周长的一半+直径：3.14×10÷2+10=25.7。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 140\" width=\"180\" height=\"140\"><path d=\"M20,110 A70,70 0 0 1 160,110 Z\" fill=\"#e7f0ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"20\" y1=\"110\" x2=\"160\" y2=\"110\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"90\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">直径 10 厘米</text></svg>"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "看图，环形的外圆半径5厘米，内圆半径3厘米，环形的面积是（　）平方厘米。",
+     "options": [
+      "50.24",
+      "12.56",
+      "28.26",
+      "6.28"
+     ],
+     "answer": "50.24",
+     "score": 2,
+     "explanation": "S=π(R²-r²)=3.14×(25-9)=50.24。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 170\" width=\"180\" height=\"170\"><circle cx=\"90\" cy=\"85\" r=\"68\" fill=\"#cfe3ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"85\" r=\"36\" fill=\"#fff\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"85\" r=\"3\" fill=\"#222\"/><line x1=\"90\" y1=\"85\" x2=\"90\" y2=\"17\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"95\" y=\"40\" font-size=\"12\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">5厘米</text><line x1=\"90\" y1=\"85\" x2=\"126\" y2=\"85\" stroke=\"#2f9e44\" stroke-width=\"2\"/><text x=\"106\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2f9e44\" font-weight=\"normal\" font-family=\"sans-serif\">3厘米</text></svg>"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "看图，扇形的圆心角是120°，半径是6厘米，它的面积是（　）平方厘米。",
+     "options": [
+      "37.68",
+      "113.04",
+      "12.56",
+      "18.84"
+     ],
+     "answer": "37.68",
+     "score": 2,
+     "explanation": "120°是360°的1/3：3.14×6²÷3=37.68。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 145\" width=\"170\" height=\"145\"><path d=\"M60,120 L150,120 A90,90 0 0 0 15.0,42.1 Z\" fill=\"#fff3bf\" stroke=\"#e8590c\" stroke-width=\"2\"/><path d=\"M78,120 A18,18 0 0 0 51.0,104.4\" fill=\"none\" stroke=\"#333\"/><text x=\"81\" y=\"96.5551\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">120°</text><text x=\"105\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">6厘米</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "半径4厘米的圆，周长是多少厘米？",
+     "answers": [
+      "25.12"
+     ],
+     "score": 3,
+     "explanation": "C=2πr=2×3.14×4=25.12。",
+     "unit": "厘米"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "半径4厘米的圆，面积是多少平方厘米？",
+     "answers": [
+      "50.24"
+     ],
+     "score": 3,
+     "explanation": "S=πr²=3.14×4²=50.24。",
+     "unit": "平方厘米"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "直径10分米的圆，周长是多少分米？",
+     "answers": [
+      "31.4"
+     ],
+     "score": 3,
+     "explanation": "C=πd=3.14×10=31.4。",
+     "unit": "分米"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "直径10分米的圆，面积是多少平方分米？",
+     "answers": [
+      "78.5"
+     ],
+     "score": 3,
+     "explanation": "半径5分米：3.14×5²=78.5。",
+     "unit": "平方分米"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "直径6米的半圆，面积是多少平方米？",
+     "answers": [
+      "14.13"
+     ],
+     "score": 3,
+     "explanation": "3.14×3²÷2=14.13。",
+     "unit": "平方米"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "看图，正方形边长10厘米，里面画了一个最大的圆。黄色部分的面积是多少平方厘米？",
+     "answers": [
+      "21.5"
+     ],
+     "score": 5,
+     "explanation": "正方形面积减圆面积：10×10-3.14×5²=100-78.5=21.5。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 160\" width=\"160\" height=\"160\"><rect x=\"20\" y=\"15\" width=\"120\" height=\"120\" fill=\"#fff3bf\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"75\" r=\"60\" fill=\"#e7f0ff\" stroke=\"#2563eb\" stroke-width=\"2\"/><text x=\"80\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">边长 10 厘米</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "calc",
+     "prompt": "一个圆形花坛的直径是8米，在它的周围围一圈栏杆，栏杆长多少米？",
+     "answers": [
+      "25.12"
+     ],
+     "score": 6,
+     "explanation": "求圆的周长：3.14×8=25.12（米）。",
+     "unit": "米"
+    },
+    {
+     "id": "5-2",
+     "type": "calc",
+     "prompt": "自行车车轮的直径是0.7米，车轮转100周，自行车前进多少米？",
+     "answers": [
+      "219.8"
+     ],
+     "score": 5,
+     "explanation": "转1周前进一个周长：3.14×0.7×100=219.8（米）。",
+     "unit": "米"
+    },
+    {
+     "id": "5-3",
+     "type": "calc",
+     "prompt": "草坪上的自动喷灌装置喷灌的半径是10米，它能喷灌的面积是多少平方米？",
+     "answers": [
+      "314"
+     ],
+     "score": 6,
+     "explanation": "3.14×10²=314（平方米）。",
+     "unit": "平方米"
+    },
+    {
+     "id": "5-4",
+     "type": "calc",
+     "prompt": "一个圆形水池的周长是62.8米，它的占地面积是多少平方米？",
+     "answers": [
+      "314"
+     ],
+     "score": 5,
+     "explanation": "r=62.8÷3.14÷2=10（米），S=3.14×10²=314。",
+     "unit": "平方米"
+    },
+    {
+     "id": "5-5",
+     "type": "calc",
+     "prompt": "一个圆形花坛的半径是5米，在它外面修一条宽1米的环形小路，小路的面积是多少平方米？",
+     "answers": [
+      "34.54"
+     ],
+     "score": 6,
+     "explanation": "外圆半径5+1=6（米）：3.14×(6²-5²)=34.54（平方米）。",
+     "unit": "平方米"
+    },
+    {
+     "id": "5-6",
+     "type": "calc",
+     "prompt": "看图，操场跑道两边是直道，每条长100米；两端是半圆，直径都是64米。跑一圈（沿最里面）是多少米？",
+     "answers": [
+      "400.96"
+     ],
+     "score": 5,
+     "explanation": "两个半圆合起来是一个圆：3.14×64=200.96，再加两条直道：200.96+200=400.96（米）。",
+     "unit": "米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 140\" width=\"300\" height=\"140\"><path d=\"M60,20 L180,20 A50,50 0 0 1 180,120 L60,120 A50,50 0 0 1 60,20 Z\" fill=\"#e6fcf5\" stroke=\"#0ca678\" stroke-width=\"2\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"120\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"120\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"120\" y=\"14\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">直道 100 米</text><line x1=\"244\" y1=\"20\" x2=\"244\" y2=\"120\" stroke=\"#d9480f\" stroke-width=\"1.5\"/><line x1=\"232\" y1=\"20\" x2=\"250\" y2=\"20\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><line x1=\"232\" y1=\"120\" x2=\"250\" y2=\"120\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><text x=\"250\" y=\"75\" font-size=\"13\" text-anchor=\"start\" fill=\"#d9480f\" font-weight=\"normal\" font-family=\"sans-serif\">64 米</text></svg>"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目按人教版数学六年级上册知识点自编，非教材或练习册原题；情境、人物、数据都是虚构的。",
+   "π 一律取 3.14；扇形只考圆心角和简单的扇形面积；跑道问题按“两条直道+一个整圆”计算。"
+  ],
+  "sources": [
+   "NAS 原始物料/数学/六年级上册/26秋六年级上册数学重点知识必备课课贴《人教版》.pdf（新教材各单元知识点）",
+   "仓库 sites/math/units.json（rj g6-t1 单元顺序）与对应游戏题库 sites/math/banks/*.json"
+  ]
+ }
+}

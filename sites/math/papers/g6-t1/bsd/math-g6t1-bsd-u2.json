@@ -1,0 +1,413 @@
+{
+ "id": "math-g6t1-bsd-u2",
+ "subject": "math",
+ "term": "g6-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "圆",
+ "title": "六年级上册 第二单元 圆 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "在同一个圆里，[0] 决定圆的位置，[1] 决定圆的大小。",
+     "answers": [
+      [
+       "圆心",
+       "圆心O",
+       "圆心o"
+      ],
+      [
+       "半径",
+       "半径r"
+      ]
+     ],
+     "score": 2,
+     "explanation": "圆规的针尖（圆心）定在哪里，圆就在哪里；两脚张开的距离（半径）越大，圆越大。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "一个圆的半径是 3 cm，它的直径是 [0] cm，周长是 [1] cm，面积是 [2] cm²。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "18.84"
+      ],
+      [
+       "28.26"
+      ]
+     ],
+     "score": 3,
+     "explanation": "d ＝ 2r ＝ 6 cm；C ＝ πd ＝ 3.14×6 ＝ 18.84（cm）；S ＝ πr² ＝ 3.14×9 ＝ 28.26（cm²）。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "圆有 [0] 条对称轴；半圆有 [1] 条对称轴。",
+     "answers": [
+      [
+       "无数",
+       "无数条",
+       "无穷多",
+       "无穷多条"
+      ],
+      [
+       "1",
+       "一"
+      ]
+     ],
+     "score": 2,
+     "explanation": "圆沿任意一条直径对折都能完全重合，所以有无数条对称轴；半圆只有 1 条。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "一个圆的周长是 31.4 m，它的半径是 [0] m。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "r ＝ C ÷ π ÷ 2 ＝ 31.4 ÷ 3.14 ÷ 2 ＝ 5（m）。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "把一个圆平均分成很多份，拼成一个近似的长方形。长方形的长相当于圆的 [0]，宽相当于圆的 [1]。",
+     "answers": [
+      [
+       "周长的一半",
+       "一半周长",
+       "半个周长",
+       "周长的1/2"
+      ],
+      [
+       "半径",
+       "半径r"
+      ]
+     ],
+     "score": 2,
+     "explanation": "长方形的长是圆周长的一半（πr），宽是半径 r，所以圆面积 ＝ πr × r ＝ πr²。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "大圆的半径是小圆的 3 倍，大圆的周长是小圆的 [0] 倍，面积是小圆的 [1] 倍。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "9"
+      ]
+     ],
+     "score": 2,
+     "explanation": "周长和半径同样变化，是 3 倍；面积和“半径×半径”同样变化，是 3×3 ＝ 9 倍。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "圆心角是 90° 的扇形，面积是它所在圆面积的 [0]。",
+     "answers": [
+      [
+       "1/4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "90 ÷ 360 ＝ 1/4，所以是圆面积的 1/4。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "钟面上的分针长 10 cm，走了一圈，分针尖端走过 [0] cm。",
+     "answers": [
+      [
+       "62.8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "分针尖端走过一个圆的周长：2×3.14×10 ＝ 62.8（cm）。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "直径的长度一定是半径的 2 倍。",
+     "answer": false,
+     "score": 2,
+     "explanation": "只有在同一个圆或相等的圆里，直径才是半径的 2 倍。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "圆周率 π 就等于 3.14。",
+     "answer": false,
+     "score": 2,
+     "explanation": "π 是一个无限不循环小数，3.14 只是它的近似值。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "半径是 2 cm 的圆，周长和面积相等。",
+     "answer": false,
+     "score": 2,
+     "explanation": "周长 12.56 cm，面积 12.56 cm²，单位不同，不能比较是否相等。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "任意一个圆的周长都是它直径的 π 倍。",
+     "answer": true,
+     "score": 2,
+     "explanation": "圆周率就是圆的周长和直径的比值，所有的圆都一样。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "用圆规画圆，两脚间的距离是 3 cm，画出的圆直径是 6 cm。",
+     "answer": true,
+     "score": 2,
+     "explanation": "两脚间的距离是半径 3 cm，直径 ＝ 2×3 ＝ 6（cm）。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "要画一个周长是 12.56 cm 的圆，圆规两脚间的距离应是（　　）。",
+     "options": [
+      "2 cm",
+      "4 cm",
+      "6.28 cm",
+      "3.14 cm"
+     ],
+     "answer": "2 cm",
+     "score": 2,
+     "explanation": "两脚间距离是半径：12.56 ÷ 3.14 ÷ 2 ＝ 2（cm）。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "下面图形中，对称轴最多的是（　　）。",
+     "options": [
+      "正方形",
+      "长方形",
+      "等边三角形",
+      "圆"
+     ],
+     "answer": "圆",
+     "score": 2,
+     "explanation": "圆有无数条对称轴，其余的分别有 4、2、3 条。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "圆的半径扩大到原来的 2 倍，面积扩大到原来的（　　）。",
+     "options": [
+      "2 倍",
+      "4 倍",
+      "8 倍",
+      "π 倍"
+     ],
+     "answer": "4 倍",
+     "score": 2,
+     "explanation": "面积 ＝ πr²，半径乘 2，面积乘 2×2 ＝ 4。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "一个环形的外圆半径是 5 cm，内圆半径是 3 cm，环形的面积是（　　）。",
+     "options": [
+      "50.24 cm²",
+      "12.56 cm²",
+      "25.12 cm²",
+      "78.5 cm²"
+     ],
+     "answer": "50.24 cm²",
+     "score": 2,
+     "explanation": "3.14×(5² − 3²) ＝ 3.14×16 ＝ 50.24（cm²）。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "自行车车轮的直径是 0.5 m，车轮转动 100 周，自行车前进（　　）。",
+     "options": [
+      "157 m",
+      "314 m",
+      "78.5 m",
+      "15.7 m"
+     ],
+     "answer": "157 m",
+     "score": 2,
+     "explanation": "转一周前进一个周长：3.14×0.5 ＝ 1.57（m），1.57×100 ＝ 157（m）。"
+    }
+   ]
+  },
+  {
+   "title": "四、看图计算",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "求这个圆的面积（单位：cm²）。",
+     "answers": [
+      "50.24"
+     ],
+     "score": 4,
+     "explanation": "S ＝ πr² ＝ 3.14×4×4 ＝ 50.24（cm²）。",
+     "unit": "cm²",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"110\" cy=\"100\" r=\"80\" stroke=\"#333\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"110\" cy=\"100\" r=\"3.5\" fill=\"#222\"/><text x=\"102\" y=\"96\" font-size=\"16\" text-anchor=\"end\" fill=\"#222\">O</text><line x1=\"110\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"150\" y=\"92\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">r＝4 cm</text></svg>"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "求这个圆的周长（单位：dm）。",
+     "answers": [
+      "31.4"
+     ],
+     "score": 4,
+     "explanation": "C ＝ πd ＝ 3.14×10 ＝ 31.4（dm）。",
+     "unit": "dm",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"110\" cy=\"100\" r=\"80\" stroke=\"#333\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"110\" cy=\"100\" r=\"3.5\" fill=\"#222\"/><text x=\"102\" y=\"96\" font-size=\"16\" text-anchor=\"end\" fill=\"#222\">O</text><line x1=\"30\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"150\" y=\"92\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">d＝10 dm</text></svg>"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "求涂色环形的面积（单位：cm²）。",
+     "answers": [
+      "37.68"
+     ],
+     "score": 4,
+     "explanation": "3.14×(4² − 2²) ＝ 3.14×12 ＝ 37.68（cm²）。",
+     "unit": "cm²",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"110\" cy=\"100\" r=\"85\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"100\" r=\"45\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"100\" r=\"3.5\" fill=\"#222\"/><line x1=\"110\" y1=\"100\" x2=\"170.1\" y2=\"39.9\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"158\" y=\"82\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">4 cm</text><line x1=\"110\" y1=\"100\" x2=\"65\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"88\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">2 cm</text></svg>"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "正方形边长 10 cm，里面画了一个最大的圆。求涂色部分（四个角）的面积。",
+     "answers": [
+      "21.5"
+     ],
+     "score": 4,
+     "explanation": "圆的直径是 10 cm，半径 5 cm。正方形面积 10×10 ＝ 100，圆面积 3.14×5² ＝ 78.5，涂色部分 100 − 78.5 ＝ 21.5（cm²）。",
+     "unit": "cm²",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"240\" height=\"210\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"40\" y=\"20\" width=\"160\" height=\"160\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"120.0\" cy=\"100.0\" r=\"80.0\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"120.0\" y=\"202\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">10 cm</text></svg>"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "正方形边长 4 cm，以它的一个顶点为圆心、边长为半径画了 1/4 个圆。求涂色部分的面积。",
+     "answers": [
+      "3.44"
+     ],
+     "score": 4,
+     "explanation": "正方形面积 4×4 ＝ 16，1/4 圆面积 3.14×4²÷4 ＝ 12.56，涂色部分 16 − 12.56 ＝ 3.44（cm²）。",
+     "unit": "cm²",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 210\" width=\"240\" height=\"210\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"40\" y=\"20\" width=\"160\" height=\"160\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M40,180 L40,20 A160,160 0 0,1 200,180 Z\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"120.0\" y=\"202\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">4 cm</text></svg>"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "一扇窗户下面是长方形，上面是半圆（半圆的直径等于长方形的宽 2 m），长方形高 1.5 m。求窗户外框的总长。",
+     "answers": [
+      "8.14"
+     ],
+     "score": 5,
+     "explanation": "外框 ＝ 底边 2 m ＋ 两条高 1.5×2 ＝ 3 m ＋ 半圆弧 3.14×2÷2 ＝ 3.14 m，合计 2 ＋ 3 ＋ 3.14 ＝ 8.14（m）。",
+     "unit": "m",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 244.0\" width=\"260\" height=\"244.0\" font-family=\"sans-serif\" font-size=\"16\"><path d=\"M50,90.0 A70.0,70.0 0 0,1 190,90.0\" stroke=\"#333\" stroke-width=\"2\" fill=\"none\"/><rect x=\"50\" y=\"90.0\" width=\"140\" height=\"120\" stroke=\"#333\" stroke-width=\"2\" fill=\"none\"/><text x=\"120.0\" y=\"232.0\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">2 m</text><text x=\"198\" y=\"155.0\" font-size=\"16\" text-anchor=\"start\" fill=\"#222\">1.5 m</text></svg>"
+    }
+   ],
+   "instruction": "π 取 3.14。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "calc",
+     "prompt": "一个圆形花坛的直径是 8 m，在它的周围铺一条宽 1 m 的小路。小路的面积是多少平方米？",
+     "answers": [
+      "28.26"
+     ],
+     "score": 8,
+     "explanation": "花坛半径 4 m，外圆半径 4 ＋ 1 ＝ 5（m）。小路面积 3.14×(5² − 4²) ＝ 3.14×9 ＝ 28.26（m²）。",
+     "unit": "m²"
+    },
+    {
+     "id": "5-2",
+     "type": "calc",
+     "prompt": "一张圆形桌面的直径是 1.2 m，它的面积是多少平方米？",
+     "answers": [
+      "1.1304"
+     ],
+     "score": 7,
+     "explanation": "半径 1.2 ÷ 2 ＝ 0.6（m），面积 3.14×0.6×0.6 ＝ 1.1304（m²）。",
+     "unit": "m²"
+    },
+    {
+     "id": "5-3",
+     "type": "calc",
+     "prompt": "用一根 6 m 长的绳子把羊拴在草地中间的木桩上，羊最多能吃到多少平方米的草？",
+     "answers": [
+      "113.04"
+     ],
+     "score": 7,
+     "explanation": "羊能走到的范围是半径 6 m 的圆：3.14×6×6 ＝ 113.04（m²）。",
+     "unit": "m²"
+    },
+    {
+     "id": "5-4",
+     "type": "calc",
+     "prompt": "一个圆形水池的周长是 62.8 m，它的占地面积是多少平方米？",
+     "answers": [
+      "314"
+     ],
+     "score": 8,
+     "explanation": "先求半径：62.8 ÷ 3.14 ÷ 2 ＝ 10（m），面积 3.14×10×10 ＝ 314（m²）。",
+     "unit": "m²"
+    },
+    {
+     "id": "5-5",
+     "type": "calc",
+     "prompt": "一个圆形喷水池的半径是 7 m，沿着池边围一圈栏杆，栏杆长多少米？",
+     "answers": [
+      "43.96"
+     ],
+     "score": 8,
+     "explanation": "栏杆长就是圆的周长：2×3.14×7 ＝ 43.96（m）。",
+     "unit": "m"
+    }
+   ],
+   "instruction": "π 取 3.14，只填得数（单位已写好）。"
+  }
+ ],
+ "meta": {
+  "notes": [
+   "本卷只考第二单元 圆：圆的认识（圆心、半径、直径、对称轴）、圆的周长、圆的面积、环形和组合图形、扇形的初步认识。",
+   "题目全部自编，情境虚构；π 一律取 3.14。"
+  ],
+  "sources": [
+   "sites/math/units.json（北师大版六年级上册单元）",
+   "sites/math/banks/circle.json（本站圆题库，作内容范围参考）"
+  ]
+ }
+}

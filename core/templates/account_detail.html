@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block title %}授权码 #{{row.id}} · 管理{% endblock %}
+{% block content %}
+  <a class="back" href="{{url_for('accounts_admin')}}">← 返回授权码</a>
+  {% set editable = row.archived_at is none and row.merged_into is none %}
+  <div class="page-heading">
+    <div>
+      <span class="eyebrow">授权码 #{{row.id}}</span>
+      <h1><code>{{row.code or '（无）'}}</code></h1>
+      <p>{{'已归档' if row.archived_at else ('已合并到 #' ~ row.merged_into if row.merged_into else ('启用中' if row.enabled else '已停用'))}} · 创建于 {{row.created_at|datetime}}{% if row.nickname %} · 昵称：{{row.nickname}}{% endif %} · 当前年级：{{grades.get(row.grade, '未选')}}</p>
+    </div>
+    {% if editable %}<div class="heading-actions"><form method="post" action="{{url_for('account_edit', aid=row.id, action='disable' if row.enabled else 'enable')}}"><input type="hidden" name="csrf" value="{{csrf()}}"><button class="secondary">{{'停用' if row.enabled else '重新启用'}}</button></form></div>{% endif %}
+  </div>
+  <div class="detail-grid">
+  <section class="panel">
+    <h2>开通学科和学期</h2>
+    {% set checked = [] %}{% for s, ts in held.items() %}{% for t in ts %}{% set _ = checked.append((s, t)) %}{% endfor %}{% endfor %}
+    {% if editable %}
+    <form method="post" action="{{url_for('account_edit', aid=row.id, action='terms')}}"><input type="hidden" name="csrf" value="{{csrf()}}">
+      {% include 'term_grid.html' %}
+      <div class="form-actions"><button>保存</button></div>
+    </form>
+    {% else %}<p>{% for s, ts in held.items() %}{% for t in ts %}<span class="tag">{{subjects[s]}} {{grades[t]}}</span>{% endfor %}{% endfor %}{% if not checked %}<span class="hint">{{'历史归档的授权码，不再开通任何学期。' if row.archived_at else '已合并到别的授权码，权益在那边。'}}</span>{% endif %}</p>{% endif %}
+  </section>
+  <section class="panel">
+    <h2>买家与设备</h2>
+    {% if editable %}
+    <form method="post" action="{{url_for('account_edit', aid=row.id, action='assign')}}" class="me-row"><input type="hidden" name="csrf" value="{{csrf()}}"><input name="buyer" value="{{row.buyer}}" placeholder="买家或订单备注" aria-label="买家备注"><button>保存备注</button></form>
+    <form method="post" action="{{url_for('account_edit', aid=row.id, action='limit')}}" class="me-row"><input type="hidden" name="csrf" value="{{csrf()}}"><label>设备上限 <input name="device_limit" type="number" min="1" max="100" value="{{row.device_limit}}" style="width:6em"></label><button>保存</button></form>
+    {% else %}<p>买家：{{row.buyer or '—'}} · 设备上限 {{row.device_limit}}</p>{% endif %}
+    <h3>已绑定浏览器（{{devices|length}} / {{row.device_limit}}）</h3>
+    <ul class="plain">{% for dv in devices %}<li><small>{{dv.label[:80]}}</small><br><small class="hint">首次 {{dv.created_at|datetime}} · 最近 {{dv.last_seen|datetime}}</small>{% if editable %}<form method="post" action="{{url_for('account_edit', aid=row.id, action='unbind')}}" style="display:inline"><input type="hidden" name="csrf" value="{{csrf()}}"><input type="hidden" name="device" value="{{dv.token_hash}}"><button class="text-button">解绑</button></form>{% endif %}</li>{% else %}<li class="hint">还没有浏览器使用过。</li>{% endfor %}</ul>
+    <h3>微信</h3>
+    {% if row.wx_openid %}<p>已绑定微信（小程序里自动登录）{% if editable %}<form method="post" action="{{url_for('account_edit', aid=row.id, action='wx_unbind')}}" style="display:inline"><input type="hidden" name="csrf" value="{{csrf()}}"><button class="text-button">解绑</button></form>{% endif %}</p>{% else %}<p class="hint">未绑定</p>{% endif %}
+    {% if merged %}<h3>已合并进来的授权码</h3><p>{% for m in merged %}<code>{{m.code}}</code> {% endfor %}</p>{% endif %}
+  </section>
+  <section class="panel">
+    <h2>各学科资料与班级</h2>
+    <ul class="plain">{% for s, lid in links %}<li><a href="{{s.url}}admin/licenses/{{lid}}">{{s.title}} · 资料、班级 →</a></li>{% else %}<li class="hint">还没有进入过任何学科。</li>{% endfor %}</ul>
+    <h3>自测记录</h3>
+    <ul class="plain">{% for p in papers %}<li>{{p.paper_id}} · {{p.score|round(1)}} / {{p.total|int}} · <small>{{p.created_at|datetime}}</small></li>{% else %}<li class="hint">暂无</li>{% endfor %}</ul>
+  </section>
+  <section class="panel">
+    <h2>消息</h2>
+    {% if editable %}
+    <form method="post" action="{{url_for('account_edit', aid=row.id, action='message')}}"><input type="hidden" name="csrf" value="{{csrf()}}">
+      <div class="form-field"><label for="title">标题</label><input id="title" name="title" maxlength="60" required></div>
+      <div class="form-field"><label for="body">内容</label><textarea id="body" name="body" rows="4" maxlength="4000" required></textarea></div>
+      <div class="form-actions"><button>发送到右上角消息</button></div>
+    </form>
+    {% endif %}
+    <ul class="plain">{% for m in messages %}<li><strong>{{m.title}}</strong> <small class="hint">{{m.created_at|datetime}} · {{'已读' if m.read_at else '未读'}}</small></li>{% endfor %}</ul>
+    <h3>操作记录</h3>
+    <ul class="plain">{% for e in events %}<li><small>{{e.created_at|datetime}} · {{e.action}} {{e.details[:120]}}</small></li>{% else %}<li class="hint">暂无</li>{% endfor %}</ul>
+  </section>
+  </div>
+  <style>.detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:18px}.plain{list-style:none;padding:0;margin:6px 0 14px;display:grid;gap:8px}.me-row{display:flex;gap:8px;align-items:center;margin:8px 0}</style>
+{% endblock %}

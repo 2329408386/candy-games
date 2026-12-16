@@ -1,0 +1,376 @@
+{
+ "id": "math-g4t1-bsd-u2",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "bsd",
+ "kind": "unit",
+ "unit": 2,
+ "unitName": "线与角",
+ "title": "四年级上册 第二单元 线与角 自测卷",
+ "minutes": 40,
+ "total": 100,
+ "meta": {
+  "notes": [
+   "只考第二单元：线段、射线、直线，相交与垂直，平行，旋转与角，角的度量与分类，点到直线的距离。",
+   "量角器配图只画一圈刻度（从右边 0° 起），读数不需要分内外圈。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ },
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直线有[0]个端点，射线有[1]个端点，线段有[2]个端点。",
+     "answers": [
+      [
+       "0",
+       "零"
+      ],
+      [
+       "1",
+       "一"
+      ],
+      [
+       "2",
+       "两",
+       "二"
+      ]
+     ],
+     "score": 6,
+     "explanation": "直线向两端无限延伸，没有端点；射线只有一个端点；线段有两个端点。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "1 周角＝[0]个平角＝[1]个直角。",
+     "answers": [
+      [
+       "2",
+       "两"
+      ],
+      [
+       "4",
+       "四"
+      ]
+     ],
+     "score": 4,
+     "explanation": "周角 360°，平角 180°，直角 90°：360÷180＝2，360÷90＝4。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "钟面上 3 时整，时针和分针所成的角是[0]角；6 时整，所成的角是[1]角。",
+     "answers": [
+      [
+       "直"
+      ],
+      [
+       "平"
+      ]
+     ],
+     "score": 4,
+     "explanation": "3 时整两针相差 3 大格，3×30°＝90°，是直角；6 时整相差 6 大格，6×30°＝180°，是平角。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "经过一点可以画[0]条直线，经过两点只能画[1]条直线。",
+     "answers": [
+      [
+       "无数"
+      ],
+      [
+       "1",
+       "一"
+      ]
+     ],
+     "score": 4,
+     "explanation": "过一点的直线可以朝任何方向画，有无数条；过两点只能画一条直线。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "在同一平面内，两条直线相交成直角，就说这两条直线互相[0]。",
+     "answers": [
+      [
+       "垂直"
+      ]
+     ],
+     "score": 2,
+     "explanation": "相交成直角的两条直线互相垂直。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "从直线外一点到这条直线所画的线段中，[0]最短。",
+     "answers": [
+      [
+       "垂线段"
+      ]
+     ],
+     "score": 2,
+     "explanation": "点到直线的所有线段里，垂线段最短，它的长度就是点到直线的距离。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "用一副三角尺可以拼出 45°＋90°＝[0]°的角，也可以拼出 30°＋45°＝[1]°的角。",
+     "answers": [
+      [
+       "135"
+      ],
+      [
+       "75"
+      ]
+     ],
+     "score": 4,
+     "explanation": "三角尺上的角有 30°、45°、60°、90°，两个角拼在一起度数相加。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "按从小到大排列：锐角＜[0]角＜钝角＜[1]角＜周角。",
+     "answers": [
+      [
+       "直"
+      ],
+      [
+       "平"
+      ]
+     ],
+     "score": 4,
+     "explanation": "锐角小于 90°，直角等于 90°，钝角在 90° 和 180° 之间，平角 180°，周角 360°。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "把一个平角平均分成 3 份，每份是[0]°。",
+     "answers": [
+      [
+       "60"
+      ]
+     ],
+     "score": 2,
+     "explanation": "平角是 180°，180÷3＝60（°）。",
+     "id": "1-9"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "射线比直线短。",
+     "answer": false,
+     "score": 2,
+     "explanation": "射线和直线都可以无限延伸，不能测量长度，不能比较长短。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "角的大小与边画得长短无关。",
+     "answer": true,
+     "score": 2,
+     "explanation": "角的大小只看两条边张开的程度，边画长画短都一样。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "在同一平面内，不相交的两条直线叫作平行线。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这是平行线的意思，要注意“同一平面内”。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "大于 90° 的角都是钝角。",
+     "answer": false,
+     "score": 2,
+     "explanation": "钝角大于 90°、小于 180°；平角 180°、周角 360° 也大于 90°，但不是钝角。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "用放大镜看一个 30° 的角，看到的角是 60°。",
+     "answer": false,
+     "score": 2,
+     "explanation": "放大镜只把边放大，两边张开的程度不变，还是 30°。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的角中，最接近直角的是（　）。",
+     "options": [
+      "89°",
+      "99°",
+      "80°",
+      "120°"
+     ],
+     "answer": "89°",
+     "score": 2,
+     "explanation": "直角是 90°，89° 只差 1°。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "看图，∠AOB 是（　）。",
+     "options": [
+      "50°",
+      "130°",
+      "40°",
+      "140°"
+     ],
+     "answer": "50°",
+     "score": 2,
+     "explanation": "边 OA 对着右边的 0°，从 0 往上数：OB 对着 50 的刻度，∠AOB＝50°，是锐角，不会是 130°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\" font-size=\"16\"><path d=\"M45,175 A135,135 0 0,1 315,175 Z\" fill=\"#fffbe6\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"315\" y1=\"175\" x2=\"301\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"285\" y=\"167\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"312.949\" y1=\"151.557\" x2=\"305.071\" y2=\"152.947\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"306.859\" y1=\"128.827\" x2=\"299.341\" y2=\"131.563\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"296.913\" y1=\"107.5\" x2=\"284.789\" y2=\"114.5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"270.933\" y=\"127.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">30</text><line x1=\"283.416\" y1=\"88.2237\" x2=\"277.288\" y2=\"93.366\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"266.776\" y1=\"71.584\" x2=\"261.634\" y2=\"77.7124\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"247.5\" y1=\"58.0866\" x2=\"240.5\" y2=\"70.2109\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"232.5\" y=\"89.0673\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">60</text><line x1=\"226.173\" y1=\"48.1415\" x2=\"223.437\" y2=\"55.659\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"203.443\" y1=\"42.051\" x2=\"202.053\" y2=\"49.9294\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"54\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"180\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">90</text><line x1=\"156.557\" y1=\"42.051\" x2=\"157.947\" y2=\"49.9294\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"133.827\" y1=\"48.1415\" x2=\"136.563\" y2=\"55.659\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"112.5\" y1=\"58.0866\" x2=\"119.5\" y2=\"70.2109\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"127.5\" y=\"89.0673\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">120</text><line x1=\"93.2237\" y1=\"71.584\" x2=\"98.366\" y2=\"77.7124\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"76.584\" y1=\"88.2237\" x2=\"82.7124\" y2=\"93.366\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"63.0866\" y1=\"107.5\" x2=\"75.2109\" y2=\"114.5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"89.0673\" y=\"127.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">150</text><line x1=\"53.1415\" y1=\"128.827\" x2=\"60.659\" y2=\"131.563\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"47.051\" y1=\"151.557\" x2=\"54.9294\" y2=\"152.947\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"175\" x2=\"59\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"75\" y=\"167\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">180</text><line x1=\"180\" y1=\"175\" x2=\"350\" y2=\"175\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"175\" x2=\"289.274\" y2=\"44.7724\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><circle cx=\"180\" cy=\"175\" r=\"3\" fill=\"#c0392b\"/><text x=\"178\" y=\"197\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">O</text><text x=\"346\" y=\"197\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">A</text><text x=\"301.274\" y=\"48.7724\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">B</text></svg>",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下图中，表示射线的是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③"
+     ],
+     "answer": "②",
+     "score": 2,
+     "explanation": "②只有一个端点，向另一端无限延伸，是射线；①有两个端点，是线段；③没有端点，是直线。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 175\" width=\"290\" height=\"175\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"40\" cy=\"40\" r=\"3.5\" fill=\"#333\"/><circle cx=\"200\" cy=\"40\" r=\"3.5\" fill=\"#333\"/><line x1=\"40\" y1=\"40\" x2=\"200\" y2=\"40\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"255\" y=\"45\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">①</text><circle cx=\"40\" cy=\"95\" r=\"3.5\" fill=\"#333\"/><line x1=\"40\" y1=\"95\" x2=\"230\" y2=\"95\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"255\" y=\"100\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">②</text><line x1=\"20\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"255\" y=\"155\" font-size=\"18\" text-anchor=\"middle\" fill=\"#222\">③</text></svg>",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "时针从 12 走到 3，旋转了（　）。",
+     "options": [
+      "30°",
+      "60°",
+      "90°",
+      "180°"
+     ],
+     "answer": "90°",
+     "score": 2,
+     "explanation": "钟面一大格是 30°，从 12 到 3 是 3 大格，3×30°＝90°。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "两条平行线之间的垂线段（　）。",
+     "options": [
+      "都相等",
+      "都不相等",
+      "中间的最短"
+     ],
+     "answer": "都相等",
+     "score": 2,
+     "explanation": "平行线之间的距离处处相等，所以它们之间的垂线段都相等。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、看图算一算",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "如图，∠1＝35°，∠2 是多少度？",
+     "answers": [
+      "145"
+     ],
+     "score": 6,
+     "explanation": "∠1 和 ∠2 合起来是一个平角 180°：180°－35°＝145°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 150\" width=\"340\" height=\"150\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"20\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"170\" y1=\"120\" x2=\"268.298\" y2=\"51.1708\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M192.0,120.0 A22,22 0 0,0 188.0,107.4\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><path d=\"M192.9,103.9 A28,28 0 0,0 142.0,120.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"214.149\" y=\"113.972\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠1</text><text x=\"151.972\" y=\"87.8513\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠2</text><circle cx=\"170\" cy=\"120\" r=\"3\" fill=\"#333\"/></svg>",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "如图，∠AOB 是直角，∠AOC＝25°，∠BOC 是多少度？",
+     "answers": [
+      "65"
+     ],
+     "score": 6,
+     "explanation": "∠AOC＋∠BOC＝90°，所以 ∠BOC＝90°－25°＝65°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"300\" height=\"200\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"60\" y1=\"170\" x2=\"260\" y2=\"170\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"20\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"60\" y1=\"170\" x2=\"232.198\" y2=\"89.7025\" stroke=\"#333\" stroke-width=\"2\"/><polyline points=\"72,170 72,158 60,158\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><path d=\"M105.0,170.0 A45,45 0 0,0 100.8,151.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"134.578\" y=\"161.014\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">25°</text><text x=\"48\" y=\"188\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">O</text><text x=\"260\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">A</text><text x=\"46\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">B</text><text x=\"244.198\" y=\"93.7025\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">C</text></svg>",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "如图，点 P 到直线 l 的距离是多少厘米？",
+     "answers": [
+      "4"
+     ],
+     "score": 6,
+     "explanation": "PB 和直线 l 互相垂直，垂线段 PB 的长度就是点 P 到直线的距离：4 cm。",
+     "unit": "厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\" width=\"360\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"20\" y1=\"160\" x2=\"340\" y2=\"160\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"335\" y=\"152\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">l</text><circle cx=\"170\" cy=\"30\" r=\"3.5\" fill=\"#333\"/><text x=\"170\" y=\"20\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">P</text><line x1=\"170\" y1=\"30\" x2=\"80\" y2=\"160\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"80\" y=\"180\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">A</text><text x=\"97\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">5 cm</text><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"160\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"170\" y=\"180\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">B</text><text x=\"196\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">4 cm</text><line x1=\"170\" y1=\"30\" x2=\"290\" y2=\"160\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"290\" y=\"180\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">C</text><text x=\"260\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">6 cm</text><polyline points=\"180,160 180,150 170,150\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/></svg>",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个周角比一个直角大多少度？",
+     "answers": [
+      "270"
+     ],
+     "score": 6,
+     "explanation": "周角 360°，直角 90°：360°－90°＝270°。",
+     "unit": "°",
+     "id": "4-4"
+    }
+   ]
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "从 1 时到 4 时，时针旋转了多少度？",
+     "answers": [
+      "90"
+     ],
+     "score": 8,
+     "explanation": "时针走了 3 大格，每大格 30°：3×30°＝90°。",
+     "unit": "°",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "∠1 和 ∠2 合起来是一个直角，∠1 的度数是 ∠2 的 2 倍。∠2 是多少度？",
+     "answers": [
+      "30"
+     ],
+     "score": 8,
+     "explanation": "把 ∠2 看作 1 份，∠1 是 2 份，一共 3 份是 90°：90÷3＝30（°）。",
+     "unit": "°",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一条直线上有一个点 O，从 O 画一条射线，把平角分成两个角，其中一个是 72°，另一个是多少度？",
+     "answers": [
+      "108"
+     ],
+     "score": 8,
+     "explanation": "两个角合起来是平角 180°：180°－72°＝108°。",
+     "unit": "°",
+     "id": "5-3"
+    }
+   ]
+  }
+ ]
+}

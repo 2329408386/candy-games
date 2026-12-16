@@ -11,7 +11,11 @@
   ]
  },
  "draw": {"by": ["origin"], "counts": {"textbook": 16, "extension": 4}},
- "ui": {"instruction": "读句子，选择标出汉字在这里的读音。"},
+ "ui": {
+  "instruction": "读句子，选择标出汉字在这里的读音。",
+  "units": ["1", "2", "4", "5", "6", "7", "8"],
+  "unitNames": {"1": "第一单元·阅读", "2": "第二单元·识字", "4": "第四单元·阅读", "5": "第五单元·阅读", "6": "第六单元·阅读", "7": "第七单元·阅读", "8": "第八单元·阅读"}
+ },
  "questions": [
   {
    "id": "g2t1-polyphone-001",
@@ -28,7 +32,8 @@
     "label": "《小蝌蚪找妈妈》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "池塘里有一群小蝌蚪，大大的脑袋，黑灰色的身子，甩着长长的尾巴，快活地游来游去。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-002",
@@ -45,7 +50,8 @@
     "label": "《小蝌蚪找妈妈》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小蝌蚪游哇游，过了几天，长出了两条后腿。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-003",
@@ -62,7 +68,8 @@
     "label": "《小蝌蚪找妈妈》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他们看见鲤鱼妈妈在教小鲤鱼捕食，"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-004",
@@ -79,7 +86,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "就得告别妈妈，四海为家。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-005",
@@ -96,7 +104,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "就得告别妈妈，四海为家。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-006",
@@ -113,7 +122,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "粗心的小朋友却得不到它。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-007",
@@ -130,7 +140,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "蒲公英妈妈准备了降落伞，"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-008",
@@ -147,7 +158,8 @@
     "label": "《植物妈妈有办法》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "孩子们就乘着风纷纷出发。"
-   }
+   },
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-009",
@@ -158,7 +170,8 @@
    "options": ["zuān", "zuàn"],
    "answer": "zuān",
    "explanation": "“钻出来”的“钻”读 zuān，是穿过、钻进钻出的意思。读 zuàn 时组词“钻石”。",
-   "source": {"lesson": "植物妈妈有办法", "type": "课文原句", "label": "《植物妈妈有办法》 · 课文原句", "detailTitle": "查看课文原句", "detail": "就会钻出来落户安家。"}
+   "source": {"lesson": "植物妈妈有办法", "type": "课文原句", "label": "《植物妈妈有办法》 · 课文原句", "detailTitle": "查看课文原句", "detail": "就会钻出来落户安家。"},
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-010",
@@ -169,7 +182,8 @@
    "options": ["zhà", "zhá"],
    "answer": "zhà",
    "explanation": "“炸开”的“炸”读 zhà，是突然破裂开来，“爆炸”的炸。读 zhá 时组词“炸鸡”。",
-   "source": {"lesson": "植物妈妈有办法", "type": "课文原句", "label": "《植物妈妈有办法》 · 课文原句", "detailTitle": "查看课文原句", "detail": "啪的一声，豆荚炸开，"}
+   "source": {"lesson": "植物妈妈有办法", "type": "课文原句", "label": "《植物妈妈有办法》 · 课文原句", "detailTitle": "查看课文原句", "detail": "啪的一声，豆荚炸开，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-011",
@@ -180,7 +194,8 @@
    "options": ["shù", "shǔ"],
    "answer": "shù",
    "explanation": "“无数”的“数”读 shù，“无数”是数不清，这里的“数”是数目。读 shǔ 时组词“数星星”。",
-   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我又变成无数极小极小的点儿，"}
+   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我又变成无数极小极小的点儿，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-012",
@@ -191,7 +206,8 @@
    "options": ["jiào", "jué"],
    "answer": "jiào",
    "explanation": "“睡觉”的“觉”读 jiào，“睡觉”的觉。读 jué 时组词“感觉”。",
-   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "平常我在池子里睡觉，"}
+   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "平常我在池子里睡觉，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-013",
@@ -202,7 +218,8 @@
    "options": ["zhǒng", "zhòng"],
    "answer": "zhǒng",
    "explanation": "“种种”的“种”读 zhǒng，“种种”是各种各样，表示种类。读 zhòng 时组词“种树”。",
-   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "人们想出种种办法管住我，"}
+   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "人们想出种种办法管住我，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-014",
@@ -213,7 +230,8 @@
    "options": ["méi", "mò"],
    "answer": "mò",
    "explanation": "“淹没”的“没”读 mò，“淹没”是被水漫过、盖住。读 méi 时组词“没有”。",
-   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我也做过许多坏事，淹没庄稼，"}
+   "source": {"lesson": "我是什么", "type": "课文原句", "label": "《我是什么》 · 课文原句", "detailTitle": "查看课文原句", "detail": "我也做过许多坏事，淹没庄稼，"},
+   "unit": "1"
   },
   {
    "id": "g2t1-polyphone-015",
@@ -224,7 +242,8 @@
    "options": ["háng", "xíng"],
    "answer": "háng",
    "explanation": "“一行”的“行”读 háng，“一行”是排成一排，表示行列。读 xíng 时组词“步行”。",
-   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一行垂柳，一座花园。"}
+   "source": {"lesson": "场景歌", "type": "课文原句", "label": "《场景歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一行垂柳，一座花园。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-016",
@@ -235,7 +254,8 @@
    "options": ["bǎi", "bó"],
    "answer": "bǎi",
    "explanation": "“松柏”的“柏”读 bǎi，“松柏”是松树和柏树。读 bó 时组词“柏林”。",
-   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "松柏四季披绿装。"}
+   "source": {"lesson": "树之歌", "type": "课文原句", "label": "《树之歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "松柏四季披绿装。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-017",
@@ -246,7 +266,8 @@
    "options": ["jiān", "jiàn"],
    "answer": "jiān",
    "explanation": "“云彩间”的“间”读 jiān，“云彩间”是在云彩中间。读 jiàn 时组词“间隔”。",
-   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雄鹰飞翔云彩间。"}
+   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雄鹰飞翔云彩间。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-018",
@@ -257,7 +278,8 @@
    "options": ["chù", "chǔ"],
    "answer": "chù",
    "explanation": "“深处”的“处”读 chù，“深处”是很深的地方，表示地方。读 chǔ 时组词“处理”。",
-   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "丛林深处有猛虎。"}
+   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "丛林深处有猛虎。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-019",
@@ -268,7 +290,8 @@
    "options": ["dōu", "dū"],
    "answer": "dōu",
    "explanation": "“都有家”的“都”读 dōu，“都”是全部的意思。读 dū 时组词“首都”。",
-   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "大小动物都有家。"}
+   "source": {"lesson": "拍手歌", "type": "课文原句", "label": "《拍手歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "大小动物都有家。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-020",
@@ -279,7 +302,8 @@
    "options": ["cháng", "zhǎng"],
    "answer": "zhǎng",
    "explanation": "“草长”的“长”读 zhǎng，“草长”是小草生长。读 cháng 时组词“长短”。",
-   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "花开草长蝴蝶飞。"}
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "花开草长蝴蝶飞。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-021",
@@ -290,7 +314,8 @@
    "options": ["cháng", "chǎng"],
    "answer": "cháng",
    "explanation": "“上场”的“场”读 cháng，这里的“场”是平坦的空地，用来晒稻谷、打谷子（打谷场）。读 chǎng 时组词“操场”。",
-   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "秋季里，稻上场，"}
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "秋季里，稻上场，"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-022",
@@ -301,7 +326,8 @@
    "options": ["liǎo", "le"],
    "answer": "liǎo",
    "explanation": "“农事了”的“了”读 liǎo，这里的“了”是完了、结束的意思。读 le 时组词“走了”。",
-   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一年农事了，大家笑盈盈。"}
+   "source": {"lesson": "田家四季歌", "type": "课文原句", "label": "《田家四季歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一年农事了，大家笑盈盈。"},
+   "unit": "2"
   },
   {
    "id": "g2t1-polyphone-023",
@@ -413,7 +439,8 @@
    "options": ["gèng", "gēng"],
    "answer": "gèng",
    "explanation": "“更上”的“更”读 gèng，“更上”是再往上，表示更进一步。读 gēng 时组词“更换”。",
-   "source": {"lesson": "登鹳雀楼", "type": "课文原句", "label": "《登鹳雀楼》 · 课文原句", "detailTitle": "查看课文原句", "detail": "更上一层楼。"}
+   "source": {"lesson": "登鹳雀楼", "type": "课文原句", "label": "《登鹳雀楼》 · 课文原句", "detailTitle": "查看课文原句", "detail": "更上一层楼。"},
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-031",
@@ -430,7 +457,8 @@
     "label": "《黄山奇石》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "中外闻名的黄山风景区在我国安徽省南部。"
-   }
+   },
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-032",
@@ -447,7 +475,8 @@
     "label": "《黄山奇石》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "它伸着脖子，对着天都峰不住地啼叫。"
-   }
+   },
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-033",
@@ -464,7 +493,8 @@
     "label": "《黄山奇石》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "如“天狗望月”“狮子抢球”“仙女弹琴”。"
-   }
+   },
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-034",
@@ -475,7 +505,8 @@
    "options": ["báo", "bó", "bò"],
    "answer": "báo",
    "explanation": "“薄薄”的“薄”读 báo，“薄薄的雾”是很淡、不厚的雾。读 bó 时组词“单薄”；读 bò 时组词“薄荷”。",
-   "source": {"lesson": "日月潭", "type": "课文原句", "label": "《日月潭》 · 课文原句", "detailTitle": "查看课文原句", "detail": "清晨，湖面上飘着薄薄的雾。"}
+   "source": {"lesson": "日月潭", "type": "课文原句", "label": "《日月潭》 · 课文原句", "detailTitle": "查看课文原句", "detail": "清晨，湖面上飘着薄薄的雾。"},
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-035",
@@ -492,7 +523,8 @@
     "label": "《日月潭》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "天边的晨星和山上的点点灯光，隐隐约约地倒映在湖水中。"
-   }
+   },
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-036",
@@ -503,7 +535,8 @@
    "options": ["zhǒng", "zhòng"],
    "answer": "zhòng",
    "explanation": "“种在”的“种”读 zhòng，“种在”是把植物栽在地里，是动作。读 zhǒng 时组词“种子”。",
-   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "葡萄种在山坡的梯田上。"}
+   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "葡萄种在山坡的梯田上。"},
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-037",
@@ -514,7 +547,8 @@
    "options": ["hǎo", "hào"],
    "answer": "hào",
    "explanation": "“好客”的“好”读 hào，“好客”是喜欢招待客人。读 hǎo 时组词“好人”。",
-   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "热情好客的维吾尔族老乡，"}
+   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "热情好客的维吾尔族老乡，"},
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-038",
@@ -525,7 +559,8 @@
    "options": ["gān", "gàn"],
    "answer": "gān",
    "explanation": "“葡萄干”的“干”读 gān，“葡萄干”是晒干、晾干的葡萄。读 gàn 时组词“干活”。",
-   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "有的运到晾房里制成葡萄干。"}
+   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "有的运到晾房里制成葡萄干。"},
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-039",
@@ -536,7 +571,8 @@
    "options": ["dìng", "dīng"],
    "answer": "dìng",
    "explanation": "“钉着”的“钉”读 dìng，这里是把东西用钉子固定住，是动作。读 dīng 时组词“钉子”。",
-   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "里面钉着许多木架子。"}
+   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "里面钉着许多木架子。"},
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-040",
@@ -547,7 +583,8 @@
    "options": ["fēn", "fèn"],
    "answer": "fèn",
    "explanation": "“水分”的“分”读 fèn，“水分”是东西里含有的水。读 fēn 时组词“分开”。",
-   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "利用流动的热空气，让水分蒸发掉，"}
+   "source": {"lesson": "葡萄沟", "type": "课文原句", "label": "《葡萄沟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "利用流动的热空气，让水分蒸发掉，"},
+   "unit": "4"
   },
   {
    "id": "g2t1-polyphone-041",
@@ -558,7 +595,8 @@
    "options": ["nòng", "lòng"],
    "answer": "nòng",
    "explanation": "“弄错”的“弄”读 nòng，“弄错”是搞错了。读 lòng 时组词“弄堂”。",
-   "source": {"lesson": "坐井观天", "type": "课文原句", "label": "《坐井观天》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鸟说：“你弄错了。"}
+   "source": {"lesson": "坐井观天", "type": "课文原句", "label": "《坐井观天》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小鸟说：“你弄错了。"},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-042",
@@ -569,7 +607,8 @@
    "options": ["dāng", "dàng"],
    "answer": "dàng",
    "explanation": "“当作”的“当”读 dàng，“当作”是把……看成，读第四声。读 dāng 时组词“当时”。",
-   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟就把这道缝当作自己的窝。"}
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟就把这道缝当作自己的窝。"},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-043",
@@ -580,7 +619,8 @@
    "options": ["háo", "hào"],
    "answer": "háo",
    "explanation": "“寒号鸟”的“号”读 háo，“寒号鸟”冷得哀叫，这里的“号”是大声叫。读 hào 时组词“号码”。",
-   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟就把这道缝当作自己的窝。"}
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟就把这道缝当作自己的窝。"},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-044",
@@ -591,7 +631,8 @@
    "options": ["jìn", "jǐn"],
    "answer": "jìn",
    "explanation": "“落尽”的“尽”读 jìn，“落尽”是全部落光了。读 jǐn 时组词“尽管”。",
-   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "几阵秋风，树叶落尽，冬天快要到了。"}
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "几阵秋风，树叶落尽，冬天快要到了。"},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-045",
@@ -602,7 +643,8 @@
    "options": ["zhī", "zhǐ"],
    "answer": "zhǐ",
    "explanation": "“只知道”的“只”读 zhǐ，“只”是“仅仅”的意思。读 zhī 时组词“一只”。",
-   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟却只知道出去玩，"}
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟却只知道出去玩，"},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-046",
@@ -613,7 +655,8 @@
    "options": ["fèng", "féng"],
    "answer": "fèng",
    "explanation": "“崖缝”的“缝”读 fèng，“崖缝”是石崖上的裂缝，是名词。读 féng 时组词“缝衣服”。",
-   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟在崖缝里冻得直打哆嗦，"}
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟在崖缝里冻得直打哆嗦，"},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-047",
@@ -624,7 +667,8 @@
    "options": ["dé", "děi", "de"],
    "answer": "dé",
    "explanation": "“得过且过”的“得”读 dé，“得过且过”是过一天算一天，不作长远打算。读 děi 时组词“就得”；读 de 时组词“跑得快”。",
-   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天气暖和，得过且过。"}
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天气暖和，得过且过。"},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-048",
@@ -635,7 +679,8 @@
    "options": ["chóng", "zhòng"],
    "answer": "chóng",
    "explanation": "“重复”的“重”读 chóng，“重复”是一遍又一遍地做同样的事。读 zhòng 时组词“重量”。",
-   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟重复着哀号："}
+   "source": {"lesson": "寒号鸟", "type": "课文原句", "label": "《寒号鸟》 · 课文原句", "detailTitle": "查看课文原句", "detail": "寒号鸟重复着哀号："},
+   "unit": "5"
   },
   {
    "id": "g2t1-polyphone-049",
@@ -646,7 +691,8 @@
    "options": ["dāng", "dàng"],
    "answer": "dāng",
    "explanation": "“每当”的“当”读 dāng，“每当”是每到……的时候。读 dàng 时组词“当作”。",
-   "source": {"lesson": "八角楼上", "type": "课文原句", "label": "《八角楼上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "每当夜幕降临的时候，"}
+   "source": {"lesson": "八角楼上", "type": "课文原句", "label": "《八角楼上》 · 课文原句", "detailTitle": "查看课文原句", "detail": "每当夜幕降临的时候，"},
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-050",
@@ -663,7 +709,8 @@
     "label": "《八角楼上》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "凝视着这星星之火，毛主席在沉思，连毯子滑落下来也没有察觉到。"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-051",
@@ -680,7 +727,8 @@
     "label": "《朱德的扁担》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他穿着草鞋，戴着斗笠，挑起粮食，"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-052",
@@ -697,7 +745,8 @@
     "label": "《朱德的扁担》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "大家看了心疼，就把他那根扁担藏了起来。"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-053",
@@ -708,7 +757,8 @@
    "options": ["pū", "pù"],
    "answer": "pū",
    "explanation": "“铺上”的“铺”读 pū，“铺上”是把东西展开平放，是动作。读 pù 时组词“店铺”。",
-   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "好像铺上了鲜红的地毯。"}
+   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "好像铺上了鲜红的地毯。"},
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-054",
@@ -725,7 +775,8 @@
     "label": "《难忘的泼水节》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "他接过一面象脚鼓，敲起欢乐的鼓点，"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-055",
@@ -742,7 +793,8 @@
     "label": "《难忘的泼水节》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "周总理一手端着盛满清水的银碗，"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-056",
@@ -753,7 +805,8 @@
    "options": ["wéi", "wèi"],
    "answer": "wèi",
    "explanation": "“为人们”的“为”读 wèi，“为人们”是“给人们、替人们”的意思。读 wéi 时组词“成为”。",
-   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "向人们泼洒，为人们祝福。"}
+   "source": {"lesson": "难忘的泼水节", "type": "课文原句", "label": "《难忘的泼水节》 · 课文原句", "detailTitle": "查看课文原句", "detail": "向人们泼洒，为人们祝福。"},
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-057",
@@ -770,7 +823,8 @@
     "label": "《刘胡兰》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "敌人问刘胡兰：“现在有人供出你是共产党员！"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-058",
@@ -787,7 +841,8 @@
     "label": "《刘胡兰》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "刘胡兰像钢铁铸成似的，一点儿也不动摇。"
-   }
+   },
+   "unit": "6"
   },
   {
    "id": "g2t1-polyphone-059",
@@ -798,7 +853,8 @@
    "options": ["shì", "sì"],
    "answer": "sì",
    "explanation": "“天似”的“似”读 sì，“天似穹庐”是天像一个大帐篷，“相似”的似。读 shì 时组词“似的”。",
-   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天似穹庐，笼盖四野。"}
+   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天似穹庐，笼盖四野。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-060",
@@ -809,7 +865,8 @@
    "options": ["lǒng", "lóng"],
    "answer": "lǒng",
    "explanation": "“笼盖”的“笼”读 lǒng，“笼盖”是像罩子一样盖住。读 lóng 时组词“鸟笼”。",
-   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天似穹庐，笼盖四野。"}
+   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "天似穹庐，笼盖四野。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-061",
@@ -820,7 +877,8 @@
    "options": ["jiàn", "xiàn"],
    "answer": "xiàn",
    "explanation": "“见牛羊”的“见”读 xiàn，这里的“见”同“现”，是显现出来。读 jiàn 时组词“看见”。",
-   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "风吹草低见牛羊。"}
+   "source": {"lesson": "敕勒歌", "type": "课文原句", "label": "《敕勒歌》 · 课文原句", "detailTitle": "查看课文原句", "detail": "风吹草低见牛羊。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-062",
@@ -831,7 +889,8 @@
    "options": ["qiè", "qiē"],
    "answer": "qiè",
    "explanation": "“一切”的“切”读 qiè，“一切”是全部。读 qiē 时组词“切菜”。",
-   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雾把一切都藏了起来，"}
+   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "雾把一切都藏了起来，"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-063",
@@ -842,7 +901,8 @@
    "options": ["sàn", "sǎn"],
    "answer": "sàn",
    "explanation": "“散步”的“散”读 sàn，“散步”是随便走走。读 sǎn 时组词“散漫”。",
-   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悠闲地散步。"}
+   "source": {"lesson": "雾在哪里", "type": "课文原句", "label": "《雾在哪里》 · 课文原句", "detailTitle": "查看课文原句", "detail": "悠闲地散步。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-064",
@@ -859,7 +919,8 @@
     "label": "《雪孩子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小白兔嚷起来：“妈妈，妈妈，我也要去！”"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-065",
@@ -876,7 +937,8 @@
     "label": "《雪孩子》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "兔妈妈在门外的空地上给小白兔堆了个雪孩子。"
-   }
+   },
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-066",
@@ -887,7 +949,8 @@
    "options": ["zháo", "zhe", "zhuó"],
    "answer": "zháo",
    "explanation": "“睡着”的“着”读 zháo，“睡着”是进入了睡眠。读 zhe 时组词“看着”；读 zhuó 时组词“着装”。",
-   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一会儿就睡着了。"}
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "一会儿就睡着了。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-067",
@@ -898,7 +961,8 @@
    "options": ["qiàng", "qiāng"],
    "answer": "qiàng",
    "explanation": "“呛人”的“呛”读 qiàng，“呛人”是烟气刺激鼻子和喉咙，让人难受。读 qiāng 时组词“吃饭呛着了”。",
-   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "冒着呛人的烟、烫人的火，"}
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "冒着呛人的烟、烫人的火，"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-068",
@@ -909,7 +973,8 @@
    "options": ["dé", "děi", "de"],
    "answer": "děi",
    "explanation": "“真得”的“得”读 děi，“得”是“应该、需要”的意思。读 dé 时组词“得到”；读 de 时组词“跑得快”。",
-   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“真得谢谢他呢！”"}
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "“真得谢谢他呢！”"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-069",
@@ -920,7 +985,8 @@
    "options": ["hé", "huo"],
    "answer": "huo",
    "explanation": "“暖和”的“和”读 huo，“暖和”的“和”读轻声。读 hé 时组词“和好”。（这里读轻声，不标声调。）",
-   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "屋子里渐渐暖和了。"}
+   "source": {"lesson": "雪孩子", "type": "课文原句", "label": "《雪孩子》 · 课文原句", "detailTitle": "查看课文原句", "detail": "屋子里渐渐暖和了。"},
+   "unit": "7"
   },
   {
    "id": "g2t1-polyphone-070",
@@ -937,7 +1003,8 @@
     "label": "《称赞》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "小刺猬走到小獾身边，拿起板凳仔细地看了看。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-071",
@@ -954,7 +1021,8 @@
     "label": "《纸船和风筝》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "松鼠折了一只纸船，放在小溪里。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-072",
@@ -971,7 +1039,8 @@
     "label": "《纸船和风筝》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "纸船漂哇漂，漂到了小熊家门口。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-073",
@@ -982,7 +1051,8 @@
    "options": ["zā", "zhā"],
    "answer": "zā",
    "explanation": "“扎了”的“扎”读 zā，“扎风筝”是用竹条、纸等捆扎做成风筝。读 zhā 时组词“扎针”。",
-   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他想了想，就扎了一只风筝。"}
+   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "他想了想，就扎了一只风筝。"},
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-074",
@@ -999,7 +1069,8 @@
     "label": "《纸船和风筝》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "纸船和风筝让他们俩成了好朋友。"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-075",
@@ -1010,7 +1081,8 @@
    "options": ["liǎo", "le"],
    "answer": "liǎo",
    "explanation": "“受不了”的“了”读 liǎo，“受不了”是忍受不下去。读 le 时组词“走了”。",
-   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "过了几天，松鼠再也受不了啦。"}
+   "source": {"lesson": "纸船和风筝", "type": "课文原句", "label": "《纸船和风筝》 · 课文原句", "detailTitle": "查看课文原句", "detail": "过了几天，松鼠再也受不了啦。"},
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-076",
@@ -1027,7 +1099,8 @@
     "label": "《纸船和风筝》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "如果你愿意和好，就放一只风筝吧！"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-077",
@@ -1044,7 +1117,8 @@
     "label": "《纸船和风筝》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "傍晚，松鼠看见一只只美丽的风筝朝他飞来，"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-078",
@@ -1061,7 +1135,8 @@
     "label": "《快乐的小河》 · 课文原句",
     "detailTitle": "查看课文原句",
     "detail": "一条小河唱着歌向前流着，他太着急了，"
-   }
+   },
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-079",
@@ -1072,7 +1147,8 @@
    "options": ["jìn", "jìng"],
    "answer": "jìn",
    "explanation": "“有劲儿”的“劲”读 jìn，“有劲儿”是有力气。读 jìng 时组词“强劲”。",
-   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "这可以让你更有劲儿呢！"}
+   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "这可以让你更有劲儿呢！"},
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-080",
@@ -1083,7 +1159,8 @@
    "options": ["chōng", "chòng"],
    "answer": "chòng",
    "explanation": "“冲着”的“冲”读 chòng，“冲着”是对着、朝着。读 chōng 时组词“冲刷”。",
-   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小河高兴地冲着瀑布喊道："}
+   "source": {"lesson": "快乐的小河", "type": "课文原句", "label": "《快乐的小河》 · 课文原句", "detailTitle": "查看课文原句", "detail": "小河高兴地冲着瀑布喊道："},
+   "unit": "8"
   },
   {
    "id": "g2t1-polyphone-081",

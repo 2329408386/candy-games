@@ -7,7 +7,7 @@
         <h2>我的</h2>
         <p>设置昵称和头像，加入班级，和同学比一比。</p>
       </div>
-      <a class="button secondary" href="{{url_for('home')}}">返回游戏首页</a>
+      <a class="button secondary" href="/?s={{site.key}}">🏠 返回首页</a>
     </div>
     <section class="me-card" aria-label="个人资料">
       <div class="me-profile">
@@ -24,6 +24,54 @@
         </div>
       </div>
     </section>
+    {% set acct = current_account() %}{% if acct %}{% set held = account_terms(acct) %}
+    <section class="me-card" id="account-card" aria-label="我的授权">
+      <div class="class-head"><h2>我的授权</h2><span class="hint">一个授权码，语文、数学、英语通用</span></div>
+      <ul class="acct-terms">
+        {% for key, name in (('chinese','语文'),('math','数学'),('english','英语')) %}
+        <li><strong>{{name}}</strong>{% if held[key] %}{% for t in held[key] %}<span class="tag">{{grades[t]}}</span>{% endfor %}{% else %}<span class="hint">未开通</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+      {% set terms_all = account_held(acct) %}
+      <p class="acct-row"><span>当前年级</span>{% for t in terms_all %}<button type="button" class="acct-grade{{' on' if t == account_grade(acct)}}" data-grade="{{t}}">{{grades[t]}}</button>{% endfor %}</p>
+      <p class="acct-row"><span>微信</span>{% if acct.wx_openid %}已绑定，在小程序里打开会自动登录。<button type="button" class="text-button" id="wx-unbind">解绑</button>{% else %}<span class="hint">未绑定（在微信小程序里打开并激活后自动绑定）</span>{% endif %}</p>
+      <details class="acct-merge">
+        <summary>合并授权码</summary>
+        <p class="hint">以前给不同学科或年级分别买过授权码？输入另一个授权码，它的学科、年级、成绩和段位都会并到当前账号，之后用哪个码登录都是同一个账号。</p>
+        <form class="me-row" id="merge-form"><input id="merge-key" maxlength="32" placeholder="另一个授权码" autocomplete="off" autocapitalize="characters" aria-label="另一个授权码"><button>合并</button></form>
+      </details>
+      <p class="me-msg" id="acct-msg" role="status"></p>
+      <form method="post" action="{{url_for('logout')}}" class="acct-logout"><input type="hidden" name="csrf" value="{{csrf()}}"><button class="text-button">退出登录</button></form>
+    </section>
+    <style>
+      .acct-terms{list-style:none;margin:8px 0 12px;padding:0;display:grid;gap:8px}
+      .acct-terms li{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+      .acct-terms strong{min-width:3em}
+      .acct-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+      .acct-row>span:first-child{min-width:4.5em;color:var(--muted)}
+      .acct-grade{min-height:36px;padding:4px 14px;border:1px solid var(--line);border-radius:999px;background:var(--white);font-weight:650}
+      .acct-grade.on{background:var(--green);border-color:var(--green);color:#fff}
+      .acct-merge summary{cursor:pointer;font-weight:650;color:var(--green-dark);margin:10px 0}
+      .acct-logout{margin-top:8px;text-align:right}
+    </style>
+    <script>
+    (() => {
+      const msg = document.getElementById('acct-msg');
+      async function post(url, body) {
+        const t = await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json();
+        const r = await fetch(url, {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', 'X-CSRF-Token': t.csrf}, body: JSON.stringify(body)});
+        const data = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(data.error || '操作失败，请稍后重试');
+        return data;
+      }
+      const run = (fn, done) => async e => { e.preventDefault(); msg.className = 'me-msg'; msg.textContent = '…'; try { await fn(); msg.textContent = done; setTimeout(() => location.reload(), 700); } catch (err) { msg.className = 'me-msg error'; msg.textContent = err.message; } };
+      document.querySelectorAll('.acct-grade').forEach(b => b.addEventListener('click', run(() => post('/api/account/grade', {grade: b.dataset.grade}), '已切换年级')));
+      document.getElementById('merge-form').addEventListener('submit', run(() => post('/api/account/merge', {key: document.getElementById('merge-key').value}), '已合并'));
+      const wx = document.getElementById('wx-unbind');
+      if (wx) wx.addEventListener('click', run(() => { if (!confirm('解绑后，在小程序里需要重新输入授权码。确定解绑吗？')) throw new Error('已取消'); return post('/api/account/wx/unbind', {}); }, '已解绑'));
+    })();
+    </script>
+    {% endif %}
     <section class="me-card" id="tier-card" aria-label="我的段位">
       <div class="class-head"><h2>我的段位</h2><a class="header-rank top" href="{{url_for('ranking_page')}}"><span aria-hidden="true">🏆</span><span class="label">看总榜</span></a></div>
       <div class="rank-tier">

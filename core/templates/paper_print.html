@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{paper.title}}{{'（答案）' if answers}}</title>
+  <link rel="stylesheet" href="/static/shared/paper/paper.css?v={{shared_version('paper/paper.css')}}">
+</head>
+<body class="print-page">
+  <div class="print-tools no-print"><button onclick="window.print()">🖨 打印</button> <span>建议 A4 纸、纵向打印。</span></div>
+  <header class="print-head">
+    <h1>{{paper.title}}{{'　参考答案' if answers}}</h1>
+    <p>{{meta.subject}} · {{meta.term}}{% if meta.edition %} · {{meta.edition}}{% endif %} · 满分 {{paper.total}} 分 · 时间 {{paper.minutes}} 分钟</p>
+    {% if not answers %}<p class="print-name">班级＿＿＿＿＿　姓名＿＿＿＿＿　得分＿＿＿＿＿</p>{% endif %}
+  </header>
+  {% set ns = namespace(n=0) %}
+  {% for sec in paper.sections %}
+  <section class="print-section">
+    <h2>{{sec.title}}</h2>
+    {% if sec.instruction %}<p class="instruction">{{sec.instruction}}</p>{% endif %}
+    {% if sec.passage %}<div class="passage">{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para}}</p>{% endfor %}</div>{% endif %}
+    <ol class="print-items">
+    {% for it in sec["items"] %}{% set ns.n = ns.n + 1 %}
+      <li>
+        <div class="q">{% if it.audio %}<span class="tag">听力</span> {% endif %}
+          {% if it.type == 'fill' %}{{ it.text | replace('\n', ' ') | blanks(it.answers if answers else none) }}{% else %}{{it.prompt}}{% endif %}
+          {% if it.type == 'judge' %}（　{{('√' if it.answer else '×') if answers}}　）{% endif %}
+          <span class="pts">（{{it.score|round(1)|replace('.0','')}}分）</span></div>
+        {% if it.figure %}<div class="figure">{{it.figure|safe}}</div>{% endif %}
+        {% if it.type == 'choice' %}<p class="options">{% for o in it.options %}<span{% if answers and o == it.answer %} class="right"{% endif %}>{{'ABCD'[loop.index0]}}. {{o}}</span>{% endfor %}</p>{% endif %}
+        {% if it.type == 'calc' %}<p class="write-line">{% if answers %}答：{{it.answers[0]}}{{it.unit or ''}}{% else %}<span class="blank-line"></span>{% endif %}</p>{% endif %}
+        {% if it.type == 'short' %}{% if answers %}<p class="ref">参考答案：{{it.reference}}</p>{% else %}<div class="lines" style="--n:3"></div>{% endif %}{% endif %}
+        {% if it.type == 'writing' %}{% if it.requirement %}<p class="instruction">{{it.requirement}}</p>{% endif %}{% if answers %}{% if it.reference %}<p class="ref">写作提示：{{it.reference}}</p>{% endif %}{% else %}<div class="lines" style="--n:{{14 if it.score >= 20 else 7}}"></div>{% endif %}{% endif %}
+        {% if answers and it.explanation %}<p class="explain">解析：{{it.explanation}}</p>{% endif %}
+      </li>
+    {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+  {% if not answers %}<p class="print-foot">听力原文和答案请打印「答案」页。</p>{% else %}
+  {% set listen = [] %}{% for sec in paper.sections %}{% for it in sec["items"] if it.audioText %}{% set _ = listen.append(it.audioText) %}{% endfor %}{% endfor %}
+  {% if listen %}<section class="print-section"><h2>听力原文</h2><ol>{% for t in listen %}<li>{{t}}</li>{% endfor %}</ol></section>{% endif %}{% endif %}
+</body>
+</html>
