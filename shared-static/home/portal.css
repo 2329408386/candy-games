@@ -38,9 +38,6 @@
 .portal .part-head h2{display:flex;align-items:center;gap:10px;margin:0;font-size:26px;font-weight:800}
 .portal .part-icon{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--tint);font-size:22px}
 .portal .count-label{padding:6px 16px;border-radius:999px;background:var(--tint);color:var(--green-dark);font-weight:650;white-space:nowrap}
-.portal .unit-title{display:flex;align-items:center;gap:14px;margin:26px 0 14px;font-size:16px;color:var(--muted);letter-spacing:1px}
-.portal .unit-title::before{content:'';width:6px;height:18px;border-radius:3px;background:var(--green)}
-.portal .unit-title::after{content:'';flex:1;height:1px;background:var(--line)}
 .portal .math-icon,.portal .en-icon{font-size:18px!important;letter-spacing:0;font-weight:800}
 .portal .math-icon svg,.portal .en-icon svg{width:26px;height:26px}
 .portal .locked-note{display:flex;align-items:center;gap:16px;margin:0 0 20px;padding:18px 22px;border:1px dashed #e6cf8f;border-radius:22px;background:#fffaf0}
@@ -88,20 +85,22 @@
 }
 
 /* 小游戏 / 自测 tabs inside a subject */
-.portal .part-tabs{display:flex;gap:6px;margin:0 0 18px;border-bottom:2px solid var(--line)}
-.portal .part-tabs button{display:inline-flex;align-items:center;gap:8px;min-height:50px;margin-bottom:-2px;padding:8px 20px;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font-size:19px;font-weight:800;cursor:pointer}
-.portal .part-tabs button[aria-selected="true"]{border-bottom-color:var(--green);color:var(--ink)}
-.portal .part-tabs button:hover{color:var(--ink)}
+.portal .part-tabs{display:inline-flex;gap:4px;margin:0 0 18px;padding:5px;border:1.5px solid #dfe5d6;border-radius:18px;background:var(--white)}
+.portal .part-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 26px;border:0;border-radius:13px;background:none;color:var(--muted);font-size:18px;font-weight:800;cursor:pointer;transition:background .15s,color .15s}
+.portal .part-tabs button:hover{color:var(--ink);background:var(--tint)}
+.portal .part-tabs button[aria-selected="true"]{background:var(--green);color:#fff;box-shadow:0 6px 16px #3f604940}
 .portal .part-n{padding:0 9px;border-radius:999px;background:var(--tint);color:var(--green-dark);font-size:13px;line-height:22px}
-.portal .part-tabs button[aria-selected="true"] .part-n{background:var(--green);color:#fff}
+.portal .part-tabs button[aria-selected="true"] .part-n{background:#ffffff33;color:#fff}
+/* descriptions: left-aligned, airy, never justified (justified Chinese spreads punctuation apart) */
+.portal .game-card p{text-align:left;color:#6f7a6c;line-height:1.7;letter-spacing:.2px}
 .portal .part-head{justify-content:flex-start;margin:0 0 14px}
 
 @media(max-width:600px){
 /* the overview card lives in the avatar menu at the top right on a phone, so the games come first */
 .portal .me-card{display:none}
 .portal .subject-tabs{margin-top:6px}
-.portal .part-tabs{margin-bottom:14px}
-.portal .part-tabs button{flex:1;justify-content:center;font-size:17px;min-height:46px;padding:6px 8px}
+.portal .part-tabs{display:flex;margin-bottom:14px}
+.portal .part-tabs button{flex:1;font-size:17px;min-height:46px;padding:6px 8px}
 /* two games a row: icon and number on top, the name, up to four lines of description, the button at the bottom */
 .portal .game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .portal .game-card{display:flex;flex-direction:column;padding:14px 12px 12px;border-radius:18px}
@@ -110,12 +109,11 @@
 .portal .game-card .game-icon svg{width:24px;height:24px}
 .portal .math-icon,.portal .en-icon{font-size:15px!important}
 .portal .game-number{position:static;padding:1px 8px;font-size:11px;letter-spacing:.5px}
-.portal .game-card h3{margin:0 0 6px;font-size:16px;line-height:1.35;letter-spacing:.5px}
-.portal .game-card p{flex:1;margin:0 0 12px;font-size:12.5px;line-height:1.65;color:var(--muted);text-align:justify;text-wrap:pretty;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4}
+.portal .game-card h3{margin:0 0 6px;font-size:16.5px;line-height:1.35;letter-spacing:0}
+.portal .game-card p{flex:1;margin:0 0 14px;font-size:13px;line-height:1.6;color:#7b8478;text-align:left;letter-spacing:0;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3}
 .portal .card-bottom{margin-top:auto}
 .portal .game-card .game-link{justify-content:center;gap:4px;padding:8px 6px;border-radius:12px;font-size:13px}
 .portal .game-card .game-link svg{width:15px;height:15px}
 .portal .card-bottom .locked{font-size:12px}
 .portal .card-bottom .inline-link{font-size:12px}
-.portal .unit-title{margin:18px 0 10px;font-size:14px}
 }

@@ -5,7 +5,7 @@ Signed in, the page shows only the account's chosen term (accounts.grade, switch
 signed out, any term can be picked and every game offers its free trial round.
 """
 
-import json, time
+import json, re, time
 from flask import render_template, request, session
 from sites import CHINESE, ENGLISH, MATH
 from . import account_store as store, accounts, papers, ranks
@@ -25,12 +25,17 @@ def home_data(site_config):
     return _home[site_config.key][1]
 
 
+def card_name(name):
+    """A game's name on the home page, which shows one term at a time: '拼音乐园·一上' -> '拼音乐园'."""
+    return re.sub(r"·[一二三四五六][上下]$", "", name)
+
+
 def game_entry(site_config, game, link_args, opened, tried=()):
     home = home_data(site_config)
     query = "&".join(f"{k}={v}" for k, v in link_args.items())
     return {
         "id": game,
-        "name": site_config.games[game],
+        "name": card_name(site_config.games[game]),
         "icon": home["icons"].get(game, ""),
         "icon_class": home.get("icon_class", ""),
         "description": home["descriptions"].get(game, ""),
@@ -45,24 +50,18 @@ def subject_panel(key, site_config, name, emoji, grade, acct, edition):
     held = accounts.terms(acct, key) if acct else []
     opened = set(accounts.site_games(site_config, set(held)))
     tried = {r[0] for r in db().execute("SELECT game FROM trials WHERE site=? AND device_hash=?", (key, device_hash()))}
-    panel = {"key": key, "name": name, "emoji": emoji, "held": grade in held, "sections": [], "edition": None}
+    panel = {"key": key, "name": name, "emoji": emoji, "held": grade in held, "edition": None}
     if site_config.editions:
+        # 数学: no unit headings, the games just follow the order of the textbook's units
         panel["edition"] = edition
         panel["editions"] = site_config.editions
-        for unit in site_config.units[edition][grade]:
-            panel["sections"].append(
-                {
-                    "title": unit["unit"],
-                    "games": [
-                        game_entry(site_config, game, {"edition": edition, "grade": grade}, opened, tried) for game in unit["games"]
-                    ],
-                }
-            )
+        games = list(dict.fromkeys(game for unit in site_config.units[edition][grade] for game in unit["games"]))
+        link = {"edition": edition, "grade": grade}
     else:
         games = [game for game in site_config.games if site_config.game_grades[game] == grade]
-        if games:
-            panel["sections"].append({"title": "", "games": [game_entry(site_config, game, {}, opened, tried) for game in games]})
-    panel["count"] = len({g["id"] for s in panel["sections"] for g in s["games"]})
+        link = {}
+    panel["games"] = [game_entry(site_config, game, link, opened, tried) for game in games]
+    panel["count"] = len(panel["games"])
     return panel
 
 

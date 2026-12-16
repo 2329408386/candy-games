@@ -120,13 +120,7 @@
       {% if not p.count %}
         <div class="grade-empty"><h3>{{grades[grade]}} · {{p.name}}游戏准备中</h3><p>新的小挑战正在路上，敬请期待。</p></div>
       {% else %}
-        {% set ns = namespace(n=0) %}
-        {% for sec in p.sections %}
-          {% if sec.title %}<h3 class="unit-title">{{sec.title}}</h3>{% endif %}
-          {% if sec.games %}
-          <div class="game-grid">{% for gm in sec.games %}{% set ns.n = ns.n + 1 %}{{game_card(gm, ns.n)}}{% endfor %}</div>
-          {% else %}<p class="hint unit-empty">这个单元的游戏正在准备中。</p>{% endif %}
-        {% endfor %}
+        <div class="game-grid">{% for gm in p.games %}{{game_card(gm, loop.index)}}{% endfor %}</div>
       {% endif %}
     </section>
 

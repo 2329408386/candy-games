@@ -222,3 +222,32 @@
 .menu-count{margin-left:auto;padding:0 7px;border-radius:999px;background:#e0533f;color:#fff;font-size:12px;font-weight:800;line-height:20px}
 .site-footer{text-align:center;color:var(--muted);letter-spacing:1px}
 .site-header .menu-links{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:auto;margin:0;font-size:14px}
+/* on a phone the menu is a sheet under the header over a dimmed page, laid out without flex gaps or inherited header
+   styles, so every phone browser (WeChat, Safari) draws it the same */
+.menu-panel{font-size:14px;line-height:1.5;white-space:normal;letter-spacing:0}
+.menu-panel ul,.menu-panel nav{font-size:inherit}
+.menu-links form button{justify-content:flex-start}
+@media(max-width:600px){
+.user-menu[open]::before{content:'';position:fixed;inset:0;z-index:49;background:#1f2a2459}
+.user-menu .menu-panel{position:fixed;left:10px;right:10px;top:76px;width:auto;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);padding:14px;border-radius:20px;-webkit-overflow-scrolling:touch}
+.menu-head{padding:2px 2px 12px}
+.menu-head .av{flex:none;margin-right:12px}
+.menu-stats{display:flex;margin:0 0 10px}
+.menu-stats li{flex:1;margin-left:6px}
+.menu-stats li:first-child{margin-left:0}
+.menu-subjects{display:block;margin:0 0 10px;border-radius:14px;background:#faf8f1;overflow:hidden}
+.menu-subjects li{display:flex;flex-wrap:nowrap;align-items:center;padding:10px 12px;border-radius:0;background:none;border-top:1px solid #efece2}
+.menu-subjects li:first-child{border-top:0}
+.menu-subjects .sub-name{flex:none;margin-right:8px;white-space:nowrap}
+.menu-subjects .tier{flex:none;white-space:nowrap}
+.menu-subjects .sub-class{display:none}
+.menu-subjects .sub-links{flex:none;margin-left:auto;white-space:nowrap}
+.menu-subjects .sub-links a{margin-left:14px}
+.menu-links{display:block;padding-top:6px}
+.site-header .menu-links{display:block}
+.menu-links a,.menu-links button{min-height:46px;padding:10px 8px;border-radius:12px}
+.menu-links a>span:first-child,.menu-links button>span:first-child{width:24px;margin-right:10px;text-align:center}
+.menu-links a::after{content:'›';margin-left:auto;padding-left:8px;color:#b5bbb0;font-size:20px;line-height:1}
+.menu-links a .menu-count{margin-left:auto}
+.menu-links a:has(.menu-count)::after{margin-left:8px}
+}

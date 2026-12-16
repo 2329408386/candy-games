@@ -67,13 +67,16 @@ def test_home_lists_all_games_and_prefixed_urls(client, site):
     portal = SiteClient("chinese")
     html = portal.get(f"/?s={site}").get_data(as_text=True)
     assert 'aria-selected="true" aria-controls="panel-%s"' % site in html
+    from core.portal import card_name
+
     for game in page_games(site):
-        assert SITES[site].games[game] in html and f'href="{SITES[site].url}games/{game}' in html
+        assert ">%s</h3>" % card_name(SITES[site].games[game]) in html and f'href="{SITES[site].url}games/{game}' in html
     other_terms = sorted({g for g in SITES[site].game_grades.values() if g != "g3-t1"})
     for grade in other_terms:
         year, term = grade[1], grade[-1]
         later = portal.get(f"/?year={year}&term={term}").get_data(as_text=True)
-        assert all(SITES[site].games[g] in later for g in page_games(site, grade)), grade
+        assert all(">%s</h3>" % card_name(SITES[site].games[g]) in later for g in page_games(site, grade)), grade
+    assert not re.search(r"·[一二三四五六][上下]</h3>", html), "the chosen term is not repeated in every game's name"
     assert client.get("/health").get_json() == {"status": "ok"}
 
 
@@ -537,16 +540,15 @@ def test_math_units_cover_every_game_and_term():
 
 
 @pytest.mark.parametrize("edition", ["bsd", "rj"])
-def test_math_home_shows_units_in_textbook_order(edition):
+def test_math_home_lists_games_in_unit_order(edition):
     from core.app import GRADES
 
     math = SITES["math"]
     for grade in GRADES:
         html = SiteClient("math").get(f"/?edition={edition}&year={grade[1]}&term={grade[-1]}", follow_redirects=True).get_data(as_text=True)
         units = math.units[edition][grade]
-        assert card_ids(html) == [g for u in units for g in u["games"]], grade
-        spots = [html.index(f">{u['unit']}</h3>") for u in units]
-        assert spots == sorted(spots), grade
+        assert card_ids(html) == list(dict.fromkeys(g for u in units for g in u["games"])), grade  # a game in two units shows once
+        assert 'class="unit-title"' not in html and not any(f">{u['unit']}</h3>" in html for u in units), "no unit headings"
         assert f"{math.editions[edition]} · {GRADES[grade]} · {len(math.page_games(edition, grade))} 个游戏" in html
 
 
