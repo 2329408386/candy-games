@@ -303,6 +303,12 @@ def migrate(d):
 
         import_licenses(d, letter=True)
         d.execute("INSERT INTO migrations VALUES('accounts_from_licenses',?)", (int(time.time()),))
+    if "thanks_letter_v2" not in done:
+        # the thank-you letter reworded; letters already sent get the new wording, read or not
+        from .account_store import THANKS_BODY, THANKS_TITLE
+
+        d.execute("UPDATE messages SET title=?,body=? WHERE kind='thanks'", (THANKS_TITLE, THANKS_BODY))
+        d.execute("INSERT INTO migrations VALUES('thanks_letter_v2',?)", (int(time.time()),))
     if "solo_scope_terms" not in done:
         # The workbench's free essay first recorded only the grade ("3"); it now has a grade and term like 语文小游戏.
         d.execute("UPDATE ess_solo SET scope='g'||scope||'-t1' WHERE scope NOT LIKE 'g%'")

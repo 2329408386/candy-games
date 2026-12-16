@@ -104,9 +104,14 @@
     </div>
     {% endif %}
 
-    <section class="part" aria-labelledby="games-{{p.key}}">
+    {% set list = papers[p.key] %}
+    <div class="part-tabs" role="tablist" aria-label="{{p.name}}：小游戏或自测">
+      <button type="button" role="tab" id="pt-games-{{p.key}}" data-part="games" aria-controls="games-{{p.key}}" aria-selected="{{'false' if part == 'test' else 'true'}}"><span aria-hidden="true">🎮</span>小游戏<span class="part-n">{{p.count}}</span></button>
+      <button type="button" role="tab" id="pt-test-{{p.key}}" data-part="test" aria-controls="test-{{p.key}}" aria-selected="{{'true' if part == 'test' else 'false'}}"><span aria-hidden="true">📝</span>自测<span class="part-n">{{list|length + (1 if p.key == 'chinese' else 0)}}</span></button>
+    </div>
+
+    <section class="part" id="games-{{p.key}}" role="tabpanel" aria-labelledby="pt-games-{{p.key}}" data-part-panel="games"{% if part == 'test' %} hidden{% endif %}>
       <div class="part-head">
-        <h2 id="games-{{p.key}}"><span class="part-icon" aria-hidden="true">🎮</span>小游戏</h2>
         <span class="count-label">{% if p.edition %}{{p.editions[p.edition]}} · {% endif %}{{grades[grade]}} · {{p.count}} 个游戏</span>
       </div>
       {% if p.edition %}
@@ -125,9 +130,8 @@
       {% endif %}
     </section>
 
-    <section class="part selftest" aria-labelledby="test-{{p.key}}">
+    <section class="part selftest" id="test-{{p.key}}" role="tabpanel" aria-labelledby="pt-test-{{p.key}}" data-part-panel="test"{% if part != 'test' %} hidden{% endif %}>
       <div class="part-head">
-        <h2 id="test-{{p.key}}"><span class="part-icon" aria-hidden="true">📝</span>自测</h2>
         <span class="count-label">{{grades[grade]}}{{p.name}}{% if p.edition %} · {{p.editions[p.edition]}}{% endif %}</span>
       </div>
       {% if p.key == 'chinese' %}
@@ -137,7 +141,6 @@
         <span class="game-link">去批改<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
       </a>
       {% endif %}
-      {% set list = papers[p.key] %}
       {% if list %}
         <div class="paper-grid">
         {% for x in list %}
@@ -195,15 +198,25 @@
     }
   }
   for (const t of tabs) t.addEventListener('click', () => show(t.dataset.tab));
+  // 小游戏 / 自测 inside every subject (the choice holds for all subjects and is kept in the address as ?p=test)
+  const parts = [...document.querySelectorAll('[data-part]')];
+  function showPart(which) {
+    for (const b of parts) b.setAttribute('aria-selected', String(b.dataset.part === which));
+    for (const sec of document.querySelectorAll('[data-part-panel]')) sec.hidden = sec.dataset.partPanel !== which;
+    const u = new URL(location.href);
+    if (which === 'test') u.searchParams.set('p', 'test'); else u.searchParams.delete('p');
+    history.replaceState(null, '', u);
+  }
+  for (const b of parts) b.addEventListener('click', () => showPart(b.dataset.part));
   // mistakes waiting in each subject's mistake book (kept in this browser)
   let total = 0;
-  for (const el of document.querySelectorAll('[data-mistakes]')) {
+  for (const el of document.querySelectorAll('.home [data-mistakes]')) {
     let n = 0;
     try { n = Object.keys(JSON.parse(localStorage.getItem(el.dataset.mistakes + '-mistakes-v1') || '{}') || {}).length; } catch {}
     total += n;
     if (n) el.textContent = ' ' + n;
   }
-  const sum = document.querySelector('[data-mistakes-total]');
+  const sum = document.querySelector('.home [data-mistakes-total]');
   if (sum) sum.textContent = total;
   // grade picker
   const dialog = document.getElementById('grade-dialog');

@@ -633,6 +633,12 @@ def place_new_games(path, site_config):
             )
 
 
+def copyright_years(first=2026):
+    """「2026」this year, 「2026–2027」from next year on (Beijing time)."""
+    year = time.gmtime(time.time() + 8 * 3600).tm_year
+    return str(first) if year <= first else f"{first}–{year}"
+
+
 def create_app(site_config):
     app = Flask(__name__, static_folder=str(site_config.static_root), static_url_path="/static", template_folder=None)
     app.site = site_config
@@ -661,6 +667,7 @@ def create_app(site_config):
     )
     app.teardown_appcontext(close_db)
     app.jinja_env.globals.update(
+        copyright_years=copyright_years,
         csrf=csrf,
         admin_signed_in=admin_signed_in,
         feedback_pending=lambda: db().execute("SELECT count(*) FROM feedback WHERE replied_at IS NULL").fetchone()[0],

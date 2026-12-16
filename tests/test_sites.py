@@ -418,18 +418,26 @@ def test_english_pages_audio_and_units():
             assert r.status_code == 200 and r.mimetype == "audio/mpeg", game
 
 
-def test_footer_links_other_subjects_not_admin(client, site):
-    html = client.get("/mistakes").get_data(as_text=True)
-    assert "管理员入口" not in html
-    cross = re.search(r'<span class="footer-cross">(.*?)</span>\s*\n', html).group(1)
-    assert re.findall(r'href="([^"]+)">', cross) == [s.url for key, s in ALL_SITES.items() if key != site]
-    # on http the footer also offers https (needed by the microphone in 读句子)
-    assert re.search(r'href="[^"]*" data-secure', cross)
-    assert "data-secure" not in client.get("/mistakes", base_url="https://localhost").get_data(as_text=True).split("footer-cross")[1]
-    # the https link keeps the site's mount prefix (/math, /english, …) and the query string
-    page = client.get("/mistakes?from=x").get_data(as_text=True)
-    assert f'href="https://localhost{client.prefix}/mistakes?from=x" data-secure' in page
+def test_footer_is_only_the_copyright(client, site):
+    import time as _time
 
+    year = _time.gmtime(_time.time() + 8 * 3600).tm_year
+    years = "2026" if year <= 2026 else f"2026–{year}"
+    for path in ("/", "/mistakes"):
+        html = client.get(path, follow_redirects=True).get_data(as_text=True)
+        footer = re.search(r'<footer class="site-footer">(.*?)</footer>', html, re.S).group(1)
+        assert footer.strip() == f"© {years} 敏而惠学", path
+    assert "管理员入口" not in html and "footer-cross" not in html
+
+
+def test_header_menu_holds_the_overview(client, site):
+    """Signed in, the avatar opens the overview; the old 🏠 首页 button is gone and the brand is 语数英小游戏."""
+    assert client.activate().status_code == 200
+    html = client.get("/mistakes").get_data(as_text=True)
+    assert 'class="user-menu"' in html and 'class="menu-stats"' in html and "header-home" not in html
+    assert ">语数英小游戏<small>" in html
+    for key in ("chinese", "math", "english"):
+        assert f'href="{SITES[key].url}ranking"' in html and f'href="{SITES[key].url}mistakes"' in html
 
 def test_sign_ins_do_not_expire(admin, site, monkeypatch):
     import time as _time
@@ -502,8 +510,7 @@ def test_miniprogram_shows_wechat_id_instead_of_qr(client):
     html = client.get("/", headers={"User-Agent": MINIPROGRAM_UA}, follow_redirects=True).get_data(as_text=True)
     assert "wechat-qr." not in html and 'data-copy-wechat="candy-saygoodbye"' in html
     assert "扫码获取授权码" not in html
-    # The teachers' workbench is not part of the mini program, so its footer link is hidden there.
-    assert "/workspace/chinese/" in plain and "/workspace/chinese/" not in html
+    assert "/workspace/chinese/" not in html, "the teachers' workbench is not part of the mini program"
 
 
 def card_ids(html):

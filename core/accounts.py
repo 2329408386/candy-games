@@ -334,6 +334,22 @@ def unread(acct=None):
     return db().execute("SELECT count(*) FROM messages WHERE account_id=? AND read_at IS NULL", (acct["id"],)).fetchone()[0]
 
 
+def overview(acct):
+    """The header menu's summary of the signed-in account (once per request)."""
+    if "account_overview" not in g:
+        from .portal import student
+
+        held = store.held_terms(db(), acct["id"])
+        g.account_overview = dict(
+            student(acct),
+            grade_name=GRADES.get(grade_of(acct), ""),
+            terms=len(held),
+            devices=device_count(acct["id"]),
+            device_limit=acct["device_limit"],
+        )
+    return g.account_overview
+
+
 def register(app):
     """Account pages and APIs: on every game site the shared hooks; the pages live in the Chinese app (path /)."""
     app.after_request(after_request)
@@ -344,6 +360,7 @@ def register(app):
         account_terms=terms,
         account_held=lambda acct: store.held_terms(db(), acct["id"]),
         account_grade=grade_of,
+        account_overview=overview,
     )
     if app.site.key != "chinese":
         return

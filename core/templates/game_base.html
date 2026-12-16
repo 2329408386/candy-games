@@ -30,10 +30,10 @@
     </defs>
     </svg>
     <header class="site-header">
-      <a class="brand" href="{{'/admin/stats' if is_admin else '/'}}"><span class="brand-icon"><svg><use href="#{% block brand_icon %}{% endblock %}"/></svg></span><span>{% block brand_title %}{{site.title}}{% endblock %}<small>{% if is_admin %}管理工作台{% else %}{% block tagline %}{% endblock %}{% endif %}</small></span></a>
+      <a class="brand" href="{{'/admin/stats' if is_admin else '/'}}"><span class="brand-icon"><svg><use href="#{% block brand_icon %}{% endblock %}"/></svg></span><span>{% block brand_title %}{{'语数英小游戏' if site.kind == 'games' else site.title}}{% endblock %}<small>{% if is_admin %}管理工作台{% else %}{% block tagline %}{% endblock %}{% endif %}</small></span></a>
       {% if is_admin %}
         {% include 'admin_nav.html' %}
-      {% else %}{% set on_portal = request.script_root == '' and request.path == '/' %}<span class="header-actions">{% if not on_portal %}<a class="header-home" href="/?s={{site.key}}"><span aria-hidden="true">🏠</span><span class="label">首页</span></a><a class="header-link" href="{{url_for('mistakes')}}">错题本</a>{% endif %}{% set me = header_profile() %}{% if me %}<a class="header-bell" href="/messages" title="消息"><span aria-hidden="true">🔔</span>{% if me.messages_unread %}<span class="bell-count" aria-label="{{me.messages_unread}} 条未读">{{me.messages_unread}}</span>{% endif %}</a>{% endif %}{% if me %}{% set on_rank = request.endpoint == 'ranking_page' %}{% if not on_portal %}<a class="header-rank top{{' active' if on_rank and board == 'top'}}" href="{{url_for('ranking_page')}}" title="全国用户总排行榜"><span aria-hidden="true">🏆</span><span class="label">总榜</span></a>{% if me.in_class %}<a class="header-rank class{{' active' if on_rank and board == 'class'}}" href="{{url_for('ranking_page', board='class')}}" title="班级排行榜"><span aria-hidden="true">🏅</span><span class="label">班级榜</span></a>{% endif %}{% endif %}<a class="header-avatar" href="{{url_for('me_page')}}" title="我的资料和班级">{% include 'avatar.html' %}<span class="name">{{me.name}}</span>{% if me.feedback_unread %}<span class="fb-dot" role="img" aria-label="有新回复"></span>{% endif %}</a>{% else %}<button type="button" class="header-link header-contact" data-contact>获取授权码</button>{% endif %}<span class="header-note"><span class="status-dot"></span> {% block note %}{% endblock %}</span></span>{% endif %}
+      {% else %}{% set on_portal = request.script_root == '' and request.path == '/' %}{% set me = header_profile() %}<span class="header-actions">{% if me %}{% set on_rank = request.endpoint == 'ranking_page' %}{% if not on_portal %}<a class="header-link wide-only" href="{{url_for('mistakes')}}">错题本</a><a class="header-rank top wide-only{{' active' if on_rank and board == 'top'}}" href="{{url_for('ranking_page')}}" title="全国用户总排行榜"><span aria-hidden="true">🏆</span><span class="label">总榜</span></a>{% if me.in_class %}<a class="header-rank class wide-only{{' active' if on_rank and board == 'class'}}" href="{{url_for('ranking_page', board='class')}}" title="班级排行榜"><span aria-hidden="true">🏅</span><span class="label">班级榜</span></a>{% endif %}{% endif %}<a class="header-bell wide-only" href="/messages" title="消息"><span aria-hidden="true">🔔</span>{% if me.messages_unread %}<span class="bell-count" aria-label="{{me.messages_unread}} 条未读">{{me.messages_unread}}</span>{% endif %}</a>{% include 'user_menu.html' %}{% else %}{% if not on_portal %}<a class="header-link wide-only" href="{{url_for('mistakes')}}">错题本</a>{% endif %}<button type="button" class="header-link header-contact" data-contact>获取授权码</button><span class="header-note"><span class="status-dot"></span> {% block note %}{% endblock %}</span>{% endif %}</span>{% endif %}
     </header>
     <main class="{{'admin-main' if is_admin else 'student-main'}}">
       {% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}
@@ -42,9 +42,7 @@
       {% block content %}
       {% endblock %}
     </main>
-    <footer class="site-footer">
-      {{site.title}} <span>·</span> {% if is_admin %}用心管理，让学习更简单{% else %}{% block motto %}每一次小挑战，都是一点点进步{% endblock %}{% endif %}{% if not is_admin %}{% include 'cross_sites.html' %}{% endif %}
-    </footer>
+    <footer class="site-footer">© {{copyright_years()}} 敏而惠学</footer>
     {% if not is_admin %}{% include 'contact.html' %}{% endif %}
   </body>
 </html>

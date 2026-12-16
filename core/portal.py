@@ -153,6 +153,7 @@ def render():
         "portal.html",
         acct=acct,
         stu=student(acct) if acct else None,
+        part="test" if request.args.get("p") == "test" else "games",
         held_terms=held,
         grade=grade,
         year=int(grade[1]),

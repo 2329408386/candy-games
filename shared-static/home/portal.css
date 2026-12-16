@@ -66,7 +66,8 @@
 .grade-dialog h2{margin:0 0 6px}
 .grade-dialog p{color:var(--muted);margin:0 0 16px}
 .grade-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.grade-choices button{min-height:52px;border:1px solid var(--line);border-radius:16px;background:var(--white);font-size:17px;font-weight:700;cursor:pointer}
+.grade-choices button{min-height:52px;border:1px solid var(--line);border-radius:16px;background:var(--white);color:var(--ink);font-size:17px;font-weight:700;cursor:pointer}
+.grade-choices button:hover{border-color:var(--green);background:var(--tint)}
 .grade-choices button.on{border-color:var(--green);background:var(--green);color:#fff}
 
 @media(max-width:950px){
@@ -84,4 +85,37 @@
 .portal .part-head h2{font-size:22px}
 .portal .locked-note{flex-wrap:wrap}
 .portal .paper-grid{grid-template-columns:1fr 1fr}
+}
+
+/* 小游戏 / 自测 tabs inside a subject */
+.portal .part-tabs{display:flex;gap:6px;margin:0 0 18px;border-bottom:2px solid var(--line)}
+.portal .part-tabs button{display:inline-flex;align-items:center;gap:8px;min-height:50px;margin-bottom:-2px;padding:8px 20px;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font-size:19px;font-weight:800;cursor:pointer}
+.portal .part-tabs button[aria-selected="true"]{border-bottom-color:var(--green);color:var(--ink)}
+.portal .part-tabs button:hover{color:var(--ink)}
+.portal .part-n{padding:0 9px;border-radius:999px;background:var(--tint);color:var(--green-dark);font-size:13px;line-height:22px}
+.portal .part-tabs button[aria-selected="true"] .part-n{background:var(--green);color:#fff}
+.portal .part-head{justify-content:flex-start;margin:0 0 14px}
+
+@media(max-width:600px){
+/* the overview card lives in the avatar menu at the top right on a phone, so the games come first */
+.portal .me-card{display:none}
+.portal .subject-tabs{margin-top:6px}
+.portal .part-tabs{margin-bottom:14px}
+.portal .part-tabs button{flex:1;justify-content:center;font-size:17px;min-height:46px;padding:6px 8px}
+/* two games a row: icon and number on top, the name, up to four lines of description, the button at the bottom */
+.portal .game-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.portal .game-card{display:flex;flex-direction:column;padding:14px 12px 12px;border-radius:18px}
+.portal .game-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.portal .game-card .game-icon{width:42px;height:42px;border-radius:13px}
+.portal .game-card .game-icon svg{width:24px;height:24px}
+.portal .math-icon,.portal .en-icon{font-size:15px!important}
+.portal .game-number{position:static;padding:1px 8px;font-size:11px;letter-spacing:.5px}
+.portal .game-card h3{margin:0 0 6px;font-size:16px;line-height:1.35;letter-spacing:.5px}
+.portal .game-card p{flex:1;margin:0 0 12px;font-size:12.5px;line-height:1.65;color:var(--muted);text-align:justify;text-wrap:pretty;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4}
+.portal .card-bottom{margin-top:auto}
+.portal .game-card .game-link{justify-content:center;gap:4px;padding:8px 6px;border-radius:12px;font-size:13px}
+.portal .game-card .game-link svg{width:15px;height:15px}
+.portal .card-bottom .locked{font-size:12px}
+.portal .card-bottom .inline-link{font-size:12px}
+.portal .unit-title{margin:18px 0 10px;font-size:14px}
 }

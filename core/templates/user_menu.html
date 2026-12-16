@@ -1,0 +1,55 @@
+{# The signed-in student's menu at the top right of every page: the avatar opens the overview (name, grade, this week,
+   mistakes, devices), each subject's tier, class, ranking and mistake book, messages, profile and code settings.
+   On a phone it holds everything; on a wider screen the bell and ranking buttons also sit in the header. #}
+{% set acct = current_account() %}
+{% set ov = account_overview(acct) if acct else none %}
+<details class="user-menu">
+  <summary class="header-avatar" title="我的">{% include 'avatar.html' %}<span class="name">{{me.name}}</span>{% if me.messages_unread or me.feedback_unread %}<span class="fb-dot" role="img" aria-label="有新消息"></span>{% endif %}</summary>
+  <div class="menu-panel">
+    <div class="menu-head">
+      <span class="av c{{me.color}}" aria-hidden="true" style="--av:52px">{% if me.avatar %}<img src="{{me.avatar}}" alt="">{% else %}{{me.initial}}{% endif %}</span>
+      <div><span class="menu-hello">你好，</span><strong>{{me.name}}</strong>
+        {% if ov %}<span class="menu-grade"><span class="grade-chip">{{ov.grade_name}}</span>{% if ov.terms > 1 %}<a href="/me#account-card">切换年级</a>{% endif %}</span>{% endif %}</div>
+    </div>
+    {% if ov %}
+    <ul class="menu-stats">
+      <li><strong>{{ov.week}}</strong><span>本周练习</span></li>
+      <li><strong data-mistakes-total>0</strong><span>错题待复习</span></li>
+      <li><strong>{{ov.devices}}/{{ov.device_limit}}</strong><span>已用设备</span></li>
+    </ul>
+    <ul class="menu-subjects">
+      {% for s in ov.subjects %}
+      <li>
+        <span class="sub-name"><span aria-hidden="true">{{s.emoji}}</span>{{s.name}}</span><span class="tier t-{{s.tier.key}}">{{s.tier.name}}</span>
+        {% if s.klass %}<span class="sub-class">🏫 {{s.klass}}</span>{% endif %}
+        <span class="sub-links"><a href="{{s.url}}ranking">排行</a><a href="{{s.url}}mistakes">错题本<span class="mcount" data-mistakes="{{s.key}}"></span></a></span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    <nav class="menu-links" aria-label="我的">
+      <a href="/messages"><span aria-hidden="true">🔔</span>消息{% if me.messages_unread %}<span class="menu-count">{{me.messages_unread}}</span>{% endif %}</a>
+      <a href="/me"><span aria-hidden="true">🙂</span>资料与班级{% if me.feedback_unread %}<span class="menu-count">新回复</span>{% endif %}</a>
+      <a href="/me#account-card"><span aria-hidden="true">🔑</span>我的授权</a>
+      <form method="post" action="{{url_for('logout')}}"><input type="hidden" name="csrf" value="{{csrf()}}"><button><span aria-hidden="true">↩</span>退出登录</button></form>
+    </nav>
+  </div>
+</details>
+<script>
+(() => {
+  const menu = document.currentScript.previousElementSibling;
+  // mistakes waiting in each subject's mistake book (kept in this browser)
+  let total = 0;
+  for (const el of menu.querySelectorAll('[data-mistakes]')) {
+    let n = 0;
+    try { n = Object.keys(JSON.parse(localStorage.getItem(el.dataset.mistakes + '-mistakes-v1') || '{}') || {}).length; } catch {}
+    total += n;
+    if (n) el.textContent = ' ' + n;
+  }
+  const sum = menu.querySelector('[data-mistakes-total]');
+  if (sum) sum.textContent = total;
+  // close on a tap elsewhere or Esc
+  document.addEventListener('click', e => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>

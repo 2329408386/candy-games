@@ -1509,7 +1509,7 @@ def test_students_never_read_ai(models, klass, db):
     for html in pages:
         for w in words:
             assert w not in html, (w, html[:300])
-    assert "腹有诗书气自华" in pages[0]
+    assert "敏而惠学" in pages[0]
 
 
 def test_lesson_plans_are_gone(db):
