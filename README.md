@@ -44,6 +44,7 @@
 - 小程序（`miniprogram/`）打开网页前调用 `wx.login`，把一次性的 `?wxcode=` 带给网页；服务器用 `jscode2session` 换出 openid（`accounts.wechat_openid`），然后去掉 `wxcode` 重新打开同一页。只在小程序里处理，普通浏览器忽略。
 - 这个微信已绑定授权码：直接登录（占一个设备名额）。没绑定：照常输入授权码，激活成功后自动绑定。一个微信只绑定一个授权码；「我的」页和后台详情页都能解绑。
 - 需要服务器 `secret.env` 里的 `WX_APPID`、`WX_SECRET`（开发机上放在仓库根目录 `secret.env`，不进 git）。
+- 上传小程序：在开发机临时目录 `npm install miniprogram-ci`，用 `ci.Project({appid, projectPath: <仓库>/miniprogram, privateKeyPath: <仓库>/private.wx6c550bdad41f6922.key})` 和 `ci.upload({project, version, desc})` 上传（上传密钥在仓库根目录，被 `*.key` 忽略，不进 git），再到小程序后台把这个版本设为体验版或提交审核。已上传：1.1.0（微信登录）。
 
 ## 使用统计（`/admin/stats`）
 - 代码 `core/stats.py`，页面 `core/templates/stats.html`；按北京时间，可选今天 / 近7天 / 近30天。
