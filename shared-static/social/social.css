@@ -246,8 +246,15 @@
 .menu-links{display:block;padding-top:6px}
 .site-header .menu-links{display:block}
 .menu-links a,.menu-links button{min-height:46px;padding:10px 8px;border-radius:12px}
-.menu-links a>span:first-child,.menu-links button>span:first-child{width:24px;margin-right:10px;text-align:center}
+.menu-links .line-icon{margin-right:10px}
 .menu-links a::after{content:'›';margin-left:auto;padding-left:8px;color:#b5bbb0;font-size:20px;line-height:1}
 .menu-links a .menu-count{margin-left:auto}
 .menu-links a:has(.menu-count)::after{margin-left:8px}
 }
+/* line icons (core/templates/line_icon.html) instead of emoji */
+.line-icon{flex:none;vertical-align:middle}
+.header-bell{color:var(--ink)}
+.header-bell .line-icon{width:21px;height:21px}
+.header-bell:hover{color:var(--green-dark)}
+.menu-links .line-icon{width:20px;height:20px;color:var(--green-dark)}
+.menu-links button .line-icon{color:var(--muted)}

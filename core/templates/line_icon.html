@@ -1,0 +1,10 @@
+{# Simple line icons for the header and the avatar menu (stroke follows the text colour). Usage:
+   {% from 'line_icon.html' import line_icon %}{{ line_icon('bell') }} #}
+{% macro line_icon(name, size=20) -%}
+<svg class="line-icon" viewBox="0 0 24 24" width="{{size}}" height="{{size}}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- if name == 'bell' %}<path d="M6 9a6 6 0 0 1 12 0c0 5 2 6.5 2 6.5H4S6 14 6 9"/><path d="M10 19a2 2 0 0 0 4 0"/>
+{%- elif name == 'user' %}<circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/>
+{%- elif name == 'key' %}<circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 2 2m-4 0 1.5 1.5"/>
+{%- elif name == 'logout' %}<path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M10 8l-4 4 4 4M6 12h10"/>
+{%- endif %}</svg>
+{%- endmacro %}

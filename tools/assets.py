@@ -56,7 +56,10 @@ def plan():
 
     def site_static(p):
         rel = p.relative_to(ROOT).parts
-        return ROOT / "sites" / rel[1] / "static" if rel[0] == "sites" else None
+        if rel[0] == "sites":
+            return ROOT / "sites" / rel[1] / "static"
+        # core/templates serve every site: a literal ?v= there can only point at shared/ (better: shared_version())
+        return ROOT / "shared-static" if rel[:2] == ("core", "templates") else None
 
     for _ in range(5):  # css may reference other fingerprinted files; iterate until stable
         changed = False
@@ -67,7 +70,12 @@ def plan():
 
             def version(m):
                 rel = m["rel"]
-                target = ROOT / "shared-static" / rel[len("shared/") :] if rel.startswith("shared/") else base / rel
+                if rel.startswith("shared/"):
+                    target = ROOT / "shared-static" / rel[len("shared/") :]
+                elif base.name == "shared-static":  # a site's own file from core/templates: not ours to version
+                    return m.group(0)
+                else:
+                    target = base / rel
                 if not target.is_file():
                     raise SystemExit(f'{p.relative_to(ROOT)} 引用了不存在的文件 static/{m["rel"]}')
                 data = updated[target].encode() if target in updated else target.read_bytes()

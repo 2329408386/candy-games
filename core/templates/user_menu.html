@@ -1,6 +1,7 @@
 {# The signed-in student's menu at the top right of every page: the avatar opens the overview (name, grade, this week,
    mistakes, devices), each subject's tier, class, ranking and mistake book, messages, profile and code settings.
    On a phone it holds everything; on a wider screen the bell and ranking buttons also sit in the header. #}
+{% from 'line_icon.html' import line_icon %}
 {% set acct = current_account() %}
 {% set ov = account_overview(acct) if acct else none %}
 <details class="user-menu">
@@ -28,10 +29,10 @@
     </ul>
     {% endif %}
     <nav class="menu-links" aria-label="我的">
-      <a href="/messages"><span aria-hidden="true">🔔</span>消息{% if me.messages_unread %}<span class="menu-count">{{me.messages_unread}}</span>{% endif %}</a>
-      <a href="/me"><span aria-hidden="true">🙂</span>资料与班级{% if me.feedback_unread %}<span class="menu-count">新回复</span>{% endif %}</a>
-      <a href="/me#account-card"><span aria-hidden="true">🔑</span>我的授权</a>
-      <form method="post" action="{{url_for('logout')}}"><input type="hidden" name="csrf" value="{{csrf()}}"><button><span aria-hidden="true">↩</span>退出登录</button></form>
+      <a href="/messages">{{line_icon('bell')}}消息{% if me.messages_unread %}<span class="menu-count">{{me.messages_unread}}</span>{% endif %}</a>
+      <a href="/me">{{line_icon('user')}}资料与班级{% if me.feedback_unread %}<span class="menu-count">新回复</span>{% endif %}</a>
+      <a href="/me#account-card">{{line_icon('key')}}我的授权</a>
+      <form method="post" action="{{url_for('logout')}}"><input type="hidden" name="csrf" value="{{csrf()}}"><button>{{line_icon('logout')}}退出登录</button></form>
     </nav>
   </div>
 </details>
