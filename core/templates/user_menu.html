@@ -50,7 +50,8 @@
   const sum = menu.querySelector('[data-mistakes-total]');
   if (sum) sum.textContent = total;
   // close on a tap elsewhere or Esc
-  document.addEventListener('click', e => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  // (on a phone the dimmed backdrop is the menu's own ::before, so a tap on it targets the <details> itself)
+  document.addEventListener('click', e => { if (menu.open && (!menu.contains(e.target) || e.target === menu)) menu.open = false; });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
 })();
 </script>

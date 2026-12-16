@@ -229,6 +229,7 @@
 .menu-links form button{justify-content:flex-start}
 @media(max-width:600px){
 .user-menu[open]::before{content:'';position:fixed;inset:0;z-index:49;background:#1f2a2459}
+.user-menu[open]>summary{z-index:51}
 .user-menu .menu-panel{position:fixed;left:10px;right:10px;top:76px;width:auto;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);padding:14px;border-radius:20px;-webkit-overflow-scrolling:touch}
 .menu-head{padding:2px 2px 12px}
 .menu-head .av{flex:none;margin-right:12px}

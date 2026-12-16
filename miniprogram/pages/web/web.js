@@ -16,6 +16,7 @@ function withCode(url, code) {
 
 Page({
   data: { url: '' },
+  // The first page: with no ?url= it opens the 学习首页 (all three subjects, the chosen term).
   onLoad(options) {
     const target = safe(decodeURIComponent(options.url || ''));
     this.target = target;
