@@ -277,6 +277,32 @@ def essay_drop_para():
     print("完成")
 
 
+def prune_codes(args):
+    """Deletes the codes that are unassigned, disabled or archived (core/prune.py); a dry run without --apply."""
+    from core.prune import prune
+
+    assign = [int(x) for x in args.assign.split(",") if x.strip()]
+    if args.apply:
+        backup()
+    d = sqlite3.connect(data_dir() / schema.DB_NAME, timeout=30)
+    d.execute("PRAGMA foreign_keys=OFF")
+    d.execute("BEGIN IMMEDIATE")
+    try:
+        counts = prune(d, assign, args.extra_devices)
+        print(json.dumps(counts, ensure_ascii=False, indent=1))
+        if args.apply:
+            d.commit()
+            print("已删除并提交")
+        else:
+            d.rollback()
+            print("只是统计，没有改动；确认后加 --apply")
+    except BaseException:
+        d.rollback()
+        raise
+    finally:
+        d.close()
+
+
 def summary(site):
     d = db()
     s = site.key
@@ -310,17 +336,23 @@ def summary(site):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("command", choices=["seed", "export", "backup", "reset-password", "summary", "essay-reread", "essay-retext", "essay-fill-boxes", "essay-drop-para", "essay-recalibrate", "essay-unboxes"])
+    p.add_argument("command", choices=["seed", "export", "backup", "reset-password", "summary", "essay-reread", "essay-retext", "essay-fill-boxes", "essay-drop-para", "essay-recalibrate", "essay-unboxes", "prune-codes"])
     p.add_argument("--site", choices=sorted(SITES))
     p.add_argument("--id", type=int, help="essay-reread: 作文提交编号")
     p.add_argument("--dry-run", action="store_true", help="essay-recalibrate、essay-fill-boxes: 只算不写")
     p.add_argument("--max-id", type=int, help="essay-recalibrate: 只处理这个编号及之前的照片")
     p.add_argument("--file", help="essay-unboxes: essay-recalibrate 存下的文件；essay-retext: 改好的作文文字")
+    p.add_argument("--apply", action="store_true", help="prune-codes: 真的删除（不加只统计）")
+    p.add_argument("--assign", default="", help="prune-codes: 先标为已分配的账号编号，逗号分隔（在用但没标已分配的码）")
+    p.add_argument("--extra-devices", type=int, default=2, help="prune-codes: 保留的授权码设备上限增加几台")
     args = p.parse_args()
     atexit.register(give_back_to_owner)
     schema.initialize(data_dir() / schema.DB_NAME)
     if args.command == "backup":
         backup()
+        raise SystemExit
+    if args.command == "prune-codes":
+        prune_codes(args)
         raise SystemExit
     if args.command == "essay-drop-para":
         with create_app(SITES["teacher"]).app_context():

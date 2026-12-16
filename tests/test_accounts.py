@@ -230,3 +230,49 @@ def test_answer_forms():
     assert grade_item({"type": "fill", "score": 4, "answers": [["a"], ["b"]]}, ["a", "x"]) == (2, False)
     assert grade_item({"type": "judge", "score": 2, "answer": False}, False) == (2, True)
     assert grade_item({"type": "judge", "score": 2, "answer": False}, 0) == (0, False)
+
+
+def test_prune_keeps_assigned_codes_and_raises_their_devices():
+    """manage.py prune-codes (core/prune.py) on a database of its own."""
+    from core import schema
+    from core.prune import prune
+
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / schema.DB_NAME
+        schema.initialize(path)
+        d = sqlite3.connect(path)
+        rows = {  # code: (enabled, assigned, archived)
+            "KEEPASSIGNED0001": (1, 1, None),
+            "INUSENOTMARKED01": (1, None, None),
+            "UNASSIGNED000001": (1, None, None),
+            "DISABLED00000001": (0, 1, None),
+            "ARCHIVED00000001": (0, None, 5),
+        }
+        ids = {}
+        for code, (enabled, assigned, archived) in rows.items():
+            ids[code] = d.execute(
+                "INSERT INTO accounts(key_hash,code,enabled,device_limit,created_at,assigned_at,archived_at) VALUES(?,?,?,3,1,?,?)",
+                (digest(code), code, enabled, assigned, archived),
+            ).lastrowid
+            d.execute("INSERT INTO account_terms VALUES(?,'chinese','g3-t1',0)", (ids[code],))
+            lid = len(ids)
+            d.execute("INSERT INTO licenses(site,id,key_hash,games,enabled,created_at) VALUES('chinese',?,?,'[]',1,1)", (lid, digest(code)))
+            d.execute("INSERT INTO account_licenses VALUES(?,'chinese',?)", (ids[code], lid))
+            d.execute("INSERT INTO plays(site,game,mode,license_id,created_at) VALUES('chinese','g','solo',?,1)", (lid,))
+            d.execute("INSERT INTO messages(account_id,title,body,created_at) VALUES(?,'t','b',1)", (ids[code],))
+        for lid, assigned in ((1, 1), (2, None)):
+            d.execute("INSERT INTO licenses(site,id,key_hash,games,enabled,created_at,device_limit,assigned_at) VALUES('teacher',?,?,'[]',1,1,10,?)", (lid, f"t{lid}", assigned))
+            d.execute("INSERT INTO ess_classes(license_id,name,grade,code,created_at) VALUES(?,'班',3,?,1)", (lid, f"C{lid}"))
+        d.execute("INSERT INTO trials(site,game,device_hash,started_at) VALUES('chinese','g','dev',1)")
+        counts = prune(d, [ids["INUSENOTMARKED01"]])
+        d.commit()
+        left = {r[0]: r[1] for r in d.execute("SELECT code,device_limit FROM accounts")}
+        assert left == {"KEEPASSIGNED0001": 5, "INUSENOTMARKED01": 5}
+        assert counts["marked_assigned"] == 1 and counts["accounts_deleted"] == 3
+        assert d.execute("SELECT count(*) FROM plays").fetchone()[0] == 2
+        assert d.execute("SELECT count(*) FROM messages").fetchone()[0] == 2
+        assert d.execute("SELECT count(*) FROM account_terms").fetchone()[0] == 2
+        assert [tuple(r) for r in d.execute("SELECT id,device_limit FROM licenses WHERE site='teacher'")] == [(1, 12)]
+        assert [r[0] for r in d.execute("SELECT license_id FROM ess_classes")] == [1]
+        assert d.execute("SELECT count(*) FROM trials").fetchone()[0] == 1, "a browser's used trial stays used"
+        d.close()
