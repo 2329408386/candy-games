@@ -38,6 +38,7 @@ EIGHT = {
     (-1, -1): "西北",
 }
 BLANK = re.compile(r"\[(\d+)\]")
+EDITION_SPECIFIC = re.compile(r"第[一二三四五六七八九十\d]{1,2}单元|北师|人教|[一二三四五六]年级[上下]册")
 RHETORICAL_MARKS = ("难道", "怎么", "什么", "吗", "呢", "？")
 NEGATIONS = ("不", "没", "没有", "不能", "不会", "不肯", "从不")
 
@@ -11620,6 +11621,11 @@ def check_bank(site, game, bank):
         if bool(q.get("source", {}).get("detail")) != bool(q.get("source", {}).get("detailTitle")):
             problems.append("source.detail 与 detailTitle 必须同时出现")
         problems += CHECKS[bank["type"]](q, bank, game)
+        if SITES[site].editions:
+            # A game is on several editions' and terms' pages, so what the player sees names no unit, book or edition.
+            for key in ("label", "detail"):
+                if EDITION_SPECIFIC.search(q.get("source", {}).get(key) or ""):
+                    problems.append(f"source.{key} 不能写单元号、年级册次或教材版本（游戏在两个版本、几个学期里通用）")
         if site == "english":
             problems += check_english(q, bank, site)
         errors += [f"{q.get('id')}：{p}" for p in problems]
