@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), vm = require('vm'), assert = r
 const ROOT = path.resolve(__dirname, '..');
 const renderers = {};
 const PK = { register: (type, r) => (renderers[type] = r), renderer: type => renderers[type], el() {}, button() {}, svg() {}, shuffle: a => [...a], figures: {} };
-const MODE_GAMES = ['bignum', 'cone', 'scale', 'discount', 'pigeon', 'journey', 'cylinder', 'ratio', 'fracadd', 'cuboid', 'fracmean', 'volume', 'oddcoin', 'gcdlcm', 'factors', 'triangle', 'viewmove', 'decadd', 'order4', 'average', 'decsense', 'laws', 'chicken', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
+const MODE_GAMES = ['mult2', 'bignum', 'cone', 'scale', 'discount', 'pigeon', 'journey', 'cylinder', 'ratio', 'fracadd', 'cuboid', 'fracmean', 'volume', 'oddcoin', 'gcdlcm', 'factors', 'triangle', 'viewmove', 'decadd', 'order4', 'average', 'decsense', 'laws', 'chicken', 'symmove', 'perim', 'div1', 'tally', 'decimal3', 'calendar', 'cover', 'add10k', 'approx', 'multdiv', 'abacus', 'remain', 'clock', 'tangram', 'rmb', 'chart100', 'vertical', 'breakten', 'partwhole', 'oral100', 'fracdiv', 'seats', 'negative', 'fracmul', 'circle', 'percent', 'solids', 'maketen', 'teens', 'lineup', 'bonds', 'sorting', 'compass', 'share', 'cm', 'times', 'nines', 'views', 'area', 'motion', 'letters', 'chance', 'decimul', 'trees', 'decidiv', 'lines', 'protractor', 'models', 'multiply', 'barchart'];  // 数学四年级上册起的游戏; each has types/<game>.js
 for (const file of ['choice', 'blanks', 'tiles', 'expand', 'edit', 'measure', 'modes', 'frac', 'outfit', 'angles', 'odometer', 'shop', 'decimals', ...MODE_GAMES]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types', file + '.js'), 'utf8'), { PK, window: {}, NodeFilter: {} });
 }
@@ -1547,6 +1547,428 @@ const HANDS_ON = {
     },
   },
 };
+// ---- mult2: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  // HANDS_ON entries for 两位数乘两位数 (mult2).
+  const parts = (q, cut) => [q.cols * cut, q.cols * (q.rows - cut), q.cols * q.rows].map(String);
+  const own = {
+    mult2dots: {
+      // cut below the 10th row, then 列×10, 列×剩下的行, the total
+      right: q => ({ cut: 10, typed: parts(q, 10) }),
+      // cut at the wrong row (numbers right for that cut), ×10 written without its 0, lower block wrong, total added
+      // wrong, the total right but no 10-row block
+      slips: q => {
+        const t = parts(q, 10);
+        const wrongCut = q.rows - 10 === 1 ? 9 : 1;
+        return [
+          { cut: wrongCut, typed: parts(q, wrongCut) },
+          { cut: 10, typed: [String(q.cols), t[1], t[2]] },
+          { cut: 10, typed: [t[0], String(Number(t[1]) + q.cols), t[2]] },
+          { cut: 10, typed: [t[0], t[1], String(Number(t[0]) * 10 + Number(t[1]))] },
+          { cut: 7, typed: [...parts(q, 7).slice(0, 2), t[2]] },
+        ];
+      },
+    },
+  };
+  return own;
+})()));
+// ---- boxes: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  // HANDS_ON entries for 拆盒子叠盒子 (boxes).
+  const touching = (a, b) =>
+    ((a[0] + a[2] === b[0] || b[0] + b[2] === a[0]) && a[1] < b[1] + b[3] && b[1] < a[1] + a[3]) ||
+    ((a[1] + a[3] === b[1] || b[1] + b[3] === a[1]) && a[0] < b[0] + b[2] && b[0] < a[0] + a[2]);
+  const own = {
+    boxesopp: {
+      // the face opposite the marked one
+      right: q => ({ face: q.answer }),
+      // the marked face itself, a face touching it, and every other face that is not the answer
+      slips: q => {
+        const r = q.net.rects, m = q.net.mark;
+        const out = [{ face: m }];
+        const near = r.findIndex((x, i) => i !== m && touching(x, r[m]));
+        if (near >= 0) out.push({ face: near });
+        r.forEach((_, i) => { if (i !== m && i !== q.answer && i !== near) out.push({ face: i }); });
+        return out;
+      },
+    },
+    boxesfold: {
+      // exactly the nets that fold into a cube
+      right: q => ({ picked: [...q.answer] }),
+      // one net that does not fold added, one that folds left out, everything picked
+      slips: q => {
+        const out = [];
+        const bad = [0, 1, 2, 3].filter(i => !q.answer.includes(i));
+        out.push({ picked: [...q.answer, bad[0]].sort() });
+        if (q.answer.length > 1) out.push({ picked: q.answer.slice(1) });
+        else out.push({ picked: [bad[1]] });
+        out.push({ picked: [0, 1, 2, 3] });
+        return out;
+      },
+    },
+  };
+  return own;
+})()));
+// ---- frac3: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  const own = {
+    frac3cut: {
+      // cut into q.b parts, shade the first q.a (any parts count)
+      right: q => ({ parts: q.b, on: [...Array(q.a).keys()] }),
+      // numerator and denominator swapped, cut into the wrong number of parts, one too few / too many shaded, the rest shaded
+      slips: q => {
+        const n = k => [...Array(k).keys()];
+        const out = [{ parts: q.a, on: n(q.a) }, { parts: q.b, on: n(q.a - 1) }, { parts: q.b, on: n(q.b) }];
+        if (q.a + 1 < q.b) out.push({ parts: q.b, on: n(q.a + 1) });
+        if (q.b - q.a !== q.a) out.push({ parts: q.b, on: n(q.b - q.a) });
+        const other = q.choices.find(c => c !== q.b && c > q.a);
+        out.push({ parts: other, on: n(q.a) });
+        return out.filter(v => v.on.length && q.choices.includes(v.parts));
+      },
+    },
+    frac3share: {
+      // q.b plates, the first q.a picked, the number of things typed
+      right: q => ({ plates: q.b, on: [...Array(q.a).keys()], typed: String(q.total / q.b * q.a) }),
+      // a plates instead of b, one share only, typed a, typed the rest, wrong number of plates picked
+      slips: q => {
+        const n = k => [...Array(k).keys()], want = q.total / q.b * q.a, per = q.total / q.b;
+        const out = [
+          { plates: q.b, on: n(q.a), typed: String(want + 1) },
+          { plates: q.b, on: n(q.a), typed: String(q.total - want) },
+          { plates: q.b, on: n(q.b), typed: String(want) },
+        ];
+        if (q.a > 1) out.push({ plates: q.b, on: n(q.a), typed: String(per) }, { plates: q.b, on: n(q.a), typed: String(q.a) });
+        if (q.a > 1 && q.choices.includes(q.a)) out.push({ plates: q.a, on: n(q.a), typed: String(want) });
+        const odd = q.choices.find(c => q.total % c);
+        if (odd) out.push({ plates: odd, on: n(Math.min(q.a, odd)), typed: String(want) });
+        return out;
+      },
+    },
+    // copy of the generic HANDS_ON.fracfill in tests/test_engine.cjs (already there — do not paste this one)
+    fracfill: {
+      right: q => q.fields.flatMap(f => {
+        if (!f.frac) return [String(f.answer)];
+        const m = String(f.answer).match(/^(?:(\d+)又)?(\d+)\/(\d+)$/);
+        return m[1] ? [m[1], m[2], m[3]] : [m[2], m[3]];
+      }),
+      slips: q => {
+        const r = own.fracfill.right(q);
+        let i = 0;
+        const unreduced = [], off = [];
+        for (const f of q.fields) {
+          if (!f.frac) { unreduced.push(r[i]); off.push(String(Number(r[i]) + 1)); i += 1; continue; }
+          const mixed = /又/.test(f.answer);
+          if (mixed) { unreduced.push(r[i]); off.push(r[i]); i += 1; }
+          unreduced.push(String(2 * r[i]), String(2 * r[i + 1]));
+          off.push(String(Number(r[i]) + 1), r[i + 1]);
+          i += 2;
+        }
+        return [unreduced, off].filter(x => x.join() !== r.join());
+      },
+    },
+  };
+  return own;
+})()));
+// ---- ratiobasic: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  const own = {
+    ratiobasicmix: {
+      // the smallest whole-number mix (kind "same"), or the only one (fixed / total)
+      right: q => {
+        for (let k = 1; k <= q.max; k++) for (let x = 1; x <= q.max; x++) for (let y = 1; y <= q.max; y++) {
+          if (x * q.rb !== y * q.ra) continue;
+          if (q.kind === 'total' && x + y !== q.total) continue;
+          if (q.kind === 'fixed' && ((q.fixed[0] !== null && x !== q.fixed[0]) || (q.fixed[1] !== null && y !== q.fixed[1]))) continue;
+          return { x, y };
+        }
+        throw Error('no mix for ' + q.id);
+      },
+      // front and back swapped, the same number added to both, one cup off, (total) right ratio but wrong total
+      slips: q => {
+        const r = own.ratiobasicmix.right(q), out = [];
+        const keep = v => {
+          if (q.kind === 'fixed') { if (q.fixed[0] !== null) v.x = q.fixed[0]; else v.y = q.fixed[1]; }
+          if (v.x > 0 && v.y > 0 && v.x <= q.max && v.y <= q.max && !(v.x * q.rb === v.y * q.ra && (q.kind !== 'total' || v.x + v.y === q.total))) out.push(v);
+        };
+        if (q.ra !== q.rb) keep({ x: r.y, y: r.x });
+        keep({ x: r.x + 1, y: r.y + 1 });
+        keep({ x: r.x, y: r.y + 1 });
+        keep({ x: r.x + 1, y: r.y });
+        if (q.kind === 'total') {
+          const [sa, sb] = [q.ra / gcd(q.ra, q.rb), q.rb / gcd(q.ra, q.rb)];
+          if (sa !== r.x) out.push({ x: sa, y: sb });
+        }
+        return out;
+      },
+    },
+    ratiobasicsplit: {
+      // cut into ra + rb parts, the first ra to names[0], the rest to names[1], both amounts typed
+      right: q => {
+        const per = q.total / (q.ra + q.rb);
+        return { cut: q.ra + q.rb, segs: [...Array(q.ra).fill(0), ...Array(q.rb).fill(1)], typed: [String(per * q.ra), String(per * q.rb)] };
+      },
+      // wrong number of parts, parts given the wrong way round, one share only typed, amounts swapped, total ÷ front term
+      slips: q => {
+        const per = q.total / (q.ra + q.rb), x = per * q.ra, y = per * q.rb, s = q.ra + q.rb, T = [String(x), String(y)];
+        const out = [
+          { cut: s, segs: [...Array(q.rb).fill(0), ...Array(q.ra).fill(1)], typed: T },
+          { cut: s, segs: [...Array(q.ra).fill(0), ...Array(q.rb).fill(1)], typed: [String(per), String(per)] },
+          { cut: s, segs: [...Array(q.ra).fill(0), ...Array(q.rb).fill(1)], typed: [String(x + 1), T[1]] },
+        ];
+        if (q.ra !== q.rb) {
+          out.push({ cut: s, segs: [...Array(q.ra).fill(0), ...Array(q.rb).fill(1)], typed: [T[1], T[0]] });
+          const wrong = Math.max(q.ra, q.rb);
+          if (wrong >= 2) out.push({ cut: wrong, segs: Array(wrong).fill(0).map((_, i) => (i < Math.min(q.ra, q.rb) ? 0 : 1)), typed: T });
+        }
+        if (q.total % q.ra === 0 && q.ra > 1) out.push({ cut: s, segs: [...Array(q.ra).fill(0), ...Array(q.rb).fill(1)], typed: [String(q.total / q.ra), T[1]] });
+        if (s * 2 <= 10) out.push({ cut: s * 2, segs: [...Array(q.ra * 2).fill(0), ...Array(q.rb * 2).fill(1)], typed: T });
+        return out;
+      },
+    },
+    // copy of the generic HANDS_ON.fracfill in tests/test_engine.cjs (already there — do not paste this one)
+    fracfill: {
+      right: q => q.fields.flatMap(f => {
+        if (!f.frac) return [String(f.answer)];
+        const m = String(f.answer).match(/^(?:(\d+)又)?(\d+)\/(\d+)$/);
+        return m[1] ? [m[1], m[2], m[3]] : [m[2], m[3]];
+      }),
+      slips: q => {
+        const r = own.fracfill.right(q);
+        let i = 0;
+        const unreduced = [], off = [];
+        for (const f of q.fields) {
+          if (!f.frac) { unreduced.push(r[i]); off.push(String(Number(r[i]) + 1)); i += 1; continue; }
+          const mixed = /又/.test(f.answer);
+          if (mixed) { unreduced.push(r[i]); off.push(r[i]); i += 1; }
+          unreduced.push(String(2 * r[i]), String(2 * r[i + 1]));
+          off.push(String(Number(r[i]) + 1), r[i + 1]);
+          i += 2;
+        }
+        return [unreduced, off].filter(x => x.join() !== r.join());
+      },
+    },
+  };
+  function gcd(a, b) { return b ? gcd(b, a % b) : a; }
+  return own;
+})()));
+// ---- linechart: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  // HANDS_ON entries for 折线统计图 (linechart): paste into tests/test_engine.cjs.
+  const own = {
+    linechartplot: {
+      // every point on the grid line of its value (with a 折断 the first grid line is chart.base)
+      right: q => q.chart.values.map(v => (q.chart.base ? (v - q.chart.base) / q.chart.scale + 1 : v / q.chart.scale)),
+      // the first point one grid line off; every value counted as 格数 (每格当作 1, capped at the top); two neighbours swapped
+      slips: q => {
+        const c = q.chart, k = c.values.map(v => (c.base ? (v - c.base) / c.scale + 1 : v / c.scale));
+        const out = [k.map((v, i) => (i ? v : v === c.cells ? v - 1 : v + 1))];
+        if (c.scale !== 1) out.push(c.values.map(v => Math.min(c.cells, c.base ? v - c.base + 1 : v)));
+        const j = k.findIndex((v, i) => i + 1 < k.length && v !== k[i + 1]);
+        const sw = [...k];
+        [sw[j], sw[j + 1]] = [sw[j + 1], sw[j]];
+        out.push(sw);
+        return out;
+      },
+    },
+    linechartseg: {
+      right: q => q.answer,
+      // every other segment: a gentler one, one going the other way, a flat one
+      slips: q => q.chart.values.slice(1).map((_, i) => i).filter(i => i !== q.answer),
+    },
+  };
+  return own;
+})()));
+// ---- piechart: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  // HANDS_ON entries for 扇形统计图 (piechart): paste into tests/test_engine.cjs.
+  const piechartCells = (q, want) => want.flatMap((n, i) => Array(n).fill(i));
+  const own = {
+    piechartpaint: {
+      // each part painted pct ÷ (100 ÷ slices) 小格, the whole circle filled
+      right: q => ({ cells: piechartCells(q, q.parts.map(p => p.pct / (100 / q.slices))) }),
+      // one 小格 of the first part left white; one 小格 painted in the neighbour's colour; the numbers painted as 格数
+      // (count questions) or the percentages painted as 格数, cut off at the circle
+      slips: q => {
+        const st = 100 / q.slices, want = q.parts.map(p => p.pct / st);
+        const white = piechartCells(q, want);
+        white[0] = -1;
+        const swap = piechartCells(q, want.map((n, i) => (i === 0 ? n - 1 : i === 1 ? n + 1 : n)));
+        const raw = piechartCells(q, q.parts.map(p => (q.kind === 'count' ? p.n : p.pct))).slice(0, q.slices);
+        while (raw.length < q.slices) raw.push(-1);
+        const out = [{ cells: white }, { cells: swap }];
+        if (raw.join() !== piechartCells(q, want).join()) out.push({ cells: raw });
+        return out;
+      },
+    },
+    piechartpick: {
+      right: q => q.answer,
+      // every other sector
+      slips: q => q.pie.parts.map((_, i) => i).filter(i => i !== q.answer),
+    },
+  };
+  return own;
+})()));
+// ---- lookaround: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  const own = {
+    lookaroundgrid: {
+      // the view drawn in the grid's lower-left corner
+      right: q => q.view.map(c => [...c]),
+      // drawn mirrored, the view from another side, one square left out, one square too many (on top of the first column)
+      slips: q => {
+        const v = q.view, out = [];
+        const key = c => JSON.stringify([...c].map(x => [...x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]));
+        const w = Math.max(...v.map(c => c[0]));
+        const mir = v.map(([c, r]) => [w - c, r]);
+        if (key(mir) !== key(v)) out.push(mir);
+        if (v.length > 1) out.push(v.slice(1));
+        const top0 = Math.max(...v.filter(c => c[0] === 0).map(c => c[1]));
+        if (top0 < 2) out.push([...v, [0, top0 + 1]]);
+        out.push([...v.map(([c, r]) => [c + 1, r]), [0, 0]].filter((c, i, a) => a.findIndex(x => x[0] === c[0] && x[1] === c[1]) === i));
+        return out.filter(s => s.length && key(s) !== key(v) && s.every(([c, r]) => c < q.cols && r < q.rows));
+      },
+    },
+    lookaroundseat: {
+      // the child who took the photo; slips: each of the other three children
+      right: q => q.answer,
+      slips: q => ['N', 'E', 'S', 'W'].filter(p => p !== q.answer),
+    },
+  };
+  return own;
+})()));
+// ---- foldshape: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  const own = {
+    foldshapestamp: {
+      // every print the solid's faces can stamp
+      right: q => [...q.answer],
+      // one right print left out (when there are two or more), one wrong print added, only the wrong prints
+      slips: q => {
+        const all = q.prints.map((_, i) => i), wrong = all.filter(i => !q.answer.includes(i)), out = [];
+        if (q.answer.length > 1) out.push(q.answer.slice(1));
+        if (wrong.length) out.push([...q.answer, wrong[0]].sort((a, b) => a - b));
+        if (wrong.length) out.push([...wrong]);
+        out.push(all);
+        return out;
+      },
+    },
+    foldshapeopen: {
+      // the pieces counted by shape
+      right: q => ({ ...q.pieces }),
+      // one piece too few, one too many, squares counted as rectangles, a triangle added
+      slips: q => {
+        const p = q.pieces, out = [];
+        const k = Object.keys(p).find(x => p[x] > 0);
+        out.push({ ...p, [k]: p[k] - 1 });
+        out.push({ ...p, [k]: p[k] + 1 });
+        if (p.sq) out.push({ ...p, sq: 0, rect: p.rect + p.sq });
+        out.push({ ...p, tri: 1 });
+        return out;
+      },
+    },
+  };
+  return own;
+})()));
+// ---- mixed: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  // 混合运算小达人 (types/mixed.js)
+  const MIXED_SYM = { '＋': '+', '－': '-', '×': '*', '÷': '/' };
+  const mixedTok = s => (s.match(/\d+|[＋－×÷()]/g) || []).map(x => (/\d/.test(x) ? Number(x) : MIXED_SYM[x] || x));
+  // the steps of q.answerText (each line after “＝”): which operator collapsed and its result
+  const mixedRight = q => {
+    const lines = q.answerText.split('＝').map(mixedTok), out = [];
+    for (let n = 0; n + 1 < lines.length; n++) {
+      const t = lines[n], ops = t.map((x, k) => (typeof x === 'string' && '+-*/'.includes(x) ? k : -1)).filter(k => k >= 0);
+      const next = lines[n + 1].join(',');
+      const i = ops.findIndex(k => {
+        if (typeof t[k - 1] !== 'number' || typeof t[k + 1] !== 'number') return false;
+        for (const v of [lines[n + 1].find(x => typeof x === 'number' && !t.includes(x)), ...lines[n + 1].filter(x => typeof x === 'number')]) {
+          let c = [...t.slice(0, k - 1), v, ...t.slice(k + 2)];
+          const j = k - 1;
+          if (t[k - 2] === '(' && t[k + 2] === ')') c = [...c.slice(0, j - 1), v, ...c.slice(j + 2)];
+          if (c.join(',') === next) return true;
+        }
+        return false;
+      });
+      const k = ops[i];
+      out.push({ i, t: String(lines[n + 1][k - 1 - (t[k - 2] === '(' && t[k + 2] === ')' ? 1 : 0)]) });
+    }
+    return out;
+  };
+  const own = {
+    mixedsteps: {
+      right: mixedRight,
+      // the first step's result off by one; the last step's result off by ten; a step skipped (too few steps);
+      // an order slip: a step on an operator that may not go first (if the line has one)
+      slips: q => {
+        const r = mixedRight(q), out = [];
+        out.push(r.map((s, n) => (n ? s : { i: s.i, t: String(Number(s.t) + 1) })));
+        out.push(r.map((s, n) => (n === r.length - 1 ? { i: s.i, t: String(Number(s.t) + 10) } : s)));
+        out.push(r.slice(1));
+        const ops = mixedTok(q.expr).filter(x => typeof x === 'string' && '+-*/'.includes(x)).length;
+        for (let i = 0; i < ops; i++) if (i !== r[0].i) {
+          out.push([{ i, t: '1' }, ...r.slice(1)]);
+          break;
+        }
+        return out;
+      },
+    },
+    mixedbuild: {
+      right: q => ({ expr: q.expr, typed: String(q.answer) }),
+      // brackets left out (when the answer has them) or put around the wrong part; a number left out; a wrong operation;
+      // the right expression with a wrong result
+      slips: q => {
+        const out = [{ expr: q.expr, typed: String(q.answer + 1) }];
+        if (q.expr.includes('(')) out.push({ expr: q.expr.replace(/[()]/g, ''), typed: String(q.answer) });
+        out.push({ expr: q.expr.replace(String(q.nums[2]), '').replace(/[＋－×÷]$/, '').replace(/^[＋－×÷]/, '').replace(/[＋－×÷]{2}/, m => m[0]).replace('()', ''), typed: String(q.answer) });
+        const flipped = q.expr.replace(/[＋－]/, m => (m === '＋' ? '－' : '＋')).replace(/[×÷]/, m => (/[＋－]/.test(q.expr) ? m : m === '×' ? '÷' : '×'));
+        out.push({ expr: flipped, typed: String(q.answer) });
+        return out;
+      },
+    },
+  };
+  return own;
+})()));
+// ---- relation: hands-on modes ----
+Object.assign(HANDS_ON, (({ fracfill, ...own }) => own)((() => {
+  // 不计算城堡 (types/relation.js)
+  const own = {
+    relationcompare: {
+      right: q => ({ sign: q.sign, why: q.reason }),
+      // each wrong sign with the right reason; the right sign with each wrong reason
+      slips: q => [
+        ...['＞', '＝', '＜'].filter(s => s !== q.sign).map(s => ({ sign: s, why: q.reason })),
+        ...q.reasons.filter(r => r !== q.reason).map(r => ({ sign: q.sign, why: r })),
+      ],
+    },
+    relationscale: {
+      right: q => q.answer,
+      // left as it started; changed the wrong way; one off
+      slips: q => {
+        const out = [q.start, q.answer + 1, q.answer - 1];
+        const d = q.answer - q.start;
+        if (q.kind === 'mul' || q.kind === 'div') {
+          const k = q.answer > q.start ? q.answer / q.start : q.start / q.answer;
+          out.push(q.answer > q.start ? q.start / k : q.start * k);
+        } else out.push(q.start - d);
+        return [...new Set(out)].filter(n => n !== q.answer && n >= 0 && Number.isInteger(n));
+      },
+    },
+    relationpattern: {
+      right: q => [...q.answer],
+      // starting a new group instead of finishing the last one; the last shown item repeated; one slot wrong
+      slips: q => {
+        const L = q.unit.length, out = [];
+        const restart = q.answer.map((_, j) => q.unit[j % L]);
+        if (restart.join() !== q.answer.join()) out.push(restart);
+        out.push(q.answer.map(() => q.row[q.row.length - 1]));
+        out.push(q.answer.map((x, j) => (j === 1 ? (x + 1) % q.kinds.length : x)));
+        return out.filter(v => v.join() !== q.answer.join());
+      },
+    },
+  };
+  return own;
+})()));
 for (const game of MODE_GAMES) {
   const b = bank('math', game);
   assert.strictEqual(b.type, 'modes', game);

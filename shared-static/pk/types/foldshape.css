@@ -1,0 +1,54 @@
+/* 图形大变身 (types/foldshape.js). Sizes in rem, so 投屏 scales them with the page. */
+.foldshape-pic svg, .foldshape-paper svg { display: block; width: 100%; height: auto; overflow: visible; }
+.foldshape-pic, .foldshape-paper { display: block; max-width: 100%; }
+.foldshape-fig { display: flex; justify-content: center; margin: 0.25rem 0 0.5rem; }
+.foldshape-solidcard { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 0.375rem; min-width: 7rem;
+  padding: 0.75rem 1rem 0.5rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.foldshape-name { font-size: 1rem; font-weight: 700; color: #2f4a3a; }
+.foldshape-hint { margin: 0.5rem 0 0; text-align: center; font-size: 0.9375rem; color: #53635b; }
+
+/* 印一印 */
+.foldshape-stamp, .foldshape-open { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem 1.25rem; }
+.foldshape-prints { display: grid; grid-template-columns: repeat(2, minmax(6.5rem, 1fr)); gap: 0.5rem; }
+.foldshape-print { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.2rem; min-height: 6rem;
+  padding: 0.5rem; background: #fffdf6; border: 2px solid #e6dcc4; border-radius: 12px; cursor: pointer; color: inherit; }
+.foldshape-print:disabled { opacity: 1; cursor: default; }
+.foldshape-print.marked { border-color: var(--gold); background: var(--gold-soft); }
+.foldshape-print.marked::after { content: '✓'; position: absolute; top: 0.2rem; right: 0.4rem; font-weight: 900; color: #a77a10; }
+.foldshape-print.right { border-color: var(--right-line); background: var(--right); }
+.foldshape-print.right::after { color: #3c8a4f; }
+.foldshape-print.wrong { border-color: var(--wrong-line); background: var(--wrong); }
+.foldshape-print.wrong::after { content: '✗'; color: #c0392b; }
+.foldshape-print.missed { border: 2px dashed var(--right-line); }
+.foldshape-print-name { font-size: 0.8125rem; font-weight: 700; color: #53635b; }
+
+/* 拆一拆 */
+.foldshape-counters { display: grid; gap: 0.375rem; }
+.foldshape-counter { display: flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.5rem; background: white; border: 2px solid #e1e6d8; border-radius: 12px; }
+.foldshape-counter.right { border-color: var(--right-line); background: var(--right); }
+.foldshape-counter.wrong { border-color: var(--wrong-line); background: var(--wrong); }
+.foldshape-icon { display: flex; align-items: center; justify-content: center; width: 2.5rem; }
+.foldshape-cname { width: 3.5rem; font-size: 1rem; font-weight: 700; color: #33463a; }
+.foldshape-step { width: 2.5rem; height: 2.5rem; padding: 0; border: 2px solid #d4dec9; border-radius: 10px; background: #f7f9f2; font-size: 1.25rem; font-weight: 800; color: #33463a; cursor: pointer; }
+.foldshape-step:disabled { opacity: 0.4; cursor: default; }
+.foldshape-num { min-width: 1.5rem; text-align: center; font-size: 1.375rem; color: #2f5f86; }
+.foldshape-real { font-size: 0.8125rem; font-weight: 700; color: #c0392b; }
+.foldshape-pieces { display: flex; flex-direction: column; align-items: center; gap: 0.25rem; margin-top: 0.5rem; }
+.foldshape-pieces-title { font-size: 0.875rem; font-weight: 700; color: #53635b; }
+.foldshape-tray { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.375rem; padding: 0.5rem; background: #fbf6ea; border: 1px solid #e8dcc0; border-radius: 12px; }
+
+/* rows, mats and paper */
+.foldshape-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.375rem; }
+.foldshape-papers { display: grid; gap: 0.375rem; width: fit-content; max-width: 100%; margin: 0 auto; }
+.foldshape-papers .foldshape-cell { flex-direction: row; align-items: center; justify-content: flex-start; gap: 0.75rem; min-height: 0; padding: 0.25rem 0.75rem; }
+.foldshape-cell { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 0.25rem; min-height: 6.5rem;
+  padding: 0.375rem 0.25rem; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 12px; }
+.foldshape-cell-pic { flex: 1; display: flex; align-items: center; justify-content: center; }
+.foldshape-letter { font-size: 1.125rem; color: #2f4a3a; }
+.foldshape-mat { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 0.75rem 1rem; padding: 0.875rem 0.625rem 0.75rem;
+  background: #fbf6ea; border: 1px solid #e8dcc0; border-radius: 14px; }
+@media (max-width: 420px) {
+  .foldshape-prints { grid-template-columns: repeat(2, minmax(5.5rem, 1fr)); }
+  .foldshape-print { min-height: 5rem; }
+  .foldshape-solidcard { min-width: 6rem; padding: 0.5rem 0.75rem 0.4rem; }
+}

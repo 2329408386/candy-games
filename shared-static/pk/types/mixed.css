@@ -1,0 +1,66 @@
+/* 混合运算小达人 (types/mixed.js). Sizes in rem, so 投屏 scales them with the page. */
+.mixed-sheet { width: fit-content; max-width: 100%; margin: 0.25rem auto 0.5rem; padding: 0.5rem 0.875rem; border-radius: 14px;
+  border: 1px solid #dfe6d8; background: white; }
+.mixed-line { display: flex; align-items: center; gap: 0.0625rem; min-height: 3rem; font-size: 1.625rem; font-weight: 700;
+  color: #34433a; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mixed-line + .mixed-line { border-top: 1px dashed #e5eadc; }
+.mixed-eq { display: inline-block; width: 1.75rem; color: #5d6a61; }
+.mixed-sym { padding: 0 0.0625rem; color: #5d6a61; }
+.mixed-num { padding: 0 0.0625rem; border-radius: 6px; }
+.mixed-num.fresh { background: #e3f1fb; color: #1f5f8f; }
+.mixed-num.under, .mixed-sym.under { text-decoration: underline 0.1875rem #e9a23b; text-underline-offset: 0.3rem; }
+.mixed-line.right { color: #2f7a43; }
+.mixed-line.wrong { color: #b0392b; background: #fbe9e7; border-radius: 8px; }
+.mixed-op { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; margin: 0 0.125rem; padding: 0;
+  border-radius: 50%; border: 2px solid #9bb8e0; background: #f4f8fd; color: #2d5d9a; font-size: 1.375rem; font-weight: 800; cursor: pointer; }
+.mixed-op.picked { border-color: #e9a23b; background: #fff3cf; color: #8a5a00; box-shadow: 0 0 0 3px #f7e3a8; }
+.mixed-tip { margin: 0.25rem auto 0.5rem; text-align: center; font-size: 1rem; color: #5d6a61; }
+.mixed-tip.warn { padding: 0.375rem 0.75rem; width: fit-content; max-width: 100%; border-radius: 10px; background: #fff4d6; color: #8a4b00; font-weight: 600; }
+.mixed-tip.ok { color: #2f7a43; font-weight: 600; }
+.mixed-entry { display: flex; align-items: center; justify-content: center; gap: 0.25rem; margin: 0.25rem 0 0.5rem;
+  font-size: 1.5rem; font-weight: 700; color: #34433a; }
+.mixed-box { display: inline-grid; place-items: center; min-width: 4.5rem; height: 3rem; padding: 0 0.5rem; border-radius: 10px;
+  border: 2px solid #e9a23b; background: #fffaf0; box-shadow: 0 0 0 3px #f7e3a8; }
+.mixed-box.empty { color: transparent; }
+.mixed-pad .mixed-ok { background: #4a7856; color: white; font-weight: 700; }
+.mixed-tools { display: flex; justify-content: center; gap: 0.5rem; margin-top: 0.5rem; }
+.mixed-tool { min-height: 2.5rem; padding: 0 0.875rem; border-radius: 999px; border: 1px solid #d5deca; background: #f6f8f2;
+  color: #53635b; font-size: 0.9375rem; cursor: pointer; }
+
+/* 列综合算式 */
+.mixed-build { display: flex; align-items: center; gap: 0.5rem; max-width: 26rem; min-height: 3.25rem; margin: 0.25rem auto 0.5rem;
+  padding: 0.375rem 0.75rem; border-radius: 12px; border: 2px dashed #b7c9a6; background: white; }
+.mixed-build.right { border: 2px solid var(--right-line); background: var(--right); }
+.mixed-build.wrong { border: 2px solid var(--wrong-line); background: var(--wrong); }
+.mixed-build-label { flex: none; padding: 0.125rem 0.5rem; border-radius: 8px; background: #eef4e6; font-size: 0.875rem; color: #53635b; }
+.mixed-build-expr { font-size: 1.625rem; font-weight: 700; color: #1f4f7a; letter-spacing: 0.03em; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.mixed-build-expr.empty { font-size: 1rem; font-weight: 400; color: #9aa59d; }
+.mixed-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.375rem; max-width: 26rem; margin: 0 auto 0.375rem; }
+.mixed-tile { min-width: 3rem; height: 2.75rem; padding: 0 0.5rem; border-radius: 10px; font-size: 1.375rem; font-weight: 700; cursor: pointer; }
+.mixed-tile.num { border: 2px solid #e9b949; background: #fff7df; color: #7f4d10; min-width: 3.5rem; }
+.mixed-tile.sym { border: 2px solid #9bb8e0; background: #f4f8fd; color: #2d5d9a; }
+.mixed-tile.tool { border: 1px solid #d5deca; background: #f6f8f2; color: #53635b; }
+.mixed-tile:disabled { opacity: 0.3; cursor: default; }
+.q-mixed .fill-area { margin-top: 0.375rem; }
+
+/* 运算树 */
+.mixed-tree { width: fit-content; max-width: 100%; margin: 0.25rem auto 0.75rem; padding: 0.375rem 0.5rem; border-radius: 14px;
+  border: 1px solid #dfe6d8; background: white; }
+.mixed-tree svg { display: block; max-width: 100%; height: auto; }
+.mixed-tree-edge { stroke: #9fb0a3; stroke-width: 2; }
+.mixed-tree-leaf { fill: #fff7df; stroke: #e9b949; stroke-width: 2; }
+.mixed-tree-num { font-size: 20px; font-weight: 700; fill: #5a3a08; }
+.mixed-tree-op { fill: #f4f8fd; stroke: #7da2d6; stroke-width: 2; }
+.mixed-tree-sign { font-size: 20px; font-weight: 800; fill: #2d5d9a; }
+.mixed-tree-val { font-size: 19px; font-weight: 700; fill: #2f7a43; }
+.mixed-tree-val.last { fill: #c0392b; }
+
+@media (max-width: 420px) {
+  .mixed-line { font-size: 1.375rem; }
+  .mixed-op { width: 2.25rem; height: 2.25rem; font-size: 1.25rem; }
+  .mixed-sheet { padding: 0.5rem; }
+  .mixed-eq { width: 1.375rem; }
+  .mixed-tile { min-width: 2.625rem; }
+}
+/* choice options here are often whole expressions: keep each on one line */
+.q-choice .options button { font-variant-numeric: tabular-nums; }

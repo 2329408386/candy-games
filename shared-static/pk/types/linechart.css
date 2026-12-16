@@ -1,0 +1,14 @@
+/* 折线统计图 (types/linechart.js). Sizes in rem, so 投屏 scales them with the page. */
+.linechart-pic { max-width: 30rem; margin: 0 auto; background: #fbfcf8; border: 1px solid #e5eadc; border-radius: 14px; }
+.linechart-pic svg { display: block; width: 100%; height: auto; }
+.linechart-table-wrap { max-width: 30rem; margin: 0 auto 0.5rem; overflow-x: auto; }
+.linechart-caption { margin: 0 0 0.25rem; font-size: 0.875rem; font-weight: 700; text-align: center; color: #53635b; }
+.linechart-table { width: 100%; border-collapse: collapse; background: white; font-size: 0.875rem; }
+.linechart-table th, .linechart-table td { padding: 0.25rem 0.125rem; border: 1px solid #d4dec9; text-align: center; white-space: nowrap; }
+.linechart-table th { background: #fff4d6; font-weight: 600; font-size: 0.8125rem; white-space: normal; min-width: 3.25rem; }
+.linechart-keys { display: flex; gap: 0.25rem; max-width: 30rem; margin: 0.375rem auto 0; box-sizing: border-box; }
+.linechart-key-group { display: flex; flex: 1 1 0; flex-direction: column; align-items: center; gap: 0.25rem; min-width: 0; }
+.linechart-key { width: 100%; max-width: 3rem; height: 2.125rem; padding: 0; border: 1px solid #cfdac5; border-radius: 8px; background: white; font-size: 0.9375rem; line-height: 1; color: #3d6ea6; cursor: pointer; }
+.linechart-key:disabled { opacity: 0.35; cursor: default; }
+.linechart-hint { margin: 0.5rem 0 0.25rem; min-height: 1.25rem; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+.linechart-hint.picked { color: #8a5a00; font-weight: 700; }

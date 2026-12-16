@@ -1,0 +1,47 @@
+/* 比的认识 (types/ratiobasic.js). Sizes in rem, so 投屏 scales them with the page. */
+.q-ratiobasic .prompt { margin-bottom: 0.5rem; }
+.ratiobasic-board { max-width: 30rem; margin: 0.25rem auto 0.5rem; padding: 0.75rem; border-radius: 14px; border: 2px solid #dfe6d8; background: white; }
+.ratiobasic-jars { display: flex; justify-content: center; align-items: center; gap: 0.75rem; }
+.ratiobasic-col { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+.ratiobasic-name { font-size: 1.0625rem; font-weight: 800; color: #34433a; }
+.ratiobasic-sign { font-size: 2rem; font-weight: 800; color: #34433a; }
+.ratiobasic-jar { box-sizing: content-box; display: flex; flex-wrap: wrap-reverse; align-content: flex-start; gap: 0.2rem; width: 5.8rem; height: 7.8rem; padding: 0.3rem;
+  border: 3px solid #8aa094; border-top-width: 0; border-radius: 0 0 1.1rem 1.1rem; background: #f8faf6; }
+.ratiobasic-cup { width: 1.8rem; height: 1.8rem; border-radius: 6px; }
+.ratiobasic-jar0 .ratiobasic-cup { background: #f2a03d; box-shadow: inset 0 -3px 0 #d9822a; }
+.ratiobasic-jar1 .ratiobasic-cup { background: #7cc0ea; box-shadow: inset 0 -3px 0 #4f9fd0; }
+.ratiobasic-num { font-size: 1.25rem; font-weight: 800; color: #2f3b33; font-variant-numeric: tabular-nums; }
+.ratiobasic-tools { display: flex; gap: 0.4rem; }
+.ratiobasic-btn { min-width: 2.9rem; min-height: 2.6rem; border: 2px solid #c9d6c3; border-bottom-width: 4px; border-radius: 12px; background: #fdfdf8;
+  color: #2f3b33; font: inherit; font-size: 1.375rem; font-weight: 800; cursor: pointer; }
+.ratiobasic-btn.plus { border-color: #c7d6ea; background: #eef4fc; color: #24456b; }
+.ratiobasic-btn:disabled { opacity: 0.4; cursor: default; }
+.ratiobasic-lock { padding: 0.35rem 0.6rem; border-radius: 10px; background: #f1f6ee; color: #5d6a61; font-size: 0.875rem; font-weight: 700; }
+.ratiobasic-now { margin: 0.6rem 0 0; text-align: center; font-size: 1rem; font-weight: 700; color: #34433a; }
+.ratiobasic-now.good { color: #2f7a52; }
+.ratiobasic-now.bad { color: #b3412e; }
+.ratiobasic-why { margin: 0.35rem 0 0; text-align: center; font-size: 0.9375rem; font-weight: 700; color: #b3412e; }
+
+.ratiobasic-pick, .ratiobasic-pens { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.3rem; }
+.ratiobasic-pens { margin-top: 0.6rem; gap: 0.5rem; }
+.ratiobasic-step { font-size: 0.9375rem; font-weight: 700; color: #5d6a61; }
+.ratiobasic-ask { margin: 0.25rem 0 0; text-align: center; }
+.ratiobasic-cut { min-width: 2.4rem; min-height: 2.4rem; padding: 0 0.3rem; border: 2px solid #c7d6ea; border-radius: 10px; background: #eef4fc;
+  color: #24456b; font: inherit; font-size: 1.0625rem; font-weight: 700; cursor: pointer; }
+.ratiobasic-cut.on { border-color: #2f6fb5; background: #2f6fb5; color: white; }
+.ratiobasic-cut:disabled { cursor: default; }
+.ratiobasic-cut:disabled:not(.on) { opacity: 0.55; }
+.ratiobasic-total { margin: 0.7rem 0 0.2rem; padding-bottom: 0.15rem; border-bottom: 2px solid #8aa094; text-align: center; font-size: 0.9375rem; font-weight: 700; color: #34433a; }
+.ratiobasic-bar { display: grid; height: 3.2rem; border: 3px solid #33463a; border-radius: 6px; overflow: hidden; background: #fff; }
+.ratiobasic-seg { display: grid; place-items: center; min-width: 0; padding: 0; border: 0; border-left: 2px solid #33463a; border-radius: 0; background: #fff;
+  font: inherit; font-size: 1rem; font-weight: 800; color: white; cursor: pointer; }
+.ratiobasic-seg:first-child { border-left: 0; }
+span.ratiobasic-seg, .ratiobasic-seg:disabled { cursor: default; }
+.ratiobasic-seg.who0, .ratiobasic-pen.who0.on { background: #f2a03d; }
+.ratiobasic-seg.who1, .ratiobasic-pen.who1.on { background: #4f9fd0; }
+.ratiobasic-pen { min-height: 2.5rem; padding: 0.2rem 0.9rem; border: 2px solid #c9d6c3; border-radius: 999px; background: #fdfdf8; color: #2f3b33;
+  font: inherit; font-size: 1rem; font-weight: 800; cursor: pointer; }
+.ratiobasic-pen.who0 { border-color: #f2a03d; }
+.ratiobasic-pen.who1 { border-color: #4f9fd0; }
+.ratiobasic-pen.on { color: white; }
+.q-ratiobasic .fill-group .fill-text { font-size: 1.0625rem; }

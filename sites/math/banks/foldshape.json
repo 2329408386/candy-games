@@ -1,0 +1,2259 @@
+{
+ "type": "modes",
+ "meta": {
+  "notes": [
+   "题目依据二年级下册「图形大变身（二）」（北师大版 2024 新教材：校园一角、小蜗牛慢慢爬、蜗牛的家）的知识点自编，非教材原题；物品和尺寸是虚构的。",
+   "立体图形和平面图形都用 SVG 画（types/foldshape.js）；本游戏里正方形和长方形分开算，正方形不算作长方形；长方体可能有两个面是正方形。",
+   "印一印只比图形的种类：能印出的图形按物体的面的真实大小画出，错的都是别的种类（圆柱不拿长方形当错的，因为滚一滚能印出长方形）。"
+  ]
+ },
+ "draw": {"by": ["category"], "counts": {"stamp": 4, "open": 4, "name": 4, "roll": 4, "sort": 4}},
+ "ui": {},
+ "questions": [
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用魔方的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cube", "a": 2, "name": "魔方", "deco": "grid", "c": "#7fb2e5"},
+   "prints": [
+    {"s": "circle", "r": 1.2},
+    {"s": "rect", "w": 4, "h": 2},
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "tri", "w": 3, "h": 2}
+   ],
+   "answer": [2],
+   "answerText": "能印出正方形",
+   "explanation": "魔方是正方体，正方体的 6 个面都是正方形，能印出正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-001"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用牙膏盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 5, "d": 1, "h": 1, "name": "牙膏盒", "c": "#f5c46a"},
+   "prints": [
+    {"s": "rect", "w": 5, "h": 1},
+    {"s": "tri", "w": 3, "h": 2},
+    {"s": "circle", "r": 1.2},
+    {"s": "sq", "w": 1, "h": 1}
+   ],
+   "answer": [0, 3],
+   "answerText": "能印出正方形、长方形",
+   "explanation": "牙膏盒是长方体，长方体的面是长方形，这个盒子左右两个面是正方形，能印出正方形、长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-002"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用鞋盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 4, "d": 3, "h": 2, "name": "鞋盒", "c": "#8fcf8a"},
+   "prints": [
+    {"s": "rect", "w": 2, "h": 4},
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "circle", "r": 1.2},
+    {"s": "rect", "w": 3, "h": 4},
+    {"s": "rect", "w": 2, "h": 3}
+   ],
+   "answer": [0, 3, 4],
+   "answerText": "能印出长方形",
+   "explanation": "鞋盒是长方体，长方体的面是长方形，能印出长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-003"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用茶叶罐的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cyl", "r": 1, "h": 3, "name": "茶叶罐", "deco": "label", "c": "#f08a7a"},
+   "prints": [
+    {"s": "tri", "w": 2, "h": 3, "turn": 1},
+    {"s": "circle", "r": 1},
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "tri", "w": 3, "h": 2}
+   ],
+   "answer": [1],
+   "answerText": "能印出圆",
+   "explanation": "茶叶罐是圆柱，圆柱上下两个平平的面都是圆，能印出圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-004"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用粉笔盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 3, "d": 2, "h": 2, "name": "粉笔盒", "c": "#c7a0e0"},
+   "prints": [
+    {"s": "rect", "w": 2, "h": 3},
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "tri", "w": 3, "h": 2},
+    {"s": "circle", "r": 1.2}
+   ],
+   "answer": [0, 1],
+   "answerText": "能印出正方形、长方形",
+   "explanation": "粉笔盒是长方体，长方体的面是长方形，这个盒子左右两个面是正方形，能印出正方形、长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-005"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用正方体纸盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cube", "a": 3, "name": "正方体纸盒", "c": "#f2a65a"},
+   "prints": [
+    {"s": "rect", "w": 4, "h": 2},
+    {"s": "tri", "w": 3, "h": 2},
+    {"s": "circle", "r": 1.2},
+    {"s": "sq", "w": 3, "h": 3}
+   ],
+   "answer": [3],
+   "answerText": "能印出正方形",
+   "explanation": "正方体纸盒是正方体，正方体的 6 个面都是正方形，能印出正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-006"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用牛奶盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 2, "d": 2, "h": 4, "name": "牛奶盒", "c": "#7fb2e5"},
+   "prints": [
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "rect", "w": 2, "h": 4},
+    {"s": "circle", "r": 1.2},
+    {"s": "tri", "w": 3, "h": 2}
+   ],
+   "answer": [0, 1],
+   "answerText": "能印出正方形、长方形",
+   "explanation": "牛奶盒是长方体，长方体的面是长方形，这个盒子上下两个面是正方形，能印出正方形、长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-007"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用圆柱形积木的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cyl", "r": 1.5, "h": 1, "name": "圆柱形积木", "c": "#f5c46a"},
+   "prints": [
+    {"s": "tri", "w": 3, "h": 2},
+    {"s": "circle", "r": 1.5},
+    {"s": "tri", "w": 2, "h": 3, "turn": 1},
+    {"s": "sq", "w": 2, "h": 2}
+   ],
+   "answer": [1],
+   "answerText": "能印出圆",
+   "explanation": "圆柱形积木是圆柱，圆柱上下两个平平的面都是圆，能印出圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-008"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用饼干盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 4, "d": 2, "h": 3, "name": "饼干盒", "c": "#8fcf8a"},
+   "prints": [
+    {"s": "circle", "r": 1.2},
+    {"s": "rect", "w": 3, "h": 4},
+    {"s": "rect", "w": 2, "h": 4},
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "rect", "w": 2, "h": 3}
+   ],
+   "answer": [1, 2, 4],
+   "answerText": "能印出长方形",
+   "explanation": "饼干盒是长方体，长方体的面是长方形，能印出长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-009"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用骰子的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cube", "a": 1.5, "name": "骰子", "deco": "dice", "c": "#f08a7a"},
+   "prints": [
+    {"s": "sq", "w": 1.5, "h": 1.5},
+    {"s": "circle", "r": 1.2},
+    {"s": "tri", "w": 3, "h": 2},
+    {"s": "rect", "w": 4, "h": 2}
+   ],
+   "answer": [0],
+   "answerText": "能印出正方形",
+   "explanation": "骰子是正方体，正方体的 6 个面都是正方形，能印出正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-010"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用长方体积木的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 3, "d": 1, "h": 2, "name": "长方体积木", "c": "#c7a0e0"},
+   "prints": [
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "rect", "w": 1, "h": 3},
+    {"s": "rect", "w": 2, "h": 3},
+    {"s": "circle", "r": 1.2},
+    {"s": "rect", "w": 1, "h": 2}
+   ],
+   "answer": [1, 2, 4],
+   "answerText": "能印出长方形",
+   "explanation": "长方体积木是长方体，长方体的面是长方形，能印出长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-011"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用易拉罐的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cyl", "r": 1, "h": 2.5, "name": "易拉罐", "deco": "label", "c": "#f2a65a"},
+   "prints": [
+    {"s": "circle", "r": 1},
+    {"s": "tri", "w": 3, "h": 2},
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "tri", "w": 2, "h": 3, "turn": 1}
+   ],
+   "answer": [0],
+   "answerText": "能印出圆",
+   "explanation": "易拉罐是圆柱，圆柱上下两个平平的面都是圆，能印出圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-012"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用文具盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 5, "d": 2, "h": 1, "name": "文具盒", "c": "#7fb2e5"},
+   "prints": [
+    {"s": "rect", "w": 1, "h": 2},
+    {"s": "rect", "w": 1, "h": 5},
+    {"s": "sq", "w": 2, "h": 2},
+    {"s": "rect", "w": 2, "h": 5},
+    {"s": "circle", "r": 1.2}
+   ],
+   "answer": [0, 1, 3],
+   "answerText": "能印出长方形",
+   "explanation": "文具盒是长方体，长方体的面是长方形，能印出长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-013"
+  },
+  {
+   "category": "stamp",
+   "mode": "foldshapestamp",
+   "prompt": "用糖果盒的面蘸上印泥印一印，能印出哪些图形？全部点出来。",
+   "solid": {"k": "cuboid", "w": 3, "d": 3, "h": 1, "name": "糖果盒", "c": "#f5c46a"},
+   "prints": [
+    {"s": "tri", "w": 3, "h": 2},
+    {"s": "circle", "r": 1.2},
+    {"s": "rect", "w": 3, "h": 1},
+    {"s": "sq", "w": 3, "h": 3}
+   ],
+   "answer": [2, 3],
+   "answerText": "能印出正方形、长方形",
+   "explanation": "糖果盒是长方体，长方体的面是长方形，这个盒子上下两个面是正方形，能印出正方形、长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·点一点",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-014"
+  },
+  {
+   "category": "stamp",
+   "prompt": "用牙膏盒右边的面（涂色的面）印一印，印出的是什么图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 5, "d": 1, "h": 1, "name": "牙膏盒", "c": "#8fcf8a"},
+   "face": "side",
+   "options": ["正方形", "长方形", "圆", "三角形"],
+   "answer": "正方形",
+   "calc": {"kind": "faceshape", "face": "side"},
+   "explanation": "牙膏盒两头的面四条边一样长，是正方形，印出来是正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印：用立体图形的一个面印出平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印：用立体图形的一个面印出平面图形（自编）"
+   },
+   "id": "foldshape-015"
+  },
+  {
+   "category": "stamp",
+   "prompt": "用饼干盒上面的面（涂色的面）印一印，印出的是什么图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 4, "d": 2, "h": 3, "name": "饼干盒", "c": "#f08a7a"},
+   "face": "top",
+   "options": ["正方形", "长方形", "圆", "三角形"],
+   "answer": "长方形",
+   "calc": {"kind": "faceshape", "face": "top"},
+   "explanation": "这个面是长方形（对边一样长），印出来是长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印：用立体图形的一个面印出平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印：用立体图形的一个面印出平面图形（自编）"
+   },
+   "id": "foldshape-016"
+  },
+  {
+   "category": "stamp",
+   "prompt": "用正方体积木上面的面（涂色的面）印一印，印出的是什么图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cube", "a": 2, "name": "正方体积木", "c": "#c7a0e0"},
+   "face": "top",
+   "options": ["正方形", "长方形", "圆", "三角形"],
+   "answer": "正方形",
+   "calc": {"kind": "faceshape", "face": "top"},
+   "explanation": "正方体每个面都是正方形，印出来是正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印：用立体图形的一个面印出平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印：用立体图形的一个面印出平面图形（自编）"
+   },
+   "id": "foldshape-017"
+  },
+  {
+   "category": "stamp",
+   "prompt": "用胶棒上面的圆面（涂色的面）印一印，印出的是什么图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cyl", "r": 1.2, "h": 2.5, "name": "胶棒", "c": "#f2a65a"},
+   "face": "top",
+   "options": ["正方形", "长方形", "圆", "三角形"],
+   "answer": "圆",
+   "calc": {"kind": "faceshape", "face": "top"},
+   "explanation": "圆柱上下的面是圆，印出来是圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印：用立体图形的一个面印出平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印：用立体图形的一个面印出平面图形（自编）"
+   },
+   "id": "foldshape-018"
+  },
+  {
+   "category": "stamp",
+   "prompt": "用牛奶盒上面的面（涂色的面）印一印，印出的是什么图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 2, "d": 2, "h": 4, "name": "牛奶盒", "c": "#7fb2e5"},
+   "face": "top",
+   "options": ["正方形", "长方形", "圆", "三角形"],
+   "answer": "正方形",
+   "calc": {"kind": "faceshape", "face": "top"},
+   "explanation": "牛奶盒上面的面四条边一样长，是正方形，印出来是正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印：用立体图形的一个面印出平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印：用立体图形的一个面印出平面图形（自编）"
+   },
+   "id": "foldshape-019"
+  },
+  {
+   "category": "stamp",
+   "prompt": "用正方体的面印一印，印出的图形都是什么？",
+   "options": ["都是正方形", "都是长方形", "都是圆", "有圆也有正方形"],
+   "answer": "都是正方形",
+   "calc": {"kind": "fact", "fact": "cube-faces"},
+   "explanation": "正方体 6 个面都是一样大的正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-020"
+  },
+  {
+   "category": "stamp",
+   "prompt": "圆柱上下两个平平的面，印出来是什么图形？",
+   "options": ["圆", "正方形", "长方形", "三角形"],
+   "answer": "圆",
+   "calc": {"kind": "fact", "fact": "cyl-flat"},
+   "explanation": "圆柱上下两个面是一样大的圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-021"
+  },
+  {
+   "category": "stamp",
+   "prompt": "用皮球蘸上印泥印一印，能印出什么？",
+   "options": ["印不出平平的图形", "圆", "正方形", "长方形"],
+   "answer": "印不出平平的图形",
+   "calc": {"kind": "fact", "fact": "ball-stamp"},
+   "explanation": "球没有平平的面，只能印出一个小点，印不出平面图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "印一印、描一描：立体图形的面是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "印一印·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：印一印、描一描：立体图形的面是平面图形（自编）"
+   },
+   "id": "foldshape-022"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个正方体纸盒拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cube", "a": 2, "name": "正方体纸盒", "c": "#f5c46a"},
+   "pieces": {"sq": 6, "rect": 0, "circle": 0, "tri": 0},
+   "answerText": "正方形 6 个",
+   "explanation": "盒子有 6 个面，拆开是 6 块：正方形 6 个，一共 6 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-023"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个鞋盒拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cuboid", "w": 4, "d": 3, "h": 2, "name": "鞋盒", "c": "#8fcf8a"},
+   "pieces": {"sq": 0, "rect": 6, "circle": 0, "tri": 0},
+   "answerText": "长方形 6 个",
+   "explanation": "盒子有 6 个面，拆开是 6 块：长方形 6 个，一共 6 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-024"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个粉笔盒拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cuboid", "w": 3, "d": 2, "h": 2, "name": "粉笔盒", "c": "#f08a7a"},
+   "pieces": {"sq": 2, "rect": 4, "circle": 0, "tri": 0},
+   "answerText": "正方形 2 个，长方形 4 个",
+   "explanation": "盒子有 6 个面，拆开是 6 块，其中 2 个面四条边一样长，是正方形：正方形 2 个，长方形 4 个，一共 6 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-025"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个茶叶罐拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cyl", "r": 1, "h": 2.5, "name": "茶叶罐", "deco": "label", "c": "#c7a0e0"},
+   "pieces": {"sq": 0, "rect": 1, "circle": 2, "tri": 0},
+   "answerText": "长方形 1 个，圆 2 个",
+   "explanation": "上下两个盖是圆，侧面剪开展平是一个长方形：长方形 1 个，圆 2 个，一共 3 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-026"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个饼干盒拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cuboid", "w": 4, "d": 2, "h": 3, "name": "饼干盒", "c": "#f2a65a"},
+   "pieces": {"sq": 0, "rect": 6, "circle": 0, "tri": 0},
+   "answerText": "长方形 6 个",
+   "explanation": "盒子有 6 个面，拆开是 6 块：长方形 6 个，一共 6 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-027"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个牛奶盒拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cuboid", "w": 2, "d": 2, "h": 4, "name": "牛奶盒", "c": "#7fb2e5"},
+   "pieces": {"sq": 2, "rect": 4, "circle": 0, "tri": 0},
+   "answerText": "正方形 2 个，长方形 4 个",
+   "explanation": "盒子有 6 个面，拆开是 6 块，其中 2 个面四条边一样长，是正方形：正方形 2 个，长方形 4 个，一共 6 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-028"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个无盖的正方体盒子（上面是空的）拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cube", "a": 3, "name": "正方体盒子", "c": "#f5c46a"},
+   "pieces": {"sq": 5, "rect": 0, "circle": 0, "tri": 0},
+   "answerText": "正方形 5 个",
+   "explanation": "盒子本来有 6 个面，没有盖就少一个，只有 5 个面：正方形 5 个，一共 5 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "opened": "nolid",
+   "id": "foldshape-029"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个无盖的纸盒（上面是空的）拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cuboid", "w": 4, "d": 3, "h": 2, "name": "纸盒", "c": "#8fcf8a"},
+   "pieces": {"sq": 0, "rect": 5, "circle": 0, "tri": 0},
+   "answerText": "长方形 5 个",
+   "explanation": "盒子本来有 6 个面，没有盖就少一个，只有 5 个面：长方形 5 个，一共 5 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "opened": "nolid",
+   "id": "foldshape-030"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个无盖的糖果盒（上面是空的）拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cuboid", "w": 3, "d": 3, "h": 2, "name": "糖果盒", "c": "#f08a7a"},
+   "pieces": {"sq": 1, "rect": 4, "circle": 0, "tri": 0},
+   "answerText": "正方形 1 个，长方形 4 个",
+   "explanation": "盒子本来有 6 个面，没有盖就少一个，只有 5 个面，其中 1 个面四条边一样长，是正方形：正方形 1 个，长方形 4 个，一共 5 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "opened": "nolid",
+   "id": "foldshape-031"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个长方体纸筒（上下两头是空的）拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cuboid", "w": 3, "d": 2, "h": 4, "name": "长方体纸筒", "c": "#c7a0e0"},
+   "pieces": {"sq": 0, "rect": 4, "circle": 0, "tri": 0},
+   "answerText": "长方形 4 个",
+   "explanation": "纸筒上下是空的，只有前后左右 4 个面：长方形 4 个，一共 4 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "opened": "tube",
+   "id": "foldshape-032"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个礼物盒拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cube", "a": 2.5, "name": "礼物盒", "deco": "ribbon", "c": "#f2a65a"},
+   "pieces": {"sq": 6, "rect": 0, "circle": 0, "tri": 0},
+   "answerText": "正方形 6 个",
+   "explanation": "盒子有 6 个面，拆开是 6 块：正方形 6 个，一共 6 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-033"
+  },
+  {
+   "category": "open",
+   "mode": "foldshapeopen",
+   "prompt": "把这个圆柱形糖盒拆开，能得到几个什么形状？按＋、－数一数。",
+   "solid": {"k": "cyl", "r": 1.3, "h": 1.5, "name": "圆柱形糖盒", "c": "#7fb2e5"},
+   "pieces": {"sq": 0, "rect": 1, "circle": 2, "tri": 0},
+   "answerText": "长方形 1 个，圆 2 个",
+   "explanation": "上下两个盖是圆，侧面剪开展平是一个长方形：长方形 1 个，圆 2 个，一共 3 块。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-034"
+  },
+  {
+   "category": "open",
+   "mode": "fill",
+   "prompt": "拆开这个正方体纸盒，一共能得到几块？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cube", "a": 2, "name": "正方体纸盒", "c": "#f08a7a"},
+   "fields": [{"answer": "6", "unit": "块"}],
+   "calc": {"kind": "pieces", "ask": "all"},
+   "explanation": "拆开是：正方形 6 个。所以填 6。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·填一填",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-035"
+  },
+  {
+   "category": "open",
+   "mode": "fill",
+   "prompt": "拆开这个长方体纸盒，有几块是正方形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 4, "d": 2, "h": 2, "name": "长方体纸盒", "c": "#c7a0e0"},
+   "fields": [{"answer": "2", "unit": "块"}],
+   "calc": {"kind": "pieces", "ask": "sq"},
+   "explanation": "拆开是：正方形 2 个，长方形 4 个。所以填 2。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·填一填",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-036"
+  },
+  {
+   "category": "open",
+   "mode": "fill",
+   "prompt": "拆开这个无盖纸盒，一共能得到几块？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 4, "d": 3, "h": 2, "name": "无盖纸盒", "c": "#f2a65a"},
+   "fields": [{"answer": "5", "unit": "块"}],
+   "calc": {"kind": "pieces", "ask": "all"},
+   "explanation": "拆开是：长方形 5 个。所以填 5。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·填一填",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "opened": "nolid",
+   "id": "foldshape-037"
+  },
+  {
+   "category": "open",
+   "mode": "fill",
+   "prompt": "拆开这个长方体纸筒（上下两头是空的），一共有几块？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 3, "d": 2, "h": 4, "name": "长方体纸筒", "c": "#7fb2e5"},
+   "fields": [{"answer": "4", "unit": "块"}],
+   "calc": {"kind": "pieces", "ask": "all"},
+   "explanation": "拆开是：长方形 4 个。所以填 4。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·填一填",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "opened": "tube",
+   "id": "foldshape-038"
+  },
+  {
+   "category": "open",
+   "mode": "fill",
+   "prompt": "拆开这个纸巾盒，有几块是长方形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 5, "d": 3, "h": 2, "name": "纸巾盒", "c": "#f5c46a"},
+   "fields": [{"answer": "6", "unit": "块"}],
+   "calc": {"kind": "pieces", "ask": "rect"},
+   "explanation": "拆开是：长方形 6 个。所以填 6。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·填一填",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-039"
+  },
+  {
+   "category": "open",
+   "mode": "fill",
+   "prompt": "拆开这个圆柱形的茶叶罐，有几块是圆？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cyl", "r": 1, "h": 3, "name": "茶叶罐", "c": "#8fcf8a"},
+   "fields": [{"answer": "2", "unit": "块"}],
+   "calc": {"kind": "pieces", "ask": "circle"},
+   "explanation": "拆开是：长方形 1 个，圆 2 个。所以填 2。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "蜗牛的家",
+    "point": "拆纸盒：拆开后每个面都是平面图形",
+    "type": "依据知识点总结自编",
+    "label": "拆盒子·填一填",
+    "detailTitle": "查看知识点来源",
+    "detail": "蜗牛的家：拆纸盒：拆开后每个面都是平面图形（自编）"
+   },
+   "id": "foldshape-040"
+  },
+  {
+   "category": "name",
+   "prompt": "魔方的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cube", "a": 2, "name": "魔方", "deco": "grid", "c": "#7fb2e5"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "正方体",
+   "calc": {"kind": "solidname"},
+   "explanation": "魔方的 6 个面都是一样大的正方形，像正方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-041"
+  },
+  {
+   "category": "name",
+   "prompt": "粉笔盒的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 3, "d": 2, "h": 2, "name": "粉笔盒", "c": "#f5c46a"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "长方体",
+   "calc": {"kind": "solidname"},
+   "explanation": "粉笔盒的 6 个面大多是长方形，相对的面一样大，像长方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-042"
+  },
+  {
+   "category": "name",
+   "prompt": "易拉罐的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cyl", "r": 0.9, "h": 2.4, "name": "易拉罐", "deco": "label", "c": "#8fcf8a"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "圆柱",
+   "calc": {"kind": "solidname"},
+   "explanation": "易拉罐上下两个面是一样大的圆，放倒了能滚动，像圆柱。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-043"
+  },
+  {
+   "category": "name",
+   "prompt": "篮球的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "ball", "r": 1.6, "name": "篮球", "deco": "lines", "c": "#f08a3c"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "球",
+   "calc": {"kind": "solidname"},
+   "explanation": "篮球圆圆的，没有平平的面，向哪边都能滚，像球。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-044"
+  },
+  {
+   "category": "name",
+   "prompt": "字典的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 3, "d": 1, "h": 4, "name": "字典", "c": "#c7a0e0"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "长方体",
+   "calc": {"kind": "solidname"},
+   "explanation": "字典的 6 个面大多是长方形，相对的面一样大，像长方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-045"
+  },
+  {
+   "category": "name",
+   "prompt": "小鼓的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cyl", "r": 1.6, "h": 1.2, "name": "小鼓", "deco": "band", "c": "#f2a65a"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "圆柱",
+   "calc": {"kind": "solidname"},
+   "explanation": "小鼓上下两个面是一样大的圆，放倒了能滚动，像圆柱。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-046"
+  },
+  {
+   "category": "name",
+   "prompt": "乒乓球的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "ball", "r": 1.3, "name": "乒乓球", "c": "#f08a3c"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "球",
+   "calc": {"kind": "solidname"},
+   "explanation": "乒乓球圆圆的，没有平平的面，向哪边都能滚，像球。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-047"
+  },
+  {
+   "category": "name",
+   "prompt": "骰子的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cube", "a": 1.5, "name": "骰子", "deco": "dice", "c": "#f5c46a"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "正方体",
+   "calc": {"kind": "solidname"},
+   "explanation": "骰子的 6 个面都是一样大的正方形，像正方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-048"
+  },
+  {
+   "category": "name",
+   "prompt": "文具盒的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cuboid", "w": 5, "d": 2, "h": 1, "name": "文具盒", "c": "#8fcf8a"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "长方体",
+   "calc": {"kind": "solidname"},
+   "explanation": "文具盒的 6 个面大多是长方形，相对的面一样大，像长方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-049"
+  },
+  {
+   "category": "name",
+   "prompt": "胶棒的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cyl", "r": 0.6, "h": 3.5, "name": "胶棒", "deco": "cap", "c": "#f08a7a"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "圆柱",
+   "calc": {"kind": "solidname"},
+   "explanation": "胶棒上下两个面是一样大的圆，放倒了能滚动，像圆柱。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-050"
+  },
+  {
+   "category": "name",
+   "prompt": "正方体纸箱的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "cube", "a": 2.5, "name": "正方体纸箱", "c": "#c7a0e0"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "正方体",
+   "calc": {"kind": "solidname"},
+   "explanation": "正方体纸箱的 6 个面都是一样大的正方形，像正方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-051"
+  },
+  {
+   "category": "name",
+   "prompt": "皮球的形状像哪种立体图形？",
+   "figure": "foldshape-solid",
+   "solid": {"k": "ball", "r": 1.8, "name": "皮球", "deco": "stripe", "c": "#5fa8e8"},
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "球",
+   "calc": {"kind": "solidname"},
+   "explanation": "皮球圆圆的，没有平平的面，向哪边都能滚，像球。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·立体图形",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-052"
+  },
+  {
+   "category": "name",
+   "prompt": "哪个是圆柱？",
+   "figure": "foldshape-row",
+   "items": [
+    {"k": "ball", "r": 1.4, "c": "#f08a7a"},
+    {"k": "cyl", "r": 1, "h": 2.4, "c": "#7fb2e5"},
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#8fcf8a"},
+    {"k": "cube", "a": 2, "c": "#f5c46a"}
+   ],
+   "options": ["A", "B", "C", "D"],
+   "answer": "B",
+   "calc": {"kind": "rowpick", "want": "cyl"},
+   "explanation": "图B是圆柱。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·找一找",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-053"
+  },
+  {
+   "category": "name",
+   "prompt": "哪个是正方体？",
+   "figure": "foldshape-row",
+   "items": [
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#8fcf8a"},
+    {"k": "cyl", "r": 1, "h": 2.4, "c": "#f08a7a"},
+    {"k": "cube", "a": 2, "c": "#f5c46a"},
+    {"k": "ball", "r": 1.4, "c": "#c7a0e0"}
+   ],
+   "options": ["A", "B", "C", "D"],
+   "answer": "C",
+   "calc": {"kind": "rowpick", "want": "cube"},
+   "explanation": "图C是正方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·找一找",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-054"
+  },
+  {
+   "category": "name",
+   "prompt": "哪个是长方体？",
+   "figure": "foldshape-row",
+   "items": [
+    {"k": "cube", "a": 2, "c": "#f08a7a"},
+    {"k": "cyl", "r": 1, "h": 2.4, "c": "#c7a0e0"},
+    {"k": "ball", "r": 1.4, "c": "#f2a65a"},
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#8fcf8a"}
+   ],
+   "options": ["A", "B", "C", "D"],
+   "answer": "D",
+   "calc": {"kind": "rowpick", "want": "cuboid"},
+   "explanation": "图D是长方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·找一找",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-055"
+  },
+  {
+   "category": "name",
+   "prompt": "哪个是球？",
+   "figure": "foldshape-row",
+   "items": [
+    {"k": "ball", "r": 1.4, "c": "#f08a7a"},
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#f2a65a"},
+    {"k": "cube", "a": 2, "c": "#c7a0e0"},
+    {"k": "cyl", "r": 1, "h": 2.4, "c": "#7fb2e5"}
+   ],
+   "options": ["A", "B", "C", "D"],
+   "answer": "A",
+   "calc": {"kind": "rowpick", "want": "ball"},
+   "explanation": "图A是球。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "辨认长方体、正方体、圆柱和球",
+    "type": "依据知识点总结自编",
+    "label": "认一认·找一找",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：辨认长方体、正方体、圆柱和球（自编）"
+   },
+   "id": "foldshape-056"
+  },
+  {
+   "category": "name",
+   "prompt": "有 6 个面，每个面都是一样大的正方形。这是什么图形？",
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "正方体",
+   "calc": {"kind": "fact", "fact": "six-squares"},
+   "explanation": "正方体的 6 个面都是一样大的正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "长方体、正方体、圆柱和球的特征",
+    "type": "依据知识点总结自编",
+    "label": "认一认·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：长方体、正方体、圆柱和球的特征（自编）"
+   },
+   "id": "foldshape-057"
+  },
+  {
+   "category": "name",
+   "prompt": "上下两个面是一样大的圆，放倒了能滚动。这是什么图形？",
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "圆柱",
+   "calc": {"kind": "fact", "fact": "two-circles"},
+   "explanation": "圆柱上下两个面是一样大的圆，侧面是弯弯的，能滚动。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "长方体、正方体、圆柱和球的特征",
+    "type": "依据知识点总结自编",
+    "label": "认一认·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：长方体、正方体、圆柱和球的特征（自编）"
+   },
+   "id": "foldshape-058"
+  },
+  {
+   "category": "name",
+   "prompt": "没有平平的面，向哪边都能滚。这是什么图形？",
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "球",
+   "calc": {"kind": "fact", "fact": "no-flat"},
+   "explanation": "球没有平平的面，向哪边都能滚。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "长方体、正方体、圆柱和球的特征",
+    "type": "依据知识点总结自编",
+    "label": "认一认·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：长方体、正方体、圆柱和球的特征（自编）"
+   },
+   "id": "foldshape-059"
+  },
+  {
+   "category": "name",
+   "prompt": "有 6 个面，相对的两个面一样大，面一般是长方形。这是什么图形？",
+   "options": ["长方体", "正方体", "圆柱", "球"],
+   "answer": "长方体",
+   "calc": {"kind": "fact", "fact": "six-rects"},
+   "explanation": "长方体有 6 个面，一般都是长方形，相对的面一样大。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "校园一角",
+    "point": "长方体、正方体、圆柱和球的特征",
+    "type": "依据知识点总结自编",
+    "label": "认一认·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "校园一角：长方体、正方体、圆柱和球的特征（自编）"
+   },
+   "id": "foldshape-060"
+  },
+  {
+   "category": "roll",
+   "mode": "fill",
+   "prompt": "沿着虚线折一折，再把两头粘在一起围成纸筒。纸筒有几个面？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [3, 3, 3, 3], "len": 6, "act": "fold"},
+   "fields": [{"answer": "4", "unit": "个面"}],
+   "calc": {"kind": "tubefaces"},
+   "explanation": "3 条虚线把纸分成 4 块，每块是纸筒的一个面，一共 4 个面。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-061"
+  },
+  {
+   "category": "roll",
+   "mode": "fill",
+   "prompt": "沿着虚线折一折，再把两头粘在一起围成纸筒。纸筒有几个面？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [3, 2, 3, 2], "len": 6, "act": "fold"},
+   "fields": [{"answer": "4", "unit": "个面"}],
+   "calc": {"kind": "tubefaces"},
+   "explanation": "3 条虚线把纸分成 4 块，每块是纸筒的一个面，一共 4 个面。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-062"
+  },
+  {
+   "category": "roll",
+   "mode": "fill",
+   "prompt": "沿着虚线折一折，再把两头粘在一起围成纸筒。纸筒有几个面？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [2, 2, 2, 2], "len": 6, "act": "fold"},
+   "fields": [{"answer": "4", "unit": "个面"}],
+   "calc": {"kind": "tubefaces"},
+   "explanation": "3 条虚线把纸分成 4 块，每块是纸筒的一个面，一共 4 个面。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-063"
+  },
+  {
+   "category": "roll",
+   "mode": "fill",
+   "prompt": "沿着虚线折一折，再把两头粘在一起围成纸筒。纸筒有几个面？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [2, 3, 2, 3], "len": 6, "act": "fold"},
+   "fields": [{"answer": "4", "unit": "个面"}],
+   "calc": {"kind": "tubefaces"},
+   "explanation": "3 条虚线把纸分成 4 块，每块是纸筒的一个面，一共 4 个面。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-064"
+  },
+  {
+   "category": "roll",
+   "prompt": "把这张长方形纸卷一卷，两头粘好做成纸筒。从上面看，纸筒的口是什么形状？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [12], "len": 5, "act": "roll"},
+   "options": ["圆", "正方形", "长方形", "三角形"],
+   "answer": "圆",
+   "calc": {"kind": "tubemouth"},
+   "explanation": "长方形纸卷起来是圆柱形的纸筒，上下的口是圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "卷一卷·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-065"
+  },
+  {
+   "category": "roll",
+   "prompt": "把这张长方形纸卷一卷，两头粘好做成纸筒。从上面看，纸筒的口是什么形状？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [12], "len": 3, "act": "roll"},
+   "options": ["圆", "正方形", "长方形", "三角形"],
+   "answer": "圆",
+   "calc": {"kind": "tubemouth"},
+   "explanation": "长方形纸卷起来是圆柱形的纸筒，上下的口是圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "卷一卷·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-066"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿着虚线折一折，两头粘好围成纸筒。从上面看，纸筒的口是什么形状？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [3, 3, 3, 3], "len": 5, "act": "fold"},
+   "options": ["圆", "正方形", "长方形", "三角形"],
+   "answer": "正方形",
+   "calc": {"kind": "tubemouth"},
+   "explanation": "4 块一样宽（每块 3 格），围起来口的四条边一样长，是正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "折一折·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-067"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿着虚线折一折，两头粘好围成纸筒。从上面看，纸筒的口是什么形状？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [2, 2, 2, 2], "len": 4, "act": "fold"},
+   "options": ["圆", "正方形", "长方形", "三角形"],
+   "answer": "正方形",
+   "calc": {"kind": "tubemouth"},
+   "explanation": "4 块一样宽（每块 2 格），围起来口的四条边一样长，是正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "折一折·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-068"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿着虚线折一折，两头粘好围成纸筒。从上面看，纸筒的口是什么形状？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [3, 2, 3, 2], "len": 5, "act": "fold"},
+   "options": ["圆", "正方形", "长方形", "三角形"],
+   "answer": "长方形",
+   "calc": {"kind": "tubemouth"},
+   "explanation": "4 块的宽是 3 格、2 格、3 格、2 格，围起来口的边一组长一组短，是长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "折一折·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-069"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿着虚线折一折，两头粘好围成纸筒。从上面看，纸筒的口是什么形状？",
+   "figure": "foldshape-paper",
+   "paper": {"parts": [4, 2, 4, 2], "len": 3, "act": "fold"},
+   "options": ["圆", "正方形", "长方形", "三角形"],
+   "answer": "长方形",
+   "calc": {"kind": "tubemouth"},
+   "explanation": "4 块的宽是 4 格、2 格、4 格、2 格，围起来口的边一组长一组短，是长方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "折一折·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-070"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿虚线折，围成一个口是正方形的长方体纸筒，要用哪张纸？",
+   "figure": "foldshape-papers",
+   "papers": [{"parts": [3, 3, 3, 3], "len": 4}, {"parts": [3, 2, 3, 2], "len": 4}, {"parts": [4, 4, 4], "len": 4}],
+   "options": ["A", "B", "C"],
+   "answer": "A",
+   "calc": {"kind": "paperpick", "want": "sq"},
+   "explanation": "要 4 个面，口是正方形：纸要被虚线分成 4 块，4 块一样宽。是图A。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-071"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿虚线折，围成一个口是长方形的长方体纸筒，要用哪张纸？",
+   "figure": "foldshape-papers",
+   "papers": [{"parts": [12], "len": 4}, {"parts": [2, 3, 2, 3], "len": 4}, {"parts": [2, 2, 2, 2], "len": 4}],
+   "options": ["A", "B", "C"],
+   "answer": "B",
+   "calc": {"kind": "paperpick", "want": "rect"},
+   "explanation": "要 4 个面，口是长方形：纸要被虚线分成 4 块，宽的、窄的、宽的、窄的，相对的两块一样宽。是图B。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-072"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿虚线折，围成一个口是正方形的长方体纸筒，要用哪张纸？",
+   "figure": "foldshape-papers",
+   "papers": [{"parts": [4, 2, 4, 2], "len": 4}, {"parts": [3, 3, 3], "len": 4}, {"parts": [2, 2, 2, 2], "len": 4}],
+   "options": ["A", "B", "C"],
+   "answer": "C",
+   "calc": {"kind": "paperpick", "want": "sq"},
+   "explanation": "要 4 个面，口是正方形：纸要被虚线分成 4 块，4 块一样宽。是图C。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-073"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿虚线折，围成一个口是长方形的长方体纸筒，要用哪张纸？",
+   "figure": "foldshape-papers",
+   "papers": [{"parts": [4, 2, 4, 2], "len": 4}, {"parts": [4, 4, 4], "len": 4}, {"parts": [3, 3, 3, 3], "len": 4}],
+   "options": ["A", "B", "C"],
+   "answer": "A",
+   "calc": {"kind": "paperpick", "want": "rect"},
+   "explanation": "要 4 个面，口是长方形：纸要被虚线分成 4 块，宽的、窄的、宽的、窄的，相对的两块一样宽。是图A。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-074"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿虚线折，围成一个口是正方形的长方体纸筒，要用哪张纸？",
+   "figure": "foldshape-papers",
+   "papers": [{"parts": [12], "len": 4}, {"parts": [3, 3, 3, 3], "len": 4}, {"parts": [2, 3, 2, 3], "len": 4}],
+   "options": ["A", "B", "C"],
+   "answer": "B",
+   "calc": {"kind": "paperpick", "want": "sq"},
+   "explanation": "要 4 个面，口是正方形：纸要被虚线分成 4 块，4 块一样宽。是图B。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-075"
+  },
+  {
+   "category": "roll",
+   "prompt": "沿虚线折，围成一个口是长方形的长方体纸筒，要用哪张纸？",
+   "figure": "foldshape-papers",
+   "papers": [{"parts": [3, 3, 3], "len": 4}, {"parts": [2, 2, 2, 2], "len": 4}, {"parts": [3, 2, 3, 2], "len": 4}],
+   "options": ["A", "B", "C"],
+   "answer": "C",
+   "calc": {"kind": "paperpick", "want": "rect"},
+   "explanation": "要 4 个面，口是长方形：纸要被虚线分成 4 块，宽的、窄的、宽的、窄的，相对的两块一样宽。是图C。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸折一折，围成长方体纸筒（四个面）",
+    "type": "依据知识点总结自编",
+    "label": "折一折·选一选",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸折一折，围成长方体纸筒（四个面）（自编）"
+   },
+   "id": "foldshape-076"
+  },
+  {
+   "category": "roll",
+   "prompt": "把一张长方形纸卷一卷，两头粘好，做成的纸筒像哪种立体图形？",
+   "options": ["圆柱", "长方体", "正方体", "球"],
+   "answer": "圆柱",
+   "calc": {"kind": "fact", "fact": "roll-make"},
+   "explanation": "长方形纸卷起来，就像一个圆柱（没有上下两个面）。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "卷一卷·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-077"
+  },
+  {
+   "category": "roll",
+   "prompt": "用长方形纸卷成的圆柱形纸筒，上下两个口是什么形状？",
+   "options": ["圆", "长方形", "正方形", "三角形"],
+   "answer": "圆",
+   "calc": {"kind": "fact", "fact": "roll-mouth"},
+   "explanation": "卷成的纸筒是圆柱形的，口是圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "卷一卷·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-078"
+  },
+  {
+   "category": "roll",
+   "prompt": "长方形纸对折再对折，打开后沿折痕折一折，两头粘好，围成的纸筒像哪种立体图形？",
+   "options": ["长方体", "圆柱", "球"],
+   "answer": "长方体",
+   "calc": {"kind": "fact", "fact": "fold-make"},
+   "explanation": "对折再对折分成 4 块，围起来是一个没有上下两个面的长方体。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "卷一卷·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-079"
+  },
+  {
+   "category": "roll",
+   "prompt": "小蜗牛的身子是用长方形纸条卷成的纸筒，它像哪种立体图形？",
+   "options": ["圆柱", "长方体", "球", "正方体"],
+   "answer": "圆柱",
+   "calc": {"kind": "fact", "fact": "snail"},
+   "explanation": "长方形纸条卷起来是圆柱形的。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "用长方形纸卷一卷、折一折，平面图形变成立体图形",
+    "type": "依据知识点总结自编",
+    "label": "卷一卷·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：用长方形纸卷一卷、折一折，平面图形变成立体图形（自编）"
+   },
+   "id": "foldshape-080"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个立体图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#7fb2e5"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#f5c46a"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#8fcf8a"},
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#f08a7a"},
+    {"k": "circle", "r": 1.3, "c": "#c7a0e0"},
+    {"k": "rect", "w": 4, "h": 2.2, "c": "#f2a65a"}
+   ],
+   "fields": [{"answer": "2", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "solid"},
+   "explanation": "长方体、正方体、圆柱、球是立体图形，一共 2 个；正方形、长方形、圆、三角形是平面图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-081"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个平面图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "circle", "r": 1, "c": "#f5c46a"},
+    {"k": "ball", "r": 1.3, "c": "#8fcf8a"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#f08a7a"},
+    {"k": "rect", "w": 4, "h": 2.2, "c": "#c7a0e0"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#f2a65a"},
+    {"k": "cube", "a": 2, "c": "#7fb2e5"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#f5c46a"}
+   ],
+   "fields": [{"answer": "3", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "flat"},
+   "explanation": "正方形、长方形、圆、三角形是平平的平面图形，一共 3 个。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-082"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个立体图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#8fcf8a"},
+    {"k": "circle", "r": 1, "c": "#f08a7a"},
+    {"k": "rect", "w": 4, "h": 2.2, "c": "#c7a0e0"},
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#f2a65a"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#7fb2e5"},
+    {"k": "circle", "r": 1, "c": "#f5c46a"}
+   ],
+   "fields": [{"answer": "3", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "solid"},
+   "explanation": "长方体、正方体、圆柱、球是立体图形，一共 3 个；正方形、长方形、圆、三角形是平面图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-083"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个平面图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#f08a7a"},
+    {"k": "ball", "r": 1.3, "c": "#c7a0e0"},
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#f2a65a"},
+    {"k": "circle", "r": 1, "c": "#7fb2e5"},
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#f5c46a"},
+    {"k": "circle", "r": 1.3, "c": "#8fcf8a"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#f08a7a"}
+   ],
+   "fields": [{"answer": "4", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "flat"},
+   "explanation": "正方形、长方形、圆、三角形是平平的平面图形，一共 4 个。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-084"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个圆柱？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#c7a0e0"},
+    {"k": "circle", "r": 1.3, "c": "#f2a65a"},
+    {"k": "cube", "a": 2, "c": "#7fb2e5"},
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#f5c46a"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#8fcf8a"},
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#f08a7a"}
+   ],
+   "fields": [{"answer": "2", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "cyl"},
+   "explanation": "圆柱有 2 个。注意分清圆柱和圆：立体图形和平面图形不一样。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-085"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个圆？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "circle", "r": 1, "c": "#f2a65a"},
+    {"k": "rect", "w": 4, "h": 2.2, "c": "#7fb2e5"},
+    {"k": "circle", "r": 1, "c": "#f5c46a"},
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#8fcf8a"},
+    {"k": "cube", "a": 2, "c": "#f08a7a"},
+    {"k": "sq", "w": 2.4, "h": 2.4, "c": "#c7a0e0"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#f2a65a"}
+   ],
+   "fields": [{"answer": "2", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "circle"},
+   "explanation": "圆有 2 个。注意分清圆和圆柱：平面图形和立体图形不一样。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-086"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个立体图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#7fb2e5"},
+    {"k": "cube", "a": 2, "c": "#f5c46a"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#8fcf8a"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#f08a7a"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#c7a0e0"},
+    {"k": "cube", "a": 2, "c": "#f2a65a"}
+   ],
+   "fields": [{"answer": "4", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "solid"},
+   "explanation": "长方体、正方体、圆柱、球是立体图形，一共 4 个；正方形、长方形、圆、三角形是平面图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-087"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个平面图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "ball", "r": 1.3, "c": "#f5c46a"},
+    {"k": "circle", "r": 1, "c": "#8fcf8a"},
+    {"k": "circle", "r": 1, "c": "#f08a7a"},
+    {"k": "circle", "r": 1.3, "c": "#c7a0e0"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#f2a65a"},
+    {"k": "sq", "w": 2.4, "h": 2.4, "c": "#7fb2e5"},
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#f5c46a"}
+   ],
+   "fields": [{"answer": "5", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "flat"},
+   "explanation": "正方形、长方形、圆、三角形是平平的平面图形，一共 5 个。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-088"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个球？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#8fcf8a"},
+    {"k": "sq", "w": 2.4, "h": 2.4, "c": "#f08a7a"},
+    {"k": "ball", "r": 1.3, "c": "#c7a0e0"},
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#f2a65a"},
+    {"k": "ball", "r": 1.3, "c": "#7fb2e5"},
+    {"k": "rect", "w": 4, "h": 2.2, "c": "#f5c46a"}
+   ],
+   "fields": [{"answer": "2", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "ball"},
+   "explanation": "球有 2 个。注意分清球和圆：立体图形和平面图形不一样。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-089"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个正方形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "ball", "r": 1.3, "c": "#f08a7a"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#c7a0e0"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#f2a65a"},
+    {"k": "sq", "w": 2.4, "h": 2.4, "c": "#7fb2e5"},
+    {"k": "circle", "r": 1.3, "c": "#f5c46a"},
+    {"k": "cyl", "r": 1, "h": 2.2, "c": "#8fcf8a"},
+    {"k": "sq", "w": 2.4, "h": 2.4, "c": "#f08a7a"}
+   ],
+   "fields": [{"answer": "2", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "sq"},
+   "explanation": "正方形有 2 个。注意分清正方形和正方体：平面图形和立体图形不一样。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-090"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个立体图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#c7a0e0"},
+    {"k": "cuboid", "w": 4, "d": 2, "h": 2, "c": "#f2a65a"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#7fb2e5"},
+    {"k": "circle", "r": 1.3, "c": "#f5c46a"},
+    {"k": "cuboid", "w": 2, "d": 2, "h": 3, "c": "#8fcf8a"},
+    {"k": "rect", "w": 4, "h": 2.2, "c": "#f08a7a"}
+   ],
+   "fields": [{"answer": "4", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "solid"},
+   "explanation": "长方体、正方体、圆柱、球是立体图形，一共 4 个；正方形、长方形、圆、三角形是平面图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-091"
+  },
+  {
+   "category": "sort",
+   "mode": "fill",
+   "prompt": "图里有几个平面图形？",
+   "figure": "foldshape-mix",
+   "items": [
+    {"k": "ball", "r": 1.3, "c": "#f2a65a"},
+    {"k": "rect", "w": 4, "h": 2.2, "c": "#7fb2e5"},
+    {"k": "tri", "w": 3, "h": 2.4, "c": "#f5c46a"},
+    {"k": "ball", "r": 1.3, "c": "#8fcf8a"},
+    {"k": "circle", "r": 1.3, "c": "#f08a7a"},
+    {"k": "circle", "r": 1.3, "c": "#c7a0e0"},
+    {"k": "circle", "r": 1, "c": "#f2a65a"}
+   ],
+   "fields": [{"answer": "5", "unit": "个"}],
+   "calc": {"kind": "count", "ask": "flat"},
+   "explanation": "正方形、长方形、圆、三角形是平平的平面图形，一共 5 个。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·数一数",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-092"
+  },
+  {
+   "category": "sort",
+   "prompt": "长方体、正方体的一个面，是平面图形还是立体图形？",
+   "options": ["平面图形", "立体图形"],
+   "answer": "平面图形",
+   "calc": {"kind": "fact", "fact": "solid-face"},
+   "explanation": "沿着立体图形的面描一描、印一印，得到的是平面图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-093"
+  },
+  {
+   "category": "sort",
+   "prompt": "圆和球，哪个是平面图形？",
+   "options": ["圆", "球"],
+   "answer": "圆",
+   "calc": {"kind": "fact", "fact": "plane-or-solid"},
+   "explanation": "圆是平平的，画在纸上的是平面图形；球是立体图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-094"
+  },
+  {
+   "category": "sort",
+   "prompt": "沿着圆柱的底面描一描，描出的是什么图形？",
+   "options": ["圆", "长方形", "正方形", "三角形"],
+   "answer": "圆",
+   "calc": {"kind": "fact", "fact": "trace-cyl"},
+   "explanation": "圆柱的底面是圆，描出来是圆。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-095"
+  },
+  {
+   "category": "sort",
+   "prompt": "沿着正方体的一个面描一描，描出的是什么图形？",
+   "options": ["正方形", "长方形", "圆", "三角形"],
+   "answer": "正方形",
+   "calc": {"kind": "fact", "fact": "trace-cube"},
+   "explanation": "正方体每个面都是正方形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-096"
+  },
+  {
+   "category": "sort",
+   "prompt": "圆形纸片和皮球，哪个是立体图形？",
+   "options": ["球", "圆"],
+   "answer": "球",
+   "calc": {"kind": "fact", "fact": "solid-of-ball"},
+   "explanation": "皮球是球，鼓鼓的，是立体图形；圆形纸片是平的。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-097"
+  },
+  {
+   "category": "sort",
+   "prompt": "下面哪个是立体图形？",
+   "options": ["长方体", "正方形", "长方形", "三角形"],
+   "answer": "长方体",
+   "calc": {"kind": "fact", "fact": "pick-solid"},
+   "explanation": "长方体是立体图形，其他三个是平面图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-098"
+  },
+  {
+   "category": "sort",
+   "prompt": "下面哪个是平面图形？",
+   "options": ["三角形", "正方体", "圆柱", "球"],
+   "answer": "三角形",
+   "calc": {"kind": "fact", "fact": "pick-flat"},
+   "explanation": "三角形是平面图形，其他三个是立体图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-099"
+  },
+  {
+   "category": "sort",
+   "prompt": "把长方形纸卷成纸筒，是把平面图形变成了什么？",
+   "options": ["立体图形", "平面图形"],
+   "answer": "立体图形",
+   "calc": {"kind": "fact", "fact": "flat-to-solid"},
+   "explanation": "平平的长方形纸卷起来，变成了圆柱形的纸筒，是立体图形。",
+   "source": {
+    "book": "二年级下册数学（北师大版 2024 新教材）",
+    "unit": "第二单元 图形大变身（二）",
+    "lesson": "小蜗牛慢慢爬",
+    "point": "区分平面图形和立体图形",
+    "type": "依据知识点总结自编",
+    "label": "分一分·想一想",
+    "detailTitle": "查看知识点来源",
+    "detail": "小蜗牛慢慢爬：区分平面图形和立体图形（自编）"
+   },
+   "id": "foldshape-100"
+  }
+ ]
+}

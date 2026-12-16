@@ -1,0 +1,89 @@
+/* 不计算城堡 (types/relation.js). Sizes in rem, so 投屏 scales them with the page. */
+/* 城堡：两座塔，中间是 ○ */
+.relation-castle { display: flex; align-items: flex-end; justify-content: center; gap: 0.75rem; margin: 0.25rem auto 0.625rem; }
+.relation-tower { display: flex; flex-direction: column; align-items: center; flex: 0 1 10rem; min-width: 0; }
+.relation-battlement { width: 78%; height: 0.75rem; background: repeating-linear-gradient(90deg, #c9b38a 0 0.75rem, transparent 0.75rem 1.25rem);
+  border-radius: 3px 3px 0 0; }
+.relation-tower-body { width: 100%; padding: 0.875rem 0.375rem 1.125rem; border-radius: 8px 8px 4px 4px; border: 2px solid #c9b38a;
+  background: linear-gradient(#fbf4e4, #f2e5c6); text-align: center; font-size: 1.625rem; font-weight: 800; color: #5a3a08;
+  white-space: nowrap; font-variant-numeric: tabular-nums; }
+.relation-sign { display: inline-grid; place-items: center; flex: none; width: 3.25rem; height: 3.25rem; margin-bottom: 1rem; border-radius: 50%;
+  border: 2px dashed #b7a27a; background: white; font-size: 1.75rem; font-weight: 800; color: #b7a27a; }
+.relation-sign.set { border-style: solid; border-color: #e9a23b; background: #fff4d6; color: #8a4b00; }
+.relation-castle.right .relation-sign { border-color: var(--right-line); background: var(--right); color: #2f7a43; }
+.relation-castle.wrong .relation-sign { border-color: var(--wrong-line); background: var(--wrong); color: #b0392b; }
+.relation-signs { display: flex; justify-content: center; gap: 0.75rem; margin-bottom: 0.625rem; }
+.relation-signkey { width: 4.25rem; height: 3.25rem; border-radius: 12px; border: 2px solid #9bb8e0; background: #f4f8fd; color: #2d5d9a;
+  font-size: 1.75rem; font-weight: 800; cursor: pointer; }
+.relation-signkey.selected { border-color: #e9a23b; background: #fff3cf; color: #8a5a00; box-shadow: 0 0 0 3px #f7e3a8; }
+.relation-signkey.right { border-color: var(--right-line); background: var(--right); color: #2f7a43; opacity: 1; }
+.relation-signkey.wrong { border-color: var(--wrong-line); background: var(--wrong); color: #b0392b; opacity: 1; }
+.relation-why-title { margin: 0.25rem 0 0.375rem; text-align: center; font-size: 1rem; font-weight: 700; color: #53635b; }
+.relation-reasons { display: grid; gap: 0.375rem; max-width: 30rem; margin: 0 auto; }
+.relation-reason { min-height: 2.75rem; padding: 0.375rem 0.75rem; border-radius: 12px; border: 2px solid #dfe6d8; background: white;
+  font-size: 1.0625rem; line-height: 1.4; color: #33463a; text-align: left; cursor: pointer; }
+.relation-reason.selected { border-color: #e9a23b; background: #fff8e6; }
+.relation-reason.right { border-color: var(--right-line); background: var(--right); opacity: 1; }
+.relation-reason.wrong { border-color: var(--wrong-line); background: var(--wrong); opacity: 1; }
+
+/* 天平 */
+.relation-balance { position: relative; width: 100%; max-width: 26rem; height: 10.5rem; margin: 0.25rem auto 0.5rem; }
+.relation-balance.fig { height: 9.5rem; }
+.relation-beam { position: absolute; left: 0; right: 0; top: 1rem; height: 7rem; transition: transform 0.6s ease; transform-origin: 50% 0.25rem; }
+.relation-beam.left { transform: rotate(-5deg); }
+.relation-beam.right { transform: rotate(5deg); }
+.relation-bar { position: absolute; left: 12%; right: 12%; top: 0; height: 0.5rem; border-radius: 999px; background: #8a6b3a; }
+.relation-pan { position: absolute; top: 0.25rem; width: 46%; display: flex; flex-direction: column; align-items: center; }
+.relation-pan.l { left: 0; }
+.relation-pan.r { right: 0; }
+.relation-beam.left .relation-pan, .relation-beam.right .relation-pan { transition: transform 0.6s ease; }
+.relation-beam.left .relation-pan { transform: rotate(5deg); }
+.relation-beam.right .relation-pan { transform: rotate(-5deg); }
+.relation-string { width: 70%; height: 2.5rem; border: 2px solid #b39b6e; border-bottom: none; border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+.relation-plate { display: grid; place-items: center; width: 100%; min-height: 3rem; padding: 0.25rem 0.25rem; border-radius: 0 0 1.5rem 1.5rem;
+  border: 2px solid #b39b6e; background: #fbf4e4; }
+.relation-expr { display: inline-flex; align-items: center; gap: 0.125rem; font-size: 1.5rem; font-weight: 800; color: #5a3a08; white-space: nowrap;
+  font-variant-numeric: tabular-nums; }
+.relation-slot { display: inline-grid; place-items: center; min-width: 2.75rem; height: 2.375rem; padding: 0 0.25rem; border-radius: 8px;
+  border: 2px dashed #b7a27a; background: white; color: #b7a27a; }
+.relation-slot.filled { border: 2px solid #e9a23b; background: #fff4d6; color: #1f4f7a; }
+.relation-post { position: absolute; left: calc(50% - 0.25rem); top: 0.75rem; width: 0.5rem; height: 8.25rem; border-radius: 4px; background: #8a6b3a; }
+.relation-post::before { content: ''; position: absolute; left: -0.375rem; top: -0.375rem; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: #c0392b; }
+.relation-base { position: absolute; left: calc(50% - 3rem); bottom: 0; width: 6rem; height: 0.75rem; border-radius: 6px 6px 2px 2px; background: #8a6b3a; }
+.relation-balance.fig .relation-post { height: 7.25rem; }
+.relation-balance.right .relation-plate { border-color: var(--right-line); background: var(--right); }
+.relation-balance.wrong .relation-plate { border-color: var(--wrong-line); background: var(--wrong); }
+.relation-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; max-width: 22rem; margin: 0.25rem auto 0.25rem; }
+.relation-step { min-height: 3rem; border-radius: 12px; border: 2px solid #9bb8e0; background: #f4f8fd; color: #2d5d9a; font-size: 1.25rem; font-weight: 800; cursor: pointer; }
+.relation-step:disabled { opacity: 0.35; cursor: default; }
+.relation-tip { margin: 0.375rem auto 0; max-width: 26rem; text-align: center; font-size: 0.9375rem; color: #5d6a61; }
+
+/* 接着排 */
+.relation-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.25rem; max-width: 32rem; margin: 0.25rem auto 0.625rem;
+  padding: 0.5rem; border-radius: 14px; background: white; border: 1px solid #dfe6d8; }
+.relation-item { display: grid; place-items: center; width: 2.25rem; height: 2.5rem; font-size: 1.75rem; line-height: 1; }
+.relation-more { font-size: 1.25rem; color: #8a958d; letter-spacing: 0.1em; }
+.relation-slotkey { display: grid; place-items: center; width: 2.5rem; height: 2.75rem; padding: 0; border-radius: 10px; border: 2px solid #e9b949;
+  background: #fff7df; font-size: 1.75rem; line-height: 1; cursor: pointer; }
+.relation-slotkey.empty { border-style: dashed; color: #c9a560; font-size: 1.25rem; font-weight: 800; }
+.relation-slotkey.next { box-shadow: 0 0 0 3px #fbe2ad; }
+.relation-slotkey:disabled { opacity: 1; cursor: default; }
+.relation-slotkey.right { border: 2px solid var(--right-line); background: var(--right); }
+.relation-slotkey.wrong { border: 2px solid var(--wrong-line); background: var(--wrong); }
+.relation-palette { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.relation-pick { display: flex; flex-direction: column; align-items: center; min-width: 4.75rem; padding: 0.375rem 0.5rem; border-radius: 12px;
+  border: 2px solid #dfe6d8; background: white; cursor: pointer; }
+.relation-pick:disabled { opacity: 0.45; cursor: default; }
+.relation-pick-e { font-size: 2rem; line-height: 1.2; }
+.relation-pick-name { font-size: 0.875rem; color: #53635b; }
+
+@media (max-width: 420px) {
+  .relation-tower-body { font-size: 1.375rem; }
+  .relation-castle { gap: 0.375rem; }
+  .relation-sign { width: 2.75rem; height: 2.75rem; font-size: 1.5rem; }
+  .relation-expr { font-size: 1.25rem; }
+  .relation-slot { min-width: 2.25rem; height: 2.125rem; }
+  .relation-item { width: 1.875rem; font-size: 1.5rem; }
+  .relation-slotkey { width: 2.125rem; height: 2.5rem; font-size: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) { .relation-beam, .relation-beam .relation-pan { transition: none; } }
