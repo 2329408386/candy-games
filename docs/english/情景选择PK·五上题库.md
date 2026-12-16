@@ -1,0 +1,380 @@
+# 情景选择PK·五上题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g5t1-scene.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据五年级上册各单元核心单词和句型自编，非教材原题。
+- 情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g5t1-sc-001：朋友午饭只吃糖果和薯条，你建议他多吃蔬菜，你说：（图：糖果、薯条、西兰花） 选项：You should eat more vegetables. / You should eat more candy and chips. / You shouldn't eat vegetables. 答案：**You should eat more vegetables.**
+  - 解析：You should eat more vegetables. 意思是“你应该多吃蔬菜。”。考点：提建议用 You should …（你应该……）　来源：Unit 1 · 情景交际
+- g5t1-sc-002：弟弟想再喝一瓶可乐，你劝他别喝太多，你说：（图：可乐、可乐、可乐） 选项：Let's drink more cola together. / Here's some more cola for you. / Don't drink too much cola. 答案：**Don't drink too much cola.**
+  - 解析：Don't drink too much cola. 意思是“不要喝太多可乐。”。考点：劝别人不要做某事用 Don't + 动词原形；cola 不可数，用 too much　来源：Unit 1 · 情景交际
+- g5t1-sc-003：同学问 What's on your plate? 你回答：（图：盘子、米饭、鱼、西兰花） 选项：It's on the table in the kitchen. / Some rice, fish and vegetables. / Yes, it is. 答案：**Some rice, fish and vegetables.**
+  - 解析：Some rice, fish and vegetables. 意思是“一些米饭、鱼和蔬菜。”。考点：What's on your plate? 问盘子里有什么，回答盘子里的食物　来源：Unit 1 · 情景交际
+- g5t1-sc-004：你想问朋友午饭吃什么，你说： 选项：When do you have lunch? / What do you have for lunch? / Where do you usually have lunch? 答案：**What do you have for lunch?**
+  - 解析：What do you have for lunch? 意思是“你午饭吃什么？”。考点：问三餐吃什么用 What do you have for breakfast / lunch / dinner?　来源：Unit 1 · 情景交际
+- g5t1-sc-005：同学问 What do you have for breakfast? 你回答：（图：牛奶、面包） 选项：I have milk and bread. / I have lunch at school. / I like red. 答案：**I have milk and bread.**
+  - 解析：I have milk and bread. 意思是“我吃牛奶和面包。”。考点：What do you have for breakfast? 用 I have … 回答　来源：Unit 1 · 情景交际
+- g5t1-sc-006：妈妈又给你盛了一大碗饭，你已经吃饱了，你说：（图：米饭、米饭、米饭） 选项：Here you are. / More, please! I'm very hungry. / That's enough, thank you. 答案：**That's enough, thank you.**
+  - 解析：That's enough, thank you. 意思是“够了，谢谢。”。考点：表示“够了”用 That's enough.　来源：Unit 1 · 情景交际
+- g5t1-sc-007：你肚子不舒服，告诉妈妈，你说：（图：难受的表情） 选项：I like my stomach. / My stomach is very big and round. / My stomach doesn't feel good. 答案：**My stomach doesn't feel good.**
+  - 解析：My stomach doesn't feel good. 意思是“我的胃不舒服。”。考点：stomach 胃；说身体不舒服：… doesn't feel good.　来源：Unit 1 · 情景交际
+- g5t1-sc-008：你想告诉同学“糖果对牙齿不好”，你说：（图：糖果、牙齿） 选项：Candy is bad for your teeth. / Candy is on your teeth. / Candy is good for your teeth. 答案：**Candy is bad for your teeth.**
+  - 解析：Candy is bad for your teeth. 意思是“糖果对你的牙齿不好。”。考点：be good for 对……有益；be bad for 对……有害　来源：Unit 1 · 情景交际
+- g5t1-sc-009：你想告诉朋友“水果对你有好处”，你说：（图：苹果、香蕉） 选项：Fruit is not for you. / Fruit is good for you. / Fruit is bad for you and me. 答案：**Fruit is good for you.**
+  - 解析：Fruit is good for you. 意思是“水果对你有好处。”。考点：be good for 对……有益　来源：Unit 1 · 情景交际
+- g5t1-sc-010：你想问朋友喜欢哪种食物，你说： 选项：Which food do you like? / Where is your food? / Which plate is yours, the red one? 答案：**Which food do you like?**
+  - 解析：Which food do you like? 意思是“你喜欢哪种食物？”。考点：问喜欢哪一种用 Which … do you like?　来源：Unit 1 · 情景交际
+- g5t1-sc-011：同学问 Is cola healthy? 你回答：（图：可乐、问号） 选项：No, I don't. / Yes, it is. It has no sugar in it at all. / No, it isn't. It has too much sugar. 答案：**No, it isn't. It has too much sugar.**
+  - 解析：No, it isn't. It has too much sugar. 意思是“不，它不健康。它含糖太多。”。考点：Is …? 用 Yes, it is. / No, it isn't. 回答；sugar 糖　来源：Unit 1 · 情景交际
+- g5t1-sc-012：你只想要几块饼干，你说：（图：饼干、饼干、饼干） 选项：A lot of biscuits and cakes, please. / Just a few biscuits, please. / No biscuits, please. 答案：**Just a few biscuits, please.**
+  - 解析：Just a few biscuits, please. 意思是“只要几块饼干，谢谢。”。考点：a few 几个，一些，后接可数名词复数　来源：Unit 1 · 情景交际
+- g5t1-sc-013：同学吃面条吃得太快，你劝他，你说：（图：面条、很快） 选项：Slow down! Don't eat so fast. / Hurry up! Eat your noodles faster. / Let's eat more noodles. 答案：**Slow down! Don't eat so fast.**
+  - 解析：Slow down! Don't eat so fast. 意思是“慢点！别吃那么快。”。考点：slow down 慢下来；Don't + 动词原形　来源：Unit 1 · 情景交际
+- g5t1-sc-014：朋友说 I'm always sleepy in class. 你建议他早点睡，你说：（图：犯困） 选项：You should eat more candy. / You should go to bed late every night. / You should go to bed early. 答案：**You should go to bed early.**
+  - 解析：You should go to bed early. 意思是“你应该早点睡觉。”。考点：You should … 给出建议；sleepy 困倦的　来源：Unit 1 · 情景交际
+- g5t1-sc-015：朋友说 I feel heavy after lunch. 你建议他少吃点，你说：（图：肉、薯条） 选项：Have some more chips. / Don't eat too much. / Eat more meat. 答案：**Don't eat too much.**
+  - 解析：Don't eat too much. 意思是“别吃太多。”。考点：too much 太多；heavy 沉重的　来源：Unit 1 · 情景交际
+- g5t1-sc-016：你想和朋友一起挑选健康的食物，你说：（图：西兰花、苹果、鱼） 选项：Let's choose candy and cola. / Let's go home. / Let's choose healthy food. 答案：**Let's choose healthy food.**
+  - 解析：Let's choose healthy food. 意思是“我们来选健康的食物吧。”。考点：Let's + 动词原形 表示提议；choose 挑选　来源：Unit 1 · 情景交际
+- g5t1-sc-017：问句选答语：Do you often eat vegetables? 选项：Yes, I am. / Yes, I do. I eat them every day. / No, it isn't. 答案：**Yes, I do. I eat them every day.**
+  - 解析：Yes, I do. I eat them every day. 意思是“是的，我每天都吃。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答　来源：Unit 1 · 情景交际
+- g5t1-sc-018：问句选答语：Does Sam like chocolate?（图：男孩、巧克力） 选项：Yes, he does. / Yes, he is. / Yes, I do. 答案：**Yes, he does.**
+  - 解析：Yes, he does. 意思是“是的，他喜欢。”。考点：Does he / she …? 用 Yes, he / she does. 或 No, he / she doesn't. 回答　来源：Unit 1 · 情景交际
+- g5t1-sc-019：你给朋友端来一碗汤，你说：（图：汤） 选项：Here's some soup for you. / Where's the soup? / Here are a soup for you, Grandpa. 答案：**Here's some soup for you.**
+  - 解析：Here's some soup for you. 意思是“给你一些汤。”。考点：soup 汤，不可数，用 some soup 或 a bowl of soup　来源：Unit 1 · 情景交际
+- g5t1-sc-020：你想问盘子里有没有肉，你说：（图：盘子、问号） 选项：Are there any meat on the plate? / Is there any meat on the plate? / Is there a meats on the plate? 答案：**Is there any meat on the plate?**
+  - 解析：Is there any meat on the plate? 意思是“盘子里有肉吗？”。考点：meat 不可数，用 Is there any meat …?　来源：Unit 1 · 情景交际
+- g5t1-sc-021：你给好朋友 Sally 写信，开头写：（图：信） 选项：Goodbye, Sally. / Thank you, Sally. / Dear Sally, 答案：**Dear Sally,**
+  - 解析：Dear Sally, 意思是“亲爱的萨莉：”。考点：写信开头用 Dear …,（亲爱的……）　来源：Unit 1 · 情景交际
+- g5t1-sc-022：朋友每顿只吃肉、不吃蔬菜，你说：（图：肉、肉） 选项：That's very healthy. / That's a plate. / That's a problem. 答案：**That's a problem.**
+  - 解析：That's a problem. 意思是“那是个问题。”。考点：problem 问题　来源：Unit 1 · 情景交际
+- g5t1-sc-023：你想问同学你的午餐健不健康，你说： 选项：Is my lunch heavy? / Is my lunch healthy? / Where is my lunch? 答案：**Is my lunch healthy?**
+  - 解析：Is my lunch healthy? 意思是“我的午餐健康吗？”。考点：healthy 健康的；heavy 沉重的　来源：Unit 1 · 情景交际
+- g5t1-sc-024：早餐你吃燕麦粥，朋友问 What's this? 你说：（图：燕麦粥、牛奶） 选项：It's oats with milk. / It's a cup of cola. / They're bananas and apples. 答案：**It's oats with milk.**
+  - 解析：It's oats with milk. 意思是“这是燕麦加牛奶。”。考点：oats 燕麦　来源：Unit 1 · 情景交际
+- g5t1-sc-025：你想告诉朋友“我总是吃早饭”，你说： 选项：I never have breakfast. / I have always breakfast. / I always have breakfast. 答案：**I always have breakfast.**
+  - 解析：I always have breakfast. 意思是“我总是吃早饭。”。考点：always 总是，放在实义动词前　来源：Unit 1 · 情景交际
+- g5t1-sc-026：朋友想往茶里加三茶匙糖，你劝他，你说：（图：茶匙、茶） 选项：Three teaspoons of sugar, please. / One teaspoon of sugar is enough. / Sugar is good for your teeth. 答案：**One teaspoon of sugar is enough.**
+  - 解析：One teaspoon of sugar is enough. 意思是“一茶匙糖就够了。”。考点：a teaspoon of sugar 一茶匙糖；enough 足够　来源：Unit 1 · 情景交际
+- g5t1-sc-027：你在商店想买一瓶水，你说：（图：商店、水） 选项：A bottle of water, please. / A plate of water, please. / A big bottle of cola, please. 答案：**A bottle of water, please.**
+  - 解析：A bottle of water, please. 意思是“请给我一瓶水。”。考点：a bottle of … 一瓶……　来源：Unit 1 · 情景交际
+- g5t1-sc-028：你建议朋友别拿薯条当零食，改吃水果，你说：（图：苹果、香蕉） 选项：Have some snacks for fruit. / Have some fruit for a snack. / Have some chips for a snack. 答案：**Have some fruit for a snack.**
+  - 解析：Have some fruit for a snack. 意思是“吃些水果当零食吧。”。考点：snack 小吃，零食　来源：Unit 1 · 情景交际
+- g5t1-sc-029：问句选答语：What's your favourite food?（图：面条） 选项：My favourite food is noodles. / It's on the plate. / I'm fine, thank you. And you? 答案：**My favourite food is noodles.**
+  - 解析：My favourite food is noodles. 意思是“我最喜欢的食物是面条。”。考点：What's your favourite …? 用 My favourite … is … 回答　来源：Unit 1 · 情景交际
+- g5t1-sc-030：问句选答语：Why are you sleepy?（图：犯困） 选项：Yes, I am. / Because I eat healthy food. / Because I go to bed late. 答案：**Because I go to bed late.**
+  - 解析：Because I go to bed late. 意思是“因为我睡得晚。”。考点：Why …? 用 Because … 回答　来源：Unit 1 · 情景交际
+- g5t1-sc-031：同学把废纸扔在地上，你劝他，你说：（图：纸、禁止乱扔垃圾） 选项：It's on the ground. / Don't throw waste on the ground. / Please throw it on the ground here. 答案：**Don't throw waste on the ground.**
+  - 解析：Don't throw waste on the ground. 意思是“不要把垃圾扔在地上。”。考点：Don't + 动词原形 表示劝阻；throw 扔，waste 废弃物　来源：Unit 2 · 情景交际
+- g5t1-sc-032：你看到水龙头一直开着，你说：（图：水龙头、水） 选项：Let's play with the water. / Please turn on the water. / Please turn off the water. 答案：**Please turn off the water.**
+  - 解析：Please turn off the water. 意思是“请把水关掉。”。考点：turn off 关掉；save water 节约用水　来源：Unit 2 · 情景交际
+- g5t1-sc-033：放学离开教室时灯还亮着，你说：（图：灯、学校） 选项：Turn off the lights, please. / Take off the lights, please. / Turn on the lights, please. 答案：**Turn off the lights, please.**
+  - 解析：Turn off the lights, please. 意思是“请关灯。”。考点：turn off 关（电器）；take off 脱下，拿掉　来源：Unit 2 · 情景交际
+- g5t1-sc-034：你想告诉朋友塑料瓶可以回收，你说：（图：回收标志、塑料瓶） 选项：We can recycle plastic bottles. / We can throw plastic bottles into the river. / We can't recycle plastic bottles. 答案：**We can recycle plastic bottles.**
+  - 解析：We can recycle plastic bottles. 意思是“我们可以回收塑料瓶。”。考点：recycle 回收利用；plastic 塑料的　来源：Unit 2 · 情景交际
+- g5t1-sc-035：你想说“旧报纸可以变成新纸”，你说：（图：报纸、箭头、纸） 选项：Old newspapers can take off new paper. / Old newspapers can turn into new paper. / Old newspapers can turn off the new lights. 答案：**Old newspapers can turn into new paper.**
+  - 解析：Old newspapers can turn into new paper. 意思是“旧报纸可以变成新纸。”。考点：turn into 变成　来源：Unit 2 · 情景交际
+- g5t1-sc-036：同学想扔掉一个旧盒子，你觉得它还能用，你说：（图：纸箱） 选项：It's a box. Goodbye. / Throw it away. It's not useful any more. / Don't throw it away. It's still useful. 答案：**Don't throw it away. It's still useful.**
+  - 解析：Don't throw it away. It's still useful. 意思是“别扔掉，它还有用。”。考点：useful 有用的　来源：Unit 2 · 情景交际
+- g5t1-sc-037：你建议大家骑自行车上学，你说：（图：自行车、学校） 选项：Let's ride a car to school. / Let's drive bikes to the moon. / Let's ride bikes to school. 答案：**Let's ride bikes to school.**
+  - 解析：Let's ride bikes to school. 意思是“我们骑自行车上学吧。”。考点：ride a bike 骑自行车，是绿色出行　来源：Unit 2 · 情景交际
+- g5t1-sc-038：你想问“我们能做些什么来节约用水？”，你说：（图：水、问号） 选项：What can we do to save water? / Where can we swim in the water? / What can we do with water? 答案：**What can we do to save water?**
+  - 解析：What can we do to save water? 意思是“我们能做些什么来节约用水？”。考点：What can we do to …? 我们能做什么来……？　来源：Unit 2 · 情景交际
+- g5t1-sc-039：问句选答语：What can we do to save paper?（图：纸） 选项：Yes, we can. / We can use both sides of the paper. / We can throw the paper into the river. 答案：**We can use both sides of the paper.**
+  - 解析：We can use both sides of the paper. 意思是“我们可以使用纸的两面。”。考点：save paper 节约用纸　来源：Unit 2 · 情景交际
+- g5t1-sc-040：公共汽车上，你给老奶奶让座，你说：（图：公共汽车、老奶奶、座位） 选项：Please take off my seat. / Please take my seat. / This is my seat. Go away. 答案：**Please take my seat.**
+  - 解析：Please take my seat. 意思是“请坐我的座位。”。考点：seat 座位；take my seat 坐我的座位　来源：Unit 2 · 情景交际
+- g5t1-sc-041：进活动室前，老师让大家把鞋脱掉，老师说：（图：鞋、门） 选项：Please take off your shoes. / Please take your shoes into. / Please turn off your shoes. 答案：**Please take off your shoes.**
+  - 解析：Please take off your shoes. 意思是“请把鞋脱掉。”。考点：take off 脱下，拿掉　来源：Unit 2 · 情景交际
+- g5t1-sc-042：你给朋友写信，结尾署名前写：（图：信） 选项：Hello, Amy! / Dear Amy, / Yours, Amy 答案：**Yours, Amy**
+  - 解析：Yours, Amy 意思是“你真挚的，埃米”。考点：Yours 用于书信结尾，后面写自己的名字　来源：Unit 2 · 情景交际
+- g5t1-sc-043：你想说“我们每个人都能出一份力”，你说：（图：女孩、男孩、女士） 选项：Each of us can't help. / Each of us can help. / Each us can help. 答案：**Each of us can help.**
+  - 解析：Each of us can help. 意思是“我们每个人都能帮忙。”。考点：each 每个，各；each of us 我们每个人　来源：Unit 2 · 情景交际
+- g5t1-sc-044：你想说“塑料袋对地球不好”，你说：（图：购物袋、地球） 选项：Plastic bags are bad for the earth. / Plastic bags are on the earth. / Plastic bags are good for the earth. 答案：**Plastic bags are bad for the earth.**
+  - 解析：Plastic bags are bad for the earth. 意思是“塑料袋对地球不好。”。考点：be bad for 对……有害　来源：Unit 2 · 情景交际
+- g5t1-sc-045：妈妈去商店购物，你提醒她自带购物袋，你说：（图：商店、购物袋） 选项：Take a new plastic bag every time. / Take the shop to your bag. / Take your own bag to the shop. 答案：**Take your own bag to the shop.**
+  - 解析：Take your own bag to the shop. 意思是“带上自己的袋子去商店。”。考点：shop 商店；自带购物袋是绿色生活　来源：Unit 2 · 情景交际
+- g5t1-sc-046：你想告诉同学金属罐也可以回收，你说：（图：金属罐、回收标志） 选项：We can't recycle metal. / We can recycle metal cans too. / We can eat metal cans for dinner too. 答案：**We can recycle metal cans too.**
+  - 解析：We can recycle metal cans too. 意思是“我们也可以回收金属罐。”。考点：metal 金属；recycle 回收利用　来源：Unit 2 · 情景交际
+- g5t1-sc-047：你想说“地球是我们的家”，你说：（图：地球、家） 选项：The earth is our home. / The earth is our school. / Our home is the moon. 答案：**The earth is our home.**
+  - 解析：The earth is our home. 意思是“地球是我们的家。”。考点：爱护地球，过绿色生活　来源：Unit 2 · 情景交际
+- g5t1-sc-048：问句选答语：How do you go to school?（图：走路、学校） 选项：Yes, I do. / I go to school at seven. / I walk to school. 答案：**I walk to school.**
+  - 解析：I walk to school. 意思是“我走路上学。”。考点：How do you go to …? 问交通方式　来源：Unit 2 · 情景交际
+- g5t1-sc-049：你看到小朋友往河里扔瓶子，你说：（图：河水、禁止乱扔垃圾） 选项：Don't throw bottles into the river. / Throw your bottles into the river, please. / Let's swim in the bottles. 答案：**Don't throw bottles into the river.**
+  - 解析：Don't throw bottles into the river. 意思是“不要往河里扔瓶子。”。考点：Don't + 动词原形；throw … into … 把……扔进……　来源：Unit 2 · 情景交际
+- g5t1-sc-050：你倡议大家从今天开始绿色生活，你说：（图：幼苗） 选项：Let's paint our life green. / Let's start a green life today. / Let's eat a green apple today. 答案：**Let's start a green life today.**
+  - 解析：Let's start a green life today. 意思是“我们今天就开始绿色生活吧。”。考点：a green life 绿色（环保低碳的）生活，green 不只是“绿色的”　来源：Unit 2 · 情景交际
+- g5t1-sc-051：植树节到了，你提议去种树，你说：（图：树、幼苗） 选项：Let's climb trees. / Let's plant bikes. / Let's plant trees. 答案：**Let's plant trees.**
+  - 解析：Let's plant trees. 意思是“我们去种树吧。”。考点：plant trees 种树　来源：Unit 2 · 情景交际
+- g5t1-sc-052：回收纸箱前要先压扁，你说：（图：纸箱） 选项：Make the boxes big, please. / Make the boxes flat, please. / Make the boxes wet, please. 答案：**Make the boxes flat, please.**
+  - 解析：Make the boxes flat, please. 意思是“请把箱子压扁。”。考点：flat 平的　来源：Unit 2 · 情景交际
+- g5t1-sc-053：问句选答语：Is this bottle plastic?（图：塑料瓶） 选项：Yes, it is. It's a plastic bottle. / Yes, it does. / No, I'm not. 答案：**Yes, it is. It's a plastic bottle.**
+  - 解析：Yes, it is. It's a plastic bottle. 意思是“是的，这是一个塑料瓶。”。考点：Is this …? 用 Yes, it is. / No, it isn't. 回答　来源：Unit 2 · 情景交际
+- g5t1-sc-054：你想告诉大家“旧东西也可以很有用”，你说： 选项：Old things are always waste. / Useful things can be old bags. / Old things can be useful. 答案：**Old things can be useful.**
+  - 解析：Old things can be useful. 意思是“旧东西也可以很有用。”。考点：useful 有用的　来源：Unit 2 · 情景交际
+- g5t1-sc-055：妈妈每天开车去附近的商店，你建议走路去，你说：（图：走路、商店） 选项：Let's walk to the shop. / Let's drive to the shop every day. / Let's walk to the moon. 答案：**Let's walk to the shop.**
+  - 解析：Let's walk to the shop. 意思是“我们走路去商店吧。”。考点：walk to … 步行去……，绿色出行　来源：Unit 2 · 情景交际
+- g5t1-sc-056：同学把空瓶放在草地上，你请他扔进垃圾桶，你说：（图：垃圾桶） 选项：Please throw it on the grass. / Please put it in the bin. / Please put it in your bag. 答案：**Please put it in the bin.**
+  - 解析：Please put it in the bin. 意思是“请把它放进垃圾桶。”。考点：put … in … 把……放进……　来源：Unit 2 · 情景交际
+- g5t1-sc-057：你用旧报纸做了一顶帽子，朋友问 What's this? 你说：（图：报纸、帽子） 选项：It's a metal hat. / It's a hat shop. / It's a newspaper hat. 答案：**It's a newspaper hat.**
+  - 解析：It's a newspaper hat. 意思是“这是一顶报纸帽子。”。考点：newspaper 报纸；旧物可以再利用　来源：Unit 2 · 情景交际
+- g5t1-sc-058：问句选答语：Can we recycle paper?（图：纸、回收标志） 选项：No, it isn't. / Yes, we can. / Yes, we are. 答案：**Yes, we can.**
+  - 解析：Yes, we can. 意思是“是的，可以。”。考点：Can we …? 用 Yes, we can. / No, we can't. 回答　来源：Unit 2 · 情景交际
+- g5t1-sc-059：你想说“我们不应该用太多塑料袋”，你说：（图：购物袋、购物袋、购物袋） 选项：We should throw plastic bags. / We should use more and more plastic bags. / We shouldn't use too many plastic bags. 答案：**We shouldn't use too many plastic bags.**
+  - 解析：We shouldn't use too many plastic bags. 意思是“我们不应该用太多塑料袋。”。考点：shouldn't 不应该；too many + 可数名词复数　来源：Unit 2 · 情景交际
+- g5t1-sc-060：你想说“青蛙可以生活在陆地上，也可以生活在水里”，你说：（图：青蛙、河边） 选项：Frogs can live on land and in water. / Frogs can fly in the sky. / Frogs can live on the moon and in space. 答案：**Frogs can live on land and in water.**
+  - 解析：Frogs can live on land and in water. 意思是“青蛙可以生活在陆地上和水里。”。考点：land 陆地；on land 在陆地上　来源：Unit 2 · 情景交际
+- g5t1-sc-061：你想说“我和我的朋友都喜欢音乐”，你说：（图：一对朋友、音乐） 选项：My friend and I like both music. / My friend and I both likes music. / My friend and I both like music. 答案：**My friend and I both like music.**
+  - 解析：My friend and I both like music. 意思是“我和我的朋友都喜欢音乐。”。考点：both 两个都，放在实义动词前　来源：Unit 3 · 情景交际
+- g5t1-sc-062：朋友看起来不开心，你问他，你说：（图：难过） 选项：Are you funny? / Why are you unhappy? / Why are you happy? 答案：**Why are you unhappy?**
+  - 解析：Why are you unhappy? 意思是“你为什么不开心？”。考点：unhappy 不开心的；Why …? 为什么……？　来源：Unit 3 · 情景交际
+- g5t1-sc-063：朋友讲了一个笑话，大家都笑了，你说：（图：大笑） 选项：You're so funny! / You're so sleepy! / You're so unhappy! 答案：**You're so funny!**
+  - 解析：You're so funny! 意思是“你真有趣！”。考点：funny 有趣的，好笑的　来源：Unit 3 · 情景交际
+- g5t1-sc-064：你想介绍你的朋友很有音乐天赋，你说：（图：女孩、钢琴、唱歌） 选项：She's very musical. / She can't sing at all. / She's very sleepy today. 答案：**She's very musical.**
+  - 解析：She's very musical. 意思是“她很有音乐天赋。”。考点：musical 擅长音乐的　来源：Unit 3 · 情景交际
+- g5t1-sc-065：你和朋友很不一样，但还是好朋友，你说：（图：男孩、女孩） 选项：We are the same, but we are good friends. / We are very different, so we aren't friends now. / We are different, but we are good friends. 答案：**We are different, but we are good friends.**
+  - 解析：We are different, but we are good friends. 意思是“我们很不一样，但我们是好朋友。”。考点：different 不同的；but 但是　来源：Unit 3 · 情景交际
+- g5t1-sc-066：你和朋友有很多相同的地方，你说：（图：男孩、男孩） 选项：We are very sleepy. / We are very similar. / We are very different. 答案：**We are very similar.**
+  - 解析：We are very similar. 意思是“我们很相似。”。考点：similar 相似的，反义词是 different　来源：Unit 3 · 情景交际
+- g5t1-sc-067：问句选答语：What do you like doing together?（图：足球） 选项：We like playing football together. / Yes, we do. / We like football shoes and football shirts. 答案：**We like playing football together.**
+  - 解析：We like playing football together. 意思是“我们喜欢一起踢足球。”。考点：like doing 喜欢做某事；together 一起　来源：Unit 3 · 情景交际
+- g5t1-sc-068：你想邀请朋友周末一起看书，你说：（图：书） 选项：Let's read books alone. / Let's reads books together this weekend. / Let's read books together this weekend. 答案：**Let's read books together this weekend.**
+  - 解析：Let's read books together this weekend. 意思是“这个周末我们一起看书吧。”。考点：Let's + 动词原形；together 一起　来源：Unit 3 · 情景交际
+- g5t1-sc-069：你想知道怎样才能有一个幸福的家，你问：（图：钥匙、一家人） 选项：What's the family? / What's the key to a happy family? / Where's the key to my home? 答案：**What's the key to a happy family?**
+  - 解析：What's the key to a happy family? 意思是“幸福家庭的关键是什么？”。考点：key 关键（也有“钥匙”的意思）　来源：Unit 3 · 情景交际
+- g5t1-sc-070：朋友问你交友的秘诀，你说：（图：握手） 选项：Never talk to your friends about problems. / Talk and don't listen. / Talk openly and listen to each other. 答案：**Talk openly and listen to each other.**
+  - 解析：Talk openly and listen to each other. 意思是“坦诚交谈，互相倾听。”。考点：openly 坦诚地，修饰动词 talk　来源：Unit 3 · 情景交际
+- g5t1-sc-071：你很想养一只兔子，你说：（图：兔子） 选项：I want to have a rabbit. / I want to be a rabbit. / I want to have a robot. 答案：**I want to have a rabbit.**
+  - 解析：I want to have a rabbit. 意思是“我想养一只兔子。”。考点：rabbit 兔子；want to + 动词原形　来源：Unit 3 · 情景交际
+- g5t1-sc-072：朋友和同学吵架了，你给他一个建议，你说：（图：握手） 选项：Here's a tip: be angry. / Here's a tip: say sorry first. / Here's a tip: never say sorry. 答案：**Here's a tip: say sorry first.**
+  - 解析：Here's a tip: say sorry first. 意思是“给你一个建议：先说对不起。”。考点：tip 窍门，建议　来源：Unit 3 · 情景交际
+- g5t1-sc-073：你和朋友吵架后想和好，你说：（图：握手） 选项：I'm sorry. Let's fight again. / I'm sorry. Let's be friends again. / Thank you. Goodbye. 答案：**I'm sorry. Let's be friends again.**
+  - 解析：I'm sorry. Let's be friends again. 意思是“对不起，我们和好吧。”。考点：道歉用 I'm sorry.；Let's be friends. 我们做朋友吧　来源：Unit 3 · 情景交际
+- g5t1-sc-074：你想说“我和姐姐都喜欢兔子”，你说：（图：女孩、女孩、兔子） 选项：My sister and I both like rabbits. / My sister and I both likes rabbits. / My sister and I like both rabbit. 答案：**My sister and I both like rabbits.**
+  - 解析：My sister and I both like rabbits. 意思是“我和姐姐都喜欢兔子。”。考点：both 放在实义动词前；喜欢一类东西用复数　来源：Unit 3 · 情景交际
+- g5t1-sc-075：问句选答语：How are you and your friend different?（图：女孩、足球、音乐） 选项：We are both good friends. / Yes, we are different. / She likes sports, but I like music. 答案：**She likes sports, but I like music.**
+  - 解析：She likes sports, but I like music. 意思是“她喜欢运动，而我喜欢音乐。”。考点：说不同点用 … but …　来源：Unit 3 · 情景交际
+- g5t1-sc-076：你想说“和家人在一起我很开心”，你说：（图：一家人、笑脸） 选项：I'm unhappy with my family. / My family is a happy. / I'm happy with my family. 答案：**I'm happy with my family.**
+  - 解析：I'm happy with my family. 意思是“和家人在一起我很开心。”。考点：happy together 在一起很快乐　来源：Unit 3 · 情景交际
+- g5t1-sc-077：你和朋友想安排周末一起做什么，你说：（图：日历） 选项：Let's play a plan in the weekend, please. / Let's make a plan for the weekend. / Let's make a cake for the plan. 答案：**Let's make a plan for the weekend.**
+  - 解析：Let's make a plan for the weekend. 意思是“我们给周末订个计划吧。”。考点：make a plan 制订计划　来源：Unit 3 · 情景交际
+- g5t1-sc-078：问句选答语：Do you and your friend like the same things? 选项：Yes, we both like drawing. / No, he is twelve. / Yes, we both likes drawing. 答案：**Yes, we both like drawing.**
+  - 解析：Yes, we both like drawing. 意思是“是的，我们俩都喜欢画画。”。考点：both 两个都；both 后的动词用原形　来源：Unit 3 · 情景交际
+- g5t1-sc-079：你想说“我的爸爸妈妈都是老师”，你说：（图：爸爸、女士、学校） 选项：My parent are teachers. / My parents are both teachers. / My parents is both teachers. 答案：**My parents are both teachers.**
+  - 解析：My parents are both teachers. 意思是“我的父母都是老师。”。考点：parent 父亲或母亲，parents 父母；both 放在 be 动词后　来源：Unit 3 · 情景交际
+- g5t1-sc-080：你难过时朋友一直陪着你，你说：（图：握手） 选项：You're a bad friend. Thank you! / You're welcome. / You're a good friend. Thank you! 答案：**You're a good friend. Thank you!**
+  - 解析：You're a good friend. Thank you! 意思是“你是我的好朋友，谢谢你！”。考点：friendship 友谊；向朋友道谢　来源：Unit 3 · 情景交际
+- g5t1-sc-081：朋友说 I'm unhappy. My rabbit is ill. 你安慰他，你说：（图：兔子、生病） 选项：I'm sorry to hear that. / That's great! / Me too. I'm happy. 答案：**I'm sorry to hear that.**
+  - 解析：I'm sorry to hear that. 意思是“听到这个消息我很难过。”。考点：听到坏消息时说 I'm sorry to hear that.　来源：Unit 3 · 情景交际
+- g5t1-sc-082：你想和朋友一起去公园，你说： 选项：Let's goes to the park. / Let's go to the park together. / Let's go to the park alone, without you. 答案：**Let's go to the park together.**
+  - 解析：Let's go to the park together. 意思是“我们一起去公园吧。”。考点：together 一起；Let's + 动词原形　来源：Unit 3 · 情景交际
+- g5t1-sc-083：问句选答语：What do you and your parents do together?（图：一家人、走路） 选项：We often go for a walk together. / They're my parents. / We often goes for a walk together. 答案：**We often go for a walk together.**
+  - 解析：We often go for a walk together. 意思是“我们经常一起散步。”。考点：often 经常；together 一起　来源：Unit 3 · 情景交际
+- g5t1-sc-084：你想说“友谊很重要”，你说：（图：握手） 选项：Friendship is boring. / Friendship is a ship. / Friendship is important. 答案：**Friendship is important.**
+  - 解析：Friendship is important. 意思是“友谊很重要。”。考点：friendship 友谊　来源：Unit 3 · 情景交际
+- g5t1-sc-085：朋友问 Can I use your ruler? 你很乐意，你说：（图：尺子） 选项：Yes, I am. / No. It's my ruler. Go away. / Sure. Here you are. 答案：**Sure. Here you are.**
+  - 解析：Sure. Here you are. 意思是“当然，给你。”。考点：朋友之间要乐于分享；递东西说 Here you are.　来源：Unit 3 · 情景交际
+- g5t1-sc-086：你发现两只兔子长得很像，你说：（图：兔子、兔子） 选项：The two rabbits are similar. / The two rabbits are different. / The two rabbit is similar. 答案：**The two rabbits are similar.**
+  - 解析：The two rabbits are similar. 意思是“这两只兔子很像。”。考点：similar 相似的　来源：Unit 3 · 情景交际
+- g5t1-sc-087：你想说“我们之间有一个不同点”，你说： 选项：There are no friends between us. / There is one difference between us. / There is one different between us. 答案：**There is one difference between us.**
+  - 解析：There is one difference between us. 意思是“我们之间有一个不同点。”。考点：difference 名词“不同点”，different 形容词“不同的”　来源：Unit 3 · 情景交际
+- g5t1-sc-088：问句选答语：Why are you happy today?（图：笑脸） 选项：Because my best friend is here. / Yes, I'm happy. / Because I'm very unhappy today. 答案：**Because my best friend is here.**
+  - 解析：Because my best friend is here. 意思是“因为我最好的朋友来了。”。考点：Why …? 用 Because … 回答　来源：Unit 3 · 情景交际
+- g5t1-sc-089：你和朋友合作完成了一幅大画，你说：（图：画画） 选项：We make a great problem! / We make a great team! / You are not my friend. 答案：**We make a great team!**
+  - 解析：We make a great team! 意思是“我们真是一个很棒的团队！”。考点：合作才快乐：Happy together!　来源：Unit 3 · 情景交际
+- g5t1-sc-090：你想说“我和朋友都很有趣”，你说：（图：男孩、女孩、大笑） 选项：We are funny both. / We both is funny. / We are both funny. 答案：**We are both funny.**
+  - 解析：We are both funny. 意思是“我们俩都很有趣。”。考点：both 放在 be 动词之后　来源：Unit 3 · 情景交际
+- g5t1-sc-091：你想说“我的目标是每天跑步”，你说：（图：目标、跑步） 选项：My goal is to run every day. / My goal is to running every day. / My goal is late for school. 答案：**My goal is to run every day.**
+  - 解析：My goal is to run every day. 意思是“我的目标是每天跑步。”。考点：My goal is to + 动词原形（我的目标是……）　来源：Unit 4 · 情景交际
+- g5t1-sc-092：同学问 What's your goal for October? 你回答：（图：书） 选项：It's in October, not November. / I want to read five books. / Yes, it's my goal. 答案：**I want to read five books.**
+  - 解析：I want to read five books. 意思是“我想读五本书。”。考点：October 十月；want to + 动词原形　来源：Unit 4 · 情景交际
+- g5t1-sc-093：朋友经常迟到，你建议他早点起床，你说：（图：闹钟、学校） 选项：You should get up late. / You should be late for school. / You should get up early. 答案：**You should get up early.**
+  - 解析：You should get up early. 意思是“你应该早点起床。”。考点：be late for school 上学迟到　来源：Unit 4 · 情景交际
+- g5t1-sc-094：快七点半了你还在慢慢吃早饭，妈妈催你，她说：（图：闹钟、跑步） 选项：Hurry up! It's seven thirty. / Go to bed now. / Slow down! You have time. 答案：**Hurry up! It's seven thirty.**
+  - 解析：Hurry up! It's seven thirty. 意思是“快点！七点半了。”。考点：hurry up 赶快　来源：Unit 4 · 情景交际
+- g5t1-sc-095：你想说“我们应该健康地饮食”，你说：（图：西兰花、苹果） 选项：We should eat heavy. / We should eat healthily. / We should eat health. 答案：**We should eat healthily.**
+  - 解析：We should eat healthily. 意思是“我们应该健康饮食。”。考点：healthily 健康地，副词修饰动词 eat　来源：Unit 4 · 情景交际
+- g5t1-sc-096：你想在班里做一个调查，你说：（图：调查表） 选项：Let's be late for our class together. / Let's sell our class. / Let's do a survey in our class. 答案：**Let's do a survey in our class.**
+  - 解析：Let's do a survey in our class. 意思是“我们在班里做个调查吧。”。考点：do a survey 做调查　来源：Unit 4 · 情景交际
+- g5t1-sc-097：问句选答语：Do you exercise every day?（图：跑步） 选项：No, I'm not. / Yes, I am. / Yes, I do. I run every morning. 答案：**Yes, I do. I run every morning.**
+  - 解析：Yes, I do. I run every morning. 意思是“是的，我每天早上跑步。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答　来源：Unit 4 · 情景交际
+- g5t1-sc-098：你明天要考试，朋友说 Good luck with your test! 你说：（图：试卷、幸运草） 选项：Thank you! / Yes, I am. / You're welcome. 答案：**Thank you!**
+  - 解析：Thank you! 意思是“谢谢！”。考点：别人祝福你时回答 Thank you.　来源：Unit 4 · 情景交际
+- g5t1-sc-099：你去药店给奶奶买药，你说：（图：药、商店） 选项：I want to sell some medicine. / I want to buy some medicine. / I want to be some medicine. 答案：**I want to buy some medicine.**
+  - 解析：I want to buy some medicine. 意思是“我想买些药。”。考点：buy 买；sell 卖　来源：Unit 4 · 情景交际
+- g5t1-sc-100：你想知道这家商店卖不卖铅笔，你问：（图：铅笔、商店） 选项：Do you buy pencils here? / Do you sell pencils here? / Are you pencils here? 答案：**Do you sell pencils here?**
+  - 解析：Do you sell pencils here? 意思是“这里卖铅笔吗？”。考点：sell 卖；buy 买　来源：Unit 4 · 情景交际
+- g5t1-sc-101：你很害怕考试，朋友安慰你，他说：（图：害怕、加油） 选项：Don't be late. Hurry! / Be afraid. You can't do it, I think. / Don't be afraid. You can do it! 答案：**Don't be afraid. You can do it!**
+  - 解析：Don't be afraid. You can do it! 意思是“别害怕，你能行！”。考点：Don't be afraid. 别害怕　来源：Unit 4 · 情景交际
+- g5t1-sc-102：你看了一场精彩的足球比赛，你说：（图：足球、奖杯） 选项：What a great match! / What a late match! / What a great medicine! 答案：**What a great match!**
+  - 解析：What a great match! 意思是“多么精彩的比赛啊！”。考点：match 比赛　来源：Unit 4 · 情景交际
+- g5t1-sc-103：你想说“我想在比赛中创造新纪录”，你说：（图：金牌） 选项：I want to sell a new record. / I want to be late for the football match. / I want to set a new record in the match. 答案：**I want to set a new record in the match.**
+  - 解析：I want to set a new record in the match. 意思是“我想在比赛中创造新纪录。”。考点：set a record 创造纪录　来源：Unit 4 · 情景交际
+- g5t1-sc-104：问句选答语：What's your goal this year?（图：游泳） 选项：It's my goal. / I want to swim better. / Yes, I want. 答案：**I want to swim better.**
+  - 解析：I want to swim better. 意思是“我想游得更好。”。考点：want to + 动词原形 说目标　来源：Unit 4 · 情景交际
+- g5t1-sc-105：你想说“我睡觉前读书”，你说：（图：书、床） 选项：I read before I go to bed. / I read before go to bed. / I read after I sleep. 答案：**I read before I go to bed.**
+  - 解析：I read before I go to bed. 意思是“我睡觉前读书。”。考点：before 在……以前　来源：Unit 4 · 情景交际
+- g5t1-sc-106：你提醒弟弟饭前洗手，你说：（图：双手、米饭） 选项：Don't wash your hands. / Wash your meals before hands. / Wash your hands before meals. 答案：**Wash your hands before meals.**
+  - 解析：Wash your hands before meals. 意思是“饭前要洗手。”。考点：before meals 饭前　来源：Unit 4 · 情景交际
+- g5t1-sc-107：朋友每天喝很多可乐，你建议他，你说：（图：可乐、水） 选项：You shouldn't drink water. / You should drink more water. / You should drink more cola every day. 答案：**You should drink more water.**
+  - 解析：You should drink more water. 意思是“你应该多喝水。”。考点：drink 喝；You should … 提建议　来源：Unit 4 · 情景交际
+- g5t1-sc-108：老师让大家把句子补充完整，老师说：（图：试卷） 选项：Please complete the sentences. / Please sell the sentences. / Please complete the match. 答案：**Please complete the sentences.**
+  - 解析：Please complete the sentences. 意思是“请把句子补充完整。”。考点：complete 使完整；complete the sentences 补全句子　来源：Unit 4 · 情景交际
+- g5t1-sc-109：你想说“我们十一月有运动会”，你说：（图：日历、奖牌） 选项：We have a sports day in November. / We have a sports day on November. / We have a sports day at November. 答案：**We have a sports day in November.**
+  - 解析：We have a sports day in November. 意思是“我们十一月有运动会。”。考点：在某月用 in：in November　来源：Unit 4 · 情景交际
+- g5t1-sc-110：同学问 Are you afraid of the dark? 你一点也不怕，你说：（图：黑夜） 选项：No, I don't. / Yes, I'm not. / No, I'm not. 答案：**No, I'm not.**
+  - 解析：No, I'm not. 意思是“不，我不怕。”。考点：Are you …? 用 Yes, I am. / No, I'm not. 回答　来源：Unit 4 · 情景交际
+- g5t1-sc-111：你想说“我想成为更好的自己”，你说：（图：星星） 选项：I want to be a bad me. / I want to be a better me. / I want a better meat. 答案：**I want to be a better me.**
+  - 解析：I want to be a better me. 意思是“我想成为更好的自己。”。考点：a better me 更好的自己　来源：Unit 4 · 情景交际
+- g5t1-sc-112：你想鼓励朋友多运动，你说：（图：跑步） 选项：Exercise is a sentence. / Exercise is good for you. / Exercise is bad for you. 答案：**Exercise is good for you.**
+  - 解析：Exercise is good for you. 意思是“运动对你有好处。”。考点：exercise 运动，锻炼　来源：Unit 4 · 情景交际
+- g5t1-sc-113：上课铃响了，你和同学还在操场上，你说：（图：铃、学校） 选项：Slow down! Let's go to the shop first. / Hurry! Let's go home. / Hurry! Let's go to the classroom. 答案：**Hurry! Let's go to the classroom.**
+  - 解析：Hurry! Let's go to the classroom. 意思是“快！我们回教室吧。”。考点：hurry 赶紧；classroom 教室　来源：Unit 4 · 情景交际
+- g5t1-sc-114：老师问 Why are you late? 你说：（图：自行车） 选项：Sorry, my bike is broken. / Because I'm early every day. / Yes, I'm late. 答案：**Sorry, my bike is broken.**
+  - 解析：Sorry, my bike is broken. 意思是“对不起，我的自行车坏了。”。考点：迟到时先说 Sorry，再说明原因　来源：Unit 4 · 情景交际
+- g5t1-sc-115：你想说“我每天十点前睡觉”，你说：（图：床） 选项：I go to bed before ten every days. / I go bed before ten. / I go to bed before ten every day. 答案：**I go to bed before ten every day.**
+  - 解析：I go to bed before ten every day. 意思是“我每天十点前睡觉。”。考点：before 在……以前　来源：Unit 4 · 情景交际
+- g5t1-sc-116：比赛输了，你不灰心，你说：（图：加油） 选项：It's OK. I can sell it. / It's OK. I can try again next time. / I'm afraid. I don't want to try again. 答案：**It's OK. I can try again next time.**
+  - 解析：It's OK. I can try again next time. 意思是“没关系，我下次可以再试试。”。考点：遇到失败要积极面对　来源：Unit 4 · 情景交际
+- g5t1-sc-117：你想问调查里最受欢迎的运动是什么，你说：（图：调查结果） 选项：What's the top sport in the survey? / Who is the survey? / Where's the top sport? 答案：**What's the top sport in the survey?**
+  - 解析：What's the top sport in the survey? 意思是“调查里排第一的运动是什么？”。考点：top 最高的，排第一的；survey 调查　来源：Unit 4 · 情景交际
+- g5t1-sc-118：朋友说 I always eat too much candy. 你建议他，你说：（图：糖果） 选项：You should eat more candy. / You shouldn't change. / You should make a change. 答案：**You should make a change.**
+  - 解析：You should make a change. 意思是“你应该做出改变。”。考点：change 变化，改变　来源：Unit 4 · 情景交际
+- g5t1-sc-119：问句选答语：What do you want to buy?（图：笔记本） 选项：I want to buy a new notebook. / I want to sell it to the shop. / Yes, I want. 答案：**I want to buy a new notebook.**
+  - 解析：I want to buy a new notebook. 意思是“我想买一个新笔记本。”。考点：want to buy … 想买……　来源：Unit 4 · 情景交际
+- g5t1-sc-120：你想说“我上学从不迟到”，你说：（图：学校） 选项：I never late for school. / I'm never late for school. / I'm always late for school. 答案：**I'm never late for school.**
+  - 解析：I'm never late for school. 意思是“我上学从不迟到。”。考点：never 从不；be late for school 上学迟到　来源：Unit 4 · 情景交际
+- g5t1-sc-121：你想说“将来我会当一名医生”，你说：（图：医生） 选项：I will a doctor in the future. / I will be a doctor in the future. / I am a doctor now. 答案：**I will be a doctor in the future.**
+  - 解析：I will be a doctor in the future. 意思是“将来我会当一名医生。”。考点：will + 动词原形 表示将来；in the future 将来　来源：Unit 5 · 情景交际
+- g5t1-sc-122：问句选答语：What will you be in the future?（图：老师） 选项：I am eleven. / Yes, I will. / I will be a teacher. 答案：**I will be a teacher.**
+  - 解析：I will be a teacher. 意思是“我会当一名老师。”。考点：What will you be …? 用 I will be … 回答　来源：Unit 5 · 情景交际
+- g5t1-sc-123：问句选答语：Will robots do our homework?（图：机器人、试卷） 选项：No, they won't. / No, they don't. / Yes, they do. 答案：**No, they won't.**
+  - 解析：No, they won't. 意思是“不，它们不会。”。考点：Will …? 用 Yes, … will. / No, … won't. 回答　来源：Unit 5 · 情景交际
+- g5t1-sc-124：你想说“将来人们会在太空中生活”，你说：（图：太空、家） 选项：People will lives in space in the future. / People will live in space in the future. / People live in space now. 答案：**People will live in space in the future.**
+  - 解析：People will live in space in the future. 意思是“将来人们会在太空中生活。”。考点：will 后接动词原形；space 太空　来源：Unit 5 · 情景交际
+- g5t1-sc-125：你想说“将来汽车会飞”，你说：（图：汽车、云） 选项：Cars are fly in the future. / Cars will flies in the future. / Cars will fly in the future. 答案：**Cars will fly in the future.**
+  - 解析：Cars will fly in the future. 意思是“将来汽车会飞。”。考点：will + 动词原形　来源：Unit 5 · 情景交际
+- g5t1-sc-126：弟弟想去摸插座，你赶紧提醒他，你说：（图：危险标志、插座） 选项：Danger! Don't touch it. / Danger! Let's play with it. / Great! Touch it. 答案：**Danger! Don't touch it.**
+  - 解析：Danger! Don't touch it. 意思是“危险！别碰它。”。考点：danger 危险　来源：Unit 5 · 情景交际
+- g5t1-sc-127：你想说“将来我会有一只机器宠物”，你说：（图：机器人、小狗） 选项：I will a robot pet. / I will has a robot pet. / I will have a robot pet. 答案：**I will have a robot pet.**
+  - 解析：I will have a robot pet. 意思是“我将会有一只机器宠物。”。考点：pet 宠物；will + 动词原形　来源：Unit 5 · 情景交际
+- g5t1-sc-128：你想说“总有一天我会开车”，你说：（图：汽车） 选项：I will drive a car one day. / I drive a car every day. / I will drive a bike one day. 答案：**I will drive a car one day.**
+  - 解析：I will drive a car one day. 意思是“总有一天我会开车。”。考点：drive a car 开车；ride a bike 骑自行车　来源：Unit 5 · 情景交际
+- g5t1-sc-129：朋友问 Will you be a teacher? 你想当的是科学家，你说： 选项：Yes, I will. I will be a scientist. / No, I won't. I will be a scientist. / No, I don't. 答案：**No, I won't. I will be a scientist.**
+  - 解析：No, I won't. I will be a scientist. 意思是“不，我不会。我会当科学家。”。考点：No, I won't. 我不会；won't = will not　来源：Unit 5 · 情景交际
+- g5t1-sc-130：你想说“将来我们晚饭会吃药丸”，你说：（图：药、盘子） 选项：We will eat pies for dinner. / We will eat pills for dinner. / We will eats pills for dinner. 答案：**We will eat pills for dinner.**
+  - 解析：We will eat pills for dinner. 意思是“将来我们晚饭会吃药丸。”。考点：pill 药丸，pie 馅饼，注意区分　来源：Unit 5 · 情景交际
+- g5t1-sc-131：你想说“未来的房子会有玻璃墙”，你说：（图：家、闪亮） 选项：Houses will have glass water. / Houses will has glass walls. / Houses will have glass walls. 答案：**Houses will have glass walls.**
+  - 解析：Houses will have glass walls. 意思是“房子会有玻璃墙。”。考点：glass 玻璃　来源：Unit 5 · 情景交际
+- g5t1-sc-132：你祝朋友前途光明，你说：（图：星星） 选项：You will have a bright future! / You have a bright yesterday! / You will have a dark and sad future! 答案：**You will have a bright future!**
+  - 解析：You will have a bright future! 意思是“你会有光明的前途！”。考点：bright 光明的；future 未来　来源：Unit 5 · 情景交际
+- g5t1-sc-133：爷爷明年就一百岁了，你提议一起庆祝，你说：（图：爷爷、一百、生日蛋糕） 选项：Grandpa will be one hundred! Let's celebrate! / Grandpa will be one hundred! Let's be very sad. / Grandpa will be one hundred! Let's sell it. 答案：**Grandpa will be one hundred! Let's celebrate!**
+  - 解析：Grandpa will be one hundred! Let's celebrate! 意思是“爷爷要一百岁了！我们来庆祝吧！”。考点：hundred 一百；celebrate 庆祝　来源：Unit 5 · 情景交际
+- g5t1-sc-134：问句选答语：What will you do this weekend?（图：老奶奶） 选项：I visit my grandma yesterday. / Yes, I will. / I will visit my grandma. 答案：**I will visit my grandma.**
+  - 解析：I will visit my grandma. 意思是“我会去看望奶奶。”。考点：What will you do …? 用 I will … 回答　来源：Unit 5 · 情景交际
+- g5t1-sc-135：你想说“将来的食物会有各种形状”，你说：（图：菱形、三角形、饼干） 选项：Food will is in different shapes. / Food will be in different shapes. / Food will be different sheep. 答案：**Food will be in different shapes.**
+  - 解析：Food will be in different shapes. 意思是“食物会有各种不同的形状。”。考点：shape 形状　来源：Unit 5 · 情景交际
+- g5t1-sc-136：你想问“将来我们会住在月球上吗？”，你说：（图：月亮、问号） 选项：Will we live on the moon? / Do we will live on the moon? / Will we lives on the moon? 答案：**Will we live on the moon?**
+  - 解析：Will we live on the moon? 意思是“我们会住在月球上吗？”。考点：一般疑问句：Will + 主语 + 动词原形 …?　来源：Unit 5 · 情景交际
+- g5t1-sc-137：天气预报说明天下雨，你说：（图：下雨） 选项：It is rain tomorrow. / It will rains tomorrow. / It will rain tomorrow. 答案：**It will rain tomorrow.**
+  - 解析：It will rain tomorrow. 意思是“明天会下雨。”。考点：will + 动词原形；tomorrow 明天　来源：Unit 5 · 情景交际
+- g5t1-sc-138：问句选答语：Will cars fly in the future?（图：汽车、问号） 选项：Maybe they do. / Maybe they will. / Yes, they are. 答案：**Maybe they will.**
+  - 解析：Maybe they will. 意思是“也许会吧。”。考点：Will …? 不确定时可以说 Maybe they will.　来源：Unit 5 · 情景交际
+- g5t1-sc-139：你想提醒大家太空中有危险，你说：（图：太空、危险标志） 选项：Be careful! There's danger in space. / Be careful! There's dinner in space. / Don't be careful in space. 答案：**Be careful! There's danger in space.**
+  - 解析：Be careful! There's danger in space. 意思是“小心！太空中有危险。”。考点：danger 危险（名词）　来源：Unit 5 · 情景交际
+- g5t1-sc-140：你打算明天和爸爸去公园，你说：（图：爸爸、树） 选项：I go to the park with Dad yesterday. / I will go to the park with Dad tomorrow. / I will goes to the park with Dad tomorrow. 答案：**I will go to the park with Dad tomorrow.**
+  - 解析：I will go to the park with Dad tomorrow. 意思是“明天我会和爸爸去公园。”。考点：tomorrow 明天，用 will + 动词原形　来源：Unit 5 · 情景交际
+- g5t1-sc-141：你想说“机器人会在家里帮助我们”，你说：（图：机器人、家） 选项：Robots will helps us at home. / Robots won't at home. / Robots will help us at home. 答案：**Robots will help us at home.**
+  - 解析：Robots will help us at home. 意思是“机器人会在家里帮助我们。”。考点：will + 动词原形　来源：Unit 5 · 情景交际
+- g5t1-sc-142：你下决心少吃薯条，你说：（图：薯条） 选项：I will not eats fries. / I won't eat too much fries. / I won't eat too many fries. 答案：**I won't eat too many fries.**
+  - 解析：I won't eat too many fries. 意思是“我不会吃太多炸薯条。”。考点：won't = will not；fries 可数，用 too many　来源：Unit 5 · 情景交际
+- g5t1-sc-143：你想问朋友“将来你会养宠物吗？”，你说：（图：小狗、问号） 选项：Do you will have a pet in the future? / Will you have a pet in the future? / Will you has a pet? 答案：**Will you have a pet in the future?**
+  - 解析：Will you have a pet in the future? 意思是“将来你会养宠物吗？”。考点：Will you + 动词原形 …?　来源：Unit 5 · 情景交际
+- g5t1-sc-144：你提议用苹果派来庆祝，你说：（图：馅饼、庆祝） 选项：Let's celebrate with an apple pie! / Let's celebrate with an apple pill! / Let's celebrate with a apple pie! 答案：**Let's celebrate with an apple pie!**
+  - 解析：Let's celebrate with an apple pie! 意思是“我们用苹果派来庆祝吧！”。考点：元音音素开头的词前用 an：an apple pie；pie 馅饼　来源：Unit 5 · 情景交际
+- g5t1-sc-145：问句选答语：Will you go to the zoo tomorrow?（图：熊猫） 选项：Yes, I will. / Yes, I am. / Yes, I do. 答案：**Yes, I will.**
+  - 解析：Yes, I will. 意思是“是的，我会去。”。考点：Will you …? 用 Yes, I will. / No, I won't. 回答　来源：Unit 5 · 情景交际
+- g5t1-sc-146：你想说“将来的学校会很不一样”，你说：（图：学校） 选项：Schools will is very different in the future. / Schools will very different. / Schools will be very different in the future. 答案：**Schools will be very different in the future.**
+  - 解析：Schools will be very different in the future. 意思是“将来的学校会很不一样。”。考点：will be + 形容词　来源：Unit 5 · 情景交际
+- g5t1-sc-147：你想说“将来我们会去太空旅行”，你说：（图：太空） 选项：We will travels to space. / We will travel to space. / We will traveling to space. 答案：**We will travel to space.**
+  - 解析：We will travel to space. 意思是“我们会去太空旅行。”。考点：will + 动词原形　来源：Unit 5 · 情景交际
+- g5t1-sc-148：朋友担心将来，你鼓励他，你说：（图：星星） 选项：Don't worry. The future will is great. / Don't worry. The future will be great. / Don't worry. The future will great. 答案：**Don't worry. The future will be great.**
+  - 解析：Don't worry. The future will be great. 意思是“别担心，未来会很美好。”。考点：future 未来；will be + 形容词　来源：Unit 5 · 情景交际
+- g5t1-sc-149：问句选答语：What will people eat in the future?（图：药） 选项：Maybe they will eat pills. / Maybe they eat pills yesterday. / Yes, they will. 答案：**Maybe they will eat pills.**
+  - 解析：Maybe they will eat pills. 意思是“也许他们会吃药丸。”。考点：What will …? 用 … will … 回答　来源：Unit 5 · 情景交际
+- g5t1-sc-150：你想说“一百年后，人们会住在海底”，你说：（图：一百、河水） 选项：In one hundred year, people will live under the sea. / In one hundred years, people will lives under the sea. / In one hundred years, people will live under the sea. 答案：**In one hundred years, people will live under the sea.**
+  - 解析：In one hundred years, people will live under the sea. 意思是“一百年后，人们会住在海底。”。考点：hundred 一百；one hundred years 一百年（years 用复数）　来源：Unit 5 · 情景交际
+- g5t1-sc-151：圣诞节到了，你向朋友送上祝福，你说：（图：圣诞树、圣诞老人） 选项：Merry Christmas! / Happy birthday! / Happy Mid-Autumn Festival! 答案：**Merry Christmas!**
+  - 解析：Merry Christmas! 意思是“圣诞快乐！”。考点：圣诞节祝福：Merry Christmas!　来源：Unit 6 · 情景交际
+- g5t1-sc-152：春节到了，你向亲戚送上祝福，你说：（图：红包、灯笼） 选项：Merry Christmas! / Happy birthday! / Happy New Year! 答案：**Happy New Year!**
+  - 解析：Happy New Year! 意思是“新年快乐！”。考点：春节祝福：Happy New Year! 或 Happy Spring Festival!　来源：Unit 6 · 情景交际
+- g5t1-sc-153：问句选答语：What do you eat at the Mid-Autumn Festival?（图：月饼、月亮） 选项：We light candles. / We eat mooncakes. / It's in September. 答案：**We eat mooncakes.**
+  - 解析：We eat mooncakes. 意思是“我们吃月饼。”。考点：Mid-Autumn Festival 中秋节，吃 mooncakes 月饼　来源：Unit 6 · 情景交际
+- g5t1-sc-154：问句选答语：When is the Mid-Autumn Festival?（图：月亮、日历） 选项：It's in December. / We eat mooncakes. / It's in September or October. 答案：**It's in September or October.**
+  - 解析：It's in September or October. 意思是“在九月或十月。”。考点：When is …? 问时间；在某月用 in　来源：Unit 6 · 情景交际
+- g5t1-sc-155：问句选答语：When is Christmas?（图：圣诞树、日历） 选项：It's a big tree. / It's in December. / It's in September. 答案：**It's in December.**
+  - 解析：It's in December. 意思是“在十二月。”。考点：Christmas 圣诞节在 December（十二月）　来源：Unit 6 · 情景交际
+- g5t1-sc-156：你想说“人们在圣诞树上挂铃铛”，你说：（图：圣诞树、铃） 选项：People put bells on the Christmas tree. / People put bells on the moon. / People put mooncakes on the Christmas tree. 答案：**People put bells on the Christmas tree.**
+  - 解析：People put bells on the Christmas tree. 意思是“人们在圣诞树上挂铃铛。”。考点：bell 铃；Christmas tree 圣诞树　来源：Unit 6 · 情景交际
+- g5t1-sc-157：生日蛋糕端上来了，你提议点蜡烛，你说：（图：生日蛋糕、蜡烛） 选项：Let's eat the candles. / Let's light the candles. / Let's ring the candles. 答案：**Let's light the candles.**
+  - 解析：Let's light the candles. 意思是“我们来点蜡烛吧。”。考点：candle 蜡烛；light the candles 点蜡烛　来源：Unit 6 · 情景交际
+- g5t1-sc-158：问句选答语：What do people do at the Spring Festival?（图：饺子、烟花） 选项：They eat mooncakes and look at the moon. / It's in January or February. / They eat dumplings and watch fireworks. 答案：**They eat dumplings and watch fireworks.**
+  - 解析：They eat dumplings and watch fireworks. 意思是“他们吃饺子、看烟花。”。考点：Spring Festival 春节：eat dumplings, watch fireworks　来源：Unit 6 · 情景交际
+- g5t1-sc-159：你想说“我最喜欢的节日是春节”，你说：（图：红包、灯笼） 选项：My favourite festival is the Spring Festival. / My favourite food is the Spring Festival. / My favourite festival are the Spring Festival. 答案：**My favourite festival is the Spring Festival.**
+  - 解析：My favourite festival is the Spring Festival. 意思是“我最喜欢的节日是春节。”。考点：favourite 最喜欢的　来源：Unit 6 · 情景交际
+- g5t1-sc-160：你想介绍这位叔叔是动物园饲养员，你说：（图：饲养员、熊猫） 选项：He is a zookeeper. / He is a zoo. / He is a goalkeeper. 答案：**He is a zookeeper.**
+  - 解析：He is a zookeeper. 意思是“他是一名动物园饲养员。”。考点：zookeeper 动物园饲养员　来源：Unit 6 · 情景交际
+- g5t1-sc-161：学校有节日庆祝活动，你邀请朋友参加，你说：（图：庆祝） 选项：Come and join our celebrate tonight! / Come and join our celebration! / Go away from our celebration! 答案：**Come and join our celebration!**
+  - 解析：Come and join our celebration! 意思是“来参加我们的庆祝活动吧！”。考点：celebration 名词“庆祝活动”，celebrate 动词“庆祝”　来源：Unit 6 · 情景交际
+- g5t1-sc-162：你想问外国朋友“你们怎么过圣诞节？”，你说：（图：圣诞树、问号） 选项：When do you celebrate Christmas? / How do you celebration Christmas? / How do you celebrate Christmas? 答案：**How do you celebrate Christmas?**
+  - 解析：How do you celebrate Christmas? 意思是“你们怎么庆祝圣诞节？”。考点：celebrate 动词，庆祝；How do you …? 问方式　来源：Unit 6 · 情景交际
+- g5t1-sc-163：问句选答语：How do you celebrate the Mid-Autumn Festival?（图：月饼、月亮） 选项：We eat mooncakes and look at the moon. / We give presents and sing Christmas songs. / It's in September. 答案：**We eat mooncakes and look at the moon.**
+  - 解析：We eat mooncakes and look at the moon. 意思是“我们吃月饼、赏月。”。考点：中秋节：eat mooncakes, look at the moon　来源：Unit 6 · 情景交际
+- g5t1-sc-164：你收到了一份节日礼物，你说：（图：礼物） 选项：You're welcome. / Thank you! I love it. / It's my present. Go away. 答案：**Thank you! I love it.**
+  - 解析：Thank you! I love it. 意思是“谢谢！我很喜欢。”。考点：收到礼物先道谢　来源：Unit 6 · 情景交际
+- g5t1-sc-165：春节奶奶给你一个红包，你说：（图：老奶奶、红包） 选项：Merry Christmas, Grandma! / No, thank you. Goodbye. / Thank you, Grandma! Happy New Year! 答案：**Thank you, Grandma! Happy New Year!**
+  - 解析：Thank you, Grandma! Happy New Year! 意思是“谢谢奶奶！新年快乐！”。考点：春节祝福：Happy New Year!　来源：Unit 6 · 情景交际
+- g5t1-sc-166：春节时街上挂满了红灯笼，你说：（图：灯笼、灯笼、灯笼） 选项：There are many red lanterns in the street. / There are many red lantern in the street. / There is many red lanterns in the streets. 答案：**There are many red lanterns in the street.**
+  - 解析：There are many red lanterns in the street. 意思是“街上有很多红灯笼。”。考点：There are + 复数名词；lantern 灯笼　来源：Unit 6 · 情景交际
+- g5t1-sc-167：你想说“我们在家里庆祝节日”，你说：（图：家、庆祝） 选项：We celebration the festival at home. / We celebrate the festival at home. / We celebrates the festival at home. 答案：**We celebrate the festival at home.**
+  - 解析：We celebrate the festival at home. 意思是“我们在家里庆祝节日。”。考点：We + 动词原形；celebrate 庆祝　来源：Unit 6 · 情景交际
+- g5t1-sc-168：问句选答语：What's your favourite festival?（图：月饼） 选项：Yes, it is. / It's in September. / The Mid-Autumn Festival. I love mooncakes. 答案：**The Mid-Autumn Festival. I love mooncakes.**
+  - 解析：The Mid-Autumn Festival. I love mooncakes. 意思是“中秋节，我喜欢吃月饼。”。考点：What's your favourite …? 回答最喜欢的东西　来源：Unit 6 · 情景交际
+- g5t1-sc-169：圣诞夜，远处传来铃声，你说：（图：铃、钟声） 选项：Listen! The candles are ringing. / Listen! The bells are ringing. / Look! The bells are eating. 答案：**Listen! The bells are ringing.**
+  - 解析：Listen! The bells are ringing. 意思是“听！铃声响了。”。考点：bell 钟，铃；ring 响　来源：Unit 6 · 情景交际
+- g5t1-sc-170：你想说“今年的中秋节在九月”，你说：（图：月亮、日历） 选项：The Mid-Autumn Festival is in September this year. / The Mid-Autumn Festival is on September this year. / The Mid-Autumn Festival is at September this year. 答案：**The Mid-Autumn Festival is in September this year.**
+  - 解析：The Mid-Autumn Festival is in September this year. 意思是“今年的中秋节在九月。”。考点：September 九月；在某月用 in　来源：Unit 6 · 情景交际
+- g5t1-sc-171：你想说“春节前我们打扫房子”，你说：（图：扫帚、家） 选项：We break our house before the Spring Festival. / We cleans our house before the Spring Festival. / We clean our house before the Spring Festival. 答案：**We clean our house before the Spring Festival.**
+  - 解析：We clean our house before the Spring Festival. 意思是“春节前我们打扫房子。”。考点：before 在……以前　来源：Unit 6 · 情景交际
+- g5t1-sc-172：你想介绍端午节的习俗，你说：（图：龙、划船） 选项：People give presents to Father Christmas. / People eat mooncakes and look at the moon. / People have dragon boat races. 答案：**People have dragon boat races.**
+  - 解析：People have dragon boat races. 意思是“人们赛龙舟。”。考点：Dragon Boat Festival 端午节：dragon boat races 赛龙舟　来源：Unit 6 · 情景交际
+- g5t1-sc-173：问句选答语：Do you like the Spring Festival?（图：红包） 选项：Yes, I am. / Yes, I do. It's fun. / No, it isn't. 答案：**Yes, I do. It's fun.**
+  - 解析：Yes, I do. It's fun. 意思是“是的，我喜欢，很有意思。”。考点：Do you like …? 用 Yes, I do. / No, I don't. 回答　来源：Unit 6 · 情景交际
+- g5t1-sc-174：你想说“过节时我们和家人团聚”，你说：（图：一家人） 选项：We get together with our family at festivals. / We get together with our family at festival. / We get away from our family at every festival. 答案：**We get together with our family at festivals.**
+  - 解析：We get together with our family at festivals. 意思是“过节时我们和家人团聚。”。考点：get together 团聚　来源：Unit 6 · 情景交际
+- g5t1-sc-175：新年钟声敲响，大家一起欢呼：（图：烟花、庆祝） 选项：Happy New Year! / Merry Christmas! / Happy birthday! 答案：**Happy New Year!**
+  - 解析：Happy New Year! 意思是“新年快乐！”。考点：新年祝福 Happy New Year!　来源：Unit 6 · 情景交际
+- g5t1-sc-176：你想说“圣诞老人给孩子们送礼物”，你说：（图：圣诞老人、礼物） 选项：Father Christmas gives children to presents. / Father Christmas gives presents to children. / Father Christmas give presents to children. 答案：**Father Christmas gives presents to children.**
+  - 解析：Father Christmas gives presents to children. 意思是“圣诞老人给孩子们送礼物。”。考点：单数主语后动词加 s：gives；give … to … 把……给……　来源：Unit 6 · 情景交际
+- g5t1-sc-177：问句选答语：What do you want for Christmas?（图：礼物、自行车） 选项：I want to Christmas. / It's in December. / I want a new bike. 答案：**I want a new bike.**
+  - 解析：I want a new bike. 意思是“我想要一辆新自行车。”。考点：want + 名词：想要……　来源：Unit 6 · 情景交际
+- g5t1-sc-178：你想告诉外国朋友中秋节是什么样的节日，你说：（图：月亮、一家人） 选项：It's a festival for candles. / It's a festival for family. / It's a festival for shopping. 答案：**It's a festival for family.**
+  - 解析：It's a festival for family. 意思是“这是一个家人团聚的节日。”。考点：中秋节是家人团圆的节日　来源：Unit 6 · 情景交际
+- g5t1-sc-179：你想问外国朋友“你们国家有什么节日？”，你说：（图：问号） 选项：What festivals do you have in your country? / What festival are you have in your country? / Where are your festivals? 答案：**What festivals do you have in your country?**
+  - 解析：What festivals do you have in your country? 意思是“你们国家有什么节日？”。考点：What … do you have …? 问有哪些　来源：Unit 6 · 情景交际
+- g5t1-sc-180：你想说“我们九月开学”，你说：（图：学校、日历） 选项：Our school start in September. / Our school starts on September. / Our school starts in September. 答案：**Our school starts in September.**
+  - 解析：Our school starts in September. 意思是“我们九月开学。”。考点：September 九月；在某月用 in；第三人称单数 starts　来源：Unit 6 · 情景交际

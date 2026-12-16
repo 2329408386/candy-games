@@ -1,0 +1,424 @@
+# 听音识词PK·五下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g5t2-listen-word.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 200 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：M1×2、M2×2、M3×2、M4×2、M5×2、M6×2、M7×2、M8×2、M9×2、M10×2。
+
+- 题目依据五年级下册（外研版三年级起点·新标准，Module 1—10）各模块核心单词和句型自编，非教材原题。
+- 每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。
+
+| 分类 | 题数 |
+|---|---:|
+| M1 | 20 |
+| M10 | 20 |
+| M2 | 20 |
+| M3 | 20 |
+| M4 | 20 |
+| M5 | 20 |
+| M6 | 20 |
+| M7 | 20 |
+| M8 | 20 |
+| M9 | 20 |
+
+## 逐题清单
+
+- g5t2-lw-001：听录音，选出相应的图片。（录音：television） 图片：radio / bus / television / house 答案：**television**
+  - 解析：录音读的是 television，意思是“电视机”。　来源：Module 1 · 单词听辨
+- g5t2-lw-002：听录音，选出相应的图片。（录音：radio） 图片：television / radio / car / bike 答案：**radio**
+  - 解析：录音读的是 radio，意思是“收音机”。　来源：Module 1 · 单词听辨
+- g5t2-lw-003：听录音，选出相应的图片。（录音：bus） 图片：car / bike / house / bus 答案：**bus**
+  - 解析：录音读的是 bus，意思是“公共汽车”。　来源：Module 1 · 单词听辨
+- g5t2-lw-004：听录音，选出相应的图片。（录音：house） 图片：field / bus / radio / house 答案：**house**
+  - 解析：录音读的是 house，意思是“房子”。　来源：Module 1 · 单词听辨
+- g5t2-lw-005：听录音，选出相应的图片。（录音：field） 图片：house / field / television / car 答案：**field**
+  - 解析：录音读的是 field，意思是“田地”。　来源：Module 1 · 单词听辨
+- g5t2-lw-006：听录音，选出相应的图片。（录音：bike） 图片：bike / bus / car / radio 答案：**bike**
+  - 解析：录音读的是 bike，意思是“自行车”。　来源：Module 1 · 单词听辨
+- g5t2-lw-007：听录音，选出你听到的单词。（录音：life） 选项：live / light / life / like 答案：**life**
+  - 解析：录音读的是 life，意思是“生活”。注意和 live、light、like 区分。　来源：Module 1 · 单词听辨
+- g5t2-lw-008：听录音，选出你听到的单词。（录音：different） 选项：different / dinner / doctor / family 答案：**different**
+  - 解析：录音读的是 different，意思是“不同的”。注意和 dinner、doctor、family 区分。　来源：Module 1 · 单词听辨
+- g5t2-lw-009：听录音，选出你听到的单词。（录音：ago） 选项：go / again / ago / egg 答案：**ago**
+  - 解析：录音读的是 ago，意思是“以前”。注意和 go、again、egg 区分。　来源：Module 1 · 单词听辨
+- g5t2-lw-010：听录音，选出你听到的单词。（录音：lived） 选项：live / lived / liked / loved 答案：**lived**
+  - 解析：录音读的是 lived，意思是“居住（live 的过去式）”。注意和 live、liked、loved 区分。　来源：Module 1 · 单词听辨
+- g5t2-lw-011：听录音，选出你听到的单词。（录音：grandchildren） 选项：grandma / grandpa / children / grandchildren 答案：**grandchildren**
+  - 解析：录音读的是 grandchildren，意思是“（外）孙子；（外）孙女”。注意和 grandma、grandpa、children 区分。　来源：Module 1 · 单词听辨
+- g5t2-lw-012：听录音，选出你听到的单词。（录音：lady） 选项：baby / lucky / late / lady 答案：**lady**
+  - 解析：录音读的是 lady，意思是“女士”。注意和 baby、lucky、late 区分。　来源：Module 1 · 单词听辨
+- g5t2-lw-013：听录音，选出你听到的单词。（录音：night） 选项：nine / night / light / nice 答案：**night**
+  - 解析：录音读的是 night，意思是“夜晚”。注意和 nine、light、nice 区分。　来源：Module 1 · 单词听辨
+- g5t2-lw-014：听录音，选出你听到的句子。（录音：We lived in a small house.） 选项：We lived in a small house. / We live in a small house. / We lived in a big house. / We lived in a small room. 答案：**We lived in a small house.**
+  - 解析：录音读的是“We lived in a small house.”，意思是“我们（以前）住在一所小房子里。”。注意听清 lived、small、house。　来源：Module 1 · 句子听辨
+- g5t2-lw-015：听录音，选出你听到的句子。（录音：She didn't have a television.） 选项：She didn't have a radio. / She has a television. / She didn't have a television. / He didn't have a television. 答案：**She didn't have a television.**
+  - 解析：录音读的是“She didn't have a television.”，意思是“她（那时）没有电视机。”。注意听清 television、didn't、have、She。　来源：Module 1 · 句子听辨
+- g5t2-lw-016：听录音，选出你听到的句子。（录音：There weren't any buses.） 选项：There weren't any buses. / There weren't any cars. / There were lots of buses. / There isn't a bus. 答案：**There weren't any buses.**
+  - 解析：录音读的是“There weren't any buses.”，意思是“那时没有公共汽车。”。注意听清 buses、weren't、any。　来源：Module 1 · 句子听辨
+- g5t2-lw-017：听录音，选出你听到的句子。（录音：Life is different now.） 选项：Life was different then. / Life is good now. / Life is different now. / My house is different now. 答案：**Life is different now.**
+  - 解析：录音读的是“Life is different now.”，意思是“现在生活不一样了。”。注意听清 is、now、different、Life。　来源：Module 1 · 句子听辨
+- g5t2-lw-018：听录音，选出你听到的句子。（录音：There were lots of people in my family.） 选项：There are lots of people in my family. / There were lots of people in my family. / There were lots of people in my house. / There were three people in my family. 答案：**There were lots of people in my family.**
+  - 解析：录音读的是“There were lots of people in my family.”，意思是“我家（以前）有很多人。”。注意听清 were、family、lots、of。　来源：Module 1 · 句子听辨
+- g5t2-lw-019：听录音，选出你听到的句子。（录音：Now we live in a big house.） 选项：Now we live in a small house. / We lived in a big house. / Now we live in a big room. / Now we live in a big house. 答案：**Now we live in a big house.**
+  - 解析：录音读的是“Now we live in a big house.”，意思是“现在我们住在一所大房子里。”。注意听清 big、Now、we、live、house。　来源：Module 1 · 句子听辨
+- g5t2-lw-020：听录音，选出你听到的句子。（录音：There was only one radio.） 选项：There was only one television. / There is only one radio. / There were two radios. / There was only one radio. 答案：**There was only one radio.**
+  - 解析：录音读的是“There was only one radio.”，意思是“那时只有一台收音机。”。注意听清 radio、was、only、one。　来源：Module 1 · 句子听辨
+- g5t2-lw-021：听录音，选出相应的图片。（录音：teacher） 图片：doctor / teacher / farmer / school 答案：**teacher**
+  - 解析：录音读的是 teacher，意思是“老师”。　来源：Module 2 · 单词听辨
+- g5t2-lw-022：听录音，选出相应的图片。（录音：doctor） 图片：doctor / teacher / farmer / letter 答案：**doctor**
+  - 解析：录音读的是 doctor，意思是“医生”。　来源：Module 2 · 单词听辨
+- g5t2-lw-023：听录音，选出相应的图片。（录音：farmer） 图片：doctor / teacher / farmer / book 答案：**farmer**
+  - 解析：录音读的是 farmer，意思是“农民”。　来源：Module 2 · 单词听辨
+- g5t2-lw-024：听录音，选出相应的图片。（录音：letter） 图片：letter / book / pen / school 答案：**letter**
+  - 解析：录音读的是 letter，意思是“信”。　来源：Module 2 · 单词听辨
+- g5t2-lw-025：听录音，选出相应的图片。（录音：school） 图片：letter / teacher / school / book 答案：**school**
+  - 解析：录音读的是 school，意思是“学校”。　来源：Module 2 · 单词听辨
+- g5t2-lw-026：听录音，选出相应的图片。（录音：book） 图片：letter / book / pen / school 答案：**book**
+  - 解析：录音读的是 book，意思是“书”。　来源：Module 2 · 单词听辨
+- g5t2-lw-027：听录音，选出你听到的单词。（录音：learnt） 选项：learn / lunch / left / learnt 答案：**learnt**
+  - 解析：录音读的是 learnt，意思是“学习（learn 的过去式）”。注意和 learn、lunch、left 区分。　来源：Module 2 · 单词听辨
+- g5t2-lw-028：听录音，选出你听到的单词。（录音：taught） 选项：teach / talk / tall / taught 答案：**taught**
+  - 解析：录音读的是 taught，意思是“教（teach 的过去式）”。注意和 teach、talk、tall 区分。　来源：Module 2 · 单词听辨
+- g5t2-lw-029：听录音，选出你听到的单词。（录音：wrote） 选项：write / wrote / road / right 答案：**wrote**
+  - 解析：录音读的是 wrote，意思是“写（write 的过去式）”。注意和 write、road、right 区分。　来源：Module 2 · 单词听辨
+- g5t2-lw-030：听录音，选出你听到的单词。（录音：language） 选项：language / lunch / orange / lucky 答案：**language**
+  - 解析：录音读的是 language，意思是“语言”。注意和 lunch、orange、lucky 区分。　来源：Module 2 · 单词听辨
+- g5t2-lw-031：听录音，选出你听到的单词。（录音：French） 选项：friend / Friday / French / fridge 答案：**French**
+  - 解析：录音读的是 French，意思是“法语”。注意和 friend、Friday、fridge 区分。　来源：Module 2 · 单词听辨
+- g5t2-lw-032：听录音，选出你听到的单词。（录音：English） 选项：English / England / Chinese / eleven 答案：**English**
+  - 解析：录音读的是 English，意思是“英语”。注意和 England、Chinese、eleven 区分。　来源：Module 2 · 单词听辨
+- g5t2-lw-033：听录音，选出你听到的单词。（录音：letter） 选项：better / lesson / letter / little 答案：**letter**
+  - 解析：录音读的是 letter，意思是“信”。注意和 better、lesson、little 区分。　来源：Module 2 · 单词听辨
+- g5t2-lw-034：听录音，选出你听到的句子。（录音：She learnt English.） 选项：She learns English. / She learnt English. / She learnt French. / He learnt English. 答案：**She learnt English.**
+  - 解析：录音读的是“She learnt English.”，意思是“她学了英语。”。注意听清 learnt、English、She。　来源：Module 2 · 句子听辨
+- g5t2-lw-035：听录音，选出你听到的句子。（录音：Mr Li was a teacher.） 选项：Mr Li is a teacher. / Mr Li was a doctor. / Ms Li was a teacher. / Mr Li was a teacher. 答案：**Mr Li was a teacher.**
+  - 解析：录音读的是“Mr Li was a teacher.”，意思是“李先生以前是一名老师。”。注意听清 was、teacher、Mr。　来源：Module 2 · 句子听辨
+- g5t2-lw-036：听录音，选出你听到的句子。（录音：He taught Chinese.） 选项：He teaches Chinese. / He taught English. / She taught Chinese. / He taught Chinese. 答案：**He taught Chinese.**
+  - 解析：录音读的是“He taught Chinese.”，意思是“他（以前）教语文。”。注意听清 taught、Chinese、He。　来源：Module 2 · 句子听辨
+- g5t2-lw-037：听录音，选出你听到的句子。（录音：Grandma wrote a letter.） 选项：Grandma writes a letter. / Grandma wrote a letter. / Grandpa wrote a letter. / Grandma wrote a book. 答案：**Grandma wrote a letter.**
+  - 解析：录音读的是“Grandma wrote a letter.”，意思是“奶奶写了一封信。”。注意听清 wrote、Grandma、letter。　来源：Module 2 · 句子听辨
+- g5t2-lw-038：听录音，选出你听到的句子。（录音：Did she learn French?） 选项：Did she learn French? / Does she learn French? / Did she learn English? / Did he learn French? 答案：**Did she learn French?**
+  - 解析：录音读的是“Did she learn French?”，意思是“她学过法语吗？”。注意听清 Did、French、she。　来源：Module 2 · 句子听辨
+- g5t2-lw-039：听录音，选出你听到的句子。（录音：My grandpa was a farmer.） 选项：My grandpa is a farmer. / My grandpa was a teacher. / My grandpa was a farmer. / My grandma was a farmer. 答案：**My grandpa was a farmer.**
+  - 解析：录音读的是“My grandpa was a farmer.”，意思是“我爷爷以前是一名农民。”。注意听清 was、farmer、grandpa。　来源：Module 2 · 句子听辨
+- g5t2-lw-040：听录音，选出你听到的句子。（录音：What did he teach?） 选项：What did he teach? / What does he teach? / What did he learn? / What did she teach? 答案：**What did he teach?**
+  - 解析：录音读的是“What did he teach?”，意思是“他以前教什么？”。注意听清 did、teach、he。　来源：Module 2 · 句子听辨
+- g5t2-lw-041：听录音，选出相应的图片。（录音：egg） 图片：sausage / milk / egg / noodles 答案：**egg**
+  - 解析：录音读的是 egg，意思是“鸡蛋”。　来源：Module 3 · 单词听辨
+- g5t2-lw-042：听录音，选出相应的图片。（录音：sausage） 图片：egg / sausage / hamburger / rice 答案：**sausage**
+  - 解析：录音读的是 sausage，意思是“香肠”。　来源：Module 3 · 单词听辨
+- g5t2-lw-043：听录音，选出相应的图片。（录音：hamburger） 图片：sandwich / sausage / dumplings / hamburger 答案：**hamburger**
+  - 解析：录音读的是 hamburger，意思是“汉堡包”。　来源：Module 3 · 单词听辨
+- g5t2-lw-044：听录音，选出相应的图片。（录音：sandwich） 图片：hamburger / egg / noodles / sandwich 答案：**sandwich**
+  - 解析：录音读的是 sandwich，意思是“三明治”。　来源：Module 3 · 单词听辨
+- g5t2-lw-045：听录音，选出相应的图片。（录音：fish and chips） 图片：hamburger / fish and chips / sandwich / rice 答案：**fish and chips**
+  - 解析：录音读的是 fish and chips，意思是“炸鱼薯条”。　来源：Module 3 · 单词听辨
+- g5t2-lw-046：听录音，选出相应的图片。（录音：noodles） 图片：noodles / rice / dumplings / egg 答案：**noodles**
+  - 解析：录音读的是 noodles，意思是“面条”。　来源：Module 3 · 单词听辨
+- g5t2-lw-047：听录音，选出你听到的单词。（录音：breakfast） 选项：bread / brother / breakfast / basketball 答案：**breakfast**
+  - 解析：录音读的是 breakfast，意思是“早饭”。注意和 bread、brother、basketball 区分。　来源：Module 3 · 单词听辨
+- g5t2-lw-048：听录音，选出你听到的单词。（录音：lunch） 选项：lunch / much / lucky / look 答案：**lunch**
+  - 解析：录音读的是 lunch，意思是“午饭”。注意和 much、lucky、look 区分。　来源：Module 3 · 单词听辨
+- g5t2-lw-049：听录音，选出你听到的单词。（录音：sausage） 选项：sandwich / sister / sausage / sofa 答案：**sausage**
+  - 解析：录音读的是 sausage，意思是“香肠”。注意和 sandwich、sister、sofa 区分。　来源：Module 3 · 单词听辨
+- g5t2-lw-050：听录音，选出你听到的单词。（录音：sandwich） 选项：sausage / sandwich / Sunday / seven 答案：**sandwich**
+  - 解析：录音读的是 sandwich，意思是“三明治”。注意和 sausage、Sunday、seven 区分。　来源：Module 3 · 单词听辨
+- g5t2-lw-051：听录音，选出你听到的单词。（录音：ate） 选项：eat / at / egg / ate 答案：**ate**
+  - 解析：录音读的是 ate，意思是“吃（eat 的过去式）”。注意和 eat、at、egg 区分。　来源：Module 3 · 单词听辨
+- g5t2-lw-052：听录音，选出你听到的单词。（录音：hamburger） 选项：hungry / hundred / happy / hamburger 答案：**hamburger**
+  - 解析：录音读的是 hamburger，意思是“汉堡包”。注意和 hungry、hundred、happy 区分。　来源：Module 3 · 单词听辨
+- g5t2-lw-053：听录音，选出你听到的单词。（录音：dinner） 选项：winter / dinner / dance / different 答案：**dinner**
+  - 解析：录音读的是 dinner，意思是“晚饭”。注意和 winter、dance、different 区分。　来源：Module 3 · 单词听辨
+- g5t2-lw-054：听录音，选出你听到的句子。（录音：She had eggs and sausages.） 选项：She had eggs and sausages. / She has eggs and sausages. / She had eggs and noodles. / He had eggs and sausages. 答案：**She had eggs and sausages.**
+  - 解析：录音读的是“She had eggs and sausages.”，意思是“她吃了鸡蛋和香肠。”。注意听清 had、sausages、She。　来源：Module 3 · 句子听辨
+- g5t2-lw-055：听录音，选出你听到的句子。（录音：Sam ate four hamburgers.） 选项：Sam ate two hamburgers. / Sam ate four sandwiches. / Sam ate four hamburgers. / Sam eats four hamburgers. 答案：**Sam ate four hamburgers.**
+  - 解析：录音读的是“Sam ate four hamburgers.”，意思是“萨姆吃了四个汉堡包。”。注意听清 four、hamburgers、ate。　来源：Module 3 · 句子听辨
+- g5t2-lw-056：听录音，选出你听到的句子。（录音：What did you have for breakfast?） 选项：What did you have for breakfast? / What did you have for lunch? / What do you have for breakfast? / What did you have for dinner? 答案：**What did you have for breakfast?**
+  - 解析：录音读的是“What did you have for breakfast?”，意思是“你早饭吃了什么？”。注意听清 breakfast、did。　来源：Module 3 · 句子听辨
+- g5t2-lw-057：听录音，选出你听到的句子。（录音：I had noodles for lunch.） 选项：I had rice for lunch. / I have noodles for lunch. / I had noodles for lunch. / I had noodles for dinner. 答案：**I had noodles for lunch.**
+  - 解析：录音读的是“I had noodles for lunch.”，意思是“我午饭吃了面条。”。注意听清 noodles、had、lunch。　来源：Module 3 · 句子听辨
+- g5t2-lw-058：听录音，选出你听到的句子。（录音：We had fish and chips.） 选项：We had fish and rice. / We had fish and chips. / We have fish and chips. / They had fish and chips. 答案：**We had fish and chips.**
+  - 解析：录音读的是“We had fish and chips.”，意思是“我们吃了炸鱼薯条。”。注意听清 chips、had、We。　来源：Module 3 · 句子听辨
+- g5t2-lw-059：听录音，选出你听到的句子。（录音：She had a sandwich for lunch.） 选项：She had a sandwich for dinner. / She had a sausage for lunch. / She has a sandwich for lunch. / She had a sandwich for lunch. 答案：**She had a sandwich for lunch.**
+  - 解析：录音读的是“She had a sandwich for lunch.”，意思是“她午饭吃了一个三明治。”。注意听清 lunch、sandwich、had。　来源：Module 3 · 句子听辨
+- g5t2-lw-060：听录音，选出你听到的句子。（录音：Do you like English food?） 选项：Do you like Chinese food? / Did you like English food? / Do you like English books? / Do you like English food? 答案：**Do you like English food?**
+  - 解析：录音读的是“Do you like English food?”，意思是“你喜欢英国食物吗？”。注意听清 English、Do、food。　来源：Module 3 · 句子听辨
+- g5t2-lw-061：听录音，选出相应的图片。（录音：books） 图片：CD / books / computer / map 答案：**books**
+  - 解析：录音读的是 books，意思是“书（很多本）”。　来源：Module 4 · 单词听辨
+- g5t2-lw-062：听录音，选出相应的图片。（录音：CD） 图片：CD / computer / newspaper / books 答案：**CD**
+  - 解析：录音读的是 CD，意思是“光盘”。　来源：Module 4 · 单词听辨
+- g5t2-lw-063：听录音，选出相应的图片。（录音：computer） 图片：CD / map / computer / box 答案：**computer**
+  - 解析：录音读的是 computer，意思是“电脑”。　来源：Module 4 · 单词听辨
+- g5t2-lw-064：听录音，选出相应的图片。（录音：newspaper） 图片：newspaper / books / map / computer 答案：**newspaper**
+  - 解析：录音读的是 newspaper，意思是“报纸”。　来源：Module 4 · 单词听辨
+- g5t2-lw-065：听录音，选出相应的图片。（录音：map） 图片：newspaper / box / map / CD 答案：**map**
+  - 解析：录音读的是 map，意思是“地图”。　来源：Module 4 · 单词听辨
+- g5t2-lw-066：听录音，选出相应的图片。（录音：box） 图片：books / box / computer / map 答案：**box**
+  - 解析：录音读的是 box，意思是“盒子”。　来源：Module 4 · 单词听辨
+- g5t2-lw-067：听录音，选出你听到的单词。（录音：library） 选项：lovely / really / ruler / library 答案：**library**
+  - 解析：录音读的是 library，意思是“图书馆”。注意和 lovely、really、ruler 区分。　来源：Module 4 · 单词听辨
+- g5t2-lw-068：听录音，选出你听到的单词。（录音：information） 选项：interesting / animal / idea / information 答案：**information**
+  - 解析：录音读的是 information，意思是“信息”。注意和 interesting、animal、idea 区分。　来源：Module 4 · 单词听辨
+- g5t2-lw-069：听录音，选出你听到的单词。（录音：idea） 选项：dear / idea / ear / ice 答案：**idea**
+  - 解析：录音读的是 idea，意思是“主意”。注意和 dear、ear、ice 区分。　来源：Module 4 · 单词听辨
+- g5t2-lw-070：听录音，选出你听到的单词。（录音：sick） 选项：sick / six / sit / kick 答案：**sick**
+  - 解析：录音读的是 sick，意思是“生病的”。注意和 six、sit、kick 区分。　来源：Module 4 · 单词听辨
+- g5t2-lw-071：听录音，选出你听到的单词。（录音：card） 选项：car / cat / card / hard 答案：**card**
+  - 解析：录音读的是 card，意思是“卡片”。注意和 car、cat、hard 区分。　来源：Module 4 · 单词听辨
+- g5t2-lw-072：听录音，选出你听到的单词。（录音：put） 选项：put / but / foot / pot 答案：**put**
+  - 解析：录音读的是 put，意思是“放”。注意和 but、foot、pot 区分。　来源：Module 4 · 单词听辨
+- g5t2-lw-073：听录音，选出你听到的单词。（录音：computer） 选项：camera / cartoon / computer / carrot 答案：**computer**
+  - 解析：录音读的是 computer，意思是“电脑”。注意和 camera、cartoon、carrot 区分。　来源：Module 4 · 单词听辨
+- g5t2-lw-074：听录音，选出你听到的句子。（录音：Let's make a home library.） 选项：Let's make a school library. / Let's make a home library. / Let's go to the library. / Let's make a home robot. 答案：**Let's make a home library.**
+  - 解析：录音读的是“Let's make a home library.”，意思是“我们建一个家庭图书馆吧。”。注意听清 home、make、a、library。　来源：Module 4 · 句子听辨
+- g5t2-lw-075：听录音，选出你听到的句子。（录音：We can find information from books.） 选项：We can find information from CDs. / We can find pictures from books. / We can't find information from books. / We can find information from books. 答案：**We can find information from books.**
+  - 解析：录音读的是“We can find information from books.”，意思是“我们可以从书里找到信息。”。注意听清 books、information、can。　来源：Module 4 · 句子听辨
+- g5t2-lw-076：听录音，选出你听到的句子。（录音：Put the books here, please.） 选项：Put the CDs here, please. / Put the books there, please. / Put the pens here, please. / Put the books here, please. 答案：**Put the books here, please.**
+  - 解析：录音读的是“Put the books here, please.”，意思是“请把书放在这里。”。注意听清 books、here。　来源：Module 4 · 句子听辨
+- g5t2-lw-077：听录音，选出你听到的句子。（录音：What a good idea!） 选项：What a good book! / What a good idea! / What a big library! / What a nice day! 答案：**What a good idea!**
+  - 解析：录音读的是“What a good idea!”，意思是“真是个好主意！”。注意听清 idea、good。　来源：Module 4 · 句子听辨
+- g5t2-lw-078：听录音，选出你听到的句子。（录音：Can I have a library card?） 选项：Can I have a library card? / Can I have a birthday card? / Can I have a library book? / Can you have a library card? 答案：**Can I have a library card?**
+  - 解析：录音读的是“Can I have a library card?”，意思是“我能办一张借书卡吗？”。注意听清 library、card、I。　来源：Module 4 · 句子听辨
+- g5t2-lw-079：听录音，选出你听到的句子。（录音：Where are the CDs?） 选项：Where are the books? / Where is the CD? / Where are the CDs? / Where are the maps? 答案：**Where are the CDs?**
+  - 解析：录音读的是“Where are the CDs?”，意思是“光盘在哪里？”。注意听清 CDs、are。　来源：Module 4 · 句子听辨
+- g5t2-lw-080：听录音，选出你听到的句子。（录音：This book is about animals.） 选项：This book is about animals. / This book is about China. / This CD is about animals. / That book is about animals. 答案：**This book is about animals.**
+  - 解析：录音读的是“This book is about animals.”，意思是“这本书是关于动物的。”。注意听清 animals、book、This。　来源：Module 4 · 句子听辨
+- g5t2-lw-081：听录音，选出相应的图片。（录音：suitcase） 图片：bag / box / suitcase / hat 答案：**suitcase**
+  - 解析：录音读的是 suitcase，意思是“行李箱”。　来源：Module 5 · 单词听辨
+- g5t2-lw-082：听录音，选出相应的图片。（录音：T-shirt） 图片：dress / T-shirt / coat / shoes 答案：**T-shirt**
+  - 解析：录音读的是 T-shirt，意思是“T恤衫”。　来源：Module 5 · 单词听辨
+- g5t2-lw-083：听录音，选出相应的图片。（录音：dress） 图片：T-shirt / coat / hat / dress 答案：**dress**
+  - 解析：录音读的是 dress，意思是“连衣裙”。　来源：Module 5 · 单词听辨
+- g5t2-lw-084：听录音，选出相应的图片。（录音：coat） 图片：T-shirt / dress / shoes / coat 答案：**coat**
+  - 解析：录音读的是 coat，意思是“外套”。　来源：Module 5 · 单词听辨
+- g5t2-lw-085：听录音，选出相应的图片。（录音：shoes） 图片：hat / shoes / coat / suitcase 答案：**shoes**
+  - 解析：录音读的是 shoes，意思是“鞋”。　来源：Module 5 · 单词听辨
+- g5t2-lw-086：听录音，选出相应的图片。（录音：hat） 图片：hat / shoes / dress / bag 答案：**hat**
+  - 解析：录音读的是 hat，意思是“帽子”。　来源：Module 5 · 单词听辨
+- g5t2-lw-087：听录音，选出你听到的单词。（录音：light） 选项：right / night / light / like 答案：**light**
+  - 解析：录音读的是 light，意思是“轻的”。注意和 right、night、like 区分。　来源：Module 5 · 单词听辨
+- g5t2-lw-088：听录音，选出你听到的单词。（录音：heavy） 选项：heavy / happy / hungry / every 答案：**heavy**
+  - 解析：录音读的是 heavy，意思是“重的”。注意和 happy、hungry、every 区分。　来源：Module 5 · 单词听辨
+- g5t2-lw-089：听录音，选出你听到的单词。（录音：broken） 选项：brown / brother / broken / bread 答案：**broken**
+  - 解析：录音读的是 broken，意思是“坏了的”。注意和 brown、brother、bread 区分。　来源：Module 5 · 单词听辨
+- g5t2-lw-090：听录音，选出你听到的单词。（录音：wheel） 选项：will / wheel / well / white 答案：**wheel**
+  - 解析：录音读的是 wheel，意思是“轮子”。注意和 will、well、white 区分。　来源：Module 5 · 单词听辨
+- g5t2-lw-091：听录音，选出你听到的单词。（录音：easy） 选项：eat / busy / these / easy 答案：**easy**
+  - 解析：录音读的是 easy，意思是“容易的”。注意和 eat、busy、these 区分。　来源：Module 5 · 单词听辨
+- g5t2-lw-092：听录音，选出你听到的单词。（录音：pocket） 选项：rocket / picnic / pencil / pocket 答案：**pocket**
+  - 解析：录音读的是 pocket，意思是“口袋”。注意和 rocket、picnic、pencil 区分。　来源：Module 5 · 单词听辨
+- g5t2-lw-093：听录音，选出你听到的单词。（录音：carry） 选项：car / carry / sorry / very 答案：**carry**
+  - 解析：录音读的是 carry，意思是“搬；提”。注意和 car、sorry、very 区分。　来源：Module 5 · 单词听辨
+- g5t2-lw-094：听录音，选出你听到的句子。（录音：It's big and light.） 选项：It's big and light. / It's big and heavy. / It's small and light. / It's big and white. 答案：**It's big and light.**
+  - 解析：录音读的是“It's big and light.”，意思是“它又大又轻。”。注意听清 light、big。　来源：Module 5 · 句子听辨
+- g5t2-lw-095：听录音，选出你听到的句子。（录音：It's too big for you.） 选项：It's too small for you. / It's too big for me. / It's too big for you. / It's big for you. 答案：**It's too big for you.**
+  - 解析：录音读的是“It's too big for you.”，意思是“它对你来说太大了。”。注意听清 big、you、too。　来源：Module 5 · 句子听辨
+- g5t2-lw-096：听录音，选出你听到的句子。（录音：My bag is broken.） 选项：My bag is broken. / My bike is broken. / My bag is brown. / Your bag is broken. 答案：**My bag is broken.**
+  - 解析：录音读的是“My bag is broken.”，意思是“我的包坏了。”。注意听清 bag、broken、My。　来源：Module 5 · 句子听辨
+- g5t2-lw-097：听录音，选出你听到的句子。（录音：It's got four wheels.） 选项：It's got two wheels. / It's got four pockets. / It's got four wheels. / It's got four windows. 答案：**It's got four wheels.**
+  - 解析：录音读的是“It's got four wheels.”，意思是“它有四个轮子。”。注意听清 four、wheels。　来源：Module 5 · 句子听辨
+- g5t2-lw-098：听录音，选出你听到的句子。（录音：It's easy for Grandma.） 选项：It's easy for Grandpa. / It's easy for Grandma. / It's hard for Grandma. / It's heavy for Grandma. 答案：**It's easy for Grandma.**
+  - 解析：录音读的是“It's easy for Grandma.”，意思是“这对奶奶来说很容易。”。注意听清 Grandma、easy。　来源：Module 5 · 句子听辨
+- g5t2-lw-099：听录音，选出你听到的句子。（录音：This bag is too heavy.） 选项：This bag is too big. / This box is too heavy. / That bag is too heavy. / This bag is too heavy. 答案：**This bag is too heavy.**
+  - 解析：录音读的是“This bag is too heavy.”，意思是“这个包太重了。”。注意听清 heavy、bag、This。　来源：Module 5 · 句子听辨
+- g5t2-lw-100：听录音，选出你听到的句子。（录音：How much is this bag?） 选项：How much is this coat? / How many bags? / How much is that bag? / How much is this bag? 答案：**How much is this bag?**
+  - 解析：录音读的是“How much is this bag?”，意思是“这个包多少钱？”。注意听清 bag、much、is、this。　来源：Module 5 · 句子听辨
+- g5t2-lw-101：听录音，选出相应的图片。（录音：mountain） 图片：sea / mountain / island / horse 答案：**mountain**
+  - 解析：录音读的是 mountain，意思是“山”。　来源：Module 6 · 单词听辨
+- g5t2-lw-102：听录音，选出相应的图片。（录音：lake） 图片：lake / sea / island / camera 答案：**lake**
+  - 解析：录音读的是 lake，意思是“湖”。　来源：Module 6 · 单词听辨
+- g5t2-lw-103：听录音，选出相应的图片。（录音：sea） 图片：lake / horse / sea / train 答案：**sea**
+  - 解析：录音读的是 sea，意思是“大海”。　来源：Module 6 · 单词听辨
+- g5t2-lw-104：听录音，选出相应的图片。（录音：island） 图片：island / mountain / camera / horse 答案：**island**
+  - 解析：录音读的是 island，意思是“岛”。　来源：Module 6 · 单词听辨
+- g5t2-lw-105：听录音，选出相应的图片。（录音：camera） 图片：plane / train / camera / horse 答案：**camera**
+  - 解析：录音读的是 camera，意思是“照相机”。　来源：Module 6 · 单词听辨
+- g5t2-lw-106：听录音，选出相应的图片。（录音：horse） 图片：camera / horse / mountain / train 答案：**horse**
+  - 解析：录音读的是 horse，意思是“马”。　来源：Module 6 · 单词听辨
+- g5t2-lw-107：听录音，选出你听到的单词。（录音：went） 选项：want / wet / when / went 答案：**went**
+  - 解析：录音读的是 went，意思是“去（go 的过去式）”。注意和 want、wet、when 区分。　来源：Module 6 · 单词听辨
+- g5t2-lw-108：听录音，选出你听到的单词。（录音：visited） 选项：visit / video / vegetable / visited 答案：**visited**
+  - 解析：录音读的是 visited，意思是“参观（visit 的过去式）”。注意和 visit、video、vegetable 区分。　来源：Module 6 · 单词听辨
+- g5t2-lw-109：听录音，选出你听到的单词。（录音：island） 选项：I'm / island / ice / idea 答案：**island**
+  - 解析：录音读的是 island，意思是“岛”。注意和 I'm、ice、idea 区分。　来源：Module 6 · 单词听辨
+- g5t2-lw-110：听录音，选出你听到的单词。（录音：lake） 选项：lake / like / cake / late 答案：**lake**
+  - 解析：录音读的是 lake，意思是“湖”。注意和 like、cake、late 区分。　来源：Module 6 · 单词听辨
+- g5t2-lw-111：听录音，选出你听到的单词。（录音：photo） 选项：phone / potato / photo / foot 答案：**photo**
+  - 解析：录音读的是 photo，意思是“照片”。注意和 phone、potato、foot 区分。　来源：Module 6 · 单词听辨
+- g5t2-lw-112：听录音，选出你听到的单词。（录音：took） 选项：took / cook / look / take 答案：**took**
+  - 解析：录音读的是 took，意思是“拍；带（take 的过去式）”。注意和 cook、look、take 区分。　来源：Module 6 · 单词听辨
+- g5t2-lw-113：听录音，选出你听到的单词。（录音：climbed） 选项：climb / cleaned / climbed / clapped 答案：**climbed**
+  - 解析：录音读的是 climbed，意思是“爬（climb 的过去式）”。注意和 climb、cleaned、clapped 区分。　来源：Module 6 · 单词听辨
+- g5t2-lw-114：听录音，选出你听到的句子。（录音：I went there last year.） 选项：I went there last week. / I went there last year. / I go there every year. / She went there last year. 答案：**I went there last year.**
+  - 解析：录音读的是“I went there last year.”，意思是“我去年去过那儿。”。注意听清 year、went、last、I。　来源：Module 6 · 句子听辨
+- g5t2-lw-115：听录音，选出你听到的句子。（录音：She visited the Tianchi Lake.） 选项：She visited the Great Wall. / He visited the Tianchi Lake. / She visits the Tianchi Lake. / She visited the Tianchi Lake. 答案：**She visited the Tianchi Lake.**
+  - 解析：录音读的是“She visited the Tianchi Lake.”，意思是“她参观了天池。”。注意听清 Tianchi、Lake、She、visited。　来源：Module 6 · 句子听辨
+- g5t2-lw-116：听录音，选出你听到的句子。（录音：Did you go to Hainan?） 选项：Did you go to Xinjiang? / Do you go to Hainan? / Did you go to Beijing? / Did you go to Hainan? 答案：**Did you go to Hainan?**
+  - 解析：录音读的是“Did you go to Hainan?”，意思是“你去过海南吗？”。注意听清 Hainan、Did。　来源：Module 6 · 句子听辨
+- g5t2-lw-117：听录音，选出你听到的句子。（录音：We took lots of photos.） 选项：We take lots of photos. / We took lots of photos. / We took two photos. / They took lots of photos. 答案：**We took lots of photos.**
+  - 解析：录音读的是“We took lots of photos.”，意思是“我们拍了很多照片。”。注意听清 took、lots、of、We。　来源：Module 6 · 句子听辨
+- g5t2-lw-118：听录音，选出你听到的句子。（录音：We climbed the mountain.） 选项：We climbed the mountain. / We climbed the tree. / We climb the mountain. / We saw the mountain. 答案：**We climbed the mountain.**
+  - 解析：录音读的是“We climbed the mountain.”，意思是“我们爬了山。”。注意听清 mountain、climbed。　来源：Module 6 · 句子听辨
+- g5t2-lw-119：听录音，选出你听到的句子。（录音：The lake was very beautiful.） 选项：The lake is very beautiful. / The sea was very beautiful. / The lake was very beautiful. / The lake was very big. 答案：**The lake was very beautiful.**
+  - 解析：录音读的是“The lake was very beautiful.”，意思是“湖非常美。”。注意听清 was、lake、beautiful。　来源：Module 6 · 句子听辨
+- g5t2-lw-120：听录音，选出你听到的句子。（录音：Where did you go last summer?） 选项：Where did you go last summer? / Where did you go last winter? / Where do you go every summer? / Where did she go last summer? 答案：**Where did you go last summer?**
+  - 解析：录音读的是“Where did you go last summer?”，意思是“去年夏天你去了哪里？”。注意听清 summer、did、last、you。　来源：Module 6 · 句子听辨
+- g5t2-lw-121：听录音，选出相应的图片。（录音：seven o'clock） 图片：eight o'clock / six o'clock / seven o'clock / nine o'clock 答案：**seven o'clock**
+  - 解析：录音读的是 seven o'clock，意思是“七点”。　来源：Module 7 · 单词听辨
+- g5t2-lw-122：听录音，选出相应的图片。（录音：eight o'clock） 图片：seven o'clock / eight o'clock / nine o'clock / six o'clock 答案：**eight o'clock**
+  - 解析：录音读的是 eight o'clock，意思是“八点”。　来源：Module 7 · 单词听辨
+- g5t2-lw-123：听录音，选出相应的图片。（录音：six o'clock） 图片：nine o'clock / seven o'clock / eight o'clock / six o'clock 答案：**six o'clock**
+  - 解析：录音读的是 six o'clock，意思是“六点”。　来源：Module 7 · 单词听辨
+- g5t2-lw-124：听录音，选出相应的图片。（录音：taxi） 图片：bus / hospital / nurse / taxi 答案：**taxi**
+  - 解析：录音读的是 taxi，意思是“出租车”。　来源：Module 7 · 单词听辨
+- g5t2-lw-125：听录音，选出相应的图片。（录音：hospital） 图片：school / hospital / taxi / house 答案：**hospital**
+  - 解析：录音读的是 hospital，意思是“医院”。　来源：Module 7 · 单词听辨
+- g5t2-lw-126：听录音，选出相应的图片。（录音：nurse） 图片：nurse / farmer / teacher / taxi 答案：**nurse**
+  - 解析：录音读的是 nurse，意思是“护士”。　来源：Module 7 · 单词听辨
+- g5t2-lw-127：听录音，选出你听到的单词。（录音：o'clock） 选项：clock / lock / o'clock / clap 答案：**o'clock**
+  - 解析：录音读的是 o'clock，意思是“……点钟”。注意和 clock、lock、clap 区分。　来源：Module 7 · 单词听辨
+- g5t2-lw-128：听录音，选出你听到的单词。（录音：work） 选项：work / walk / word / worker 答案：**work**
+  - 解析：录音读的是 work，意思是“工作”。注意和 walk、word、worker 区分。　来源：Module 7 · 单词听辨
+- g5t2-lw-129：听录音，选出你听到的单词。（录音：early） 选项：ear / really / early / every 答案：**early**
+  - 解析：录音读的是 early，意思是“早”。注意和 ear、really、every 区分。　来源：Module 7 · 单词听辨
+- g5t2-lw-130：听录音，选出你听到的单词。（录音：late） 选项：lake / late / plate / eight 答案：**late**
+  - 解析：录音读的是 late，意思是“晚；迟”。注意和 lake、plate、eight 区分。　来源：Module 7 · 单词听辨
+- g5t2-lw-131：听录音，选出你听到的单词。（录音：nurse） 选项：nose / horse / nice / nurse 答案：**nurse**
+  - 解析：录音读的是 nurse，意思是“护士”。注意和 nose、horse、nice 区分。　来源：Module 7 · 单词听辨
+- g5t2-lw-132：听录音，选出你听到的单词。（录音：will） 选项：well / wheel / wall / will 答案：**will**
+  - 解析：录音读的是 will，意思是“将；会”。注意和 well、wheel、wall 区分。　来源：Module 7 · 单词听辨
+- g5t2-lw-133：听录音，选出你听到的单词。（录音：hospital） 选项：hotel / hospital / horse / holiday 答案：**hospital**
+  - 解析：录音读的是 hospital，意思是“医院”。注意和 hotel、horse、holiday 区分。　来源：Module 7 · 单词听辨
+- g5t2-lw-134：听录音，选出你听到的句子。（录音：My father goes to work at eight o'clock.） 选项：My father goes to work at eight o'clock. / My father goes to work at seven o'clock. / My mother goes to work at eight o'clock. / My father goes to school at eight o'clock. 答案：**My father goes to work at eight o'clock.**
+  - 解析：录音读的是“My father goes to work at eight o'clock.”，意思是“我爸爸八点去上班。”。注意听清 eight、father、work。　来源：Module 7 · 句子听辨
+- g5t2-lw-135：听录音，选出你听到的句子。（录音：I'll be home at seven o'clock.） 选项：I'll be home at eleven o'clock. / I'll be at school at seven o'clock. / I'll be home at seven o'clock. / We'll be home at seven o'clock. 答案：**I'll be home at seven o'clock.**
+  - 解析：录音读的是“I'll be home at seven o'clock.”，意思是“我七点到家。”。注意听清 seven、home、I'll。　来源：Module 7 · 句子听辨
+- g5t2-lw-136：听录音，选出你听到的句子。（录音：She works at night.） 选项：She works at night. / She works in the morning. / He works at night. / She walks at night. 答案：**She works at night.**
+  - 解析：录音读的是“She works at night.”，意思是“她在晚上工作。”。注意听清 at、night、She、works。　来源：Module 7 · 句子听辨
+- g5t2-lw-137：听录音，选出你听到的句子。（录音：He gets up very early.） 选项：He gets up very late. / She gets up very early. / He gets up very early. / He goes to bed very early. 答案：**He gets up very early.**
+  - 解析：录音读的是“He gets up very early.”，意思是“他起得很早。”。注意听清 early、He、gets、up。　来源：Module 7 · 句子听辨
+- g5t2-lw-138：听录音，选出你听到的句子。（录音：Will you be home late?） 选项：Will you be home early? / Will you be home late? / Will you be at work late? / Are you home late? 答案：**Will you be home late?**
+  - 解析：录音读的是“Will you be home late?”，意思是“你会晚回家吗？”。注意听清 late、home、Will、be。　来源：Module 7 · 句子听辨
+- g5t2-lw-139：听录音，选出你听到的句子。（录音：My mother works in a hospital.） 选项：My mother works in a school. / My father works in a hospital. / My mother worked in a hospital. / My mother works in a hospital. 答案：**My mother works in a hospital.**
+  - 解析：录音读的是“My mother works in a hospital.”，意思是“我妈妈在医院工作。”。注意听清 hospital、mother、works。　来源：Module 7 · 句子听辨
+- g5t2-lw-140：听录音，选出你听到的句子。（录音：What time does your father go to work?） 选项：What time does your mother go to work? / What time does your father go to bed? / What time do you go to work? / What time does your father go to work? 答案：**What time does your father go to work?**
+  - 解析：录音读的是“What time does your father go to work?”，意思是“你爸爸几点去上班？”。注意听清 father、work、does、your。　来源：Module 7 · 句子听辨
+- g5t2-lw-141：听录音，选出相应的图片。（录音：kite） 图片：bird / kite / boat / paper 答案：**kite**
+  - 解析：录音读的是 kite，意思是“风筝”。　来源：Module 8 · 单词听辨
+- g5t2-lw-142：听录音，选出相应的图片。（录音：paper） 图片：paper / scissors / kite / robot 答案：**paper**
+  - 解析：录音读的是 paper，意思是“纸”。　来源：Module 8 · 单词听辨
+- g5t2-lw-143：听录音，选出相应的图片。（录音：scissors） 图片：paper / dragon / scissors / boat 答案：**scissors**
+  - 解析：录音读的是 scissors，意思是“剪刀”。　来源：Module 8 · 单词听辨
+- g5t2-lw-144：听录音，选出相应的图片。（录音：dragon） 图片：dragon / bird / kite / robot 答案：**dragon**
+  - 解析：录音读的是 dragon，意思是“龙”。　来源：Module 8 · 单词听辨
+- g5t2-lw-145：听录音，选出相应的图片。（录音：boat） 图片：kite / robot / boat / scissors 答案：**boat**
+  - 解析：录音读的是 boat，意思是“船”。　来源：Module 8 · 单词听辨
+- g5t2-lw-146：听录音，选出相应的图片。（录音：robot） 图片：dragon / robot / boat / paper 答案：**robot**
+  - 解析：录音读的是 robot，意思是“机器人”。　来源：Module 8 · 单词听辨
+- g5t2-lw-147：听录音，选出你听到的单词。（录音：kite） 选项：bike / white / cat / kite 答案：**kite**
+  - 解析：录音读的是 kite，意思是“风筝”。注意和 bike、white、cat 区分。　来源：Module 8 · 单词听辨
+- g5t2-lw-148：听录音，选出你听到的单词。（录音：made） 选项：make / may / name / made 答案：**made**
+  - 解析：录音读的是 made，意思是“做（make 的过去式）”。注意和 make、may、name 区分。　来源：Module 8 · 单词听辨
+- g5t2-lw-149：听录音，选出你听到的单词。（录音：paper） 选项：pencil / paper / people / picture 答案：**paper**
+  - 解析：录音读的是 paper，意思是“纸”。注意和 pencil、people、picture 区分。　来源：Module 8 · 单词听辨
+- g5t2-lw-150：听录音，选出你听到的单词。（录音：dragon） 选项：dragon / dress / drink / orange 答案：**dragon**
+  - 解析：录音读的是 dragon，意思是“龙”。注意和 dress、drink、orange 区分。　来源：Module 8 · 单词听辨
+- g5t2-lw-151：听录音，选出你听到的单词。（录音：help） 选项：hello / hat / help / yellow 答案：**help**
+  - 解析：录音读的是 help，意思是“帮助”。注意和 hello、hat、yellow 区分。　来源：Module 8 · 单词听辨
+- g5t2-lw-152：听录音，选出你听到的单词。（录音：tomorrow） 选项：tomorrow / today / tonight / together 答案：**tomorrow**
+  - 解析：录音读的是 tomorrow，意思是“明天”。注意和 today、tonight、together 区分。　来源：Module 8 · 单词听辨
+- g5t2-lw-153：听录音，选出你听到的单词。（录音：scissors） 选项：sisters / seasons / scissors / sixty 答案：**scissors**
+  - 解析：录音读的是 scissors，意思是“剪刀”。注意和 sisters、seasons、sixty 区分。　来源：Module 8 · 单词听辨
+- g5t2-lw-154：听录音，选出你听到的句子。（录音：Will you help me?） 选项：Will you help her? / Will you help me? / Can I help you? / Will you call me? 答案：**Will you help me?**
+  - 解析：录音读的是“Will you help me?”，意思是“你能帮我吗？”。注意听清 me、Will、help。　来源：Module 8 · 句子听辨
+- g5t2-lw-155：听录音，选出你听到的句子。（录音：I made a kite.） 选项：I made a cake. / I make a kite. / He made a kite. / I made a kite. 答案：**I made a kite.**
+  - 解析：录音读的是“I made a kite.”，意思是“我做了一只风筝。”。注意听清 kite、made、I。　来源：Module 8 · 句子听辨
+- g5t2-lw-156：听录音，选出你听到的句子。（录音：It's a dragon kite.） 选项：It's a bird kite. / It's a fish kite. / It's a dragon boat. / It's a dragon kite. 答案：**It's a dragon kite.**
+  - 解析：录音读的是“It's a dragon kite.”，意思是“这是一只龙形风筝。”。注意听清 dragon、kite。　来源：Module 8 · 句子听辨
+- g5t2-lw-157：听录音，选出你听到的句子。（录音：I will draw a picture.） 选项：I will draw a dragon. / I will draw a picture. / I drew a picture. / I will paint a picture. 答案：**I will draw a picture.**
+  - 解析：录音读的是“I will draw a picture.”，意思是“我要画一幅画。”。注意听清 picture、will、draw。　来源：Module 8 · 句子听辨
+- g5t2-lw-158：听录音，选出你听到的句子。（录音：Will you fly the kite tomorrow?） 选项：Will you fly the kite tomorrow? / Will you fly the kite today? / Did you fly the kite yesterday? / Will you make the kite tomorrow? 答案：**Will you fly the kite tomorrow?**
+  - 解析：录音读的是“Will you fly the kite tomorrow?”，意思是“你明天会去放风筝吗？”。注意听清 tomorrow、Will、fly。　来源：Module 8 · 句子听辨
+- g5t2-lw-159：听录音，选出你听到的句子。（录音：We need some paper.） 选项：We need some scissors. / We need some water. / We need some paper. / I need some paper. 答案：**We need some paper.**
+  - 解析：录音读的是“We need some paper.”，意思是“我们需要一些纸。”。注意听清 paper、We。　来源：Module 8 · 句子听辨
+- g5t2-lw-160：听录音，选出你听到的句子。（录音：First, draw a dragon.） 选项：First, draw a dragon. / First, cut the paper. / Then, draw a dragon. / First, draw a bird. 答案：**First, draw a dragon.**
+  - 解析：录音读的是“First, draw a dragon.”，意思是“首先，画一条龙。”。注意听清 draw、a、dragon、First。　来源：Module 8 · 句子听辨
+- g5t2-lw-161：听录音，选出相应的图片。（录音：shorts） 图片：T-shirt / socks / shorts / cap 答案：**shorts**
+  - 解析：录音读的是 shorts，意思是“短裤”。　来源：Module 9 · 单词听辨
+- g5t2-lw-162：听录音，选出相应的图片。（录音：socks） 图片：shorts / socks / shoes / cap 答案：**socks**
+  - 解析：录音读的是 socks，意思是“袜子”。　来源：Module 9 · 单词听辨
+- g5t2-lw-163：听录音，选出相应的图片。（录音：cap） 图片：socks / T-shirt / cake / cap 答案：**cap**
+  - 解析：录音读的是 cap，意思是“鸭舌帽”。　来源：Module 9 · 单词听辨
+- g5t2-lw-164：听录音，选出相应的图片。（录音：T-shirt） 图片：shorts / cap / socks / T-shirt 答案：**T-shirt**
+  - 解析：录音读的是 T-shirt，意思是“T恤衫”。　来源：Module 9 · 单词听辨
+- g5t2-lw-165：听录音，选出相应的图片。（录音：balloon） 图片：cake / balloon / cap / socks 答案：**balloon**
+  - 解析：录音读的是 balloon，意思是“气球”。　来源：Module 9 · 单词听辨
+- g5t2-lw-166：听录音，选出相应的图片。（录音：cake） 图片：cake / balloon / shorts / T-shirt 答案：**cake**
+  - 解析：录音读的是 cake，意思是“蛋糕”。　来源：Module 9 · 单词听辨
+- g5t2-lw-167：听录音，选出你听到的单词。（录音：laughed） 选项：laugh / left / laughed / lift 答案：**laughed**
+  - 解析：录音读的是 laughed，意思是“笑（laugh 的过去式）”。注意和 laugh、left、lift 区分。　来源：Module 9 · 单词听辨
+- g5t2-lw-168：听录音，选出你听到的单词。（录音：bought） 选项：bought / about / boat / both 答案：**bought**
+  - 解析：录音读的是 bought，意思是“买（buy 的过去式）”。注意和 about、boat、both 区分。　来源：Module 9 · 单词听辨
+- g5t2-lw-169：听录音，选出你听到的单词。（录音：watched） 选项：watch / wash / watched / washed 答案：**watched**
+  - 解析：录音读的是 watched，意思是“看（watch 的过去式）”。注意和 watch、wash、washed 区分。　来源：Module 9 · 单词听辨
+- g5t2-lw-170：听录音，选出你听到的单词。（录音：funny） 选项：money / funny / sunny / fun 答案：**funny**
+  - 解析：录音读的是 funny，意思是“有趣的；好笑的”。注意和 money、sunny、fun 区分。　来源：Module 9 · 单词听辨
+- g5t2-lw-171：听录音，选出你听到的单词。（录音：shorts） 选项：shirts / sports / shoes / shorts 答案：**shorts**
+  - 解析：录音读的是 shorts，意思是“短裤”。注意和 shirts、sports、shoes 区分。　来源：Module 9 · 单词听辨
+- g5t2-lw-172：听录音，选出你听到的单词。（录音：played） 选项：play / plate / plane / played 答案：**played**
+  - 解析：录音读的是 played，意思是“玩（play 的过去式）”。注意和 play、plate、plane 区分。　来源：Module 9 · 单词听辨
+- g5t2-lw-173：听录音，选出你听到的单词。（录音：party） 选项：park / party / past / pet 答案：**party**
+  - 解析：录音读的是 party，意思是“聚会”。注意和 park、past、pet 区分。　来源：Module 9 · 单词听辨
+- g5t2-lw-174：听录音，选出你听到的句子。（录音：We laughed a lot.） 选项：We laughed a lot. / We laugh a lot. / We learnt a lot. / We talked a lot. 答案：**We laughed a lot.**
+  - 解析：录音读的是“We laughed a lot.”，意思是“我们笑得很开心。”。注意听清 laughed。　来源：Module 9 · 句子听辨
+- g5t2-lw-175：听录音，选出你听到的句子。（录音：Mum bought new T-shirts for you.） 选项：Mum bought new shorts for you. / Mum bought new T-shirts for me. / Mum bought new T-shirts for you. / Dad bought new T-shirts for you. 答案：**Mum bought new T-shirts for you.**
+  - 解析：录音读的是“Mum bought new T-shirts for you.”，意思是“妈妈给你买了新T恤。”。注意听清 T、shirts、you、Mum。　来源：Module 9 · 句子听辨
+- g5t2-lw-176：听录音，选出你听到的句子。（录音：We watched a funny show.） 选项：We watched a funny show. / We watched a funny film. / We watch a funny show. / We watched a long show. 答案：**We watched a funny show.**
+  - 解析：录音读的是“We watched a funny show.”，意思是“我们看了一场有趣的表演。”。注意听清 show、watched、funny。　来源：Module 9 · 句子听辨
+- g5t2-lw-177：听录音，选出你听到的句子。（录音：I bought a cap for my brother.） 选项：I bought a cake for my brother. / I bought a cap for my sister. / I bought a cap for my brother. / I buy a cap for my brother. 答案：**I bought a cap for my brother.**
+  - 解析：录音读的是“I bought a cap for my brother.”，意思是“我给弟弟买了一顶帽子。”。注意听清 cap、brother、bought。　来源：Module 9 · 句子听辨
+- g5t2-lw-178：听录音，选出你听到的句子。（录音：They played football in the park.） 选项：They played basketball in the park. / They played football in the park. / They play football in the park. / We played football in the park. 答案：**They played football in the park.**
+  - 解析：录音读的是“They played football in the park.”，意思是“他们在公园踢了足球。”。注意听清 football、played、They。　来源：Module 9 · 句子听辨
+- g5t2-lw-179：听录音，选出你听到的句子。（录音：Where did you buy it?） 选项：When did you buy it? / Where did you find it? / Where do you buy it? / Where did you buy it? 答案：**Where did you buy it?**
+  - 解析：录音读的是“Where did you buy it?”，意思是“你在哪里买的它？”。注意听清 Where、buy、did。　来源：Module 9 · 句子听辨
+- g5t2-lw-180：听录音，选出你听到的句子。（录音：Did you have a good time?） 选项：Did you have a good day? / Do you have a good time? / Did she have a good time? / Did you have a good time? 答案：**Did you have a good time?**
+  - 解析：录音读的是“Did you have a good time?”，意思是“你玩得开心吗？”。注意听清 time、Did、you。　来源：Module 9 · 句子听辨
+- g5t2-lw-181：听录音，选出相应的图片。（录音：plane） 图片：taxi / plane / bus / ticket 答案：**plane**
+  - 解析：录音读的是 plane，意思是“飞机”。　来源：Module 10 · 单词听辨
+- g5t2-lw-182：听录音，选出相应的图片。（录音：ticket） 图片：ticket / phone / map / plane 答案：**ticket**
+  - 解析：录音读的是 ticket，意思是“票”。　来源：Module 10 · 单词听辨
+- g5t2-lw-183：听录音，选出相应的图片。（录音：suitcase） 图片：phone / ticket / suitcase / map 答案：**suitcase**
+  - 解析：录音读的是 suitcase，意思是“行李箱”。　来源：Module 10 · 单词听辨
+- g5t2-lw-184：听录音，选出相应的图片。（录音：phone） 图片：phone / map / ticket / taxi 答案：**phone**
+  - 解析：录音读的是 phone，意思是“电话”。　来源：Module 10 · 单词听辨
+- g5t2-lw-185：听录音，选出相应的图片。（录音：map） 图片：ticket / phone / map / suitcase 答案：**map**
+  - 解析：录音读的是 map，意思是“地图”。　来源：Module 10 · 单词听辨
+- g5t2-lw-186：听录音，选出相应的图片。（录音：New York） 图片：plane / New York / map / taxi 答案：**New York**
+  - 解析：录音读的是 New York，意思是“纽约”。　来源：Module 10 · 单词听辨
+- g5t2-lw-187：听录音，选出你听到的单词。（录音：airport） 选项：hair / sport / park / airport 答案：**airport**
+  - 解析：录音读的是 airport，意思是“机场”。注意和 hair、sport、park 区分。　来源：Module 10 · 单词听辨
+- g5t2-lw-188：听录音，选出你听到的单词。（录音：passport） 选项：sport / pass / park / passport 答案：**passport**
+  - 解析：录音读的是 passport，意思是“护照”。注意和 sport、pass、park 区分。　来源：Module 10 · 单词听辨
+- g5t2-lw-189：听录音，选出你听到的单词。（录音：ticket） 选项：pocket / ticket / chicken / kitchen 答案：**ticket**
+  - 解析：录音读的是 ticket，意思是“票”。注意和 pocket、chicken、kitchen 区分。　来源：Module 10 · 单词听辨
+- g5t2-lw-190：听录音，选出你听到的单词。（录音：going） 选项：going / go / goes / went 答案：**going**
+  - 解析：录音读的是 going，意思是“去（go 的 -ing 形式）”。注意和 go、goes、went 区分。　来源：Module 10 · 单词听辨
+- g5t2-lw-191：听录音，选出你听到的单词。（录音：journey） 选项：July / jacket / journey / juice 答案：**journey**
+  - 解析：录音读的是 journey，意思是“旅程”。注意和 July、jacket、juice 区分。　来源：Module 10 · 单词听辨
+- g5t2-lw-192：听录音，选出你听到的单词。（录音：arrived） 选项：arrived / arrive / drive / rained 答案：**arrived**
+  - 解析：录音读的是 arrived，意思是“到达（arrive 的过去式）”。注意和 arrive、drive、rained 区分。　来源：Module 10 · 单词听辨
+- g5t2-lw-193：听录音，选出你听到的单词。（录音：cousin） 选项：cooking / kitchen / cousin / dozen 答案：**cousin**
+  - 解析：录音读的是 cousin，意思是“堂（表）兄弟姐妹”。注意和 cooking、kitchen、dozen 区分。　来源：Module 10 · 单词听辨
+- g5t2-lw-194：听录音，选出你听到的句子。（录音：Where are you going?） 选项：Where are you from? / Where are you going? / Where did you go? / What are you doing? 答案：**Where are you going?**
+  - 解析：录音读的是“Where are you going?”，意思是“你要去哪里？”。注意听清 going、are、Where。　来源：Module 10 · 句子听辨
+- g5t2-lw-195：听录音，选出你听到的句子。（录音：I'm going to New York.） 选项：I'm going to London. / I went to New York. / She's going to New York. / I'm going to New York. 答案：**I'm going to New York.**
+  - 解析：录音读的是“I'm going to New York.”，意思是“我要去纽约。”。注意听清 New、York、I'm、going。　来源：Module 10 · 句子听辨
+- g5t2-lw-196：听录音，选出你听到的句子。（录音：I'm in New York now.） 选项：I'm in London now. / I was in New York. / We're in New York now. / I'm in New York now. 答案：**I'm in New York now.**
+  - 解析：录音读的是“I'm in New York now.”，意思是“我现在在纽约。”。注意听清 New、York、I'm、now。　来源：Module 10 · 句子听辨
+- g5t2-lw-197：听录音，选出你听到的句子。（录音：Have you got your passport?） 选项：Have you got your ticket? / Have you got your passport? / Has she got her passport? / Have you got your phone? 答案：**Have you got your passport?**
+  - 解析：录音读的是“Have you got your passport?”，意思是“你带护照了吗？”。注意听清 passport、Have、you、your。　来源：Module 10 · 句子听辨
+- g5t2-lw-198：听录音，选出你听到的句子。（录音：We arrived at the airport.） 选项：We arrived at the airport. / We arrived at the station. / We arrive at the airport. / They arrived at the airport. 答案：**We arrived at the airport.**
+  - 解析：录音读的是“We arrived at the airport.”，意思是“我们到达了机场。”。注意听清 airport、arrived、We。　来源：Module 10 · 句子听辨
+- g5t2-lw-199：听录音，选出你听到的句子。（录音：The journey was very long.） 选项：The journey was very short. / The journey is very long. / The journey was very long. / The plane was very big. 答案：**The journey was very long.**
+  - 解析：录音读的是“The journey was very long.”，意思是“旅程很长。”。注意听清 long、was、journey。　来源：Module 10 · 句子听辨
+- g5t2-lw-200：听录音，选出你听到的句子。（录音：My cousin met me at the airport.） 选项：My cousin met me at the airport. / My cousin met me at the station. / My uncle met me at the airport. / My cousin meets me at the airport. 答案：**My cousin met me at the airport.**
+  - 解析：录音读的是“My cousin met me at the airport.”，意思是“我表哥在机场接了我。”。注意听清 airport、cousin、met。　来源：Module 10 · 句子听辨

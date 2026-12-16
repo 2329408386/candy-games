@@ -375,14 +375,19 @@ def test_english_pages_audio_and_units():
         page = client.get("/games/" + game).get_data(as_text=True)
         assert "/pk/types/english.js?v=" in page and "/pk/types/english.css?v=" in page, game
         bank = client.get(f"/games/{game}/bank.json").get_json()
+        base = re.sub(r"^g\dt\d-", "", game)  # 三下起各学期的游戏叫 <学期>-<游戏>（g4t1-grammar）
         if game != "letters":  # 字母奇妙屋 covers all 26 letters, not units
-            assert bank["ui"]["units"] == ["U1", "U2", "U3", "U4", "U5", "U6"], game
+            units = bank["ui"]["units"]
+            # unitNames is a lookup (banks.py writes keys sorted: M1, M10, M2…); units gives the order shown.
+            assert units and set(units) == set(bank["ui"]["unitNames"]) and len(set(units)) == len(units), game
+            assert units == sorted(units, key=lambda u: (u[0], int(u[1:]))), game
+            assert all(re.fullmatch(r"[UM]\d{1,2}", u) for u in units), game  # Unit 1… or Module 1… (旧版五下、六下)
         else:  # only upper <-> lower case, and nothing is read aloud
             assert {q["kind"] for q in bank["questions"]} == {"upper-to-lower", "lower-to-upper"}
             assert not any("audio" in q for q in bank["questions"])
         audio = next((q["audio"] for q in bank["questions"] if "audio" in q), None)
         # Listening games have no same-screen 双人PK (both players would hear each other's recording).
-        assert ('"noPk": true' in page) == (game in ("listen-word", "read")), game
+        assert ('"noPk": true' in page) == (base in ("listen-word", "read")), game
         if audio:
             r = client.get("/static/audio/" + audio)
             assert r.status_code == 200 and r.mimetype == "audio/mpeg", game

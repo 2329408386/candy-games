@@ -1,0 +1,380 @@
+# 情景选择PK·三下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g3t2-scene.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据三年级下册各单元核心单词和句型自编，非教材原题。
+- 情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g3t2-sc-001：在动物园看到大熊猫，你想让朋友快看，你说：（图：大熊猫） 选项：Look at the tiger! / Look at the panda! / Look at the giraffe! 答案：**Look at the panda!**
+  - 解析：Look at the panda! 意思是“看那只大熊猫！”。考点：Look at … 意思是“看……”。　来源：Unit 1 · 情景交际
+- g3t2-sc-002：朋友指着几头大象问 What are they? 你回答：（图：两头大象） 选项：They're monkeys. / It's an elephant. / They're elephants. 答案：**They're elephants.**
+  - 解析：They're elephants. 意思是“它们是大象”。考点：问几个东西是什么用 What are they? 回答 They're …，名词用复数。　来源：Unit 1 · 情景交际
+- g3t2-sc-003：朋友问 Are they monkeys? 图上是两只猴子，你回答：（图：两只猴子） 选项：No, they aren't. / Yes, they are. / Yes, it is. 答案：**Yes, they are.**
+  - 解析：Yes, they are. 意思是“是的，它们是”。考点：Are they …? 肯定回答 Yes, they are.，否定回答 No, they aren't.　来源：Unit 1 · 情景交际
+- g3t2-sc-004：朋友问 Are they tigers? 图上是两只狮子，你回答：（图：两只狮子） 选项：Yes, they are. / No, it isn't. It's a tiger. / No, they aren't. They're lions. 答案：**No, they aren't. They're lions.**
+  - 解析：No, they aren't. They're lions. 意思是“不，它们不是。它们是狮子”。考点：Are they …? 否定回答 No, they aren't.　来源：Unit 1 · 情景交际
+- g3t2-sc-005：你想说“长颈鹿很高”：（图：长颈鹿） 选项：The giraffe is tall. / The giraffe is short. / The giraffe is small. 答案：**The giraffe is tall.**
+  - 解析：The giraffe is tall. 意思是“长颈鹿很高”。考点：tall 高的，short 矮的，small 小的。　来源：Unit 1 · 情景交际
+- g3t2-sc-006：你想说“老虎很强壮”：（图：老虎） 选项：The tiger is short. / The tiger is small. / The tiger is strong. 答案：**The tiger is strong.**
+  - 解析：The tiger is strong. 意思是“老虎很强壮”。考点：strong 强壮的。　来源：Unit 1 · 情景交际
+- g3t2-sc-007：你想说“鸵鸟跑得很快”：（图：鸵鸟） 选项：The ostrich is fast. / The ostrich is short. / The ostrich is green. 答案：**The ostrich is fast.**
+  - 解析：The ostrich is fast. 意思是“鸵鸟很快”。考点：fast 快的。　来源：Unit 1 · 情景交际
+- g3t2-sc-008：你想说“小猴子很可爱”：（图：猴子） 选项：The monkey is a bear. / The monkey is cute. / The monkey is tall. 答案：**The monkey is cute.**
+  - 解析：The monkey is cute. 意思是“猴子很可爱”。考点：cute 可爱的。　来源：Unit 1 · 情景交际
+- g3t2-sc-009：朋友问大熊猫是什么颜色的，你回答：（图：大熊猫） 选项：It's black and white. / It's red and yellow. / It's green and blue. 答案：**It's black and white.**
+  - 解析：It's black and white. 意思是“它是黑白相间的”。考点：说两种颜色用 and 连接：black and white 黑白相间。　来源：Unit 1 · 情景交际
+- g3t2-sc-010：朋友问 Which animal do you like? 你回答： 选项：I'm a panda. / I like pandas. / It's a zoo. 答案：**I like pandas.**
+  - 解析：I like pandas. 意思是“我喜欢大熊猫”。考点：Which animal do you like? 问喜欢哪种动物，回答 I like …（动物名常用复数）。　来源：Unit 1 · 情景交际
+- g3t2-sc-011：你想邀请朋友一起去动物园： 选项：I'm a zoo. / This is my zoo. / Let's go to the zoo. 答案：**Let's go to the zoo.**
+  - 解析：Let's go to the zoo. 意思是“我们去动物园吧”。考点：Let's … 意思是“我们……吧”，用来提建议。　来源：Unit 1 · 情景交际
+- g3t2-sc-012：朋友说 Let's go to the zoo. 你同意，你说： 选项：It's tall. / OK, let's go! / No, I'm Tom. 答案：**OK, let's go!**
+  - 解析：OK, let's go! 意思是“好的，我们走吧！”。考点：同意别人的建议可以说 OK! 或 Great!　来源：Unit 1 · 情景交际
+- g3t2-sc-013：你想说“我喜欢它们”：（图：两只大熊猫） 选项：I like they. / I like she. / I like them. 答案：**I like them.**
+  - 解析：I like them. 意思是“我喜欢它们”。考点：动词 like 后面用 them（他们/它们），不用 they。　来源：Unit 1 · 情景交际
+- g3t2-sc-014：你指着一只公狮子说“看他！他很强壮”：（图：狮子） 选项：Look at him! He's strong. / Look at him! He's small. / Look at he! He's strong. 答案：**Look at him! He's strong.**
+  - 解析：Look at him! He's strong. 意思是“看他！他很强壮”。考点：look at 后面用 him，不用 he；strong 强壮的。　来源：Unit 1 · 情景交际
+- g3t2-sc-015：你指着两只斑马问朋友“它们是什么？”：（图：两只斑马） 选项：Who is he? / What's this? / What are they? 答案：**What are they?**
+  - 解析：What are they? 意思是“它们是什么？”。考点：问几个东西是什么用 What are they?　来源：Unit 1 · 情景交际
+- g3t2-sc-016：朋友指着一只熊问 What's this? 你回答：（图：熊） 选项：It's a bear. / They're bears. / It's a lion. 答案：**It's a bear.**
+  - 解析：It's a bear. 意思是“它是一只熊”。考点：问一个东西用 What's this? 回答 It's a …　来源：Unit 1 · 情景交际
+- g3t2-sc-017：你想说“变色龙很小”：（图：变色龙） 选项：The chameleon is tall. / The chameleon is small. / The chameleon is strong. 答案：**The chameleon is small.**
+  - 解析：The chameleon is small. 意思是“变色龙很小”。考点：small 小的。　来源：Unit 1 · 情景交际
+- g3t2-sc-018：你想夸大象又大又强壮：（图：大象） 选项：The elephant is big and strong. / The elephant is short. / The elephant is small and cute. 答案：**The elephant is big and strong.**
+  - 解析：The elephant is big and strong. 意思是“大象又大又强壮”。考点：big 大的，strong 强壮的。　来源：Unit 1 · 情景交际
+- g3t2-sc-019：你想和朋友一起画动物，你说：（图：蜡笔、老虎） 选项：Look at the animals. / Let's draw animals. / Let's go to the zoo. 答案：**Let's draw animals.**
+  - 解析：Let's draw animals. 意思是“我们来画动物吧”。考点：draw 画画；Let's … 我们……吧。　来源：Unit 1 · 情景交际
+- g3t2-sc-020：“动物”用英语怎么说？ 选项：apple / family / animal 答案：**animal**
+  - 解析：animal 意思是“动物”。考点：animal 动物。　来源：Unit 1 · 情景交际
+- g3t2-sc-021：“老虎”用英语怎么说？（图：老虎） 选项：lion / tiger / bear 答案：**tiger**
+  - 解析：tiger 意思是“老虎”。考点：tiger 老虎，lion 狮子，bear 熊。　来源：Unit 1 · 情景交际
+- g3t2-sc-022：“长颈鹿”用英语怎么说？（图：长颈鹿） 选项：zebra / monkey / giraffe 答案：**giraffe**
+  - 解析：giraffe 意思是“长颈鹿”。考点：giraffe 长颈鹿，zebra 斑马，monkey 猴子。　来源：Unit 1 · 情景交际
+- g3t2-sc-023：下面哪个词是动物？ 选项：zebra / desk / ruler 答案：**zebra**
+  - 解析：zebra 意思是“斑马”。考点：zebra 斑马是动物，ruler 尺子、desk 书桌不是。　来源：Unit 1 · 情景交际
+- g3t2-sc-024：你想说动物“跑得快”，用哪个词？ 选项：cute / tall / fast 答案：**fast**
+  - 解析：fast 意思是“快的”。考点：fast 快的，tall 高的，cute 可爱的。　来源：Unit 1 · 情景交际
+- g3t2-sc-025：朋友指着一只老虎问 Is it a tiger? 你回答：（图：老虎） 选项：Yes, it is. / Yes, they are. / No, it isn't. 答案：**Yes, it is.**
+  - 解析：Yes, it is. 意思是“是的，它是”。考点：Is it …? 肯定回答 Yes, it is.；Are they …? 才用 they 回答。　来源：Unit 1 · 情景交际
+- g3t2-sc-026：你想说“长颈鹿高，猴子矮”：（图：长颈鹿、猴子） 选项：The giraffe is small. The monkey is tall. / The giraffe is tall. The monkey is short. / The giraffe is short. The monkey is tall. 答案：**The giraffe is tall. The monkey is short.**
+  - 解析：The giraffe is tall. The monkey is short. 意思是“长颈鹿高，猴子矮”。考点：tall 高的，short 矮的。　来源：Unit 1 · 情景交际
+- g3t2-sc-027：朋友说 Look at the zebras! 你回答：（图：两只斑马） 选项：Wow! They're black and white. / Wow! They're red. / Wow! It's a bear. 答案：**Wow! They're black and white.**
+  - 解析：Wow! They're black and white. 意思是“哇！它们是黑白相间的”。考点：斑马是黑白相间的：black and white。　来源：Unit 1 · 情景交际
+- g3t2-sc-028：你想说“熊猫很可爱，我喜欢它们”：（图：大熊猫） 选项：Pandas is cute. I like them. / Pandas are cute. I like them. / Pandas are cute. I like him. 答案：**Pandas are cute. I like them.**
+  - 解析：Pandas are cute. I like them. 意思是“熊猫很可爱，我喜欢它们”。考点：几只动物用 are，like 后面说“它们”用 them。　来源：Unit 1 · 情景交际
+- g3t2-sc-029：下面句子书写正确的是： 选项：They're monkey. / They is monkeys. / They're monkeys. 答案：**They're monkeys.**
+  - 解析：They're monkeys. 意思是“它们是猴子”。考点：They're = They are，后面的名词用复数 monkeys。　来源：Unit 1 · 情景交际
+- g3t2-sc-030：你向朋友介绍你的动物朋友们，你说：（图：大熊猫、猴子、大象） 选项：They're my family. / They're my animal friends. / It's my school bag. 答案：**They're my animal friends.**
+  - 解析：They're my animal friends. 意思是“它们是我的动物朋友”。考点：animal friends 动物朋友。　来源：Unit 1 · 情景交际
+- g3t2-sc-031：老师让大家摸摸鼻子，老师说：（图：鼻子） 选项：Touch your nose. / Touch your ear. / Touch your mouth. 答案：**Touch your nose.**
+  - 解析：Touch your nose. 意思是“摸摸你的鼻子”。考点：Touch your … 意思是“摸摸你的……”。　来源：Unit 2 · 情景交际
+- g3t2-sc-032：你想说“我有两只眼睛”：（图：眼睛） 选项：I've got two eye. / I've got two eyes. / I've got two ears. 答案：**I've got two eyes.**
+  - 解析：I've got two eyes. 意思是“我有两只眼睛”。考点：I've got … 我有……；两个以上用复数 eyes。　来源：Unit 2 · 情景交际
+- g3t2-sc-033：你想说“我是长头发”：（图：女孩） 选项：I've got long hair. / I've got a long nose. / I've got long legs. 答案：**I've got long hair.**
+  - 解析：I've got long hair. 意思是“我有长头发”。考点：hair 头发；I've got … 我有……　来源：Unit 2 · 情景交际
+- g3t2-sc-034：你指着大象说“它有一个长鼻子”：（图：大象） 选项：It's got a small nose. / It's got a long nose. / It's got two noses. 答案：**It's got a long nose.**
+  - 解析：It's got a long nose. 意思是“它有一个长鼻子”。考点：it 后面用 has got（'s got）。　来源：Unit 2 · 情景交际
+- g3t2-sc-035：你想说“他的耳朵很大”：（图：男孩、耳朵） 选项：She's got big ears. / He's got big eyes. / He's got big ears. 答案：**He's got big ears.**
+  - 解析：He's got big ears. 意思是“他有一双大耳朵”。考点：he 他，she 她；he 后面用 has got（'s got）。　来源：Unit 2 · 情景交际
+- g3t2-sc-036：你想说“我用鼻子闻”：（图：鼻子） 选项：I eat with my nose. / I smell with my nose. / I hear with my nose. 答案：**I smell with my nose.**
+  - 解析：I smell with my nose. 意思是“我用鼻子闻”。考点：smell 闻，hear 听，eat 吃；with my … 用我的……　来源：Unit 2 · 情景交际
+- g3t2-sc-037：你想说“我用耳朵听”：（图：耳朵） 选项：I talk with my ears. / I hear with my eyes. / I hear with my ears. 答案：**I hear with my ears.**
+  - 解析：I hear with my ears. 意思是“我用耳朵听”。考点：hear 听见，用耳朵 ears。　来源：Unit 2 · 情景交际
+- g3t2-sc-038：你想说“我用嘴吃东西”：（图：嘴） 选项：I eat with my mouth. / I smell with my mouth. / I eat with my hands. 答案：**I eat with my mouth.**
+  - 解析：I eat with my mouth. 意思是“我用嘴吃东西”。考点：eat 吃，mouth 嘴。　来源：Unit 2 · 情景交际
+- g3t2-sc-039：“两只脚”用英语怎么说？（图：两只脚） 选项：two foots / two foot / two feet 答案：**two feet**
+  - 解析：two feet 意思是“两只脚”。考点：foot 的复数是 feet，不加 s。　来源：Unit 2 · 情景交际
+- g3t2-sc-040：“孩子们”用英语怎么说？（图：几个孩子） 选项：children / childs / child 答案：**children**
+  - 解析：children 意思是“孩子们”。考点：child 的复数是 children。　来源：Unit 2 · 情景交际
+- g3t2-sc-041：做游戏时，你说“摸摸你的头”： 选项：Touch your face. / Touch your head. / Touch your hand. 答案：**Touch your head.**
+  - 解析：Touch your head. 意思是“摸摸你的头”。考点：head 头，hand 手，face 脸。　来源：Unit 2 · 情景交际
+- g3t2-sc-042：下雪了，你想和朋友堆雪人，你说：（图：雪人） 选项：Let's make a snowman. / Let's go to the zoo. / Look at the panda. 答案：**Let's make a snowman.**
+  - 解析：Let's make a snowman. 意思是“我们来堆雪人吧”。考点：Let's make a snowman. 我们来堆雪人吧。　来源：Unit 2 · 情景交际
+- g3t2-sc-043：“身体”用英语怎么说？（图：人的身体） 选项：hand / body / head 答案：**body**
+  - 解析：body 意思是“身体”。考点：body 身体，head 头，hand 手。　来源：Unit 2 · 情景交际
+- g3t2-sc-044：“手臂”用英语怎么说？（图：手臂） 选项：hand / leg / arm 答案：**arm**
+  - 解析：arm 意思是“手臂”。考点：arm 手臂，leg 腿，hand 手。　来源：Unit 2 · 情景交际
+- g3t2-sc-045：“腿”用英语怎么说？（图：腿） 选项：foot / leg / arm 答案：**leg**
+  - 解析：leg 意思是“腿”。考点：leg 腿，arm 手臂，foot 脚。　来源：Unit 2 · 情景交际
+- g3t2-sc-046：“耳朵”用英语怎么说？（图：耳朵） 选项：eye / nose / ear 答案：**ear**
+  - 解析：ear 意思是“耳朵”。考点：ear 耳朵，eye 眼睛，nose 鼻子。　来源：Unit 2 · 情景交际
+- g3t2-sc-047：“嘴”用英语怎么说？（图：嘴） 选项：mouth / nose / face 答案：**mouth**
+  - 解析：mouth 意思是“嘴”。考点：mouth 嘴，nose 鼻子，face 脸。　来源：Unit 2 · 情景交际
+- g3t2-sc-048：你指着自己的脸说：（图：脸） 选项：This is my hand. / This is my foot. / This is my face. 答案：**This is my face.**
+  - 解析：This is my face. 意思是“这是我的脸”。考点：face 脸。　来源：Unit 2 · 情景交际
+- g3t2-sc-049：朋友问 Have you got long hair? 你是短头发，你回答： 选项：No, I haven't. / No, I'm not. / Yes, I have. 答案：**No, I haven't.**
+  - 解析：No, I haven't. 意思是“不，我没有”。考点：Have you got …? 回答 Yes, I have. / No, I haven't.　来源：Unit 2 · 情景交际
+- g3t2-sc-050：朋友问 Has your sister got long hair? 你妹妹是长头发，你回答：（图：女孩） 选项：Yes, he has. / Yes, she has. / No, she hasn't. 答案：**Yes, she has.**
+  - 解析：Yes, she has. 意思是“是的，她是长头发”。考点：Has she got …? 回答 Yes, she has. / No, she hasn't.　来源：Unit 2 · 情景交际
+- g3t2-sc-051：你想说“我有两只手”：（图：两只手） 选项：I've got two hands. / I've got two hand. / I've got two arms. 答案：**I've got two hands.**
+  - 解析：I've got two hands. 意思是“我有两只手”。考点：两个以上用复数 hands。　来源：Unit 2 · 情景交际
+- g3t2-sc-052：你想说“猴子的胳膊很长”：（图：猴子） 选项：The monkey has got a long nose. / The monkey has got long arms. / The monkey has got long ears. 答案：**The monkey has got long arms.**
+  - 解析：The monkey has got long arms. 意思是“猴子有长长的胳膊”。考点：arm 手臂；the monkey 后面用 has got。　来源：Unit 2 · 情景交际
+- g3t2-sc-053：你想说“长颈鹿的腿很长”：（图：长颈鹿） 选项：The giraffe has got long ears. / The giraffe has got short legs. / The giraffe has got long legs. 答案：**The giraffe has got long legs.**
+  - 解析：The giraffe has got long legs. 意思是“长颈鹿有长长的腿”。考点：leg 腿，long 长的，short 短的。　来源：Unit 2 · 情景交际
+- g3t2-sc-054：下面哪个词不是身体部位？ 选项：toe / zoo / arm 答案：**zoo**
+  - 解析：zoo 意思是“动物园”。考点：zoo 是动物园；arm 手臂、toe 脚趾都是身体部位。　来源：Unit 2 · 情景交际
+- g3t2-sc-055：做游戏时，你想让大家停下来，你说：（图：停止的手势） 选项：Look at me! / Touch your toes! / Stop! 答案：**Stop!**
+  - 解析：Stop! 意思是“停！”。考点：Stop! 停下！　来源：Unit 2 · 情景交际
+- g3t2-sc-056：比赛赢了，你高兴地说“我们是最棒的队！”：（图：奖杯） 选项：We're the best team! / We're the best snowman! / We're the best food! 答案：**We're the best team!**
+  - 解析：We're the best team! 意思是“我们是最棒的队！”。考点：team 队，best 最好的。　来源：Unit 2 · 情景交际
+- g3t2-sc-057：下面句子书写正确的是： 选项：My hands is small. / My hand are small. / My hands are small. 答案：**My hands are small.**
+  - 解析：My hands are small. 意思是“我的手很小”。考点：hands 是复数，后面用 are。　来源：Unit 2 · 情景交际
+- g3t2-sc-058：下面句子书写正确的是： 选项：She has got long hair. / She has got long hairs. / She have got long hair. 答案：**She has got long hair.**
+  - 解析：She has got long hair. 意思是“她有长头发”。考点：she 后面用 has got；hair（头发）不加 s。　来源：Unit 2 · 情景交际
+- g3t2-sc-059：你想说“我有十个脚趾”： 选项：I've got two toes. / I've got ten toes. / I've got ten fingers. 答案：**I've got ten toes.**
+  - 解析：I've got ten toes. 意思是“我有十个脚趾”。考点：toe 脚趾，ten toes 十个脚趾。　来源：Unit 2 · 情景交际
+- g3t2-sc-060：老师问你用什么看东西，你想说“我用眼睛看”：（图：眼睛） 选项：I see with my eyes. / I see with my ears. / I see with my mouth. 答案：**I see with my eyes.**
+  - 解析：I see with my eyes. 意思是“我用眼睛看”。考点：see 看，eyes 眼睛。　来源：Unit 2 · 情景交际
+- g3t2-sc-061：你喜欢吃面条，你说：（图：面条） 选项：I like rice. / I don't like noodles. / I like noodles. 答案：**I like noodles.**
+  - 解析：I like noodles. 意思是“我喜欢面条”。考点：I like … 我喜欢……　来源：Unit 3 · 情景交际
+- g3t2-sc-062：你不喜欢吃胡萝卜，你说：（图：胡萝卜） 选项：I don't like carrots. / I like carrots. / I don't like tomatoes. 答案：**I don't like carrots.**
+  - 解析：I don't like carrots. 意思是“我不喜欢胡萝卜”。考点：I don't like … 我不喜欢……　来源：Unit 3 · 情景交际
+- g3t2-sc-063：朋友问 Do you like fish? 你喜欢，你回答：（图：鱼） 选项：No, I don't. / Yes, I am. / Yes, I do. 答案：**Yes, I do.**
+  - 解析：Yes, I do. 意思是“是的，我喜欢”。考点：Do you like …? 回答 Yes, I do. / No, I don't.　来源：Unit 3 · 情景交际
+- g3t2-sc-064：朋友问 Do you like tomatoes? 你不喜欢，你回答：（图：西红柿） 选项：No, I don't. / Yes, I do. / No, I'm not. 答案：**No, I don't.**
+  - 解析：No, I don't. 意思是“不，我不喜欢”。考点：Do you like …? 否定回答 No, I don't.　来源：Unit 3 · 情景交际
+- g3t2-sc-065：你想问朋友“你喜欢香蕉吗？”：（图：香蕉） 选项：Do you like bears? / Do you like bananas? / Are you bananas? 答案：**Do you like bananas?**
+  - 解析：Do you like bananas? 意思是“你喜欢香蕉吗？”。考点：问别人喜不喜欢用 Do you like …?　来源：Unit 3 · 情景交际
+- g3t2-sc-066：你想说“我哥哥喜欢鸡肉”：（图：男孩、鸡腿） 选项：My brother likes chicken. / My brother like chicken. / My brother likes fish. 答案：**My brother likes chicken.**
+  - 解析：My brother likes chicken. 意思是“我哥哥喜欢鸡肉”。考点：说单个的别人喜欢时 like 加 s：likes。　来源：Unit 3 · 情景交际
+- g3t2-sc-067：你想说“我妈妈不喜欢肉”：（图：妈妈、肉） 选项：My mum don't like meat. / My mum doesn't like meat. / My mum likes meat. 答案：**My mum doesn't like meat.**
+  - 解析：My mum doesn't like meat. 意思是“我妈妈不喜欢肉”。考点：he、she、my mum 等后面用 doesn't like。　来源：Unit 3 · 情景交际
+- g3t2-sc-068：你尝了一口草莓，觉得很好吃，你说：（图：草莓） 选项：It's fast! / It's tall! / It's yummy! 答案：**It's yummy!**
+  - 解析：It's yummy! 意思是“真好吃！”。考点：yummy 美味的，很好吃的。　来源：Unit 3 · 情景交际
+- g3t2-sc-069：你告诉朋友早餐有牛奶和香蕉：（图：牛奶、香蕉） 选项：I don't like milk and bananas. / We've got milk and bananas for breakfast. / We've got milk and bananas for lunch. 答案：**We've got milk and bananas for breakfast.**
+  - 解析：We've got milk and bananas for breakfast. 意思是“我们早餐有牛奶和香蕉”。考点：for breakfast 早餐吃，for lunch 午餐吃。　来源：Unit 3 · 情景交际
+- g3t2-sc-070：中午，妈妈把午饭做好了，她说：（图：米饭、鱼） 选项：Lunch is yummy! / Breakfast is ready! / Lunch is ready! 答案：**Lunch is ready!**
+  - 解析：Lunch is ready! 意思是“午饭准备好了！”。考点：lunch 午餐，ready 准备好的。　来源：Unit 3 · 情景交际
+- g3t2-sc-071：下午，你想和奶奶一起喝下午茶，你说：（图：茶、蛋糕） 选项：Let's have afternoon tea. / Let's go to the zoo. / Let's have breakfast. 答案：**Let's have afternoon tea.**
+  - 解析：Let's have afternoon tea. 意思是“我们来喝下午茶吧”。考点：afternoon tea 下午茶。　来源：Unit 3 · 情景交际
+- g3t2-sc-072：你想说“我喜欢水果”：（图：苹果、香蕉、葡萄） 选项：I like vegetables. / I like fish. / I like fruit. 答案：**I like fruit.**
+  - 解析：I like fruit. 意思是“我喜欢水果”。考点：fruit 水果，vegetable 蔬菜。　来源：Unit 3 · 情景交际
+- g3t2-sc-073：你想说“我喜欢沙拉”：（图：沙拉） 选项：I like salad. / I like sushi. / I like sandwiches. 答案：**I like salad.**
+  - 解析：I like salad. 意思是“我喜欢沙拉”。考点：salad 沙拉，sandwich 三明治，sushi 寿司。　来源：Unit 3 · 情景交际
+- g3t2-sc-074：“早餐”用英语怎么说？ 选项：lunch / breakfast / afternoon tea 答案：**breakfast**
+  - 解析：breakfast 意思是“早餐”。考点：breakfast 早餐，lunch 午餐。　来源：Unit 3 · 情景交际
+- g3t2-sc-075：“午餐”用英语怎么说？ 选项：lunch / breakfast / juice 答案：**lunch**
+  - 解析：lunch 意思是“午餐”。考点：lunch 午餐，breakfast 早餐，juice 果汁。　来源：Unit 3 · 情景交际
+- g3t2-sc-076：“葡萄”用英语怎么说？（图：葡萄） 选项：strawberry / grape / orange 答案：**grape**
+  - 解析：grape 意思是“葡萄”。考点：grape 葡萄，strawberry 草莓。　来源：Unit 3 · 情景交际
+- g3t2-sc-077：下面哪个是蔬菜？ 选项：banana / chicken / carrot 答案：**carrot**
+  - 解析：carrot 意思是“胡萝卜”。考点：carrot 胡萝卜是蔬菜；banana 香蕉是水果，chicken 鸡肉是肉。　来源：Unit 3 · 情景交际
+- g3t2-sc-078：下面哪个是水果？ 选项：rice / strawberry / cucumber 答案：**strawberry**
+  - 解析：strawberry 意思是“草莓”。考点：strawberry 草莓是水果；cucumber 黄瓜是蔬菜，rice 是米饭。　来源：Unit 3 · 情景交际
+- g3t2-sc-079：下面哪个是喝的？ 选项：noodles / rice / juice 答案：**juice**
+  - 解析：juice 意思是“果汁”。考点：juice 果汁可以喝；rice 米饭、noodles 面条是吃的。　来源：Unit 3 · 情景交际
+- g3t2-sc-080：你把三明治递给朋友，你说：（图：三明治） 选项：Here you are. / Thank you. / Goodbye! 答案：**Here you are.**
+  - 解析：Here you are. 意思是“给你”。考点：递东西给别人说 Here you are.　来源：Unit 3 · 情景交际
+- g3t2-sc-081：朋友请你吃蛋糕，你说：（图：蛋糕） 选项：Here you are. / Goodbye! / Thank you! 答案：**Thank you!**
+  - 解析：Thank you! 意思是“谢谢你！”。考点：接受别人的东西要说 Thank you!　来源：Unit 3 · 情景交际
+- g3t2-sc-082：你想问朋友“你喜欢饺子吗？”：（图：饺子） 选项：Do you like dumplings? / Is it a dumpling? / Do you like sushi? 答案：**Do you like dumplings?**
+  - 解析：Do you like dumplings? 意思是“你喜欢饺子吗？”。考点：Do you like …? 你喜欢……吗？　来源：Unit 3 · 情景交际
+- g3t2-sc-083：你想说“汤姆喜欢寿司”：（图：男孩、寿司） 选项：Tom likes salad. / Tom likes sushi. / Tom like sushi. 答案：**Tom likes sushi.**
+  - 解析：Tom likes sushi. 意思是“汤姆喜欢寿司”。考点：Tom 是单个的别人，like 要加 s。　来源：Unit 3 · 情景交际
+- g3t2-sc-084：朋友问 Does she like grapes? 她喜欢，你回答：（图：女孩、葡萄） 选项：Yes, she does. / Yes, she is. / No, she doesn't. 答案：**Yes, she does.**
+  - 解析：Yes, she does. 意思是“是的，她喜欢”。考点：Does she like …? 回答 Yes, she does. / No, she doesn't.　来源：Unit 3 · 情景交际
+- g3t2-sc-085：你想说“饺子真好吃”：（图：饺子） 选项：Dumplings are strong. / Dumplings are yummy. / Dumplings are cute. 答案：**Dumplings are yummy.**
+  - 解析：Dumplings are yummy. 意思是“饺子很好吃”。考点：yummy 好吃的。　来源：Unit 3 · 情景交际
+- g3t2-sc-086：“玉米”用英语怎么说？（图：玉米） 选项：cake / carrot / corn 答案：**corn**
+  - 解析：corn 意思是“玉米”。考点：corn 玉米，carrot 胡萝卜，cake 蛋糕。　来源：Unit 3 · 情景交际
+- g3t2-sc-087：下面句子书写正确的是： 选项：She like noodles. / She likes noodles. / She likes noodle. 答案：**She likes noodles.**
+  - 解析：She likes noodles. 意思是“她喜欢面条”。考点：she 后面 like 加 s；面条用 noodles。　来源：Unit 3 · 情景交际
+- g3t2-sc-088：下面句子书写正确的是： 选项：I not like fish. / I doesn't like fish. / I don't like fish. 答案：**I don't like fish.**
+  - 解析：I don't like fish. 意思是“我不喜欢鱼”。考点：I 后面用 don't like。　来源：Unit 3 · 情景交际
+- g3t2-sc-089：“黄瓜”用英语怎么说？（图：黄瓜） 选项：cucumber / corn / carrot 答案：**cucumber**
+  - 解析：cucumber 意思是“黄瓜”。考点：cucumber 黄瓜。　来源：Unit 3 · 情景交际
+- g3t2-sc-090：你想说“米饭和鱼很好吃”：（图：米饭、鱼） 选项：Rice and fish are tall. / Rice and fish are fast. / Rice and fish are yummy. 答案：**Rice and fish are yummy.**
+  - 解析：Rice and fish are yummy. 意思是“米饭和鱼很好吃”。考点：yummy 好吃的。　来源：Unit 3 · 情景交际
+- g3t2-sc-091：你想问新朋友的爱好是什么： 选项：What colour is it? / What's your hobby? / What's your name? 答案：**What's your hobby?**
+  - 解析：What's your hobby? 意思是“你的爱好是什么？”。考点：问爱好用 What's your hobby?　来源：Unit 4 · 情景交际
+- g3t2-sc-092：朋友问 What's your hobby? 你喜欢游泳，你回答：（图：游泳） 选项：I like singing. / I like swim. / I like swimming. 答案：**I like swimming.**
+  - 解析：I like swimming. 意思是“我喜欢游泳”。考点：like 后面接动词加 ing：swimming。　来源：Unit 4 · 情景交际
+- g3t2-sc-093：朋友问你的爱好，你喜欢阅读，你回答：（图：书） 选项：I like dancing. / I like reading. / I like skating. 答案：**I like reading.**
+  - 解析：I like reading. 意思是“我喜欢阅读”。考点：reading 阅读，dancing 跳舞，skating 滑冰。　来源：Unit 4 · 情景交际
+- g3t2-sc-094：你想说“我哥哥喜欢画画”：（图：男孩、蜡笔） 选项：My brother like drawing. / My brother likes singing. / My brother likes drawing. 答案：**My brother likes drawing.**
+  - 解析：My brother likes drawing. 意思是“我哥哥喜欢画画”。考点：my brother 后面 like 加 s；drawing 画画。　来源：Unit 4 · 情景交际
+- g3t2-sc-095：你想说“我妹妹喜欢跳舞”：（图：跳舞） 选项：My sister likes dancing. / My sister likes skiing. / My sister likes dance. 答案：**My sister likes dancing.**
+  - 解析：My sister likes dancing. 意思是“我妹妹喜欢跳舞”。考点：likes 后面接 dancing（dance 去 e 加 ing）。　来源：Unit 4 · 情景交际
+- g3t2-sc-096：朋友问 What do you like doing in your free time? 你喜欢放风筝：（图：风筝） 选项：I like skating. / I like kites flying. / I like flying kites. 答案：**I like flying kites.**
+  - 解析：I like flying kites. 意思是“我喜欢放风筝”。考点：fly kites 放风筝，like 后面用 flying kites。　来源：Unit 4 · 情景交际
+- g3t2-sc-097：冬天到了，你想约朋友去滑冰：（图：冰鞋） 选项：Let's go skating! / Let's go to the zoo! / Let's go swimming! 答案：**Let's go skating!**
+  - 解析：Let's go skating! 意思是“我们去滑冰吧！”。考点：go skating 去滑冰。　来源：Unit 4 · 情景交际
+- g3t2-sc-098：你的爱好是滑雪，你说：（图：滑雪） 选项：I like singing. / I like skiing. / I like skating. 答案：**I like skiing.**
+  - 解析：I like skiing. 意思是“我喜欢滑雪”。考点：ski 滑雪 → skiing，skate 滑冰 → skating。　来源：Unit 4 · 情景交际
+- g3t2-sc-099：你喜欢观察昆虫，你说：（图：瓢虫） 选项：I like watching insects. / I like eating insects. / I like drawing robots. 答案：**I like watching insects.**
+  - 解析：I like watching insects. 意思是“我喜欢观察昆虫”。考点：watch insects 观察昆虫。　来源：Unit 4 · 情景交际
+- g3t2-sc-100：你想说“我爷爷喜欢园艺”：（图：爷爷、花） 选项：My grandpa likes swimming. / My grandpa likes gardening. / My grandpa likes skiing. 答案：**My grandpa likes gardening.**
+  - 解析：My grandpa likes gardening. 意思是“我爷爷喜欢园艺”。考点：garden 做园艺 → gardening。　来源：Unit 4 · 情景交际
+- g3t2-sc-101：你觉得观察昆虫很有趣，你说：（图：瓢虫） 选项：It's small! / It's yummy! / It's interesting! 答案：**It's interesting!**
+  - 解析：It's interesting! 意思是“真有趣！”。考点：interesting 有趣的。　来源：Unit 4 · 情景交际
+- g3t2-sc-102：朋友问 Do you like singing? 你喜欢，你回答：（图：麦克风） 选项：Yes, I am. / Yes, I do. / No, I don't. 答案：**Yes, I do.**
+  - 解析：Yes, I do. 意思是“是的，我喜欢”。考点：Do you like …? 回答 Yes, I do.　来源：Unit 4 · 情景交际
+- g3t2-sc-103：朋友问 Does he like swimming? 他不喜欢，你回答：（图：男孩） 选项：Yes, he does. / No, he isn't. / No, he doesn't. 答案：**No, he doesn't.**
+  - 解析：No, he doesn't. 意思是“不，他不喜欢”。考点：Does he like …? 否定回答 No, he doesn't.　来源：Unit 4 · 情景交际
+- g3t2-sc-104：你想说“我空闲时喜欢画画”：（图：蜡笔） 选项：I like drawing in my free time. / I like dancing in my free time. / I like drawing at the zoo. 答案：**I like drawing in my free time.**
+  - 解析：I like drawing in my free time. 意思是“我空闲时喜欢画画”。考点：in my free time 在我空闲的时候。　来源：Unit 4 · 情景交际
+- g3t2-sc-105：“爱好”用英语怎么说？ 选项：home / hello / hobby 答案：**hobby**
+  - 解析：hobby 意思是“爱好”。考点：hobby 爱好。　来源：Unit 4 · 情景交际
+- g3t2-sc-106：“游泳”用英语怎么说？（图：游泳） 选项：swim / sing / ski 答案：**swim**
+  - 解析：swim 意思是“游泳”。考点：swim 游泳，sing 唱歌，ski 滑雪。　来源：Unit 4 · 情景交际
+- g3t2-sc-107：“滑冰”用英语怎么说？（图：冰鞋） 选项：ski / skate / swim 答案：**skate**
+  - 解析：skate 意思是“滑冰”。考点：skate 滑冰，ski 滑雪。　来源：Unit 4 · 情景交际
+- g3t2-sc-108：“风筝”用英语怎么说？（图：风筝） 选项：kite / white / cake 答案：**kite**
+  - 解析：kite 意思是“风筝”。考点：kite 风筝。　来源：Unit 4 · 情景交际
+- g3t2-sc-109：“机器人”用英语怎么说？（图：机器人） 选项：ruler / robot / rice 答案：**robot**
+  - 解析：robot 意思是“机器人”。考点：robot 机器人。　来源：Unit 4 · 情景交际
+- g3t2-sc-110：“昆虫”用英语怎么说？（图：瓢虫） 选项：plant / animal / insect 答案：**insect**
+  - 解析：insect 意思是“昆虫”。考点：insect 昆虫，animal 动物，plant 植物。　来源：Unit 4 · 情景交际
+- g3t2-sc-111：你想说“他放学后喜欢游泳”：（图：男孩、游泳） 选项：He likes singing after school. / He likes swimming after school. / He like swimming after school. 答案：**He likes swimming after school.**
+  - 解析：He likes swimming after school. 意思是“他放学后喜欢游泳”。考点：after school 放学后；he 后面用 likes。　来源：Unit 4 · 情景交际
+- g3t2-sc-112：你想说“我喜欢种植物”：（图：幼苗） 选项：I like eating plants. / I like watching robots. / I like growing plants. 答案：**I like growing plants.**
+  - 解析：I like growing plants. 意思是“我喜欢种植物”。考点：grow plants 种植物。　来源：Unit 4 · 情景交际
+- g3t2-sc-113：朋友问 What's her hobby? 图上的女孩在跳舞，你回答：（图：跳舞的女孩） 选项：She likes dancing. / She likes swimming. / He likes dancing. 答案：**She likes dancing.**
+  - 解析：She likes dancing. 意思是“她喜欢跳舞”。考点：her 她的；回答用 She likes …　来源：Unit 4 · 情景交际
+- g3t2-sc-114：朋友问 What's his hobby? 图上的男孩在画画，你回答：（图：男孩、蜡笔） 选项：He likes skating. / She likes drawing. / He likes drawing. 答案：**He likes drawing.**
+  - 解析：He likes drawing. 意思是“他喜欢画画”。考点：his 他的；回答用 He likes …　来源：Unit 4 · 情景交际
+- g3t2-sc-115：你想邀请朋友一起唱歌，你说：（图：麦克风） 选项：Let's sing! / Let's ski! / Let's swim! 答案：**Let's sing!**
+  - 解析：Let's sing! 意思是“我们来唱歌吧！”。考点：sing 唱歌，swim 游泳，ski 滑雪。　来源：Unit 4 · 情景交际
+- g3t2-sc-116：下面句子书写正确的是： 选项：I likes swimming. / I like swimming. / I like swiming. 答案：**I like swimming.**
+  - 解析：I like swimming. 意思是“我喜欢游泳”。考点：swim 要双写 m 再加 ing：swimming；I 后面用 like。　来源：Unit 4 · 情景交际
+- g3t2-sc-117：下面句子书写正确的是： 选项：She likes reading. / She likes reads. / She like reading. 答案：**She likes reading.**
+  - 解析：She likes reading. 意思是“她喜欢阅读”。考点：she 后面用 likes，likes 后面接 reading。　来源：Unit 4 · 情景交际
+- g3t2-sc-118：你想问朋友“你空闲时喜欢做什么？”： 选项：What colour do you like? / What do you like doing in your free time? / What's your name? 答案：**What do you like doing in your free time?**
+  - 解析：What do you like doing in your free time? 意思是“你空闲时喜欢做什么？”。考点：问喜欢做什么用 What do you like doing?　来源：Unit 4 · 情景交际
+- g3t2-sc-119：朋友说 I like watching insects. 你也喜欢，你说：（图：瓢虫） 选项：Thank you! / Goodbye! / Me too! 答案：**Me too!**
+  - 解析：Me too! 意思是“我也是！”。考点：表示“我也一样”说 Me too!　来源：Unit 4 · 情景交际
+- g3t2-sc-120：你想说“我有很多风筝”：（图：很多风筝） 选项：I've got a kite. / I've got a lot of kites. / I like a lot of robots. 答案：**I've got a lot of kites.**
+  - 解析：I've got a lot of kites. 意思是“我有很多风筝”。考点：a lot of 许多。　来源：Unit 4 · 情景交际
+- g3t2-sc-121：你想问现在几点了：（图：钟） 选项：What time is it? / What's this? / What day is it? 答案：**What time is it?**
+  - 解析：What time is it? 意思是“现在几点了？”。考点：问时间用 What time is it?　来源：Unit 5 · 情景交际
+- g3t2-sc-122：看图，朋友问 What time is it? 你回答：（图：钟面七点整） 选项：It's half past seven. / It's seven o'clock. / It's eight o'clock. 答案：**It's seven o'clock.**
+  - 解析：It's seven o'clock. 意思是“现在七点整”。考点：整点用 It's … o'clock.　来源：Unit 5 · 情景交际
+- g3t2-sc-123：看图，朋友问 What time is it? 你回答：（图：钟面八点半） 选项：It's half past eight. / It's eight o'clock. / It's half past nine. 答案：**It's half past eight.**
+  - 解析：It's half past eight. 意思是“现在八点半”。考点：几点半用 It's half past …　来源：Unit 5 · 情景交际
+- g3t2-sc-124：看图，朋友问 What time is it? 你回答：（图：钟面六点半） 选项：It's six fifteen. / It's six thirty. / It's seven thirty. 答案：**It's six thirty.**
+  - 解析：It's six thirty. 意思是“现在六点三十分”。考点：six thirty = half past six，六点半。　来源：Unit 5 · 情景交际
+- g3t2-sc-125：看图，朋友问 What time is it? 你回答：（图：钟面九点十五分） 选项：It's nine thirty. / It's five fifteen. / It's nine fifteen. 答案：**It's nine fifteen.**
+  - 解析：It's nine fifteen. 意思是“现在九点十五分”。考点：先说几点，再说几分：nine fifteen 九点十五分。　来源：Unit 5 · 情景交际
+- g3t2-sc-126：六点了，妈妈叫你吃晚饭，她说：（图：钟面六点整、餐具） 选项：It's time for school. / It's time for dinner. / It's time for breakfast. 答案：**It's time for dinner.**
+  - 解析：It's time for dinner. 意思是“该吃晚饭了”。考点：It's time for + 名词：该……了。　来源：Unit 5 · 情景交际
+- g3t2-sc-127：晚上七点，你该写作业了，你说：（图：钟面七点整、作业本） 选项：It's time for lunch. / It's time to go to the zoo. / It's time to do my homework. 答案：**It's time to do my homework.**
+  - 解析：It's time to do my homework. 意思是“我该做作业了”。考点：It's time to + 动词：该做……了。　来源：Unit 5 · 情景交际
+- g3t2-sc-128：早上七点半，你要去上学，你说：（图：钟面七点半、学校） 选项：It's half past seven. It's time to go to school. / It's seven o'clock. It's time to go to school. / It's half past seven. It's time for dinner. 答案：**It's half past seven. It's time to go to school.**
+  - 解析：It's half past seven. It's time to go to school. 意思是“七点半了，该去上学了”。考点：half past seven 七点半；go to school 去上学。　来源：Unit 5 · 情景交际
+- g3t2-sc-129：朋友问 Is it eight o'clock? 钟表正是八点，你回答：（图：钟面八点整） 选项：Yes, I do. / No, it isn't. / Yes, it is. 答案：**Yes, it is.**
+  - 解析：Yes, it is. 意思是“是的，是八点”。考点：Is it …? 回答 Yes, it is. / No, it isn't.　来源：Unit 5 · 情景交际
+- g3t2-sc-130：朋友问 Is it ten o'clock? 钟表是九点，你回答：（图：钟面九点整） 选项：No, it isn't. It's nine o'clock. / No, it isn't. It's ten o'clock. / Yes, it is. 答案：**No, it isn't. It's nine o'clock.**
+  - 解析：No, it isn't. It's nine o'clock. 意思是“不，不是。现在九点”。考点：Is it …? 否定回答 No, it isn't.　来源：Unit 5 · 情景交际
+- g3t2-sc-131：你的钟坏了，你想说“我需要一个钟”：（图：钟） 选项：I've got a clock. / I need a clock. / I need a cake. 答案：**I need a clock.**
+  - 解析：I need a clock. 意思是“我需要一个钟”。考点：need 需要，clock 钟。　来源：Unit 5 · 情景交际
+- g3t2-sc-132：你想和妈妈一起给奶奶打电话，你说：（图：电话、奶奶） 选项：Let's call Grandma. / Let's visit the zoo. / Let's draw Grandma. 答案：**Let's call Grandma.**
+  - 解析：Let's call Grandma. 意思是“我们给奶奶打电话吧”。考点：call 打电话。　来源：Unit 5 · 情景交际
+- g3t2-sc-133：“晚饭”用英语怎么说？（图：餐具） 选项：breakfast / dinner / lunch 答案：**dinner**
+  - 解析：dinner 意思是“晚饭”。考点：dinner 晚饭，lunch 午饭，breakfast 早饭。　来源：Unit 5 · 情景交际
+- g3t2-sc-134：“家庭作业”用英语怎么说？（图：作业本） 选项：home / hobby / homework 答案：**homework**
+  - 解析：homework 意思是“家庭作业”。考点：homework 家庭作业，home 家，hobby 爱好。　来源：Unit 5 · 情景交际
+- g3t2-sc-135：“钟”用英语怎么说？（图：钟） 选项：class / clock / cake 答案：**clock**
+  - 解析：clock 意思是“钟”。考点：clock 钟，cake 蛋糕，class 课。　来源：Unit 5 · 情景交际
+- g3t2-sc-136：“晚上”用英语怎么说？（图：月亮） 选项：breakfast / afternoon / evening 答案：**evening**
+  - 解析：evening 意思是“晚上”。考点：evening 晚上，afternoon 下午。　来源：Unit 5 · 情景交际
+- g3t2-sc-137：“十五”用英语怎么说？ 选项：fifteen / thirty / five 答案：**fifteen**
+  - 解析：fifteen 意思是“十五”。考点：fifteen 十五，five 五，thirty 三十。　来源：Unit 5 · 情景交际
+- g3t2-sc-138：“三十”用英语怎么说？ 选项：fifteen / three / thirty 答案：**thirty**
+  - 解析：thirty 意思是“三十”。考点：thirty 三十，three 三，fifteen 十五。　来源：Unit 5 · 情景交际
+- g3t2-sc-139：上课铃响了，你说：（图：铃铛） 选项：It's time for class. / It's time for bed. / It's time for dinner. 答案：**It's time for class.**
+  - 解析：It's time for class. 意思是“该上课了”。考点：class 课；It's time for class. 该上课了。　来源：Unit 5 · 情景交际
+- g3t2-sc-140：晚上九点了，该睡觉了，你说：（图：钟面九点整、床） 选项：It's half past nine. It's time for school. / It's nine o'clock. It's time for bed. / It's nine o'clock. It's time for breakfast. 答案：**It's nine o'clock. It's time for bed.**
+  - 解析：It's nine o'clock. It's time for bed. 意思是“九点了，该睡觉了”。考点：It's time for bed. 该睡觉了。　来源：Unit 5 · 情景交际
+- g3t2-sc-141：妈妈问你准备好了吗，你回答“我准备好了”： 选项：I'm ready! / I'm fifteen! / I'm a clock! 答案：**I'm ready!**
+  - 解析：I'm ready! 意思是“我准备好了！”。考点：ready 准备好的。　来源：Unit 5 · 情景交际
+- g3t2-sc-142：看图，爸爸问 What time is it? 你回答：（图：钟面三点整） 选项：It's three thirty. / It's three o'clock. / It's a clock. 答案：**It's three o'clock.**
+  - 解析：It's three o'clock. 意思是“现在三点整”。考点：整点用 It's … o'clock.　来源：Unit 5 · 情景交际
+- g3t2-sc-143：看图，朋友问 What time is it? 你回答：（图：钟面四点半） 选项：It's half past five. / It's four fifteen. / It's four thirty. 答案：**It's four thirty.**
+  - 解析：It's four thirty. 意思是“现在四点三十分”。考点：four thirty = half past four，四点半。　来源：Unit 5 · 情景交际
+- g3t2-sc-144：看图，朋友问 What time is it? 你回答：（图：钟面十点整） 选项：It's half past ten. / It's ten o'clock. / It's two o'clock. 答案：**It's ten o'clock.**
+  - 解析：It's ten o'clock. 意思是“现在十点整”。考点：整点用 It's … o'clock.　来源：Unit 5 · 情景交际
+- g3t2-sc-145：晚上见到邻居，你问好：（图：月亮） 选项：Good afternoon! / Thank you! / Good evening! 答案：**Good evening!**
+  - 解析：Good evening! 意思是“晚上好！”。考点：晚上见面说 Good evening!　来源：Unit 5 · 情景交际
+- g3t2-sc-146：下午见到老师，你问好：（图：太阳） 选项：Good afternoon! / Goodbye! / Good evening! 答案：**Good afternoon!**
+  - 解析：Good afternoon! 意思是“下午好！”。考点：下午见面说 Good afternoon!　来源：Unit 5 · 情景交际
+- g3t2-sc-147：下面句子书写正确的是： 选项：It's past half seven. / It's seven half past. / It's half past seven. 答案：**It's half past seven.**
+  - 解析：It's half past seven. 意思是“现在七点半”。考点：几点半：half past + 钟点。　来源：Unit 5 · 情景交际
+- g3t2-sc-148：下面句子书写正确的是： 选项：What time is it? / What is time it? / What time it is? 答案：**What time is it?**
+  - 解析：What time is it? 意思是“现在几点了？”。考点：What time is it? 是固定的问法。　来源：Unit 5 · 情景交际
+- g3t2-sc-149：朋友说 It's half past five. 你要回家了，你说：（图：钟面五点半、家） 选项：Nice to meet you! / I need to go home. Bye! / Here you are. 答案：**I need to go home. Bye!**
+  - 解析：I need to go home. Bye! 意思是“我得回家了。再见！”。考点：need to … 需要做某事。　来源：Unit 5 · 情景交际
+- g3t2-sc-150：“活动”用英语怎么说？ 选项：activity / animal / afternoon 答案：**activity**
+  - 解析：activity 意思是“活动”。考点：activity 活动。　来源：Unit 5 · 情景交际
+- g3t2-sc-151：你想问今天星期几：（图：日历） 选项：What time is it? / What's your hobby? / What day is it today? 答案：**What day is it today?**
+  - 解析：What day is it today? 意思是“今天星期几？”。考点：问星期几用 What day is it today?　来源：Unit 6 · 情景交际
+- g3t2-sc-152：朋友问 What day is it today? 今天是星期一，你回答：（图：日历） 选项：It's Monday. / It's Sunday. / It's one o'clock. 答案：**It's Monday.**
+  - 解析：It's Monday. 意思是“今天星期一”。考点：Monday 星期一，Sunday 星期日。　来源：Unit 6 · 情景交际
+- g3t2-sc-153：朋友问 What day is it today? 今天是星期五，你回答：（图：日历） 选项：It's Saturday. / It's Thursday. / It's Friday. 答案：**It's Friday.**
+  - 解析：It's Friday. 意思是“今天星期五”。考点：Friday 星期五，Saturday 星期六，Thursday 星期四。　来源：Unit 6 · 情景交际
+- g3t2-sc-154：你想说“我星期天去看望奶奶”：（图：奶奶） 选项：I visit my grandma on Sunday. / I visit my grandma on Monday. / I play football on Sunday. 答案：**I visit my grandma on Sunday.**
+  - 解析：I visit my grandma on Sunday. 意思是“我星期天去看望奶奶”。考点：visit 看望；在星期几用 on。　来源：Unit 6 · 情景交际
+- g3t2-sc-155：你想说“我们星期六踢足球”：（图：足球） 选项：We play football on Tuesday. / We play football on Saturday. / We play basketball on Saturday. 答案：**We play football on Saturday.**
+  - 解析：We play football on Saturday. 意思是“我们星期六踢足球”。考点：play football 踢足球；on Saturday 在星期六。　来源：Unit 6 · 情景交际
+- g3t2-sc-156：你想说“我星期二有美术课”：（图：调色盘） 选项：I have art on Tuesday. / I have music on Tuesday. / I have art on Thursday. 答案：**I have art on Tuesday.**
+  - 解析：I have art on Tuesday. 意思是“我星期二有美术课”。考点：art 美术，music 音乐。　来源：Unit 6 · 情景交际
+- g3t2-sc-157：你想说“我星期三有科学课”：（图：显微镜） 选项：I have maths on Wednesday. / I have science on Wednesday. / I have science on Friday. 答案：**I have science on Wednesday.**
+  - 解析：I have science on Wednesday. 意思是“我星期三有科学课”。考点：science 科学，maths 数学。　来源：Unit 6 · 情景交际
+- g3t2-sc-158：你想问朋友星期四有什么课： 选项：What time is it? / What day is it today? / What do you have on Thursday? 答案：**What do you have on Thursday?**
+  - 解析：What do you have on Thursday? 意思是“你星期四有什么课？”。考点：What do you have on …? 问某天有什么课。　来源：Unit 6 · 情景交际
+- g3t2-sc-159：朋友问 What do you have on Monday? 你星期一有英语和数学，你回答： 选项：I have music and art. / I have English and maths. / It's Monday. 答案：**I have English and maths.**
+  - 解析：I have English and maths. 意思是“我有英语和数学”。考点：English 英语，maths 数学。　来源：Unit 6 · 情景交际
+- g3t2-sc-160：你这周每天都有很多活动，你说“我这周很忙”： 选项：It's a busy clock. / I'm eight this week. / I'm busy this week. 答案：**I'm busy this week.**
+  - 解析：I'm busy this week. 意思是“我这周很忙”。考点：busy 忙的。　来源：Unit 6 · 情景交际
+- g3t2-sc-161：一周过得很开心，你说： 选项：It's a great week! / It's half past seven! / It's a great zoo! 答案：**It's a great week!**
+  - 解析：It's a great week! 意思是“这是很棒的一周！”。考点：great 很棒的，week 星期；周。　来源：Unit 6 · 情景交际
+- g3t2-sc-162：你想约朋友星期天去公园：（图：公园） 选项：Let's go to the park on Monday. / Let's go to the zoo on Sunday. / Let's go to the park on Sunday. 答案：**Let's go to the park on Sunday.**
+  - 解析：Let's go to the park on Sunday. 意思是“我们星期天去公园吧”。考点：park 公园；on Sunday 在星期天。　来源：Unit 6 · 情景交际
+- g3t2-sc-163：你给好朋友做了一张卡片，你说：（图：卡片） 选项：This card is for you. / This bookmark is for you. / This card is for me. 答案：**This card is for you.**
+  - 解析：This card is for you. 意思是“这张卡片是给你的”。考点：… is for you. ……是给你的。　来源：Unit 6 · 情景交际
+- g3t2-sc-164：朋友送你一个书签，你说：（图：书签） 选项：Goodbye! / Thank you! / Here you are. 答案：**Thank you!**
+  - 解析：Thank you! 意思是“谢谢你！”。考点：收到礼物要说 Thank you!　来源：Unit 6 · 情景交际
+- g3t2-sc-165：朋友说了一个好主意，你说：（图：灯泡） 选项：Good idea! / Good evening! / Good afternoon! 答案：**Good idea!**
+  - 解析：Good idea! 意思是“好主意！”。考点：idea 主意；Good idea! 好主意！　来源：Unit 6 · 情景交际
+- g3t2-sc-166：朋友说 Let's play basketball. 你同意，你说：（图：篮球） 选项：It's Monday. / Sure! / It's a card. 答案：**Sure!**
+  - 解析：Sure! 意思是“当然好！”。考点：sure 当然，好的。　来源：Unit 6 · 情景交际
+- g3t2-sc-167：“星期三”用英语怎么说？ 选项：Thursday / Tuesday / Wednesday 答案：**Wednesday**
+  - 解析：Wednesday 意思是“星期三”。考点：Wednesday 星期三，Tuesday 星期二，Thursday 星期四。　来源：Unit 6 · 情景交际
+- g3t2-sc-168：“星期二”用英语怎么说？ 选项：Wednesday / Tuesday / Thursday 答案：**Tuesday**
+  - 解析：Tuesday 意思是“星期二”。考点：Tuesday 星期二，Thursday 星期四。　来源：Unit 6 · 情景交际
+- g3t2-sc-169：“星期四”用英语怎么说？ 选项：Saturday / Tuesday / Thursday 答案：**Thursday**
+  - 解析：Thursday 意思是“星期四”。考点：Thursday 星期四，Tuesday 星期二。　来源：Unit 6 · 情景交际
+- g3t2-sc-170：“星期六”用英语怎么说？ 选项：Saturday / Sunday / Friday 答案：**Saturday**
+  - 解析：Saturday 意思是“星期六”。考点：Saturday 星期六，Sunday 星期日。　来源：Unit 6 · 情景交际
+- g3t2-sc-171：“音乐”用英语怎么说？（图：音符） 选项：Monday / maths / music 答案：**music**
+  - 解析：music 意思是“音乐”。考点：music 音乐，maths 数学。　来源：Unit 6 · 情景交际
+- g3t2-sc-172：“数学”用英语怎么说？ 选项：maths / music / Monday 答案：**maths**
+  - 解析：maths 意思是“数学”。考点：maths 数学，music 音乐。　来源：Unit 6 · 情景交际
+- g3t2-sc-173：“科学”用英语怎么说？（图：显微镜） 选项：subject / science / Sunday 答案：**science**
+  - 解析：science 意思是“科学”。考点：science 科学，subject 学科。　来源：Unit 6 · 情景交际
+- g3t2-sc-174：下面哪个词是学科？ 选项：maths / park / card 答案：**maths**
+  - 解析：maths 意思是“数学”。考点：maths 数学是学科；park 公园、card 卡片不是。　来源：Unit 6 · 情景交际
+- g3t2-sc-175：你星期五参加钢琴俱乐部，你说：（图：钢琴） 选项：I have basketball club on Friday. / I have piano club on Friday. / I have piano club on Monday. 答案：**I have piano club on Friday.**
+  - 解析：I have piano club on Friday. 意思是“我星期五参加钢琴俱乐部”。考点：piano 钢琴，club 俱乐部。　来源：Unit 6 · 情景交际
+- g3t2-sc-176：朋友问 What day is it today? 今天是星期四，你回答：（图：日历） 选项：It's Tuesday. / It's three o'clock. / It's Thursday. 答案：**It's Thursday.**
+  - 解析：It's Thursday. 意思是“今天星期四”。考点：Thursday 星期四。　来源：Unit 6 · 情景交际
+- g3t2-sc-177：下面句子书写正确的是： 选项：It's Monday Today. / It's Monday today. / It's monday today. 答案：**It's Monday today.**
+  - 解析：It's Monday today. 意思是“今天星期一”。考点：星期名称的首字母要大写：Monday。　来源：Unit 6 · 情景交际
+- g3t2-sc-178：下面句子书写正确的是： 选项：I have music on friday. / I have music in Friday. / I have music on Friday. 答案：**I have music on Friday.**
+  - 解析：I have music on Friday. 意思是“我星期五有音乐课”。考点：在星期几用 on，星期名称首字母大写。　来源：Unit 6 · 情景交际
+- g3t2-sc-179：“电脑”用英语怎么说？（图：电脑） 选项：computer / card / piano 答案：**computer**
+  - 解析：computer 意思是“电脑”。考点：computer 电脑，piano 钢琴。　来源：Unit 6 · 情景交际
+- g3t2-sc-180：下面哪个词表示一周中的一天？ 选项：football / flower / Friday 答案：**Friday**
+  - 解析：Friday 意思是“星期五”。考点：Friday 星期五；flower 花，football 足球。　来源：Unit 6 · 情景交际

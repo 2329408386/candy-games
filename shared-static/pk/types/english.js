@@ -3,6 +3,8 @@
 //                         apples), or any other text, shown as is (scene emoji such as "👋").
 //   PK.figures.pic     -> the row of pictures in q.pic, drawn under the question. An item may also be
 //                         {item, rel: "on" | "in", at} to show where something is (Unit 6: It's on the desk.).
+//   PK.addPictures({emoji: {word: '🐼'}, svg: {word: '<path …/>'}}) -> more words, from a term's own file
+//                         (types/english-<term>.js, loaded after this one: 三下 is english-g3t2.js, …).
 (() => {
   'use strict';
   const { el, svg } = PK;
@@ -55,6 +57,11 @@
 
   PK.picture = picture;
   PK.pictureKeys = new Set([...Object.keys(SVG), ...Object.keys(EMOJI), ...Object.keys(COLOURS), ...Object.keys(NUMBERS)]);
+  PK.addPictures = ({ emoji = {}, svg: drawn = {} }) => {
+    Object.assign(EMOJI, emoji);
+    Object.assign(SVG, drawn);
+    for (const k of [...Object.keys(emoji), ...Object.keys(drawn)]) PK.pictureKeys.add(k);
+  };
   PK.figures.pic = q => {
     const row = el('div', 'pic-row' + (q.pic.length > 4 ? ' many' : ''));
     row.setAttribute('role', 'img');

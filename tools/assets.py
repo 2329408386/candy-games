@@ -46,10 +46,13 @@ def plan():
             renames[p] = target
     contents = {p: p.read_text(encoding="utf-8") for p in text_files()}
     updated = dict(contents)
-    for old, new in renames.items():
-        pattern = re.compile(r'(?<=[/\'"(])' + re.escape(old.name) + r'(?=[?\'")#\s])')
+    # One pass per text file: find every reference-like token and look it up (a regex per renamed file was
+    # quadratic: hundreds of new recordings × every bank).
+    by_name = {old.name: new.name for old, new in renames.items()}
+    token = re.compile(r'(?<=[/\'"(])[^/\'"()?#\s]+(?=[?\'")#\s])')
+    if by_name:
         for p, text in updated.items():
-            updated[p] = pattern.sub(new.name, text)
+            updated[p] = token.sub(lambda m: by_name.get(m.group(0), m.group(0)), text)
 
     def site_static(p):
         rel = p.relative_to(ROOT).parts

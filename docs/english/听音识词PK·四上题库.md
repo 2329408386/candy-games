@@ -1,0 +1,380 @@
+# 听音识词PK·四上题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g4t1-listen-word.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据四年级上册（外研版三起 2025 秋新教材）各单元核心单词和句型自编，非教材原题。
+- 每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g4t1-lw-001：听录音，选出相应的图片。（录音：ping-pong） 图片：ping-pong / football / jump / run 答案：**ping-pong**
+  - 解析：录音读的是 ping-pong，意思是“乒乓球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-002：听录音，选出相应的图片。（录音：volleyball） 图片：basketball / run / jump / volleyball 答案：**volleyball**
+  - 解析：录音读的是 volleyball，意思是“排球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-003：听录音，选出相应的图片。（录音：basketball） 图片：ping-pong / volleyball / basketball / swim 答案：**basketball**
+  - 解析：录音读的是 basketball，意思是“篮球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-004：听录音，选出相应的图片。（录音：football） 图片：volleyball / jump / football / basketball 答案：**football**
+  - 解析：录音读的是 football，意思是“足球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-005：听录音，选出相应的图片。（录音：swim） 图片：jump / ping-pong / swim / run 答案：**swim**
+  - 解析：录音读的是 swim，意思是“游泳”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-006：听录音，选出相应的图片。（录音：run） 图片：basketball / jump / volleyball / run 答案：**run**
+  - 解析：录音读的是 run，意思是“跑”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-007：听录音，选出相应的图片。（录音：jump） 图片：ping-pong / swim / jump / football 答案：**jump**
+  - 解析：录音读的是 jump，意思是“跳”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-008：听录音，选出相应的图片。（录音：ping-pong） 图片：run / ping-pong / football / volleyball 答案：**ping-pong**
+  - 解析：录音读的是 ping-pong，意思是“乒乓球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-009：听录音，选出相应的图片。（录音：volleyball） 图片：volleyball / jump / ping-pong / basketball 答案：**volleyball**
+  - 解析：录音读的是 volleyball，意思是“排球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-010：听录音，选出相应的图片。（录音：basketball） 图片：volleyball / run / basketball / football 答案：**basketball**
+  - 解析：录音读的是 basketball，意思是“篮球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-011：听录音，选出相应的图片。（录音：football） 图片：football / jump / run / swim 答案：**football**
+  - 解析：录音读的是 football，意思是“足球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-012：听录音，选出相应的图片。（录音：swim） 图片：volleyball / swim / jump / run 答案：**swim**
+  - 解析：录音读的是 swim，意思是“游泳”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-013：听录音，选出相应的图片。（录音：run） 图片：swim / run / jump / football 答案：**run**
+  - 解析：录音读的是 run，意思是“跑”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-014：听录音，选出相应的图片。（录音：jump） 图片：ping-pong / volleyball / jump / football 答案：**jump**
+  - 解析：录音读的是 jump，意思是“跳”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-015：听录音，选出你听到的单词。（录音：sport） 选项：sister / school / sport / spring 答案：**sport**
+  - 解析：录音读的是 sport，意思是“运动”。注意和 sister、school、spring 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-016：听录音，选出你听到的单词。（录音：jump） 选项：jacket / run / juice / jump 答案：**jump**
+  - 解析：录音读的是 jump，意思是“跳”。注意和 jacket、run、juice 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-017：听录音，选出你听到的单词。（录音：far） 选项：fish / four / five / far 答案：**far**
+  - 解析：录音读的是 far，意思是“远”。注意和 fish、four、five 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-018：听录音，选出你听到的单词。（录音：high） 选项：high / hot / hand / far 答案：**high**
+  - 解析：录音读的是 high，意思是“高高地”。注意和 hot、hand、far 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-019：听录音，选出你听到的单词。（录音：football） 选项：football / foot / food / volleyball 答案：**football**
+  - 解析：录音读的是 football，意思是“足球”。注意和 foot、food、volleyball 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-020：听录音，选出你听到的单词。（录音：player） 选项：plane / panda / play / player 答案：**player**
+  - 解析：录音读的是 player，意思是“运动员；选手”。注意和 plane、panda、play 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-021：听录音，选出你听到的单词。（录音：swim） 选项：six / seven / sing / swim 答案：**swim**
+  - 解析：录音读的是 swim，意思是“游泳”。注意和 six、seven、sing 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-022：听录音，选出你听到的单词。（录音：volleyball） 选项：volleyball / football / ruler / basketball 答案：**volleyball**
+  - 解析：录音读的是 volleyball，意思是“排球”。注意和 football、ruler、basketball 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-023：听录音，选出你听到的单词。（录音：star） 选项：sister / star / stop / sport 答案：**star**
+  - 解析：录音读的是 star，意思是“明星”。注意和 sister、stop、sport 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-024：听录音，选出你听到的单词。（录音：ping-pong） 选项：panda / ping-pong / pencil / pink 答案：**ping-pong**
+  - 解析：录音读的是 ping-pong，意思是“乒乓球”。注意和 panda、pencil、pink 区分。　来源：Unit 1 · 单词听辨
+- g4t1-lw-025：听录音，选出你听到的句子。（录音：Can you jump high?） 选项：Can you swim? / Can you jump high? / Can you run fast? / Can you jump far? 答案：**Can you jump high?**
+  - 解析：录音读的是“Can you jump high?”，意思是“你能跳得高吗”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-026：听录音，选出你听到的句子。（录音：I love ping-pong.） 选项：I love ping-pong. / I like basketball. / I love volleyball. / I love football. 答案：**I love ping-pong.**
+  - 解析：录音读的是“I love ping-pong.”，意思是“我喜欢乒乓球”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-027：听录音，选出你听到的句子。（录音：What's your favourite sport?） 选项：What's your hobby? / What's your favourite sport? / What time is it? / What's your name? 答案：**What's your favourite sport?**
+  - 解析：录音读的是“What's your favourite sport?”，意思是“你最喜欢的运动是什么”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-028：听录音，选出你听到的句子。（录音：No, I can't.） 选项：No, I can't. / Yes, I can. / No, I'm not. / No, it isn't. 答案：**No, I can't.**
+  - 解析：录音读的是“No, I can't.”，意思是“不，我不能”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-029：听录音，选出你听到的句子。（录音：She can run fast.） 选项：She can't run fast. / She can swim fast. / He can run fast. / She can run fast. 答案：**She can run fast.**
+  - 解析：录音读的是“She can run fast.”，意思是“她能跑得很快”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-030：听录音，选出你听到的句子。（录音：Never give up!） 选项：See you! / Never give up! / Try your best! / Thank you! 答案：**Never give up!**
+  - 解析：录音读的是“Never give up!”，意思是“永不放弃”。　来源：Unit 1 · 单词听辨
+- g4t1-lw-031：听录音，选出相应的图片。（录音：wash the dishes） 图片：take out the rubbish / wash the dishes / sweep the floor / cow 答案：**wash the dishes**
+  - 解析：录音读的是 wash the dishes，意思是“洗碗”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-032：听录音，选出相应的图片。（录音：sweep the floor） 图片：take out the rubbish / wash the dishes / sweep the floor / cut the grass 答案：**sweep the floor**
+  - 解析：录音读的是 sweep the floor，意思是“扫地”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-033：听录音，选出相应的图片。（录音：take out the rubbish） 图片：wash the dishes / take out the rubbish / cut the grass / pick apples 答案：**take out the rubbish**
+  - 解析：录音读的是 take out the rubbish，意思是“倒垃圾”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-034：听录音，选出相应的图片。（录音：feed the dog） 图片：cow / wash the dishes / sweep the floor / feed the dog 答案：**feed the dog**
+  - 解析：录音读的是 feed the dog，意思是“喂狗”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-035：听录音，选出相应的图片。（录音：water the flowers） 图片：take out the rubbish / pick apples / water the flowers / sweep the floor 答案：**water the flowers**
+  - 解析：录音读的是 water the flowers，意思是“浇花”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-036：听录音，选出相应的图片。（录音：cut the grass） 图片：cut the grass / sweep the floor / feed the dog / water the flowers 答案：**cut the grass**
+  - 解析：录音读的是 cut the grass，意思是“修剪草坪”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-037：听录音，选出相应的图片。（录音：pick apples） 图片：feed the dog / cut the grass / pick apples / take out the rubbish 答案：**pick apples**
+  - 解析：录音读的是 pick apples，意思是“摘苹果”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-038：听录音，选出相应的图片。（录音：cow） 图片：wash the dishes / cow / cut the grass / feed the dog 答案：**cow**
+  - 解析：录音读的是 cow，意思是“奶牛”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-039：听录音，选出相应的图片。（录音：wash the dishes） 图片：wash the dishes / water the flowers / sweep the floor / cut the grass 答案：**wash the dishes**
+  - 解析：录音读的是 wash the dishes，意思是“洗碗”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-040：听录音，选出相应的图片。（录音：sweep the floor） 图片：pick apples / water the flowers / wash the dishes / sweep the floor 答案：**sweep the floor**
+  - 解析：录音读的是 sweep the floor，意思是“扫地”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-041：听录音，选出相应的图片。（录音：take out the rubbish） 图片：cow / cut the grass / water the flowers / take out the rubbish 答案：**take out the rubbish**
+  - 解析：录音读的是 take out the rubbish，意思是“倒垃圾”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-042：听录音，选出相应的图片。（录音：feed the dog） 图片：sweep the floor / take out the rubbish / feed the dog / cut the grass 答案：**feed the dog**
+  - 解析：录音读的是 feed the dog，意思是“喂狗”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-043：听录音，选出相应的图片。（录音：water the flowers） 图片：pick apples / wash the dishes / sweep the floor / water the flowers 答案：**water the flowers**
+  - 解析：录音读的是 water the flowers，意思是“浇花”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-044：听录音，选出相应的图片。（录音：cut the grass） 图片：water the flowers / cow / cut the grass / pick apples 答案：**cut the grass**
+  - 解析：录音读的是 cut the grass，意思是“修剪草坪”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-045：听录音，选出相应的图片。（录音：pick apples） 图片：pick apples / cut the grass / sweep the floor / wash the dishes 答案：**pick apples**
+  - 解析：录音读的是 pick apples，意思是“摘苹果”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-046：听录音，选出相应的图片。（录音：cow） 图片：cut the grass / cow / wash the dishes / pick apples 答案：**cow**
+  - 解析：录音读的是 cow，意思是“奶牛”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-047：听录音，选出你听到的单词。（录音：wash） 选项：watch / wash / white / what 答案：**wash**
+  - 解析：录音读的是 wash，意思是“洗”。注意和 watch、white、what 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-048：听录音，选出你听到的单词。（录音：dish） 选项：dish / dad / desk / fish 答案：**dish**
+  - 解析：录音读的是 dish，意思是“盘子，碟子”。注意和 dad、desk、fish 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-049：听录音，选出你听到的单词。（录音：sweep） 选项：sweet / sweep / sleep / swim 答案：**sweep**
+  - 解析：录音读的是 sweep，意思是“扫”。注意和 sweet、sleep、swim 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-050：听录音，选出你听到的单词。（录音：floor） 选项：door / flower / floor / four 答案：**floor**
+  - 解析：录音读的是 floor，意思是“地板”。注意和 door、flower、four 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-051：听录音，选出你听到的单词。（录音：rubbish） 选项：rabbit / ruler / rubbish / red 答案：**rubbish**
+  - 解析：录音读的是 rubbish，意思是“垃圾”。注意和 rabbit、ruler、red 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-052：听录音，选出你听到的单词。（录音：tidy） 选项：tidy / tiger / tired / today 答案：**tidy**
+  - 解析：录音读的是 tidy，意思是“整洁的”。注意和 tiger、tired、today 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-053：听录音，选出你听到的单词。（录音：tired） 选项：time / tiger / tidy / tired 答案：**tired**
+  - 解析：录音读的是 tired，意思是“累的”。注意和 time、tiger、tidy 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-054：听录音，选出你听到的单词。（录音：helpful） 选项：happy / helpful / help / hello 答案：**helpful**
+  - 解析：录音读的是 helpful，意思是“乐于助人的”。注意和 happy、help、hello 区分。　来源：Unit 2 · 单词听辨
+- g4t1-lw-055：听录音，选出你听到的句子。（录音：May I help you?） 选项：Can you help me? / Can I have one? / May I come in? / May I help you? 答案：**May I help you?**
+  - 解析：录音读的是“May I help you?”，意思是“我可以帮你吗”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-056：听录音，选出你听到的句子。（录音：Can you help me sweep the floor?） 选项：I can sweep the floor. / Can you help me sweep the floor? / Can you help me wash the dishes? / Can you sweep the floor? 答案：**Can you help me sweep the floor?**
+  - 解析：录音读的是“Can you help me sweep the floor?”，意思是“你能帮我扫地吗”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-057：听录音，选出你听到的句子。（录音：I can feed the dog.） 选项：You can feed the dog. / I can't feed the dog. / I can feed the pig. / I can feed the dog. 答案：**I can feed the dog.**
+  - 解析：录音读的是“I can feed the dog.”，意思是“我会喂狗”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-058：听录音，选出你听到的句子。（录音：Good job!） 选项：Good job! / Good luck! / Good morning! / Good night! 答案：**Good job!**
+  - 解析：录音读的是“Good job!”，意思是“干得好”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-059：听录音，选出你听到的句子。（录音：Your room is very tidy.） 选项：Your room is very tidy. / Your room is very dirty. / Your desk is very tidy. / My room is very tidy. 答案：**Your room is very tidy.**
+  - 解析：录音读的是“Your room is very tidy.”，意思是“你的房间很整洁”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-060：听录音，选出你听到的句子。（录音：I'm tired.） 选项：I'm tired. / I'm Tom. / I'm nine. / I'm fine. 答案：**I'm tired.**
+  - 解析：录音读的是“I'm tired.”，意思是“我累了”。　来源：Unit 2 · 单词听辨
+- g4t1-lw-061：听录音，选出相应的图片。（录音：sunny） 图片：windy / rainy / sunny / cloudy 答案：**sunny**
+  - 解析：录音读的是 sunny，意思是“晴朗的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-062：听录音，选出相应的图片。（录音：cloudy） 图片：cloudy / ice cream / cold / snow 答案：**cloudy**
+  - 解析：录音读的是 cloudy，意思是“多云的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-063：听录音，选出相应的图片。（录音：windy） 图片：snow / ice cream / windy / cloudy 答案：**windy**
+  - 解析：录音读的是 windy，意思是“刮风的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-064：听录音，选出相应的图片。（录音：rainy） 图片：cloudy / coat / ice cream / rainy 答案：**rainy**
+  - 解析：录音读的是 rainy，意思是“下雨的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-065：听录音，选出相应的图片。（录音：snow） 图片：snow / cold / rainy / windy 答案：**snow**
+  - 解析：录音读的是 snow，意思是“雪”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-066：听录音，选出相应的图片。（录音：cold） 图片：windy / cold / ice cream / coat 答案：**cold**
+  - 解析：录音读的是 cold，意思是“冷的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-067：听录音，选出相应的图片。（录音：coat） 图片：windy / coat / cold / ice cream 答案：**coat**
+  - 解析：录音读的是 coat，意思是“外套”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-068：听录音，选出相应的图片。（录音：ice cream） 图片：cold / ice cream / rainy / cloudy 答案：**ice cream**
+  - 解析：录音读的是 ice cream，意思是“冰激凌”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-069：听录音，选出相应的图片。（录音：sunny） 图片：sunny / cold / rainy / ice cream 答案：**sunny**
+  - 解析：录音读的是 sunny，意思是“晴朗的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-070：听录音，选出相应的图片。（录音：cloudy） 图片：snow / cold / ice cream / cloudy 答案：**cloudy**
+  - 解析：录音读的是 cloudy，意思是“多云的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-071：听录音，选出相应的图片。（录音：windy） 图片：cold / sunny / windy / coat 答案：**windy**
+  - 解析：录音读的是 windy，意思是“刮风的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-072：听录音，选出相应的图片。（录音：rainy） 图片：rainy / coat / windy / cloudy 答案：**rainy**
+  - 解析：录音读的是 rainy，意思是“下雨的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-073：听录音，选出相应的图片。（录音：snow） 图片：snow / cold / coat / sunny 答案：**snow**
+  - 解析：录音读的是 snow，意思是“雪”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-074：听录音，选出相应的图片。（录音：cold） 图片：rainy / ice cream / cold / cloudy 答案：**cold**
+  - 解析：录音读的是 cold，意思是“冷的”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-075：听录音，选出相应的图片。（录音：coat） 图片：ice cream / windy / coat / sunny 答案：**coat**
+  - 解析：录音读的是 coat，意思是“外套”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-076：听录音，选出相应的图片。（录音：ice cream） 图片：sunny / ice cream / snow / cold 答案：**ice cream**
+  - 解析：录音读的是 ice cream，意思是“冰激凌”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-077：听录音，选出你听到的单词。（录音：weather） 选项：winter / water / weather / window 答案：**weather**
+  - 解析：录音读的是 weather，意思是“天气”。注意和 winter、water、window 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-078：听录音，选出你听到的单词。（录音：sunny） 选项：Sunday / sister / summer / sunny 答案：**sunny**
+  - 解析：录音读的是 sunny，意思是“晴朗的”。注意和 Sunday、sister、summer 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-079：听录音，选出你听到的单词。（录音：cloudy） 选项：cold / clock / colour / cloudy 答案：**cloudy**
+  - 解析：录音读的是 cloudy，意思是“多云的”。注意和 cold、clock、colour 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-080：听录音，选出你听到的单词。（录音：windy） 选项：windy / winter / Wednesday / window 答案：**windy**
+  - 解析：录音读的是 windy，意思是“刮风的”。注意和 winter、Wednesday、window 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-081：听录音，选出你听到的单词。（录音：cold） 选项：cold / colour / cloud / coat 答案：**cold**
+  - 解析：录音读的是 cold，意思是“冷的”。注意和 colour、cloud、coat 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-082：听录音，选出你听到的单词。（录音：coat） 选项：cold / cat / cake / coat 答案：**coat**
+  - 解析：录音读的是 coat，意思是“外套”。注意和 cold、cat、cake 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-083：听录音，选出你听到的单词。（录音：diary） 选项：dinner / dirty / diary / desk 答案：**diary**
+  - 解析：录音读的是 diary，意思是“日记”。注意和 dinner、dirty、desk 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-084：听录音，选出你听到的单词。（录音：rainy） 选项：rabbit / rainy / red / ruler 答案：**rainy**
+  - 解析：录音读的是 rainy，意思是“下雨的”。注意和 rabbit、red、ruler 区分。　来源：Unit 3 · 单词听辨
+- g4t1-lw-085：听录音，选出你听到的句子。（录音：What's the weather like today?） 选项：What day is it today? / What's your favourite sport? / What's this? / What's the weather like today? 答案：**What's the weather like today?**
+  - 解析：录音读的是“What's the weather like today?”，意思是“今天天气怎么样”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-086：听录音，选出你听到的句子。（录音：It's sunny today.） 选项：It's cloudy today. / It's sunny today. / It's rainy today. / It's windy today. 答案：**It's sunny today.**
+  - 解析：录音读的是“It's sunny today.”，意思是“今天天气晴朗”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-087：听录音，选出你听到的句子。（录音：Is it cold?） 选项：It's cold. / Is it a coat? / Is it cloudy? / Is it cold? 答案：**Is it cold?**
+  - 解析：录音读的是“Is it cold?”，意思是“天冷吗”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-088：听录音，选出你听到的句子。（录音：Put on your coat.） 选项：Put on your hat. / Put on your coat. / Take off your coat. / This is your coat. 答案：**Put on your coat.**
+  - 解析：录音读的是“Put on your coat.”，意思是“穿上你的外套”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-089：听录音，选出你听到的句子。（录音：Let's turn on the TV.） 选项：Let's watch a film. / Let's turn on the TV. / Let's go to the zoo. / Let's play football. 答案：**Let's turn on the TV.**
+  - 解析：录音读的是“Let's turn on the TV.”，意思是“我们打开电视吧”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-090：听录音，选出你听到的句子。（录音：The ice cream tastes good.） 选项：The ice cream tastes good. / The milk tastes good. / The apple tastes good. / The ice cream is cold. 答案：**The ice cream tastes good.**
+  - 解析：录音读的是“The ice cream tastes good.”，意思是“冰激凌很好吃”。　来源：Unit 3 · 单词听辨
+- g4t1-lw-091：听录音，选出相应的图片。（录音：spring） 图片：beach / spring / winter / birthday 答案：**spring**
+  - 解析：录音读的是 spring，意思是“春天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-092：听录音，选出相应的图片。（录音：summer） 图片：autumn / spring / birthday / summer 答案：**summer**
+  - 解析：录音读的是 summer，意思是“夏天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-093：听录音，选出相应的图片。（录音：autumn） 图片：autumn / spring / summer / beach 答案：**autumn**
+  - 解析：录音读的是 autumn，意思是“秋天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-094：听录音，选出相应的图片。（录音：winter） 图片：winter / fly a kite / beach / birthday 答案：**winter**
+  - 解析：录音读的是 winter，意思是“冬天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-095：听录音，选出相应的图片。（录音：fly a kite） 图片：sea / beach / fly a kite / summer 答案：**fly a kite**
+  - 解析：录音读的是 fly a kite，意思是“放风筝”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-096：听录音，选出相应的图片。（录音：beach） 图片：beach / birthday / fly a kite / autumn 答案：**beach**
+  - 解析：录音读的是 beach，意思是“海滩”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-097：听录音，选出相应的图片。（录音：sea） 图片：winter / fly a kite / birthday / sea 答案：**sea**
+  - 解析：录音读的是 sea，意思是“大海”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-098：听录音，选出相应的图片。（录音：birthday） 图片：fly a kite / winter / beach / birthday 答案：**birthday**
+  - 解析：录音读的是 birthday，意思是“生日”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-099：听录音，选出相应的图片。（录音：spring） 图片：sea / spring / autumn / birthday 答案：**spring**
+  - 解析：录音读的是 spring，意思是“春天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-100：听录音，选出相应的图片。（录音：summer） 图片：winter / autumn / summer / fly a kite 答案：**summer**
+  - 解析：录音读的是 summer，意思是“夏天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-101：听录音，选出相应的图片。（录音：autumn） 图片：autumn / spring / fly a kite / sea 答案：**autumn**
+  - 解析：录音读的是 autumn，意思是“秋天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-102：听录音，选出相应的图片。（录音：winter） 图片：winter / summer / autumn / sea 答案：**winter**
+  - 解析：录音读的是 winter，意思是“冬天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-103：听录音，选出相应的图片。（录音：fly a kite） 图片：winter / spring / birthday / fly a kite 答案：**fly a kite**
+  - 解析：录音读的是 fly a kite，意思是“放风筝”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-104：听录音，选出相应的图片。（录音：beach） 图片：winter / beach / spring / birthday 答案：**beach**
+  - 解析：录音读的是 beach，意思是“海滩”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-105：听录音，选出相应的图片。（录音：sea） 图片：birthday / fly a kite / beach / sea 答案：**sea**
+  - 解析：录音读的是 sea，意思是“大海”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-106：听录音，选出相应的图片。（录音：birthday） 图片：birthday / winter / beach / sea 答案：**birthday**
+  - 解析：录音读的是 birthday，意思是“生日”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-107：听录音，选出你听到的单词。（录音：season） 选项：sister / sea / seven / season 答案：**season**
+  - 解析：录音读的是 season，意思是“季节”。注意和 sister、sea、seven 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-108：听录音，选出你听到的单词。（录音：spring） 选项：sport / sing / spring / school 答案：**spring**
+  - 解析：录音读的是 spring，意思是“春天”。注意和 sport、sing、school 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-109：听录音，选出你听到的单词。（录音：summer） 选项：Sunday / summer / sunny / sister 答案：**summer**
+  - 解析：录音读的是 summer，意思是“夏天”。注意和 Sunday、sunny、sister 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-110：听录音，选出你听到的单词。（录音：autumn） 选项：apple / autumn / orange / after 答案：**autumn**
+  - 解析：录音读的是 autumn，意思是“秋天”。注意和 apple、orange、after 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-111：听录音，选出你听到的单词。（录音：winter） 选项：winter / windy / window / water 答案：**winter**
+  - 解析：录音读的是 winter，意思是“冬天”。注意和 windy、window、water 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-112：听录音，选出你听到的单词。（录音：favourite） 选项：five / father / family / favourite 答案：**favourite**
+  - 解析：录音读的是 favourite，意思是“最喜欢的”。注意和 five、father、family 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-113：听录音，选出你听到的单词。（录音：birthday） 选项：bird / birthday / bed / brother 答案：**birthday**
+  - 解析：录音读的是 birthday，意思是“生日”。注意和 bird、bed、brother 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-114：听录音，选出你听到的单词。（录音：wonderful） 选项：wonderful / white / welcome / window 答案：**wonderful**
+  - 解析：录音读的是 wonderful，意思是“令人惊叹的”。注意和 white、welcome、window 区分。　来源：Unit 4 · 单词听辨
+- g4t1-lw-115：听录音，选出你听到的句子。（录音：What's your favourite season?） 选项：What's the weather like? / What's your favourite colour? / What's your favourite season? / What's your favourite sport? 答案：**What's your favourite season?**
+  - 解析：录音读的是“What's your favourite season?”，意思是“你最喜欢哪个季节”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-116：听录音，选出你听到的句子。（录音：My favourite season is spring.） 选项：My favourite season is autumn. / My favourite season is spring. / My favourite season is summer. / My favourite season is winter. 答案：**My favourite season is spring.**
+  - 解析：录音读的是“My favourite season is spring.”，意思是“我最喜欢的季节是春天”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-117：听录音，选出你听到的句子。（录音：I like summer because I can swim.） 选项：I like winter because I can make a snowman. / I like spring because I can fly a kite. / I like summer because I can swim. / I like summer because it's sunny. 答案：**I like summer because I can swim.**
+  - 解析：录音读的是“I like summer because I can swim.”，意思是“我喜欢夏天，因为我可以游泳”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-118：听录音，选出你听到的句子。（录音：We can fly kites in spring.） 选项：We can swim in summer. / We can play in spring. / We can fly kites in spring. / We can fly kites in autumn. 答案：**We can fly kites in spring.**
+  - 解析：录音读的是“We can fly kites in spring.”，意思是“春天我们可以放风筝”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-119：听录音，选出你听到的句子。（录音：It's cold in winter.） 选项：It's warm in spring. / It's hot in summer. / It's cold in winter. / It's cold in autumn. 答案：**It's cold in winter.**
+  - 解析：录音读的是“It's cold in winter.”，意思是“冬天很冷”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-120：听录音，选出你听到的句子。（录音：Happy birthday!） 选项：Happy New Year! / Happy birthday! / Good morning! / Good job! 答案：**Happy birthday!**
+  - 解析：录音读的是“Happy birthday!”，意思是“生日快乐”。　来源：Unit 4 · 单词听辨
+- g4t1-lw-121：听录音，选出相应的图片。（录音：bus） 图片：car / bus / truck / subway 答案：**bus**
+  - 解析：录音读的是 bus，意思是“公共汽车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-122：听录音，选出相应的图片。（录音：car） 图片：car / ship / train / truck 答案：**car**
+  - 解析：录音读的是 car，意思是“小汽车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-123：听录音，选出相应的图片。（录音：train） 图片：subway / truck / train / ship 答案：**train**
+  - 解析：录音读的是 train，意思是“火车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-124：听录音，选出相应的图片。（录音：plane） 图片：plane / bus / truck / car 答案：**plane**
+  - 解析：录音读的是 plane，意思是“飞机”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-125：听录音，选出相应的图片。（录音：ship） 图片：plane / bike / ship / truck 答案：**ship**
+  - 解析：录音读的是 ship，意思是“大船”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-126：听录音，选出相应的图片。（录音：bike） 图片：truck / bus / subway / bike 答案：**bike**
+  - 解析：录音读的是 bike，意思是“自行车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-127：听录音，选出相应的图片。（录音：subway） 图片：car / bike / truck / subway 答案：**subway**
+  - 解析：录音读的是 subway，意思是“地铁”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-128：听录音，选出相应的图片。（录音：truck） 图片：truck / plane / ship / bike 答案：**truck**
+  - 解析：录音读的是 truck，意思是“卡车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-129：听录音，选出相应的图片。（录音：bus） 图片：subway / bus / train / car 答案：**bus**
+  - 解析：录音读的是 bus，意思是“公共汽车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-130：听录音，选出相应的图片。（录音：car） 图片：train / ship / car / plane 答案：**car**
+  - 解析：录音读的是 car，意思是“小汽车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-131：听录音，选出相应的图片。（录音：train） 图片：bike / train / subway / bus 答案：**train**
+  - 解析：录音读的是 train，意思是“火车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-132：听录音，选出相应的图片。（录音：plane） 图片：train / plane / ship / subway 答案：**plane**
+  - 解析：录音读的是 plane，意思是“飞机”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-133：听录音，选出相应的图片。（录音：ship） 图片：subway / train / bus / ship 答案：**ship**
+  - 解析：录音读的是 ship，意思是“大船”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-134：听录音，选出相应的图片。（录音：bike） 图片：bike / subway / train / car 答案：**bike**
+  - 解析：录音读的是 bike，意思是“自行车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-135：听录音，选出相应的图片。（录音：subway） 图片：ship / bus / plane / subway 答案：**subway**
+  - 解析：录音读的是 subway，意思是“地铁”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-136：听录音，选出相应的图片。（录音：truck） 图片：bike / ship / car / truck 答案：**truck**
+  - 解析：录音读的是 truck，意思是“卡车”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-137：听录音，选出你听到的单词。（录音：city） 选项：city / six / sit / sister 答案：**city**
+  - 解析：录音读的是 city，意思是“城市”。注意和 six、sit、sister 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-138：听录音，选出你听到的单词。（录音：town） 选项：town / ten / brown / down 答案：**town**
+  - 解析：录音读的是 town，意思是“城镇”。注意和 ten、brown、down 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-139：听录音，选出你听到的单词。（录音：near） 选项：near / nine / ear / nose 答案：**near**
+  - 解析：录音读的是 near，意思是“近的”。注意和 nine、ear、nose 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-140：听录音，选出你听到的单词。（录音：travel） 选项：train / travel / tree / table 答案：**travel**
+  - 解析：录音读的是 travel，意思是“旅行”。注意和 train、tree、table 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-141：听录音，选出你听到的单词。（录音：picnic） 选项：pencil / panda / picnic / pink 答案：**picnic**
+  - 解析：录音读的是 picnic，意思是“野餐”。注意和 pencil、panda、pink 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-142：听录音，选出你听到的单词。（录音：minute） 选项：money / milk / minute / Monday 答案：**minute**
+  - 解析：录音读的是 minute，意思是“分钟”。注意和 money、milk、Monday 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-143：听录音，选出你听到的单词。（录音：tram） 选项：tram / tree / train / truck 答案：**tram**
+  - 解析：录音读的是 tram，意思是“有轨电车”。注意和 tree、train、truck 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-144：听录音，选出你听到的单词。（录音：way） 选项：white / wait / why / way 答案：**way**
+  - 解析：录音读的是 way，意思是“方式；路”。注意和 white、wait、why 区分。　来源：Unit 5 · 单词听辨
+- g4t1-lw-145：听录音，选出你听到的句子。（录音：How do we get there?） 选项：How do you go to school? / Where are we? / How do we get there? / How old are you? 答案：**How do we get there?**
+  - 解析：录音读的是“How do we get there?”，意思是“我们怎么去那里”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-146：听录音，选出你听到的句子。（录音：Let's go by train.） 选项：Let's go by bus. / Let's go by ship. / Let's go by plane. / Let's go by train. 答案：**Let's go by train.**
+  - 解析：录音读的是“Let's go by train.”，意思是“我们坐火车去吧”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-147：听录音，选出你听到的句子。（录音：I go to school by bike.） 选项：I go home by bike. / I go to school by bus. / I go to school by bike. / I go to school on foot. 答案：**I go to school by bike.**
+  - 解析：录音读的是“I go to school by bike.”，意思是“我骑自行车上学”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-148：听录音，选出你听到的句子。（录音：My home is near the school.） 选项：My home is near the zoo. / My home is near the school. / My school is near the park. / My home is far from the school. 答案：**My home is near the school.**
+  - 解析：录音读的是“My home is near the school.”，意思是“我家离学校很近”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-149：听录音，选出你听到的句子。（录音：Let's go for a picnic.） 选项：Let's go to the zoo. / Let's go for a picnic. / Let's go by car. / Let's go to school. 答案：**Let's go for a picnic.**
+  - 解析：录音读的是“Let's go for a picnic.”，意思是“我们去野餐吧”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-150：听录音，选出你听到的句子。（录音：The plane is in the sky.） 选项：The plane is in the city. / The plane is in the sky. / The kite is in the sky. / The bird is in the sky. 答案：**The plane is in the sky.**
+  - 解析：录音读的是“The plane is in the sky.”，意思是“飞机在天上”。　来源：Unit 5 · 单词听辨
+- g4t1-lw-151：听录音，选出相应的图片。（录音：library） 图片：museum / turn right / go straight / library 答案：**library**
+  - 解析：录音读的是 library，意思是“图书馆”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-152：听录音，选出相应的图片。（录音：cinema） 图片：go straight / cinema / museum / library 答案：**cinema**
+  - 解析：录音读的是 cinema，意思是“电影院”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-153：听录音，选出相应的图片。（录音：hospital） 图片：go straight / hospital / supermarket / turn right 答案：**hospital**
+  - 解析：录音读的是 hospital，意思是“医院”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-154：听录音，选出相应的图片。（录音：supermarket） 图片：supermarket / go straight / turn left / hospital 答案：**supermarket**
+  - 解析：录音读的是 supermarket，意思是“超市”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-155：听录音，选出相应的图片。（录音：museum） 图片：museum / turn left / turn right / hospital 答案：**museum**
+  - 解析：录音读的是 museum，意思是“博物馆”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-156：听录音，选出相应的图片。（录音：turn left） 图片：turn left / cinema / library / hospital 答案：**turn left**
+  - 解析：录音读的是 turn left，意思是“向左转”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-157：听录音，选出相应的图片。（录音：turn right） 图片：hospital / turn right / turn left / cinema 答案：**turn right**
+  - 解析：录音读的是 turn right，意思是“向右转”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-158：听录音，选出相应的图片。（录音：go straight） 图片：turn left / supermarket / go straight / hospital 答案：**go straight**
+  - 解析：录音读的是 go straight，意思是“直走”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-159：听录音，选出相应的图片。（录音：library） 图片：library / cinema / hospital / turn left 答案：**library**
+  - 解析：录音读的是 library，意思是“图书馆”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-160：听录音，选出相应的图片。（录音：cinema） 图片：turn left / supermarket / turn right / cinema 答案：**cinema**
+  - 解析：录音读的是 cinema，意思是“电影院”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-161：听录音，选出相应的图片。（录音：hospital） 图片：turn right / museum / library / hospital 答案：**hospital**
+  - 解析：录音读的是 hospital，意思是“医院”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-162：听录音，选出相应的图片。（录音：supermarket） 图片：supermarket / cinema / go straight / turn right 答案：**supermarket**
+  - 解析：录音读的是 supermarket，意思是“超市”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-163：听录音，选出相应的图片。（录音：museum） 图片：go straight / turn left / hospital / museum 答案：**museum**
+  - 解析：录音读的是 museum，意思是“博物馆”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-164：听录音，选出相应的图片。（录音：turn left） 图片：go straight / supermarket / turn left / hospital 答案：**turn left**
+  - 解析：录音读的是 turn left，意思是“向左转”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-165：听录音，选出相应的图片。（录音：turn right） 图片：cinema / supermarket / turn right / museum 答案：**turn right**
+  - 解析：录音读的是 turn right，意思是“向右转”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-166：听录音，选出相应的图片。（录音：go straight） 图片：museum / go straight / hospital / turn right 答案：**go straight**
+  - 解析：录音读的是 go straight，意思是“直走”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-167：听录音，选出你听到的单词。（录音：left） 选项：lemon / left / leg / let 答案：**left**
+  - 解析：录音读的是 left，意思是“向左”。注意和 lemon、leg、let 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-168：听录音，选出你听到的单词。（录音：straight） 选项：sport / straight / star / stop 答案：**straight**
+  - 解析：录音读的是 straight，意思是“笔直地”。注意和 sport、star、stop 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-169：听录音，选出你听到的单词。（录音：library） 选项：lily / library / ruler / lion 答案：**library**
+  - 解析：录音读的是 library，意思是“图书馆”。注意和 lily、ruler、lion 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-170：听录音，选出你听到的单词。（录音：cinema） 选项：city / sister / seven / cinema 答案：**cinema**
+  - 解析：录音读的是 cinema，意思是“电影院”。注意和 city、sister、seven 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-171：听录音，选出你听到的单词。（录音：hospital） 选项：hot / horse / hospital / house 答案：**hospital**
+  - 解析：录音读的是 hospital，意思是“医院”。注意和 hot、horse、house 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-172：听录音，选出你听到的单词。（录音：museum） 选项：Monday / mum / museum / music 答案：**museum**
+  - 解析：录音读的是 museum，意思是“博物馆”。注意和 Monday、mum、music 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-173：听录音，选出你听到的单词。（录音：tomorrow） 选项：tomorrow / tiger / Tuesday / today 答案：**tomorrow**
+  - 解析：录音读的是 tomorrow，意思是“明天”。注意和 tiger、Tuesday、today 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-174：听录音，选出你听到的单词。（录音：careful） 选项：colourful / car / cake / careful 答案：**careful**
+  - 解析：录音读的是 careful，意思是“小心的”。注意和 colourful、car、cake 区分。　来源：Unit 6 · 单词听辨
+- g4t1-lw-175：听录音，选出你听到的句子。（录音：Where's the library?） 选项：What's the library? / Where's the hospital? / Where's the library? / Where's the cinema? 答案：**Where's the library?**
+  - 解析：录音读的是“Where's the library?”，意思是“图书馆在哪里”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-176：听录音，选出你听到的句子。（录音：Turn left.） 选项：Turn right. / Go straight. / Turn left. / Turn around. 答案：**Turn left.**
+  - 解析：录音读的是“Turn left.”，意思是“向左转”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-177：听录音，选出你听到的句子。（录音：Go straight and turn right.） 选项：Turn right and go straight. / Go straight and turn right. / Go straight and turn left. / Turn left and go straight. 答案：**Go straight and turn right.**
+  - 解析：录音读的是“Go straight and turn right.”，意思是“直走，然后向右转”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-178：听录音，选出你听到的句子。（录音：It's next to the cinema.） 选项：It's next to the museum. / It's near the cinema. / It's on your left. / It's next to the cinema. 答案：**It's next to the cinema.**
+  - 解析：录音读的是“It's next to the cinema.”，意思是“它在电影院旁边”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-179：听录音，选出你听到的句子。（录音：Be careful!） 选项：Be careful! / Be quiet! / Be happy! / Thank you! 答案：**Be careful!**
+  - 解析：录音读的是“Be careful!”，意思是“小心”。　来源：Unit 6 · 单词听辨
+- g4t1-lw-180：听录音，选出你听到的句子。（录音：Excuse me, where's the museum?） 选项：Excuse me, where's the museum? / Excuse me, where's the hospital? / Excuse me, where's the supermarket? / Excuse me, what's this? 答案：**Excuse me, where's the museum?**
+  - 解析：录音读的是“Excuse me, where's the museum?”，意思是“打扰一下，博物馆在哪里”。　来源：Unit 6 · 单词听辨

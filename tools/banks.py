@@ -44,7 +44,8 @@ NEGATIONS = ("不", "没", "没有", "不能", "不会", "不肯", "从不")
 
 
 def base_game(game):
-    """Chinese games of terms other than 三年级上册 are named <term>-<game> (g4t1-poetry); checks key on <game>."""
+    """Chinese and English games of terms other than 三年级上册 are named <term>-<game> (g4t1-poetry, g4t1-grammar);
+    checks key on <game>."""
     return re.sub(r"^g\dt\d-", "", game)
 
 
@@ -131,7 +132,7 @@ def check_choice(q, bank, game):
         errors.append("空格处原字与答案不一致")
     if "targetWord" in q and q["prompt"][q["focus"][0]] not in q["targetWord"]:
         errors.append("标出的字不在目标词中")
-    if game == "grammar":
+    if base_game(game) == "grammar":
         if len(options) != 3:
             errors.append("句子小侦探每题应有3个选项")
         if q.get("prompt", "").count("___") != 1:
@@ -170,6 +171,8 @@ def check_choice(q, bank, game):
 
 
 def check_blanks(q, bank, game):
+    if "blankOptions" in q:  # 修辞赏析 answer templates: each blank takes one whole word card of the question's own tray
+        return check_phrase_blanks(q)
     errors, options = [], set(bank["ui"]["blankOptions"])
     slots = [int(i) for i in BLANK.findall(q["text"])]
     if slots != list(range(len(slots))) or not slots:
@@ -183,6 +186,32 @@ def check_blanks(q, bank, game):
             if len(answer) != capacity or not set(answer) <= options:
                 errors.append(f"答案 {answer!r} 与横线容量 {capacity} 或可选符号不符")
     if q["acceptedAnswers"][0] != q["answers"] if "acceptedAnswers" in q else False:
+        errors.append("acceptedAnswers 第一项必须是标准答案")
+    filled = BLANK.sub(lambda m: q["answers"][int(m.group(1))], q["text"])
+    if filled != q["complete"]:
+        errors.append(f"填入答案后与完整句不一致：{filled}")
+    return errors
+
+
+def check_phrase_blanks(q):
+    errors, options = [], q["blankOptions"]
+    slots = [int(i) for i in BLANK.findall(q["text"])]
+    if slots != list(range(len(slots))) or not slots:
+        errors.append("横线编号必须从[0]起连续")
+    if "capacities" in q:
+        errors.append("词语卡填空不设 capacities")
+    if len(set(options)) != len(options) or not all(isinstance(o, str) and o.strip() == o and o for o in options):
+        errors.append("blankOptions 不能有重复或空的词语卡")
+    if not len(slots) + 2 <= len(options) <= 12:
+        errors.append(f"词语卡应比空格多 2 张以上、最多 12 张（现有 {len(options)} 张）")
+    if not q.get("prompt"):
+        errors.append("词语卡填空需要 prompt（要赏析的句子）")
+    for answers in [q["answers"]] + q.get("acceptedAnswers", []):
+        if len(answers) != len(slots):
+            errors.append("答案数与横线数不一致")
+        elif not set(answers) <= set(options):
+            errors.append(f"答案 {answers} 不全在词语卡里")
+    if "acceptedAnswers" in q and q["acceptedAnswers"][0] != q["answers"]:
         errors.append("acceptedAnswers 第一项必须是标准答案")
     filled = BLANK.sub(lambda m: q["answers"][int(m.group(1))], q["text"])
     if filled != q["complete"]:
@@ -14235,7 +14264,9 @@ def doc_rows(site, game, bank):
                 if q.get("acceptedAnswers")
                 else ""
             )
-            yield f"- {q['id']}：{BLANK.sub('（ ）', q['text'])} 答案：**{' / '.join(q['answers'])}**{alt}"
+            quote = f"“{q['prompt']}” " if q.get("prompt") else ""
+            cards = f" 词语卡：{' / '.join(q['blankOptions'])}" if q.get("blankOptions") else ""
+            yield f"- {q['id']}：{quote}{BLANK.sub('（ ）', q['text'])}{cards} 答案：**{' / '.join(q['answers'])}**{alt}"
         elif t == "expand":
             more = f"（共{len(q['answers'])}种正确写法）" if len(q["answers"]) > 1 else ""
             others = "、".join(w for w in q["cards"] if w not in {x for s in q["slots"] for x in s["words"]})

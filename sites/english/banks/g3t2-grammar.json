@@ -1,0 +1,3270 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据三年级下册各单元核心单词和句型自编，非教材原题。", "每题考一个简单语法点，只有一个选项正确；正确选项在 A、B、C 中轮换。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "读句子，找出填进横线最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 Animal friends · 动物朋友",
+   "U2": "Unit 2 Know your body · 身体部位",
+   "U3": "Unit 3 Yummy food · 美味的食物",
+   "U4": "Unit 4 What's your hobby? · 爱好",
+   "U5": "Unit 5 What time is it? · 时间",
+   "U6": "Unit 6 A great week · 一周七天"
+  }
+ },
+ "questions": [
+  {
+   "id": "g3t2-gr-001",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Look ___ the panda.",
+   "options": ["on", "at", "in"],
+   "answer": "at",
+   "explanation": "Look at the panda. 意思是“看那只大熊猫”。考点：Look at …（看……）：look 后面要加 at。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "look at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · look at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Look at …（看……）：look 后面要加 at。"
+   }
+  },
+  {
+   "id": "g3t2-gr-002",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What ___ they?",
+   "options": ["am", "is", "are"],
+   "answer": "are",
+   "explanation": "What are they? 意思是“它们是什么？”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-003",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "They ___ elephants.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "They are elephants. 意思是“它们是大象”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-004",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ they monkeys? — Yes, they are.",
+   "options": ["Am", "Is", "Are"],
+   "answer": "Are",
+   "explanation": "Are they monkeys? — Yes, they are. 意思是“它们是猴子吗？——是的，它们是”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-005",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Are they tigers? — No, they ___.",
+   "options": ["aren't", "don't", "isn't"],
+   "answer": "aren't",
+   "explanation": "Are they tigers? — No, they aren't. 意思是“它们是老虎吗？——不，它们不是”。考点：Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "一般疑问句的回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 一般疑问句的回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-006",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Are they pandas? — Yes, ___ are.",
+   "options": ["it", "he", "they"],
+   "answer": "they",
+   "explanation": "Are they pandas? — Yes, they are. 意思是“它们是大熊猫吗？——是的，它们是”。考点：Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "一般疑问句的回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 一般疑问句的回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-007",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Is it a lion? — Yes, it ___.",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "Is it a lion? — Yes, it is. 意思是“它是狮子吗？——是的，它是”。考点：Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "一般疑问句的回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 一般疑问句的回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-008",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "They're ___.（它们是大熊猫。）",
+   "options": ["panda", "pandas", "a panda"],
+   "answer": "pandas",
+   "explanation": "They're pandas. 意思是“它们是大熊猫”。考点：说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "单数和复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单数和复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-009",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "It's ___ elephant.",
+   "options": ["an", "two", "a"],
+   "answer": "an",
+   "explanation": "It's an elephant. 意思是“它是一头大象”。考点：元音音素开头的词前用 an：an elephant；其他用 a：a panda。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 元音音素开头的词前用 an：an elephant；其他用 a：a panda。"
+   }
+  },
+  {
+   "id": "g3t2-gr-010",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "It's ___ giraffe.",
+   "options": ["two", "a", "an"],
+   "answer": "a",
+   "explanation": "It's a giraffe. 意思是“它是一只长颈鹿”。考点：元音音素开头的词前用 an：an elephant；其他用 a：a panda。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 元音音素开头的词前用 an：an elephant；其他用 a：a panda。"
+   }
+  },
+  {
+   "id": "g3t2-gr-011",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Look at the two ___.",
+   "options": ["monkey", "a monkey", "monkeys"],
+   "answer": "monkeys",
+   "explanation": "Look at the two monkeys. 意思是“看那两只猴子”。考点：说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "单数和复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单数和复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-012",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The pandas are cute. I like ___.",
+   "options": ["they", "them", "he"],
+   "answer": "them",
+   "explanation": "The pandas are cute. I like them. 意思是“这些熊猫很可爱。我喜欢它们”。考点：动词和 at 后面用 him（他）、her（她）、them（他们/它们），不用 he、she、they。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "him、her、them",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · him、her、them",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 动词和 at 后面用 him（他）、her（她）、them（他们/它们），不用 he、she、they。"
+   }
+  },
+  {
+   "id": "g3t2-gr-013",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "This is Tom. Look at ___!",
+   "options": ["she", "he", "him"],
+   "answer": "him",
+   "explanation": "This is Tom. Look at him! 意思是“这是汤姆。看他！”。考点：动词和 at 后面用 him（他）、her（她）、them（他们/它们），不用 he、she、they。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "him、her、them",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · him、her、them",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 动词和 at 后面用 him（他）、her（她）、them（他们/它们），不用 he、she、they。"
+   }
+  },
+  {
+   "id": "g3t2-gr-014",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Look at the zebras. Look at ___!",
+   "options": ["them", "it", "they"],
+   "answer": "them",
+   "explanation": "Look at the zebras. Look at them! 意思是“看那些斑马。看它们！”。考点：动词和 at 后面用 him（他）、her（她）、them（他们/它们），不用 he、she、they。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "him、her、them",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · him、her、them",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 动词和 at 后面用 him（他）、her（她）、them（他们/它们），不用 he、she、they。"
+   }
+  },
+  {
+   "id": "g3t2-gr-015",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Look at the giraffe. It's very ___.",
+   "options": ["short", "small", "tall"],
+   "answer": "tall",
+   "explanation": "Look at the giraffe. It's very tall. 意思是“看那只长颈鹿。它非常高”。考点：描述样子：big 大、small 小、tall 高、short 矮、strong 强壮、fast 快、cute 可爱、long 长。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "描述样子",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 描述样子",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 描述样子：big 大、small 小、tall 高、short 矮、strong 强壮、fast 快、cute 可爱、long 长。"
+   }
+  },
+  {
+   "id": "g3t2-gr-016",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The tiger is big and ___.",
+   "options": ["strong", "small", "short"],
+   "answer": "strong",
+   "explanation": "The tiger is big and strong. 意思是“老虎又大又强壮”。考点：描述样子：big 大、small 小、tall 高、short 矮、strong 强壮、fast 快、cute 可爱、long 长。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "描述样子",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 描述样子",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 描述样子：big 大、small 小、tall 高、short 矮、strong 强壮、fast 快、cute 可爱、long 长。"
+   }
+  },
+  {
+   "id": "g3t2-gr-017",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The chameleon is very ___.（变色龙很小。）",
+   "options": ["big", "small", "tall"],
+   "answer": "small",
+   "explanation": "The chameleon is very small. 意思是“变色龙很小”。考点：描述样子：big 大、small 小、tall 高、short 矮、strong 强壮、fast 快、cute 可爱、long 长。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "描述样子",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 描述样子",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 描述样子：big 大、small 小、tall 高、short 矮、strong 强壮、fast 快、cute 可爱、long 长。"
+   }
+  },
+  {
+   "id": "g3t2-gr-018",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Pandas ___ black and white.",
+   "options": ["are", "am", "is"],
+   "answer": "are",
+   "explanation": "Pandas are black and white. 意思是“大熊猫是黑白相间的”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-019",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The elephant ___ big.",
+   "options": ["am", "is", "are"],
+   "answer": "is",
+   "explanation": "The elephant is big. 意思是“大象很大”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-020",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Which animal ___ you like?",
+   "options": ["are", "is", "do"],
+   "answer": "do",
+   "explanation": "Which animal do you like? 意思是“你喜欢哪种动物？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-021",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I like ___.（我喜欢大熊猫。）",
+   "options": ["a pandas", "pandas", "panda"],
+   "answer": "pandas",
+   "explanation": "I like pandas. 意思是“我喜欢大熊猫”。考点：说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "单数和复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单数和复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-022",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Let's go to the ___.（我们去动物园吧。）",
+   "options": ["panda", "tall", "zoo"],
+   "answer": "zoo",
+   "explanation": "Let's go to the zoo. 意思是“我们去动物园吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-023",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ are they? — They're zebras.",
+   "options": ["What", "How", "Who"],
+   "answer": "What",
+   "explanation": "What are they? — They're zebras. 意思是“它们是什么？——它们是斑马”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-024",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "This is a lion. ___ is strong.",
+   "options": ["I", "They", "It"],
+   "answer": "It",
+   "explanation": "This is a lion. It is strong. 意思是“这是一只狮子。它很强壮”。考点：说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "单数和复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单数和复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-025",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Look at the bears. ___ are brown.",
+   "options": ["They", "It", "He"],
+   "answer": "They",
+   "explanation": "Look at the bears. They are brown. 意思是“看那些熊。它们是棕色的”。考点：说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "单数和复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单数和复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-026",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The monkey ___ cute.",
+   "options": ["am", "is", "are"],
+   "answer": "is",
+   "explanation": "The monkey is cute. 意思是“这只猴子很可爱”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-027",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The zebra is black ___ white.",
+   "options": ["and", "is", "a"],
+   "answer": "and",
+   "explanation": "The zebra is black and white. 意思是“斑马是黑白相间的”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-028",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I see three ___.",
+   "options": ["a tiger", "tigers", "tiger"],
+   "answer": "tigers",
+   "explanation": "I see three tigers. 意思是“我看见三只老虎”。考点：说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "单数和复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单数和复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 说一个用 It's a / an …，说几个用 They're …，名词要变复数（一般加 s）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-029",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "They ___ my animal friends.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "They are my animal friends. 意思是“它们是我的动物朋友”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-030",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "It's ___ ostrich. It's fast.",
+   "options": ["two", "an", "a"],
+   "answer": "an",
+   "explanation": "It's an ostrich. It's fast. 意思是“它是一只鸵鸟。它跑得很快”。考点：元音音素开头的词前用 an：an elephant；其他用 a：a panda。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 元音音素开头的词前用 an：an elephant；其他用 a：a panda。"
+   }
+  },
+  {
+   "id": "g3t2-gr-031",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I ___ got two eyes.",
+   "options": ["have", "has", "am"],
+   "answer": "have",
+   "explanation": "I have got two eyes. 意思是“我有两只眼睛”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-032",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "She ___ got long hair.",
+   "options": ["is", "has", "have"],
+   "answer": "has",
+   "explanation": "She has got long hair. 意思是“她有长头发”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-033",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "He's got big ___.（他的耳朵很大。）",
+   "options": ["ears", "an ear", "ear"],
+   "answer": "ears",
+   "explanation": "He's got big ears. 意思是“他有一双大耳朵”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-034",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I've got two ___.（我有两只脚。）",
+   "options": ["foots", "feet", "foot"],
+   "answer": "feet",
+   "explanation": "I've got two feet. 意思是“我有两只脚”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-035",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I've got ten ___.（我有十个脚趾。）",
+   "options": ["toe", "a toe", "toes"],
+   "answer": "toes",
+   "explanation": "I've got ten toes. 意思是“我有十个脚趾”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-036",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "The ___ are in the snow.（孩子们在雪地里。）",
+   "options": ["child", "children", "childs"],
+   "answer": "children",
+   "explanation": "The children are in the snow. 意思是“孩子们在雪地里”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-037",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Touch ___ nose.（摸摸你的鼻子。）",
+   "options": ["I", "you", "your"],
+   "answer": "your",
+   "explanation": "Touch your nose. 意思是“摸摸你的鼻子”。考点：my 我的，your 你的，his 他的，her 她的，后面直接跟名词。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "my、your、his、her",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · my、your、his、her",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · my 我的，your 你的，his 他的，her 她的，后面直接跟名词。"
+   }
+  },
+  {
+   "id": "g3t2-gr-038",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "This is ___ head.（这是我的头。）",
+   "options": ["my", "I", "me"],
+   "answer": "my",
+   "explanation": "This is my head. 意思是“这是我的头”。考点：my 我的，your 你的，his 他的，her 她的，后面直接跟名词。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "my、your、his、her",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · my、your、his、her",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · my 我的，your 你的，his 他的，her 她的，后面直接跟名词。"
+   }
+  },
+  {
+   "id": "g3t2-gr-039",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I hear ___ my ears.",
+   "options": ["at", "on", "with"],
+   "answer": "with",
+   "explanation": "I hear with my ears. 意思是“我用耳朵听”。考点：用身体部位做事用 with：I hear with my ears.（我用耳朵听。）",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "用……做",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 用……做",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 用身体部位做事用 with：I hear with my ears.（我用耳朵听。）"
+   }
+  },
+  {
+   "id": "g3t2-gr-040",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I smell with my ___.",
+   "options": ["nose", "hands", "ears"],
+   "answer": "nose",
+   "explanation": "I smell with my nose. 意思是“我用鼻子闻”。考点：用身体部位做事用 with：I hear with my ears.（我用耳朵听。）",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "用……做",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 用……做",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 用身体部位做事用 with：I hear with my ears.（我用耳朵听。）"
+   }
+  },
+  {
+   "id": "g3t2-gr-041",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I eat with my ___.",
+   "options": ["eyes", "mouth", "ears"],
+   "answer": "mouth",
+   "explanation": "I eat with my mouth. 意思是“我用嘴吃东西”。考点：用身体部位做事用 with：I hear with my ears.（我用耳朵听。）",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "用……做",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 用……做",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 用身体部位做事用 with：I hear with my ears.（我用耳朵听。）"
+   }
+  },
+  {
+   "id": "g3t2-gr-042",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I see with my ___.",
+   "options": ["eyes", "ears", "nose"],
+   "answer": "eyes",
+   "explanation": "I see with my eyes. 意思是“我用眼睛看”。考点：用身体部位做事用 with：I hear with my ears.（我用耳朵听。）",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "用……做",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 用……做",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 用身体部位做事用 with：I hear with my ears.（我用耳朵听。）"
+   }
+  },
+  {
+   "id": "g3t2-gr-043",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "The elephant ___ got a long nose.",
+   "options": ["have", "has", "is"],
+   "answer": "has",
+   "explanation": "The elephant has got a long nose. 意思是“大象有一个长鼻子”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-044",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "They ___ got long legs.",
+   "options": ["has", "is", "have"],
+   "answer": "have",
+   "explanation": "They have got long legs. 意思是“它们有长长的腿”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-045",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "My sister ___ got big eyes.",
+   "options": ["are", "has", "have"],
+   "answer": "has",
+   "explanation": "My sister has got big eyes. 意思是“我妹妹有一双大眼睛”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-046",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ you got long hair? — No, I haven't.",
+   "options": ["Has", "Are", "Have"],
+   "answer": "Have",
+   "explanation": "Have you got long hair? — No, I haven't. 意思是“你是长头发吗？——不，我不是”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-047",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Has he got short hair? — Yes, he ___.",
+   "options": ["has", "is", "have"],
+   "answer": "has",
+   "explanation": "Has he got short hair? — Yes, he has. 意思是“他是短头发吗？——是的，他是”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-048",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Have you got a ruler? — Yes, I ___.",
+   "options": ["am", "has", "have"],
+   "answer": "have",
+   "explanation": "Have you got a ruler? — Yes, I have. 意思是“你有尺子吗？——是的，我有”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-049",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "The snowman ___ got two eyes.",
+   "options": ["has", "are", "have"],
+   "answer": "has",
+   "explanation": "The snowman has got two eyes. 意思是“雪人有两只眼睛”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-050",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "My arms ___ long.",
+   "options": ["am", "are", "is"],
+   "answer": "are",
+   "explanation": "My arms are long. 意思是“我的胳膊很长”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-051",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "My nose ___ small.",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "My nose is small. 意思是“我的鼻子很小”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-052",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I've got two ___ and two legs.",
+   "options": ["arm", "arms", "an arm"],
+   "answer": "arms",
+   "explanation": "I've got two arms and two legs. 意思是“我有两只胳膊和两条腿”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-053",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Touch your ___.（摸摸你的头。）",
+   "options": ["hand", "hair", "head"],
+   "answer": "head",
+   "explanation": "Touch your head. 意思是“摸摸你的头”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-054",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "He's got a big ___.（他有一张大嘴。）",
+   "options": ["mouths", "mouth", "eyes"],
+   "answer": "mouth",
+   "explanation": "He's got a big mouth. 意思是“他有一张大嘴”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-055",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ got long hair.（她有长头发。）",
+   "options": ["I'm", "He's", "She's"],
+   "answer": "She's",
+   "explanation": "She's got long hair. 意思是“她有长头发”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-056",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ got two hands.（我有两只手。）",
+   "options": ["I've", "I's", "I'm"],
+   "answer": "I've",
+   "explanation": "I've got two hands. 意思是“我有两只手”。考点：I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I、you、we、they 和几个人或动物用 have got（'ve got）；he、she、it 和单个的人或动物用 has got（'s got）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-057",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Hey! ___! Don't touch it.",
+   "options": ["Stops", "Stopping", "Stop"],
+   "answer": "Stop",
+   "explanation": "Hey! Stop! Don't touch it. 意思是“嘿！停下！别碰它”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-058",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Let's make a ___.（我们来堆雪人吧。）",
+   "options": ["snowman", "snowmen", "snow"],
+   "answer": "snowman",
+   "explanation": "Let's make a snowman. 意思是“我们来堆雪人吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-059",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We ___ the best team!",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "We are the best team! 意思是“我们是最棒的队！”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-060",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Eyes and ears are important ___ of the body.",
+   "options": ["parts", "part", "a part"],
+   "answer": "parts",
+   "explanation": "Eyes and ears are important parts of the body. 意思是“眼睛和耳朵是身体重要的部位”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-061",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I ___ noodles.（我喜欢面条。）",
+   "options": ["likes", "liking", "like"],
+   "answer": "like",
+   "explanation": "I like noodles. 意思是“我喜欢面条”。考点：I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "like 和 likes",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · like 和 likes",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。"
+   }
+  },
+  {
+   "id": "g3t2-gr-062",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "He ___ fish.（他喜欢鱼。）",
+   "options": ["likes", "liking", "like"],
+   "answer": "likes",
+   "explanation": "He likes fish. 意思是“他喜欢鱼”。考点：I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "like 和 likes",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · like 和 likes",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。"
+   }
+  },
+  {
+   "id": "g3t2-gr-063",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "My mum ___ carrots.（我妈妈喜欢胡萝卜。）",
+   "options": ["like", "is", "likes"],
+   "answer": "likes",
+   "explanation": "My mum likes carrots. 意思是“我妈妈喜欢胡萝卜”。考点：I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "like 和 likes",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · like 和 likes",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。"
+   }
+  },
+  {
+   "id": "g3t2-gr-064",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I ___ like tomatoes.",
+   "options": ["don't", "isn't", "doesn't"],
+   "answer": "don't",
+   "explanation": "I don't like tomatoes. 意思是“我不喜欢西红柿”。考点：I、you、we、they 后面用 don't；he、she 和单个的别人后面用 doesn't，doesn't 后面的动词不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "don't 和 doesn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · don't 和 doesn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I、you、we、they 后面用 don't；he、she 和单个的别人后面用 doesn't，doesn't 后面的动词不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-065",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She ___ like meat.",
+   "options": ["don't", "doesn't", "isn't"],
+   "answer": "doesn't",
+   "explanation": "She doesn't like meat. 意思是“她不喜欢肉”。考点：I、you、we、they 后面用 don't；he、she 和单个的别人后面用 doesn't，doesn't 后面的动词不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "don't 和 doesn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · don't 和 doesn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I、you、we、they 后面用 don't；he、she 和单个的别人后面用 doesn't，doesn't 后面的动词不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-066",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Do you like bananas? — Yes, I ___.",
+   "options": ["do", "am", "does"],
+   "answer": "do",
+   "explanation": "Do you like bananas? — Yes, I do. 意思是“你喜欢香蕉吗？——是的，我喜欢”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-067",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Do you like rice? — No, I ___.",
+   "options": ["doesn't", "don't", "am not"],
+   "answer": "don't",
+   "explanation": "Do you like rice? — No, I don't. 意思是“你喜欢米饭吗？——不，我不喜欢”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-068",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ you like grapes?",
+   "options": ["Are", "Does", "Do"],
+   "answer": "Do",
+   "explanation": "Do you like grapes? 意思是“你喜欢葡萄吗？”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-069",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Does Tom like cake? — Yes, he ___.",
+   "options": ["is", "does", "do"],
+   "answer": "does",
+   "explanation": "Does Tom like cake? — Yes, he does. 意思是“汤姆喜欢蛋糕吗？——是的，他喜欢”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-070",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Does she like fish? — No, she ___.",
+   "options": ["isn't", "don't", "doesn't"],
+   "answer": "doesn't",
+   "explanation": "Does she like fish? — No, she doesn't. 意思是“她喜欢鱼吗？——不，她不喜欢”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-071",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We've got milk ___ breakfast.",
+   "options": ["for", "at", "in"],
+   "answer": "for",
+   "explanation": "We've got milk for breakfast. 意思是“我们早餐有牛奶”。考点：for breakfast 早餐吃，for lunch 午餐吃，for dinner 晚餐吃。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "for breakfast / lunch / dinner",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · for breakfast / lunch / dinner",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · for breakfast 早餐吃，for lunch 午餐吃，for dinner 晚餐吃。"
+   }
+  },
+  {
+   "id": "g3t2-gr-072",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Let's have noodles for ___.（午饭）",
+   "options": ["dinner", "breakfast", "lunch"],
+   "answer": "lunch",
+   "explanation": "Let's have noodles for lunch. 意思是“我们午饭吃面条吧”。考点：for breakfast 早餐吃，for lunch 午餐吃，for dinner 晚餐吃。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "for breakfast / lunch / dinner",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · for breakfast / lunch / dinner",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · for breakfast 早餐吃，for lunch 午餐吃，for dinner 晚餐吃。"
+   }
+  },
+  {
+   "id": "g3t2-gr-073",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I like ___.（西红柿）",
+   "options": ["tomatoes", "tomato", "tomatos"],
+   "answer": "tomatoes",
+   "explanation": "I like tomatoes. 意思是“我喜欢西红柿”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-074",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I don't like ___.（胡萝卜）",
+   "options": ["carrot", "carrots", "a carrots"],
+   "answer": "carrots",
+   "explanation": "I don't like carrots. 意思是“我不喜欢胡萝卜”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-075",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The cake ___ yummy.",
+   "options": ["is", "am", "are"],
+   "answer": "is",
+   "explanation": "The cake is yummy. 意思是“这个蛋糕很好吃”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-076",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The grapes ___ yummy.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "The grapes are yummy. 意思是“这些葡萄很好吃”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-077",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Lunch ___ ready.",
+   "options": ["am", "are", "is"],
+   "answer": "is",
+   "explanation": "Lunch is ready. 意思是“午饭准备好了”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-078",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Dad likes ___.（三明治）",
+   "options": ["sandwichs", "sandwiches", "sandwich"],
+   "answer": "sandwiches",
+   "explanation": "Dad likes sandwiches. 意思是“爸爸喜欢三明治”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-079",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I like rice ___ fish.",
+   "options": ["is", "at", "and"],
+   "answer": "and",
+   "explanation": "I like rice and fish. 意思是“我喜欢米饭和鱼”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-080",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Let's have afternoon ___.（下午茶）",
+   "options": ["tea", "food", "fish"],
+   "answer": "tea",
+   "explanation": "Let's have afternoon tea. 意思是“我们来喝下午茶吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-081",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Fruit and vegetables ___ good for us.",
+   "options": ["am", "is", "are"],
+   "answer": "are",
+   "explanation": "Fruit and vegetables are good for us. 意思是“水果和蔬菜对我们有好处”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-082",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "My brother and I ___ noodles.",
+   "options": ["like", "likes", "liking"],
+   "answer": "like",
+   "explanation": "My brother and I like noodles. 意思是“我和哥哥喜欢面条”。考点：I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "like 和 likes",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · like 和 likes",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。"
+   }
+  },
+  {
+   "id": "g3t2-gr-083",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Do they like dumplings? — Yes, they ___.",
+   "options": ["are", "do", "does"],
+   "answer": "do",
+   "explanation": "Do they like dumplings? — Yes, they do. 意思是“他们喜欢饺子吗？——是的，他们喜欢”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-084",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Tom ___ like salad.",
+   "options": ["doesn't", "isn't", "don't"],
+   "answer": "doesn't",
+   "explanation": "Tom doesn't like salad. 意思是“汤姆不喜欢沙拉”。考点：I、you、we、they 后面用 don't；he、she 和单个的别人后面用 doesn't，doesn't 后面的动词不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "don't 和 doesn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · don't 和 doesn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I、you、we、they 后面用 don't；he、she 和单个的别人后面用 doesn't，doesn't 后面的动词不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-085",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What ___ you like? — I like fish.",
+   "options": ["are", "do", "does"],
+   "answer": "do",
+   "explanation": "What do you like? — I like fish. 意思是“你喜欢什么？——我喜欢鱼”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-086",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Here ___ are.（给你。）",
+   "options": ["I", "your", "you"],
+   "answer": "you",
+   "explanation": "Here you are. 意思是“给你”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-087",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She likes ___.（玉米）",
+   "options": ["a corns", "corn", "corns"],
+   "answer": "corn",
+   "explanation": "She likes corn. 意思是“她喜欢玉米”。考点：rice（米饭）、corn（玉米）、juice（果汁）、milk（牛奶）、meat（肉）、fish（鱼肉）一般不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "不加 s 的名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 不加 s 的名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · rice（米饭）、corn（玉米）、juice（果汁）、milk（牛奶）、meat（肉）、fish（鱼肉）一般不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-088",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I like ___.（米饭）",
+   "options": ["rices", "a rice", "rice"],
+   "answer": "rice",
+   "explanation": "I like rice. 意思是“我喜欢米饭”。考点：rice（米饭）、corn（玉米）、juice（果汁）、milk（牛奶）、meat（肉）、fish（鱼肉）一般不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "不加 s 的名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 不加 s 的名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · rice（米饭）、corn（玉米）、juice（果汁）、milk（牛奶）、meat（肉）、fish（鱼肉）一般不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-089",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We've got ___ for lunch.（我们午饭有鸡肉。）",
+   "options": ["chicken", "chickens", "a chickens"],
+   "answer": "chicken",
+   "explanation": "We've got chicken for lunch. 意思是“我们午饭有鸡肉”。考点：rice（米饭）、corn（玉米）、juice（果汁）、milk（牛奶）、meat（肉）、fish（鱼肉）一般不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "不加 s 的名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 不加 s 的名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · rice（米饭）、corn（玉米）、juice（果汁）、milk（牛奶）、meat（肉）、fish（鱼肉）一般不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-090",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I like ___ juice.（橙汁）",
+   "options": ["an orange", "oranges", "orange"],
+   "answer": "orange",
+   "explanation": "I like orange juice. 意思是“我喜欢橙汁”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-091",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "What's your ___? — I like swimming.",
+   "options": ["colour", "hobby", "name"],
+   "answer": "hobby",
+   "explanation": "What's your hobby? — I like swimming. 意思是“你的爱好是什么？——我喜欢游泳”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-092",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I like ___.（游泳）",
+   "options": ["swiming", "swim", "swimming"],
+   "answer": "swimming",
+   "explanation": "I like swimming. 意思是“我喜欢游泳”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-093",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "She likes ___.（跳舞）",
+   "options": ["dances", "dancing", "danceing"],
+   "answer": "dancing",
+   "explanation": "She likes dancing. 意思是“她喜欢跳舞”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-094",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "He likes ___.（滑冰）",
+   "options": ["skates", "skateing", "skating"],
+   "answer": "skating",
+   "explanation": "He likes skating. 意思是“他喜欢滑冰”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-095",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I like ___ books.",
+   "options": ["reading", "reads", "read"],
+   "answer": "reading",
+   "explanation": "I like reading books. 意思是“我喜欢读书”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-096",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My sister likes ___.（唱歌）",
+   "options": ["sings", "sing", "singing"],
+   "answer": "singing",
+   "explanation": "My sister likes singing. 意思是“我妹妹喜欢唱歌”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-097",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "We like ___ kites.",
+   "options": ["flying", "fly", "flys"],
+   "answer": "flying",
+   "explanation": "We like flying kites. 意思是“我们喜欢放风筝”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-098",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Tom ___ skiing.",
+   "options": ["liking", "likes", "like"],
+   "answer": "likes",
+   "explanation": "Tom likes skiing. 意思是“汤姆喜欢滑雪”。考点：I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "like 和 likes",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · like 和 likes",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。"
+   }
+  },
+  {
+   "id": "g3t2-gr-099",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "They ___ watching insects.",
+   "options": ["like", "likes", "liking"],
+   "answer": "like",
+   "explanation": "They like watching insects. 意思是“他们喜欢观察昆虫”。考点：I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "like 和 likes",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · like 和 likes",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。"
+   }
+  },
+  {
+   "id": "g3t2-gr-100",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "What do you like ___?",
+   "options": ["does", "doing", "do"],
+   "answer": "doing",
+   "explanation": "What do you like doing? 意思是“你喜欢做什么？”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-101",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "What ___ you like doing in your free time?",
+   "options": ["does", "are", "do"],
+   "answer": "do",
+   "explanation": "What do you like doing in your free time? 意思是“你空闲时喜欢做什么？”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-102",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "What's ___ hobby?（他的）",
+   "options": ["he", "his", "him"],
+   "answer": "his",
+   "explanation": "What's his hobby? 意思是“他的爱好是什么？”。考点：my 我的，your 你的，his 他的，her 她的，后面直接跟名词。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "my、your、his、her",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · my、your、his、her",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · my 我的，your 你的，his 他的，her 她的，后面直接跟名词。"
+   }
+  },
+  {
+   "id": "g3t2-gr-103",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "What's ___ hobby?（她的）",
+   "options": ["she", "he", "her"],
+   "answer": "her",
+   "explanation": "What's her hobby? 意思是“她的爱好是什么？”。考点：my 我的，your 你的，his 他的，her 她的，后面直接跟名词。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "my、your、his、her",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · my、your、his、her",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · my 我的，your 你的，his 他的，her 她的，后面直接跟名词。"
+   }
+  },
+  {
+   "id": "g3t2-gr-104",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ hobby is drawing.（我的）",
+   "options": ["My", "I", "Me"],
+   "answer": "My",
+   "explanation": "My hobby is drawing. 意思是“我的爱好是画画”。考点：my 我的，your 你的，his 他的，her 她的，后面直接跟名词。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "my、your、his、her",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · my、your、his、her",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · my 我的，your 你的，his 他的，her 她的，后面直接跟名词。"
+   }
+  },
+  {
+   "id": "g3t2-gr-105",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Do you like swimming? — Yes, I ___.",
+   "options": ["like", "am", "do"],
+   "answer": "do",
+   "explanation": "Do you like swimming? — Yes, I do. 意思是“你喜欢游泳吗？——是的，我喜欢”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-106",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Does he like reading? — No, he ___.",
+   "options": ["doesn't", "isn't", "don't"],
+   "answer": "doesn't",
+   "explanation": "Does he like reading? — No, he doesn't. 意思是“他喜欢阅读吗？——不，他不喜欢”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-107",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I like swimming ___ school.（放学后）",
+   "options": ["is", "after", "to"],
+   "answer": "after",
+   "explanation": "I like swimming after school. 意思是“我喜欢放学后游泳”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-108",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Look at ___ insects.（这些）",
+   "options": ["these", "a", "this"],
+   "answer": "these",
+   "explanation": "Look at these insects. 意思是“看这些昆虫”。考点：this 这个（单数，后面用 is），these 这些（复数，后面用 are）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · this 这个（单数，后面用 is），these 这些（复数，后面用 are）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-109",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ are my robots.",
+   "options": ["It", "These", "This"],
+   "answer": "These",
+   "explanation": "These are my robots. 意思是“这些是我的机器人”。考点：this 这个（单数，后面用 is），these 这些（复数，后面用 are）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · this 这个（单数，后面用 is），these 这些（复数，后面用 are）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-110",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "This ___ my kite.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "This is my kite. 意思是“这是我的风筝”。考点：this 这个（单数，后面用 is），these 这些（复数，后面用 are）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · this 这个（单数，后面用 is），these 这些（复数，后面用 are）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-111",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "These ___ my plants.",
+   "options": ["am", "are", "is"],
+   "answer": "are",
+   "explanation": "These are my plants. 意思是“这些是我的植物”。考点：this 这个（单数，后面用 is），these 这些（复数，后面用 are）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · this 这个（单数，后面用 is），these 这些（复数，后面用 are）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-112",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Watching insects is ___.（有趣的）",
+   "options": ["yummy", "tall", "interesting"],
+   "answer": "interesting",
+   "explanation": "Watching insects is interesting. 意思是“观察昆虫很有趣”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-113",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The man likes ___ plants.（种植物）",
+   "options": ["growing", "grow", "grows"],
+   "answer": "growing",
+   "explanation": "The man likes growing plants. 意思是“那位男士喜欢种植物”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-114",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I like ___ pictures.（画画）",
+   "options": ["draws", "draw", "drawing"],
+   "answer": "drawing",
+   "explanation": "I like drawing pictures. 意思是“我喜欢画画”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-115",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "He likes ___.（滑雪）",
+   "options": ["skiing", "skiying", "skis"],
+   "answer": "skiing",
+   "explanation": "He likes skiing. 意思是“他喜欢滑雪”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-116",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My grandpa likes ___.（园艺）",
+   "options": ["gardens", "gardening", "garden"],
+   "answer": "gardening",
+   "explanation": "My grandpa likes gardening. 意思是“我爷爷喜欢园艺”。考点：like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "动词加 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词要加 ing：read → reading；不发音的 e 结尾去 e 加 ing：dance → dancing、skate → skating；swim 双写 m：swimming。"
+   }
+  },
+  {
+   "id": "g3t2-gr-117",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I've got a lot ___ kites.",
+   "options": ["of", "in", "at"],
+   "answer": "of",
+   "explanation": "I've got a lot of kites. 意思是“我有很多风筝”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-118",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Let's go ___.（去游泳）",
+   "options": ["swims", "swimming", "swim"],
+   "answer": "swimming",
+   "explanation": "Let's go swimming. 意思是“我们去游泳吧”。考点：去做某项运动说 go + 动词 ing：go swimming、go skating、go skiing。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "go + 动词 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · go + 动词 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 去做某项运动说 go + 动词 ing：go swimming、go skating、go skiing。"
+   }
+  },
+  {
+   "id": "g3t2-gr-119",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Let's go ___.（去滑冰）",
+   "options": ["skates", "skate", "skating"],
+   "answer": "skating",
+   "explanation": "Let's go skating. 意思是“我们去滑冰吧”。考点：去做某项运动说 go + 动词 ing：go swimming、go skating、go skiing。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "go + 动词 ing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · go + 动词 ing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 去做某项运动说 go + 动词 ing：go swimming、go skating、go skiing。"
+   }
+  },
+  {
+   "id": "g3t2-gr-120",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My friends ___ dancing.",
+   "options": ["liking", "like", "likes"],
+   "answer": "like",
+   "explanation": "My friends like dancing. 意思是“我的朋友们喜欢跳舞”。考点：I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "like 和 likes",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · like 和 likes",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · I、you、we、they 和几个人后面用 like；he、she、Tom、my mum 等单个的别人后面用 likes。"
+   }
+  },
+  {
+   "id": "g3t2-gr-121",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "What ___ is it?（现在几点？）",
+   "options": ["time", "day", "hobby"],
+   "answer": "time",
+   "explanation": "What time is it? 意思是“现在几点？”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-122",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's seven ___.（七点整）",
+   "options": ["clock", "o'clock", "clocks"],
+   "answer": "o'clock",
+   "explanation": "It's seven o'clock. 意思是“现在七点整”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-123",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's half ___ six.（六点半）",
+   "options": ["past", "in", "at"],
+   "answer": "past",
+   "explanation": "It's half past six. 意思是“现在六点半”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-124",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's ___ past eight.（八点半）",
+   "options": ["fifteen", "half", "thirty"],
+   "answer": "half",
+   "explanation": "It's half past eight. 意思是“现在八点半”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-125",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's six ___.（六点三十分）",
+   "options": ["half", "fifteen", "thirty"],
+   "answer": "thirty",
+   "explanation": "It's six thirty. 意思是“现在六点三十分”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-126",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's nine ___.（九点十五分）",
+   "options": ["thirty", "fifteen", "five"],
+   "answer": "fifteen",
+   "explanation": "It's nine fifteen. 意思是“现在九点十五分”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-127",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "___ time is it?",
+   "options": ["Who", "How", "What"],
+   "answer": "What",
+   "explanation": "What time is it? 意思是“现在几点了？”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-128",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's time ___ dinner.",
+   "options": ["for", "to", "at"],
+   "answer": "for",
+   "explanation": "It's time for dinner. 意思是“该吃晚饭了”。考点：It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "It's time for / to",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · It's time for / to",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-129",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's time ___ go to school.",
+   "options": ["for", "at", "to"],
+   "answer": "to",
+   "explanation": "It's time to go to school. 意思是“该去上学了”。考点：It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "It's time for / to",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · It's time for / to",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-130",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's time for ___.（上课）",
+   "options": ["class", "to class", "go class"],
+   "answer": "class",
+   "explanation": "It's time for class. 意思是“该上课了”。考点：It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "It's time for / to",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · It's time for / to",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-131",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's time to ___ my homework.",
+   "options": ["doing", "do", "does"],
+   "answer": "do",
+   "explanation": "It's time to do my homework. 意思是“我该做作业了”。考点：It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "It's time for / to",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · It's time for / to",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-132",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Is it seven o'clock? — Yes, it ___.",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "Is it seven o'clock? — Yes, it is. 意思是“现在是七点吗？——是的”。考点：Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "一般疑问句的回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 一般疑问句的回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-133",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Is it half past six? — No, it ___.",
+   "options": ["don't", "isn't", "aren't"],
+   "answer": "isn't",
+   "explanation": "Is it half past six? — No, it isn't. 意思是“现在是六点半吗？——不是”。考点：Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "一般疑问句的回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 一般疑问句的回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · Are they …? 回答 Yes, they are. / No, they aren't.；Is it …? 回答 Yes, it is. / No, it isn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-134",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I ___ a new clock.（我需要）",
+   "options": ["am need", "needs", "need"],
+   "answer": "need",
+   "explanation": "I need a new clock. 意思是“我需要一个新钟”。考点：need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "need",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · need",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。"
+   }
+  },
+  {
+   "id": "g3t2-gr-135",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "She ___ a new clock.（她需要）",
+   "options": ["is need", "needs", "need"],
+   "answer": "needs",
+   "explanation": "She needs a new clock. 意思是“她需要一个新钟”。考点：need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "need",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · need",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。"
+   }
+  },
+  {
+   "id": "g3t2-gr-136",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "This is ___ clock.（她的）",
+   "options": ["he", "she", "her"],
+   "answer": "her",
+   "explanation": "This is her clock. 意思是“这是她的钟”。考点：my 我的，your 你的，his 他的，her 她的，后面直接跟名词。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "my、your、his、her",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · my、your、his、her",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · my 我的，your 你的，his 他的，her 她的，后面直接跟名词。"
+   }
+  },
+  {
+   "id": "g3t2-gr-137",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's ___ o'clock.（十点整）",
+   "options": ["ten", "the ten", "tens"],
+   "answer": "ten",
+   "explanation": "It's ten o'clock. 意思是“现在十点整”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-138",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Let's ___ Grandma.（打电话）",
+   "options": ["calling", "calls", "call"],
+   "answer": "call",
+   "explanation": "Let's call Grandma. 意思是“我们给奶奶打电话吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-139",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's nine o'clock. It's time ___ bed.",
+   "options": ["for", "to", "on"],
+   "answer": "for",
+   "explanation": "It's nine o'clock. It's time for bed. 意思是“九点了，该睡觉了”。考点：It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "It's time for / to",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · It's time for / to",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-140",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's seven o'clock in the ___.（晚上）",
+   "options": ["afternoon", "evening", "morning"],
+   "answer": "evening",
+   "explanation": "It's seven o'clock in the evening. 意思是“现在是晚上七点”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-141",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Good ___!（晚上好！）",
+   "options": ["evening", "afternoon", "morning"],
+   "answer": "evening",
+   "explanation": "Good evening! 意思是“晚上好！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-142",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's eight thirty. It's half past ___.",
+   "options": ["nine", "eight", "seven"],
+   "answer": "eight",
+   "explanation": "It's eight thirty. It's half past eight. 意思是“现在八点三十分，也就是八点半”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-143",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I need ___ go home.",
+   "options": ["for", "at", "to"],
+   "answer": "to",
+   "explanation": "I need to go home. 意思是“我需要回家了”。考点：need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "need",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · need",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。"
+   }
+  },
+  {
+   "id": "g3t2-gr-144",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Dinner ___ ready.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "Dinner is ready. 意思是“晚饭准备好了”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-145",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "What time ___ it now?",
+   "options": ["am", "are", "is"],
+   "answer": "is",
+   "explanation": "What time is it now? 意思是“现在几点了？”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-146",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's half past five. Let's go ___.",
+   "options": ["home", "to home", "the home"],
+   "answer": "home",
+   "explanation": "It's half past five. Let's go home. 意思是“五点半了。我们回家吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-147",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I do my homework ___ the evening.",
+   "options": ["on", "at", "in"],
+   "answer": "in",
+   "explanation": "I do my homework in the evening. 意思是“我在晚上做作业”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-148",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's half past seven. It's time for ___.",
+   "options": ["breakfast", "breakfasts", "a breakfast"],
+   "answer": "breakfast",
+   "explanation": "It's half past seven. It's time for breakfast. 意思是“七点半了，该吃早饭了”。考点：It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "It's time for / to",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · It's time for / to",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for + 名词（dinner、class、bed）；It's time to + 动词（go to school、do my homework）。"
+   }
+  },
+  {
+   "id": "g3t2-gr-149",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's two ___.（两点十五分）",
+   "options": ["thirty", "fifteen", "o'clock"],
+   "answer": "fifteen",
+   "explanation": "It's two fifteen. 意思是“现在两点十五分”。考点：整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "时间表达",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 时间表达",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点：It's seven o'clock.；几点半：It's half past seven. 或 It's seven thirty.；几点十五：It's seven fifteen."
+   }
+  },
+  {
+   "id": "g3t2-gr-150",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "My mum ___ to call Grandpa.",
+   "options": ["needs", "is need", "need"],
+   "answer": "needs",
+   "explanation": "My mum needs to call Grandpa. 意思是“我妈妈需要给爷爷打电话”。考点：need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "need",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · need",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · need 需要：I need a clock.（需要东西）；I need to go home.（需要做某事，加 to）；she、he 后面用 needs。"
+   }
+  },
+  {
+   "id": "g3t2-gr-151",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "What ___ is it today? — It's Monday.",
+   "options": ["time", "colour", "day"],
+   "answer": "day",
+   "explanation": "What day is it today? — It's Monday. 意思是“今天星期几？——今天星期一”。考点：在星期几用 on：on Monday；星期名称的首字母要大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "on + 星期",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · on + 星期",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on：on Monday；星期名称的首字母要大写。"
+   }
+  },
+  {
+   "id": "g3t2-gr-152",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "It's ___ today.（星期五）",
+   "options": ["Friday", "fridays", "friday"],
+   "answer": "Friday",
+   "explanation": "It's Friday today. 意思是“今天星期五”。考点：在星期几用 on：on Monday；星期名称的首字母要大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "on + 星期",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · on + 星期",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on：on Monday；星期名称的首字母要大写。"
+   }
+  },
+  {
+   "id": "g3t2-gr-153",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I have art ___ Tuesday.",
+   "options": ["in", "at", "on"],
+   "answer": "on",
+   "explanation": "I have art on Tuesday. 意思是“我星期二有美术课”。考点：在星期几用 on：on Monday；星期名称的首字母要大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "on + 星期",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · on + 星期",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on：on Monday；星期名称的首字母要大写。"
+   }
+  },
+  {
+   "id": "g3t2-gr-154",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We play football ___ Saturday.",
+   "options": ["on", "in", "at"],
+   "answer": "on",
+   "explanation": "We play football on Saturday. 意思是“我们星期六踢足球”。考点：在星期几用 on：on Monday；星期名称的首字母要大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "on + 星期",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · on + 星期",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on：on Monday；星期名称的首字母要大写。"
+   }
+  },
+  {
+   "id": "g3t2-gr-155",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "She ___ music on Wednesday.",
+   "options": ["is", "has", "have"],
+   "answer": "has",
+   "explanation": "She has music on Wednesday. 意思是“她星期三有音乐课”。考点：I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "have 和 has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · have 和 has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。"
+   }
+  },
+  {
+   "id": "g3t2-gr-156",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I ___ English on Monday.",
+   "options": ["have", "am", "has"],
+   "answer": "have",
+   "explanation": "I have English on Monday. 意思是“我星期一有英语课”。考点：I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "have 和 has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · have 和 has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。"
+   }
+  },
+  {
+   "id": "g3t2-gr-157",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "They ___ science on Thursday.",
+   "options": ["has", "have", "is"],
+   "answer": "have",
+   "explanation": "They have science on Thursday. 意思是“他们星期四有科学课”。考点：I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "have 和 has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · have 和 has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。"
+   }
+  },
+  {
+   "id": "g3t2-gr-158",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I visit my grandma on ___.（星期日）",
+   "options": ["sundays", "sunday", "Sunday"],
+   "answer": "Sunday",
+   "explanation": "I visit my grandma on Sunday. 意思是“我星期日去看望奶奶”。考点：在星期几用 on：on Monday；星期名称的首字母要大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "on + 星期",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · on + 星期",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on：on Monday；星期名称的首字母要大写。"
+   }
+  },
+  {
+   "id": "g3t2-gr-159",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ do you have on Friday? — I have maths and music.",
+   "options": ["Who", "What", "How"],
+   "answer": "What",
+   "explanation": "What do you have on Friday? — I have maths and music. 意思是“你星期五有什么课？——我有数学和音乐”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-160",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ you have art on Monday? — Yes, I do.",
+   "options": ["Are", "Does", "Do"],
+   "answer": "Do",
+   "explanation": "Do you have art on Monday? — Yes, I do. 意思是“你星期一有美术课吗？——是的，有”。考点：Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "Do / Does 问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · Do / Does 问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Do you / they …? 回答 Yes, I / they do. 或 No, I / they don't.；Does he / she …? 回答 Yes, he / she does. 或 No, he / she doesn't."
+   }
+  },
+  {
+   "id": "g3t2-gr-161",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Let's ___ to the park.",
+   "options": ["go", "goes", "going"],
+   "answer": "go",
+   "explanation": "Let's go to the park. 意思是“我们去公园吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-162",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I ___ busy this week.",
+   "options": ["is", "are", "am"],
+   "answer": "am",
+   "explanation": "I am busy this week. 意思是“我这周很忙”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-163",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "It's ___ great week!",
+   "options": ["a", "an", "two"],
+   "answer": "a",
+   "explanation": "It's a great week! 意思是“这是很棒的一周！”。考点：元音音素开头的词前用 an：an elephant；其他用 a：a panda。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 元音音素开头的词前用 an：an elephant；其他用 a：a panda。"
+   }
+  },
+  {
+   "id": "g3t2-gr-164",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "This card is ___ you.",
+   "options": ["on", "for", "at"],
+   "answer": "for",
+   "explanation": "This card is for you. 意思是“这张卡片是给你的”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-165",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Monday, Tuesday, ___, Thursday.",
+   "options": ["Wednesday", "Sunday", "Friday"],
+   "answer": "Wednesday",
+   "explanation": "Monday, Tuesday, Wednesday, Thursday. 意思是“星期一、星期二、星期三、星期四”。考点：一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "一周七天",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 一周七天",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。"
+   }
+  },
+  {
+   "id": "g3t2-gr-166",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Thursday, ___, Saturday.",
+   "options": ["Monday", "Friday", "Tuesday"],
+   "answer": "Friday",
+   "explanation": "Thursday, Friday, Saturday. 意思是“星期四、星期五、星期六”。考点：一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "一周七天",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 一周七天",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。"
+   }
+  },
+  {
+   "id": "g3t2-gr-167",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Friday, Saturday, ___.",
+   "options": ["Monday", "Tuesday", "Sunday"],
+   "answer": "Sunday",
+   "explanation": "Friday, Saturday, Sunday. 意思是“星期五、星期六、星期日”。考点：一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "一周七天",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 一周七天",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。"
+   }
+  },
+  {
+   "id": "g3t2-gr-168",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ is after Monday.",
+   "options": ["Sunday", "Tuesday", "Thursday"],
+   "answer": "Tuesday",
+   "explanation": "Tuesday is after Monday. 意思是“星期一之后是星期二”。考点：一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "一周七天",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 一周七天",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 一周七天的顺序：Monday、Tuesday、Wednesday、Thursday、Friday、Saturday、Sunday。"
+   }
+  },
+  {
+   "id": "g3t2-gr-169",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "He ___ piano club on Friday.",
+   "options": ["is", "have", "has"],
+   "answer": "has",
+   "explanation": "He has piano club on Friday. 意思是“他星期五参加钢琴俱乐部”。考点：I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "have 和 has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · have 和 has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · I、you、we、they 后面用 have；he、she 和单个的别人后面用 has。"
+   }
+  },
+  {
+   "id": "g3t2-gr-170",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I have three ___ today: English, maths and art.",
+   "options": ["subjects", "subject", "a subject"],
+   "answer": "subjects",
+   "explanation": "I have three subjects today: English, maths and art. 意思是“我今天有三门课：英语、数学和美术”。考点：两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 两个及以上要用复数：一般加 s（hands、eyes）；特殊变化：foot → feet，child → children；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-gr-171",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Let's play ___ after school.",
+   "options": ["basketballs", "a basketball", "basketball"],
+   "answer": "basketball",
+   "explanation": "Let's play basketball after school. 意思是“我们放学后去打篮球吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-172",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Sam ___ football on Saturday.",
+   "options": ["plays", "play", "playing"],
+   "answer": "plays",
+   "explanation": "Sam plays football on Saturday. 意思是“萨姆星期六踢足球”。考点：he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。"
+   }
+  },
+  {
+   "id": "g3t2-gr-173",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "My grandma ___ me English.（教）",
+   "options": ["teach", "teaches", "teachs"],
+   "answer": "teaches",
+   "explanation": "My grandma teaches me English. 意思是“我奶奶教我英语”。考点：he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。"
+   }
+  },
+  {
+   "id": "g3t2-gr-174",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "These flowers ___ for my mum.",
+   "options": ["are", "am", "is"],
+   "answer": "are",
+   "explanation": "These flowers are for my mum. 意思是“这些花是送给我妈妈的”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和几个人或东西后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-gr-175",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Sure! ___ idea!",
+   "options": ["Very", "Good", "Goods"],
+   "answer": "Good",
+   "explanation": "Sure! Good idea! 意思是“当然！好主意！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g3t2-gr-176",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We ___ to the park on Sunday.",
+   "options": ["going", "goes", "go"],
+   "answer": "go",
+   "explanation": "We go to the park on Sunday. 意思是“我们星期日去公园”。考点：he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。"
+   }
+  },
+  {
+   "id": "g3t2-gr-177",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We have music ___ Wednesday afternoon.",
+   "options": ["at", "on", "in"],
+   "answer": "on",
+   "explanation": "We have music on Wednesday afternoon. 意思是“我们星期三下午有音乐课”。考点：在星期几用 on：on Monday；星期名称的首字母要大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "on + 星期",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · on + 星期",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on：on Monday；星期名称的首字母要大写。"
+   }
+  },
+  {
+   "id": "g3t2-gr-178",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I visit ___ old friend on Saturday.",
+   "options": ["me", "I", "my"],
+   "answer": "my",
+   "explanation": "I visit my old friend on Saturday. 意思是“我星期六去看望我的老朋友”。考点：my 我的，your 你的，his 他的，her 她的，后面直接跟名词。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "my、your、his、her",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · my、your、his、her",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · my 我的，your 你的，his 他的，her 她的，后面直接跟名词。"
+   }
+  },
+  {
+   "id": "g3t2-gr-179",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "See you ___ Monday!",
+   "options": ["on", "in", "at"],
+   "answer": "on",
+   "explanation": "See you on Monday! 意思是“星期一见！”。考点：在星期几用 on：on Monday；星期名称的首字母要大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "on + 星期",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · on + 星期",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on：on Monday；星期名称的首字母要大写。"
+   }
+  },
+  {
+   "id": "g3t2-gr-180",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "My brother ___ basketball on Sunday.",
+   "options": ["play", "playing", "plays"],
+   "answer": "plays",
+   "explanation": "My brother plays basketball on Sunday. 意思是“我哥哥星期日打篮球”。考点：he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · he、she、Sam 等单个的别人做事时，动词要加 s 或 es：plays、likes、teaches。"
+   }
+  }
+ ]
+}

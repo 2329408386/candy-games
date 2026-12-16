@@ -1,0 +1,424 @@
+# 情景选择PK·五下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g5t2-scene.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 200 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：M1×2、M2×2、M3×2、M4×2、M5×2、M6×2、M7×2、M8×2、M9×2、M10×2。
+
+- 题目依据五年级下册（外研版三年级起点·新标准，Module 1—10）各模块核心单词和句型自编，非教材原题。
+- 情景交际、答语选择是模块卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。
+
+| 分类 | 题数 |
+|---|---:|
+| M1 | 20 |
+| M10 | 20 |
+| M2 | 20 |
+| M3 | 20 |
+| M4 | 20 |
+| M5 | 20 |
+| M6 | 20 |
+| M7 | 20 |
+| M8 | 20 |
+| M9 | 20 |
+
+## 逐题清单
+
+- g5t2-sc-001：你想告诉别人“很多年以前，我们住在一所小房子里”，你说：（图：小房子） 选项：Now we live in a small house. / Many years ago, we lived in a small house. / Many years ago, we live in a small house. 答案：**Many years ago, we lived in a small house.**
+  - 解析：Many years ago, we lived in a small house. 意思是“很多年以前，我们住在一所小房子里”。考点：说过去的事，动词用过去式：live → lived。　来源：Module 1 · 情景交际
+- g5t2-sc-002：奶奶小时候家里没有电视机，你说：（图：奶奶、电视机、叉号） 选项：She doesn't have a television. / She had a television. / She didn't have a television. 答案：**She didn't have a television.**
+  - 解析：She didn't have a television. 意思是“她（那时）没有电视机”。考点：过去没有做某事用 didn't + 动词原形：didn't have。　来源：Module 1 · 情景交际
+- g5t2-sc-003：采访结束了，你想感谢老奶奶和你们谈话，你说：（图：老奶奶、话筒） 选项：You're welcome. / Talk to me, please. / Thank you for talking to us. 答案：**Thank you for talking to us.**
+  - 解析：Thank you for talking to us. 意思是“谢谢您和我们谈话”。考点：Thank you for + 动词 -ing，感谢别人做了某事。　来源：Module 1 · 情景交际
+- g5t2-sc-004：老奶奶对你说 Thank you. 你回答： 选项：You're welcome. / Here you are. / Yes, please. 答案：**You're welcome.**
+  - 解析：You're welcome. 意思是“不客气”。考点：别人道谢时，用 You're welcome. 回答。　来源：Module 1 · 情景交际
+- g5t2-sc-005：你想说“现在的生活很不一样”，你说： 选项：Life was very different then. / Life is very different now. / Life is very easy now. 答案：**Life is very different now.**
+  - 解析：Life is very different now. 意思是“现在的生活很不一样”。考点：different 不同的；now 现在，用 is。　来源：Module 1 · 情景交际
+- g5t2-sc-006：你想说“那时候没有公共汽车”，你说：（图：公共汽车、叉号） 选项：There aren't any buses now. / There weren't any buses then. / There were lots of buses then. 答案：**There weren't any buses then.**
+  - 解析：There weren't any buses then. 意思是“那时候没有公共汽车”。考点：说过去没有……：There weren't any + 复数名词。　来源：Module 1 · 情景交际
+- g5t2-sc-007：同学问奶奶 Did you have a television many years ago? 奶奶那时没有，她回答：（图：电视机） 选项：No, we don't. / Yes, we did. / No, we didn't. 答案：**No, we didn't.**
+  - 解析：No, we didn't. 意思是“不，我们没有”。考点：用 Did …? 问过去的事，回答用 Yes, … did. 或 No, … didn't.　来源：Module 1 · 情景交际
+- g5t2-sc-008：别人问 Where did you live many years ago? 你回答： 选项：We lived in a small house. / Yes, we did. / We live in a big house now. 答案：**We lived in a small house.**
+  - 解析：We lived in a small house. 意思是“我们住在一所小房子里”。考点：Where did you live? 问过去住在哪里，用过去式 lived 回答。　来源：Module 1 · 情景交际
+- g5t2-sc-009：你给朋友看爷爷年轻时的照片，说“他以前在田里干活”，你说：（图：爷爷、田地） 选项：He worked in the fields. / He works in the fields now. / He worked in a school. 答案：**He worked in the fields.**
+  - 解析：He worked in the fields. 意思是“他（以前）在田里干活”。考点：说过去的事用过去式：work → worked。　来源：Module 1 · 情景交际
+- g5t2-sc-010：你想说“以前我家有很多人”，你说：（图：一大家人） 选项：There are lots of people in my family. / There were lots of people in my family. / There was a big house. 答案：**There were lots of people in my family.**
+  - 解析：There were lots of people in my family. 意思是“以前我家有很多人”。考点：说过去有很多……：There were + 复数名词。　来源：Module 1 · 情景交际
+- g5t2-sc-011：你想说“奶奶那时只有一台收音机”，你说：（图：收音机） 选项：She only has a radio. / She didn't have a radio. / She only had a radio. 答案：**She only had a radio.**
+  - 解析：She only had a radio. 意思是“她那时只有一台收音机”。考点：have 的过去式是 had。　来源：Module 1 · 情景交际
+- g5t2-sc-012：你想问奶奶“您以前住在大房子里吗？”，你说：（图：房子、问号） 选项：Do you live in a big house? / Did you lived in a big house? / Did you live in a big house? 答案：**Did you live in a big house?**
+  - 解析：Did you live in a big house? 意思是“您以前住在大房子里吗”。考点：Did 开头的问句，后面的动词用原形 live。　来源：Module 1 · 情景交际
+- g5t2-sc-013：你指着照片里奶奶身边的孩子们说“这些是她的孙子孙女”：（图：奶奶和孩子们） 选项：These are her grandchildren. / This is her grandmother. / These are her grandparents. 答案：**These are her grandchildren.**
+  - 解析：These are her grandchildren. 意思是“这些是她的孙子孙女”。考点：grandchildren（外）孙子（女）们，是 grandchild 的复数。　来源：Module 1 · 情景交际
+- g5t2-sc-014：你想说“这是一个关于中国的节目”，你说：（图：电视机） 选项：It's a book about China. / It's a programme about China. / It's a television in China. 答案：**It's a programme about China.**
+  - 解析：It's a programme about China. 意思是“这是一个关于中国的节目”。考点：programme 节目（英式拼写）；about 关于。　来源：Module 1 · 情景交际
+- g5t2-sc-015：你想说“现在我们有一台大电视机”，你说：（图：大电视机） 选项：We didn't have a television. / Now we've got a big television. / Now we had a big television. 答案：**Now we've got a big television.**
+  - 解析：Now we've got a big television. 意思是“现在我们有一台大电视机”。考点：now 现在，用 have got / have，不用过去式。　来源：Module 1 · 情景交际
+- g5t2-sc-016：朋友问 Did your grandpa have a bike? 爷爷有，你回答：（图：爷爷、自行车） 选项：Yes, he does. / No, he didn't. / Yes, he did. 答案：**Yes, he did.**
+  - 解析：Yes, he did. 意思是“是的，他有”。考点：Did …? 的肯定回答是 Yes, … did.　来源：Module 1 · 情景交际
+- g5t2-sc-017：你想说“那时候没有足够的食物”，你说： 选项：There wasn't enough food. / There isn't enough food now. / There was lots of food. 答案：**There wasn't enough food.**
+  - 解析：There wasn't enough food. 意思是“那时候没有足够的食物”。考点：enough 足够的；过去没有……用 There wasn't …。　来源：Module 1 · 情景交际
+- g5t2-sc-018：采访者问 Is life different now? 老奶奶说是的，她回答：（图：老奶奶、话筒） 选项：Yes, it's very different. / No, it isn't different. / Yes, I did. 答案：**Yes, it's very different.**
+  - 解析：Yes, it's very different. 意思是“是的，很不一样”。考点：Is …? 用 Yes, it is. / No, it isn't. 回答。　来源：Module 1 · 情景交际
+- g5t2-sc-019：你想问奶奶“那时候有很多汽车吗？”，你说：（图：汽车、问号） 选项：Are there many cars now? / Were there many cars then? / Was there many cars then? 答案：**Were there many cars then?**
+  - 解析：Were there many cars then? 意思是“那时候有很多汽车吗”。考点：问过去有没有很多……：Were there many + 复数名词？　来源：Module 1 · 情景交际
+- g5t2-sc-020：你想说“奶奶小时候没有上过学”，你说：（图：奶奶、学校、叉号） 选项：Grandma doesn't go to school. / Grandma went to school. / Grandma didn't go to school. 答案：**Grandma didn't go to school.**
+  - 解析：Grandma didn't go to school. 意思是“奶奶（小时候）没有上过学”。考点：过去没有做某事：didn't + 动词原形 go。　来源：Module 1 · 情景交际
+- g5t2-sc-021：你想说“奶奶年轻时学过英语”，你说：（图：奶奶、书） 选项：Grandma taught English. / Grandma learns English now. / Grandma learnt English. 答案：**Grandma learnt English.**
+  - 解析：Grandma learnt English. 意思是“奶奶（年轻时）学过英语”。考点：learn 的过去式是 learnt（英式拼写）。　来源：Module 2 · 情景交际
+- g5t2-sc-022：你想问朋友“你奶奶以前学过英语吗？”，你说： 选项：Did your grandma learn English? / Does your grandma learn English? / Did your grandma learnt English? 答案：**Did your grandma learn English?**
+  - 解析：Did your grandma learn English? 意思是“你奶奶以前学过英语吗”。考点：Did 开头的问句，动词用原形 learn。　来源：Module 2 · 情景交际
+- g5t2-sc-023：朋友问 Did Mr Li teach Chinese? 他教过，你回答：（图：老师） 选项：Yes, he does. / Yes, he did. / No, he didn't. 答案：**Yes, he did.**
+  - 解析：Yes, he did. 意思是“是的，他教过”。考点：Did …? 的肯定回答是 Yes, … did.　来源：Module 2 · 情景交际
+- g5t2-sc-024：你想介绍“李先生以前是一名老师”，你说：（图：老师） 选项：Mr Li is a teacher. / Mr Li was a teacher. / Mr Li was a doctor. 答案：**Mr Li was a teacher.**
+  - 解析：Mr Li was a teacher. 意思是“李先生以前是一名老师”。考点：说过去的身份用 was：He was a teacher.　来源：Module 2 · 情景交际
+- g5t2-sc-025：你想说“他以前教语文”，你说： 选项：He teached Chinese. / He learnt Chinese. / He taught Chinese. 答案：**He taught Chinese.**
+  - 解析：He taught Chinese. 意思是“他以前教语文”。考点：teach 的过去式是 taught，不是 teached。　来源：Module 2 · 情景交际
+- g5t2-sc-026：你想说“我给奶奶写了一封信”，你说：（图：信、奶奶） 选项：I wrote a letter to Grandma. / I writed a letter to Grandma. / I read a book to Grandma. 答案：**I wrote a letter to Grandma.**
+  - 解析：I wrote a letter to Grandma. 意思是“我给奶奶写了一封信”。考点：write 的过去式是 wrote。　来源：Module 2 · 情景交际
+- g5t2-sc-027：你给朋友萨姆写信，信的开头写：（图：信） 选项：Dear Sam / Goodbye Sam / Love from Sam 答案：**Dear Sam**
+  - 解析：Dear Sam 意思是“亲爱的萨姆”。考点：书信开头用 Dear + 名字。　来源：Module 2 · 情景交际
+- g5t2-sc-028：你想问“李老师以前教什么课？”，你说： 选项：What does he teach? / What did he teach? / What did he taught? 答案：**What did he teach?**
+  - 解析：What did he teach? 意思是“他以前教什么”。考点：What did + 主语 + 动词原形？问过去做了什么。　来源：Module 2 · 情景交际
+- g5t2-sc-029：朋友问 Was your grandpa a doctor? 爷爷以前是司机，你回答：（图：爷爷） 选项：No, he didn't. He was a driver. / Yes, he was. He was a driver. / No, he wasn't. He was a driver. 答案：**No, he wasn't. He was a driver.**
+  - 解析：No, he wasn't. He was a driver. 意思是“不，他不是，他是一名司机”。考点：Was …? 用 Yes, … was. 或 No, … wasn't. 回答。　来源：Module 2 · 情景交际
+- g5t2-sc-030：你想说“奶奶小时候没有学英语”，你说： 选项：She doesn't learn English. / She learnt English. / She didn't learn English. 答案：**She didn't learn English.**
+  - 解析：She didn't learn English. 意思是“她（小时候）没有学英语”。考点：过去没有做某事：didn't + 动词原形。　来源：Module 2 · 情景交际
+- g5t2-sc-031：别人问 What language did you learn? 你学的是法语，你回答： 选项：I learnt French. / I learnt English. / I teach French. 答案：**I learnt French.**
+  - 解析：I learnt French. 意思是“我学的是法语”。考点：French 法语；language 语言。　来源：Module 2 · 情景交际
+- g5t2-sc-032：你给朋友看老照片，说“这是我奶奶，她以前是一名医生”：（图：奶奶、医生） 选项：This is my grandma. She is a teacher. / This is my grandma. She was a doctor. / This is my grandpa. He was a doctor. 答案：**This is my grandma. She was a doctor.**
+  - 解析：This is my grandma. She was a doctor. 意思是“这是我奶奶，她以前是一名医生”。考点：说过去的身份用 was。　来源：Module 2 · 情景交际
+- g5t2-sc-033：你想说“我们（现在）在学校学英语”，你说：（图：学校） 选项：We learnt English at school. / We learn English at school. / We teach English at school. 答案：**We learn English at school.**
+  - 解析：We learn English at school. 意思是“我们在学校学英语”。考点：说现在经常做的事，动词用原形 learn。　来源：Module 2 · 情景交际
+- g5t2-sc-034：你想问“他们以前是学生吗？”，你说： 选项：Was they students? / Are they students? / Were they students? 答案：**Were they students?**
+  - 解析：Were they students? 意思是“他们以前是学生吗”。考点：they 后面的过去式 be 动词用 were。　来源：Module 2 · 情景交际
+- g5t2-sc-035：李老师现在是你们的语文老师，你说：（图：老师） 选项：He is our Chinese teacher. / He was our Chinese teacher. / He is our English teacher. 答案：**He is our Chinese teacher.**
+  - 解析：He is our Chinese teacher. 意思是“他是我们的语文老师”。考点：说现在的身份用 is。　来源：Module 2 · 情景交际
+- g5t2-sc-036：朋友问 Who taught you English? 以前教你的是斯玛特女士，你回答： 选项：Ms Smart taught me. / Ms Smart learnt English. / Ms Smart teaches him. 答案：**Ms Smart taught me.**
+  - 解析：Ms Smart taught me. 意思是“斯玛特女士教过我”。考点：问过去用 taught，回答也用 taught。　来源：Module 2 · 情景交际
+- g5t2-sc-037：你想说“奶奶年轻的时候是一名工人”，你说：（图：奶奶） 选项：When Grandma is young, she was a worker. / When Grandma was young, she was a worker. / When Grandma was young, she is a worker. 答案：**When Grandma was young, she was a worker.**
+  - 解析：When Grandma was young, she was a worker. 意思是“奶奶年轻的时候是一名工人”。考点：两部分说的都是过去，都用 was。　来源：Module 2 · 情景交际
+- g5t2-sc-038：玲玲给妈妈写信，信的结尾写：（图：信） 选项：Dear Lingling / Hello, Lingling / Love, Lingling 答案：**Love, Lingling**
+  - 解析：Love, Lingling 意思是“爱你的，玲玲”。考点：书信结尾可以写 Love, + 自己的名字。　来源：Module 2 · 情景交际
+- g5t2-sc-039：你想问朋友“你爷爷以前是做什么工作的？”：（图：爷爷、问号） 选项：What does your grandpa do now? / What did your grandpa doing? / What did your grandpa do? 答案：**What did your grandpa do?**
+  - 解析：What did your grandpa do? 意思是“你爷爷以前是做什么工作的”。考点：问过去的职业：What did … do?　来源：Module 2 · 情景交际
+- g5t2-sc-040：朋友问 What did your grandpa do? 他以前是农民，你回答：（图：爷爷、田地） 选项：He was a farmer. / He is a farmer now. / He was a teacher. 答案：**He was a farmer.**
+  - 解析：He was a farmer. 意思是“他以前是一名农民”。考点：说过去的职业用 was。　来源：Module 2 · 情景交际
+- g5t2-sc-041：你想问朋友早饭吃了什么，你说：（图：早饭、问号） 选项：What do you have for lunch? / What did you have for breakfast? / What did you have for dinner? 答案：**What did you have for breakfast?**
+  - 解析：What did you have for breakfast? 意思是“你早饭吃了什么”。考点：have … for breakfast 早饭吃……；问过去用 did。　来源：Module 3 · 情景交际
+- g5t2-sc-042：朋友问 What did you have for breakfast? 你回答：（图：鸡蛋、牛奶） 选项：I had noodles. / I had eggs and milk. / I have eggs and milk every day. 答案：**I had eggs and milk.**
+  - 解析：I had eggs and milk. 意思是“我吃了鸡蛋，喝了牛奶”。考点：have 的过去式是 had。　来源：Module 3 · 情景交际
+- g5t2-sc-043：你想说“萨姆吃了四个汉堡包”，你说：（图：4个汉堡包） 选项：Sam eat four hamburgers. / Sam ate four sandwiches. / Sam ate four hamburgers. 答案：**Sam ate four hamburgers.**
+  - 解析：Sam ate four hamburgers. 意思是“萨姆吃了四个汉堡包”。考点：eat 的过去式是 ate。　来源：Module 3 · 情景交际
+- g5t2-sc-044：英国朋友请你吃炸鱼薯条，你想说“这是传统的英国食物”：（图：炸鱼、薯条） 选项：It's traditional English food. / It's traditional Chinese food. / It's a Chinese dish. 答案：**It's traditional English food.**
+  - 解析：It's traditional English food. 意思是“这是传统的英国食物”。考点：traditional 传统的；炸鱼薯条是传统英国菜。　来源：Module 3 · 情景交际
+- g5t2-sc-045：你很喜欢吃饺子，你说：（图：饺子、好吃） 选项：I like dumplings very much. / I don't like dumplings. / I like noodles very much. 答案：**I like dumplings very much.**
+  - 解析：I like dumplings very much. 意思是“我非常喜欢饺子”。考点：like … very much 非常喜欢……。　来源：Module 3 · 情景交际
+- g5t2-sc-046：朋友问 Did you have hamburgers for lunch? 你没吃汉堡包，吃的是面条，你回答：（图：面条） 选项：No, I don't. I had noodles. / No, I didn't. I had noodles. / Yes, I did. I had noodles. 答案：**No, I didn't. I had noodles.**
+  - 解析：No, I didn't. I had noodles. 意思是“不，我吃的是面条”。考点：Did …? 的否定回答是 No, I didn't.　来源：Module 3 · 情景交际
+- g5t2-sc-047：到了午饭时间，你想问朋友“你午饭想吃什么？”： 选项：What did you have for lunch? / What time is lunch? / What do you want for lunch? 答案：**What do you want for lunch?**
+  - 解析：What do you want for lunch? 意思是“你午饭想吃什么”。考点：want 想要；问现在想吃什么用 do。　来源：Module 3 · 情景交际
+- g5t2-sc-048：妈妈说今晚要吃中国菜，你告诉朋友： 选项：We had Chinese food tonight. / We will have English food tonight. / We will have Chinese food tonight. 答案：**We will have Chinese food tonight.**
+  - 解析：We will have Chinese food tonight. 意思是“今晚我们要吃中国菜”。考点：tonight 今晚，说将要做的事用 will + 动词原形。　来源：Module 3 · 情景交际
+- g5t2-sc-049：你想问“萨姆午饭吃了什么？”，你说： 选项：What did Sam have for lunch? / What does Sam have for lunch? / What did Sam has for lunch? 答案：**What did Sam have for lunch?**
+  - 解析：What did Sam have for lunch? 意思是“萨姆午饭吃了什么”。考点：did 后面的动词用原形 have。　来源：Module 3 · 情景交际
+- g5t2-sc-050：朋友问 What did she eat? 她吃了一个三明治，你回答：（图：三明治） 选项：She eats a sandwich. / She ate a sandwich. / She ate a sausage. 答案：**She ate a sandwich.**
+  - 解析：She ate a sandwich. 意思是“她吃了一个三明治”。考点：eat 的过去式是 ate。　来源：Module 3 · 情景交际
+- g5t2-sc-051：朋友问 Do you like English food? 你喜欢，你回答： 选项：Yes, I did. / Yes, I do. / No, I don't. 答案：**Yes, I do.**
+  - 解析：Yes, I do. 意思是“是的，我喜欢”。考点：Do you …? 的肯定回答是 Yes, I do.　来源：Module 3 · 情景交际
+- g5t2-sc-052：英国人的传统早饭常吃什么？（图：早饭） 选项：Noodles and dumplings. / Rice and soup. / Eggs and sausages. 答案：**Eggs and sausages.**
+  - 解析：Eggs and sausages. 意思是“鸡蛋和香肠”。考点：传统的英式早饭常有鸡蛋和香肠。　来源：Module 3 · 情景交际
+- g5t2-sc-053：你已经吃饱了，朋友又递给你一个汉堡包，你说：（图：汉堡包、摆手） 选项：No, thank you. / Yes, please. / Here you are. 答案：**No, thank you.**
+  - 解析：No, thank you. 意思是“不用了，谢谢”。考点：婉拒别人给的东西：No, thank you.　来源：Module 3 · 情景交际
+- g5t2-sc-054：你想说“昨天奶奶做了面条”，你说：（图：奶奶、面条） 选项：Grandma made noodles yesterday. / Grandma makes noodles yesterday. / Grandma made rice yesterday. 答案：**Grandma made noodles yesterday.**
+  - 解析：Grandma made noodles yesterday. 意思是“昨天奶奶做了面条”。考点：yesterday 昨天，make 用过去式 made。　来源：Module 3 · 情景交际
+- g5t2-sc-055：朋友问 What's your favourite food? 你最喜欢饺子，你回答：（图：饺子、爱心） 选项：My favourite food is noodles. / My favourite food is dumplings. / My favourite colour is red. 答案：**My favourite food is dumplings.**
+  - 解析：My favourite food is dumplings. 意思是“我最喜欢的食物是饺子”。考点：favourite 最喜欢的（英式拼写）。　来源：Module 3 · 情景交际
+- g5t2-sc-056：早上见到朋友，你想问“你吃早饭了吗？”：（图：早晨） 选项：Did you have dinner? / Did you has breakfast? / Did you have breakfast? 答案：**Did you have breakfast?**
+  - 解析：Did you have breakfast? 意思是“你吃早饭了吗”。考点：问过去用 Did you + 动词原形？　来源：Module 3 · 情景交际
+- g5t2-sc-057：你想说“她午饭吃了米饭和鱼”，你说：（图：米饭、鱼） 选项：She had rice and fish for breakfast. / She has rice and fish for lunch. / She had rice and fish for lunch. 答案：**She had rice and fish for lunch.**
+  - 解析：She had rice and fish for lunch. 意思是“她午饭吃了米饭和鱼”。考点：had 是 have 的过去式；for lunch 当午饭。　来源：Module 3 · 情景交际
+- g5t2-sc-058：你请朋友吃饺子，你说：（图：饺子） 选项：Have some dumplings, please. / I had some dumplings. / Did you have dumplings? 答案：**Have some dumplings, please.**
+  - 解析：Have some dumplings, please. 意思是“请吃些饺子吧”。考点：请别人吃东西：Have some …, please.　来源：Module 3 · 情景交际
+- g5t2-sc-059：你想说“我早饭喝了牛奶”，你说：（图：牛奶） 选项：I drink milk for lunch. / I drank milk for breakfast. / I drank water for breakfast. 答案：**I drank milk for breakfast.**
+  - 解析：I drank milk for breakfast. 意思是“我早饭喝了牛奶”。考点：drink 的过去式是 drank。　来源：Module 3 · 情景交际
+- g5t2-sc-060：你想问朋友“你喜欢香肠吗？”，你说：（图：香肠、问号） 选项：Do you like sandwiches? / Do you like sausages? / Does you like sausages? 答案：**Do you like sausages?**
+  - 解析：Do you like sausages? 意思是“你喜欢香肠吗”。考点：Do you like + 复数名词？　来源：Module 3 · 情景交际
+- g5t2-sc-061：你想建议“我们建一个家庭图书馆吧”，你说：（图：书、家） 选项：Let's go to the library. / We made a home library. / Let's make a home library. 答案：**Let's make a home library.**
+  - 解析：Let's make a home library. 意思是“我们建一个家庭图书馆吧”。考点：Let's + 动词原形，表示建议。　来源：Module 4 · 情景交际
+- g5t2-sc-062：朋友提议 Let's make a home library. 你同意，你说：（图：点赞） 选项：Good idea! / You're welcome. / No, I didn't. 答案：**Good idea!**
+  - 解析：Good idea! 意思是“好主意”。考点：同意别人的建议：Good idea!　来源：Module 4 · 情景交际
+- g5t2-sc-063：你想说“我们可以从书和光盘里找到信息”：（图：书、光盘） 选项：We can find information from books and CDs. / We can find books and CDs. / We can't find information from books. 答案：**We can find information from books and CDs.**
+  - 解析：We can find information from books and CDs. 意思是“我们可以从书和光盘里找到信息”。考点：find information from … 从……里找到信息。　来源：Module 4 · 情景交际
+- g5t2-sc-064：你想问“我在哪里能找到关于动物的书？”：（图：书、熊猫） 选项：What can I find? / Where can I find books about animals? / Where is the animal? 答案：**Where can I find books about animals?**
+  - 解析：Where can I find books about animals? 意思是“我在哪里能找到关于动物的书”。考点：Where can I find …? 问在哪里找到……。　来源：Module 4 · 情景交际
+- g5t2-sc-065：图书管理员问 Have you got a library card? 你有，你回答： 选项：Yes, I do. / No, I haven't. / Yes, I have. 答案：**Yes, I have.**
+  - 解析：Yes, I have. 意思是“是的，我有”。考点：Have you got …? 用 Yes, I have. / No, I haven't. 回答。　来源：Module 4 · 情景交际
+- g5t2-sc-066：老师问你昨天为什么没来上学，你说“我昨天生病了”：（图：生病） 选项：I am sick yesterday. / I was happy yesterday. / I was sick yesterday. 答案：**I was sick yesterday.**
+  - 解析：I was sick yesterday. 意思是“我昨天生病了”。考点：yesterday 昨天，用 was；sick 生病的。　来源：Module 4 · 情景交际
+- g5t2-sc-067：你想请同学把这些书放在书桌上，你说：（图：书、书桌） 选项：Put these books on the desk, please. / Put these books in the bag, please. / Take these books, please. 答案：**Put these books on the desk, please.**
+  - 解析：Put these books on the desk, please. 意思是“请把这些书放在书桌上”。考点：put … on … 把……放在……上面。　来源：Module 4 · 情景交际
+- g5t2-sc-068：你想问“这些光盘是谁的？”，你说：（图：光盘、问号） 选项：Whose CD is this? / Whose CDs are these? / Where are these CDs? 答案：**Whose CDs are these?**
+  - 解析：Whose CDs are these? 意思是“这些光盘是谁的”。考点：问“这些……是谁的”用 Whose + 复数名词 + are these?　来源：Module 4 · 情景交际
+- g5t2-sc-069：你想说“我们可以用电脑查找信息”，你说：（图：电脑） 选项：We can't use the computer. / We can use the computer to find information. / We use the computer to play games. 答案：**We can use the computer to find information.**
+  - 解析：We can use the computer to find information. 意思是“我们可以用电脑查找信息”。考点：use … to … 用……来做……。　来源：Module 4 · 情景交际
+- g5t2-sc-070：你想问图书管理员能不能把这本书借回家，你说：（图：书、家） 选项：Can I put this book here? / Can I write in this book? / Can I take this book home? 答案：**Can I take this book home?**
+  - 解析：Can I take this book home? 意思是“我能把这本书带回家吗”。考点：take … home 把……带回家。　来源：Module 4 · 情景交际
+- g5t2-sc-071：你想说“我给生病的朋友写了一张卡片”，你说：（图：卡片、生病的朋友） 选项：I wrote a card to my sick friend. / I made a cake for my sick friend. / I wrote a letter to my teacher. 答案：**I wrote a card to my sick friend.**
+  - 解析：I wrote a card to my sick friend. 意思是“我给生病的朋友写了一张卡片”。考点：write 的过去式是 wrote。　来源：Module 4 · 情景交际
+- g5t2-sc-072：同学问 What's this book about? 这本书是关于动物的，你回答：（图：书、熊猫） 选项：It's about animals. / It's a library. / They're about animals. 答案：**It's about animals.**
+  - 解析：It's about animals. 意思是“它是关于动物的”。考点：be about … 关于……；book 是单数，用 It's。　来源：Module 4 · 情景交际
+- g5t2-sc-073：朋友想找关于中国的信息，你建议：（图：电脑） 选项：You can't find it. / You can find it on the computer. / It's a computer. 答案：**You can find it on the computer.**
+  - 解析：You can find it on the computer. 意思是“你可以在电脑上找到它”。考点：on the computer 在电脑上。　来源：Module 4 · 情景交际
+- g5t2-sc-074：你想告诉朋友“图书馆里有很多书和光盘”：（图：书、光盘） 选项：There is a book in the library. / There were no books in the library. / There are lots of books and CDs in the library. 答案：**There are lots of books and CDs in the library.**
+  - 解析：There are lots of books and CDs in the library. 意思是“图书馆里有很多书和光盘”。考点：There are + 复数名词，表示有很多……。　来源：Module 4 · 情景交际
+- g5t2-sc-075：你想请朋友帮你找一本书，你说：（图：书、放大镜） 选项：Can I help you? / Can you find me? / Can you help me find a book? 答案：**Can you help me find a book?**
+  - 解析：Can you help me find a book? 意思是“你能帮我找一本书吗”。考点：help sb. + 动词原形：help me find …。　来源：Module 4 · 情景交际
+- g5t2-sc-076：同学在图书馆里大声说话，你提醒他：（图：安静、书） 选项：Be quiet, please. This is a library. / Hurry up, please. / Let's sing a song. 答案：**Be quiet, please. This is a library.**
+  - 解析：Be quiet, please. This is a library. 意思是“请安静，这里是图书馆”。考点：在图书馆里要安静：Be quiet, please.　来源：Module 4 · 情景交际
+- g5t2-sc-077：朋友问 Can we find information from CDs? 可以，你回答：（图：光盘） 选项：Yes, we do. / Yes, we can. / No, we can't. 答案：**Yes, we can.**
+  - 解析：Yes, we can. 意思是“是的，我们可以”。考点：Can …? 用 Yes, … can. / No, … can't. 回答。　来源：Module 4 · 情景交际
+- g5t2-sc-078：看完书，你想说“让我把它放回去”：（图：书、放回） 选项：Let me take it home. / Let me put it back. / Let me read it again. 答案：**Let me put it back.**
+  - 解析：Let me put it back. 意思是“让我把它放回去”。考点：put … back 把……放回原处。　来源：Module 4 · 情景交际
+- g5t2-sc-079：你找不到光盘，想问“光盘在哪里？”：（图：光盘、问号） 选项：Where is the CDs? / What are the CDs? / Where are the CDs? 答案：**Where are the CDs?**
+  - 解析：Where are the CDs? 意思是“光盘在哪里”。考点：CDs 是复数，用 Where are …?　来源：Module 4 · 情景交际
+- g5t2-sc-080：朋友问 Where can I put these books? 你指着书桌说“请放在这儿”：（图：书、这儿） 选项：Put them here, please. / Put it here, please. / Take them home, please. 答案：**Put them here, please.**
+  - 解析：Put them here, please. 意思是“请把它们放在这儿”。考点：books 是复数，用 them 指代。　来源：Module 4 · 情景交际
+- g5t2-sc-081：你想说“这个包又大又轻”，你说：（图：书包） 选项：This bag is big and light. / This bag is small and heavy. / This bag is big and heavy. 答案：**This bag is big and light.**
+  - 解析：This bag is big and light. 意思是“这个包又大又轻”。考点：light 轻的，heavy 重的。　来源：Module 5 · 情景交际
+- g5t2-sc-082：你的包坏了，你说：（图：书包、坏了） 选项：My bag is new. / My bag is broken. / My bag is light. 答案：**My bag is broken.**
+  - 解析：My bag is broken. 意思是“我的包坏了”。考点：broken 坏了的。　来源：Module 5 · 情景交际
+- g5t2-sc-083：你在商店试一件T恤，太大了，你说：（图：一件很大的T恤） 选项：It's too small for me. / It's just right. / It's too big for me. 答案：**It's too big for me.**
+  - 解析：It's too big for me. 意思是“它对我来说太大了”。考点：too + 形容词 + for …，对……来说太……。　来源：Module 5 · 情景交际
+- g5t2-sc-084：你穿上一条裙子，太小了，妈妈说：（图：一条小裙子） 选项：It's too big for you. / It's very nice for you. / It's too small for you. 答案：**It's too small for you.**
+  - 解析：It's too small for you. 意思是“它对你来说太小了”。考点：too small 太小，too big 太大。　来源：Module 5 · 情景交际
+- g5t2-sc-085：你想问“这个包有轮子吗？”，你说：（图：行李箱、问号） 选项：Has it got wheels? / Have it got wheels? / Is it got wheels? 答案：**Has it got wheels?**
+  - 解析：Has it got wheels? 意思是“它有轮子吗”。考点：it 后面用 has got，问句是 Has it got …?　来源：Module 5 · 情景交际
+- g5t2-sc-086：售货员问 Can I help you? 你想买一个新包，你说：（图：书包） 选项：Yes, it's broken. / Yes, I want a new bag. / Here you are. 答案：**Yes, I want a new bag.**
+  - 解析：Yes, I want a new bag. 意思是“是的，我想要一个新包”。考点：购物时说想要什么：I want …　来源：Module 5 · 情景交际
+- g5t2-sc-087：你想说“它有轮子，对奶奶来说很容易”：（图：行李箱、奶奶） 选项：It's very heavy for Grandma. / It's got wheels. It's easy for Grandma. / It hasn't got wheels. 答案：**It's got wheels. It's easy for Grandma.**
+  - 解析：It's got wheels. It's easy for Grandma. 意思是“它有轮子，对奶奶来说很容易”。考点：It's easy for … 对……来说很容易。　来源：Module 5 · 情景交际
+- g5t2-sc-088：朋友的包太重了，你想帮忙，你说：（图：书包、吃力） 选项：Help me, please. / It's very light. / Let me help you. 答案：**Let me help you.**
+  - 解析：Let me help you. 意思是“让我帮你吧”。考点：Let me + 动词原形，主动提出帮忙。　来源：Module 5 · 情景交际
+- g5t2-sc-089：你想问“这个包多少钱？”，你说：（图：书包、问号） 选项：How much is this bag? / How many bags? / What colour is this bag? 答案：**How much is this bag?**
+  - 解析：How much is this bag? 意思是“这个包多少钱”。考点：问价钱用 How much is …?　来源：Module 5 · 情景交际
+- g5t2-sc-090：售货员问 Do you like this one? 你喜欢，想买下，你说：（图：书包、点赞） 选项：Yes, I'll take it. / No, it's too big. / Yes, I took it. 答案：**Yes, I'll take it.**
+  - 解析：Yes, I'll take it. 意思是“是的，我买了”。考点：买东西决定买下：I'll take it.　来源：Module 5 · 情景交际
+- g5t2-sc-091：你想说“这件外套有两个口袋”，你说：（图：外套） 选项：This coat has got two wheels. / This coat has got two pockets. / This coat have got two pockets. 答案：**This coat has got two pockets.**
+  - 解析：This coat has got two pockets. 意思是“这件外套有两个口袋”。考点：单数主语用 has got；pocket 口袋。　来源：Module 5 · 情景交际
+- g5t2-sc-092：你穿姐姐的鞋，鞋太大了，你说：（图：鞋） 选项：This shoes is too big for me. / These shoes are too small for me. / These shoes are too big for me. 答案：**These shoes are too big for me.**
+  - 解析：These shoes are too big for me. 意思是“这双鞋对我来说太大了”。考点：shoes 是复数，用 These … are。　来源：Module 5 · 情景交际
+- g5t2-sc-093：这个箱子太重了，你搬不动，你说：（图：箱子、吃力） 选项：This box is very light. / This box is too big for you. / This box is too heavy for me. 答案：**This box is too heavy for me.**
+  - 解析：This box is too heavy for me. 意思是“这个箱子对我来说太重了”。考点：heavy 重的；too heavy 太重。　来源：Module 5 · 情景交际
+- g5t2-sc-094：朋友问 Which bag do you like? 你喜欢黑色的那个，你回答：（图：书包） 选项：I like the black one. / The black one is broken. / I don't like bags. 答案：**I like the black one.**
+  - 解析：I like the black one. 意思是“我喜欢黑色的那个”。考点：one 代替前面说过的 bag。　来源：Module 5 · 情景交际
+- g5t2-sc-095：你想问朋友“它对你来说太大了吗？”： 选项：Is it too big for me? / Is it too big for you? / Are it too big for you? 答案：**Is it too big for you?**
+  - 解析：Is it too big for you? 意思是“它对你来说太大了吗”。考点：Is it too … for you? 它对你来说太……吗？　来源：Module 5 · 情景交际
+- g5t2-sc-096：朋友说 My bag is broken. 你建议买一个新的：（图：书包、坏了） 选项：Let's buy a broken one. / Let's buy a new one. / It's a new bag. 答案：**Let's buy a new one.**
+  - 解析：Let's buy a new one. 意思是“我们买一个新的吧”。考点：Let's + 动词原形；one 代替 bag。　来源：Module 5 · 情景交际
+- g5t2-sc-097：售货员拿来一个又小又重的包，你不想要，你说：（图：书包） 选项：It's big and light. I want it. / It's small and heavy. I want it. / It's small and heavy. I don't want it. 答案：**It's small and heavy. I don't want it.**
+  - 解析：It's small and heavy. I don't want it. 意思是“它又小又重，我不要”。考点：small and heavy 又小又重。　来源：Module 5 · 情景交际
+- g5t2-sc-098：妈妈问你连衣裙合不合身，正合适，你说：（图：连衣裙、点赞） 选项：It's just right. / It's too long. / It's too short. 答案：**It's just right.**
+  - 解析：It's just right. 意思是“正合适”。考点：just right 正合适。　来源：Module 5 · 情景交际
+- g5t2-sc-099：你想说“这顶帽子对爷爷来说太小了”：（图：帽子、爷爷） 选项：This hat is too small for Grandpa. / This hat is too big for Grandpa. / This hat is too small for Grandma. 答案：**This hat is too small for Grandpa.**
+  - 解析：This hat is too small for Grandpa. 意思是“这顶帽子对爷爷来说太小了”。考点：too small for … 对……来说太小。　来源：Module 5 · 情景交际
+- g5t2-sc-100：售货员问 Do you want the big one or the small one? 你要小的，你回答： 选项：The big one, please. / The small one, please. / Yes, please. 答案：**The small one, please.**
+  - 解析：The small one, please. 意思是“请给我小的那个”。考点：one 代替前面说过的东西。　来源：Module 5 · 情景交际
+- g5t2-sc-101：你想说“我去年去过长城”，你说： 选项：I go to the Great Wall every year. / I went to the Great Wall last week. / I went to the Great Wall last year. 答案：**I went to the Great Wall last year.**
+  - 解析：I went to the Great Wall last year. 意思是“我去年去过长城”。考点：last year 去年，go 的过去式是 went。　来源：Module 6 · 情景交际
+- g5t2-sc-102：朋友问 Where did you go last summer? 你去了海南，你回答：（图：海岛、大海） 选项：I go to Hainan. / I visited Xinjiang. / I went to Hainan. 答案：**I went to Hainan.**
+  - 解析：I went to Hainan. 意思是“我去了海南”。考点：Where did you go? 用 I went to … 回答。　来源：Module 6 · 情景交际
+- g5t2-sc-103：你想问朋友去年暑假有没有去新疆，你说： 选项：Did you go to Xinjiang? / Do you go to Xinjiang? / Did you went to Xinjiang? 答案：**Did you go to Xinjiang?**
+  - 解析：Did you go to Xinjiang? 意思是“你去新疆了吗”。考点：Did you + 动词原形？问过去的事。　来源：Module 6 · 情景交际
+- g5t2-sc-104：朋友问 Did you go to the sea? 你去了，你回答：（图：大海） 选项：Yes, I do. / Yes, I did. / No, I didn't. 答案：**Yes, I did.**
+  - 解析：Yes, I did. 意思是“是的，我去了”。考点：Did you …? 的肯定回答是 Yes, I did.　来源：Module 6 · 情景交际
+- g5t2-sc-105：你想说“我们拍了很多照片”，你说：（图：照相机） 选项：We take lots of photos every day. / We took lots of photos. / We took lots of books. 答案：**We took lots of photos.**
+  - 解析：We took lots of photos. 意思是“我们拍了很多照片”。考点：take photos 拍照，take 的过去式是 took。　来源：Module 6 · 情景交际
+- g5t2-sc-106：你想说“她参观了天池”，你说：（图：湖） 选项：She visits the Tianchi Lake every day. / She visited the Great Wall. / She visited the Tianchi Lake. 答案：**She visited the Tianchi Lake.**
+  - 解析：She visited the Tianchi Lake. 意思是“她参观了天池”。考点：visit 的过去式是 visited。　来源：Module 6 · 情景交际
+- g5t2-sc-107：你拿出旅行照片，想说“看！这是一张湖的照片”：（图：照片） 选项：Look! This is a photo of the lake. / Look! This is my camera. / Listen! This is a photo. 答案：**Look! This is a photo of the lake.**
+  - 解析：Look! This is a photo of the lake. 意思是“看！这是一张湖的照片”。考点：a photo of … ……的照片。　来源：Module 6 · 情景交际
+- g5t2-sc-108：朋友问 Who did you go with? 你和爸爸妈妈一起去的，你回答：（图：一家人） 选项：I went with my mum and dad. / I went to the sea. / I go with my friends. 答案：**I went with my mum and dad.**
+  - 解析：I went with my mum and dad. 意思是“我和爸爸妈妈一起去的”。考点：go with … 和……一起去。　来源：Module 6 · 情景交际
+- g5t2-sc-109：你想说“我们爬到了山顶”，你说：（图：山） 选项：We climb to the top of the mountain every day. / We climbed to the top of the mountain. / We went to the sea. 答案：**We climbed to the top of the mountain.**
+  - 解析：We climbed to the top of the mountain. 意思是“我们爬到了山顶”。考点：climb 的过去式是 climbed；the top of … ……的顶部。　来源：Module 6 · 情景交际
+- g5t2-sc-110：你想说“湖很美”（去年去的），你说：（图：湖） 选项：The lake was very cold. / The lake were very beautiful. / The lake was very beautiful. 答案：**The lake was very beautiful.**
+  - 解析：The lake was very beautiful. 意思是“湖很美”。考点：说过去，单数用 was。　来源：Module 6 · 情景交际
+- g5t2-sc-111：朋友问 How did you go there? 你坐飞机去的，你回答：（图：飞机） 选项：I went there by train. / I go there by bus. / I went there by plane. 答案：**I went there by plane.**
+  - 解析：I went there by plane. 意思是“我坐飞机去的”。考点：by plane 乘飞机。　来源：Module 6 · 情景交际
+- g5t2-sc-112：你给朋友写明信片，告诉他“我在新疆玩得很开心”：（图：开心） 选项：I had a good time in Xinjiang. / I have a good time in Xinjiang yesterday. / I had a bad time in Xinjiang. 答案：**I had a good time in Xinjiang.**
+  - 解析：I had a good time in Xinjiang. 意思是“我在新疆玩得很开心”。考点：have a good time 玩得开心，过去式 had。　来源：Module 6 · 情景交际
+- g5t2-sc-113：你想说“我们在那儿骑了马”，你说：（图：马） 选项：We rode bikes there. / We rode horses there. / We ride horses there every day. 答案：**We rode horses there.**
+  - 解析：We rode horses there. 意思是“我们在那儿骑了马”。考点：ride 的过去式是 rode。　来源：Module 6 · 情景交际
+- g5t2-sc-114：朋友问 When did you go to Hainan? 你去年去的，你回答：（图：日历） 选项：Next year. / Last year. / Every year. 答案：**Last year.**
+  - 解析：Last year. 意思是“去年”。考点：When did …? 回答过去的时间：last year。　来源：Module 6 · 情景交际
+- g5t2-sc-115：朋友问 What did you see there? 你看到了大海，你回答：（图：大海） 选项：I see the sea. / I saw the mountain. / I saw the sea. 答案：**I saw the sea.**
+  - 解析：I saw the sea. 意思是“我看到了大海”。考点：see 的过去式是 saw。　来源：Module 6 · 情景交际
+- g5t2-sc-116：你想说“我给你寄了一张明信片”，你说：（图：明信片） 选项：I sent you a postcard. / You sent me a postcard. / I sent you a photo. 答案：**I sent you a postcard.**
+  - 解析：I sent you a postcard. 意思是“我给你寄了一张明信片”。考点：send 的过去式是 sent。　来源：Module 6 · 情景交际
+- g5t2-sc-117：你想问朋友“你去年去了哪里？”，你说： 选项：Where did you go last year? / Where do you go every day? / Where did you went last year? 答案：**Where did you go last year?**
+  - 解析：Where did you go last year? 意思是“你去年去了哪里”。考点：Where did you + 动词原形？　来源：Module 6 · 情景交际
+- g5t2-sc-118：朋友问 Was it cold there? 是的，很冷，你回答：（图：雪花） 选项：No, it wasn't cold. / Yes, it was very cold. / Yes, it did. 答案：**Yes, it was very cold.**
+  - 解析：Yes, it was very cold. 意思是“是的，很冷”。考点：Was it …? 用 Yes, it was. / No, it wasn't. 回答。　来源：Module 6 · 情景交际
+- g5t2-sc-119：你想问朋友“你在那里拍照片了吗？”：（图：照相机、问号） 选项：Do you take any photos every day? / Did you took any photos there? / Did you take any photos there? 答案：**Did you take any photos there?**
+  - 解析：Did you take any photos there? 意思是“你在那里拍照片了吗”。考点：Did you + 动词原形 take？　来源：Module 6 · 情景交际
+- g5t2-sc-120：朋友问 What did you do there? 你们爬了山，你回答：（图：山） 选项：We climb the mountain every day. / We swam in the sea. / We climbed the mountain. 答案：**We climbed the mountain.**
+  - 解析：We climbed the mountain. 意思是“我们爬了山”。考点：climb 的过去式是 climbed。　来源：Module 6 · 情景交际
+- g5t2-sc-121：你想说“我爸爸每天早上八点去上班”：（图：爸爸、八点） 选项：My father goes to work at eight o'clock every morning. / My father go to work at eight o'clock every morning. / My father goes to work at eight o'clock every evening. 答案：**My father goes to work at eight o'clock every morning.**
+  - 解析：My father goes to work at eight o'clock every morning. 意思是“我爸爸每天早上八点去上班”。考点：主语是第三人称单数，经常做的事动词加 -es：goes。　来源：Module 7 · 情景交际
+- g5t2-sc-122：朋友问 What time does your mother go to work? 她七点去，你回答：（图：七点） 选项：She go to work at seven o'clock. / She goes to work at seven o'clock. / She goes to work at eleven o'clock. 答案：**She goes to work at seven o'clock.**
+  - 解析：She goes to work at seven o'clock. 意思是“她七点去上班”。考点：at + 钟点，在几点。　来源：Module 7 · 情景交际
+- g5t2-sc-123：妈妈打电话说她七点到家，她说：（图：电话、七点） 选项：I was home at seven o'clock. / I'll be home at seven o'clock. / I'll be home at nine o'clock. 答案：**I'll be home at seven o'clock.**
+  - 解析：I'll be home at seven o'clock. 意思是“我七点到家”。考点：I'll = I will，表示将要。　来源：Module 7 · 情景交际
+- g5t2-sc-124：你想问爸爸“你今天会晚回家吗？”，你说： 选项：Are you late for school? / Will you be home early today? / Will you be home late today? 答案：**Will you be home late today?**
+  - 解析：Will you be home late today? 意思是“你今天会晚回家吗”。考点：Will you …? 问将来会不会做某事；late 晚。　来源：Module 7 · 情景交际
+- g5t2-sc-125：爸爸问 Will you help me cook dinner? 你愿意，你回答：（图：做饭） 选项：Yes, I will. / Yes, I do. / No, I won't. 答案：**Yes, I will.**
+  - 解析：Yes, I will. 意思是“是的，我愿意”。考点：Will you …? 用 Yes, I will. / No, I won't. 回答。　来源：Module 7 · 情景交际
+- g5t2-sc-126：你想说“我妈妈是护士，她在医院工作”：（图：护士、医院） 选项：My mother is a nurse. She works in a hospital. / My mother is a nurse. She works in a school. / My mother is a teacher. She works in a hospital. 答案：**My mother is a nurse. She works in a hospital.**
+  - 解析：My mother is a nurse. She works in a hospital. 意思是“我妈妈是护士，她在医院工作”。考点：nurse 护士，hospital 医院；she 后动词加 s：works。　来源：Module 7 · 情景交际
+- g5t2-sc-127：朋友问 Does your father work at night? 是的，你回答：（图：爸爸、月亮） 选项：Yes, he did. / Yes, he does. / No, he doesn't. 答案：**Yes, he does.**
+  - 解析：Yes, he does. 意思是“是的，他晚上工作”。考点：Does …? 用 Yes, … does. / No, … doesn't. 回答。　来源：Module 7 · 情景交际
+- g5t2-sc-128：你想说“他是出租车司机，工作很辛苦”：（图：出租车） 选项：He's a taxi driver. He doesn't work. / He's a bus driver. He works very hard. / He's a taxi driver. He works very hard. 答案：**He's a taxi driver. He works very hard.**
+  - 解析：He's a taxi driver. He works very hard. 意思是“他是出租车司机，他工作很努力”。考点：taxi driver 出租车司机；work hard 努力工作。　来源：Module 7 · 情景交际
+- g5t2-sc-129：你想问“你爸爸几点去上班？”，你说：（图：钟表、问号） 选项：What time do your father go to work? / Where does your father go to work? / What time does your father go to work? 答案：**What time does your father go to work?**
+  - 解析：What time does your father go to work? 意思是“你爸爸几点去上班”。考点：问时间用 What time；主语是 your father，用 does。　来源：Module 7 · 情景交际
+- g5t2-sc-130：妈妈今晚要加班，你想说“今晚我来做晚饭”：（图：做饭、晚上） 选项：I'll cook dinner tonight. / I cooked dinner yesterday. / Please cook dinner for me. 答案：**I'll cook dinner tonight.**
+  - 解析：I'll cook dinner tonight. 意思是“今晚我来做晚饭”。考点：说将要做的事用 will + 动词原形。　来源：Module 7 · 情景交际
+- g5t2-sc-131：你想说“她每天起得很早”，你说：（图：早晨） 选项：She gets up late every day. / She gets up early every day. / She get up early every day. 答案：**She gets up early every day.**
+  - 解析：She gets up early every day. 意思是“她每天起得很早”。考点：get up early 早起；she 后动词加 s：gets。　来源：Module 7 · 情景交际
+- g5t2-sc-132：爸爸打电话说 I'll be late. 你回答：（图：电话） 选项：Yes, I was late. / OK. See you later. / Good morning, Dad. 答案：**OK. See you later.**
+  - 解析：OK. See you later. 意思是“好的，待会儿见”。考点：See you later. 待会儿见。　来源：Module 7 · 情景交际
+- g5t2-sc-133：你想说“爸爸周末不上班”，你说： 选项：My father don't work at the weekend. / My father works at the weekend. / My father doesn't work at the weekend. 答案：**My father doesn't work at the weekend.**
+  - 解析：My father doesn't work at the weekend. 意思是“爸爸周末不上班”。考点：第三人称单数的否定句用 doesn't + 动词原形。　来源：Module 7 · 情景交际
+- g5t2-sc-134：现在七点，你想说“该吃早饭了”：（图：七点、早晨） 选项：It's time for breakfast. / It's time for bed. / It's time for lunch. 答案：**It's time for breakfast.**
+  - 解析：It's time for breakfast. 意思是“该吃早饭了”。考点：It's time for … 该做……了。　来源：Module 7 · 情景交际
+- g5t2-sc-135：你想问妈妈“你明天几点到家？”： 选项：What time will you be home tomorrow? / What time were you home yesterday? / What time is it now? 答案：**What time will you be home tomorrow?**
+  - 解析：What time will you be home tomorrow? 意思是“你明天几点到家”。考点：tomorrow 明天，用 will。　来源：Module 7 · 情景交际
+- g5t2-sc-136：朋友问 What does your mother do? 她是医生，你回答： 选项：She's at home. / She's a doctor. / She does her homework. 答案：**She's a doctor.**
+  - 解析：She's a doctor. 意思是“她是一名医生”。考点：What does … do? 问职业。　来源：Module 7 · 情景交际
+- g5t2-sc-137：你想说“我每天早上七点去上学”：（图：学校、七点） 选项：I went to school at seven o'clock yesterday. / I goes to school at seven o'clock every morning. / I go to school at seven o'clock every morning. 答案：**I go to school at seven o'clock every morning.**
+  - 解析：I go to school at seven o'clock every morning. 意思是“我每天早上七点去上学”。考点：主语是 I，经常做的事用动词原形 go。　来源：Module 7 · 情景交际
+- g5t2-sc-138：天黑了妈妈还没回来，你打电话问“妈妈，你在哪儿？”：（图：电话、晚上） 选项：Mum, who are you? / Mum, where were you? / Mum, where are you? 答案：**Mum, where are you?**
+  - 解析：Mum, where are you? 意思是“妈妈，你在哪儿”。考点：问现在在哪里：Where are you?　来源：Module 7 · 情景交际
+- g5t2-sc-139：你想说“我妈妈晚上很晚才回家”：（图：妈妈、晚上） 选项：My mother comes home late at night. / My mother comes home early in the morning. / My mother come home late at night. 答案：**My mother comes home late at night.**
+  - 解析：My mother comes home late at night. 意思是“我妈妈晚上很晚才回家”。考点：主语三单，come → comes；late 晚。　来源：Module 7 · 情景交际
+- g5t2-sc-140：朋友问 What time do you get up? 你六点起床，你回答：（图：六点） 选项：I get up at seven o'clock. / I get up at six o'clock. / I go to bed at six o'clock. 答案：**I get up at six o'clock.**
+  - 解析：I get up at six o'clock. 意思是“我六点起床”。考点：get up 起床；at + 钟点。　来源：Module 7 · 情景交际
+- g5t2-sc-141：你需要别人帮忙，你说：（图：举手） 选项：Can I help you? / Will you help me? / Will you help her? 答案：**Will you help me?**
+  - 解析：Will you help me? 意思是“你能帮帮我吗”。考点：请求帮助：Will you help me?　来源：Module 8 · 情景交际
+- g5t2-sc-142：同学问 Will you help me? 你愿意帮忙，你回答：（图：握手） 选项：No, I won't help you. / Yes, you will. / Sure. What can I do for you? 答案：**Sure. What can I do for you?**
+  - 解析：Sure. What can I do for you? 意思是“当然，我能为你做什么”。考点：答应帮忙：Sure. / Yes, I will.　来源：Module 8 · 情景交际
+- g5t2-sc-143：你想说“我做了一只风筝”，你说：（图：风筝） 选项：I made a kite. / I make a kite yesterday. / I made a cake. 答案：**I made a kite.**
+  - 解析：I made a kite. 意思是“我做了一只风筝”。考点：make 的过去式是 made。　来源：Module 8 · 情景交际
+- g5t2-sc-144：朋友问 What did you make? 你做了一只龙形风筝，你回答：（图：龙、风筝） 选项：I made a dragon kite. / I make a dragon kite. / I made a bird kite. 答案：**I made a dragon kite.**
+  - 解析：I made a dragon kite. 意思是“我做了一只龙形风筝”。考点：dragon kite 龙形风筝。　来源：Module 8 · 情景交际
+- g5t2-sc-145：你想问朋友“明天你会把风筝带到学校吗？”：（图：风筝、学校） 选项：Did you take your kite to school yesterday? / Will you take your kite to school tomorrow? / Will you make a kite tomorrow? 答案：**Will you take your kite to school tomorrow?**
+  - 解析：Will you take your kite to school tomorrow? 意思是“明天你会把风筝带到学校吗”。考点：tomorrow 明天，用 Will you …?　来源：Module 8 · 情景交际
+- g5t2-sc-146：你想说“我明天要在公园放风筝”：（图：风筝、公园） 选项：I flew my kite in the park tomorrow. / I will fly my kite in the park yesterday. / I will fly my kite in the park tomorrow. 答案：**I will fly my kite in the park tomorrow.**
+  - 解析：I will fly my kite in the park tomorrow. 意思是“我明天要在公园放风筝”。考点：说将来用 will + 动词原形；tomorrow 明天。　来源：Module 8 · 情景交际
+- g5t2-sc-147：你想请同学把纸递给你，你说：（图：纸） 选项：Please give me the kite. / Please take the paper. / Please give me the paper. 答案：**Please give me the paper.**
+  - 解析：Please give me the paper. 意思是“请把纸给我”。考点：give me … 给我……。　来源：Module 8 · 情景交际
+- g5t2-sc-148：你想说“先画一条龙，再把它剪下来”：（图：龙、剪刀） 选项：First, draw a dragon. Then cut it out. / First, cut it out. Then draw a dragon. / Draw a dragon and fly it. 答案：**First, draw a dragon. Then cut it out.**
+  - 解析：First, draw a dragon. Then cut it out. 意思是“先画一条龙，再把它剪下来”。考点：First … Then … 先……然后……。　来源：Module 8 · 情景交际
+- g5t2-sc-149：风筝做好了，你想问朋友“你喜欢吗？”：（图：风筝、问号） 选项：Did you make it? / Do you like it? / Can you fly? 答案：**Do you like it?**
+  - 解析：Do you like it? 意思是“你喜欢它吗”。考点：Do you like …? 你喜欢……吗？　来源：Module 8 · 情景交际
+- g5t2-sc-150：朋友做了一只漂亮的风筝，你称赞道：（图：风筝、喜欢） 选项：Whose kite is it? / What a beautiful kite! / What's this kite? 答案：**What a beautiful kite!**
+  - 解析：What a beautiful kite! 意思是“多漂亮的风筝啊”。考点：What a + 形容词 + 名词！表示感叹。　来源：Module 8 · 情景交际
+- g5t2-sc-151：朋友问 Who made this kite? 是你做的，你回答：（图：风筝） 选项：I make it. / My dad made it. / I made it. 答案：**I made it.**
+  - 解析：I made it. 意思是“是我做的”。考点：make 的过去式是 made。　来源：Module 8 · 情景交际
+- g5t2-sc-152：你想说“我要画一幅龙的画”：（图：龙、蜡笔） 选项：I will draw a picture of a dragon. / I drew a picture of a dragon. / I will draw a picture of a bird. 答案：**I will draw a picture of a dragon.**
+  - 解析：I will draw a picture of a dragon. 意思是“我要画一幅龙的画”。考点：说将要做的事用 will + 动词原形。　来源：Module 8 · 情景交际
+- g5t2-sc-153：风筝在天上越飞越高，你说：（图：风筝、云） 选项：Look! It's flying high. / Look! It's a bird. / Look! It fell down. 答案：**Look! It's flying high.**
+  - 解析：Look! It's flying high. 意思是“看！它飞得很高”。考点：fly high 飞得高。　来源：Module 8 · 情景交际
+- g5t2-sc-154：你想问朋友“你能帮我做一个机器人吗？”：（图：机器人） 选项：Did you help me make a robot? / Will you help me make a robot? / Will you help me make a kite? 答案：**Will you help me make a robot?**
+  - 解析：Will you help me make a robot? 意思是“你能帮我做一个机器人吗”。考点：help sb. + 动词原形：help me make …。　来源：Module 8 · 情景交际
+- g5t2-sc-155：朋友正在用纸做东西，你问“你在做什么？”：（图：纸船、纸） 选项：What did you make? / Where are you going? / What are you making? 答案：**What are you making?**
+  - 解析：What are you making? 意思是“你在做什么”。考点：问正在做什么：What are you making?　来源：Module 8 · 情景交际
+- g5t2-sc-156：朋友说 I can't make the tail. 你说“我来帮你”：（图：握手） 选项：You'll help me. / I helped you. / I'll help you. 答案：**I'll help you.**
+  - 解析：I'll help you. 意思是“我来帮你”。考点：I'll = I will，表示马上要做的事。　来源：Module 8 · 情景交际
+- g5t2-sc-157：你想说“我需要一把剪刀”：（图：剪刀） 选项：I need some scissors. / I need some paper. / I need a kite. 答案：**I need some scissors.**
+  - 解析：I need some scissors. 意思是“我需要一把剪刀”。考点：scissors 剪刀，总是用复数形式。　来源：Module 8 · 情景交际
+- g5t2-sc-158：风筝做好了，你想说“我们去放风筝吧！”：（图：风筝） 选项：Let's make a kite! / Let's fly the kite! / Let's draw a kite! 答案：**Let's fly the kite!**
+  - 解析：Let's fly the kite! 意思是“我们去放风筝吧”。考点：fly a kite 放风筝；Let's + 动词原形。　来源：Module 8 · 情景交际
+- g5t2-sc-159：朋友问 Can you make a boat? 你会，你回答：（图：船） 选项：Yes, I will. / Yes, I can. / No, I can't. 答案：**Yes, I can.**
+  - 解析：Yes, I can. 意思是“是的，我会”。考点：Can you …? 用 Yes, I can. / No, I can't. 回答。　来源：Module 8 · 情景交际
+- g5t2-sc-160：你想问“这只风筝是谁做的？”：（图：风筝、问号） 选项：Whose kite is this? / What made this kite? / Who made this kite? 答案：**Who made this kite?**
+  - 解析：Who made this kite? 意思是“这只风筝是谁做的”。考点：问是谁做的：Who made …?　来源：Module 8 · 情景交际
+- g5t2-sc-161：昨天的表演很有趣，你想说“表演很好笑，我们笑得很开心”：（图：表演、大笑） 选项：The show was funny. We laughed a lot. / The show was funny. We cried a lot. / The show is funny. We laugh a lot. 答案：**The show was funny. We laughed a lot.**
+  - 解析：The show was funny. We laughed a lot. 意思是“表演很好笑，我们笑得很开心”。考点：laugh 的过去式是 laughed；a lot 很多。　来源：Module 9 · 情景交际
+- g5t2-sc-162：你想告诉弟弟“妈妈给你买了新T恤”：（图：妈妈、T恤） 选项：Mum bought new T-shirts for you. / Mum buys new T-shirts for you. / Mum bought new shorts for you. 答案：**Mum bought new T-shirts for you.**
+  - 解析：Mum bought new T-shirts for you. 意思是“妈妈给你买了新T恤”。考点：buy 的过去式是 bought；buy … for … 给……买……。　来源：Module 9 · 情景交际
+- g5t2-sc-163：你想问朋友“你昨天看电视了吗？”：（图：电视机） 选项：Do you watch TV yesterday? / Did you watch TV yesterday? / Did you watched TV yesterday? 答案：**Did you watch TV yesterday?**
+  - 解析：Did you watch TV yesterday? 意思是“你昨天看电视了吗”。考点：Did you + 动词原形？　来源：Module 9 · 情景交际
+- g5t2-sc-164：朋友问 What did you buy? 你买了一顶帽子，你回答：（图：帽子） 选项：I buy a cap. / I bought a cake. / I bought a cap. 答案：**I bought a cap.**
+  - 解析：I bought a cap. 意思是“我买了一顶帽子”。考点：buy 的过去式是 bought。　来源：Module 9 · 情景交际
+- g5t2-sc-165：你想说“我们昨天在公园里玩得很开心”：（图：公园、开心） 选项：We have a lot of fun in the park yesterday. / We had a lot of fun at school yesterday. / We had a lot of fun in the park yesterday. 答案：**We had a lot of fun in the park yesterday.**
+  - 解析：We had a lot of fun in the park yesterday. 意思是“我们昨天在公园里玩得很开心”。考点：yesterday 昨天，用过去式 had。　来源：Module 9 · 情景交际
+- g5t2-sc-166：妈妈给你买了新鞋，你说：（图：鞋） 选项：Thank you, Mum. I love them. / Thank you, Mum. I love it. / You're welcome, Mum. 答案：**Thank you, Mum. I love them.**
+  - 解析：Thank you, Mum. I love them. 意思是“谢谢妈妈，我很喜欢它们”。考点：shoes 是复数，用 them 指代。　来源：Module 9 · 情景交际
+- g5t2-sc-167：你想问“这条短裤是给我的吗？”：（图：短裤、问号） 选项：Is this shorts for me? / Are these shorts for me? / Are these shorts for you? 答案：**Are these shorts for me?**
+  - 解析：Are these shorts for me? 意思是“这条短裤是给我的吗”。考点：shorts 总是复数形式，用 these … are。　来源：Module 9 · 情景交际
+- g5t2-sc-168：朋友给你讲了一个笑话，你说：（图：大笑） 选项：That's very sad! / That's very funny! / That's very hard! 答案：**That's very funny!**
+  - 解析：That's very funny! 意思是“太好笑了”。考点：funny 有趣的，好笑的。　来源：Module 9 · 情景交际
+- g5t2-sc-169：你写信说“上周末我们去看望了爷爷奶奶”：（图：爷爷、奶奶） 选项：We visit our grandparents last weekend. / We visited our friends last weekend. / We visited our grandparents last weekend. 答案：**We visited our grandparents last weekend.**
+  - 解析：We visited our grandparents last weekend. 意思是“上周末我们看望了爷爷奶奶”。考点：visit 的过去式是 visited。　来源：Module 9 · 情景交际
+- g5t2-sc-170：朋友问 Did you have a good time? 你玩得很开心，你回答：（图：开心） 选项：Yes, we did. We laughed a lot. / No, we didn't. We laughed a lot. / Yes, we do. We laughed a lot. 答案：**Yes, we did. We laughed a lot.**
+  - 解析：Yes, we did. We laughed a lot. 意思是“是的，我们笑得很开心”。考点：Did …? 的肯定回答是 Yes, … did.　来源：Module 9 · 情景交际
+- g5t2-sc-171：你想说“我们给奶奶买了一件礼物”：（图：礼物、奶奶） 选项：We bought a present for Grandma. / We bought a present for Grandpa. / We buy a present for Grandma every day. 答案：**We bought a present for Grandma.**
+  - 解析：We bought a present for Grandma. 意思是“我们给奶奶买了一件礼物”。考点：buy … for … 给……买……；present 礼物。　来源：Module 9 · 情景交际
+- g5t2-sc-172：你想问“你在哪儿买的这件T恤？”：（图：T恤、问号） 选项：When did you buy this T-shirt? / Where did you buy this T-shirt? / Where did you bought this T-shirt? 答案：**Where did you buy this T-shirt?**
+  - 解析：Where did you buy this T-shirt? 意思是“你在哪儿买的这件T恤”。考点：问地点用 Where；did 后面用动词原形 buy。　来源：Module 9 · 情景交际
+- g5t2-sc-173：朋友问 What did you do at the party? 你们看了电视，你回答：（图：电视机、聚会） 选项：We watch TV. / We sang and danced. / We watched TV. 答案：**We watched TV.**
+  - 解析：We watched TV. 意思是“我们看了电视”。考点：watch 的过去式是 watched。　来源：Module 9 · 情景交际
+- g5t2-sc-174：你想说“我们为萨姆办了一个生日聚会”：（图：蛋糕、聚会） 选项：Sam had a birthday party for us. / We have a birthday party for Sam yesterday. / We had a birthday party for Sam. 答案：**We had a birthday party for Sam.**
+  - 解析：We had a birthday party for Sam. 意思是“我们为萨姆办了一个生日聚会”。考点：have a party 举办聚会，过去式 had。　来源：Module 9 · 情景交际
+- g5t2-sc-175：你不喜欢这顶帽子，因为它太小了，你说：（图：帽子） 选项：I don't like this cap. It's too small. / I like this cap. It's too small. / I don't like this cap. It's very nice. 答案：**I don't like this cap. It's too small.**
+  - 解析：I don't like this cap. It's too small. 意思是“我不喜欢这顶帽子，它太小了”。考点：前后意思要一致：不喜欢，因为太小。　来源：Module 9 · 情景交际
+- g5t2-sc-176：你想说“我们一起聊了很多”：（图：聊天） 选项：We walked a lot. / We talked a lot. / We talk a lot. 答案：**We talked a lot.**
+  - 解析：We talked a lot. 意思是“我们聊了很多”。考点：talk 的过去式是 talked。　来源：Module 9 · 情景交际
+- g5t2-sc-177：你想说“我给妈妈买了一些花”：（图：花、妈妈） 选项：I bought some flowers for Dad. / I bought some flowers for Mum. / Mum bought some flowers for me. 答案：**I bought some flowers for Mum.**
+  - 解析：I bought some flowers for Mum. 意思是“我给妈妈买了一些花”。考点：buy … for … 给……买……。　来源：Module 9 · 情景交际
+- g5t2-sc-178：朋友问 Do you like your new socks? 你喜欢，你回答：（图：袜子） 选项：Yes, I like it very much. / No, I don't like them. / Yes, I like them very much. 答案：**Yes, I like them very much.**
+  - 解析：Yes, I like them very much. 意思是“是的，我非常喜欢它们”。考点：socks 是复数，用 them 指代。　来源：Module 9 · 情景交际
+- g5t2-sc-179：你想说“我们在公园里踢了足球”：（图：足球、公园） 选项：We played football in the park. / We play football in the park every day. / We played basketball in the park. 答案：**We played football in the park.**
+  - 解析：We played football in the park. 意思是“我们在公园里踢了足球”。考点：play 的过去式是 played。　来源：Module 9 · 情景交际
+- g5t2-sc-180：朋友问 Who bought you this T-shirt? 是妈妈买的，你回答：（图：T恤、妈妈） 选项：My mum bought it for me. / My mum buys it for me every day. / I bought it for my mum. 答案：**My mum bought it for me.**
+  - 解析：My mum bought it for me. 意思是“是妈妈给我买的”。考点：buy … for … 给……买……，过去式 bought。　来源：Module 9 · 情景交际
+- g5t2-sc-181：你想问朋友“你要去哪里？”：（图：行李箱、问号） 选项：Where did you go? / Where are you going? / Where are you from? 答案：**Where are you going?**
+  - 解析：Where are you going? 意思是“你要去哪里”。考点：Where are you going? 问要去哪里。　来源：Module 10 · 情景交际
+- g5t2-sc-182：朋友问 Where are you going? 你要去纽约，你回答：（图：飞机、纽约） 选项：I went to New York. / I'm from New York. / I'm going to New York. 答案：**I'm going to New York.**
+  - 解析：I'm going to New York. 意思是“我要去纽约”。考点：be going to + 地点，表示要去某地。　来源：Module 10 · 情景交际
+- g5t2-sc-183：你给妈妈打电话说“我现在在纽约”：（图：电话、纽约） 选项：I was in New York last year. / I'm going to New York next year. / I'm in New York now. 答案：**I'm in New York now.**
+  - 解析：I'm in New York now. 意思是“我现在在纽约”。考点：now 现在，用 am。　来源：Module 10 · 情景交际
+- g5t2-sc-184：去机场前，妈妈问你带护照了没有，她说：（图：护照检查） 选项：Have you got your passport? / Have you got your pencil? / Did you lose your passport? 答案：**Have you got your passport?**
+  - 解析：Have you got your passport? 意思是“你带护照了吗”。考点：Have you got …? 你有……吗？passport 护照。　来源：Module 10 · 情景交际
+- g5t2-sc-185：妈妈问 Have you got your ticket? 你带了，你回答：（图：票） 选项：Yes, I do. / Yes, I have. / No, I haven't. 答案：**Yes, I have.**
+  - 解析：Yes, I have. 意思是“是的，我带了”。考点：Have you got …? 用 Yes, I have. / No, I haven't. 回答。　来源：Module 10 · 情景交际
+- g5t2-sc-186：你想说“我们要坐飞机去”：（图：飞机） 选项：We went by plane. / We're going to go by plane. / We're going to go by train. 答案：**We're going to go by plane.**
+  - 解析：We're going to go by plane. 意思是“我们要坐飞机去”。考点：be going to + 动词原形，表示打算做某事。　来源：Module 10 · 情景交际
+- g5t2-sc-187：飞机快要起飞了，你催朋友：（图：飞机、闹钟） 选项：Slow down! / Sit down! / Hurry up! 答案：**Hurry up!**
+  - 解析：Hurry up! 意思是“快点儿”。考点：Hurry up! 快点！　来源：Module 10 · 情景交际
+- g5t2-sc-188：你打电话问在纽约的朋友“旅途怎么样？”：（图：手机） 选项：How was the journey? / How is the weather? / Where was the journey? 答案：**How was the journey?**
+  - 解析：How was the journey? 意思是“旅途怎么样”。考点：How was …? 问过去的情况怎么样。　来源：Module 10 · 情景交际
+- g5t2-sc-189：朋友问 How was your journey? 旅途很长但很有趣，你回答：（图：飞机、开心） 选项：It was long, but it was fun. / It was by plane. / It's in New York. 答案：**It was long, but it was fun.**
+  - 解析：It was long, but it was fun. 意思是“旅途很长，但很有趣”。考点：journey 旅程；How was …? 用 It was … 回答。　来源：Module 10 · 情景交际
+- g5t2-sc-190：你想说“我们今天早上到达纽约”：（图：纽约、早晨） 选项：We arrive in New York this morning. / We arrived in New York this morning. / We arrived in London this morning. 答案：**We arrived in New York this morning.**
+  - 解析：We arrived in New York this morning. 意思是“我们今天早上到达纽约”。考点：arrive 的过去式是 arrived；arrive in + 城市。　来源：Module 10 · 情景交际
+- g5t2-sc-191：你想说“我表哥在机场接了我”：（图：机场、表哥） 选项：My cousin met me at the station. / My cousin meets me at the airport every day. / My cousin met me at the airport. 答案：**My cousin met me at the airport.**
+  - 解析：My cousin met me at the airport. 意思是“我表哥在机场接了我”。考点：meet 的过去式是 met；airport 机场。　来源：Module 10 · 情景交际
+- g5t2-sc-192：你想问“飞机几点起飞？”：（图：飞机、钟表） 选项：What time does the bus leave? / Where does the plane go? / What time does the plane leave? 答案：**What time does the plane leave?**
+  - 解析：What time does the plane leave? 意思是“飞机几点起飞”。考点：问时间用 What time；leave 离开、出发。　来源：Module 10 · 情景交际
+- g5t2-sc-193：你想说“我要在纽约待两个星期”：（图：纽约、日历） 选项：I'm going to stay in New York for two weeks. / I stayed in New York for two weeks. / I'm going to stay in London for two weeks. 答案：**I'm going to stay in New York for two weeks.**
+  - 解析：I'm going to stay in New York for two weeks. 意思是“我要在纽约待两个星期”。考点：be going to + 动词原形；for two weeks 两个星期。　来源：Module 10 · 情景交际
+- g5t2-sc-194：你在国外给奶奶打电话，想说“我很想您”：（图：电话、奶奶） 选项：I'm sorry. / I miss you. / I see you. 答案：**I miss you.**
+  - 解析：I miss you. 意思是“我很想您”。考点：miss 想念。　来源：Module 10 · 情景交际
+- g5t2-sc-195：你打电话问在纽约的朋友“你在纽约玩得开心吗？”：（图：纽约、开心） 选项：Did you have a good time in London? / Are you having a good time in New York? / Are you going to New York? 答案：**Are you having a good time in New York?**
+  - 解析：Are you having a good time in New York? 意思是“你在纽约玩得开心吗”。考点：have a good time 玩得开心。　来源：Module 10 · 情景交际
+- g5t2-sc-196：出发前，你提醒朋友“别忘了带护照”：（图：护照检查） 选项：Don't take your passport. / Forget your passport. / Don't forget your passport. 答案：**Don't forget your passport.**
+  - 解析：Don't forget your passport. 意思是“别忘了带护照”。考点：Don't + 动词原形，表示“不要……”。　来源：Module 10 · 情景交际
+- g5t2-sc-197：你想说“我明天要去机场”：（图：机场） 选项：I'm going to the airport tomorrow. / I went to the airport yesterday. / I'm going to the park tomorrow. 答案：**I'm going to the airport tomorrow.**
+  - 解析：I'm going to the airport tomorrow. 意思是“我明天要去机场”。考点：tomorrow 明天，用 be going to。　来源：Module 10 · 情景交际
+- g5t2-sc-198：你想告诉朋友“纽约是一座大城市”：（图：纽约、城市） 选项：New York is a big city. / New York is a small city. / New York is a big lake. 答案：**New York is a big city.**
+  - 解析：New York is a big city. 意思是“纽约是一座大城市”。考点：city 城市。　来源：Module 10 · 情景交际
+- g5t2-sc-199：你想问朋友“你们打算怎么去那儿？”：（图：出租车、飞机、问号） 选项：How did you go there? / How are you going to go there? / Where are you going? 答案：**How are you going to go there?**
+  - 解析：How are you going to go there? 意思是“你们打算怎么去那儿”。考点：be going to 说打算；How 问方式。　来源：Module 10 · 情景交际
+- g5t2-sc-200：朋友问 When did you arrive? 你是昨天到的，你回答：（图：日历） 选项：I arrive tomorrow. / I arrived at the airport. / I arrived yesterday. 答案：**I arrived yesterday.**
+  - 解析：I arrived yesterday. 意思是“我昨天到的”。考点：When did …? 回答时间；arrive → arrived。　来源：Module 10 · 情景交际

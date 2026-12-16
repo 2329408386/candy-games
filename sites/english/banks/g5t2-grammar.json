@@ -1,0 +1,3629 @@
+{
+ "type": "choice",
+ "meta": {
+  "notes": ["题目依据五年级下册（外研版三年级起点·新标准，Module 1—10）各模块核心单词和句型自编，非教材原题。", "每题考一个语法点（本册重点是一般过去时），只有一个选项正确；正确选项在 A、B、C 中轮换。"]
+ },
+ "draw": {
+  "by": ["unit"],
+  "counts": {"M1": 2, "M2": 2, "M3": 2, "M4": 2, "M5": 2, "M6": 2, "M7": 2, "M8": 2, "M9": 2, "M10": 2}
+ },
+ "ui": {
+  "instruction": "读句子，找出填进横线最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10"],
+  "unitNames": {
+   "M1": "Module 1 · 过去和现在",
+   "M2": "Module 2 · 过去的学习和工作",
+   "M3": "Module 3 · 中西饮食",
+   "M4": "Module 4 · 家庭图书馆",
+   "M5": "Module 5 · 购物和描述物品",
+   "M6": "Module 6 · 旅行见闻",
+   "M7": "Module 7 · 工作和作息时间",
+   "M8": "Module 8 · 动手制作",
+   "M9": "Module 9 · 快乐的经历和礼物",
+   "M10": "Module 10 · 出发去旅行"
+  }
+ },
+ "questions": [
+  {
+   "id": "g5t2-gr-001",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "We ___ in a small house many years ago.",
+   "options": ["live", "lived", "lives"],
+   "answer": "lived",
+   "explanation": "We lived in a small house many years ago. 意思是“很多年以前，我们住在一所小房子里”。考点：句中有 many years ago（很多年以前），动词用过去式：live → lived。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · 句中有 many years ago（很多年以前），动词用过去式：live → lived。"
+   }
+  },
+  {
+   "id": "g5t2-gr-002",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "She didn't ___ a television.",
+   "options": ["had", "has", "have"],
+   "answer": "have",
+   "explanation": "She didn't have a television. 意思是“她（那时）没有电视机”。考点：didn't 后面用动词原形：didn't have。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "didn't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · didn't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · didn't 后面用动词原形：didn't have。"
+   }
+  },
+  {
+   "id": "g5t2-gr-003",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "There ___ lots of people in my family then.",
+   "options": ["was", "are", "were"],
+   "answer": "were",
+   "explanation": "There were lots of people in my family then. 意思是“那时我家有很多人”。考点：then 表示“那时”，说过去；people 是复数，用 were。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "There was / There were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · There was / There were",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · then 表示“那时”，说过去；people 是复数，用 were。"
+   }
+  },
+  {
+   "id": "g5t2-gr-004",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "There ___ only one radio in our house then.",
+   "options": ["was", "were", "is"],
+   "answer": "was",
+   "explanation": "There was only one radio in our house then. 意思是“那时我们家只有一台收音机”。考点：one radio 是单数，说过去用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "There was / There were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · There was / There were",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · one radio 是单数，说过去用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-005",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "There weren't ___ buses.",
+   "options": ["some", "any", "a"],
+   "answer": "any",
+   "explanation": "There weren't any buses. 意思是“那时没有公共汽车”。考点：否定句里用 any：There weren't any buses.",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "some / any",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · some / any",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · 否定句里用 any：There weren't any buses."
+   }
+  },
+  {
+   "id": "g5t2-gr-006",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Life ___ very different now.",
+   "options": ["was", "is", "were"],
+   "answer": "is",
+   "explanation": "Life is very different now. 意思是“现在的生活很不一样”。考点：now 表示现在，用 is。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "现在和过去",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 现在和过去",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · now 表示现在，用 is。"
+   }
+  },
+  {
+   "id": "g5t2-gr-007",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Thank you for ___ to us.",
+   "options": ["talk", "talked", "talking"],
+   "answer": "talking",
+   "explanation": "Thank you for talking to us. 意思是“谢谢您和我们谈话”。考点：Thank you for + 动词 -ing，感谢某人做了某事。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · Thank you for + 动词 -ing，感谢某人做了某事。"
+   }
+  },
+  {
+   "id": "g5t2-gr-008",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "___ you live in a big house many years ago?",
+   "options": ["Did", "Do", "Were"],
+   "answer": "Did",
+   "explanation": "Did you live in a big house many years ago? 意思是“很多年以前你们住在大房子里吗？”。考点：问过去做过的事用 Did 开头，后面接动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · 问过去做过的事用 Did 开头，后面接动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-009",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "— Did your grandma have a bike? — No, she ___.",
+   "options": ["didn't", "doesn't", "wasn't"],
+   "answer": "didn't",
+   "explanation": "— Did your grandma have a bike? — No, she didn't. 意思是““你奶奶以前有自行车吗？”“没有。””。考点：Did …? 的否定回答用 didn't。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · Did …? 的否定回答用 didn't。"
+   }
+  },
+  {
+   "id": "g5t2-gr-010",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "My grandpa ___ in the fields many years ago.",
+   "options": ["works", "worked", "work"],
+   "answer": "worked",
+   "explanation": "My grandpa worked in the fields many years ago. 意思是“很多年以前我爷爷在田里干活”。考点：many years ago 说过去，work → worked。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · many years ago 说过去，work → worked。"
+   }
+  },
+  {
+   "id": "g5t2-gr-011",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Now we ___ in a big house.",
+   "options": ["lived", "lives", "live"],
+   "answer": "live",
+   "explanation": "Now we live in a big house. 意思是“现在我们住在一所大房子里”。考点：now 说现在，主语 we 后面用动词原形 live。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "现在和过去",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 现在和过去",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · now 说现在，主语 we 后面用动词原形 live。"
+   }
+  },
+  {
+   "id": "g5t2-gr-012",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "There ___ a television in my grandma's house now.",
+   "options": ["was", "were", "is"],
+   "answer": "is",
+   "explanation": "There is a television in my grandma's house now. 意思是“现在我奶奶家有一台电视机”。考点：now 说现在，a television 是单数，用 is。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "There is / There was",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · There is / There was",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · now 说现在，a television 是单数，用 is。"
+   }
+  },
+  {
+   "id": "g5t2-gr-013",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Many years ago, there ___ many cars.",
+   "options": ["weren't", "wasn't", "aren't"],
+   "answer": "weren't",
+   "explanation": "Many years ago, there weren't many cars. 意思是“很多年以前，汽车不多”。考点：many cars 是复数，说过去用 weren't。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "There was / There were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · There was / There were",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · many cars 是复数，说过去用 weren't。"
+   }
+  },
+  {
+   "id": "g5t2-gr-014",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Grandma ___ a television programme last night.",
+   "options": ["watches", "watched", "watch"],
+   "answer": "watched",
+   "explanation": "Grandma watched a television programme last night. 意思是“奶奶昨晚看了一个电视节目”。考点：last night（昨晚）说过去，watch → watched。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · last night（昨晚）说过去，watch → watched。"
+   }
+  },
+  {
+   "id": "g5t2-gr-015",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Many years ___, we lived in a small house.",
+   "options": ["last", "ago", "now"],
+   "answer": "ago",
+   "explanation": "Many years ago, we lived in a small house. 意思是“很多年以前，我们住在一所小房子里”。考点：“……以前”用 ago：many years ago。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "ago",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · ago",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · “……以前”用 ago：many years ago。"
+   }
+  },
+  {
+   "id": "g5t2-gr-016",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "These are my ___. They are lovely.",
+   "options": ["grandmother", "grandchild", "grandchildren"],
+   "answer": "grandchildren",
+   "explanation": "These are my grandchildren. They are lovely. 意思是“这些是我的孙子孙女，他们很可爱”。考点：These are 后面接复数名词；grandchildren 是 grandchild 的复数。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · These are 后面接复数名词；grandchildren 是 grandchild 的复数。"
+   }
+  },
+  {
+   "id": "g5t2-gr-017",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "There wasn't ___ food then.",
+   "options": ["enough", "many", "a"],
+   "answer": "enough",
+   "explanation": "There wasn't enough food then. 意思是“那时没有足够的食物”。考点：enough 足够的，放在名词前：enough food。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "enough",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · enough",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · enough 足够的，放在名词前：enough food。"
+   }
+  },
+  {
+   "id": "g5t2-gr-018",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Now Grandma ___ a big television.",
+   "options": ["has", "had", "have"],
+   "answer": "has",
+   "explanation": "Now Grandma has a big television. 意思是“现在奶奶有一台大电视机”。考点：now 说现在，主语是第三人称单数，用 has。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "现在和过去",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 现在和过去",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · now 说现在，主语是第三人称单数，用 has。"
+   }
+  },
+  {
+   "id": "g5t2-gr-019",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Many years ago, my grandpa ___ a bike.",
+   "options": ["doesn't have", "didn't have", "not have"],
+   "answer": "didn't have",
+   "explanation": "Many years ago, my grandpa didn't have a bike. 意思是“很多年以前，我爷爷没有自行车”。考点：说过去没有某物：didn't have。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "didn't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · didn't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · 说过去没有某物：didn't have。"
+   }
+  },
+  {
+   "id": "g5t2-gr-020",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "— ___ there any buses then? — No, there weren't.",
+   "options": ["Was", "Did", "Were"],
+   "answer": "Were",
+   "explanation": "— Were there any buses then? — No, there weren't. 意思是““那时有公共汽车吗？”“没有。””。考点：答语是 there weren't，问句用 Were。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "There was / There were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · There was / There were",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 · 答语是 there weren't，问句用 Were。"
+   }
+  },
+  {
+   "id": "g5t2-gr-021",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "She ___ English many years ago.",
+   "options": ["learns", "learn", "learnt"],
+   "answer": "learnt",
+   "explanation": "She learnt English many years ago. 意思是“很多年以前她学过英语”。考点：many years ago 说过去，learn → learnt（英式拼写）。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · many years ago 说过去，learn → learnt（英式拼写）。"
+   }
+  },
+  {
+   "id": "g5t2-gr-022",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Mr Li ___ a teacher many years ago.",
+   "options": ["was", "is", "were"],
+   "answer": "was",
+   "explanation": "Mr Li was a teacher many years ago. 意思是“很多年以前李先生是一名老师”。考点：主语是单数，说过去用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · 主语是单数，说过去用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-023",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Last year, he ___ Chinese at our school.",
+   "options": ["teached", "taught", "teach"],
+   "answer": "taught",
+   "explanation": "Last year, he taught Chinese at our school. 意思是“去年他在我们学校教语文”。考点：teach 的过去式是 taught，不是 teached。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · teach 的过去式是 taught，不是 teached。"
+   }
+  },
+  {
+   "id": "g5t2-gr-024",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Did she ___ English?",
+   "options": ["learnt", "learn", "learns"],
+   "answer": "learn",
+   "explanation": "Did she learn English? 意思是“她学过英语吗？”。考点：Did 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "did + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · did + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · Did 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-025",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Grandma ___ a letter to me yesterday.",
+   "options": ["writed", "writes", "wrote"],
+   "answer": "wrote",
+   "explanation": "Grandma wrote a letter to me yesterday. 意思是“奶奶昨天给我写了一封信”。考点：yesterday 说过去，write → wrote。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · yesterday 说过去，write → wrote。"
+   }
+  },
+  {
+   "id": "g5t2-gr-026",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Many years ago, my grandparents ___ farmers.",
+   "options": ["were", "was", "are"],
+   "answer": "were",
+   "explanation": "Many years ago, my grandparents were farmers. 意思是“很多年以前，我的爷爷奶奶是农民”。考点：grandparents 是复数，说过去用 were。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · grandparents 是复数，说过去用 were。"
+   }
+  },
+  {
+   "id": "g5t2-gr-027",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "— ___ he a driver? — Yes, he was.",
+   "options": ["Was", "Did", "Is"],
+   "answer": "Was",
+   "explanation": "— Was he a driver? — Yes, he was. 意思是““他以前是司机吗？”“是的。””。考点：答语是 he was，问句用 Was 开头。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · 答语是 he was，问句用 Was 开头。"
+   }
+  },
+  {
+   "id": "g5t2-gr-028",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "She didn't ___ French.",
+   "options": ["learnt", "learn", "learning"],
+   "answer": "learn",
+   "explanation": "She didn't learn French. 意思是“她没有学过法语”。考点：didn't 后面用动词原形 learn。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "didn't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · didn't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · didn't 后面用动词原形 learn。"
+   }
+  },
+  {
+   "id": "g5t2-gr-029",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "— What ___ he teach? — He taught English.",
+   "options": ["does", "was", "did"],
+   "answer": "did",
+   "explanation": "— What did he teach? — He taught English. 意思是““他以前教什么？”“他教英语。””。考点：答语是过去式 taught，问句用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · 答语是过去式 taught，问句用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-030",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Now she ___ English at a school.",
+   "options": ["taught", "teach", "teaches"],
+   "answer": "teaches",
+   "explanation": "Now she teaches English at a school. 意思是“现在她在一所学校教英语”。考点：now 说现在，主语 she 后面动词加 -es：teaches。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · now 说现在，主语 she 后面动词加 -es：teaches。"
+   }
+  },
+  {
+   "id": "g5t2-gr-031",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "I can ___ English and Chinese.",
+   "options": ["speak", "speaks", "spoke"],
+   "answer": "speak",
+   "explanation": "I can speak English and Chinese. 意思是“我会说英语和汉语”。考点：can 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · can 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-032",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "French is a ___.",
+   "options": ["languages", "language", "words"],
+   "answer": "language",
+   "explanation": "French is a language. 意思是“法语是一种语言”。考点：a 后面接单数名词：a language。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "名词单复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 名词单复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · a 后面接单数名词：a language。"
+   }
+  },
+  {
+   "id": "g5t2-gr-033",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Thank you ___ your letter.",
+   "options": ["to", "for", "at"],
+   "answer": "for",
+   "explanation": "Thank you for your letter. 意思是“谢谢你的来信”。考点：Thank you for … 因……而感谢。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · Thank you for … 因……而感谢。"
+   }
+  },
+  {
+   "id": "g5t2-gr-034",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "My mum wasn't a teacher. She ___ a doctor.",
+   "options": ["were", "did", "was"],
+   "answer": "was",
+   "explanation": "My mum wasn't a teacher. She was a doctor. 意思是“我妈妈以前不是老师，她是一名医生”。考点：说过去的身份，she 后面用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · 说过去的身份，she 后面用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-035",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "He ___ to school by bike many years ago.",
+   "options": ["went", "goes", "go"],
+   "answer": "went",
+   "explanation": "He went to school by bike many years ago. 意思是“很多年以前他骑自行车上学”。考点：many years ago 说过去，go → went。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · many years ago 说过去，go → went。"
+   }
+  },
+  {
+   "id": "g5t2-gr-036",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Many years ago, there ___ forty students in his class.",
+   "options": ["were", "was", "are"],
+   "answer": "were",
+   "explanation": "Many years ago, there were forty students in his class. 意思是“很多年以前，他班上有四十个学生”。考点：forty students 是复数，说过去用 were。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "There was / There were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · There was / There were",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · forty students 是复数，说过去用 were。"
+   }
+  },
+  {
+   "id": "g5t2-gr-037",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It was a funny story. We ___ a lot.",
+   "options": ["laugh", "laughed", "laughs"],
+   "answer": "laughed",
+   "explanation": "It was a funny story. We laughed a lot. 意思是“那是一个好笑的故事，我们笑得很开心”。考点：前一句用 was 说过去，后一句也用过去式 laughed。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · 前一句用 was 说过去，后一句也用过去式 laughed。"
+   }
+  },
+  {
+   "id": "g5t2-gr-038",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "— Who ___ you English? — Ms Smart did.",
+   "options": ["teaches", "teach", "taught"],
+   "answer": "taught",
+   "explanation": "— Who taught you English? — Ms Smart did. 意思是““谁教过你英语？”“斯玛特女士。””。考点：答语用 did，说明问的是过去，用 taught。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · 答语用 did，说明问的是过去，用 taught。"
+   }
+  },
+  {
+   "id": "g5t2-gr-039",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "They ___ letters to their friends last week.",
+   "options": ["write", "writes", "wrote"],
+   "answer": "wrote",
+   "explanation": "They wrote letters to their friends last week. 意思是“上周他们给朋友写了信”。考点：last week 说过去，write → wrote。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · last week 说过去，write → wrote。"
+   }
+  },
+  {
+   "id": "g5t2-gr-040",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "— Was she a teacher? — No, she ___.",
+   "options": ["wasn't", "didn't", "isn't"],
+   "answer": "wasn't",
+   "explanation": "— Was she a teacher? — No, she wasn't. 意思是““她以前是老师吗？”“不是。””。考点：Was …? 的否定回答用 wasn't。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 · Was …? 的否定回答用 wasn't。"
+   }
+  },
+  {
+   "id": "g5t2-gr-041",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "She ___ eggs and sausages for breakfast yesterday.",
+   "options": ["has", "had", "have"],
+   "answer": "had",
+   "explanation": "She had eggs and sausages for breakfast yesterday. 意思是“她昨天早饭吃了鸡蛋和香肠”。考点：yesterday 说过去，have → had。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · yesterday 说过去，have → had。"
+   }
+  },
+  {
+   "id": "g5t2-gr-042",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Sam ___ four hamburgers for lunch yesterday.",
+   "options": ["eats", "ate", "eated"],
+   "answer": "ate",
+   "explanation": "Sam ate four hamburgers for lunch yesterday. 意思是“萨姆昨天午饭吃了四个汉堡包”。考点：eat 的过去式是 ate，不是 eated。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · eat 的过去式是 ate，不是 eated。"
+   }
+  },
+  {
+   "id": "g5t2-gr-043",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "What did you have ___ breakfast?",
+   "options": ["at", "in", "for"],
+   "answer": "for",
+   "explanation": "What did you have for breakfast? 意思是“你早饭吃了什么？”。考点：have … for breakfast 早饭吃……。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · have … for breakfast 早饭吃……。"
+   }
+  },
+  {
+   "id": "g5t2-gr-044",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "What ___ you have for lunch yesterday?",
+   "options": ["did", "do", "does"],
+   "answer": "did",
+   "explanation": "What did you have for lunch yesterday? 意思是“你昨天午饭吃了什么？”。考点：yesterday 说过去，问句用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · yesterday 说过去，问句用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-045",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "I didn't ___ hamburgers.",
+   "options": ["eat", "ate", "eats"],
+   "answer": "eat",
+   "explanation": "I didn't eat hamburgers. 意思是“我没有吃汉堡包”。考点：didn't 后面用动词原形 eat。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "didn't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · didn't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · didn't 后面用动词原形 eat。"
+   }
+  },
+  {
+   "id": "g5t2-gr-046",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Fish and chips ___ a traditional English dish.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "Fish and chips is a traditional English dish. 意思是“炸鱼薯条是一道传统的英国菜”。考点：fish and chips 是一道菜，看作单数，用 is。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · fish and chips 是一道菜，看作单数，用 is。"
+   }
+  },
+  {
+   "id": "g5t2-gr-047",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "I like English food very ___.",
+   "options": ["many", "good", "much"],
+   "answer": "much",
+   "explanation": "I like English food very much. 意思是“我非常喜欢英国食物”。考点：like … very much 非常喜欢……。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · like … very much 非常喜欢……。"
+   }
+  },
+  {
+   "id": "g5t2-gr-048",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Tonight we will ___ Chinese food.",
+   "options": ["had", "has", "have"],
+   "answer": "have",
+   "explanation": "Tonight we will have Chinese food. 意思是“今晚我们要吃中国菜”。考点：will 后面用动词原形 have。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · will 后面用动词原形 have。"
+   }
+  },
+  {
+   "id": "g5t2-gr-049",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "She had three ___ for breakfast.",
+   "options": ["sausages", "sausage", "a sausage"],
+   "answer": "sausages",
+   "explanation": "She had three sausages for breakfast. 意思是“她早饭吃了三根香肠”。考点：three 后面接复数名词：sausages。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · three 后面接复数名词：sausages。"
+   }
+  },
+  {
+   "id": "g5t2-gr-050",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Do you want ___ sandwich?",
+   "options": ["an", "a", "many"],
+   "answer": "a",
+   "explanation": "Do you want a sandwich? 意思是“你想要一个三明治吗？”。考点：sandwich 以辅音音素开头，用 a。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · sandwich 以辅音音素开头，用 a。"
+   }
+  },
+  {
+   "id": "g5t2-gr-051",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Would you like ___ egg?",
+   "options": ["a", "an", "two"],
+   "answer": "an",
+   "explanation": "Would you like an egg? 意思是“你想要一个鸡蛋吗？”。考点：egg 以元音音素开头，用 an。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · egg 以元音音素开头，用 an。"
+   }
+  },
+  {
+   "id": "g5t2-gr-052",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "She ___ noodles for dinner last night.",
+   "options": ["eats", "eat", "ate"],
+   "answer": "ate",
+   "explanation": "She ate noodles for dinner last night. 意思是“她昨天晚饭吃了面条”。考点：last night 说过去，eat → ate。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · last night 说过去，eat → ate。"
+   }
+  },
+  {
+   "id": "g5t2-gr-053",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "— Did Sam eat four hamburgers? — Yes, he ___.",
+   "options": ["did", "does", "was"],
+   "answer": "did",
+   "explanation": "— Did Sam eat four hamburgers? — Yes, he did. 意思是““萨姆吃了四个汉堡包吗？”“是的。””。考点：Did …? 的肯定回答用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · Did …? 的肯定回答用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-054",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "We ___ dumplings at home last Sunday.",
+   "options": ["made", "make", "makes"],
+   "answer": "made",
+   "explanation": "We made dumplings at home last Sunday. 意思是“上周日我们在家包了饺子”。考点：last Sunday 说过去，make → made。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · last Sunday 说过去，make → made。"
+   }
+  },
+  {
+   "id": "g5t2-gr-055",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "My grandma ___ noodles every Sunday.",
+   "options": ["made", "makes", "make"],
+   "answer": "makes",
+   "explanation": "My grandma makes noodles every Sunday. 意思是“我奶奶每个星期天都做面条”。考点：every Sunday 说经常做的事，主语三单，用 makes。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · every Sunday 说经常做的事，主语三单，用 makes。"
+   }
+  },
+  {
+   "id": "g5t2-gr-056",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "There ___ some sausages on the plate.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "There are some sausages on the plate. 意思是“盘子里有一些香肠”。考点：sausages 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "There is / There are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · There is / There are",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · sausages 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-057",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Sam was hungry, ___ he ate four hamburgers.",
+   "options": ["but", "or", "so"],
+   "answer": "so",
+   "explanation": "Sam was hungry, so he ate four hamburgers. 意思是“萨姆饿了，所以他吃了四个汉堡包”。考点：前面是原因，后面是结果，用 so（所以）。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · 前面是原因，后面是结果，用 so（所以）。"
+   }
+  },
+  {
+   "id": "g5t2-gr-058",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "— What's your favourite ___? — Noodles.",
+   "options": ["food", "foods", "colour"],
+   "answer": "food",
+   "explanation": "— What's your favourite food? — Noodles. 意思是““你最喜欢的食物是什么？”“面条。””。考点：答语是面条，问的是 favourite food。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 名词",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · 答语是面条，问的是 favourite food。"
+   }
+  },
+  {
+   "id": "g5t2-gr-059",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "I ___ milk for breakfast yesterday.",
+   "options": ["drink", "drank", "drinks"],
+   "answer": "drank",
+   "explanation": "I drank milk for breakfast yesterday. 意思是“我昨天早饭喝了牛奶”。考点：yesterday 说过去，drink → drank。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · yesterday 说过去，drink → drank。"
+   }
+  },
+  {
+   "id": "g5t2-gr-060",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Lingling ___ like hamburgers.",
+   "options": ["don't", "doesn't", "isn't"],
+   "answer": "doesn't",
+   "explanation": "Lingling doesn't like hamburgers. 意思是“玲玲不喜欢汉堡包”。考点：主语三单的否定句用 doesn't。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "doesn't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · doesn't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 · 主语三单的否定句用 doesn't。"
+   }
+  },
+  {
+   "id": "g5t2-gr-061",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Let's ___ a home library.",
+   "options": ["makes", "made", "make"],
+   "answer": "make",
+   "explanation": "Let's make a home library. 意思是“我们建一个家庭图书馆吧”。考点：Let's 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · Let's 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-062",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "We can ___ information from books and CDs.",
+   "options": ["find", "finds", "found"],
+   "answer": "find",
+   "explanation": "We can find information from books and CDs. 意思是“我们可以从书和光盘里找到信息”。考点：can 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · can 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-063",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Put the books ___ the box, please.",
+   "options": ["in", "of", "for"],
+   "answer": "in",
+   "explanation": "Put the books in the box, please. 意思是“请把书放进盒子里”。考点：in 在……里面：in the box。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · in 在……里面：in the box。"
+   }
+  },
+  {
+   "id": "g5t2-gr-064",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "There ___ lots of CDs in our library.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "There are lots of CDs in our library. 意思是“我们的图书馆里有很多光盘”。考点：lots of CDs 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "There is / There are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · There is / There are",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · lots of CDs 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-065",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "This book is ___ animals.",
+   "options": ["in", "to", "about"],
+   "answer": "about",
+   "explanation": "This book is about animals. 意思是“这本书是关于动物的”。考点：about 关于。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · about 关于。"
+   }
+  },
+  {
+   "id": "g5t2-gr-066",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Can I ___ this book home?",
+   "options": ["takes", "took", "take"],
+   "answer": "take",
+   "explanation": "Can I take this book home? 意思是“我能把这本书带回家吗？”。考点：Can I 后面用动词原形 take。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · Can I 后面用动词原形 take。"
+   }
+  },
+  {
+   "id": "g5t2-gr-067",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Amy ___ sick yesterday.",
+   "options": ["was", "is", "were"],
+   "answer": "was",
+   "explanation": "Amy was sick yesterday. 意思是“埃米昨天生病了”。考点：yesterday 说过去，单数主语用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · yesterday 说过去，单数主语用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-068",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "We ___ a card to our teacher last week.",
+   "options": ["write", "wrote", "writes"],
+   "answer": "wrote",
+   "explanation": "We wrote a card to our teacher last week. 意思是“上周我们给老师写了一张卡片”。考点：last week 说过去，write → wrote。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · last week 说过去，write → wrote。"
+   }
+  },
+  {
+   "id": "g5t2-gr-069",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "These books ___ about China.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "These books are about China. 意思是“这些书是关于中国的”。考点：these books 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · these books 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-070",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "We can use the computer ___ find information.",
+   "options": ["at", "of", "to"],
+   "answer": "to",
+   "explanation": "We can use the computer to find information. 意思是“我们可以用电脑查找信息”。考点：use … to do … 用……来做……。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · use … to do … 用……来做……。"
+   }
+  },
+  {
+   "id": "g5t2-gr-071",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Let's ___ the books here.",
+   "options": ["put", "puts", "putting"],
+   "answer": "put",
+   "explanation": "Let's put the books here. 意思是“我们把书放在这里吧”。考点：Let's 后面用动词原形 put。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · Let's 后面用动词原形 put。"
+   }
+  },
+  {
+   "id": "g5t2-gr-072",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Have you got ___ library card?",
+   "options": ["a", "an", "two"],
+   "answer": "a",
+   "explanation": "Have you got a library card? 意思是“你有借书卡吗？”。考点：library 以辅音音素开头，用 a。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · library 以辅音音素开头，用 a。"
+   }
+  },
+  {
+   "id": "g5t2-gr-073",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "I want to ___ more about animals.",
+   "options": ["found out", "find out", "finds out"],
+   "answer": "find out",
+   "explanation": "I want to find out more about animals. 意思是“我想了解更多关于动物的知识”。考点：want to 后面用动词原形：find out 查明、了解。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "want to + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · want to + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · want to 后面用动词原形：find out 查明、了解。"
+   }
+  },
+  {
+   "id": "g5t2-gr-074",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Where ___ the music CDs?",
+   "options": ["is", "does", "are"],
+   "answer": "are",
+   "explanation": "Where are the music CDs? 意思是“音乐光盘在哪里？”。考点：the music CDs 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · the music CDs 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-075",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "She ___ three books home yesterday.",
+   "options": ["takes", "take", "took"],
+   "answer": "took",
+   "explanation": "She took three books home yesterday. 意思是“她昨天把三本书带回了家”。考点：yesterday 说过去，take → took。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · yesterday 说过去，take → took。"
+   }
+  },
+  {
+   "id": "g5t2-gr-076",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "That's ___ good idea.",
+   "options": ["a", "an", "some"],
+   "answer": "a",
+   "explanation": "That's a good idea. 意思是“那是个好主意”。考点：good 以辅音音素开头，用 a。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · good 以辅音音素开头，用 a。"
+   }
+  },
+  {
+   "id": "g5t2-gr-077",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "We can find information ___ the computer.",
+   "options": ["under", "on", "behind"],
+   "answer": "on",
+   "explanation": "We can find information on the computer. 意思是“我们可以在电脑上查找信息”。考点：on the computer 在电脑上。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · on the computer 在电脑上。"
+   }
+  },
+  {
+   "id": "g5t2-gr-078",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "My sister ___ a library card.",
+   "options": ["have", "has", "having"],
+   "answer": "has",
+   "explanation": "My sister has a library card. 意思是“我姐姐有一张借书卡”。考点：主语是第三人称单数，用 has。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "have / has",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · have / has",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · 主语是第三人称单数，用 has。"
+   }
+  },
+  {
+   "id": "g5t2-gr-079",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Can you help me ___ the books on the desk?",
+   "options": ["puts", "putting", "put"],
+   "answer": "put",
+   "explanation": "Can you help me put the books on the desk? 意思是“你能帮我把书放在书桌上吗？”。考点：help me 后面用动词原形 put。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "help sb. + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · help sb. + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · help me 后面用动词原形 put。"
+   }
+  },
+  {
+   "id": "g5t2-gr-080",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "— Can we find information from CDs? — Yes, we ___.",
+   "options": ["can", "do", "are"],
+   "answer": "can",
+   "explanation": "— Can we find information from CDs? — Yes, we can. 意思是““我们能从光盘里找到信息吗？”“能。””。考点：Can …? 的肯定回答用 can。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · can",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 · Can …? 的肯定回答用 can。"
+   }
+  },
+  {
+   "id": "g5t2-gr-081",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "My old bag is broken, ___ I need a new one.",
+   "options": ["so", "but", "or"],
+   "answer": "so",
+   "explanation": "My old bag is broken, so I need a new one. 意思是“我的旧包坏了，所以我需要一个新的”。考点：前面是原因，后面是结果，用 so（所以）。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · 前面是原因，后面是结果，用 so（所以）。"
+   }
+  },
+  {
+   "id": "g5t2-gr-082",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "My bag ___ broken.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "My bag is broken. 意思是“我的包坏了”。考点：my bag 是单数，用 is。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · my bag 是单数，用 is。"
+   }
+  },
+  {
+   "id": "g5t2-gr-083",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "It ___ got four wheels.",
+   "options": ["have", "is", "has"],
+   "answer": "has",
+   "explanation": "It has got four wheels. 意思是“它有四个轮子”。考点：it 是第三人称单数，用 has got。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · it 是第三人称单数，用 has got。"
+   }
+  },
+  {
+   "id": "g5t2-gr-084",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "This T-shirt is ___ small for me.",
+   "options": ["to", "two", "too"],
+   "answer": "too",
+   "explanation": "This T-shirt is too small for me. 意思是“这件T恤对我来说太小了”。考点：too 太；too small 太小。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "too + 形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · too + 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · too 太；too small 太小。"
+   }
+  },
+  {
+   "id": "g5t2-gr-085",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "These shoes ___ too big for you.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "These shoes are too big for you. 意思是“这双鞋对你来说太大了”。考点：shoes 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · shoes 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-086",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "It's ___ for Grandma.",
+   "options": ["easily", "easy", "ease"],
+   "answer": "easy",
+   "explanation": "It's easy for Grandma. 意思是“这对奶奶来说很容易”。考点：It's 后面接形容词 easy（容易的）。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · It's 后面接形容词 easy（容易的）。"
+   }
+  },
+  {
+   "id": "g5t2-gr-087",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "This box is very heavy. I can't ___ it.",
+   "options": ["carries", "carry", "carried"],
+   "answer": "carry",
+   "explanation": "This box is very heavy. I can't carry it. 意思是“这个箱子很重，我搬不动”。考点：can't 后面用动词原形 carry。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · can't 后面用动词原形 carry。"
+   }
+  },
+  {
+   "id": "g5t2-gr-088",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "— ___ it got wheels? — Yes, it has.",
+   "options": ["Have", "Is", "Has"],
+   "answer": "Has",
+   "explanation": "— Has it got wheels? — Yes, it has. 意思是““它有轮子吗？”“有。””。考点：答语是 it has，问句用 Has。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · 答语是 it has，问句用 Has。"
+   }
+  },
+  {
+   "id": "g5t2-gr-089",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "The black bag is nice. I'll take the black ___.",
+   "options": ["one", "ones", "two"],
+   "answer": "one",
+   "explanation": "The black bag is nice. I'll take the black one. 意思是“那个黑色的包很好看，我要那个黑色的”。考点：one 代替前面说过的单数名词 bag。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "one / ones",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · one / ones",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · one 代替前面说过的单数名词 bag。"
+   }
+  },
+  {
+   "id": "g5t2-gr-090",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "How much ___ this coat?",
+   "options": ["is", "are", "do"],
+   "answer": "is",
+   "explanation": "How much is this coat? 意思是“这件外套多少钱？”。考点：this coat 是单数，用 is。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "How much",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · How much",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · this coat 是单数，用 is。"
+   }
+  },
+  {
+   "id": "g5t2-gr-091",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "How much ___ these shoes?",
+   "options": ["is", "are", "does"],
+   "answer": "are",
+   "explanation": "How much are these shoes? 意思是“这双鞋多少钱？”。考点：these shoes 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "How much",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · How much",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · these shoes 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-092",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "This coat has got two ___.",
+   "options": ["pocket", "a pocket", "pockets"],
+   "answer": "pockets",
+   "explanation": "This coat has got two pockets. 意思是“这件外套有两个口袋”。考点：two 后面接复数名词：pockets。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · two 后面接复数名词：pockets。"
+   }
+  },
+  {
+   "id": "g5t2-gr-093",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Let me ___ you.",
+   "options": ["helps", "helping", "help"],
+   "answer": "help",
+   "explanation": "Let me help you. 意思是“让我帮你吧”。考点：Let me 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "Let me + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · Let me + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · Let me 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-094",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Look at ___ shoes. They are too big.",
+   "options": ["these", "this", "that"],
+   "answer": "these",
+   "explanation": "Look at these shoes. They are too big. 意思是“看看这双鞋，它们太大了”。考点：shoes 是复数，后面又用 They are，所以用 these。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "this / these",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · this / these",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · shoes 是复数，后面又用 They are，所以用 these。"
+   }
+  },
+  {
+   "id": "g5t2-gr-095",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "It's nice. I'll ___ it.",
+   "options": ["took", "take", "takes"],
+   "answer": "take",
+   "explanation": "It's nice. I'll take it. 意思是“它很好，我买了”。考点：I'll = I will，后面用动词原形 take。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · I'll = I will，后面用动词原形 take。"
+   }
+  },
+  {
+   "id": "g5t2-gr-096",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "This bag is ___ light. I like it.",
+   "options": ["many", "very", "much"],
+   "answer": "very",
+   "explanation": "This bag is very light. I like it. 意思是“这个包很轻，我喜欢它”。考点：very 很，修饰形容词 light。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · very 很，修饰形容词 light。"
+   }
+  },
+  {
+   "id": "g5t2-gr-097",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Ms Smart ___ a new bag yesterday.",
+   "options": ["buys", "buy", "bought"],
+   "answer": "bought",
+   "explanation": "Ms Smart bought a new bag yesterday. 意思是“斯玛特女士昨天买了一个新包”。考点：yesterday 说过去，buy → bought。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · yesterday 说过去，buy → bought。"
+   }
+  },
+  {
+   "id": "g5t2-gr-098",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Is it too small ___ you?",
+   "options": ["for", "of", "in"],
+   "answer": "for",
+   "explanation": "Is it too small for you? 意思是“它对你来说太小了吗？”。考点：too … for sb. 对某人来说太……。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · too … for sb. 对某人来说太……。"
+   }
+  },
+  {
+   "id": "g5t2-gr-099",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "My shoes ___ broken.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "My shoes are broken. 意思是“我的鞋子坏了”。考点：shoes 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · shoes 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-100",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "This suitcase is big, ___ it's light.",
+   "options": ["so", "but", "or"],
+   "answer": "but",
+   "explanation": "This suitcase is big, but it's light. 意思是“这个行李箱很大，但是很轻”。考点：前后意思相反（大却轻），用 but（但是）。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 · 前后意思相反（大却轻），用 but（但是）。"
+   }
+  },
+  {
+   "id": "g5t2-gr-101",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "I ___ there last year.",
+   "options": ["go", "goes", "went"],
+   "answer": "went",
+   "explanation": "I went there last year. 意思是“我去年去过那里”。考点：last year 说过去，go → went。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · last year 说过去，go → went。"
+   }
+  },
+  {
+   "id": "g5t2-gr-102",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "She ___ the Tianchi Lake last summer.",
+   "options": ["visits", "visit", "visited"],
+   "answer": "visited",
+   "explanation": "She visited the Tianchi Lake last summer. 意思是“去年夏天她参观了天池”。考点：last summer 说过去，visit → visited。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · last summer 说过去，visit → visited。"
+   }
+  },
+  {
+   "id": "g5t2-gr-103",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Did you ___ to Hainan last year?",
+   "options": ["go", "went", "goes"],
+   "answer": "go",
+   "explanation": "Did you go to Hainan last year? 意思是“你去年去海南了吗？”。考点：Did 后面用动词原形 go。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "did + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · did + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · Did 后面用动词原形 go。"
+   }
+  },
+  {
+   "id": "g5t2-gr-104",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "We ___ lots of photos yesterday.",
+   "options": ["take", "took", "takes"],
+   "answer": "took",
+   "explanation": "We took lots of photos yesterday. 意思是“我们昨天拍了很多照片”。考点：yesterday 说过去，take → took。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · yesterday 说过去，take → took。"
+   }
+  },
+  {
+   "id": "g5t2-gr-105",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "— Did you go to the Great Wall? — No, I ___.",
+   "options": ["don't", "didn't", "wasn't"],
+   "answer": "didn't",
+   "explanation": "— Did you go to the Great Wall? — No, I didn't. 意思是““你去长城了吗？”“没有。””。考点：Did …? 的否定回答用 didn't。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · Did …? 的否定回答用 didn't。"
+   }
+  },
+  {
+   "id": "g5t2-gr-106",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "We saw a lake last week. It ___ very beautiful.",
+   "options": ["is", "were", "was"],
+   "answer": "was",
+   "explanation": "We saw a lake last week. It was very beautiful. 意思是“上周我们看到了一个湖，它非常美”。考点：说过去，单数用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · 说过去，单数用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-107",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "I went there ___ plane.",
+   "options": ["by", "on", "in"],
+   "answer": "by",
+   "explanation": "I went there by plane. 意思是“我是坐飞机去的”。考点：by + 交通工具（不加 a / the）：by plane。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · by + 交通工具（不加 a / the）：by plane。"
+   }
+  },
+  {
+   "id": "g5t2-gr-108",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "We climbed to the ___ of the mountain.",
+   "options": ["top", "tops", "on"],
+   "answer": "top",
+   "explanation": "We climbed to the top of the mountain. 意思是“我们爬到了山顶”。考点：the top of … ……的顶部。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 名词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · the top of … ……的顶部。"
+   }
+  },
+  {
+   "id": "g5t2-gr-109",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Where ___ you go last summer?",
+   "options": ["do", "did", "were"],
+   "answer": "did",
+   "explanation": "Where did you go last summer? 意思是“去年夏天你去了哪里？”。考点：last summer 说过去，问句用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · last summer 说过去，问句用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-110",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "They ___ in Xinjiang last month.",
+   "options": ["was", "are", "were"],
+   "answer": "were",
+   "explanation": "They were in Xinjiang last month. 意思是“上个月他们在新疆”。考点：they 说过去用 were。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · they 说过去用 were。"
+   }
+  },
+  {
+   "id": "g5t2-gr-111",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Last summer she ___ a horse in Xinjiang.",
+   "options": ["rides", "ride", "rode"],
+   "answer": "rode",
+   "explanation": "Last summer she rode a horse in Xinjiang. 意思是“去年夏天她在新疆骑了马”。考点：last summer 说过去，ride → rode。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · last summer 说过去，ride → rode。"
+   }
+  },
+  {
+   "id": "g5t2-gr-112",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "I ___ you a postcard yesterday.",
+   "options": ["sent", "send", "sends"],
+   "answer": "sent",
+   "explanation": "I sent you a postcard yesterday. 意思是“我昨天给你寄了一张明信片”。考点：yesterday 说过去，send → sent。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · yesterday 说过去，send → sent。"
+   }
+  },
+  {
+   "id": "g5t2-gr-113",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "We ___ a good time there last weekend.",
+   "options": ["have", "had", "has"],
+   "answer": "had",
+   "explanation": "We had a good time there last weekend. 意思是“上周末我们在那里玩得很开心”。考点：last weekend 说过去，have → had。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · last weekend 说过去，have → had。"
+   }
+  },
+  {
+   "id": "g5t2-gr-114",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "There ___ lots of mountains in Xinjiang.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "There are lots of mountains in Xinjiang. 意思是“新疆有很多山”。考点：mountains 是复数，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "There is / There are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · There is / There are",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · mountains 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-115",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "I saw ___ island in the sea.",
+   "options": ["a", "many", "an"],
+   "answer": "an",
+   "explanation": "I saw an island in the sea. 意思是“我在海上看到了一座岛”。考点：island 的 s 不发音，以元音音素开头，用 an。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · island 的 s 不发音，以元音音素开头，用 an。"
+   }
+  },
+  {
+   "id": "g5t2-gr-116",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "My uncle ___ in Xinjiang now.",
+   "options": ["lives", "lived", "live"],
+   "answer": "lives",
+   "explanation": "My uncle lives in Xinjiang now. 意思是“我叔叔现在住在新疆”。考点：now 说现在，主语三单，用 lives。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · now 说现在，主语三单，用 lives。"
+   }
+  },
+  {
+   "id": "g5t2-gr-117",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "— What ___ you see there? — I saw the sea.",
+   "options": ["did", "do", "are"],
+   "answer": "did",
+   "explanation": "— What did you see there? — I saw the sea. 意思是““你在那儿看到了什么？”“我看到了大海。””。考点：答语是过去式 saw，问句用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · 答语是过去式 saw，问句用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-118",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "We went there ___ July.",
+   "options": ["on", "in", "at"],
+   "answer": "in",
+   "explanation": "We went there in July. 意思是“我们是七月去的那里”。考点：在某个月份用 in：in July。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · 在某个月份用 in：in July。"
+   }
+  },
+  {
+   "id": "g5t2-gr-119",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "We ___ to the top of the mountain yesterday.",
+   "options": ["climb", "climbs", "climbed"],
+   "answer": "climbed",
+   "explanation": "We climbed to the top of the mountain yesterday. 意思是“昨天我们爬到了山顶”。考点：yesterday 说过去，climb → climbed。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · yesterday 说过去，climb → climbed。"
+   }
+  },
+  {
+   "id": "g5t2-gr-120",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "There ___ lots of people on the Great Wall yesterday.",
+   "options": ["was", "are", "were"],
+   "answer": "were",
+   "explanation": "There were lots of people on the Great Wall yesterday. 意思是“昨天长城上有很多人”。考点：yesterday 说过去，people 是复数，用 were。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "There was / There were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · There was / There were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 · yesterday 说过去，people 是复数，用 were。"
+   }
+  },
+  {
+   "id": "g5t2-gr-121",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "My father ___ to work at eight o'clock every morning.",
+   "options": ["goes", "go", "going"],
+   "answer": "goes",
+   "explanation": "My father goes to work at eight o'clock every morning. 意思是“我爸爸每天早上八点去上班”。考点：every morning 说经常做的事，主语三单，go → goes。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · every morning 说经常做的事，主语三单，go → goes。"
+   }
+  },
+  {
+   "id": "g5t2-gr-122",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "I'll ___ home at seven o'clock.",
+   "options": ["am", "be", "is"],
+   "answer": "be",
+   "explanation": "I'll be home at seven o'clock. 意思是“我七点到家”。考点：will 后面用动词原形 be。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · will 后面用动词原形 be。"
+   }
+  },
+  {
+   "id": "g5t2-gr-123",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She works ___ night.",
+   "options": ["in", "at", "on"],
+   "answer": "at",
+   "explanation": "She works at night. 意思是“她在晚上工作”。考点：at night 在晚上。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · at night 在晚上。"
+   }
+  },
+  {
+   "id": "g5t2-gr-124",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "He goes to work ___ eight o'clock.",
+   "options": ["in", "on", "at"],
+   "answer": "at",
+   "explanation": "He goes to work at eight o'clock. 意思是“他八点去上班”。考点：在几点钟用 at。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · 在几点钟用 at。"
+   }
+  },
+  {
+   "id": "g5t2-gr-125",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "___ you be home late tonight?",
+   "options": ["Will", "Did", "Do"],
+   "answer": "Will",
+   "explanation": "Will you be home late tonight? 意思是“你今晚会晚回家吗？”。考点：后面是 be 和 tonight，说将来，用 Will。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · 后面是 be 和 tonight，说将来，用 Will。"
+   }
+  },
+  {
+   "id": "g5t2-gr-126",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "My mother ___ in a hospital.",
+   "options": ["works", "work", "working"],
+   "answer": "works",
+   "explanation": "My mother works in a hospital. 意思是“我妈妈在医院工作”。考点：主语三单，动词加 s：works。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · 主语三单，动词加 s：works。"
+   }
+  },
+  {
+   "id": "g5t2-gr-127",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "— Does your father work at night? — Yes, he ___.",
+   "options": ["do", "does", "is"],
+   "answer": "does",
+   "explanation": "— Does your father work at night? — Yes, he does. 意思是““你爸爸晚上工作吗？”“是的。””。考点：Does …? 的肯定回答用 does。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · Does …? 的肯定回答用 does。"
+   }
+  },
+  {
+   "id": "g5t2-gr-128",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "My mum doesn't ___ at the weekend.",
+   "options": ["works", "worked", "work"],
+   "answer": "work",
+   "explanation": "My mum doesn't work at the weekend. 意思是“我妈妈周末不工作”。考点：doesn't 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "doesn't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · doesn't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · doesn't 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-129",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "What time ___ your father go to work?",
+   "options": ["do", "is", "does"],
+   "answer": "does",
+   "explanation": "What time does your father go to work? 意思是“你爸爸几点去上班？”。考点：主语 your father 是三单，用 does。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · 主语 your father 是三单，用 does。"
+   }
+  },
+  {
+   "id": "g5t2-gr-130",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "I ___ cook dinner tonight.",
+   "options": ["will", "was", "did"],
+   "answer": "will",
+   "explanation": "I will cook dinner tonight. 意思是“今晚我来做晚饭”。考点：tonight 说将来，用 will + 动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · tonight 说将来，用 will + 动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-131",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She gets up early ___ morning.",
+   "options": ["many", "every", "lots"],
+   "answer": "every",
+   "explanation": "She gets up early every morning. 意思是“她每天早上都起得很早”。考点：every morning 每天早上。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "every",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · every",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · every morning 每天早上。"
+   }
+  },
+  {
+   "id": "g5t2-gr-132",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "He is a taxi ___.",
+   "options": ["drive", "driver", "drives"],
+   "answer": "driver",
+   "explanation": "He is a taxi driver. 意思是“他是一名出租车司机”。考点：a 后面接名词：driver 司机。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 名词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · a 后面接名词：driver 司机。"
+   }
+  },
+  {
+   "id": "g5t2-gr-133",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Tomorrow I will ___ to the park.",
+   "options": ["went", "goes", "go"],
+   "answer": "go",
+   "explanation": "Tomorrow I will go to the park. 意思是“明天我要去公园”。考点：will 后面用动词原形 go。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · will 后面用动词原形 go。"
+   }
+  },
+  {
+   "id": "g5t2-gr-134",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "It's time ___ dinner.",
+   "options": ["for", "to", "at"],
+   "answer": "for",
+   "explanation": "It's time for dinner. 意思是“该吃晚饭了”。考点：It's time for + 名词：该……了。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · It's time for + 名词：该……了。"
+   }
+  },
+  {
+   "id": "g5t2-gr-135",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "My parents ___ very hard.",
+   "options": ["work", "works", "working"],
+   "answer": "work",
+   "explanation": "My parents work very hard. 意思是“我的父母工作很努力”。考点：my parents 是复数，动词用原形 work。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · my parents 是复数，动词用原形 work。"
+   }
+  },
+  {
+   "id": "g5t2-gr-136",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Sam ___ his homework every evening.",
+   "options": ["do", "does", "doing"],
+   "answer": "does",
+   "explanation": "Sam does his homework every evening. 意思是“萨姆每天晚上做作业”。考点：主语三单，do → does。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · 主语三单，do → does。"
+   }
+  },
+  {
+   "id": "g5t2-gr-137",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She ___ home late last night.",
+   "options": ["is", "be", "was"],
+   "answer": "was",
+   "explanation": "She was home late last night. 意思是“她昨晚很晚才到家”。考点：last night 说过去，用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · last night 说过去，用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-138",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "My mother is a nurse. She looks after sick ___.",
+   "options": ["peoples", "a people", "people"],
+   "answer": "people",
+   "explanation": "My mother is a nurse. She looks after sick people. 意思是“我妈妈是护士，她照顾生病的人”。考点：people 本身就是复数，不加 s。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 名词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · people 本身就是复数，不加 s。"
+   }
+  },
+  {
+   "id": "g5t2-gr-139",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "He ___ up at six o'clock every day.",
+   "options": ["gets", "get", "got"],
+   "answer": "gets",
+   "explanation": "He gets up at six o'clock every day. 意思是“他每天六点起床”。考点：every day 说经常做的事，主语三单，get → gets。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · every day 说经常做的事，主语三单，get → gets。"
+   }
+  },
+  {
+   "id": "g5t2-gr-140",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "My father usually ___ to work by bus.",
+   "options": ["go", "goes", "going"],
+   "answer": "goes",
+   "explanation": "My father usually goes to work by bus. 意思是“我爸爸通常坐公交车上班”。考点：usually 说经常做的事，主语三单，go → goes。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "一般现在时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般现在时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 · usually 说经常做的事，主语三单，go → goes。"
+   }
+  },
+  {
+   "id": "g5t2-gr-141",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "— ___ you help me? — Yes, I will.",
+   "options": ["Do", "Will", "Did"],
+   "answer": "Will",
+   "explanation": "— Will you help me? — Yes, I will. 意思是““你能帮我吗？”“好的。””。考点：答语是 I will，问句用 Will。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · 答语是 I will，问句用 Will。"
+   }
+  },
+  {
+   "id": "g5t2-gr-142",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "I ___ a kite yesterday.",
+   "options": ["make", "makes", "made"],
+   "answer": "made",
+   "explanation": "I made a kite yesterday. 意思是“我昨天做了一只风筝”。考点：yesterday 说过去，make → made。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · yesterday 说过去，make → made。"
+   }
+  },
+  {
+   "id": "g5t2-gr-143",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Will you ___ your kite to school tomorrow?",
+   "options": ["take", "took", "takes"],
+   "answer": "take",
+   "explanation": "Will you take your kite to school tomorrow? 意思是“明天你会把风筝带到学校吗？”。考点：will 后面用动词原形 take。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · will 后面用动词原形 take。"
+   }
+  },
+  {
+   "id": "g5t2-gr-144",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "It's ___ dragon kite.",
+   "options": ["a", "an", "two"],
+   "answer": "a",
+   "explanation": "It's a dragon kite. 意思是“这是一只龙形风筝”。考点：dragon 以辅音音素开头，用 a。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · dragon 以辅音音素开头，用 a。"
+   }
+  },
+  {
+   "id": "g5t2-gr-145",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "I will ___ a picture tomorrow.",
+   "options": ["drew", "draw", "draws"],
+   "answer": "draw",
+   "explanation": "I will draw a picture tomorrow. 意思是“明天我要画一幅画”。考点：will 后面用动词原形 draw。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · will 后面用动词原形 draw。"
+   }
+  },
+  {
+   "id": "g5t2-gr-146",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Let's ___ the kite in the park.",
+   "options": ["flies", "flew", "fly"],
+   "answer": "fly",
+   "explanation": "Let's fly the kite in the park. 意思是“我们去公园放风筝吧”。考点：Let's 后面用动词原形 fly。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · Let's 后面用动词原形 fly。"
+   }
+  },
+  {
+   "id": "g5t2-gr-147",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "She ___ a dragon on the paper yesterday.",
+   "options": ["draws", "draw", "drew"],
+   "answer": "drew",
+   "explanation": "She drew a dragon on the paper yesterday. 意思是“她昨天在纸上画了一条龙”。考点：yesterday 说过去，draw → drew。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · yesterday 说过去，draw → drew。"
+   }
+  },
+  {
+   "id": "g5t2-gr-148",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "He will ___ me tomorrow.",
+   "options": ["help", "helps", "helped"],
+   "answer": "help",
+   "explanation": "He will help me tomorrow. 意思是“明天他会帮我”。考点：will 后面用动词原形 help。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · will 后面用动词原形 help。"
+   }
+  },
+  {
+   "id": "g5t2-gr-149",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "First, cut the paper. ___, draw a dragon.",
+   "options": ["When", "Then", "What"],
+   "answer": "Then",
+   "explanation": "First, cut the paper. Then, draw a dragon. 意思是“首先，剪纸。然后，画一条龙”。考点：First … Then … 先……然后……。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "顺序词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 顺序词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · First … Then … 先……然后……。"
+   }
+  },
+  {
+   "id": "g5t2-gr-150",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "— What ___ you make yesterday? — I made a boat.",
+   "options": ["do", "did", "will"],
+   "answer": "did",
+   "explanation": "— What did you make yesterday? — I made a boat. 意思是““你昨天做了什么？”“我做了一只船。””。考点：yesterday 说过去，问句用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · yesterday 说过去，问句用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-151",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Can you help ___?",
+   "options": ["I", "my", "me"],
+   "answer": "me",
+   "explanation": "Can you help me? 意思是“你能帮我吗？”。考点：动词 help 后面用宾格 me。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "人称代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 人称代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · 动词 help 后面用宾格 me。"
+   }
+  },
+  {
+   "id": "g5t2-gr-152",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "I can't find my scissors. Can you help me ___ them?",
+   "options": ["find", "finds", "found"],
+   "answer": "find",
+   "explanation": "I can't find my scissors. Can you help me find them? 意思是“我找不到剪刀了，你能帮我找找吗？”。考点：help me 后面用动词原形 find。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "help sb. + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · help sb. + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · help me 后面用动词原形 find。"
+   }
+  },
+  {
+   "id": "g5t2-gr-153",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "— Will you come to my party tomorrow? — Yes, I ___.",
+   "options": ["will", "do", "am"],
+   "answer": "will",
+   "explanation": "— Will you come to my party tomorrow? — Yes, I will. 意思是““你明天来参加我的聚会吗？”“会的。””。考点：Will you …? 的肯定回答用 will。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · Will you …? 的肯定回答用 will。"
+   }
+  },
+  {
+   "id": "g5t2-gr-154",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "This kite is ___ beautiful.",
+   "options": ["many", "very", "much"],
+   "answer": "very",
+   "explanation": "This kite is very beautiful. 意思是“这只风筝很漂亮”。考点：very 很，修饰形容词 beautiful。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · very 很，修饰形容词 beautiful。"
+   }
+  },
+  {
+   "id": "g5t2-gr-155",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "The kite flew very ___.",
+   "options": ["tall", "big", "high"],
+   "answer": "high",
+   "explanation": "The kite flew very high. 意思是“风筝飞得很高”。考点：飞得高用 high；tall 指人或树高。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "形容词和副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 形容词和副词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · 飞得高用 high；tall 指人或树高。"
+   }
+  },
+  {
+   "id": "g5t2-gr-156",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "My dad and I ___ a robot last Sunday.",
+   "options": ["make", "makes", "made"],
+   "answer": "made",
+   "explanation": "My dad and I made a robot last Sunday. 意思是“上周日我和爸爸做了一个机器人”。考点：last Sunday 说过去，make → made。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · last Sunday 说过去，make → made。"
+   }
+  },
+  {
+   "id": "g5t2-gr-157",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Tomorrow we ___ fly kites.",
+   "options": ["will", "were", "did"],
+   "answer": "will",
+   "explanation": "Tomorrow we will fly kites. 意思是“明天我们要去放风筝”。考点：tomorrow 说将来，用 will + 动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · tomorrow 说将来，用 will + 动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-158",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "This is ___ kite. I made it.",
+   "options": ["me", "my", "I"],
+   "answer": "my",
+   "explanation": "This is my kite. I made it. 意思是“这是我的风筝，是我做的”。考点：名词前用形容词性物主代词 my。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "物主代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 物主代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · 名词前用形容词性物主代词 my。"
+   }
+  },
+  {
+   "id": "g5t2-gr-159",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "We need ___ paper to make a kite.",
+   "options": ["a", "some", "an"],
+   "answer": "some",
+   "explanation": "We need some paper to make a kite. 意思是“我们需要一些纸来做风筝”。考点：paper（纸）不可数，用 some，不用 a / an。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "some",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · some",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · paper（纸）不可数，用 some，不用 a / an。"
+   }
+  },
+  {
+   "id": "g5t2-gr-160",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Look! The kite ___ flying high.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "Look! The kite is flying high. 意思是“看！风筝飞得很高”。考点：the kite 是单数，用 is + 动词 -ing。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 · the kite 是单数，用 is + 动词 -ing。"
+   }
+  },
+  {
+   "id": "g5t2-gr-161",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We ___ a lot at the show yesterday.",
+   "options": ["laughed", "laugh", "laughs"],
+   "answer": "laughed",
+   "explanation": "We laughed a lot at the show yesterday. 意思是“我们昨天看表演时笑得很开心”。考点：yesterday 说过去，laugh → laughed。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · yesterday 说过去，laugh → laughed。"
+   }
+  },
+  {
+   "id": "g5t2-gr-162",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Mum ___ new T-shirts for you last week.",
+   "options": ["bought", "buys", "buyed"],
+   "answer": "bought",
+   "explanation": "Mum bought new T-shirts for you last week. 意思是“上周妈妈给你买了新T恤”。考点：buy 的过去式是 bought，不是 buyed。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · buy 的过去式是 bought，不是 buyed。"
+   }
+  },
+  {
+   "id": "g5t2-gr-163",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Did you ___ a present for Grandma?",
+   "options": ["bought", "buy", "buys"],
+   "answer": "buy",
+   "explanation": "Did you buy a present for Grandma? 意思是“你给奶奶买礼物了吗？”。考点：Did 后面用动词原形 buy。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "did + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · did + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · Did 后面用动词原形 buy。"
+   }
+  },
+  {
+   "id": "g5t2-gr-164",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We ___ a funny film last night.",
+   "options": ["watch", "watches", "watched"],
+   "answer": "watched",
+   "explanation": "We watched a funny film last night. 意思是“我们昨晚看了一部有趣的电影”。考点：last night 说过去，watch → watched。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · last night 说过去，watch → watched。"
+   }
+  },
+  {
+   "id": "g5t2-gr-165",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "They ___ football after school yesterday.",
+   "options": ["play", "plays", "played"],
+   "answer": "played",
+   "explanation": "They played football after school yesterday. 意思是“他们昨天放学后踢了足球”。考点：yesterday 说过去，play → played。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · yesterday 说过去，play → played。"
+   }
+  },
+  {
+   "id": "g5t2-gr-166",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Mum bought new T-shirts ___ you.",
+   "options": ["for", "to", "at"],
+   "answer": "for",
+   "explanation": "Mum bought new T-shirts for you. 意思是“妈妈给你买了新T恤”。考点：buy sth. for sb. 给某人买某物。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · buy sth. for sb. 给某人买某物。"
+   }
+  },
+  {
+   "id": "g5t2-gr-167",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "These shorts ___ for you.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "These shorts are for you. 意思是“这条短裤是给你的”。考点：shorts 总是复数形式，用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · shorts 总是复数形式，用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-168",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We ___ a good time at the party last Sunday.",
+   "options": ["have", "had", "has"],
+   "answer": "had",
+   "explanation": "We had a good time at the party last Sunday. 意思是“上周日我们在聚会上玩得很开心”。考点：last Sunday 说过去，have → had。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · last Sunday 说过去，have → had。"
+   }
+  },
+  {
+   "id": "g5t2-gr-169",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We watched a show. It ___ very funny.",
+   "options": ["were", "be", "was"],
+   "answer": "was",
+   "explanation": "We watched a show. It was very funny. 意思是“我们看了一场表演，它非常有趣”。考点：说过去，it 后面用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · 说过去，it 后面用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-170",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Where ___ you buy this cap yesterday?",
+   "options": ["did", "do", "were"],
+   "answer": "did",
+   "explanation": "Where did you buy this cap yesterday? 意思是“你昨天在哪儿买的这顶帽子？”。考点：yesterday 说过去，问句用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · yesterday 说过去，问句用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-171",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We ___ and danced at the party.",
+   "options": ["sang", "sing", "sings"],
+   "answer": "sang",
+   "explanation": "We sang and danced at the party. 意思是“我们在聚会上唱歌跳舞”。考点：danced 是过去式，前面也用过去式：sing → sang。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · danced 是过去式，前面也用过去式：sing → sang。"
+   }
+  },
+  {
+   "id": "g5t2-gr-172",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "I like these socks. I'll wear ___ tomorrow.",
+   "options": ["it", "them", "they"],
+   "answer": "them",
+   "explanation": "I like these socks. I'll wear them tomorrow. 意思是“我喜欢这双袜子，明天我要穿它们”。考点：socks 是复数，动词后面用 them。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "人称代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 人称代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · socks 是复数，动词后面用 them。"
+   }
+  },
+  {
+   "id": "g5t2-gr-173",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We talked and laughed ___ lot.",
+   "options": ["an", "many", "a"],
+   "answer": "a",
+   "explanation": "We talked and laughed a lot. 意思是“我们聊了很多，笑得很开心”。考点：a lot 很多。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · a lot 很多。"
+   }
+  },
+  {
+   "id": "g5t2-gr-174",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Sam ___ a birthday party last Saturday.",
+   "options": ["has", "have", "had"],
+   "answer": "had",
+   "explanation": "Sam had a birthday party last Saturday. 意思是“萨姆上周六办了一个生日聚会”。考点：last Saturday 说过去，have → had。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · last Saturday 说过去，have → had。"
+   }
+  },
+  {
+   "id": "g5t2-gr-175",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "He ___ his grandparents last weekend.",
+   "options": ["visited", "visits", "visit"],
+   "answer": "visited",
+   "explanation": "He visited his grandparents last weekend. 意思是“上周末他看望了爷爷奶奶”。考点：last weekend 说过去，visit → visited。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · last weekend 说过去，visit → visited。"
+   }
+  },
+  {
+   "id": "g5t2-gr-176",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "I didn't ___ TV last night.",
+   "options": ["watched", "watch", "watches"],
+   "answer": "watch",
+   "explanation": "I didn't watch TV last night. 意思是“我昨晚没有看电视”。考点：didn't 后面用动词原形 watch。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "didn't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · didn't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · didn't 后面用动词原形 watch。"
+   }
+  },
+  {
+   "id": "g5t2-gr-177",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "— Did you like the film? — Yes, I ___.",
+   "options": ["do", "did", "was"],
+   "answer": "did",
+   "explanation": "— Did you like the film? — Yes, I did. 意思是““你喜欢那部电影吗？”“喜欢。””。考点：Did …? 的肯定回答用 did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "一般过去时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 一般过去时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · Did …? 的肯定回答用 did。"
+   }
+  },
+  {
+   "id": "g5t2-gr-178",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Mum bought ___ a new cap.",
+   "options": ["I", "my", "me"],
+   "answer": "me",
+   "explanation": "Mum bought me a new cap. 意思是“妈妈给我买了一顶新帽子”。考点：动词 bought 后面用宾格 me。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "人称代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 人称代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · 动词 bought 后面用宾格 me。"
+   }
+  },
+  {
+   "id": "g5t2-gr-179",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "— What did you buy? — I ___ a cap.",
+   "options": ["bought", "buy", "buys"],
+   "answer": "bought",
+   "explanation": "— What did you buy? — I bought a cap. 意思是““你买了什么？”“我买了一顶帽子。””。考点：问句用 did 问过去，回答用过去式 bought。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · 问句用 did 问过去，回答用过去式 bought。"
+   }
+  },
+  {
+   "id": "g5t2-gr-180",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We ___ to music at the party yesterday.",
+   "options": ["danced", "dance", "dances"],
+   "answer": "danced",
+   "explanation": "We danced to music at the party yesterday. 意思是“我们昨天在聚会上随着音乐跳舞”。考点：yesterday 说过去，dance → danced。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 · yesterday 说过去，dance → danced。"
+   }
+  },
+  {
+   "id": "g5t2-gr-181",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Where ___ you going?",
+   "options": ["do", "are", "did"],
+   "answer": "are",
+   "explanation": "Where are you going? 意思是“你要去哪里？”。考点：going 前面要用 be 动词，you 用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "be going",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · going 前面要用 be 动词，you 用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-182",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I'm going ___ New York.",
+   "options": ["in", "at", "to"],
+   "answer": "to",
+   "explanation": "I'm going to New York. 意思是“我要去纽约”。考点：go to + 地点：去某地。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · go to + 地点：去某地。"
+   }
+  },
+  {
+   "id": "g5t2-gr-183",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I'm ___ New York now.",
+   "options": ["to", "on", "in"],
+   "answer": "in",
+   "explanation": "I'm in New York now. 意思是“我现在在纽约”。考点：在城市里用 in：in New York。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · 在城市里用 in：in New York。"
+   }
+  },
+  {
+   "id": "g5t2-gr-184",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We ___ in New York yesterday.",
+   "options": ["arrived", "arrive", "arrives"],
+   "answer": "arrived",
+   "explanation": "We arrived in New York yesterday. 意思是“我们昨天到达纽约”。考点：yesterday 说过去，arrive → arrived。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · yesterday 说过去，arrive → arrived。"
+   }
+  },
+  {
+   "id": "g5t2-gr-185",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "— ___ you got your passport? — Yes, I have.",
+   "options": ["Has", "Have", "Do"],
+   "answer": "Have",
+   "explanation": "— Have you got your passport? — Yes, I have. 意思是““你带护照了吗？”“带了。””。考点：主语 you 用 Have you got …?",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "have got / has got",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · have got / has got",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · 主语 you 用 Have you got …?"
+   }
+  },
+  {
+   "id": "g5t2-gr-186",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "She is going to ___ to London by plane.",
+   "options": ["goes", "go", "went"],
+   "answer": "go",
+   "explanation": "She is going to go to London by plane. 意思是“她打算坐飞机去伦敦”。考点：be going to 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "be going to + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · be going to 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-187",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Our journey last week ___ very long.",
+   "options": ["is", "were", "was"],
+   "answer": "was",
+   "explanation": "Our journey last week was very long. 意思是“我们上周的旅程很长”。考点：last week 说过去，单数用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · last week 说过去，单数用 was。"
+   }
+  },
+  {
+   "id": "g5t2-gr-188",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "My cousin ___ me at the airport yesterday.",
+   "options": ["met", "meets", "meet"],
+   "answer": "met",
+   "explanation": "My cousin met me at the airport yesterday. 意思是“昨天我表哥在机场接了我”。考点：yesterday 说过去，meet → met。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · yesterday 说过去，meet → met。"
+   }
+  },
+  {
+   "id": "g5t2-gr-189",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "What time ___ the plane leave?",
+   "options": ["does", "do", "is"],
+   "answer": "does",
+   "explanation": "What time does the plane leave? 意思是“飞机几点起飞？”。考点：主语 the plane 是三单，用 does。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "一般现在时问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 一般现在时问句",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · 主语 the plane 是三单，用 does。"
+   }
+  },
+  {
+   "id": "g5t2-gr-190",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Don't ___ your ticket.",
+   "options": ["forgets", "forget", "forgot"],
+   "answer": "forget",
+   "explanation": "Don't forget your ticket. 意思是“别忘了带你的票”。考点：Don't 后面用动词原形。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · Don't 后面用动词原形。"
+   }
+  },
+  {
+   "id": "g5t2-gr-191",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We're going to stay there ___ two weeks.",
+   "options": ["on", "of", "for"],
+   "answer": "for",
+   "explanation": "We're going to stay there for two weeks. 意思是“我们打算在那里待两周”。考点：for + 一段时间：for two weeks。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · for + 一段时间：for two weeks。"
+   }
+  },
+  {
+   "id": "g5t2-gr-192",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I've got ___ passport.",
+   "options": ["me", "I", "my"],
+   "answer": "my",
+   "explanation": "I've got my passport. 意思是“我带着我的护照”。考点：名词前用形容词性物主代词 my。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "物主代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 物主代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · 名词前用形容词性物主代词 my。"
+   }
+  },
+  {
+   "id": "g5t2-gr-193",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We ___ going to the airport now.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "We are going to the airport now. 意思是“我们现在正要去机场”。考点：主语 we 用 are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "be going",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · 主语 we 用 are。"
+   }
+  },
+  {
+   "id": "g5t2-gr-194",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I will ___ you tomorrow.",
+   "options": ["called", "call", "calls"],
+   "answer": "call",
+   "explanation": "I will call you tomorrow. 意思是“我明天给你打电话”。考点：will 后面用动词原形 call。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · will 后面用动词原形 call。"
+   }
+  },
+  {
+   "id": "g5t2-gr-195",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "He ___ to New York last month.",
+   "options": ["goes", "went", "go"],
+   "answer": "went",
+   "explanation": "He went to New York last month. 意思是“他上个月去了纽约”。考点：last month 说过去，go → went。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "不规则过去式",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 不规则过去式",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · last month 说过去，go → went。"
+   }
+  },
+  {
+   "id": "g5t2-gr-196",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Are you ___ a good time in New York?",
+   "options": ["have", "had", "having"],
+   "answer": "having",
+   "explanation": "Are you having a good time in New York? 意思是“你在纽约玩得开心吗？”。考点：Are you 后面用动词 -ing 形式：having。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · Are you 后面用动词 -ing 形式：having。"
+   }
+  },
+  {
+   "id": "g5t2-gr-197",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "New York ___ a big city.",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "New York is a big city. 意思是“纽约是一座大城市”。考点：New York 是单数，用 is。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · New York 是单数，用 is。"
+   }
+  },
+  {
+   "id": "g5t2-gr-198",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Where ___ you yesterday?",
+   "options": ["were", "are", "did"],
+   "answer": "were",
+   "explanation": "Where were you yesterday? 意思是“你昨天在哪里？”。考点：yesterday 说过去，you 用 were。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · yesterday 说过去，you 用 were。"
+   }
+  },
+  {
+   "id": "g5t2-gr-199",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "My cousin is going to ___ me at the airport.",
+   "options": ["met", "meet", "meets"],
+   "answer": "meet",
+   "explanation": "My cousin is going to meet me at the airport. 意思是“我表哥要到机场接我”。考点：be going to 后面用动词原形 meet。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "be going to + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · be going to 后面用动词原形 meet。"
+   }
+  },
+  {
+   "id": "g5t2-gr-200",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "— How ___ the journey? — It was long.",
+   "options": ["is", "did", "was"],
+   "answer": "was",
+   "explanation": "— How was the journey? — It was long. 意思是““旅途怎么样？”“很长。””。考点：答语用 was，问句也用 was。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 · 答语用 was，问句也用 was。"
+   }
+  }
+ ]
+}

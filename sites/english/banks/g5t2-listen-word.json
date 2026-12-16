@@ -1,0 +1,4231 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据五年级下册（外研版三年级起点·新标准，Module 1—10）各模块核心单词和句型自编，非教材原题。", "每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。"]},
+ "draw": {
+  "by": ["unit"],
+  "counts": {"M1": 2, "M2": 2, "M3": 2, "M4": 2, "M5": 2, "M6": 2, "M7": 2, "M8": 2, "M9": 2, "M10": 2}
+ },
+ "ui": {
+  "instruction": "先听录音（可以点“再听一遍”），再选出答案并提交。",
+  "units": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10"],
+  "unitNames": {
+   "M1": "Module 1 · 过去和现在",
+   "M2": "Module 2 · 过去的学习和工作",
+   "M3": "Module 3 · 中西饮食",
+   "M4": "Module 4 · 家庭图书馆",
+   "M5": "Module 5 · 购物和描述物品",
+   "M6": "Module 6 · 旅行见闻",
+   "M7": "Module 7 · 工作和作息时间",
+   "M8": "Module 8 · 动手制作",
+   "M9": "Module 9 · 快乐的经历和礼物",
+   "M10": "Module 10 · 出发去旅行"
+  }
+ },
+ "questions": [
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-television.c678b406.mp3",
+   "audioText": "television",
+   "options": ["radio", "bus", "television", "house"],
+   "answer": "television",
+   "explanation": "录音读的是 television，意思是“电视机”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-001"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-radio.baa2a7b3.mp3",
+   "audioText": "radio",
+   "options": ["television", "radio", "car", "bike"],
+   "answer": "radio",
+   "explanation": "录音读的是 radio，意思是“收音机”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-002"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bus.682c0dbc.mp3",
+   "audioText": "bus",
+   "options": ["car", "bike", "house", "bus"],
+   "answer": "bus",
+   "explanation": "录音读的是 bus，意思是“公共汽车”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-003"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-house.81232e0b.mp3",
+   "audioText": "house",
+   "options": ["field", "bus", "radio", "house"],
+   "answer": "house",
+   "explanation": "录音读的是 house，意思是“房子”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-004"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-field.d5a74460.mp3",
+   "audioText": "field",
+   "options": ["house", "field", "television", "car"],
+   "answer": "field",
+   "explanation": "录音读的是 field，意思是“田地”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-005"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bike.45ab107f.mp3",
+   "audioText": "bike",
+   "options": ["bike", "bus", "car", "radio"],
+   "answer": "bike",
+   "explanation": "录音读的是 bike，意思是“自行车”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-006"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-life.ce743939.mp3",
+   "audioText": "life",
+   "options": ["live", "light", "life", "like"],
+   "answer": "life",
+   "explanation": "录音读的是 life，意思是“生活”。注意和 live、light、like 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-007"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-different.8ed8aace.mp3",
+   "audioText": "different",
+   "options": ["different", "dinner", "doctor", "family"],
+   "answer": "different",
+   "explanation": "录音读的是 different，意思是“不同的”。注意和 dinner、doctor、family 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-008"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-ago.adcd43fd.mp3",
+   "audioText": "ago",
+   "options": ["go", "again", "ago", "egg"],
+   "answer": "ago",
+   "explanation": "录音读的是 ago，意思是“以前”。注意和 go、again、egg 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-009"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-lived.20fa4862.mp3",
+   "audioText": "lived",
+   "options": ["live", "lived", "liked", "loved"],
+   "answer": "lived",
+   "explanation": "录音读的是 lived，意思是“居住（live 的过去式）”。注意和 live、liked、loved 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-010"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-grandchildren.c90e62af.mp3",
+   "audioText": "grandchildren",
+   "options": ["grandma", "grandpa", "children", "grandchildren"],
+   "answer": "grandchildren",
+   "explanation": "录音读的是 grandchildren，意思是“（外）孙子；（外）孙女”。注意和 grandma、grandpa、children 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-011"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-lady.97107692.mp3",
+   "audioText": "lady",
+   "options": ["baby", "lucky", "late", "lady"],
+   "answer": "lady",
+   "explanation": "录音读的是 lady，意思是“女士”。注意和 baby、lucky、late 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-012"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-night.5474a9cd.mp3",
+   "audioText": "night",
+   "options": ["nine", "night", "light", "nice"],
+   "answer": "night",
+   "explanation": "录音读的是 night，意思是“夜晚”。注意和 nine、light、nice 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心单词：life、different、ago、lady、television、radio、grandchildren、programme、change、enough、field、hard、lived、worked。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-013"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-lived-in-a-small-house.0c7ea188.mp3",
+   "audioText": "We lived in a small house.",
+   "options": [
+    "We lived in a small house.",
+    "We live in a small house.",
+    "We lived in a big house.",
+    "We lived in a small room."
+   ],
+   "answer": "We lived in a small house.",
+   "explanation": "录音读的是“We lived in a small house.”，意思是“我们（以前）住在一所小房子里。”。注意听清 lived、small、house。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心句型：We lived in a small house. / Now we live in a big house. / There were lots of people in my family. / There weren't any buses. / She didn't have a television. / Life is very different now. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-014"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-didn-t-have-a-television.b7d9d548.mp3",
+   "audioText": "She didn't have a television.",
+   "options": [
+    "She didn't have a radio.",
+    "She has a television.",
+    "She didn't have a television.",
+    "He didn't have a television."
+   ],
+   "answer": "She didn't have a television.",
+   "explanation": "录音读的是“She didn't have a television.”，意思是“她（那时）没有电视机。”。注意听清 television、didn't、have、She。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心句型：We lived in a small house. / Now we live in a big house. / There were lots of people in my family. / There weren't any buses. / She didn't have a television. / Life is very different now. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-015"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-there-weren-t-any-buses.7ca57ad3.mp3",
+   "audioText": "There weren't any buses.",
+   "options": ["There weren't any buses.", "There weren't any cars.", "There were lots of buses.", "There isn't a bus."],
+   "answer": "There weren't any buses.",
+   "explanation": "录音读的是“There weren't any buses.”，意思是“那时没有公共汽车。”。注意听清 buses、weren't、any。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心句型：We lived in a small house. / Now we live in a big house. / There were lots of people in my family. / There weren't any buses. / She didn't have a television. / Life is very different now. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-016"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-life-is-different-now.a04780b6.mp3",
+   "audioText": "Life is different now.",
+   "options": ["Life was different then.", "Life is good now.", "Life is different now.", "My house is different now."],
+   "answer": "Life is different now.",
+   "explanation": "录音读的是“Life is different now.”，意思是“现在生活不一样了。”。注意听清 is、now、different、Life。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心句型：We lived in a small house. / Now we live in a big house. / There were lots of people in my family. / There weren't any buses. / She didn't have a television. / Life is very different now. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-017"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-there-were-lots-of-people-in-my-family.db9940dc.mp3",
+   "audioText": "There were lots of people in my family.",
+   "options": [
+    "There are lots of people in my family.",
+    "There were lots of people in my family.",
+    "There were lots of people in my house.",
+    "There were three people in my family."
+   ],
+   "answer": "There were lots of people in my family.",
+   "explanation": "录音读的是“There were lots of people in my family.”，意思是“我家（以前）有很多人。”。注意听清 were、family、lots、of。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心句型：We lived in a small house. / Now we live in a big house. / There were lots of people in my family. / There weren't any buses. / She didn't have a television. / Life is very different now. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-018"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-now-we-live-in-a-big-house.406736fd.mp3",
+   "audioText": "Now we live in a big house.",
+   "options": [
+    "Now we live in a small house.",
+    "We lived in a big house.",
+    "Now we live in a big room.",
+    "Now we live in a big house."
+   ],
+   "answer": "Now we live in a big house.",
+   "explanation": "录音读的是“Now we live in a big house.”，意思是“现在我们住在一所大房子里。”。注意听清 big、Now、we、live、house。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心句型：We lived in a small house. / Now we live in a big house. / There were lots of people in my family. / There weren't any buses. / She didn't have a television. / Life is very different now. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-019"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-there-was-only-one-radio.8fbfa0f2.mp3",
+   "audioText": "There was only one radio.",
+   "options": [
+    "There was only one television.",
+    "There is only one radio.",
+    "There were two radios.",
+    "There was only one radio."
+   ],
+   "answer": "There was only one radio.",
+   "explanation": "录音读的是“There was only one radio.”，意思是“那时只有一台收音机。”。注意听清 radio、was、only、one。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1（Unit 1 We lived in a small house. / Unit 2 She didn't have a television.） 核心句型：We lived in a small house. / Now we live in a big house. / There were lots of people in my family. / There weren't any buses. / She didn't have a television. / Life is very different now. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-020"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-teacher.053b9164.mp3",
+   "audioText": "teacher",
+   "options": ["doctor", "teacher", "farmer", "school"],
+   "answer": "teacher",
+   "explanation": "录音读的是 teacher，意思是“老师”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-021"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-doctor.c6963417.mp3",
+   "audioText": "doctor",
+   "options": ["doctor", "teacher", "farmer", "letter"],
+   "answer": "doctor",
+   "explanation": "录音读的是 doctor，意思是“医生”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-022"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-farmer.57018478.mp3",
+   "audioText": "farmer",
+   "options": ["doctor", "teacher", "farmer", "book"],
+   "answer": "farmer",
+   "explanation": "录音读的是 farmer，意思是“农民”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-023"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-letter.edb5b60a.mp3",
+   "audioText": "letter",
+   "options": ["letter", "book", "pen", "school"],
+   "answer": "letter",
+   "explanation": "录音读的是 letter，意思是“信”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-024"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-school.0c19bbc8.mp3",
+   "audioText": "school",
+   "options": ["letter", "teacher", "school", "book"],
+   "answer": "school",
+   "explanation": "录音读的是 school，意思是“学校”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-025"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-book.88e6a378.mp3",
+   "audioText": "book",
+   "options": ["letter", "book", "pen", "school"],
+   "answer": "book",
+   "explanation": "录音读的是 book，意思是“书”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-026"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-learnt.b61688dc.mp3",
+   "audioText": "learnt",
+   "options": ["learn", "lunch", "left", "learnt"],
+   "answer": "learnt",
+   "explanation": "录音读的是 learnt，意思是“学习（learn 的过去式）”。注意和 learn、lunch、left 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-027"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-taught.dad3d063.mp3",
+   "audioText": "taught",
+   "options": ["teach", "talk", "tall", "taught"],
+   "answer": "taught",
+   "explanation": "录音读的是 taught，意思是“教（teach 的过去式）”。注意和 teach、talk、tall 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-028"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-wrote.78c42e2e.mp3",
+   "audioText": "wrote",
+   "options": ["write", "wrote", "road", "right"],
+   "answer": "wrote",
+   "explanation": "录音读的是 wrote，意思是“写（write 的过去式）”。注意和 write、road、right 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-029"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-language.5934d3a8.mp3",
+   "audioText": "language",
+   "options": ["language", "lunch", "orange", "lucky"],
+   "answer": "language",
+   "explanation": "录音读的是 language，意思是“语言”。注意和 lunch、orange、lucky 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-030"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-french.b2ca3c27.mp3",
+   "audioText": "French",
+   "options": ["friend", "Friday", "French", "fridge"],
+   "answer": "French",
+   "explanation": "录音读的是 French，意思是“法语”。注意和 friend、Friday、fridge 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-031"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-english.dec1e9f5.mp3",
+   "audioText": "English",
+   "options": ["English", "England", "Chinese", "eleven"],
+   "answer": "English",
+   "explanation": "录音读的是 English，意思是“英语”。注意和 England、Chinese、eleven 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-032"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-letter.edb5b60a.mp3",
+   "audioText": "letter",
+   "options": ["better", "lesson", "letter", "little"],
+   "answer": "letter",
+   "explanation": "录音读的是 letter，意思是“信”。注意和 better、lesson、little 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心单词：learn—learnt、teach—taught、write—wrote、language、English、Chinese、French、dear、letter、teacher、doctor、farmer、driver、was / were。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-033"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-learnt-english.c69a5255.mp3",
+   "audioText": "She learnt English.",
+   "options": ["She learns English.", "She learnt English.", "She learnt French.", "He learnt English."],
+   "answer": "She learnt English.",
+   "explanation": "录音读的是“She learnt English.”，意思是“她学了英语。”。注意听清 learnt、English、She。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心句型：She learnt English. / Mr Li was a teacher. / He taught Chinese. / Did she learn French? — No, she didn't. / What did he teach? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-034"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-mr-li-was-a-teacher.bf271e14.mp3",
+   "audioText": "Mr Li was a teacher.",
+   "options": ["Mr Li is a teacher.", "Mr Li was a doctor.", "Ms Li was a teacher.", "Mr Li was a teacher."],
+   "answer": "Mr Li was a teacher.",
+   "explanation": "录音读的是“Mr Li was a teacher.”，意思是“李先生以前是一名老师。”。注意听清 was、teacher、Mr。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心句型：She learnt English. / Mr Li was a teacher. / He taught Chinese. / Did she learn French? — No, she didn't. / What did he teach? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-035"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-taught-chinese.a633fb18.mp3",
+   "audioText": "He taught Chinese.",
+   "options": ["He teaches Chinese.", "He taught English.", "She taught Chinese.", "He taught Chinese."],
+   "answer": "He taught Chinese.",
+   "explanation": "录音读的是“He taught Chinese.”，意思是“他（以前）教语文。”。注意听清 taught、Chinese、He。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心句型：She learnt English. / Mr Li was a teacher. / He taught Chinese. / Did she learn French? — No, she didn't. / What did he teach? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-036"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-grandma-wrote-a-letter.c54c7435.mp3",
+   "audioText": "Grandma wrote a letter.",
+   "options": ["Grandma writes a letter.", "Grandma wrote a letter.", "Grandpa wrote a letter.", "Grandma wrote a book."],
+   "answer": "Grandma wrote a letter.",
+   "explanation": "录音读的是“Grandma wrote a letter.”，意思是“奶奶写了一封信。”。注意听清 wrote、Grandma、letter。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心句型：She learnt English. / Mr Li was a teacher. / He taught Chinese. / Did she learn French? — No, she didn't. / What did he teach? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-037"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-did-she-learn-french.46772aec.mp3",
+   "audioText": "Did she learn French?",
+   "options": ["Did she learn French?", "Does she learn French?", "Did she learn English?", "Did he learn French?"],
+   "answer": "Did she learn French?",
+   "explanation": "录音读的是“Did she learn French?”，意思是“她学过法语吗？”。注意听清 Did、French、she。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心句型：She learnt English. / Mr Li was a teacher. / He taught Chinese. / Did she learn French? — No, she didn't. / What did he teach? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-038"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-grandpa-was-a-farmer.ec1c89a1.mp3",
+   "audioText": "My grandpa was a farmer.",
+   "options": ["My grandpa is a farmer.", "My grandpa was a teacher.", "My grandpa was a farmer.", "My grandma was a farmer."],
+   "answer": "My grandpa was a farmer.",
+   "explanation": "录音读的是“My grandpa was a farmer.”，意思是“我爷爷以前是一名农民。”。注意听清 was、farmer、grandpa。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心句型：She learnt English. / Mr Li was a teacher. / He taught Chinese. / Did she learn French? — No, she didn't. / What did he teach? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-039"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-did-he-teach.5169cbc5.mp3",
+   "audioText": "What did he teach?",
+   "options": ["What did he teach?", "What does he teach?", "What did he learn?", "What did she teach?"],
+   "answer": "What did he teach?",
+   "explanation": "录音读的是“What did he teach?”，意思是“他以前教什么？”。注意听清 did、teach、he。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2（Unit 1 She learnt English. / Unit 2 Mr Li was a teacher.） 核心句型：She learnt English. / Mr Li was a teacher. / He taught Chinese. / Did she learn French? — No, she didn't. / What did he teach? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-040"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-egg.8894f677.mp3",
+   "audioText": "egg",
+   "options": ["sausage", "milk", "egg", "noodles"],
+   "answer": "egg",
+   "explanation": "录音读的是 egg，意思是“鸡蛋”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-041"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sausage.2236cf6a.mp3",
+   "audioText": "sausage",
+   "options": ["egg", "sausage", "hamburger", "rice"],
+   "answer": "sausage",
+   "explanation": "录音读的是 sausage，意思是“香肠”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-042"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hamburger.29643365.mp3",
+   "audioText": "hamburger",
+   "options": ["sandwich", "sausage", "dumplings", "hamburger"],
+   "answer": "hamburger",
+   "explanation": "录音读的是 hamburger，意思是“汉堡包”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-043"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sandwich.6c8d2a80.mp3",
+   "audioText": "sandwich",
+   "options": ["hamburger", "egg", "noodles", "sandwich"],
+   "answer": "sandwich",
+   "explanation": "录音读的是 sandwich，意思是“三明治”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-044"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-fish-and-chips.c54b898f.mp3",
+   "audioText": "fish and chips",
+   "options": ["hamburger", "fish and chips", "sandwich", "rice"],
+   "answer": "fish and chips",
+   "explanation": "录音读的是 fish and chips，意思是“炸鱼薯条”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-045"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-noodles.427082d9.mp3",
+   "audioText": "noodles",
+   "options": ["noodles", "rice", "dumplings", "egg"],
+   "answer": "noodles",
+   "explanation": "录音读的是 noodles，意思是“面条”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-046"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-breakfast.2de3927c.mp3",
+   "audioText": "breakfast",
+   "options": ["bread", "brother", "breakfast", "basketball"],
+   "answer": "breakfast",
+   "explanation": "录音读的是 breakfast，意思是“早饭”。注意和 bread、brother、basketball 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-047"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-lunch.e3dea65c.mp3",
+   "audioText": "lunch",
+   "options": ["lunch", "much", "lucky", "look"],
+   "answer": "lunch",
+   "explanation": "录音读的是 lunch，意思是“午饭”。注意和 much、lucky、look 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-048"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sausage.2236cf6a.mp3",
+   "audioText": "sausage",
+   "options": ["sandwich", "sister", "sausage", "sofa"],
+   "answer": "sausage",
+   "explanation": "录音读的是 sausage，意思是“香肠”。注意和 sandwich、sister、sofa 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-049"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sandwich.6c8d2a80.mp3",
+   "audioText": "sandwich",
+   "options": ["sausage", "sandwich", "Sunday", "seven"],
+   "answer": "sandwich",
+   "explanation": "录音读的是 sandwich，意思是“三明治”。注意和 sausage、Sunday、seven 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-050"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-ate.14622b94.mp3",
+   "audioText": "ate",
+   "options": ["eat", "at", "egg", "ate"],
+   "answer": "ate",
+   "explanation": "录音读的是 ate，意思是“吃（eat 的过去式）”。注意和 eat、at、egg 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-051"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hamburger.29643365.mp3",
+   "audioText": "hamburger",
+   "options": ["hungry", "hundred", "happy", "hamburger"],
+   "answer": "hamburger",
+   "explanation": "录音读的是 hamburger，意思是“汉堡包”。注意和 hungry、hundred、happy 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-052"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dinner.471044f9.mp3",
+   "audioText": "dinner",
+   "options": ["winter", "dinner", "dance", "different"],
+   "answer": "dinner",
+   "explanation": "录音读的是 dinner，意思是“晚饭”。注意和 winter、dance、different 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心单词：breakfast、lunch、dinner、egg、sausage、sandwich、hamburger、fish and chips、noodles、dumplings、traditional、dish、tonight、had、ate、made。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-053"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-had-eggs-and-sausages.c30ea798.mp3",
+   "audioText": "She had eggs and sausages.",
+   "options": [
+    "She had eggs and sausages.",
+    "She has eggs and sausages.",
+    "She had eggs and noodles.",
+    "He had eggs and sausages."
+   ],
+   "answer": "She had eggs and sausages.",
+   "explanation": "录音读的是“She had eggs and sausages.”，意思是“她吃了鸡蛋和香肠。”。注意听清 had、sausages、She。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心句型：What did you have for breakfast? / She had eggs and sausages. / Sam ate four hamburgers. / I had noodles for lunch. / Fish and chips is a traditional English dish. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-054"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-sam-ate-four-hamburgers.e79eee15.mp3",
+   "audioText": "Sam ate four hamburgers.",
+   "options": ["Sam ate two hamburgers.", "Sam ate four sandwiches.", "Sam ate four hamburgers.", "Sam eats four hamburgers."],
+   "answer": "Sam ate four hamburgers.",
+   "explanation": "录音读的是“Sam ate four hamburgers.”，意思是“萨姆吃了四个汉堡包。”。注意听清 four、hamburgers、ate。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心句型：What did you have for breakfast? / She had eggs and sausages. / Sam ate four hamburgers. / I had noodles for lunch. / Fish and chips is a traditional English dish. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-055"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-did-you-have-for-breakfast.d6fc9562.mp3",
+   "audioText": "What did you have for breakfast?",
+   "options": [
+    "What did you have for breakfast?",
+    "What did you have for lunch?",
+    "What do you have for breakfast?",
+    "What did you have for dinner?"
+   ],
+   "answer": "What did you have for breakfast?",
+   "explanation": "录音读的是“What did you have for breakfast?”，意思是“你早饭吃了什么？”。注意听清 breakfast、did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心句型：What did you have for breakfast? / She had eggs and sausages. / Sam ate four hamburgers. / I had noodles for lunch. / Fish and chips is a traditional English dish. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-056"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-had-noodles-for-lunch.371b6b1c.mp3",
+   "audioText": "I had noodles for lunch.",
+   "options": ["I had rice for lunch.", "I have noodles for lunch.", "I had noodles for lunch.", "I had noodles for dinner."],
+   "answer": "I had noodles for lunch.",
+   "explanation": "录音读的是“I had noodles for lunch.”，意思是“我午饭吃了面条。”。注意听清 noodles、had、lunch。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心句型：What did you have for breakfast? / She had eggs and sausages. / Sam ate four hamburgers. / I had noodles for lunch. / Fish and chips is a traditional English dish. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-057"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-had-fish-and-chips.b32b0e0f.mp3",
+   "audioText": "We had fish and chips.",
+   "options": ["We had fish and rice.", "We had fish and chips.", "We have fish and chips.", "They had fish and chips."],
+   "answer": "We had fish and chips.",
+   "explanation": "录音读的是“We had fish and chips.”，意思是“我们吃了炸鱼薯条。”。注意听清 chips、had、We。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心句型：What did you have for breakfast? / She had eggs and sausages. / Sam ate four hamburgers. / I had noodles for lunch. / Fish and chips is a traditional English dish. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-058"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-had-a-sandwich-for-lunch.11d751ba.mp3",
+   "audioText": "She had a sandwich for lunch.",
+   "options": [
+    "She had a sandwich for dinner.",
+    "She had a sausage for lunch.",
+    "She has a sandwich for lunch.",
+    "She had a sandwich for lunch."
+   ],
+   "answer": "She had a sandwich for lunch.",
+   "explanation": "录音读的是“She had a sandwich for lunch.”，意思是“她午饭吃了一个三明治。”。注意听清 lunch、sandwich、had。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心句型：What did you have for breakfast? / She had eggs and sausages. / Sam ate four hamburgers. / I had noodles for lunch. / Fish and chips is a traditional English dish. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-059"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-do-you-like-english-food.a89e1869.mp3",
+   "audioText": "Do you like English food?",
+   "options": [
+    "Do you like Chinese food?",
+    "Did you like English food?",
+    "Do you like English books?",
+    "Do you like English food?"
+   ],
+   "answer": "Do you like English food?",
+   "explanation": "录音读的是“Do you like English food?”，意思是“你喜欢英国食物吗？”。注意听清 English、Do、food。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3（Unit 1 She had eggs and sausages. / Unit 2 Sam ate four hamburgers.） 核心句型：What did you have for breakfast? / She had eggs and sausages. / Sam ate four hamburgers. / I had noodles for lunch. / Fish and chips is a traditional English dish. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-060"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-books.20d86368.mp3",
+   "audioText": "books",
+   "options": ["CD", "books", "computer", "map"],
+   "answer": "books",
+   "explanation": "录音读的是 books，意思是“书（很多本）”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-061"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cd.421f8698.mp3",
+   "audioText": "CD",
+   "options": ["CD", "computer", "newspaper", "books"],
+   "answer": "CD",
+   "explanation": "录音读的是 CD，意思是“光盘”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-062"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-computer.4ded65f0.mp3",
+   "audioText": "computer",
+   "options": ["CD", "map", "computer", "box"],
+   "answer": "computer",
+   "explanation": "录音读的是 computer，意思是“电脑”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-063"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-newspaper.38e5e68a.mp3",
+   "audioText": "newspaper",
+   "options": ["newspaper", "books", "map", "computer"],
+   "answer": "newspaper",
+   "explanation": "录音读的是 newspaper，意思是“报纸”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-064"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-map.591a1551.mp3",
+   "audioText": "map",
+   "options": ["newspaper", "box", "map", "CD"],
+   "answer": "map",
+   "explanation": "录音读的是 map，意思是“地图”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-065"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-box.0e2683ce.mp3",
+   "audioText": "box",
+   "options": ["books", "box", "computer", "map"],
+   "answer": "box",
+   "explanation": "录音读的是 box，意思是“盒子”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-066"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-library.8edb49c9.mp3",
+   "audioText": "library",
+   "options": ["lovely", "really", "ruler", "library"],
+   "answer": "library",
+   "explanation": "录音读的是 library，意思是“图书馆”。注意和 lovely、really、ruler 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-067"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-information.201b7622.mp3",
+   "audioText": "information",
+   "options": ["interesting", "animal", "idea", "information"],
+   "answer": "information",
+   "explanation": "录音读的是 information，意思是“信息”。注意和 interesting、animal、idea 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-068"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-idea.4686fc82.mp3",
+   "audioText": "idea",
+   "options": ["dear", "idea", "ear", "ice"],
+   "answer": "idea",
+   "explanation": "录音读的是 idea，意思是“主意”。注意和 dear、ear、ice 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-069"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sick.789c12bb.mp3",
+   "audioText": "sick",
+   "options": ["sick", "six", "sit", "kick"],
+   "answer": "sick",
+   "explanation": "录音读的是 sick，意思是“生病的”。注意和 six、sit、kick 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-070"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-card.b367ec01.mp3",
+   "audioText": "card",
+   "options": ["car", "cat", "card", "hard"],
+   "answer": "card",
+   "explanation": "录音读的是 card，意思是“卡片”。注意和 car、cat、hard 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-071"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-put.88777ea8.mp3",
+   "audioText": "put",
+   "options": ["put", "but", "foot", "pot"],
+   "answer": "put",
+   "explanation": "录音读的是 put，意思是“放”。注意和 but、foot、pot 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-072"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-computer.4ded65f0.mp3",
+   "audioText": "computer",
+   "options": ["camera", "cartoon", "computer", "carrot"],
+   "answer": "computer",
+   "explanation": "录音读的是 computer，意思是“电脑”。注意和 camera、cartoon、carrot 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心单词：library、home library、library card、book、CD、DVD、computer、information、idea、put、sick、card、wrote、find out、newspaper、map。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-073"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-make-a-home-library.9547f155.mp3",
+   "audioText": "Let's make a home library.",
+   "options": [
+    "Let's make a school library.",
+    "Let's make a home library.",
+    "Let's go to the library.",
+    "Let's make a home robot."
+   ],
+   "answer": "Let's make a home library.",
+   "explanation": "录音读的是“Let's make a home library.”，意思是“我们建一个家庭图书馆吧。”。注意听清 home、make、a、library。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心句型：Let's make a home library. / We can find information from books and CDs. / Put the books here, please. / That's a good idea. / This book is about animals. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-074"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-can-find-information-from-books.d76dd48b.mp3",
+   "audioText": "We can find information from books.",
+   "options": [
+    "We can find information from CDs.",
+    "We can find pictures from books.",
+    "We can't find information from books.",
+    "We can find information from books."
+   ],
+   "answer": "We can find information from books.",
+   "explanation": "录音读的是“We can find information from books.”，意思是“我们可以从书里找到信息。”。注意听清 books、information、can。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心句型：Let's make a home library. / We can find information from books and CDs. / Put the books here, please. / That's a good idea. / This book is about animals. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-075"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-put-the-books-here-please.d40c50eb.mp3",
+   "audioText": "Put the books here, please.",
+   "options": [
+    "Put the CDs here, please.",
+    "Put the books there, please.",
+    "Put the pens here, please.",
+    "Put the books here, please."
+   ],
+   "answer": "Put the books here, please.",
+   "explanation": "录音读的是“Put the books here, please.”，意思是“请把书放在这里。”。注意听清 books、here。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心句型：Let's make a home library. / We can find information from books and CDs. / Put the books here, please. / That's a good idea. / This book is about animals. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-076"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-a-good-idea.b5b62c89.mp3",
+   "audioText": "What a good idea!",
+   "options": ["What a good book!", "What a good idea!", "What a big library!", "What a nice day!"],
+   "answer": "What a good idea!",
+   "explanation": "录音读的是“What a good idea!”，意思是“真是个好主意！”。注意听清 idea、good。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心句型：Let's make a home library. / We can find information from books and CDs. / Put the books here, please. / That's a good idea. / This book is about animals. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-077"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-can-i-have-a-library-card.7029de36.mp3",
+   "audioText": "Can I have a library card?",
+   "options": [
+    "Can I have a library card?",
+    "Can I have a birthday card?",
+    "Can I have a library book?",
+    "Can you have a library card?"
+   ],
+   "answer": "Can I have a library card?",
+   "explanation": "录音读的是“Can I have a library card?”，意思是“我能办一张借书卡吗？”。注意听清 library、card、I。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心句型：Let's make a home library. / We can find information from books and CDs. / Put the books here, please. / That's a good idea. / This book is about animals. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-078"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-where-are-the-cds.fcb4e2c9.mp3",
+   "audioText": "Where are the CDs?",
+   "options": ["Where are the books?", "Where is the CD?", "Where are the CDs?", "Where are the maps?"],
+   "answer": "Where are the CDs?",
+   "explanation": "录音读的是“Where are the CDs?”，意思是“光盘在哪里？”。注意听清 CDs、are。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心句型：Let's make a home library. / We can find information from books and CDs. / Put the books here, please. / That's a good idea. / This book is about animals. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-079"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-this-book-is-about-animals.6079bc8b.mp3",
+   "audioText": "This book is about animals.",
+   "options": [
+    "This book is about animals.",
+    "This book is about China.",
+    "This CD is about animals.",
+    "That book is about animals."
+   ],
+   "answer": "This book is about animals.",
+   "explanation": "录音读的是“This book is about animals.”，意思是“这本书是关于动物的。”。注意听清 animals、book、This。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4（Unit 1 Let's make a home library. / Unit 2 We can find information from books and CDs.） 核心句型：Let's make a home library. / We can find information from books and CDs. / Put the books here, please. / That's a good idea. / This book is about animals. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-080"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-suitcase.e4cc7006.mp3",
+   "audioText": "suitcase",
+   "options": ["bag", "box", "suitcase", "hat"],
+   "answer": "suitcase",
+   "explanation": "录音读的是 suitcase，意思是“行李箱”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-081"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-t-shirt.fbbe204f.mp3",
+   "audioText": "T-shirt",
+   "options": ["dress", "T-shirt", "coat", "shoes"],
+   "answer": "T-shirt",
+   "explanation": "录音读的是 T-shirt，意思是“T恤衫”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-082"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dress.bc8a71ba.mp3",
+   "audioText": "dress",
+   "options": ["T-shirt", "coat", "hat", "dress"],
+   "answer": "dress",
+   "explanation": "录音读的是 dress，意思是“连衣裙”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-083"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-coat.a6565eb0.mp3",
+   "audioText": "coat",
+   "options": ["T-shirt", "dress", "shoes", "coat"],
+   "answer": "coat",
+   "explanation": "录音读的是 coat，意思是“外套”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-084"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shoes.5a20144c.mp3",
+   "audioText": "shoes",
+   "options": ["hat", "shoes", "coat", "suitcase"],
+   "answer": "shoes",
+   "explanation": "录音读的是 shoes，意思是“鞋”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-085"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hat.4679c884.mp3",
+   "audioText": "hat",
+   "options": ["hat", "shoes", "dress", "bag"],
+   "answer": "hat",
+   "explanation": "录音读的是 hat，意思是“帽子”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-086"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-light.32b7a29e.mp3",
+   "audioText": "light",
+   "options": ["right", "night", "light", "like"],
+   "answer": "light",
+   "explanation": "录音读的是 light，意思是“轻的”。注意和 right、night、like 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-087"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-heavy.0cb5c66a.mp3",
+   "audioText": "heavy",
+   "options": ["heavy", "happy", "hungry", "every"],
+   "answer": "heavy",
+   "explanation": "录音读的是 heavy，意思是“重的”。注意和 happy、hungry、every 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-088"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-broken.ac052fde.mp3",
+   "audioText": "broken",
+   "options": ["brown", "brother", "broken", "bread"],
+   "answer": "broken",
+   "explanation": "录音读的是 broken，意思是“坏了的”。注意和 brown、brother、bread 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-089"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-wheel.3a18b096.mp3",
+   "audioText": "wheel",
+   "options": ["will", "wheel", "well", "white"],
+   "answer": "wheel",
+   "explanation": "录音读的是 wheel，意思是“轮子”。注意和 will、well、white 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-090"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-easy.cf869286.mp3",
+   "audioText": "easy",
+   "options": ["eat", "busy", "these", "easy"],
+   "answer": "easy",
+   "explanation": "录音读的是 easy，意思是“容易的”。注意和 eat、busy、these 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-091"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-pocket.a47d0a07.mp3",
+   "audioText": "pocket",
+   "options": ["rocket", "picnic", "pencil", "pocket"],
+   "answer": "pocket",
+   "explanation": "录音读的是 pocket，意思是“口袋”。注意和 rocket、picnic、pencil 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-092"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-carry.ba597460.mp3",
+   "audioText": "carry",
+   "options": ["car", "carry", "sorry", "very"],
+   "answer": "carry",
+   "explanation": "录音读的是 carry，意思是“搬；提”。注意和 car、sorry、very 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心单词：light、heavy、big、small、broken、wheel、easy、pocket、bag、suitcase、T-shirt、dress、coat、shoes、hat、too … for …。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-093"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-big-and-light.82a53919.mp3",
+   "audioText": "It's big and light.",
+   "options": ["It's big and light.", "It's big and heavy.", "It's small and light.", "It's big and white."],
+   "answer": "It's big and light.",
+   "explanation": "录音读的是“It's big and light.”，意思是“它又大又轻。”。注意听清 light、big。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心句型：It's big and light. / It's too big for you. / My bag is broken. / It's got four wheels. / It's easy for Grandma. / How much is it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-094"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-too-big-for-you.971aa435.mp3",
+   "audioText": "It's too big for you.",
+   "options": ["It's too small for you.", "It's too big for me.", "It's too big for you.", "It's big for you."],
+   "answer": "It's too big for you.",
+   "explanation": "录音读的是“It's too big for you.”，意思是“它对你来说太大了。”。注意听清 big、you、too。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心句型：It's big and light. / It's too big for you. / My bag is broken. / It's got four wheels. / It's easy for Grandma. / How much is it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-095"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-bag-is-broken.fee018a9.mp3",
+   "audioText": "My bag is broken.",
+   "options": ["My bag is broken.", "My bike is broken.", "My bag is brown.", "Your bag is broken."],
+   "answer": "My bag is broken.",
+   "explanation": "录音读的是“My bag is broken.”，意思是“我的包坏了。”。注意听清 bag、broken、My。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心句型：It's big and light. / It's too big for you. / My bag is broken. / It's got four wheels. / It's easy for Grandma. / How much is it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-096"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-got-four-wheels.7e522127.mp3",
+   "audioText": "It's got four wheels.",
+   "options": ["It's got two wheels.", "It's got four pockets.", "It's got four wheels.", "It's got four windows."],
+   "answer": "It's got four wheels.",
+   "explanation": "录音读的是“It's got four wheels.”，意思是“它有四个轮子。”。注意听清 four、wheels。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心句型：It's big and light. / It's too big for you. / My bag is broken. / It's got four wheels. / It's easy for Grandma. / How much is it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-097"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-easy-for-grandma.4c01424f.mp3",
+   "audioText": "It's easy for Grandma.",
+   "options": ["It's easy for Grandpa.", "It's easy for Grandma.", "It's hard for Grandma.", "It's heavy for Grandma."],
+   "answer": "It's easy for Grandma.",
+   "explanation": "录音读的是“It's easy for Grandma.”，意思是“这对奶奶来说很容易。”。注意听清 Grandma、easy。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心句型：It's big and light. / It's too big for you. / My bag is broken. / It's got four wheels. / It's easy for Grandma. / How much is it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-098"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-this-bag-is-too-heavy.6ee0bb48.mp3",
+   "audioText": "This bag is too heavy.",
+   "options": ["This bag is too big.", "This box is too heavy.", "That bag is too heavy.", "This bag is too heavy."],
+   "answer": "This bag is too heavy.",
+   "explanation": "录音读的是“This bag is too heavy.”，意思是“这个包太重了。”。注意听清 heavy、bag、This。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心句型：It's big and light. / It's too big for you. / My bag is broken. / It's got four wheels. / It's easy for Grandma. / How much is it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-099"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-how-much-is-this-bag.48cdc454.mp3",
+   "audioText": "How much is this bag?",
+   "options": ["How much is this coat?", "How many bags?", "How much is that bag?", "How much is this bag?"],
+   "answer": "How much is this bag?",
+   "explanation": "录音读的是“How much is this bag?”，意思是“这个包多少钱？”。注意听清 bag、much、is、this。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5（Unit 1 It's big and light. / Unit 2 It's too big for you.） 核心句型：It's big and light. / It's too big for you. / My bag is broken. / It's got four wheels. / It's easy for Grandma. / How much is it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-100"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-mountain.2cbb9b2e.mp3",
+   "audioText": "mountain",
+   "options": ["sea", "mountain", "island", "horse"],
+   "answer": "mountain",
+   "explanation": "录音读的是 mountain，意思是“山”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-101"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-lake.869d84cb.mp3",
+   "audioText": "lake",
+   "options": ["lake", "sea", "island", "camera"],
+   "answer": "lake",
+   "explanation": "录音读的是 lake，意思是“湖”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-102"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sea.440a4692.mp3",
+   "audioText": "sea",
+   "options": ["lake", "horse", "sea", "train"],
+   "answer": "sea",
+   "explanation": "录音读的是 sea，意思是“大海”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-103"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-island.52ca9ae5.mp3",
+   "audioText": "island",
+   "options": ["island", "mountain", "camera", "horse"],
+   "answer": "island",
+   "explanation": "录音读的是 island，意思是“岛”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-104"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-camera.32a1a16b.mp3",
+   "audioText": "camera",
+   "options": ["plane", "train", "camera", "horse"],
+   "answer": "camera",
+   "explanation": "录音读的是 camera，意思是“照相机”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-105"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-horse.1645645c.mp3",
+   "audioText": "horse",
+   "options": ["camera", "horse", "mountain", "train"],
+   "answer": "horse",
+   "explanation": "录音读的是 horse，意思是“马”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-106"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-went.799908c2.mp3",
+   "audioText": "went",
+   "options": ["want", "wet", "when", "went"],
+   "answer": "went",
+   "explanation": "录音读的是 went，意思是“去（go 的过去式）”。注意和 want、wet、when 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-107"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-visited.884e6b21.mp3",
+   "audioText": "visited",
+   "options": ["visit", "video", "vegetable", "visited"],
+   "answer": "visited",
+   "explanation": "录音读的是 visited，意思是“参观（visit 的过去式）”。注意和 visit、video、vegetable 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-108"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-island.52ca9ae5.mp3",
+   "audioText": "island",
+   "options": ["I'm", "island", "ice", "idea"],
+   "answer": "island",
+   "explanation": "录音读的是 island，意思是“岛”。注意和 I'm、ice、idea 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-109"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-lake.869d84cb.mp3",
+   "audioText": "lake",
+   "options": ["lake", "like", "cake", "late"],
+   "answer": "lake",
+   "explanation": "录音读的是 lake，意思是“湖”。注意和 like、cake、late 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-110"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-photo.d5a66c7a.mp3",
+   "audioText": "photo",
+   "options": ["phone", "potato", "photo", "foot"],
+   "answer": "photo",
+   "explanation": "录音读的是 photo，意思是“照片”。注意和 phone、potato、foot 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-111"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-took.958ffe04.mp3",
+   "audioText": "took",
+   "options": ["took", "cook", "look", "take"],
+   "answer": "took",
+   "explanation": "录音读的是 took，意思是“拍；带（take 的过去式）”。注意和 cook、look、take 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-112"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-climbed.5cf98d8e.mp3",
+   "audioText": "climbed",
+   "options": ["climb", "cleaned", "climbed", "clapped"],
+   "answer": "climbed",
+   "explanation": "录音读的是 climbed，意思是“爬（climb 的过去式）”。注意和 climb、cleaned、clapped 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心单词：went、visited、took、photo、last year、sea、island、lake、mountain、top、climb、camera、horse、rode、sent、postcard。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-113"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-went-there-last-year.21a863ed.mp3",
+   "audioText": "I went there last year.",
+   "options": ["I went there last week.", "I went there last year.", "I go there every year.", "She went there last year."],
+   "answer": "I went there last year.",
+   "explanation": "录音读的是“I went there last year.”，意思是“我去年去过那儿。”。注意听清 year、went、last、I。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心句型：I went there last year. / Did you go to …? — Yes, I did. / She visited the Tianchi Lake. / We took lots of photos. / Where did you go? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-114"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-visited-the-tianchi-lake.1fcf4ac2.mp3",
+   "audioText": "She visited the Tianchi Lake.",
+   "options": [
+    "She visited the Great Wall.",
+    "He visited the Tianchi Lake.",
+    "She visits the Tianchi Lake.",
+    "She visited the Tianchi Lake."
+   ],
+   "answer": "She visited the Tianchi Lake.",
+   "explanation": "录音读的是“She visited the Tianchi Lake.”，意思是“她参观了天池。”。注意听清 Tianchi、Lake、She、visited。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心句型：I went there last year. / Did you go to …? — Yes, I did. / She visited the Tianchi Lake. / We took lots of photos. / Where did you go? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-115"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-did-you-go-to-hainan.0f95997a.mp3",
+   "audioText": "Did you go to Hainan?",
+   "options": ["Did you go to Xinjiang?", "Do you go to Hainan?", "Did you go to Beijing?", "Did you go to Hainan?"],
+   "answer": "Did you go to Hainan?",
+   "explanation": "录音读的是“Did you go to Hainan?”，意思是“你去过海南吗？”。注意听清 Hainan、Did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心句型：I went there last year. / Did you go to …? — Yes, I did. / She visited the Tianchi Lake. / We took lots of photos. / Where did you go? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-116"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-took-lots-of-photos.871eae0f.mp3",
+   "audioText": "We took lots of photos.",
+   "options": ["We take lots of photos.", "We took lots of photos.", "We took two photos.", "They took lots of photos."],
+   "answer": "We took lots of photos.",
+   "explanation": "录音读的是“We took lots of photos.”，意思是“我们拍了很多照片。”。注意听清 took、lots、of、We。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心句型：I went there last year. / Did you go to …? — Yes, I did. / She visited the Tianchi Lake. / We took lots of photos. / Where did you go? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-117"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-climbed-the-mountain.e264bd7b.mp3",
+   "audioText": "We climbed the mountain.",
+   "options": ["We climbed the mountain.", "We climbed the tree.", "We climb the mountain.", "We saw the mountain."],
+   "answer": "We climbed the mountain.",
+   "explanation": "录音读的是“We climbed the mountain.”，意思是“我们爬了山。”。注意听清 mountain、climbed。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心句型：I went there last year. / Did you go to …? — Yes, I did. / She visited the Tianchi Lake. / We took lots of photos. / Where did you go? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-118"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-lake-was-very-beautiful.d8a641cc.mp3",
+   "audioText": "The lake was very beautiful.",
+   "options": [
+    "The lake is very beautiful.",
+    "The sea was very beautiful.",
+    "The lake was very beautiful.",
+    "The lake was very big."
+   ],
+   "answer": "The lake was very beautiful.",
+   "explanation": "录音读的是“The lake was very beautiful.”，意思是“湖非常美。”。注意听清 was、lake、beautiful。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心句型：I went there last year. / Did you go to …? — Yes, I did. / She visited the Tianchi Lake. / We took lots of photos. / Where did you go? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-119"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-where-did-you-go-last-summer.27bcd2f4.mp3",
+   "audioText": "Where did you go last summer?",
+   "options": [
+    "Where did you go last summer?",
+    "Where did you go last winter?",
+    "Where do you go every summer?",
+    "Where did she go last summer?"
+   ],
+   "answer": "Where did you go last summer?",
+   "explanation": "录音读的是“Where did you go last summer?”，意思是“去年夏天你去了哪里？”。注意听清 summer、did、last、you。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6（Unit 1 I went there last year. / Unit 2 She visited the Tianchi Lake.） 核心句型：I went there last year. / Did you go to …? — Yes, I did. / She visited the Tianchi Lake. / We took lots of photos. / Where did you go? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-120"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-seven-o-clock.c3fdff30.mp3",
+   "audioText": "seven o'clock",
+   "options": ["eight o'clock", "six o'clock", "seven o'clock", "nine o'clock"],
+   "answer": "seven o'clock",
+   "explanation": "录音读的是 seven o'clock，意思是“七点”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-121"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-eight-o-clock.89cc290b.mp3",
+   "audioText": "eight o'clock",
+   "options": ["seven o'clock", "eight o'clock", "nine o'clock", "six o'clock"],
+   "answer": "eight o'clock",
+   "explanation": "录音读的是 eight o'clock，意思是“八点”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-122"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-six-o-clock.c8dec1ee.mp3",
+   "audioText": "six o'clock",
+   "options": ["nine o'clock", "seven o'clock", "eight o'clock", "six o'clock"],
+   "answer": "six o'clock",
+   "explanation": "录音读的是 six o'clock，意思是“六点”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-123"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-taxi.19973889.mp3",
+   "audioText": "taxi",
+   "options": ["bus", "hospital", "nurse", "taxi"],
+   "answer": "taxi",
+   "explanation": "录音读的是 taxi，意思是“出租车”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-124"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hospital.02ff59ba.mp3",
+   "audioText": "hospital",
+   "options": ["school", "hospital", "taxi", "house"],
+   "answer": "hospital",
+   "explanation": "录音读的是 hospital，意思是“医院”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-125"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-nurse.a8bea1cd.mp3",
+   "audioText": "nurse",
+   "options": ["nurse", "farmer", "teacher", "taxi"],
+   "answer": "nurse",
+   "explanation": "录音读的是 nurse，意思是“护士”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-126"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-o-clock.2406a599.mp3",
+   "audioText": "o'clock",
+   "options": ["clock", "lock", "o'clock", "clap"],
+   "answer": "o'clock",
+   "explanation": "录音读的是 o'clock，意思是“……点钟”。注意和 clock、lock、clap 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-127"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-work.db9cc857.mp3",
+   "audioText": "work",
+   "options": ["work", "walk", "word", "worker"],
+   "answer": "work",
+   "explanation": "录音读的是 work，意思是“工作”。注意和 walk、word、worker 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-128"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-early.141b1752.mp3",
+   "audioText": "early",
+   "options": ["ear", "really", "early", "every"],
+   "answer": "early",
+   "explanation": "录音读的是 early，意思是“早”。注意和 ear、really、every 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-129"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-late.9e821994.mp3",
+   "audioText": "late",
+   "options": ["lake", "late", "plate", "eight"],
+   "answer": "late",
+   "explanation": "录音读的是 late，意思是“晚；迟”。注意和 lake、plate、eight 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-130"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-nurse.a8bea1cd.mp3",
+   "audioText": "nurse",
+   "options": ["nose", "horse", "nice", "nurse"],
+   "answer": "nurse",
+   "explanation": "录音读的是 nurse，意思是“护士”。注意和 nose、horse、nice 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-131"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-will.3de55719.mp3",
+   "audioText": "will",
+   "options": ["well", "wheel", "wall", "will"],
+   "answer": "will",
+   "explanation": "录音读的是 will，意思是“将；会”。注意和 well、wheel、wall 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-132"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hospital.02ff59ba.mp3",
+   "audioText": "hospital",
+   "options": ["hotel", "hospital", "horse", "holiday"],
+   "answer": "hospital",
+   "explanation": "录音读的是 hospital，意思是“医院”。注意和 hotel、horse、holiday 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心单词：work、go to work、o'clock、every morning、early、late、night、nurse、hospital、taxi driver、get up、will、be home、cook dinner。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-133"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-father-goes-to-work-at-eight-o-clock.291a60bc.mp3",
+   "audioText": "My father goes to work at eight o'clock.",
+   "options": [
+    "My father goes to work at eight o'clock.",
+    "My father goes to work at seven o'clock.",
+    "My mother goes to work at eight o'clock.",
+    "My father goes to school at eight o'clock."
+   ],
+   "answer": "My father goes to work at eight o'clock.",
+   "explanation": "录音读的是“My father goes to work at eight o'clock.”，意思是“我爸爸八点去上班。”。注意听清 eight、father、work。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心句型：My father goes to work at eight o'clock every morning. / She works at night. / What time does he go to work? / I'll be home at seven o'clock. / Will you be home late? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-134"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-ll-be-home-at-seven-o-clock.b34f93c9.mp3",
+   "audioText": "I'll be home at seven o'clock.",
+   "options": [
+    "I'll be home at eleven o'clock.",
+    "I'll be at school at seven o'clock.",
+    "I'll be home at seven o'clock.",
+    "We'll be home at seven o'clock."
+   ],
+   "answer": "I'll be home at seven o'clock.",
+   "explanation": "录音读的是“I'll be home at seven o'clock.”，意思是“我七点到家。”。注意听清 seven、home、I'll。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心句型：My father goes to work at eight o'clock every morning. / She works at night. / What time does he go to work? / I'll be home at seven o'clock. / Will you be home late? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-135"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-works-at-night.19385a19.mp3",
+   "audioText": "She works at night.",
+   "options": ["She works at night.", "She works in the morning.", "He works at night.", "She walks at night."],
+   "answer": "She works at night.",
+   "explanation": "录音读的是“She works at night.”，意思是“她在晚上工作。”。注意听清 at、night、She、works。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心句型：My father goes to work at eight o'clock every morning. / She works at night. / What time does he go to work? / I'll be home at seven o'clock. / Will you be home late? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-136"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-gets-up-very-early.cd7b159d.mp3",
+   "audioText": "He gets up very early.",
+   "options": ["He gets up very late.", "She gets up very early.", "He gets up very early.", "He goes to bed very early."],
+   "answer": "He gets up very early.",
+   "explanation": "录音读的是“He gets up very early.”，意思是“他起得很早。”。注意听清 early、He、gets、up。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心句型：My father goes to work at eight o'clock every morning. / She works at night. / What time does he go to work? / I'll be home at seven o'clock. / Will you be home late? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-137"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-will-you-be-home-late.40a203dc.mp3",
+   "audioText": "Will you be home late?",
+   "options": ["Will you be home early?", "Will you be home late?", "Will you be at work late?", "Are you home late?"],
+   "answer": "Will you be home late?",
+   "explanation": "录音读的是“Will you be home late?”，意思是“你会晚回家吗？”。注意听清 late、home、Will、be。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心句型：My father goes to work at eight o'clock every morning. / She works at night. / What time does he go to work? / I'll be home at seven o'clock. / Will you be home late? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-138"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-mother-works-in-a-hospital.1fb35d0d.mp3",
+   "audioText": "My mother works in a hospital.",
+   "options": [
+    "My mother works in a school.",
+    "My father works in a hospital.",
+    "My mother worked in a hospital.",
+    "My mother works in a hospital."
+   ],
+   "answer": "My mother works in a hospital.",
+   "explanation": "录音读的是“My mother works in a hospital.”，意思是“我妈妈在医院工作。”。注意听清 hospital、mother、works。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心句型：My father goes to work at eight o'clock every morning. / She works at night. / What time does he go to work? / I'll be home at seven o'clock. / Will you be home late? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-139"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-time-does-your-father-go-to-work.ec2c0dfa.mp3",
+   "audioText": "What time does your father go to work?",
+   "options": [
+    "What time does your mother go to work?",
+    "What time does your father go to bed?",
+    "What time do you go to work?",
+    "What time does your father go to work?"
+   ],
+   "answer": "What time does your father go to work?",
+   "explanation": "录音读的是“What time does your father go to work?”，意思是“你爸爸几点去上班？”。注意听清 father、work、does、your。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7（Unit 1 My father goes to work at eight o'clock every morning. / Unit 2 I'll be home at seven o'clock.） 核心句型：My father goes to work at eight o'clock every morning. / She works at night. / What time does he go to work? / I'll be home at seven o'clock. / Will you be home late? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-140"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-kite.ecfedc2d.mp3",
+   "audioText": "kite",
+   "options": ["bird", "kite", "boat", "paper"],
+   "answer": "kite",
+   "explanation": "录音读的是 kite，意思是“风筝”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-141"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-paper.40a9e518.mp3",
+   "audioText": "paper",
+   "options": ["paper", "scissors", "kite", "robot"],
+   "answer": "paper",
+   "explanation": "录音读的是 paper，意思是“纸”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-142"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-scissors.027d8de3.mp3",
+   "audioText": "scissors",
+   "options": ["paper", "dragon", "scissors", "boat"],
+   "answer": "scissors",
+   "explanation": "录音读的是 scissors，意思是“剪刀”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-143"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dragon.1699176d.mp3",
+   "audioText": "dragon",
+   "options": ["dragon", "bird", "kite", "robot"],
+   "answer": "dragon",
+   "explanation": "录音读的是 dragon，意思是“龙”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-144"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-boat.05e7de19.mp3",
+   "audioText": "boat",
+   "options": ["kite", "robot", "boat", "scissors"],
+   "answer": "boat",
+   "explanation": "录音读的是 boat，意思是“船”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-145"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-robot.26b89531.mp3",
+   "audioText": "robot",
+   "options": ["dragon", "robot", "boat", "paper"],
+   "answer": "robot",
+   "explanation": "录音读的是 robot，意思是“机器人”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-146"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-kite.ecfedc2d.mp3",
+   "audioText": "kite",
+   "options": ["bike", "white", "cat", "kite"],
+   "answer": "kite",
+   "explanation": "录音读的是 kite，意思是“风筝”。注意和 bike、white、cat 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-147"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-made.bc0a1bb6.mp3",
+   "audioText": "made",
+   "options": ["make", "may", "name", "made"],
+   "answer": "made",
+   "explanation": "录音读的是 made，意思是“做（make 的过去式）”。注意和 make、may、name 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-148"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-paper.40a9e518.mp3",
+   "audioText": "paper",
+   "options": ["pencil", "paper", "people", "picture"],
+   "answer": "paper",
+   "explanation": "录音读的是 paper，意思是“纸”。注意和 pencil、people、picture 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-149"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dragon.1699176d.mp3",
+   "audioText": "dragon",
+   "options": ["dragon", "dress", "drink", "orange"],
+   "answer": "dragon",
+   "explanation": "录音读的是 dragon，意思是“龙”。注意和 dress、drink、orange 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-150"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-help.46ed8a15.mp3",
+   "audioText": "help",
+   "options": ["hello", "hat", "help", "yellow"],
+   "answer": "help",
+   "explanation": "录音读的是 help，意思是“帮助”。注意和 hello、hat、yellow 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-151"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-tomorrow.febb8111.mp3",
+   "audioText": "tomorrow",
+   "options": ["tomorrow", "today", "tonight", "together"],
+   "answer": "tomorrow",
+   "explanation": "录音读的是 tomorrow，意思是“明天”。注意和 today、tonight、together 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-152"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-scissors.027d8de3.mp3",
+   "audioText": "scissors",
+   "options": ["sisters", "seasons", "scissors", "sixty"],
+   "answer": "scissors",
+   "explanation": "录音读的是 scissors，意思是“剪刀”。注意和 sisters、seasons、sixty 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心单词：will、help、make—made、kite、dragon、paper、scissors、draw—drew、cut、fly—flew、tomorrow、boat、robot。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-153"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-will-you-help-me.4bdda96d.mp3",
+   "audioText": "Will you help me?",
+   "options": ["Will you help her?", "Will you help me?", "Can I help you?", "Will you call me?"],
+   "answer": "Will you help me?",
+   "explanation": "录音读的是“Will you help me?”，意思是“你能帮我吗？”。注意听清 me、Will、help。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心句型：Will you help me? — Yes, I will. / I made a kite. / It's a dragon kite. / Will you take it to school tomorrow? / First … Then … 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-154"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-made-a-kite.3282c8c5.mp3",
+   "audioText": "I made a kite.",
+   "options": ["I made a cake.", "I make a kite.", "He made a kite.", "I made a kite."],
+   "answer": "I made a kite.",
+   "explanation": "录音读的是“I made a kite.”，意思是“我做了一只风筝。”。注意听清 kite、made、I。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心句型：Will you help me? — Yes, I will. / I made a kite. / It's a dragon kite. / Will you take it to school tomorrow? / First … Then … 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-155"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-a-dragon-kite.062c97d8.mp3",
+   "audioText": "It's a dragon kite.",
+   "options": ["It's a bird kite.", "It's a fish kite.", "It's a dragon boat.", "It's a dragon kite."],
+   "answer": "It's a dragon kite.",
+   "explanation": "录音读的是“It's a dragon kite.”，意思是“这是一只龙形风筝。”。注意听清 dragon、kite。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心句型：Will you help me? — Yes, I will. / I made a kite. / It's a dragon kite. / Will you take it to school tomorrow? / First … Then … 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-156"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-will-draw-a-picture.9716ec76.mp3",
+   "audioText": "I will draw a picture.",
+   "options": ["I will draw a dragon.", "I will draw a picture.", "I drew a picture.", "I will paint a picture."],
+   "answer": "I will draw a picture.",
+   "explanation": "录音读的是“I will draw a picture.”，意思是“我要画一幅画。”。注意听清 picture、will、draw。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心句型：Will you help me? — Yes, I will. / I made a kite. / It's a dragon kite. / Will you take it to school tomorrow? / First … Then … 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-157"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-will-you-fly-the-kite-tomorrow.589d6cff.mp3",
+   "audioText": "Will you fly the kite tomorrow?",
+   "options": [
+    "Will you fly the kite tomorrow?",
+    "Will you fly the kite today?",
+    "Did you fly the kite yesterday?",
+    "Will you make the kite tomorrow?"
+   ],
+   "answer": "Will you fly the kite tomorrow?",
+   "explanation": "录音读的是“Will you fly the kite tomorrow?”，意思是“你明天会去放风筝吗？”。注意听清 tomorrow、Will、fly。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心句型：Will you help me? — Yes, I will. / I made a kite. / It's a dragon kite. / Will you take it to school tomorrow? / First … Then … 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-158"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-need-some-paper.7782bf97.mp3",
+   "audioText": "We need some paper.",
+   "options": ["We need some scissors.", "We need some water.", "We need some paper.", "I need some paper."],
+   "answer": "We need some paper.",
+   "explanation": "录音读的是“We need some paper.”，意思是“我们需要一些纸。”。注意听清 paper、We。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心句型：Will you help me? — Yes, I will. / I made a kite. / It's a dragon kite. / Will you take it to school tomorrow? / First … Then … 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-159"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-first-draw-a-dragon.2a3fa40b.mp3",
+   "audioText": "First, draw a dragon.",
+   "options": ["First, draw a dragon.", "First, cut the paper.", "Then, draw a dragon.", "First, draw a bird."],
+   "answer": "First, draw a dragon.",
+   "explanation": "录音读的是“First, draw a dragon.”，意思是“首先，画一条龙。”。注意听清 draw、a、dragon、First。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8（Unit 1 Will you help me? / Unit 2 I made a kite.） 核心句型：Will you help me? — Yes, I will. / I made a kite. / It's a dragon kite. / Will you take it to school tomorrow? / First … Then … 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-160"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shorts.82f57849.mp3",
+   "audioText": "shorts",
+   "options": ["T-shirt", "socks", "shorts", "cap"],
+   "answer": "shorts",
+   "explanation": "录音读的是 shorts，意思是“短裤”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-161"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-socks.f7231286.mp3",
+   "audioText": "socks",
+   "options": ["shorts", "socks", "shoes", "cap"],
+   "answer": "socks",
+   "explanation": "录音读的是 socks，意思是“袜子”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-162"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cap.8269640c.mp3",
+   "audioText": "cap",
+   "options": ["socks", "T-shirt", "cake", "cap"],
+   "answer": "cap",
+   "explanation": "录音读的是 cap，意思是“鸭舌帽”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-163"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-t-shirt.fbbe204f.mp3",
+   "audioText": "T-shirt",
+   "options": ["shorts", "cap", "socks", "T-shirt"],
+   "answer": "T-shirt",
+   "explanation": "录音读的是 T-shirt，意思是“T恤衫”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-164"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-balloon.4fc27d6c.mp3",
+   "audioText": "balloon",
+   "options": ["cake", "balloon", "cap", "socks"],
+   "answer": "balloon",
+   "explanation": "录音读的是 balloon，意思是“气球”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-165"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cake.9b725798.mp3",
+   "audioText": "cake",
+   "options": ["cake", "balloon", "shorts", "T-shirt"],
+   "answer": "cake",
+   "explanation": "录音读的是 cake，意思是“蛋糕”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-166"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-laughed.4d317cd5.mp3",
+   "audioText": "laughed",
+   "options": ["laugh", "left", "laughed", "lift"],
+   "answer": "laughed",
+   "explanation": "录音读的是 laughed，意思是“笑（laugh 的过去式）”。注意和 laugh、left、lift 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-167"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-bought.89c465e8.mp3",
+   "audioText": "bought",
+   "options": ["bought", "about", "boat", "both"],
+   "answer": "bought",
+   "explanation": "录音读的是 bought，意思是“买（buy 的过去式）”。注意和 about、boat、both 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-168"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-watched.54e7466d.mp3",
+   "audioText": "watched",
+   "options": ["watch", "wash", "watched", "washed"],
+   "answer": "watched",
+   "explanation": "录音读的是 watched，意思是“看（watch 的过去式）”。注意和 watch、wash、washed 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-169"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-funny.a0b7d451.mp3",
+   "audioText": "funny",
+   "options": ["money", "funny", "sunny", "fun"],
+   "answer": "funny",
+   "explanation": "录音读的是 funny，意思是“有趣的；好笑的”。注意和 money、sunny、fun 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-170"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-shorts.82f57849.mp3",
+   "audioText": "shorts",
+   "options": ["shirts", "sports", "shoes", "shorts"],
+   "answer": "shorts",
+   "explanation": "录音读的是 shorts，意思是“短裤”。注意和 shirts、sports、shoes 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-171"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-played.3625928c.mp3",
+   "audioText": "played",
+   "options": ["play", "plate", "plane", "played"],
+   "answer": "played",
+   "explanation": "录音读的是 played，意思是“玩（play 的过去式）”。注意和 play、plate、plane 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-172"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-party.2b95f4ea.mp3",
+   "audioText": "party",
+   "options": ["park", "party", "past", "pet"],
+   "answer": "party",
+   "explanation": "录音读的是 party，意思是“聚会”。注意和 park、past、pet 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心单词：laugh—laughed、a lot、watch—watched、play—played、funny、show、party、buy—bought、T-shirt、shorts、socks、cap、present、had a good time。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-173"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-laughed-a-lot.0bcce9a9.mp3",
+   "audioText": "We laughed a lot.",
+   "options": ["We laughed a lot.", "We laugh a lot.", "We learnt a lot.", "We talked a lot."],
+   "answer": "We laughed a lot.",
+   "explanation": "录音读的是“We laughed a lot.”，意思是“我们笑得很开心。”。注意听清 laughed。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心句型：We laughed a lot. / We watched a funny show. / Mum bought new T-shirts for you. / Did you have a good time? / Where did you buy it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-174"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-mum-bought-new-t-shirts-for-you.36a2b059.mp3",
+   "audioText": "Mum bought new T-shirts for you.",
+   "options": [
+    "Mum bought new shorts for you.",
+    "Mum bought new T-shirts for me.",
+    "Mum bought new T-shirts for you.",
+    "Dad bought new T-shirts for you."
+   ],
+   "answer": "Mum bought new T-shirts for you.",
+   "explanation": "录音读的是“Mum bought new T-shirts for you.”，意思是“妈妈给你买了新T恤。”。注意听清 T、shirts、you、Mum。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心句型：We laughed a lot. / We watched a funny show. / Mum bought new T-shirts for you. / Did you have a good time? / Where did you buy it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-175"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-watched-a-funny-show.c9accfdf.mp3",
+   "audioText": "We watched a funny show.",
+   "options": ["We watched a funny show.", "We watched a funny film.", "We watch a funny show.", "We watched a long show."],
+   "answer": "We watched a funny show.",
+   "explanation": "录音读的是“We watched a funny show.”，意思是“我们看了一场有趣的表演。”。注意听清 show、watched、funny。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心句型：We laughed a lot. / We watched a funny show. / Mum bought new T-shirts for you. / Did you have a good time? / Where did you buy it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-176"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-bought-a-cap-for-my-brother.f6c5998a.mp3",
+   "audioText": "I bought a cap for my brother.",
+   "options": [
+    "I bought a cake for my brother.",
+    "I bought a cap for my sister.",
+    "I bought a cap for my brother.",
+    "I buy a cap for my brother."
+   ],
+   "answer": "I bought a cap for my brother.",
+   "explanation": "录音读的是“I bought a cap for my brother.”，意思是“我给弟弟买了一顶帽子。”。注意听清 cap、brother、bought。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心句型：We laughed a lot. / We watched a funny show. / Mum bought new T-shirts for you. / Did you have a good time? / Where did you buy it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-177"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-they-played-football-in-the-park.8cafb267.mp3",
+   "audioText": "They played football in the park.",
+   "options": [
+    "They played basketball in the park.",
+    "They played football in the park.",
+    "They play football in the park.",
+    "We played football in the park."
+   ],
+   "answer": "They played football in the park.",
+   "explanation": "录音读的是“They played football in the park.”，意思是“他们在公园踢了足球。”。注意听清 football、played、They。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心句型：We laughed a lot. / We watched a funny show. / Mum bought new T-shirts for you. / Did you have a good time? / Where did you buy it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-178"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-where-did-you-buy-it.8a2845f8.mp3",
+   "audioText": "Where did you buy it?",
+   "options": ["When did you buy it?", "Where did you find it?", "Where do you buy it?", "Where did you buy it?"],
+   "answer": "Where did you buy it?",
+   "explanation": "录音读的是“Where did you buy it?”，意思是“你在哪里买的它？”。注意听清 Where、buy、did。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心句型：We laughed a lot. / We watched a funny show. / Mum bought new T-shirts for you. / Did you have a good time? / Where did you buy it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-179"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-did-you-have-a-good-time.d7bc5cc8.mp3",
+   "audioText": "Did you have a good time?",
+   "options": ["Did you have a good day?", "Do you have a good time?", "Did she have a good time?", "Did you have a good time?"],
+   "answer": "Did you have a good time?",
+   "explanation": "录音读的是“Did you have a good time?”，意思是“你玩得开心吗？”。注意听清 time、Did、you。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9（Unit 1 We laughed a lot. / Unit 2 Mum bought new T-shirts for you.） 核心句型：We laughed a lot. / We watched a funny show. / Mum bought new T-shirts for you. / Did you have a good time? / Where did you buy it? 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-180"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plane.07ea6e17.mp3",
+   "audioText": "plane",
+   "options": ["taxi", "plane", "bus", "ticket"],
+   "answer": "plane",
+   "explanation": "录音读的是 plane，意思是“飞机”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-181"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-ticket.51efb289.mp3",
+   "audioText": "ticket",
+   "options": ["ticket", "phone", "map", "plane"],
+   "answer": "ticket",
+   "explanation": "录音读的是 ticket，意思是“票”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-182"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-suitcase.e4cc7006.mp3",
+   "audioText": "suitcase",
+   "options": ["phone", "ticket", "suitcase", "map"],
+   "answer": "suitcase",
+   "explanation": "录音读的是 suitcase，意思是“行李箱”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-183"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-phone.5f94e933.mp3",
+   "audioText": "phone",
+   "options": ["phone", "map", "ticket", "taxi"],
+   "answer": "phone",
+   "explanation": "录音读的是 phone，意思是“电话”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-184"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-map.591a1551.mp3",
+   "audioText": "map",
+   "options": ["ticket", "phone", "map", "suitcase"],
+   "answer": "map",
+   "explanation": "录音读的是 map，意思是“地图”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-185"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-new-york.7444fcdf.mp3",
+   "audioText": "New York",
+   "options": ["plane", "New York", "map", "taxi"],
+   "answer": "New York",
+   "explanation": "录音读的是 New York，意思是“纽约”。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t2-lw-186"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-airport.59f4252d.mp3",
+   "audioText": "airport",
+   "options": ["hair", "sport", "park", "airport"],
+   "answer": "airport",
+   "explanation": "录音读的是 airport，意思是“机场”。注意和 hair、sport、park 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-187"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-passport.f1fc5dc3.mp3",
+   "audioText": "passport",
+   "options": ["sport", "pass", "park", "passport"],
+   "answer": "passport",
+   "explanation": "录音读的是 passport，意思是“护照”。注意和 sport、pass、park 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-188"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-ticket.51efb289.mp3",
+   "audioText": "ticket",
+   "options": ["pocket", "ticket", "chicken", "kitchen"],
+   "answer": "ticket",
+   "explanation": "录音读的是 ticket，意思是“票”。注意和 pocket、chicken、kitchen 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-189"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-going.ea2423ad.mp3",
+   "audioText": "going",
+   "options": ["going", "go", "goes", "went"],
+   "answer": "going",
+   "explanation": "录音读的是 going，意思是“去（go 的 -ing 形式）”。注意和 go、goes、went 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-190"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-journey.120d5a2b.mp3",
+   "audioText": "journey",
+   "options": ["July", "jacket", "journey", "juice"],
+   "answer": "journey",
+   "explanation": "录音读的是 journey，意思是“旅程”。注意和 July、jacket、juice 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-191"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-arrived.fc0898d4.mp3",
+   "audioText": "arrived",
+   "options": ["arrived", "arrive", "drive", "rained"],
+   "answer": "arrived",
+   "explanation": "录音读的是 arrived，意思是“到达（arrive 的过去式）”。注意和 arrive、drive、rained 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-192"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cousin.75c7aae5.mp3",
+   "audioText": "cousin",
+   "options": ["cooking", "kitchen", "cousin", "dozen"],
+   "answer": "cousin",
+   "explanation": "录音读的是 cousin，意思是“堂（表）兄弟姐妹”。注意和 cooking、kitchen、dozen 区分。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心单词：airport、passport、ticket、plane、journey、arrive—arrived、meet—met、cousin、New York、city、going to、stay、miss、phone。听音辨词、听音选图是模块听力第一大题。"
+   },
+   "id": "g5t2-lw-193"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-where-are-you-going.9e3859a5.mp3",
+   "audioText": "Where are you going?",
+   "options": ["Where are you from?", "Where are you going?", "Where did you go?", "What are you doing?"],
+   "answer": "Where are you going?",
+   "explanation": "录音读的是“Where are you going?”，意思是“你要去哪里？”。注意听清 going、are、Where。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心句型：Where are you going? — I'm going to New York. / Have you got your passport? / I'm in New York now. / We arrived at the airport. / The journey was very long. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-194"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-m-going-to-new-york.2bfacfe6.mp3",
+   "audioText": "I'm going to New York.",
+   "options": ["I'm going to London.", "I went to New York.", "She's going to New York.", "I'm going to New York."],
+   "answer": "I'm going to New York.",
+   "explanation": "录音读的是“I'm going to New York.”，意思是“我要去纽约。”。注意听清 New、York、I'm、going。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心句型：Where are you going? — I'm going to New York. / Have you got your passport? / I'm in New York now. / We arrived at the airport. / The journey was very long. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-195"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-m-in-new-york-now.0e89eb35.mp3",
+   "audioText": "I'm in New York now.",
+   "options": ["I'm in London now.", "I was in New York.", "We're in New York now.", "I'm in New York now."],
+   "answer": "I'm in New York now.",
+   "explanation": "录音读的是“I'm in New York now.”，意思是“我现在在纽约。”。注意听清 New、York、I'm、now。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心句型：Where are you going? — I'm going to New York. / Have you got your passport? / I'm in New York now. / We arrived at the airport. / The journey was very long. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-196"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-have-you-got-your-passport.dad70cb8.mp3",
+   "audioText": "Have you got your passport?",
+   "options": [
+    "Have you got your ticket?",
+    "Have you got your passport?",
+    "Has she got her passport?",
+    "Have you got your phone?"
+   ],
+   "answer": "Have you got your passport?",
+   "explanation": "录音读的是“Have you got your passport?”，意思是“你带护照了吗？”。注意听清 passport、Have、you、your。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心句型：Where are you going? — I'm going to New York. / Have you got your passport? / I'm in New York now. / We arrived at the airport. / The journey was very long. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-197"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-arrived-at-the-airport.1ca797c0.mp3",
+   "audioText": "We arrived at the airport.",
+   "options": [
+    "We arrived at the airport.",
+    "We arrived at the station.",
+    "We arrive at the airport.",
+    "They arrived at the airport."
+   ],
+   "answer": "We arrived at the airport.",
+   "explanation": "录音读的是“We arrived at the airport.”，意思是“我们到达了机场。”。注意听清 airport、arrived、We。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心句型：Where are you going? — I'm going to New York. / Have you got your passport? / I'm in New York now. / We arrived at the airport. / The journey was very long. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-198"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-journey-was-very-long.4d7a2581.mp3",
+   "audioText": "The journey was very long.",
+   "options": [
+    "The journey was very short.",
+    "The journey is very long.",
+    "The journey was very long.",
+    "The plane was very big."
+   ],
+   "answer": "The journey was very long.",
+   "explanation": "录音读的是“The journey was very long.”，意思是“旅程很长。”。注意听清 long、was、journey。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心句型：Where are you going? — I'm going to New York. / Have you got your passport? / I'm in New York now. / We arrived at the airport. / The journey was very long. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-199"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-cousin-met-me-at-the-airport.61498b3e.mp3",
+   "audioText": "My cousin met me at the airport.",
+   "options": [
+    "My cousin met me at the airport.",
+    "My cousin met me at the station.",
+    "My uncle met me at the airport.",
+    "My cousin meets me at the airport."
+   ],
+   "answer": "My cousin met me at the airport.",
+   "explanation": "录音读的是“My cousin met me at the airport.”，意思是“我表哥在机场接了我。”。注意听清 airport、cousin、met。",
+   "source": {
+    "book": "五年级下册英语（单元知识点）",
+    "unit": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.）",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10（Unit 1 Where are you going? / Unit 2 I'm in New York now.） 核心句型：Where are you going? — I'm going to New York. / Have you got your passport? / I'm in New York now. / We arrived at the airport. / The journey was very long. 听音选句要听清动词的形式（现在还是过去）和关键的名词。"
+   },
+   "id": "g5t2-lw-200"
+  }
+ ]
+}

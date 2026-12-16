@@ -1,0 +1,3270 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据四年级下册各单元核心单词和句型自编，非教材原题。", "每题考一个简单语法点，只有一个选项正确；正确选项在 A、B、C 中轮换。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "读句子，找出填进横线最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 People at work · 职业",
+   "U2": "Unit 2 How do you feel today? · 感受",
+   "U3": "Unit 3 Everyone's got talent! · 才艺",
+   "U4": "Unit 4 Plant life · 植物",
+   "U5": "Unit 5 School activities · 校园活动",
+   "U6": "Unit 6 Cool clothes · 服装"
+  }
+ },
+ "questions": [
+  {
+   "id": "g4t2-gr-001",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What ___ he do?",
+   "options": ["does", "do", "is"],
+   "answer": "does",
+   "explanation": "What does he do? 意思是“他是做什么工作的”。考点：I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "do 和 does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · do 和 does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?"
+   }
+  },
+  {
+   "id": "g4t2-gr-002",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Where ___ your mum work?",
+   "options": ["do", "is", "does"],
+   "answer": "does",
+   "explanation": "Where does your mum work? 意思是“你妈妈在哪里工作”。考点：I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "do 和 does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · do 和 does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?"
+   }
+  },
+  {
+   "id": "g4t2-gr-003",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What does your uncle ___?",
+   "options": ["does", "do", "is"],
+   "answer": "do",
+   "explanation": "What does your uncle do? 意思是“你叔叔是做什么工作的”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-004",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Where ___ they work?",
+   "options": ["do", "does", "is"],
+   "answer": "do",
+   "explanation": "Where do they work? 意思是“他们在哪里工作”。考点：I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "do 和 does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · do 和 does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?"
+   }
+  },
+  {
+   "id": "g4t2-gr-005",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "She ___ in a hospital.",
+   "options": ["work", "working", "works"],
+   "answer": "works",
+   "explanation": "She works in a hospital. 意思是“她在医院工作”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-006",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My dad ___ on a farm.",
+   "options": ["work", "works", "are"],
+   "answer": "works",
+   "explanation": "My dad works on a farm. 意思是“我爸爸在农场工作”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-007",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "He often ___ at night.",
+   "options": ["works", "work", "are"],
+   "answer": "works",
+   "explanation": "He often works at night. 意思是“他经常在夜里工作”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-008",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "They ___ in a field.",
+   "options": ["works", "is", "work"],
+   "answer": "work",
+   "explanation": "They work in a field. 意思是“他们在田里工作”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-009",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The painter ___ a brush.",
+   "options": ["use", "uses", "using"],
+   "answer": "uses",
+   "explanation": "The painter uses a brush. 意思是“画家用画笔”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-010",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Bees ___ hard.",
+   "options": ["work", "works", "is"],
+   "answer": "work",
+   "explanation": "Bees work hard. 意思是“蜜蜂工作很努力”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-011",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My aunt is a cook. ___ works in a restaurant.",
+   "options": ["He", "It", "She"],
+   "answer": "She",
+   "explanation": "My aunt is a cook. She works in a restaurant. 意思是“我阿姨是一名厨师，她在餐馆工作”。考点：男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "人称代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 人称代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-012",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My uncle is a driver. ___ drives a taxi.",
+   "options": ["She", "He", "They"],
+   "answer": "He",
+   "explanation": "My uncle is a driver. He drives a taxi. 意思是“我叔叔是一名司机，他开出租车”。考点：男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "人称代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 人称代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-013",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ does she do? She's a writer.",
+   "options": ["What", "Where", "How"],
+   "answer": "What",
+   "explanation": "What does she do? She's a writer. 意思是“她是做什么工作的？她是一名作家”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-014",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ does he work? In a police station.",
+   "options": ["What", "How", "Where"],
+   "answer": "Where",
+   "explanation": "Where does he work? In a police station. 意思是“他在哪里工作？在警察局”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-015",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "She often works ___ night.",
+   "options": ["in", "at", "on"],
+   "answer": "at",
+   "explanation": "She often works at night. 意思是“她经常在夜里工作”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-016",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The farmer works ___ a farm.",
+   "options": ["on", "of", "to"],
+   "answer": "on",
+   "explanation": "The farmer works on a farm. 意思是“农民在农场工作”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-017",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "The doctor works ___ a hospital.",
+   "options": ["on", "of", "in"],
+   "answer": "in",
+   "explanation": "The doctor works in a hospital. 意思是“医生在医院工作”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-018",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Is she a nurse? Yes, she ___.",
+   "options": ["does", "is", "are"],
+   "answer": "is",
+   "explanation": "Is she a nurse? Yes, she is. 意思是“她是护士吗？是的，她是”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-019",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Is he a farmer? No, he ___.",
+   "options": ["isn't", "doesn't", "aren't"],
+   "answer": "isn't",
+   "explanation": "Is he a farmer? No, he isn't. 意思是“他是农民吗？不，他不是”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-020",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My mum is a ___. She paints pictures.",
+   "options": ["paint", "painting", "painter"],
+   "answer": "painter",
+   "explanation": "My mum is a painter. She paints pictures. 意思是“我妈妈是一名画家，她画画”。考点：动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "构词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 构词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。"
+   }
+  },
+  {
+   "id": "g4t2-gr-021",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "A ___ writes books.",
+   "options": ["write", "writer", "writes"],
+   "answer": "writer",
+   "explanation": "A writer writes books. 意思是“作家写书”。考点：动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "构词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 构词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。"
+   }
+  },
+  {
+   "id": "g4t2-gr-022",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "He's a ___. He works hard.",
+   "options": ["worker", "work", "works"],
+   "answer": "worker",
+   "explanation": "He's a worker. He works hard. 意思是“他是一名工人，他工作很努力”。考点：动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "构词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 构词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。"
+   }
+  },
+  {
+   "id": "g4t2-gr-023",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "He's ___ doctor.",
+   "options": ["an", "are", "a"],
+   "answer": "a",
+   "explanation": "He's a doctor. 意思是“他是一名医生”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-024",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "She's ___ police officer.",
+   "options": ["an", "a", "two"],
+   "answer": "a",
+   "explanation": "She's a police officer. 意思是“她是一名警察”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-025",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My uncle and aunt ___ doctors.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "My uncle and aunt are doctors. 意思是“我的叔叔和阿姨都是医生”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-026",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I ___ a student.",
+   "options": ["is", "are", "am"],
+   "answer": "am",
+   "explanation": "I am a student. 意思是“我是一名学生”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-027",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Firemen keep us ___.（消防员保护我们的安全。）",
+   "options": ["same", "safe", "sound"],
+   "answer": "safe",
+   "explanation": "Firemen keep us safe. 意思是“消防员保护我们的安全”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-028",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My grandpa is a night ___.（我爷爷是个夜猫子。）",
+   "options": ["owl", "bee", "cat"],
+   "answer": "owl",
+   "explanation": "My grandpa is a night owl. 意思是“我爷爷是个夜猫子”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-029",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What does your mum ___? She's a nurse.",
+   "options": ["does", "doing", "do"],
+   "answer": "do",
+   "explanation": "What does your mum do? She's a nurse. 意思是“你妈妈是做什么工作的？她是一名护士”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-030",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Where does the cook ___?",
+   "options": ["works", "work", "working"],
+   "answer": "work",
+   "explanation": "Where does the cook work? 意思是“这位厨师在哪里工作”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-031",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "How ___ you feel today?",
+   "options": ["does", "do", "are"],
+   "answer": "do",
+   "explanation": "How do you feel today? 意思是“你今天感觉怎么样”。考点：I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "do 和 does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · do 和 does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?"
+   }
+  },
+  {
+   "id": "g4t2-gr-032",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "How ___ she feel?",
+   "options": ["does", "do", "is"],
+   "answer": "does",
+   "explanation": "How does she feel? 意思是“她感觉怎么样”。考点：I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "do 和 does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · do 和 does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?"
+   }
+  },
+  {
+   "id": "g4t2-gr-033",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I ___ happy today.",
+   "options": ["feels", "feeling", "feel"],
+   "answer": "feel",
+   "explanation": "I feel happy today. 意思是“我今天感到很开心”。考点：表达感受用 feel + 表示心情的词：I feel happy. He feels sad.；问别人用 How do you feel? / How does he feel?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "feel 表感受",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · feel 表感受",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 表达感受用 feel + 表示心情的词：I feel happy. He feels sad.；问别人用 How do you feel? / How does he feel?"
+   }
+  },
+  {
+   "id": "g4t2-gr-034",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "He ___ scared.",
+   "options": ["feel", "feels", "feeling"],
+   "answer": "feels",
+   "explanation": "He feels scared. 意思是“他感到害怕”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-035",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "My sister ___ tired.",
+   "options": ["feels", "feel", "are"],
+   "answer": "feels",
+   "explanation": "My sister feels tired. 意思是“我妹妹感到很累”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-036",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We ___ excited.",
+   "options": ["feels", "is", "feel"],
+   "answer": "feel",
+   "explanation": "We feel excited. 意思是“我们感到很兴奋”。考点：表达感受用 feel + 表示心情的词：I feel happy. He feels sad.；问别人用 How do you feel? / How does he feel?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "feel 表感受",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · feel 表感受",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 表达感受用 feel + 表示心情的词：I feel happy. He feels sad.；问别人用 How do you feel? / How does he feel?"
+   }
+  },
+  {
+   "id": "g4t2-gr-037",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Is she ___ sad?",
+   "options": ["feel", "feeling", "feels"],
+   "answer": "feeling",
+   "explanation": "Is she feeling sad? 意思是“她感到难过吗”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-038",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Are you feeling tired? Yes, I ___.",
+   "options": ["am", "is", "do"],
+   "answer": "am",
+   "explanation": "Are you feeling tired? Yes, I am. 意思是“你感到累吗？是的，我累”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-039",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Is he feeling angry? No, he ___.",
+   "options": ["aren't", "doesn't", "isn't"],
+   "answer": "isn't",
+   "explanation": "Is he feeling angry? No, he isn't. 意思是“他在生气吗？不，他没有”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-040",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I've ___ a cough.",
+   "options": ["get", "got", "gets"],
+   "answer": "got",
+   "explanation": "I've got a cough. 意思是“我咳嗽了”。考点：I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "have got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent."
+   }
+  },
+  {
+   "id": "g4t2-gr-041",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "He's got ___ cough.",
+   "options": ["a", "an", "two"],
+   "answer": "a",
+   "explanation": "He's got a cough. 意思是“他咳嗽了”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-042",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "You ___ drink some water.",
+   "options": ["shoulds", "are", "should"],
+   "answer": "should",
+   "explanation": "You should drink some water. 意思是“你应该喝点水”。考点：提建议用 should + 动词原形：You should drink some water.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "should",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · should",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 提建议用 should + 动词原形：You should drink some water."
+   }
+  },
+  {
+   "id": "g4t2-gr-043",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "You should ___ a doctor.",
+   "options": ["sees", "see", "seeing"],
+   "answer": "see",
+   "explanation": "You should see a doctor. 意思是“你应该去看医生”。考点：提建议用 should + 动词原形：You should drink some water.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "should",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · should",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 提建议用 should + 动词原形：You should drink some water."
+   }
+  },
+  {
+   "id": "g4t2-gr-044",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I feel ___ now.（我现在感觉好些了。）",
+   "options": ["better", "tired", "angry"],
+   "answer": "better",
+   "explanation": "I feel better now. 意思是“我现在感觉好些了”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-045",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "What's ___?（怎么了？）",
+   "options": ["this", "that", "wrong"],
+   "answer": "wrong",
+   "explanation": "What's wrong? 意思是“怎么了”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-046",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "When I feel happy, I ___.",
+   "options": ["laughs", "laugh", "laughing"],
+   "answer": "laugh",
+   "explanation": "When I feel happy, I laugh. 意思是“我开心的时候会笑”。考点：表达感受用 feel + 表示心情的词：I feel happy. He feels sad.；问别人用 How do you feel? / How does he feel?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "feel 表感受",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · feel 表感受",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 表达感受用 feel + 表示心情的词：I feel happy. He feels sad.；问别人用 How do you feel? / How does he feel?"
+   }
+  },
+  {
+   "id": "g4t2-gr-047",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "She ___ when she feels happy.",
+   "options": ["laughs", "laugh", "laughing"],
+   "answer": "laughs",
+   "explanation": "She laughs when she feels happy. 意思是“她开心的时候会笑”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-048",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "He's got a gift. He is ___.",
+   "options": ["sad", "angry", "happy"],
+   "answer": "happy",
+   "explanation": "He's got a gift. He is happy. 意思是“他收到了礼物，他很开心”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-049",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Don't ___ in the street.",
+   "options": ["plays", "play", "playing"],
+   "answer": "play",
+   "explanation": "Don't play in the street. 意思是“不要在街上玩”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-050",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "This gift is ___ you.",
+   "options": ["for", "of", "on"],
+   "answer": "for",
+   "explanation": "This gift is for you. 意思是“这份礼物是给你的”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-051",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ does he feel? He feels sad.",
+   "options": ["What", "Where", "How"],
+   "answer": "How",
+   "explanation": "How does he feel? He feels sad. 意思是“他感觉怎么样？他很难过”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-052",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Lily is sad. ___ feels sad.",
+   "options": ["He", "She", "It"],
+   "answer": "She",
+   "explanation": "Lily is sad. She feels sad. 意思是“莉莉很难过，她感到难过”。考点：男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "人称代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 人称代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-053",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Tom ___ angry.",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "Tom is angry. 意思是“汤姆很生气”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-054",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I am ___ about the test.（我担心考试。）",
+   "options": ["worry", "worries", "worried"],
+   "answer": "worried",
+   "explanation": "I am worried about the test. 意思是“我担心考试”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-055",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "The cake is ___!（蛋糕好大！）",
+   "options": ["small", "huge", "sad"],
+   "answer": "huge",
+   "explanation": "The cake is huge! 意思是“蛋糕好大”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-056",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Don't ___ at your friends.",
+   "options": ["shout", "shouts", "shouting"],
+   "answer": "shout",
+   "explanation": "Don't shout at your friends. 意思是“不要冲你的朋友大喊”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-057",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "It makes me ___ happy.",
+   "options": ["feels", "feeling", "feel"],
+   "answer": "feel",
+   "explanation": "It makes me feel happy. 意思是“它让我感到开心”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-058",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "They ___ excited about the trip.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "They are excited about the trip. 意思是“他们对这次出行感到很兴奋”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-059",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Is your brother ___ scared?",
+   "options": ["feeling", "feel", "feels"],
+   "answer": "feeling",
+   "explanation": "Is your brother feeling scared? 意思是“你弟弟感到害怕吗”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-060",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "She's ___ a cold.",
+   "options": ["get", "have", "got"],
+   "answer": "got",
+   "explanation": "She's got a cold. 意思是“她感冒了”。考点：I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "have got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · have got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? · I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent."
+   }
+  },
+  {
+   "id": "g4t2-gr-061",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I ___ do magic.",
+   "options": ["am", "does", "can"],
+   "answer": "can",
+   "explanation": "I can do magic. 意思是“我会变魔术”。考点：can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't."
+   }
+  },
+  {
+   "id": "g4t2-gr-062",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She can ___ the violin.",
+   "options": ["plays", "play", "playing"],
+   "answer": "play",
+   "explanation": "She can play the violin. 意思是“她会拉小提琴”。考点：can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't."
+   }
+  },
+  {
+   "id": "g4t2-gr-063",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "He can ___ very well.",
+   "options": ["dance", "dances", "dancing"],
+   "answer": "dance",
+   "explanation": "He can dance very well. 意思是“他舞跳得很好”。考点：can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't."
+   }
+  },
+  {
+   "id": "g4t2-gr-064",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Can you act? Yes, I ___.",
+   "options": ["am", "do", "can"],
+   "answer": "can",
+   "explanation": "Can you act? Yes, I can. 意思是“你会表演吗？是的，我会”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-065",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Can she swim? No, she ___.",
+   "options": ["isn't", "can't", "doesn't"],
+   "answer": "can't",
+   "explanation": "Can she swim? No, she can't. 意思是“她会游泳吗？不，她不会”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-066",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She's good at ___.",
+   "options": ["singing", "sing", "sings"],
+   "answer": "singing",
+   "explanation": "She's good at singing. 意思是“她擅长唱歌”。考点：be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "be good at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · be good at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles."
+   }
+  },
+  {
+   "id": "g4t2-gr-067",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I'm good at ___ puzzles.",
+   "options": ["do", "does", "doing"],
+   "answer": "doing",
+   "explanation": "I'm good at doing puzzles. 意思是“我擅长拼拼图”。考点：be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "be good at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · be good at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles."
+   }
+  },
+  {
+   "id": "g4t2-gr-068",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "He's good ___ drawing.",
+   "options": ["in", "at", "on"],
+   "answer": "at",
+   "explanation": "He's good at drawing. 意思是“他擅长画画”。考点：be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "be good at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · be good at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles."
+   }
+  },
+  {
+   "id": "g4t2-gr-069",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What's ___ talent? I can sing.",
+   "options": ["your", "you", "you're"],
+   "answer": "your",
+   "explanation": "What's your talent? I can sing. 意思是“你的才艺是什么？我会唱歌”。考点：my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "my 和 your",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · my 和 your",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。"
+   }
+  },
+  {
+   "id": "g4t2-gr-070",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ can you do? I can play chess.",
+   "options": ["Where", "How", "What"],
+   "answer": "What",
+   "explanation": "What can you do? I can play chess. 意思是“你会做什么？我会下棋”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-071",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Everyone's ___ talent!",
+   "options": ["get", "got", "gets"],
+   "answer": "got",
+   "explanation": "Everyone's got talent! 意思是“每个人都有才能”。考点：I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "have got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · have got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent."
+   }
+  },
+  {
+   "id": "g4t2-gr-072",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Amy ___ got a talent for singing.",
+   "options": ["has", "have", "is"],
+   "answer": "has",
+   "explanation": "Amy has got a talent for singing. 意思是“埃米有唱歌的天赋”。考点：I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "have got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · have got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent."
+   }
+  },
+  {
+   "id": "g4t2-gr-073",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I ___ got a new puzzle.",
+   "options": ["has", "am", "have"],
+   "answer": "have",
+   "explanation": "I have got a new puzzle. 意思是“我有一个新拼图”。考点：I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "have got",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · have got",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · I、you、we、they 用 have got（'ve got），he、she、it 用 has got（'s got）：I've got a cough. She's got talent."
+   }
+  },
+  {
+   "id": "g4t2-gr-074",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She's a good ___. She dances well.",
+   "options": ["dance", "dancer", "dancing"],
+   "answer": "dancer",
+   "explanation": "She's a good dancer. She dances well. 意思是“她是一位好舞者，她舞跳得很好”。考点：动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "构词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 构词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。"
+   }
+  },
+  {
+   "id": "g4t2-gr-075",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The duck swims ___.",
+   "options": ["well", "good", "nice"],
+   "answer": "well",
+   "explanation": "The duck swims well. 意思是“鸭子游得很好”。考点：说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well."
+   }
+  },
+  {
+   "id": "g4t2-gr-076",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The tortoise walks ___.（乌龟走得很慢。）",
+   "options": ["slow", "fastly", "slowly"],
+   "answer": "slowly",
+   "explanation": "The tortoise walks slowly. 意思是“乌龟走得很慢”。考点：说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well."
+   }
+  },
+  {
+   "id": "g4t2-gr-077",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The chick ___ sing well.",
+   "options": ["cans", "can", "is"],
+   "answer": "can",
+   "explanation": "The chick can sing well. 意思是“小鸡唱歌唱得很好”。考点：can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't."
+   }
+  },
+  {
+   "id": "g4t2-gr-078",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "He ___ swim, but he can run fast.",
+   "options": ["can't", "isn't", "don't"],
+   "answer": "can't",
+   "explanation": "He can't swim, but he can run fast. 意思是“他不会游泳，但他跑得很快”。考点：can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't."
+   }
+  },
+  {
+   "id": "g4t2-gr-079",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Look! They ___ acting.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "Look! They are acting. 意思是“看！他们在表演”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-080",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "He ___ doing a puzzle.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "He is doing a puzzle. 意思是“他正在拼拼图”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-081",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We want to ___ the game.",
+   "options": ["win", "wins", "winning"],
+   "answer": "win",
+   "explanation": "We want to win the game. 意思是“我们想赢得比赛”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-082",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Tom can do magic. ___ is great!",
+   "options": ["She", "It", "He"],
+   "answer": "He",
+   "explanation": "Tom can do magic. He is great! 意思是“汤姆会变魔术，他真棒”。考点：男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "人称代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 人称代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 男性用 he（他），女性用 she（她），东西用 it（它），复数用 they（他们）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-083",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Is he good at dancing? Yes, he ___.",
+   "options": ["can", "is", "does"],
+   "answer": "is",
+   "explanation": "Is he good at dancing? Yes, he is. 意思是“他擅长跳舞吗？是的，他擅长”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-084",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Let's ___ in the talent show!",
+   "options": ["shine", "shines", "shining"],
+   "answer": "shine",
+   "explanation": "Let's shine in the talent show! 意思是“让我们在才艺表演中闪耀吧”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-085",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ you do magic? Yes, I can.",
+   "options": ["Are", "Is", "Can"],
+   "answer": "Can",
+   "explanation": "Can you do magic? Yes, I can. 意思是“你会变魔术吗？是的，我会”。考点：can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't."
+   }
+  },
+  {
+   "id": "g4t2-gr-086",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What's he good ___?",
+   "options": ["on", "at", "to"],
+   "answer": "at",
+   "explanation": "What's he good at? 意思是“他擅长什么”。考点：be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "be good at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · be good at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles."
+   }
+  },
+  {
+   "id": "g4t2-gr-087",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "My brother ___ play the piano.",
+   "options": ["can", "cans", "is"],
+   "answer": "can",
+   "explanation": "My brother can play the piano. 意思是“我哥哥会弹钢琴”。考点：can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "can",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · can（能，会）后面用动词原形；回答用 Yes, I can. / No, I can't."
+   }
+  },
+  {
+   "id": "g4t2-gr-088",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "They are good at ___ football.",
+   "options": ["play", "plays", "playing"],
+   "answer": "playing",
+   "explanation": "They are good at playing football. 意思是“他们擅长踢足球”。考点：be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "be good at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · be good at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · be good at 后面跟名词或动词-ing：She's good at dancing. I'm good at doing puzzles."
+   }
+  },
+  {
+   "id": "g4t2-gr-089",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The rabbit runs ___.（兔子跑得很快。）",
+   "options": ["slowly", "fast", "well"],
+   "answer": "fast",
+   "explanation": "The rabbit runs fast. 意思是“兔子跑得很快”。考点：说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well."
+   }
+  },
+  {
+   "id": "g4t2-gr-090",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's ___ talent show.",
+   "options": ["a", "an", "two"],
+   "answer": "a",
+   "explanation": "It's a talent show. 意思是“这是一场才艺表演”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-091",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Plants ___ water.",
+   "options": ["need", "needs", "needing"],
+   "answer": "need",
+   "explanation": "Plants need water. 意思是“植物需要水”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-092",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The seed ___ water and sun.",
+   "options": ["need", "needing", "needs"],
+   "answer": "needs",
+   "explanation": "The seed needs water and sun. 意思是“种子需要水和阳光”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-093",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The seed ___ grow into a sunflower.",
+   "options": ["is", "will", "does"],
+   "answer": "will",
+   "explanation": "The seed will grow into a sunflower. 意思是“种子会长成一棵向日葵”。考点：will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't."
+   }
+  },
+  {
+   "id": "g4t2-gr-094",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It will ___ a big tree.",
+   "options": ["be", "is", "are"],
+   "answer": "be",
+   "explanation": "It will be a big tree. 意思是“它会成为一棵大树”。考点：will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't."
+   }
+  },
+  {
+   "id": "g4t2-gr-095",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It will ___ tall.",
+   "options": ["grows", "growing", "grow"],
+   "answer": "grow",
+   "explanation": "It will grow tall. 意思是“它会长高”。考点：will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't."
+   }
+  },
+  {
+   "id": "g4t2-gr-096",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Will it grow? Yes, it ___.",
+   "options": ["is", "will", "does"],
+   "answer": "will",
+   "explanation": "Will it grow? Yes, it will. 意思是“它会长大吗？是的，它会”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-097",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ a hole in the earth.",
+   "options": ["Dig", "Digs", "Digging"],
+   "answer": "Dig",
+   "explanation": "Dig a hole in the earth. 意思是“在泥土里挖个坑”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-098",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Put the seed ___ the earth.（把种子放进泥土里。）",
+   "options": ["at", "of", "in"],
+   "answer": "in",
+   "explanation": "Put the seed in the earth. 意思是“把种子放进泥土里”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-099",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The roots are ___ the earth.（根在泥土下面。）",
+   "options": ["on", "under", "at"],
+   "answer": "under",
+   "explanation": "The roots are under the earth. 意思是“根在泥土下面”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-100",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "One leaf, two ___.",
+   "options": ["leaves", "leafs", "leaf"],
+   "answer": "leaves",
+   "explanation": "One leaf, two leaves. 意思是“一片叶子，两片叶子”。考点：一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。"
+   }
+  },
+  {
+   "id": "g4t2-gr-101",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The ___ are green.",
+   "options": ["leaf", "leafs", "leaves"],
+   "answer": "leaves",
+   "explanation": "The leaves are green. 意思是“叶子是绿色的”。考点：一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。"
+   }
+  },
+  {
+   "id": "g4t2-gr-102",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "This sunflower ___ tall.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "This sunflower is tall. 意思是“这棵向日葵很高”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-103",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The leaves ___ big.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "The leaves are big. 意思是“叶子很大”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-104",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "We make paper ___ trees.",
+   "options": ["to", "on", "from"],
+   "answer": "from",
+   "explanation": "We make paper from trees. 意思是“我们用树木造纸”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-105",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My dream will come ___.",
+   "options": ["to", "true", "too"],
+   "answer": "true",
+   "explanation": "My dream will come true. 意思是“我的梦想会实现”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-106",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "First, dig a hole. ___, put the seed in.",
+   "options": ["Then", "What", "When"],
+   "answer": "Then",
+   "explanation": "First, dig a hole. Then, put the seed in. 意思是“首先，挖个坑；然后，把种子放进去”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-107",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The stem is ___.（茎很细。）",
+   "options": ["thing", "think", "thin"],
+   "answer": "thin",
+   "explanation": "The stem is thin. 意思是“茎很细”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-108",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ do plants need? They need water.",
+   "options": ["Where", "What", "Who"],
+   "answer": "What",
+   "explanation": "What do plants need? They need water. 意思是“植物需要什么？它们需要水”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-109",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I want ___ plant a tree.",
+   "options": ["to", "for", "at"],
+   "answer": "to",
+   "explanation": "I want to plant a tree. 意思是“我想种一棵树”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-110",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Let's ___ some flowers.",
+   "options": ["plants", "planting", "plant"],
+   "answer": "plant",
+   "explanation": "Let's plant some flowers. 意思是“我们种些花吧”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-111",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It's ___ sunflower.",
+   "options": ["an", "a", "two"],
+   "answer": "a",
+   "explanation": "It's a sunflower. 意思是“这是一棵向日葵”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-112",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It's ___ apple seed.",
+   "options": ["an", "a", "two"],
+   "answer": "an",
+   "explanation": "It's an apple seed. 意思是“这是一颗苹果种子”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-113",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Sunflowers ___ the sun.",
+   "options": ["likes", "liking", "like"],
+   "answer": "like",
+   "explanation": "Sunflowers like the sun. 意思是“向日葵喜欢太阳”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-114",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "A sunflower ___ the sun.",
+   "options": ["like", "likes", "liking"],
+   "answer": "likes",
+   "explanation": "A sunflower likes the sun. 意思是“向日葵喜欢太阳”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-115",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Water the plant every ___.",
+   "options": ["day", "days", "morning's"],
+   "answer": "day",
+   "explanation": "Water the plant every day. 意思是“每天给植物浇水”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-116",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The little plant grows ___.（小植物长得很慢。）",
+   "options": ["slow", "sleep", "slowly"],
+   "answer": "slowly",
+   "explanation": "The little plant grows slowly. 意思是“小植物长得很慢”。考点：说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 说怎样做一件事用 well（好）、slowly（慢慢地）、fast（快）：The duck swims well."
+   }
+  },
+  {
+   "id": "g4t2-gr-117",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "There ___ three leaves on the stem.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "There are three leaves on the stem. 意思是“茎上有三片叶子”。考点：单个东西用 There is，两个及以上用 There are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "there is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · there is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 单个东西用 There is，两个及以上用 There are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-118",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "There ___ a seed in my hand.",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "There is a seed in my hand. 意思是“我手里有一颗种子”。考点：单个东西用 There is，两个及以上用 There are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "there is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · there is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · 单个东西用 There is，两个及以上用 There are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-119",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Will the seed ___? Yes, it will.",
+   "options": ["grows", "growing", "grow"],
+   "answer": "grow",
+   "explanation": "Will the seed grow? Yes, it will. 意思是“种子会长大吗？是的，会的”。考点：will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · will + 动词原形表示将来会发生的事：The seed will grow. 回答 Yes, it will. / No, it won't."
+   }
+  },
+  {
+   "id": "g4t2-gr-120",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The seed sleeps ___ the earth.",
+   "options": ["at", "in", "of"],
+   "answer": "in",
+   "explanation": "The seed sleeps in the earth. 意思是“种子在泥土里睡觉”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-121",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We have ___ book fair today.",
+   "options": ["an", "a", "are"],
+   "answer": "a",
+   "explanation": "We have a book fair today. 意思是“我们今天有书市”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-122",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We have ___ art festival.",
+   "options": ["an", "a", "two"],
+   "answer": "an",
+   "explanation": "We have an art festival. 意思是“我们有一个艺术节”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-123",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Let's ___ to the science fair.",
+   "options": ["goes", "going", "go"],
+   "answer": "go",
+   "explanation": "Let's go to the science fair. 意思是“我们去科学展吧”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-124",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Let's ___ for the best design.",
+   "options": ["votes", "vote", "voting"],
+   "answer": "vote",
+   "explanation": "Let's vote for the best design. 意思是“我们来投票选出最好的设计吧”。考点：does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · does、do、can、will、should、Let's 和 Don't 后面都用动词原形：What does he do? You should see a doctor."
+   }
+  },
+  {
+   "id": "g4t2-gr-125",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "___ is the sports day? It's on Friday.",
+   "options": ["When", "What", "Who"],
+   "answer": "When",
+   "explanation": "When is the sports day? It's on Friday. 意思是“运动会是什么时候？在星期五”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-126",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "The music festival is ___ May.",
+   "options": ["on", "at", "in"],
+   "answer": "in",
+   "explanation": "The music festival is in May. 意思是“音乐节在五月”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-127",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "The book fair is ___ Monday.",
+   "options": ["in", "on", "at"],
+   "answer": "on",
+   "explanation": "The book fair is on Monday. 意思是“书市在星期一”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-128",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I ___ the drama festival.",
+   "options": ["like", "likes", "liking"],
+   "answer": "like",
+   "explanation": "I like the drama festival. 意思是“我喜欢戏剧节”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-129",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "My sister ___ the book fair.",
+   "options": ["like", "liking", "likes"],
+   "answer": "likes",
+   "explanation": "My sister likes the book fair. 意思是“我姐姐喜欢书市”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-130",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Do you like the school trip? Yes, I ___.",
+   "options": ["am", "do", "does"],
+   "answer": "do",
+   "explanation": "Do you like the school trip? Yes, I do. 意思是“你喜欢学校郊游吗？是的，我喜欢”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-131",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Does he like drama? No, he ___.",
+   "options": ["doesn't", "don't", "isn't"],
+   "answer": "doesn't",
+   "explanation": "Does he like drama? No, he doesn't. 意思是“他喜欢戏剧吗？不，他不喜欢”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-132",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "There ___ many books at the fair.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "There are many books at the fair. 意思是“书市上有很多书”。考点：单个东西用 There is，两个及以上用 There are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "there is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · there is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 单个东西用 There is，两个及以上用 There are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-133",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "There ___ a drama show today.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "There is a drama show today. 意思是“今天有一场戏剧表演”。考点：单个东西用 There is，两个及以上用 There are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "there is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · there is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 单个东西用 There is，两个及以上用 There are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-134",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We ___ an art festival every year.",
+   "options": ["have", "has", "having"],
+   "answer": "have",
+   "explanation": "We have an art festival every year. 意思是“我们每年都有艺术节”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-135",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Our school ___ a sports day every year.",
+   "options": ["have", "having", "has"],
+   "answer": "has",
+   "explanation": "Our school has a sports day every year. 意思是“我们学校每年都有运动会”。考点：主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 主语是 he、she、it 或单个的人、东西（my dad、the seed）时，动词后面加 s 或 es：He works. She feels. It needs."
+   }
+  },
+  {
+   "id": "g4t2-gr-136",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "The class is one ___ long.",
+   "options": ["hours", "hour", "our"],
+   "answer": "hour",
+   "explanation": "The class is one hour long. 意思是“这节课一个小时长”。考点：一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。"
+   }
+  },
+  {
+   "id": "g4t2-gr-137",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "The show is two ___ long.",
+   "options": ["hours", "hour", "our"],
+   "answer": "hours",
+   "explanation": "The show is two hours long. 意思是“演出有两个小时长”。考点：一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。"
+   }
+  },
+  {
+   "id": "g4t2-gr-138",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Which activity ___ you like?",
+   "options": ["does", "are", "do"],
+   "answer": "do",
+   "explanation": "Which activity do you like? 意思是“你喜欢哪项活动”。考点：I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "do 和 does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · do 和 does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · I、you、we、they 后面用 do；he、she、it 和单个的人或东西后面用 does：What does he do? Where does she work?"
+   }
+  },
+  {
+   "id": "g4t2-gr-139",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "They are ___ in the drama.",
+   "options": ["act", "acting", "acts"],
+   "answer": "acting",
+   "explanation": "They are acting in the drama. 意思是“他们在戏剧中表演”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-140",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "This is ___ hometown.",
+   "options": ["my", "me", "I"],
+   "answer": "my",
+   "explanation": "This is my hometown. 意思是“这是我的家乡”。考点：my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "my 和 your",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · my 和 your",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。"
+   }
+  },
+  {
+   "id": "g4t2-gr-141",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Look ___ the raindrops!",
+   "options": ["in", "on", "at"],
+   "answer": "at",
+   "explanation": "Look at the raindrops! 意思是“看那些雨点”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t2-gr-142",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Can I have ___ paper, please?",
+   "options": ["many", "more", "an"],
+   "answer": "more",
+   "explanation": "Can I have more paper, please? 意思是“请问我能再要些纸吗”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-143",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's ___ special day.",
+   "options": ["a", "an", "two"],
+   "answer": "a",
+   "explanation": "It's a special day. 意思是“这是特别的一天”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-144",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "The students ___ in the classroom.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "The students are in the classroom. 意思是“学生们在教室里”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · I 后面用 am；he、she、it 和单个的人或东西后面用 is；you、we、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-145",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "He is a zoo ___.",
+   "options": ["keep", "keeper", "keeps"],
+   "answer": "keeper",
+   "explanation": "He is a zoo keeper. 意思是“他是一名动物园管理员”。考点：动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "构词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 构词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 动词加 er 可以表示做这件事的人：paint → painter，write → writer，work → worker，dance → dancer。"
+   }
+  },
+  {
+   "id": "g4t2-gr-146",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Please take ___ in class.（上课请做笔记。）",
+   "options": ["notes", "noted", "noting"],
+   "answer": "notes",
+   "explanation": "Please take notes in class. 意思是“上课请做笔记”。考点：一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 一个用单数，两个及以上用复数：leaf → leaves，hour → hours，note → notes。"
+   }
+  },
+  {
+   "id": "g4t2-gr-147",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "What's your favourite school ___?",
+   "options": ["activities", "act", "activity"],
+   "answer": "activity",
+   "explanation": "What's your favourite school activity? 意思是“你最喜欢的学校活动是什么”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-148",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We sing songs ___ the music festival.",
+   "options": ["of", "at", "to"],
+   "answer": "at",
+   "explanation": "We sing songs at the music festival. 意思是“我们在音乐节上唱歌”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-149",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "___ is the book fair? It's in the hall.",
+   "options": ["Where", "When", "Who"],
+   "answer": "Where",
+   "explanation": "Where is the book fair? It's in the hall. 意思是“书市在哪里？在礼堂里”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-150",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Our ___ is lovely.（我们的设计很漂亮。）",
+   "options": ["dream", "drama", "design"],
+   "answer": "design",
+   "explanation": "Our design is lovely. 意思是“我们的设计很漂亮”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-151",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "What ___ you wearing?",
+   "options": ["is", "do", "are"],
+   "answer": "are",
+   "explanation": "What are you wearing? 意思是“你穿着什么”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-152",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "What ___ she wearing?",
+   "options": ["are", "is", "does"],
+   "answer": "is",
+   "explanation": "What is she wearing? 意思是“她穿着什么”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-153",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I'm ___ a red T-shirt.",
+   "options": ["wearing", "wear", "wears"],
+   "answer": "wearing",
+   "explanation": "I'm wearing a red T-shirt. 意思是“我穿着一件红色T恤衫”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-154",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "He's wearing ___ blue shirt.",
+   "options": ["an", "two", "a"],
+   "answer": "a",
+   "explanation": "He's wearing a blue shirt. 意思是“他穿着一件蓝衬衫”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-155",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "She's wearing ___ orange skirt.",
+   "options": ["a", "an", "two"],
+   "answer": "an",
+   "explanation": "She's wearing an orange skirt. 意思是“她穿着一条橙色的裙子”。考点：以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 以元音音素开头的词前用 an（an art festival、an orange skirt、an apple seed），其他词前用 a。"
+   }
+  },
+  {
+   "id": "g4t2-gr-156",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "He's wearing ___ shorts.",
+   "options": ["blue", "a", "an"],
+   "answer": "blue",
+   "explanation": "He's wearing blue shorts. 意思是“他穿着蓝色的短裤”。考点：trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "复数衣物",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 复数衣物",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-157",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "These trousers ___ too long.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "These trousers are too long. 意思是“这条裤子太长了”。考点：trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "复数衣物",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 复数衣物",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-158",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "This skirt ___ too short.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "This skirt is too short. 意思是“这条裙子太短了”。考点：单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。"
+   }
+  },
+  {
+   "id": "g4t2-gr-159",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ shorts are cool.（这条短裤很酷。）",
+   "options": ["These", "This", "That"],
+   "answer": "These",
+   "explanation": "These shorts are cool. 意思是“这条短裤很酷”。考点：单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。"
+   }
+  },
+  {
+   "id": "g4t2-gr-160",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ dress is lovely.（那条连衣裙很可爱。）",
+   "options": ["Those", "These", "That"],
+   "answer": "That",
+   "explanation": "That dress is lovely. 意思是“那条连衣裙很可爱”。考点：单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。"
+   }
+  },
+  {
+   "id": "g4t2-gr-161",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ scarf is this? It's Lily's.",
+   "options": ["Who", "Whose", "What"],
+   "answer": "Whose",
+   "explanation": "Whose scarf is this? It's Lily's. 意思是“这是谁的围巾？是莉莉的”。考点：what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "问句词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 问句词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · what 问“什么”，where 问“哪里”，when 问“什么时候”，how 问“怎么样”，whose 问“谁的”。"
+   }
+  },
+  {
+   "id": "g4t2-gr-162",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "It's ___ sweater.（这是汤姆的毛衣。）",
+   "options": ["Tom's", "Tom", "Toms"],
+   "answer": "Tom's",
+   "explanation": "It's Tom's sweater. 意思是“这是汤姆的毛衣”。考点：表示“某人的”在名字后加 's：Amy's（埃米的），Tom's（汤姆的），my dad's（我爸爸的）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "名词所有格",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 名词所有格",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 表示“某人的”在名字后加 's：Amy's（埃米的），Tom's（汤姆的），my dad's（我爸爸的）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-163",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Put ___ your coat. It's cold.",
+   "options": ["off", "in", "on"],
+   "answer": "on",
+   "explanation": "Put on your coat. It's cold. 意思是“穿上你的外套，天冷了”。考点：put on 穿上、戴上，take off 脱下。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "put on 和 take off",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · put on 和 take off",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · put on 穿上、戴上，take off 脱下。"
+   }
+  },
+  {
+   "id": "g4t2-gr-164",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Take ___ your sweater. It's hot.",
+   "options": ["on", "off", "in"],
+   "answer": "off",
+   "explanation": "Take off your sweater. It's hot. 意思是“脱下你的毛衣，天热了”。考点：put on 穿上、戴上，take off 脱下。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "put on 和 take off",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · put on 和 take off",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · put on 穿上、戴上，take off 脱下。"
+   }
+  },
+  {
+   "id": "g4t2-gr-165",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Is this your hat? Yes, it ___.",
+   "options": ["is", "are", "does"],
+   "answer": "is",
+   "explanation": "Is this your hat? Yes, it is. 意思是“这是你的帽子吗？是的，它是”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-166",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Are these your socks? No, they ___.",
+   "options": ["isn't", "don't", "aren't"],
+   "answer": "aren't",
+   "explanation": "Are these your socks? No, they aren't. 意思是“这些是你的袜子吗？不，它们不是”。考点：用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "简略回答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 简略回答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 用什么问就用什么答：Is she …? — Yes, she is. Can you …? — Yes, I can. Will it …? — Yes, it will. Do you …? — Yes, I do."
+   }
+  },
+  {
+   "id": "g4t2-gr-167",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I like ___ T-shirt.（我喜欢你的T恤衫。）",
+   "options": ["you", "your", "you're"],
+   "answer": "your",
+   "explanation": "I like your T-shirt. 意思是“我喜欢你的T恤衫”。考点：my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "my 和 your",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · my 和 your",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。"
+   }
+  },
+  {
+   "id": "g4t2-gr-168",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "My sister is ___ a white dress.",
+   "options": ["wearing", "wear", "wears"],
+   "answer": "wearing",
+   "explanation": "My sister is wearing a white dress. 意思是“我姐姐穿着一条白色连衣裙”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-169",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Mr Li ___ wearing a uniform.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "Mr Li is wearing a uniform. 意思是“李先生穿着制服”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-170",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "They ___ wearing school uniforms.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "They are wearing school uniforms. 意思是“他们穿着校服”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-171",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The dressmaker is very ___.（这位裁缝很聪明。）",
+   "options": ["clever", "sad", "tall"],
+   "answer": "clever",
+   "explanation": "The dressmaker is very clever. 意思是“这位裁缝很聪明”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 读懂括号里的中文，选出意思合适的词。"
+   }
+  },
+  {
+   "id": "g4t2-gr-172",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "My shoes ___ new.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "My shoes are new. 意思是“我的鞋是新的”。考点：trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "复数衣物",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 复数衣物",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-173",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I'm wearing a T-shirt ___ shorts.",
+   "options": ["but", "and", "or"],
+   "answer": "and",
+   "explanation": "I'm wearing a T-shirt and shorts. 意思是“我穿着T恤衫和短裤”。考点：and 把两样东西连起来：a T-shirt and shorts。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "and 连接",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · and 连接",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · and 把两样东西连起来：a T-shirt and shorts。"
+   }
+  },
+  {
+   "id": "g4t2-gr-174",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "There is a whale ___ my T-shirt.",
+   "options": ["on", "at", "of"],
+   "answer": "on",
+   "explanation": "There is a whale on my T-shirt. 意思是“我的T恤衫上有一头鲸”。考点：in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · in a hospital（在医院）、on a farm（在农场）、at night（在夜里）、in the earth（在泥土里）、on Monday（在星期一）、in May（在五月）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-175",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Whose shoes are ___? They're Sam's.",
+   "options": ["this", "it", "these"],
+   "answer": "these",
+   "explanation": "Whose shoes are these? They're Sam's. 意思是“这些是谁的鞋？是萨姆的”。考点：单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "this 和 these",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · this 和 these",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 单个东西用 this / that，复数用 these / those；trousers、shorts、shoes、socks 都是复数。"
+   }
+  },
+  {
+   "id": "g4t2-gr-176",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "This is ___ school uniform.（这是我的校服。）",
+   "options": ["I", "my", "me"],
+   "answer": "my",
+   "explanation": "This is my school uniform. 意思是“这是我的校服”。考点：my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "my 和 your",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · my 和 your",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · my 我的，your 你的；后面要跟名词：my hometown，your T-shirt。"
+   }
+  },
+  {
+   "id": "g4t2-gr-177",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Look! Amy ___ her new skirt.",
+   "options": ["is wearing", "wearing", "wear"],
+   "answer": "is wearing",
+   "explanation": "Look! Amy is wearing her new skirt. 意思是“看！埃米穿着她的新裙子”。考点：正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat.",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 正在做的事用 am / is / are + 动词-ing：Is she feeling sad? They're acting. I'm wearing a coat."
+   }
+  },
+  {
+   "id": "g4t2-gr-178",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Those are ___ trousers.（那些是我爸爸的裤子。）",
+   "options": ["my dad", "my dads", "my dad's"],
+   "answer": "my dad's",
+   "explanation": "Those are my dad's trousers. 意思是“那是我爸爸的裤子”。考点：表示“某人的”在名字后加 's：Amy's（埃米的），Tom's（汤姆的），my dad's（我爸爸的）。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "名词所有格",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 名词所有格",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 表示“某人的”在名字后加 's：Amy's（埃米的），Tom's（汤姆的），my dad's（我爸爸的）。"
+   }
+  },
+  {
+   "id": "g4t2-gr-179",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "What colour ___ your shorts?",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "What colour are your shorts? 意思是“你的短裤是什么颜色的”。考点：trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "复数衣物",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 复数衣物",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · trousers、shorts、shoes、socks 总是复数：前面不用 a，用 these / those，动词用 are。"
+   }
+  },
+  {
+   "id": "g4t2-gr-180",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Your shoes are on the ___ feet!（你的鞋子穿反了！）",
+   "options": ["wrong", "clever", "cool"],
+   "answer": "wrong",
+   "explanation": "Your shoes are on the wrong feet! 意思是“你的鞋子穿反了”。考点：读懂括号里的中文，选出意思合适的词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "词义",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes · 读懂括号里的中文，选出意思合适的词。"
+   }
+  }
+ ]
+}

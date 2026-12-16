@@ -1,0 +1,380 @@
+# 情景选择PK·六上题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g6t1-scene.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据外研版（三年级起点）六年级上册各单元核心单词和句型自编，非教材原题。
+- 情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g6t1-sc-001：你想问这个机器人多少钱，你说：（图：机器人、问号） 选项：What's the robot? / How much is the robot? / How many robots are there? 答案：**How much is the robot?**
+  - 解析：How much is the robot? 意思是“这个机器人多少钱？”。考点：问单个物品的价格用 How much is …?　来源：Unit 1 · 情景交际
+- g6t1-sc-002：你想问这些冰淇淋多少钱，你说：（图：两个冰淇淋、问号） 选项：How much are the ice creams? / How much is the ice creams? / How many ice creams? 答案：**How much are the ice creams?**
+  - 解析：How much are the ice creams? 意思是“这些冰淇淋多少钱？”。考点：问复数物品的价格用 How much are …?　来源：Unit 1 · 情景交际
+- g6t1-sc-003：同学问 How much is the book? 这本书 20 元，你回答：（图：书、钱） 选项：It's twenty yuan. / They're twenty yuan. / I'm twenty. 答案：**It's twenty yuan.**
+  - 解析：It's twenty yuan. 意思是“它二十元。”。考点：单个物品的价格用 It's … yuan. 回答。　来源：Unit 1 · 情景交际
+- g6t1-sc-004：同学问 How much are the crayons? 蜡笔每支两元，你回答：（图：三支蜡笔） 选项：Two crayons, please. / They're two yuan each. / It's two yuan for each crayons. 答案：**They're two yuan each.**
+  - 解析：They're two yuan each. 意思是“它们每支两元。”。考点：复数物品的价格用 They're … yuan each. 回答，each 意思是“每个”。　来源：Unit 1 · 情景交际
+- g6t1-sc-005：你决定买下这个玩具熊，你对店主说：（图：玩具熊） 选项：I'll take it. / I'll make it. / I'll take them. 答案：**I'll take it.**
+  - 解析：I'll take it. 意思是“我买下它了。”。考点：购物时决定买单个物品说 I'll take it.，买多个说 I'll take them.　来源：Unit 1 · 情景交际
+- g6t1-sc-006：你决定买下这两个冰淇淋，你对店主说：（图：两个冰淇淋） 选项：I'll take it. / I like them very much. / I'll take them. 答案：**I'll take them.**
+  - 解析：I'll take them. 意思是“我买下它们了。”。考点：购物时决定买多个物品说 I'll take them.　来源：Unit 1 · 情景交际
+- g6t1-sc-007：同学问 What do you do with your pocket money? 你想说你把它存起来：（图：钱包、存钱罐） 选项：I save it. / I lose it. / I spend it all. 答案：**I save it.**
+  - 解析：I save it. 意思是“我把它存起来。”。考点：save 存钱，spend 花钱。　来源：Unit 1 · 情景交际
+- g6t1-sc-008：你想说你把零花钱花在买书上，你说：（图：钱包、书） 选项：I spend it on books. / I save it on books. / I spend it in books. 答案：**I spend it on books.**
+  - 解析：I spend it on books. 意思是“我把它花在买书上。”。考点：spend money on sth. 在某物上花钱。　来源：Unit 1 · 情景交际
+- g6t1-sc-009：你想说你和朋友们分享零食，你说：（图：饼干、朋友） 选项：I save my snacks to my friends. / I share my friends with snacks. / I share my snacks with my friends. 答案：**I share my snacks with my friends.**
+  - 解析：I share my snacks with my friends. 意思是“我和朋友们分享我的零食。”。考点：share … with … 和……分享……　来源：Unit 1 · 情景交际
+- g6t1-sc-010：你想问朋友怎么用零花钱，你说： 选项：How much is your pocket money every week? / What do you do with your pocket money? / Where is your pocket money? 答案：**What do you do with your pocket money?**
+  - 解析：What do you do with your pocket money? 意思是“你用零花钱做什么？”。考点：问怎样用钱：What do you do with …?　来源：Unit 1 · 情景交际
+- g6t1-sc-011：迈达斯国王希望自己摸到的东西都变成金子，他想要：（图：国王、闪光） 选项：a gold crayon / a golden touch / a golden fish 答案：**a golden touch**
+  - 解析：a golden touch 意思是“点石成金的本领”。考点：golden touch 点石成金。　来源：Unit 1 · 情景交际
+- g6t1-sc-012：国王的女儿也变成了金子，国王终于明白了：（图：国王、哭脸） 选项：Gold isn't everything. / Gold is everything. / I want more and more gold. 答案：**Gold isn't everything.**
+  - 解析：Gold isn't everything. 意思是“金子并不是一切。”。考点：Gold isn't everything. 金子并不是一切；everything 每件事物、所有事物。　来源：Unit 1 · 情景交际
+- g6t1-sc-013：妈妈问你想用零花钱买什么，你想买一些蜡笔：（图：两支蜡笔） 选项：I want to buy a crayons. / I want buy some crayons. / I want to buy some crayons. 答案：**I want to buy some crayons.**
+  - 解析：I want to buy some crayons. 意思是“我想买一些蜡笔。”。考点：want to + 动词原形；some 后面接可数名词复数。　来源：Unit 1 · 情景交际
+- g6t1-sc-014：在商店，店主问 Can I help you? 你想买一个机器人：（图：商店、机器人） 选项：No, thank you. I don't want anything. / Yes. I want a robot, please. / I'm a robot. 答案：**Yes. I want a robot, please.**
+  - 解析：Yes. I want a robot, please. 意思是“是的，我想要一个机器人。”。考点：Can I help you? 是店员招呼顾客的话，想买东西就说 Yes. I want …, please.　来源：Unit 1 · 情景交际
+- g6t1-sc-015：你想告诉同学：存钱是件好事。你说： 选项：It's good to spend all your money. / It's good to save money. / It's bad to save money. 答案：**It's good to save money.**
+  - 解析：It's good to save money. 意思是“存钱是件好事。”。考点：save money 存钱；It's good to + 动词原形 表示“做某事是好的”。　来源：Unit 1 · 情景交际
+- g6t1-sc-016：你下定决心，从现在起要存钱，你说： 选项：Yesterday, I saved money. / From now on, I will save money. / From now on, I spent money. 答案：**From now on, I will save money.**
+  - 解析：From now on, I will save money. 意思是“从现在起，我要存钱。”。考点：from now on 从现在起，后面常用 will + 动词原形 表示将来的打算。　来源：Unit 1 · 情景交际
+- g6t1-sc-017：你打算下周用零花钱给妈妈买礼物，你说：（图：礼物、妈妈） 选项：I will buy a gift for Mum next week. / I bought a gift for Mum next week. / I buy a gift for Mum yesterday. 答案：**I will buy a gift for Mum next week.**
+  - 解析：I will buy a gift for Mum next week. 意思是“下周我要给妈妈买一份礼物。”。考点：next week 表示将来，用 will + 动词原形。　来源：Unit 1 · 情景交际
+- g6t1-sc-018：你想用一部分零花钱帮助有需要的人，你说： 选项：I want to give some money to people in need. / I want to spend all my money on sweets. / I want to take some money from people in need. 答案：**I want to give some money to people in need.**
+  - 解析：I want to give some money to people in need. 意思是“我想把一些钱捐给有需要的人。”。考点：people in need 需要帮助的人；give … to … 把……给……　来源：Unit 1 · 情景交际
+- g6t1-sc-019：店主问 Anything else? 你不需要别的了，你说： 选项：Yes, it's ten yuan. / I'm fine, and you? / No, thanks. 答案：**No, thanks.**
+  - 解析：No, thanks. 意思是“不用了，谢谢。”。考点：Anything else? 意思是“还要别的吗？”，不需要就说 No, thanks.　来源：Unit 1 · 情景交际
+- g6t1-sc-020：这件玩具要 500 元，你觉得太贵了，你说：（图：玩具、钱） 选项：It's too cheap. / It's very nice. I'll take it. / It's too expensive. 答案：**It's too expensive.**
+  - 解析：It's too expensive. 意思是“它太贵了。”。考点：expensive 贵的，cheap 便宜的。　来源：Unit 1 · 情景交际
+- g6t1-sc-021：铅笔盒标价 15 元，同学问 How much is the pencil box? 你回答：（图：铅笔盒、钱） 选项：They're fifteen yuan. / It's fifty yuan. / It's fifteen yuan. 答案：**It's fifteen yuan.**
+  - 解析：It's fifteen yuan. 意思是“它十五元。”。考点：fifteen 是 15，fifty 是 50；单个物品用 It's … 回答。　来源：Unit 1 · 情景交际
+- g6t1-sc-022：两个机器人每个 50 元，同学问 How much are the robots? 你回答：（图：两个机器人） 选项：They're fifty yuan each. / It's fifty yuan. / They're fifteen yuan each. 答案：**They're fifty yuan each.**
+  - 解析：They're fifty yuan each. 意思是“它们每个五十元。”。考点：复数物品的价格用 They're … each. 回答。　来源：Unit 1 · 情景交际
+- g6t1-sc-023：朋友把一张纸变成了一朵花，你很吃惊，你说：（图：纸、花） 选项：Wow! You turned into a flower! / Wow! You turned the flower into paper! / Wow! You turned the paper into a flower! 答案：**Wow! You turned the paper into a flower!**
+  - 解析：Wow! You turned the paper into a flower! 意思是“哇！你把纸变成了一朵花！”。考点：turn … into … 把……变成……　来源：Unit 1 · 情景交际
+- g6t1-sc-024：过生日吹蜡烛前，你闭上眼睛告诉朋友你在许愿：（图：生日蛋糕、蜡烛） 选项：I'm taking a wish. / I'm making a fish. / I'm making a wish. 答案：**I'm making a wish.**
+  - 解析：I'm making a wish. 意思是“我在许愿。”。考点：make a wish 许愿。　来源：Unit 1 · 情景交际
+- g6t1-sc-025：同学问 Do you save your pocket money? 你经常存钱，你回答： 选项：Yes, I does. / Yes, I am. / Yes, I do. 答案：**Yes, I do.**
+  - 解析：Yes, I do. 意思是“是的，我存。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答。　来源：Unit 1 · 情景交际
+- g6t1-sc-026：同学问 Does your brother save money? 他不存钱，你回答： 选项：No, he doesn't. / No, he don't. / Yes, he does. He saves. 答案：**No, he doesn't.**
+  - 解析：No, he doesn't. 意思是“不，他不存。”。考点：Does he …? 用 Yes, he does. / No, he doesn't. 回答。　来源：Unit 1 · 情景交际
+- g6t1-sc-027：你想问朋友每周有多少零花钱，你说： 选项：How much pocket money do you buy every week? / How many pocket money do you get every week? / How much pocket money do you get every week? 答案：**How much pocket money do you get every week?**
+  - 解析：How much pocket money do you get every week? 意思是“你每周有多少零花钱？”。考点：money 不可数，问“多少钱”用 How much。　来源：Unit 1 · 情景交际
+- g6t1-sc-028：朋友说 I spend all my money on sweets. 你建议他存一些，你说：（图：糖果、存钱罐） 选项：You should buy more sweets. / You should save some money. / You should spend all your money. 答案：**You should save some money.**
+  - 解析：You should save some money. 意思是“你应该存一些钱。”。考点：should + 动词原形 用来提建议；save money 存钱。　来源：Unit 1 · 情景交际
+- g6t1-sc-029：你把钱递给店主，你说：（图：钱、商店） 选项：I'll take it. / Here you are. / Thank you. 答案：**Here you are.**
+  - 解析：Here you are. 意思是“给你。”。考点：把东西递给别人时说 Here you are.　来源：Unit 1 · 情景交际
+- g6t1-sc-030：店主把找的零钱递给你，你说：（图：钱、笑脸） 选项：Here you are. / Thank you. / You're welcome. 答案：**Thank you.**
+  - 解析：Thank you. 意思是“谢谢。”。考点：别人把东西递给你时要说 Thank you.　来源：Unit 1 · 情景交际
+- g6t1-sc-031：你想问同学对这件事的看法，你说：（图：对话框、问号） 选项：What's your opinion? / What's the matter with you? / What's your name? 答案：**What's your opinion?**
+  - 解析：What's your opinion? 意思是“你的看法是什么？”。考点：问别人的看法用 What's your opinion?　来源：Unit 2 · 情景交际
+- g6t1-sc-032：你想表达自己的观点“在我看来，读书很有趣”，你说：（图：书、笑脸） 选项：In my opinion is reading fun. / My opinion, reading fun. / In my opinion, reading is fun. 答案：**In my opinion, reading is fun.**
+  - 解析：In my opinion, reading is fun. 意思是“在我看来，读书很有趣。”。考点：In my opinion, + 完整的句子，表示“在我看来……”。　来源：Unit 2 · 情景交际
+- g6t1-sc-033：判断：Elephants are animals. 这句话是：（图：大象） 选项：It's a fact. / It's an opinion. / It's a fairy tale. 答案：**It's a fact.**
+  - 解析：It's a fact. 意思是“这是一个事实。”。考点：fact 事实，是能够证明的真实情况；opinion 观点，是个人的想法。　来源：Unit 2 · 情景交际
+- g6t1-sc-034：判断：Cats are the best pets. 这句话是：（图：小猫） 选项：It's an opinion. / It's a reason. / It's a fact, not an opinion. 答案：**It's an opinion.**
+  - 解析：It's an opinion. 意思是“这是一个观点。”。考点：best（最好的）是个人的看法，所以这是 opinion（观点）。　来源：Unit 2 · 情景交际
+- g6t1-sc-035：判断：Dinosaurs lived a long time ago. 这句话是：（图：恐龙） 选项：It's a debate. / It's a fact. / It's an opinion. 答案：**It's a fact.**
+  - 解析：It's a fact. 意思是“这是一个事实。”。考点：恐龙生活在很久以前，这是可以证明的事实（fact）。　来源：Unit 2 · 情景交际
+- g6t1-sc-036：判断：Maths is more interesting than English. 这句话是： 选项：It's an opinion. / It's a fact, not an opinion. / It's the truth. 答案：**It's an opinion.**
+  - 解析：It's an opinion. 意思是“这是一个观点。”。考点：有趣不有趣是每个人自己的想法，所以是 opinion（观点）。　来源：Unit 2 · 情景交际
+- g6t1-sc-037：判断：There are seven days in a week. 这句话是：（图：日历） 选项：It's an opinion. / It's a fairy tale. / It's a fact. 答案：**It's a fact.**
+  - 解析：It's a fact. 意思是“这是一个事实。”。考点：一周有七天，这是事实（fact）。　来源：Unit 2 · 情景交际
+- g6t1-sc-038：判断：Grey is a boring colour. 这句话是：（图：灰色） 选项：It's an opinion. / It's a line. / It's a fact, not an opinion. 答案：**It's an opinion.**
+  - 解析：It's an opinion. 意思是“这是一个观点。”。考点：boring（无聊的）是个人感受，所以是 opinion（观点）。　来源：Unit 2 · 情景交际
+- g6t1-sc-039：同学说 Apples are good for us. 你同意，你说：（图：苹果、点赞） 选项：I don't agree with you. / I agree with you. / You're welcome. 答案：**I agree with you.**
+  - 解析：I agree with you. 意思是“我同意你的看法。”。考点：同意别人的看法用 I agree with you.　来源：Unit 2 · 情景交际
+- g6t1-sc-040：同学说 Fairy tales are boring. 你不同意，你说：（图：童话精灵、不赞同） 选项：I agree. They're boring. / I don't agree. I think they're interesting. / Yes, they're boring. 答案：**I don't agree. I think they're interesting.**
+  - 解析：I don't agree. I think they're interesting. 意思是“我不同意，我觉得它们很有趣。”。考点：不同意别人的看法用 I don't agree.，再用 I think … 说出自己的观点。　来源：Unit 2 · 情景交际
+- g6t1-sc-041：你想建议同学多吃水果，你说：（图：苹果、香蕉） 选项：Why do you eat fruit? / Why not eat more sweets? / Why not eat more fruit? 答案：**Why not eat more fruit?**
+  - 解析：Why not eat more fruit? 意思是“为什么不多吃点水果呢？”。考点：Why not + 动词原形？用来提建议。　来源：Unit 2 · 情景交际
+- g6t1-sc-042：你想说苹果比糖果更健康，你说：（图：苹果、糖果） 选项：Apples are healthier than sweets. / Apples are healthy than sweets. / Sweets are healthier than apples. 答案：**Apples are healthier than sweets.**
+  - 解析：Apples are healthier than sweets. 意思是“苹果比糖果更健康。”。考点：两者比较用“形容词比较级 + than”：healthy → healthier。　来源：Unit 2 · 情景交际
+- g6t1-sc-043：看图比较大象和老鼠，你说：（图：大象、老鼠） 选项：The elephant is smaller than the mouse. / The elephant is bigger than the mouse. / The mouse is bigger than the elephant. 答案：**The elephant is bigger than the mouse.**
+  - 解析：The elephant is bigger than the mouse. 意思是“大象比老鼠大。”。考点：big 的比较级是 bigger（双写 g 加 er）。　来源：Unit 2 · 情景交际
+- g6t1-sc-044：同学说 I don't like grey. 你想知道原因，你说：（图：灰色、问号） 选项：What's grey? / Do you like grey or red? / Why don't you like grey? 答案：**Why don't you like grey?**
+  - 解析：Why don't you like grey? 意思是“你为什么不喜欢灰色？”。考点：问原因用 Why …?　来源：Unit 2 · 情景交际
+- g6t1-sc-045：别人问 Why do you like fairy tales? 你回答：（图：童话精灵） 选项：Because they're interesting. / I like dinosaurs and elephants. / Yes, I do. 答案：**Because they're interesting.**
+  - 解析：Because they're interesting. 意思是“因为它们很有趣。”。考点：Why 问原因，用 Because … 回答。　来源：Unit 2 · 情景交际
+- g6t1-sc-046：辩论时你想让对方说出理由，你说： 选项：What's your name? / What's your reason? / What's the time now, please? 答案：**What's your reason?**
+  - 解析：What's your reason? 意思是“你的理由是什么？”。考点：reason 原因、理由。　来源：Unit 2 · 情景交际
+- g6t1-sc-047：你想让弟弟说实话，你说：（图：男孩、问号） 选项：Tell me a fairy tale, please. / Tell me the time, please. / Tell me the truth, please. 答案：**Tell me the truth, please.**
+  - 解析：Tell me the truth, please. 意思是“请告诉我实话。”。考点：truth 事实、真相；tell the truth 说实话。　来源：Unit 2 · 情景交际
+- g6t1-sc-048：你想和同学们就“该不该吃苹果皮”进行辩论，你说：（图：苹果、对话框） 选项：Let's have a dinner. / Let's have a debate. / Let's play a game. 答案：**Let's have a debate.**
+  - 解析：Let's have a debate. 意思是“我们来辩论一下吧。”。考点：debate 辩论；have a debate 进行辩论。　来源：Unit 2 · 情景交际
+- g6t1-sc-049：看图选出正确的句子：（图：大象、灰色） 选项：The elephant is green. / The elephant is great. / The elephant is grey. 答案：**The elephant is grey.**
+  - 解析：The elephant is grey. 意思是“大象是灰色的。”。考点：grey 灰色的。　来源：Unit 2 · 情景交际
+- g6t1-sc-050：你认为红色比灰色更漂亮，你说：（图：红色、灰色） 选项：I think red is beautiful than grey. / I think red is more beautiful than grey. / I think red is beautifuler than grey. 答案：**I think red is more beautiful than grey.**
+  - 解析：I think red is more beautiful than grey. 意思是“我认为红色比灰色更漂亮。”。考点：较长的形容词比较级用 more + 形容词：more beautiful。　来源：Unit 2 · 情景交际
+- g6t1-sc-051：你想问哪个更大，大象还是恐龙，你说：（图：大象、恐龙） 选项：Which is biggest, the elephant or the dinosaur? / Which is bigger, the elephant or the dinosaur? / Which is big, the elephant or the dinosaur? 答案：**Which is bigger, the elephant or the dinosaur?**
+  - 解析：Which is bigger, the elephant or the dinosaur? 意思是“大象和恐龙，哪个更大？”。考点：两者比较用比较级：Which is bigger, A or B?　来源：Unit 2 · 情景交际
+- g6t1-sc-052：你想说苹果皮对健康有好处，你说：（图：苹果） 选项：Apple peel is bad for your health. / Apple pie is good for your health. / Apple peel is good for your health. 答案：**Apple peel is good for your health.**
+  - 解析：Apple peel is good for your health. 意思是“苹果皮对你的健康有好处。”。考点：peel（水果的）外皮；be good for … 对……有好处。　来源：Unit 2 · 情景交际
+- g6t1-sc-053：你想说吃太多糖对牙齿不好，你说：（图：糖果、牙齿） 选项：Too many sweets are bad for your teeth. / Too many sweets are good for your teeth. / Too many teeth are bad for your sweets. 答案：**Too many sweets are bad for your teeth.**
+  - 解析：Too many sweets are bad for your teeth. 意思是“吃太多糖对你的牙齿不好。”。考点：be bad for … 对……有害。　来源：Unit 2 · 情景交际
+- g6t1-sc-054：你觉得这个童话很有趣，你说：（图：童话精灵、书） 选项：I think this fairy is very tall. / I think this fairy tale is very boring. / I think this fairy tale is very interesting. 答案：**I think this fairy tale is very interesting.**
+  - 解析：I think this fairy tale is very interesting. 意思是“我觉得这个童话很有趣。”。考点：I think … 用来表达自己的观点；fairy tale 童话。　来源：Unit 2 · 情景交际
+- g6t1-sc-055：老师问 Do you have any reasons? 你有两个理由，你说： 选项：Yes. I have two seasons. / No, I don't. / Yes. I have two reasons. 答案：**Yes. I have two reasons.**
+  - 解析：Yes. I have two reasons. 意思是“是的，我有两个理由。”。考点：reason 理由，复数 reasons。　来源：Unit 2 · 情景交际
+- g6t1-sc-056：同学说出了很好的观点，你夸奖他：（图：点赞） 选项：Good morning! / Good luck! / Good point! 答案：**Good point!**
+  - 解析：Good point! 意思是“说得好！”。考点：Good point! 用来称赞别人说得有道理。　来源：Unit 2 · 情景交际
+- g6t1-sc-057：讨论开始了，你想先说说自己的看法，你说：（图：对话框） 选项：Let me tell you my name. / Let me tell you my opinion. / Let me tell you a fairy tale. 答案：**Let me tell you my opinion.**
+  - 解析：Let me tell you my opinion. 意思是“让我说说我的看法。”。考点：opinion 看法、观点。　来源：Unit 2 · 情景交际
+- g6t1-sc-058：你想和同学一起去探究事情的真相，你说： 选项：Let's explore the truth together. / Let's explore the tooth together. / Let's eat the truth together. 答案：**Let's explore the truth together.**
+  - 解析：Let's explore the truth together. 意思是“我们一起去探究真相吧。”。考点：explore 探究；truth 真相。　来源：Unit 2 · 情景交际
+- g6t1-sc-059：别人问 Which is healthier, juice or water? 你认为水更健康，你说：（图：果汁、水） 选项：I think water is healthier. / I think juice is healthier. / I think water is healthy than juice. 答案：**I think water is healthier.**
+  - 解析：I think water is healthier. 意思是“我认为水更健康。”。考点：比较两者用比较级：healthy → healthier。　来源：Unit 2 · 情景交际
+- g6t1-sc-060：直尺长 20 厘米，铅笔长 15 厘米。你说：（图：直尺、铅笔） 选项：The pencil is longer than the ruler. / The ruler is longer than the pencil. / The ruler is shorter than the pencil. 答案：**The ruler is longer than the pencil.**
+  - 解析：The ruler is longer than the pencil. 意思是“直尺比铅笔长。”。考点：long 的比较级是 longer；than 后面接被比较的对象。　来源：Unit 2 · 情景交际
+- g6t1-sc-061：看图，你想说珠穆朗玛峰是世界上最高的山：（图：雪山） 选项：It's the higher mountain in the world. / It's the highest mountain in the world. / It's a high mountain in the world. 答案：**It's the highest mountain in the world.**
+  - 解析：It's the highest mountain in the world. 意思是“它是世界上最高的山。”。考点：三者及以上比较用最高级：high → highest，最高级前要加 the。　来源：Unit 3 · 情景交际
+- g6t1-sc-062：你想介绍长江是中国最长的河：（图：河流） 选项：The Yangtze River is the longer river in China. / The Yangtze River is the longest river in China. / The Yangtze River is a long river in the world. 答案：**The Yangtze River is the longest river in China.**
+  - 解析：The Yangtze River is the longest river in China. 意思是“长江是中国最长的河。”。考点：long → longest；在某个范围内“最……”用 the + 最高级 + in …　来源：Unit 3 · 情景交际
+- g6t1-sc-063：你想问这个湖有多深，你说：（图：湖、问号） 选项：How long is the lake? / How deep is the lake? / How old is the lake? 答案：**How deep is the lake?**
+  - 解析：How deep is the lake? 意思是“这个湖有多深？”。考点：How deep 问深度，How long 问长度，How wide 问宽度。　来源：Unit 3 · 情景交际
+- g6t1-sc-064：你想问这条河有多宽，你说：（图：河流、问号） 选项：How wide is the river? / How deep is the river? / How long is the river? 答案：**How wide is the river?**
+  - 解析：How wide is the river? 意思是“这条河有多宽？”。考点：How wide 问宽度。　来源：Unit 3 · 情景交际
+- g6t1-sc-065：别人问 How high is the mountain? 这座山大约 8849 米高，你回答：（图：雪山） 选项：It's about 8,849 metres long. / It's about 8,849 kilograms. / It's about 8,849 metres high. 答案：**It's about 8,849 metres high.**
+  - 解析：It's about 8,849 metres high. 意思是“它大约 8849 米高。”。考点：说高度用“数字 + metres + high”。　来源：Unit 3 · 情景交际
+- g6t1-sc-066：看到美丽的瀑布，你感叹：（图：瀑布） 选项：How a beautiful waterfall is! / What beautiful waterfall! / What a beautiful waterfall! 答案：**What a beautiful waterfall!**
+  - 解析：What a beautiful waterfall! 意思是“多么美丽的瀑布啊！”。考点：感叹句：What + a/an + 形容词 + 单数名词！　来源：Unit 3 · 情景交际
+- g6t1-sc-067：你想告诉朋友你对大自然很感兴趣，你说：（图：树林、山） 选项：I'm interested on nature. / I'm interesting in nature. / I'm interested in nature. 答案：**I'm interested in nature.**
+  - 解析：I'm interested in nature. 意思是“我对大自然很感兴趣。”。考点：be interested in … 对……感兴趣；人感兴趣用 interested。　来源：Unit 3 · 情景交际
+- g6t1-sc-068：你想介绍徐霞客是一位著名的旅行家，你说：（图：行李箱、山） 选项：Xu Xiake is a famous teacher in our school. / Xu Xiake was a famous traveller. / Xu Xiake was a famous farmer. 答案：**Xu Xiake was a famous traveller.**
+  - 解析：Xu Xiake was a famous traveller. 意思是“徐霞客是一位著名的旅行家。”。考点：traveller 旅行者；徐霞客是古代人物，用过去时 was。　来源：Unit 3 · 情景交际
+- g6t1-sc-069：你想说徐霞客年轻时就喜欢读书，你说：（图：男孩、书） 选项：When he is young, he likes reading books. / When he was old, he didn't like reading. / When he was young, he liked reading books. 答案：**When he was young, he liked reading books.**
+  - 解析：When he was young, he liked reading books. 意思是“他年轻时就喜欢读书。”。考点：young 年轻的；说过去的事用一般过去时：was、liked。　来源：Unit 3 · 情景交际
+- g6t1-sc-070：别人问 What's the desert like? 你回答：（图：沙漠） 选项：It's green and wet. / It's cold and wet. / It's hot and dry. 答案：**It's hot and dry.**
+  - 解析：It's hot and dry. 意思是“那里又热又干。”。考点：What's … like? 问“……是什么样的”；desert 沙漠。　来源：Unit 3 · 情景交际
+- g6t1-sc-071：你想说青海湖是中国最大的湖，你说：（图：湖） 选项：Qinghai Lake is the bigest lake in China. / Qinghai Lake is the biggest lake in China. / Qinghai Lake is the bigger lake in China. 答案：**Qinghai Lake is the biggest lake in China.**
+  - 解析：Qinghai Lake is the biggest lake in China. 意思是“青海湖是中国最大的湖。”。考点：big → biggest，要双写 g 再加 est。　来源：Unit 3 · 情景交际
+- g6t1-sc-072：你想说那里有一片很大的草原，有很多羊，你说：（图：草原、羊） 选项：There is a big desert with many fish. / There are a big grassland with many sheep. / There is a big grassland with many sheep. 答案：**There is a big grassland with many sheep.**
+  - 解析：There is a big grassland with many sheep. 意思是“那里有一片很大的草原，有很多羊。”。考点：There is + 单数名词；grassland 草原。　来源：Unit 3 · 情景交际
+- g6t1-sc-073：你想说青藏高原是世界上最高的高原之一（one of …），你说：（图：高原） 选项：It's one of the highest plateaus in the world. / It's one the highest plateaus in the world. / It's one of the highest plateau in the world. 答案：**It's one of the highest plateaus in the world.**
+  - 解析：It's one of the highest plateaus in the world. 意思是“它是世界上最高的高原之一。”。考点：one of the + 最高级 + 名词复数，表示“最……之一”。　来源：Unit 3 · 情景交际
+- g6t1-sc-074：你想说大理是中国最美丽的地方之一，你说：（图：山、湖） 选项：Dali is one of the most beautiful places in China. / Dali is one of the beautifulest places in China. / Dali is one of the most beautiful place in China. 答案：**Dali is one of the most beautiful places in China.**
+  - 解析：Dali is one of the most beautiful places in China. 意思是“大理是中国最美丽的地方之一。”。考点：较长的形容词最高级用 the most + 形容词；one of 后面用名词复数。　来源：Unit 3 · 情景交际
+- g6t1-sc-075：你想问中国最长的河是哪一条，你说：（图：河流、问号） 选项：Which is the longer river in China? / Which is longest river in China? / Which is the longest river in China? 答案：**Which is the longest river in China?**
+  - 解析：Which is the longest river in China? 意思是“哪一条是中国最长的河？”。考点：最高级前要加 the。　来源：Unit 3 · 情景交际
+- g6t1-sc-076：你想邀请朋友一起去看瀑布，你说：（图：瀑布、朋友） 选项：Let's go and see the doctor. / Let's go and see the waterfall. / Let's go and swim in the waterfall. 答案：**Let's go and see the waterfall.**
+  - 解析：Let's go and see the waterfall. 意思是“我们去看瀑布吧。”。考点：Let's + 动词原形 用来提议。　来源：Unit 3 · 情景交际
+- g6t1-sc-077：湖水很深，你提醒弟弟不要去湖里游泳，你说：（图：湖、禁止） 选项：Don't swim in the lake. It's very deep. / Don't swim in the lake. It's very small. / Let's swim in the lake. It's not deep. 答案：**Don't swim in the lake. It's very deep.**
+  - 解析：Don't swim in the lake. It's very deep. 意思是“别在湖里游泳，湖水很深。”。考点：deep 深的；Don't + 动词原形 表示“不要做……”。　来源：Unit 3 · 情景交际
+- g6t1-sc-078：你想介绍这个湖的面积大约 4300 平方千米，你说：（图：湖） 选项：It's about 4,300 metres high and wide. / It's about 4,300 square kilometres. / It's about 4,300 kilometres long. 答案：**It's about 4,300 square kilometres.**
+  - 解析：It's about 4,300 square kilometres. 意思是“它的面积大约 4300 平方千米。”。考点：square kilometre 平方千米，用来说面积。　来源：Unit 3 · 情景交际
+- g6t1-sc-079：你想说徐霞客去过中国的很多地方，你说：（图：行李箱、地图） 选项：He went to many places in China. / He goes to many places in China. / He go to many places in China. 答案：**He went to many places in China.**
+  - 解析：He went to many places in China. 意思是“他去过中国的很多地方。”。考点：说过去的事用一般过去时：go → went。　来源：Unit 3 · 情景交际
+- g6t1-sc-080：你想说他写了一本关于山川河流的书，你说：（图：书、山） 选项：He writes a book about mountains and rivers. / He wrote a book about mountains and rivers. / He write a book about mountains and rivers. 答案：**He wrote a book about mountains and rivers.**
+  - 解析：He wrote a book about mountains and rivers. 意思是“他写了一本关于山川河流的书。”。考点：write 的过去式是 wrote。　来源：Unit 3 · 情景交际
+- g6t1-sc-081：你想问朋友最喜欢哪一处自然奇观，你说： 选项：Which natural wonder do you like best? / Which natural wonder do you like better? / What natural wonder are you? 答案：**Which natural wonder do you like best?**
+  - 解析：Which natural wonder do you like best? 意思是“你最喜欢哪一处自然奇观？”。考点：natural 自然的；wonder 奇观；从多个中选“最喜欢”用 like … best。　来源：Unit 3 · 情景交际
+- g6t1-sc-082：别人问 Why do you like the grassland? 你回答：（图：草原） 选项：Because it's very hot and dry. / Yes, I like it. / Because it's big and green. 答案：**Because it's big and green.**
+  - 解析：Because it's big and green. 意思是“因为它又大又绿。”。考点：Why 问原因，用 Because … 回答。　来源：Unit 3 · 情景交际
+- g6t1-sc-083：你想说“大自然真奇妙”，你说：（图：山、瀑布） 选项：Nature is wonderful. / Nature is wonder. / Nature is very terrible. 答案：**Nature is wonderful.**
+  - 解析：Nature is wonderful. 意思是“大自然真奇妙。”。考点：wonderful 是形容词“奇妙的”，wonder 是名词“奇观”。　来源：Unit 3 · 情景交际
+- g6t1-sc-084：看图选出正确的句子：（图：沙漠、骆驼） 选项：There are camels in the desert. / There are camels in the sea. / There are fish in the desert. 答案：**There are camels in the desert.**
+  - 解析：There are camels in the desert. 意思是“沙漠里有骆驼。”。考点：desert 沙漠；There are + 名词复数。　来源：Unit 3 · 情景交际
+- g6t1-sc-085：看图选出正确的句子：（图：湖、鸭子） 选项：There are ducks on the lake. / There are cows on the lake. / There are ducks in the desert. 答案：**There are ducks on the lake.**
+  - 解析：There are ducks on the lake. 意思是“湖上有鸭子。”。考点：lake 湖；在湖面上用 on the lake。　来源：Unit 3 · 情景交际
+- g6t1-sc-086：你想说珠穆朗玛峰比泰山高，你说：（图：雪山、山） 选项：Mount Tai is higher than Mount Qomolangma. / Mount Qomolangma is highest than Mount Tai. / Mount Qomolangma is higher than Mount Tai. 答案：**Mount Qomolangma is higher than Mount Tai.**
+  - 解析：Mount Qomolangma is higher than Mount Tai. 意思是“珠穆朗玛峰比泰山高。”。考点：两者比较用比较级 + than：higher than。　来源：Unit 3 · 情景交际
+- g6t1-sc-087：别人问 How long is the Yangtze River? 长江约 6300 千米长，你回答：（图：河流） 选项：It's about 6,300 years old now. / It's about 6,300 metres high. / It's about 6,300 kilometres long. 答案：**It's about 6,300 kilometres long.**
+  - 解析：It's about 6,300 kilometres long. 意思是“它大约 6300 千米长。”。考点：说长度用“数字 + kilometres / metres + long”。　来源：Unit 3 · 情景交际
+- g6t1-sc-088：朋友要去旅行，你对他说：（图：行李箱、飞机） 选项：Nice to meet you! / Have a nice trip! / Happy birthday! 答案：**Have a nice trip!**
+  - 解析：Have a nice trip! 意思是“旅途愉快！”。考点：祝别人旅途愉快用 Have a nice trip!　来源：Unit 3 · 情景交际
+- g6t1-sc-089：你想说你想像徐霞客一样走遍中国，你说：（图：地图、行李箱） 选项：I want to travel around China like he. / I want to travel around China like him. / I want travel around China like him. 答案：**I want to travel around China like him.**
+  - 解析：I want to travel around China like him. 意思是“我想像他一样走遍中国。”。考点：want to + 动词原形；like 后面用 him（宾格）。　来源：Unit 3 · 情景交际
+- g6t1-sc-090：你想问那座山有多高，你说：（图：山、问号） 选项：How high is the mountain? / How wide is the mountain? / How old is the mountain? 答案：**How high is the mountain?**
+  - 解析：How high is the mountain? 意思是“那座山有多高？”。考点：How high 问高度。　来源：Unit 3 · 情景交际
+- g6t1-sc-091：你想问同学正在做什么，你说：（图：女孩、问号） 选项：What are you? / What do you do every day? / What are you doing? 答案：**What are you doing?**
+  - 解析：What are you doing? 意思是“你在做什么？”。考点：问别人正在做什么用现在进行时：What are you doing?　来源：Unit 4 · 情景交际
+- g6t1-sc-092：同学问 What are you doing? 你正在做纸扇，你回答：（图：扇子） 选项：I'm make a paper fan. / I'm making a paper fan. / I make a paper fan yesterday. 答案：**I'm making a paper fan.**
+  - 解析：I'm making a paper fan. 意思是“我在做一把纸扇。”。考点：现在进行时：am / is / are + 动词 -ing。　来源：Unit 4 · 情景交际
+- g6t1-sc-093：你想知道做鸟食罐需要什么材料，你说：（图：鸟食罐、问号） 选项：Where do we go? / What do we eat for lunch? / What do we need? 答案：**What do we need?**
+  - 解析：What do we need? 意思是“我们需要什么？”。考点：问需要什么用 What do we need?　来源：Unit 4 · 情景交际
+- g6t1-sc-094：同学问 What do we need? 需要绳子和胶水，你回答：（图：线、胶水） 选项：We need some string and glue. / We don't need anything. / We need some sweets and juice. 答案：**We need some string and glue.**
+  - 解析：We need some string and glue. 意思是“我们需要一些绳子和胶水。”。考点：string 绳子，glue 胶水。　来源：Unit 4 · 情景交际
+- g6t1-sc-095：老师教大家做纸扇，第一步是把纸对折：（图：纸） 选项：First, fold the paper. / First, glue the paper to the floor. / First, eat the paper. 答案：**First, fold the paper.**
+  - 解析：First, fold the paper. 意思是“首先，把纸折起来。”。考点：fold 折叠；First, … 首先……　来源：Unit 4 · 情景交际
+- g6t1-sc-096：接下来要把绳子粘在底部：（图：线、胶水） 选项：Then cut the string in the middle. / Then glue the string to the bottom. / Then glue the string to the top. 答案：**Then glue the string to the bottom.**
+  - 解析：Then glue the string to the bottom. 意思是“然后把绳子粘到底部。”。考点：bottom 底部，middle 中间，top 顶部。　来源：Unit 4 · 情景交际
+- g6t1-sc-097：你想说鲁班发明了伞，你说：（图：雨伞） 选项：Lu Ban invents the umbrella. / Lu Ban invented the phone. / Lu Ban invented the umbrella. 答案：**Lu Ban invented the umbrella.**
+  - 解析：Lu Ban invented the umbrella. 意思是“鲁班发明了伞。”。考点：说过去的事用一般过去时：invent → invented。　来源：Unit 4 · 情景交际
+- g6t1-sc-098：你想问电话是谁发明的，你说：（图：电话、问号） 选项：Who invents the phone? / What invented the phone? / Who invented the phone? 答案：**Who invented the phone?**
+  - 解析：Who invented the phone? 意思是“是谁发明了电话？”。考点：问“谁做了某事”用 Who + 动词过去式 …?　来源：Unit 4 · 情景交际
+- g6t1-sc-099：你想说轮椅给人们很大的帮助，你说：（图：轮椅） 选项：The wheelchair helps people a lot. / The wheelchair helps animals fly. / The wheelchair help people a lot. 答案：**The wheelchair helps people a lot.**
+  - 解析：The wheelchair helps people a lot. 意思是“轮椅给人们很大的帮助。”。考点：主语是单数时，动词加 s：helps。　来源：Unit 4 · 情景交际
+- g6t1-sc-100：你想说有了电话，我们能轻松地和远方的人交谈，你说：（图：电话） 选项：We can talk to people far away easily. / We can talk to people far away easy. / We can't talk to people far away. 答案：**We can talk to people far away easily.**
+  - 解析：We can talk to people far away easily. 意思是“我们能轻松地和远方的人交谈。”。考点：easily 是副词，用来修饰动词 talk。　来源：Unit 4 · 情景交际
+- g6t1-sc-101：同学问 Can you make a drum? 你会做，你回答：（图：鼓） 选项：Yes, I do. / No, I can't make it. / Yes, I can. 答案：**Yes, I can.**
+  - 解析：Yes, I can. 意思是“是的，我会。”。考点：Can you …? 用 Yes, I can. / No, I can't. 回答。　来源：Unit 4 · 情景交际
+- g6t1-sc-102：比赛前你给队友鼓劲，你说：（图：加油、伙伴） 选项：We did it last year! / We can't do it! / We can do it! 答案：**We can do it!**
+  - 解析：We can do it! 意思是“我们能做到！”。考点：We can do it! 我们能做到！　来源：Unit 4 · 情景交际
+- g6t1-sc-103：大家终于完成了作品，你高兴地欢呼：（图：庆祝） 选项：We do it! / We can't do it! / We did it! 答案：**We did it!**
+  - 解析：We did it! 意思是“我们成功了！”。考点：did 是 do 的过去式；We did it! 表示“我们做到了！”　来源：Unit 4 · 情景交际
+- g6t1-sc-104：你想问这把扇子是用什么做的，你说：（图：扇子、问号） 选项：Who made of it? / What's it made of? / What's it make of? 答案：**What's it made of?**
+  - 解析：What's it made of? 意思是“它是用什么做的？”。考点：问用什么材料做的：What's it made of?　来源：Unit 4 · 情景交际
+- g6t1-sc-105：别人问 What's it made of? 这个包是用布做的，你回答：（图：布料） 选项：It's make of cloth. / It's made of cloth. / It's made of glue. 答案：**It's made of cloth.**
+  - 解析：It's made of cloth. 意思是“它是用布做的。”。考点：be made of … 由……制成；cloth 布料。　来源：Unit 4 · 情景交际
+- g6t1-sc-106：你想说你最喜欢的乐器是鼓，你说：（图：鼓） 选项：My favourite food is the drum. / My favourite instrument is a phone. / My favourite instrument is the drum. 答案：**My favourite instrument is the drum.**
+  - 解析：My favourite instrument is the drum. 意思是“我最喜欢的乐器是鼓。”。考点：instrument 乐器。　来源：Unit 4 · 情景交际
+- g6t1-sc-107：你想说可以用旧瓶子做鸟食罐，你说：（图：鸟食罐） 选项：We can make a bird feeder with an old tooth. / We can make a bird feeder with an old bottle. / We can eat a bird feeder with an old bottle. 答案：**We can make a bird feeder with an old bottle.**
+  - 解析：We can make a bird feeder with an old bottle. 意思是“我们可以用旧瓶子做一个鸟食罐。”。考点：make … with … 用……做……；bird feeder 鸟食罐。　来源：Unit 4 · 情景交际
+- g6t1-sc-108：同学做了一个很棒的发明，你夸他：（图：灯泡） 选项：What a great inventor he is! / What great invention! / What a great invention! 答案：**What a great invention!**
+  - 解析：What a great invention! 意思是“多么棒的发明啊！”。考点：invention 发明（物），inventor 发明家；感叹句 What a + 形容词 + 名词！　来源：Unit 4 · 情景交际
+- g6t1-sc-109：老师问 Who was a great inventor in ancient China? 你回答：（图：锤子、雨伞） 选项：Lu Ban is a great singer. / Lu Ban was a great invention. / Lu Ban was a great inventor. 答案：**Lu Ban was a great inventor.**
+  - 解析：Lu Ban was a great inventor. 意思是“鲁班是一位伟大的发明家。”。考点：inventor 发明家（人），invention 发明（物）。　来源：Unit 4 · 情景交际
+- g6t1-sc-110：做手工时，老师让你把扇子放在桌子中间：（图：扇子、书桌） 选项：Put the fan in the middle of the desk. / Put the fan at the bottom of the desk. / Put the fan in the middle of the drum. 答案：**Put the fan in the middle of the desk.**
+  - 解析：Put the fan in the middle of the desk. 意思是“把扇子放在桌子中间。”。考点：in the middle of … 在……的中间。　来源：Unit 4 · 情景交际
+- g6t1-sc-111：朋友问 How are you? 你很好，你回答： 选项：I'm a fan, thank you. / I'm fine, thank you. / I'm five, thank you. 答案：**I'm fine, thank you.**
+  - 解析：I'm fine, thank you. 意思是“我很好，谢谢。”。考点：fine 健康的、好的。　来源：Unit 4 · 情景交际
+- g6t1-sc-112：做手工时你需要剪刀，你问同桌：（图：剪刀） 选项：Can I eat your scissors, please? / Can I use your scissors, please? / Can you use my scissors, please? 答案：**Can I use your scissors, please?**
+  - 解析：Can I use your scissors, please? 意思是“我可以用一下你的剪刀吗？”。考点：Can I use …? 用来请求借用东西。　来源：Unit 4 · 情景交际
+- g6t1-sc-113：同学借给你胶水，你说：（图：胶水） 选项：Thanks a lot. / You're welcome. / No, I can't. 答案：**Thanks a lot.**
+  - 解析：Thanks a lot. 意思是“非常感谢。”。考点：得到别人帮助时说 Thanks a lot.　来源：Unit 4 · 情景交际
+- g6t1-sc-114：你想说很久以前，人们没有电话，你说：（图：电话、禁止） 选项：Long ago, people don't have phones. / Long ago, people didn't have phones. / Long ago, people had phones. 答案：**Long ago, people didn't have phones.**
+  - 解析：Long ago, people didn't have phones. 意思是“很久以前，人们没有电话。”。考点：long ago 表示过去，否定用 didn't + 动词原形。　来源：Unit 4 · 情景交际
+- g6t1-sc-115：你想说这个机器人能帮助老人，你说：（图：机器人、老爷爷） 选项：This robot help old people yesterday. / This robot can help old people. / This robot can helps old people. 答案：**This robot can help old people.**
+  - 解析：This robot can help old people. 意思是“这个机器人能帮助老人。”。考点：can + 动词原形。　来源：Unit 4 · 情景交际
+- g6t1-sc-116：你搬不动大箱子，想请同学帮忙，你说：（图：箱子） 选项：Can you help me, please? / Can you help yourself? / Can I help you with the box? 答案：**Can you help me, please?**
+  - 解析：Can you help me, please? 意思是“你能帮帮我吗？”。考点：请别人帮忙用 Can you help me?；Can I help you? 是“要我帮忙吗？”　来源：Unit 4 · 情景交际
+- g6t1-sc-117：做鸟食罐的最后一步是把它挂到树上：（图：鸟食罐、树） 选项：Finally, hang it on a tree. / First, hang it on a tree. / Finally, eat it on a tree. 答案：**Finally, hang it on a tree.**
+  - 解析：Finally, hang it on a tree. 意思是“最后，把它挂到树上。”。考点：First 首先，Then 然后，Finally 最后。　来源：Unit 4 · 情景交际
+- g6t1-sc-118：你想说做乐器可以用不同的材料，你说：（图：纸、布料） 选项：We can use different inventions. / We can use different materials. / We can't use any materials. 答案：**We can use different materials.**
+  - 解析：We can use different materials. 意思是“我们可以用不同的材料。”。考点：material 材料，如木头、纸、布、塑料。　来源：Unit 4 · 情景交际
+- g6t1-sc-119：你想说牙刷是一项伟大的发明，你说：（图：牙齿） 选项：The toothbrush is a great invention. / The toothbrush is a great inventor. / The tooth is a great invention. 答案：**The toothbrush is a great invention.**
+  - 解析：The toothbrush is a great invention. 意思是“牙刷是一项伟大的发明。”。考点：invention 发明（物）；tooth 牙齿，toothbrush 牙刷。　来源：Unit 4 · 情景交际
+- g6t1-sc-120：你想说“我们一起做个乐器吧”，你说：（图：鼓、吉他） 选项：Let's make an instrument together. / Let's makes an instrument together. / Let's make a instrument together. 答案：**Let's make an instrument together.**
+  - 解析：Let's make an instrument together. 意思是“我们一起做个乐器吧。”。考点：instrument 以元音音素开头，前面用 an；Let's + 动词原形。　来源：Unit 4 · 情景交际
+- g6t1-sc-121：同学看起来很不舒服，你关心地问：（图：生病的脸） 选项：What's your name? / What's the matter? / What's this on your desk? 答案：**What's the matter?**
+  - 解析：What's the matter? 意思是“怎么了？”。考点：关心别人哪里不舒服用 What's the matter?　来源：Unit 5 · 情景交际
+- g6t1-sc-122：医生问 What's the matter? 你发烧了，你回答：（图：发烧） 选项：I have a fever. / I have a fan in my hand. / I'm a doctor. 答案：**I have a fever.**
+  - 解析：I have a fever. 意思是“我发烧了。”。考点：have a fever 发烧。　来源：Unit 5 · 情景交际
+- g6t1-sc-123：你头疼，你说：（图：头疼） 选项：I have a head. / I have a toothache. / I have a headache. 答案：**I have a headache.**
+  - 解析：I have a headache. 意思是“我头疼。”。考点：headache 头痛；have a headache 头疼。　来源：Unit 5 · 情景交际
+- g6t1-sc-124：你牙疼，你说：（图：牙疼） 选项：I have a new tooth today. / I have a headache. / I have a toothache. 答案：**I have a toothache.**
+  - 解析：I have a toothache. 意思是“我牙疼。”。考点：toothache 牙痛。　来源：Unit 5 · 情景交际
+- g6t1-sc-125：你一直流鼻涕，你说：（图：流鼻涕） 选项：I have a runny nose. / I have a funny nose. / I have a sunny nose. 答案：**I have a runny nose.**
+  - 解析：I have a runny nose. 意思是“我流鼻涕。”。考点：have a runny nose 流鼻涕。　来源：Unit 5 · 情景交际
+- g6t1-sc-126：你嗓子疼，你说： 选项：I have a short throat. / I have a sore throat. / I have a sore foot. 答案：**I have a sore throat.**
+  - 解析：I have a sore throat. 意思是“我嗓子疼。”。考点：sore 疼痛的，throat 喉咙；have a sore throat 嗓子疼。　来源：Unit 5 · 情景交际
+- g6t1-sc-127：你得了流感，你说：（图：生病、病毒） 选项：I have a flower. / I have flu. / I have a fan. 答案：**I have flu.**
+  - 解析：I have flu. 意思是“我得了流感。”。考点：have flu 得了流感，flu 前一般不加 a。　来源：Unit 5 · 情景交际
+- g6t1-sc-128：朋友说 I have a bad cold. 你建议他去看医生，你说：（图：医生） 选项：You should eat more ice cream. / You shouldn't see a doctor. / You should see a doctor. 答案：**You should see a doctor.**
+  - 解析：You should see a doctor. 意思是“你应该去看医生。”。考点：should + 动词原形 用来提建议。　来源：Unit 5 · 情景交际
+- g6t1-sc-129：朋友发烧了，你建议他多喝水，好好休息：（图：水、睡觉） 选项：Drink more cola and play football. / Drink more water and have a good rest. / Eat more sweets and go to bed late. 答案：**Drink more water and have a good rest.**
+  - 解析：Drink more water and have a good rest. 意思是“多喝水，好好休息。”。考点：have a good rest 好好休息。　来源：Unit 5 · 情景交际
+- g6t1-sc-130：弟弟在光线很暗的地方看书，你提醒他：（图：书、月亮） 选项：Don't read in the dark. / Don't read in the park. / Read in the dark, please. 答案：**Don't read in the dark.**
+  - 解析：Don't read in the dark. 意思是“别在暗处看书。”。考点：in the dark 在暗处；Don't + 动词原形。　来源：Unit 5 · 情景交际
+- g6t1-sc-131：你坐在后排，看不清黑板上的字，你说：（图：黑板、眼睛） 选项：I can't eat the blackboard. / I can see the blackboard clearly. / I can't see the blackboard clearly. 答案：**I can't see the blackboard clearly.**
+  - 解析：I can't see the blackboard clearly. 意思是“我看不清黑板。”。考点：blackboard 黑板。　来源：Unit 5 · 情景交际
+- g6t1-sc-132：同学总是吃很多糖，你提醒他：（图：很多糖果） 选项：You shouldn't eat any fruit. / You shouldn't eat too many sweets. / You should eat too many sweets. 答案：**You shouldn't eat too many sweets.**
+  - 解析：You shouldn't eat too many sweets. 意思是“你不应该吃太多糖。”。考点：shouldn't + 动词原形 表示“不应该做……”。　来源：Unit 5 · 情景交际
+- g6t1-sc-133：你想提醒大家勤洗手，防止病毒传播：（图：肥皂、病毒） 选项：Wash your hands to find the virus. / Wash your hair to stop the virus. / Wash your hands to stop the virus. 答案：**Wash your hands to stop the virus.**
+  - 解析：Wash your hands to stop the virus. 意思是“洗手来阻止病毒传播。”。考点：virus 病毒。　来源：Unit 5 · 情景交际
+- g6t1-sc-134：你身体不舒服，你说：（图：戴口罩的脸） 选项：I feel very well. / I don't feel cold. / I don't feel well. 答案：**I don't feel well.**
+  - 解析：I don't feel well. 意思是“我感觉不舒服。”。考点：feel well 感觉身体好；don't feel well 感觉不舒服。　来源：Unit 5 · 情景交际
+- g6t1-sc-135：老师问 How are you feeling now? 你好多了，你回答：（图：笑脸） 选项：I'm much worse now. / I'm much bigger now. / I'm much better now. 答案：**I'm much better now.**
+  - 解析：I'm much better now. 意思是“我现在好多了。”。考点：much better 好多了（good / well 的比较级是 better）。　来源：Unit 5 · 情景交际
+- g6t1-sc-136：同学生病在家，你祝他早日康复：（图：花束） 选项：Get well soon! / Happy New Year! / Have a good time! 答案：**Get well soon!**
+  - 解析：Get well soon! 意思是“早日康复！”。考点：Get well soon! 早日康复！　来源：Unit 5 · 情景交际
+- g6t1-sc-137：朋友问 Can you help me carry the books? 你很乐意，你回答：（图：书、笑脸） 选项：Sorry, I'm very busy now. / Yes, gladly. / No, gladly. 答案：**Yes, gladly.**
+  - 解析：Yes, gladly. 意思是“好的，很乐意。”。考点：gladly 乐意地。　来源：Unit 5 · 情景交际
+- g6t1-sc-138：你想告诉大家健康很重要，你说： 选项：Health matters. / Matter is health. / Health doesn't matter. 答案：**Health matters.**
+  - 解析：Health matters. 意思是“健康很重要。”。考点：matter 作动词，意思是“重要，要紧”。　来源：Unit 5 · 情景交际
+- g6t1-sc-139：你想问爷爷感觉怎么样，你说：（图：爷爷） 选项：What are you doing, Grandpa? / How are you feeling, Grandpa? / How old are you, Grandpa? 答案：**How are you feeling, Grandpa?**
+  - 解析：How are you feeling, Grandpa? 意思是“爷爷，您感觉怎么样？”。考点：问别人身体感觉用 How are you feeling?　来源：Unit 5 · 情景交际
+- g6t1-sc-140：妈妈问 What's the matter with Tom? 汤姆发烧了，你回答：（图：男孩、发烧） 选项：He has a fever. / He have a fever. / He is a fever. 答案：**He has a fever.**
+  - 解析：He has a fever. 意思是“他发烧了。”。考点：主语是 he / she 时，have 要变成 has。　来源：Unit 5 · 情景交际
+- g6t1-sc-141：莉莉牙疼，你告诉老师：（图：女孩、牙疼） 选项：She has a tooth. / She has a toothache. / She have a toothache. 答案：**She has a toothache.**
+  - 解析：She has a toothache. 意思是“她牙疼。”。考点：主语是 she 时用 has；toothache 牙痛。　来源：Unit 5 · 情景交际
+- g6t1-sc-142：弟弟看电视看了很久，眼睛很累，妈妈说：（图：电视、眼睛） 选项：You shouldn't watch TV with your friends. / You shouldn't watch TV for too long. / You should watch TV all day. 答案：**You shouldn't watch TV for too long.**
+  - 解析：You shouldn't watch TV for too long. 意思是“你不应该看太久电视。”。考点：shouldn't 不应该；保护眼睛不要长时间看电视。　来源：Unit 5 · 情景交际
+- g6t1-sc-143：你想说每天锻炼对我们有好处，你说：（图：跑步） 选项：Doing exercise every day are good for us. / Doing exercise every day is bad for us. / Doing exercise every day is good for us. 答案：**Doing exercise every day is good for us.**
+  - 解析：Doing exercise every day is good for us. 意思是“每天锻炼对我们有好处。”。考点：be good for … 对……有好处；动词 -ing 作主语，后面用 is。　来源：Unit 5 · 情景交际
+- g6t1-sc-144：看书久了，你提醒同学看看远处让眼睛休息：（图：窗户、眼睛） 选项：Look at your phone for a while. / Look at the sun for a long time. / Look out of the window for a while. 答案：**Look out of the window for a while.**
+  - 解析：Look out of the window for a while. 意思是“看看窗外，休息一会儿。”。考点：保护眼睛：读书一段时间后要远眺休息。　来源：Unit 5 · 情景交际
+- g6t1-sc-145：你想提醒同学咳嗽时要捂住嘴：（图：戴口罩的脸） 选项：Cover your mouth when you cough. / Cover your eyes when you cough. / Open your mouth when you cough. 答案：**Cover your mouth when you cough.**
+  - 解析：Cover your mouth when you cough. 意思是“咳嗽时要捂住嘴。”。考点：cover 遮盖；when 当……的时候。　来源：Unit 5 · 情景交际
+- g6t1-sc-146：你生病了，想问医生自己该怎么做：（图：医生、问号） 选项：What should I do? / What do I should do? / What should I doing? 答案：**What should I do?**
+  - 解析：What should I do? 意思是“我该怎么办？”。考点：should 的特殊疑问句：What should I do?　来源：Unit 5 · 情景交际
+- g6t1-sc-147：医生让你这种药一天吃三次，他说：（图：药） 选项：Take this medicine three times a day. / Take this medicine three times a year. / Take this medicine thirty times a day. 答案：**Take this medicine three times a day.**
+  - 解析：Take this medicine three times a day. 意思是“这种药一天吃三次。”。考点：take medicine 吃药；three times a day 一天三次。　来源：Unit 5 · 情景交际
+- g6t1-sc-148：你想说水果和蔬菜让我们保持健康：（图：苹果、胡萝卜） 选项：Sweets and cola keep us healthy. / Fruit and vegetables make us ill. / Fruit and vegetables keep us healthy. 答案：**Fruit and vegetables keep us healthy.**
+  - 解析：Fruit and vegetables keep us healthy. 意思是“水果和蔬菜让我们保持健康。”。考点：keep us healthy 使我们保持健康。　来源：Unit 5 · 情景交际
+- g6t1-sc-149：你想说要早睡早起：（图：床、闹钟） 选项：Go to bed early and get up late. / Go to bed early and get up early. / Go to bed late and get up late. 答案：**Go to bed early and get up early.**
+  - 解析：Go to bed early and get up early. 意思是“早睡早起。”。考点：early 早，late 晚。　来源：Unit 5 · 情景交际
+- g6t1-sc-150：你感冒了，打电话告诉老师今天不能去上学：（图：电话、生病） 选项：I can't go to school today. I'm ill. / I can go to school today. I'm ill. / I can't go to school today. I'm happy. 答案：**I can't go to school today. I'm ill.**
+  - 解析：I can't go to school today. I'm ill. 意思是“我今天不能去上学，我生病了。”。考点：ill 生病的；can't + 动词原形。　来源：Unit 5 · 情景交际
+- g6t1-sc-151：你看到一片美丽的风景，你感叹：（图：风景） 选项：What a beautiful view! / What beautiful view! / How a beautiful view! 答案：**What a beautiful view!**
+  - 解析：What a beautiful view! 意思是“多么美丽的景色啊！”。考点：感叹句：What + a/an + 形容词 + 单数名词！view 景色。　来源：Unit 6 · 情景交际
+- g6t1-sc-152：你看到一座漂亮的桥，你感叹：（图：桥） 选项：What pretty bridge! / What a pretty bridge! / How pretty bridge! 答案：**What a pretty bridge!**
+  - 解析：What a pretty bridge! 意思是“多么漂亮的桥啊！”。考点：pretty 漂亮的；What a + 形容词 + 单数名词！　来源：Unit 6 · 情景交际
+- g6t1-sc-153：你想介绍泼水节在四月，你说：（图：水花、日历） 选项：The Water-Splashing Festival is at April. / The Water-Splashing Festival is on April. / The Water-Splashing Festival is in April. 答案：**The Water-Splashing Festival is in April.**
+  - 解析：The Water-Splashing Festival is in April. 意思是“泼水节在四月。”。考点：在某个月份用 in：in April。　来源：Unit 6 · 情景交际
+- g6t1-sc-154：你想说泼水节时人们互相泼水，你说：（图：水花、朋友） 选项：People throw snow at each other. / People splash water on each other. / People drink water with each other. 答案：**People splash water on each other.**
+  - 解析：People splash water on each other. 意思是“人们互相泼水。”。考点：splash 泼水；each other 互相。　来源：Unit 6 · 情景交际
+- g6t1-sc-155：你想说傣族人认为水能带来好运，你说：（图：水滴、四叶草） 选项：Water brings bad luck to people. / Water bring good luck. / Water brings good luck. 答案：**Water brings good luck.**
+  - 解析：Water brings good luck. 意思是“水会带来好运。”。考点：luck 好运；bring good luck 带来好运；主语是单数，动词加 s。　来源：Unit 6 · 情景交际
+- g6t1-sc-156：好朋友明天要参加比赛，你说：（图：四叶草） 选项：Good luck! / Good idea! / Good night! 答案：**Good luck!**
+  - 解析：Good luck! 意思是“祝你好运！”。考点：祝别人好运用 Good luck!　来源：Unit 6 · 情景交际
+- g6t1-sc-157：你想问外国朋友会不会说汉语，你说：（图：对话框、问号） 选项：Do you speak Chinese food? / Can you eat Chinese? / Can you speak Chinese? 答案：**Can you speak Chinese?**
+  - 解析：Can you speak Chinese? 意思是“你会说汉语吗？”。考点：speak + 语言：会说某种语言。　来源：Unit 6 · 情景交际
+- g6t1-sc-158：别人问 What language do people speak in Australia? 你回答：（图：袋鼠） 选项：They speaks English. / They speak English. / They speak Australia. 答案：**They speak English.**
+  - 解析：They speak English. 意思是“他们说英语。”。考点：speak 后面接语言（English、Chinese）；they 后动词用原形。　来源：Unit 6 · 情景交际
+- g6t1-sc-159：你想说不同的国家有不同的文化，你说：（图：地球） 选项：All countries have the same culture. / Different countries has different cultures. / Different countries have different cultures. 答案：**Different countries have different cultures.**
+  - 解析：Different countries have different cultures. 意思是“不同的国家有不同的文化。”。考点：cultural 文化的，culture 文化；主语是复数，用 have。　来源：Unit 6 · 情景交际
+- g6t1-sc-160：你想说你想亲眼看看世界，你说：（图：地球、眼睛） 选项：I want to see the world with my own eyes. / I want to see the world with my own ears. / I want see the world with my own eyes. 答案：**I want to see the world with my own eyes.**
+  - 解析：I want to see the world with my own eyes. 意思是“我想亲眼看看这个世界。”。考点：with my own eyes 亲眼；want to + 动词原形。　来源：Unit 6 · 情景交际
+- g6t1-sc-161：你想用英语说“入乡随俗”，你说：（图：地球、握手） 选项：When in Rome, eat Chinese food. / When in Rome, do as the Romans do. / Rome was not built in a day. 答案：**When in Rome, do as the Romans do.**
+  - 解析：When in Rome, do as the Romans do. 意思是“入乡随俗。”。考点：When in Rome, do as the Romans do. 入乡随俗（到了一个地方就按那里的习俗做事）。　来源：Unit 6 · 情景交际
+- g6t1-sc-162：你想问朋友去年夏天去了哪里，你说：（图：太阳、问号） 选项：Where did you go last summer? / Where will you go last summer? / Where do you go last summer? 答案：**Where did you go last summer?**
+  - 解析：Where did you go last summer? 意思是“你去年夏天去了哪里？”。考点：last summer 表示过去，问句用 did + 动词原形。　来源：Unit 6 · 情景交际
+- g6t1-sc-163：朋友问 Where did you go? 你去了伦敦，你回答：（图：飞机、桥） 选项：I go to London. / I will go to London. / I went to London. 答案：**I went to London.**
+  - 解析：I went to London. 意思是“我去了伦敦。”。考点：go 的过去式是 went。　来源：Unit 6 · 情景交际
+- g6t1-sc-164：你想问朋友在那里看到了什么，你说：（图：相机、问号） 选项：What did you see there? / What did you saw there? / Where did you see? 答案：**What did you see there?**
+  - 解析：What did you see there? 意思是“你在那里看到了什么？”。考点：did 后面用动词原形 see。　来源：Unit 6 · 情景交际
+- g6t1-sc-165：看图选出正确的句子：（图：长颈鹿） 选项：The giraffe has a long neck. / The giraffe has a long nose. / The giraffe have a long neck. 答案：**The giraffe has a long neck.**
+  - 解析：The giraffe has a long neck. 意思是“长颈鹿有长长的脖子。”。考点：neck 脖子；主语是单数用 has。　来源：Unit 6 · 情景交际
+- g6t1-sc-166：你想说伦敦的塔桥很有名，你说：（图：桥） 选项：Tower Bridge are very famous. / Tower Bridge is very famous. / Tower Bridge is very funny. 答案：**Tower Bridge is very famous.**
+  - 解析：Tower Bridge is very famous. 意思是“塔桥非常有名。”。考点：bridge 桥；famous 著名的。　来源：Unit 6 · 情景交际
+- g6t1-sc-167：你邀请朋友长大后一起环游世界，你说：（图：地球、飞机） 选项：Let's travels around the world! / Let's travel around the room! / Let's travel around the world! 答案：**Let's travel around the world!**
+  - 解析：Let's travel around the world! 意思是“我们去环游世界吧！”。考点：travel around the world 环游世界；Let's + 动词原形。　来源：Unit 6 · 情景交际
+- g6t1-sc-168：你向外国朋友介绍：在中国，人们过春节时吃饺子：（图：饺子、红包） 选项：In China, people eat dumplings at Christmas. / In China, people eat dumplings at the Spring Festival. / In China, people eat mooncakes at the Spring Festival. 答案：**In China, people eat dumplings at the Spring Festival.**
+  - 解析：In China, people eat dumplings at the Spring Festival. 意思是“在中国，人们过春节时吃饺子。”。考点：介绍中国的节日文化：Spring Festival 春节，dumplings 饺子。　来源：Unit 6 · 情景交际
+- g6t1-sc-169：你在国外想去那座桥，向路人问路：（图：桥、地图） 选项：Excuse me, how old is the bridge? / Sorry, where is my bridge? / Excuse me, how can I get to the bridge? 答案：**Excuse me, how can I get to the bridge?**
+  - 解析：Excuse me, how can I get to the bridge? 意思是“打扰一下，我怎样才能到那座桥？”。考点：问路：Excuse me, how can I get to …?　来源：Unit 6 · 情景交际
+- g6t1-sc-170：你想说那里的人很友好，你说：（图：笑脸、挥手） 选项：The people there are very friendly. / The people there is very friendly. / The people there are very angry. 答案：**The people there are very friendly.**
+  - 解析：The people there are very friendly. 意思是“那里的人很友好。”。考点：people 是复数，后面用 are。　来源：Unit 6 · 情景交际
+- g6t1-sc-171：朋友给你看旅行照片，你夸道：（图：相机） 选项：How nice photo! / What nice photos! / What a nice photos! 答案：**What nice photos!**
+  - 解析：What nice photos! 意思是“多么好看的照片啊！”。考点：What + 形容词 + 名词复数！复数前不用 a。　来源：Unit 6 · 情景交际
+- g6t1-sc-172：你想说文化差异很有趣，你说：（图：地球、笑脸） 选项：Cultural differences is interesting. / Cultural differences are interesting. / Cultural differences are boring. 答案：**Cultural differences are interesting.**
+  - 解析：Cultural differences are interesting. 意思是“文化差异很有趣。”。考点：cultural 文化的；differences 是复数，用 are。　来源：Unit 6 · 情景交际
+- g6t1-sc-173：你想问朋友明年打算去哪里，你说：（图：行李箱、问号） 选项：Where will you go next year? / Where are you going to go last year? / Where did you go next year? 答案：**Where will you go next year?**
+  - 解析：Where will you go next year? 意思是“你明年要去哪里？”。考点：next year 表示将来，用 will + 动词原形。　来源：Unit 6 · 情景交际
+- g6t1-sc-174：朋友问 Will you visit Thailand? 你会去，你回答：（图：飞机、大象） 选项：No, I won't visit it. / Yes, I will. / Yes, I do. 答案：**Yes, I will.**
+  - 解析：Yes, I will. 意思是“是的，我会去。”。考点：Will you …? 用 Yes, I will. / No, I won't. 回答。　来源：Unit 6 · 情景交际
+- g6t1-sc-175：你想说你想坐飞机去北京，你说：（图：飞机） 选项：I want to go to Beijing by ship. / I want to go to Beijing by bike. / I want to go to Beijing by plane. 答案：**I want to go to Beijing by plane.**
+  - 解析：I want to go to Beijing by plane. 意思是“我想坐飞机去北京。”。考点：by plane 乘飞机。　来源：Unit 6 · 情景交际
+- g6t1-sc-176：外国朋友说 Thank you for showing me around. 你回答：（图：握手） 选项：Thank you. / Yes, please. Show me more. / You're welcome. 答案：**You're welcome.**
+  - 解析：You're welcome. 意思是“不客气。”。考点：别人道谢时回答 You're welcome.　来源：Unit 6 · 情景交际
+- g6t1-sc-177：你想说这是世界上最长的桥之一，你说：（图：桥） 选项：It's one of the longest bridge in the world. / It's one of the longest bridges in the world. / It's one of the longer bridges in the world. 答案：**It's one of the longest bridges in the world.**
+  - 解析：It's one of the longest bridges in the world. 意思是“它是世界上最长的桥之一。”。考点：one of the + 最高级 + 名词复数。　来源：Unit 6 · 情景交际
+- g6t1-sc-178：在博物馆，你想问能不能在这里拍照：（图：相机、问号） 选项：Can I make photos here? / Can you take me here? / Can I take photos here? 答案：**Can I take photos here?**
+  - 解析：Can I take photos here? 意思是“我可以在这里拍照吗？”。考点：take photos 拍照。　来源：Unit 6 · 情景交际
+- g6t1-sc-179：你想问那里四月的天气怎么样，你说：（图：天气、日历） 选项：What's the weather like in April? / What's the weather like on April? / What's April like the weather? 答案：**What's the weather like in April?**
+  - 解析：What's the weather like in April? 意思是“那里四月的天气怎么样？”。考点：问天气用 What's the weather like …?；月份前用 in。　来源：Unit 6 · 情景交际
+- g6t1-sc-180：朋友说 I'm going to travel to Australia. 你对他说：（图：行李箱、飞机） 选项：Have a good trip! / Get well soon! / Happy birthday to you! 答案：**Have a good trip!**
+  - 解析：Have a good trip! 意思是“旅途愉快！”。考点：祝别人旅途愉快用 Have a good trip!　来源：Unit 6 · 情景交际

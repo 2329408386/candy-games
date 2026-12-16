@@ -1,0 +1,3846 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据五年级上册各单元核心单词和句型自编，非教材原题。", "每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "先听录音（可以点“再听一遍”），再选出答案并提交。",
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 What's on your plate? · 健康饮食",
+   "U2": "Unit 2 A green life · 绿色生活",
+   "U3": "Unit 3 Happy together · 快乐相处",
+   "U4": "Unit 4 A better me · 更好的自己",
+   "U5": "Unit 5 Look into the future · 展望未来",
+   "U6": "Unit 6 Enjoy the festivals · 欢度节日"
+  }
+ },
+ "questions": [
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plate.dfc5b6ea.mp3",
+   "audioText": "plate",
+   "options": ["nuts", "meat", "plate", "soup"],
+   "answer": "plate",
+   "explanation": "录音读的是 plate，意思是“盘子”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-001"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-candy.9b0fa5ce.mp3",
+   "audioText": "candy",
+   "options": ["bread", "nuts", "candy", "plate"],
+   "answer": "candy",
+   "explanation": "录音读的是 candy，意思是“糖果”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-002"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-chocolate.19665acc.mp3",
+   "audioText": "chocolate",
+   "options": ["chocolate", "cola", "nuts", "bread"],
+   "answer": "chocolate",
+   "explanation": "录音读的是 chocolate，意思是“巧克力”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-003"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cola.0cac3ed1.mp3",
+   "audioText": "cola",
+   "options": ["soup", "cola", "chips", "potato"],
+   "answer": "cola",
+   "explanation": "录音读的是 cola，意思是“可乐”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-004"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-chips.684c959e.mp3",
+   "audioText": "chips",
+   "options": ["candy", "noodles", "biscuit", "chips"],
+   "answer": "chips",
+   "explanation": "录音读的是 chips，意思是“炸薯条”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-005"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-soup.231f50c1.mp3",
+   "audioText": "soup",
+   "options": ["biscuit", "soup", "candy", "chocolate"],
+   "answer": "soup",
+   "explanation": "录音读的是 soup，意思是“汤”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-006"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-potato.58cc76ab.mp3",
+   "audioText": "potato",
+   "options": ["plate", "soup", "potato", "noodles"],
+   "answer": "potato",
+   "explanation": "录音读的是 potato，意思是“土豆”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-007"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-meat.70083967.mp3",
+   "audioText": "meat",
+   "options": ["bread", "nuts", "meat", "soup"],
+   "answer": "meat",
+   "explanation": "录音读的是 meat，意思是“肉”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-008"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bread.79061d0a.mp3",
+   "audioText": "bread",
+   "options": ["candy", "soup", "bread", "potato"],
+   "answer": "bread",
+   "explanation": "录音读的是 bread，意思是“面包”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-009"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-biscuit.0da7c007.mp3",
+   "audioText": "biscuit",
+   "options": ["candy", "biscuit", "potato", "bread"],
+   "answer": "biscuit",
+   "explanation": "录音读的是 biscuit，意思是“饼干”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-010"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-nuts.e03439a0.mp3",
+   "audioText": "nuts",
+   "options": ["chocolate", "cola", "candy", "nuts"],
+   "answer": "nuts",
+   "explanation": "录音读的是 nuts，意思是“坚果”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-011"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-noodles.427082d9.mp3",
+   "audioText": "noodles",
+   "options": ["cola", "chips", "noodles", "bread"],
+   "answer": "noodles",
+   "explanation": "录音读的是 noodles，意思是“面条”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词和短语：plate、candy、chocolate、cola、chips、soup、potato、meat、bread、biscuit、nuts、noodles。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-012"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-healthy.39f37e2c.mp3",
+   "audioText": "healthy",
+   "options": ["heavy", "happy", "healthy", "hungry"],
+   "answer": "healthy",
+   "explanation": "录音读的是 healthy，意思是“健康的”。注意和 heavy、happy、hungry 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-013"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-heavy.0cb5c66a.mp3",
+   "audioText": "heavy",
+   "options": ["healthy", "happy", "hurry", "heavy"],
+   "answer": "heavy",
+   "explanation": "录音读的是 heavy，意思是“沉重的”。注意和 healthy、happy、hurry 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-014"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sleepy.8ccd0da2.mp3",
+   "audioText": "sleepy",
+   "options": ["slow", "sweet", "sleepy", "sleep"],
+   "answer": "sleepy",
+   "explanation": "录音读的是 sleepy，意思是“困倦的”。注意和 sleep、slow、sweet 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-015"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-stomach.80ca20f0.mp3",
+   "audioText": "stomach",
+   "options": ["snack", "stop", "story", "stomach"],
+   "answer": "stomach",
+   "explanation": "录音读的是 stomach，意思是“胃”。注意和 snack、stop、story 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-016"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-enough.2854090d.mp3",
+   "audioText": "enough",
+   "options": ["enough", "early", "often", "orange"],
+   "answer": "enough",
+   "explanation": "录音读的是 enough，意思是“足够”。注意和 orange、often、early 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-017"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-choose.4741c249.mp3",
+   "audioText": "choose",
+   "options": ["shoes", "choose", "cheese", "juice"],
+   "answer": "choose",
+   "explanation": "录音读的是 choose，意思是“挑选，选择”。注意和 cheese、shoes、juice 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-018"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-always.cc5804ea.mp3",
+   "audioText": "always",
+   "options": ["away", "sometimes", "always", "also"],
+   "answer": "always",
+   "explanation": "录音读的是 always，意思是“总是”。注意和 also、away、sometimes 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-019"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-problem.7e054b7c.mp3",
+   "audioText": "problem",
+   "options": ["problem", "people", "purple", "plate"],
+   "answer": "problem",
+   "explanation": "录音读的是 problem，意思是“问题”。注意和 plate、purple、people 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-020"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sugar.caf2e6b3.mp3",
+   "audioText": "sugar",
+   "options": ["soup", "sugar", "supper", "singer"],
+   "answer": "sugar",
+   "explanation": "录音读的是 sugar，意思是“糖”。注意和 soup、supper、singer 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-021"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-snack.7feaf2c9.mp3",
+   "audioText": "snack",
+   "options": ["snack", "sleepy", "stomach", "snake"],
+   "answer": "snack",
+   "explanation": "录音读的是 snack，意思是“小吃，零食”。注意和 snake、stomach、sleepy 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心单词：healthy、heavy、sleepy、stomach、enough、choose、always、problem、sugar、snack。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-022"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-you-should-eat-more-vegetables.7786a85e.mp3",
+   "audioText": "You should eat more vegetables.",
+   "options": [
+    "You should eat more fruit.",
+    "You should eat more meat.",
+    "You should drink more water.",
+    "You should eat more vegetables."
+   ],
+   "answer": "You should eat more vegetables.",
+   "explanation": "录音读的是 You should eat more vegetables.，意思是“你应该多吃蔬菜。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-023"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-don-t-eat-too-much-candy.8924fa41.mp3",
+   "audioText": "Don't eat too much candy.",
+   "options": [
+    "Don't eat too much candy.",
+    "Don't drink too much cola.",
+    "Don't eat too many chips.",
+    "Don't eat too much chocolate."
+   ],
+   "answer": "Don't eat too much candy.",
+   "explanation": "录音读的是 Don't eat too much candy.，意思是“不要吃太多糖果。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-024"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-s-on-your-plate.d06489b9.mp3",
+   "audioText": "What's on your plate?",
+   "options": ["What's in your bag?", "What's on your desk?", "What's on your plate?", "Where's your plate?"],
+   "answer": "What's on your plate?",
+   "explanation": "录音读的是 What's on your plate?，意思是“你的盘子里有什么？”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-025"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-have-rice-and-fish-for-lunch.e53ec824.mp3",
+   "audioText": "I have rice and fish for lunch.",
+   "options": [
+    "I have rice and meat for lunch.",
+    "I have rice and fish for dinner.",
+    "I have rice and fish for lunch.",
+    "I have noodles and fish for lunch."
+   ],
+   "answer": "I have rice and fish for lunch.",
+   "explanation": "录音读的是 I have rice and fish for lunch.，意思是“我午饭吃米饭和鱼。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-026"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-stomach-doesn-t-feel-good.2895bf28.mp3",
+   "audioText": "My stomach doesn't feel good.",
+   "options": [
+    "My stomach doesn't feel good.",
+    "My stomach feels good.",
+    "My leg doesn't feel good.",
+    "My tooth doesn't feel good."
+   ],
+   "answer": "My stomach doesn't feel good.",
+   "explanation": "录音读的是 My stomach doesn't feel good.，意思是“我的胃不舒服。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-027"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-that-s-enough-thank-you.cbdc2572.mp3",
+   "audioText": "That's enough, thank you.",
+   "options": ["That's enough, thank you.", "That's good, thank you.", "That's not enough.", "That's enough, Sam."],
+   "answer": "That's enough, thank you.",
+   "explanation": "录音读的是 That's enough, thank you.，意思是“够了，谢谢。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-028"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-fruit-is-good-for-you.558d6d90.mp3",
+   "audioText": "Fruit is good for you.",
+   "options": ["Fruit is good for you.", "Cola is good for you.", "Candy is bad for you.", "Fruit is bad for you."],
+   "answer": "Fruit is good for you.",
+   "explanation": "录音读的是 Fruit is good for you.，意思是“水果对你有好处。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-029"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-choose-healthy-food.2b59f39a.mp3",
+   "audioText": "Let's choose healthy food.",
+   "options": [
+    "Let's cook healthy food.",
+    "Let's choose healthy drinks.",
+    "Let's choose some candy.",
+    "Let's choose healthy food."
+   ],
+   "answer": "Let's choose healthy food.",
+   "explanation": "录音读的是 Let's choose healthy food.，意思是“我们来选健康的食物吧。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? 核心句型：You should … / Don't eat too much … / What's on your plate? / What do you have for lunch? / … is good (bad) for you."
+   },
+   "id": "g5t1-lw-030"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-newspaper.38e5e68a.mp3",
+   "audioText": "newspaper",
+   "options": ["walk to school", "seat", "shop", "newspaper"],
+   "answer": "newspaper",
+   "explanation": "录音读的是 newspaper，意思是“报纸”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-031"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-recycle.f78dbba3.mp3",
+   "audioText": "recycle",
+   "options": ["recycle", "box", "ride a bike", "seat"],
+   "answer": "recycle",
+   "explanation": "录音读的是 recycle，意思是“回收利用”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-032"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shop.74ec1c5e.mp3",
+   "audioText": "shop",
+   "options": ["take the bus", "recycle", "shop", "newspaper"],
+   "answer": "shop",
+   "explanation": "录音读的是 shop，意思是“商店”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-033"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-seat.6c4f52e7.mp3",
+   "audioText": "seat",
+   "options": ["seat", "turn off the light", "shop", "save water"],
+   "answer": "seat",
+   "explanation": "录音读的是 seat，意思是“座位”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-034"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plant-trees.b9e550b6.mp3",
+   "audioText": "plant trees",
+   "options": ["shop", "newspaper", "save water", "plant trees"],
+   "answer": "plant trees",
+   "explanation": "录音读的是 plant trees，意思是“种树”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-035"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-ride-a-bike.0a64096e.mp3",
+   "audioText": "ride a bike",
+   "options": ["box", "ride a bike", "save water", "plastic bottle"],
+   "answer": "ride a bike",
+   "explanation": "录音读的是 ride a bike，意思是“骑自行车”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-036"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-take-the-bus.9fa66af6.mp3",
+   "audioText": "take the bus",
+   "options": ["seat", "newspaper", "shop", "take the bus"],
+   "answer": "take the bus",
+   "explanation": "录音读的是 take the bus，意思是“乘公共汽车”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-037"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-turn-off-the-light.3bcf3a89.mp3",
+   "audioText": "turn off the light",
+   "options": ["recycle", "plastic bottle", "turn off the light", "shop"],
+   "answer": "turn off the light",
+   "explanation": "录音读的是 turn off the light，意思是“关灯”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-038"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-save-water.33a18acc.mp3",
+   "audioText": "save water",
+   "options": ["save water", "plastic bottle", "plant trees", "ride a bike"],
+   "answer": "save water",
+   "explanation": "录音读的是 save water，意思是“节约用水”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-039"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plastic-bottle.8ca4e774.mp3",
+   "audioText": "plastic bottle",
+   "options": ["plastic bottle", "ride a bike", "recycle", "newspaper"],
+   "answer": "plastic bottle",
+   "explanation": "录音读的是 plastic bottle，意思是“塑料瓶”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-040"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-box.0e2683ce.mp3",
+   "audioText": "box",
+   "options": ["walk to school", "save water", "take the bus", "box"],
+   "answer": "box",
+   "explanation": "录音读的是 box，意思是“盒子”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-041"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-walk-to-school.96881bcf.mp3",
+   "audioText": "walk to school",
+   "options": ["take the bus", "plant trees", "recycle", "walk to school"],
+   "answer": "walk to school",
+   "explanation": "录音读的是 walk to school，意思是“步行上学”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词和短语：newspaper、recycle、shop、seat、plant trees、ride a bike、take the bus、turn off the light、save water、plastic bottle、box、walk to school。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-042"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-waste.0c1e4d6f.mp3",
+   "audioText": "waste",
+   "options": ["wait", "water", "waste", "west"],
+   "answer": "waste",
+   "explanation": "录音读的是 waste，意思是“废弃物”。注意和 west、wait、water 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-043"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-plastic.727f7c0c.mp3",
+   "audioText": "plastic",
+   "options": ["picnic", "place", "plate", "plastic"],
+   "answer": "plastic",
+   "explanation": "录音读的是 plastic，意思是“塑料的”。注意和 plate、place、picnic 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-044"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-throw.4a6328b1.mp3",
+   "audioText": "throw",
+   "options": ["grow", "throw", "through", "three"],
+   "answer": "throw",
+   "explanation": "录音读的是 throw，意思是“扔”。注意和 three、grow、through 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-045"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-useful.059a1b8c.mp3",
+   "audioText": "useful",
+   "options": ["useful", "usually", "beautiful", "careful"],
+   "answer": "useful",
+   "explanation": "录音读的是 useful，意思是“有用的”。注意和 usually、careful、beautiful 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-046"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-metal.8063389e.mp3",
+   "audioText": "metal",
+   "options": ["middle", "metal", "medal", "meat"],
+   "answer": "metal",
+   "explanation": "录音读的是 metal，意思是“金属”。注意和 meat、medal、middle 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-047"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-newspaper.38e5e68a.mp3",
+   "audioText": "newspaper",
+   "options": ["notebook", "number", "newspaper", "paper"],
+   "answer": "newspaper",
+   "explanation": "录音读的是 newspaper，意思是“报纸”。注意和 paper、notebook、number 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-048"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-recycle.f78dbba3.mp3",
+   "audioText": "recycle",
+   "options": ["circle", "bicycle", "recycle", "rectangle"],
+   "answer": "recycle",
+   "explanation": "录音读的是 recycle，意思是“回收利用”。注意和 bicycle、circle、rectangle 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-049"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-flat.0b172452.mp3",
+   "audioText": "flat",
+   "options": ["flag", "flat", "fat", "flower"],
+   "answer": "flat",
+   "explanation": "录音读的是 flat，意思是“平的”。注意和 flag、fat、flower 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-050"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-beginning.97d204d2.mp3",
+   "audioText": "beginning",
+   "options": ["beginning", "morning", "begin", "building"],
+   "answer": "beginning",
+   "explanation": "录音读的是 beginning，意思是“开始，开端”。注意和 begin、morning、building 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-051"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-land.2b04d25e.mp3",
+   "audioText": "land",
+   "options": ["land", "lamp", "hand", "lunch"],
+   "answer": "land",
+   "explanation": "录音读的是 land，意思是“陆地”。注意和 lamp、hand、lunch 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心单词：waste、plastic、throw、useful、metal、newspaper、recycle、flat、beginning、land。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-052"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-don-t-throw-waste-into-the-river.8362f0af.mp3",
+   "audioText": "Don't throw waste into the river.",
+   "options": [
+    "Don't throw waste into the river.",
+    "Don't throw waste on the ground.",
+    "Don't throw bottles into the river.",
+    "Don't throw paper into the river."
+   ],
+   "answer": "Don't throw waste into the river.",
+   "explanation": "录音读的是 Don't throw waste into the river.，意思是“不要把垃圾扔进河里。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-053"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-can-recycle-plastic-bottles.96f012a0.mp3",
+   "audioText": "We can recycle plastic bottles.",
+   "options": [
+    "We can recycle plastic bottles.",
+    "We can recycle old newspapers.",
+    "We can recycle metal cans.",
+    "We can't recycle plastic bottles."
+   ],
+   "answer": "We can recycle plastic bottles.",
+   "explanation": "录音读的是 We can recycle plastic bottles.，意思是“我们可以回收塑料瓶。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-054"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-plastic-bottles-can-turn-into-bags.26edaadb.mp3",
+   "audioText": "Plastic bottles can turn into bags.",
+   "options": [
+    "Plastic bottles can turn into toys.",
+    "Old newspapers can turn into bags.",
+    "Plastic bottles can turn into chairs.",
+    "Plastic bottles can turn into bags."
+   ],
+   "answer": "Plastic bottles can turn into bags.",
+   "explanation": "录音读的是 Plastic bottles can turn into bags.，意思是“塑料瓶可以变成袋子。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-055"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-turn-off-the-light-please.65d77aa8.mp3",
+   "audioText": "Turn off the light, please.",
+   "options": [
+    "Turn off the TV, please.",
+    "Turn on the light, please.",
+    "Turn off the light, please.",
+    "Turn off the water, please."
+   ],
+   "answer": "Turn off the light, please.",
+   "explanation": "录音读的是 Turn off the light, please.，意思是“请关灯。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-056"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-ride-bikes-to-school.02d71959.mp3",
+   "audioText": "Let's ride bikes to school.",
+   "options": [
+    "Let's ride bikes to the park.",
+    "Let's walk to school.",
+    "Let's ride bikes to school.",
+    "Let's take the bus to school."
+   ],
+   "answer": "Let's ride bikes to school.",
+   "explanation": "录音读的是 Let's ride bikes to school.，意思是“我们骑自行车上学吧。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-057"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-take-off-your-shoes-please.973fbdb8.mp3",
+   "audioText": "Take off your shoes, please.",
+   "options": [
+    "Put on your shoes, please.",
+    "Take off your coat, please.",
+    "Take off your hat, please.",
+    "Take off your shoes, please."
+   ],
+   "answer": "Take off your shoes, please.",
+   "explanation": "录音读的是 Take off your shoes, please.，意思是“请脱鞋。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-058"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-should-save-water.58541606.mp3",
+   "audioText": "We should save water.",
+   "options": ["We should save paper.", "We should save water.", "We shouldn't waste water.", "We should plant trees."],
+   "answer": "We should save water.",
+   "explanation": "录音读的是 We should save water.，意思是“我们应该节约用水。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-059"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-old-things-can-be-useful.0347461b.mp3",
+   "audioText": "Old things can be useful.",
+   "options": ["New things can be useful.", "Old things can be fun.", "Old toys can be useful.", "Old things can be useful."],
+   "answer": "Old things can be useful.",
+   "explanation": "录音读的是 Old things can be useful.，意思是“旧东西也可以很有用。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life 核心句型：Don't throw … / We can recycle … / … can turn into … / Turn off … / What can we do to save water?"
+   },
+   "id": "g5t1-lw-060"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-rabbit.09785b0f.mp3",
+   "audioText": "rabbit",
+   "options": ["rabbit", "swim", "play football", "read books"],
+   "answer": "rabbit",
+   "explanation": "录音读的是 rabbit，意思是“兔子”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-061"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-key.7a260e78.mp3",
+   "audioText": "key",
+   "options": ["key", "funny", "read books", "play the piano"],
+   "answer": "key",
+   "explanation": "录音读的是 key，意思是“钥匙”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-062"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-happy.930db320.mp3",
+   "audioText": "happy",
+   "options": ["happy", "dance", "play football", "sing songs"],
+   "answer": "happy",
+   "explanation": "录音读的是 happy，意思是“开心的”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-063"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-unhappy.43dc5447.mp3",
+   "audioText": "unhappy",
+   "options": ["draw pictures", "unhappy", "happy", "play football"],
+   "answer": "unhappy",
+   "explanation": "录音读的是 unhappy，意思是“不开心的”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-064"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-funny.a0b7d451.mp3",
+   "audioText": "funny",
+   "options": ["play football", "funny", "play the piano", "key"],
+   "answer": "funny",
+   "explanation": "录音读的是 funny，意思是“好笑的，有趣的”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-065"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-play-football.96414a68.mp3",
+   "audioText": "play football",
+   "options": ["play the piano", "play football", "happy", "dance"],
+   "answer": "play football",
+   "explanation": "录音读的是 play football，意思是“踢足球”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-066"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-play-the-piano.b18c9d98.mp3",
+   "audioText": "play the piano",
+   "options": ["play the piano", "sing songs", "read books", "happy"],
+   "answer": "play the piano",
+   "explanation": "录音读的是 play the piano，意思是“弹钢琴”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-067"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-read-books.5f4c5326.mp3",
+   "audioText": "read books",
+   "options": ["key", "read books", "funny", "play football"],
+   "answer": "read books",
+   "explanation": "录音读的是 read books，意思是“读书”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-068"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sing-songs.b652ecdd.mp3",
+   "audioText": "sing songs",
+   "options": ["swim", "play the piano", "sing songs", "funny"],
+   "answer": "sing songs",
+   "explanation": "录音读的是 sing songs，意思是“唱歌”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-069"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-draw-pictures.1ed7aa5d.mp3",
+   "audioText": "draw pictures",
+   "options": ["rabbit", "funny", "play the piano", "draw pictures"],
+   "answer": "draw pictures",
+   "explanation": "录音读的是 draw pictures，意思是“画画”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-070"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dance.1d7fc2bf.mp3",
+   "audioText": "dance",
+   "options": ["play football", "dance", "read books", "sing songs"],
+   "answer": "dance",
+   "explanation": "录音读的是 dance，意思是“跳舞”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-071"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-swim.d0b1dd1d.mp3",
+   "audioText": "swim",
+   "options": ["swim", "play football", "sing songs", "funny"],
+   "answer": "swim",
+   "explanation": "录音读的是 swim，意思是“游泳”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词和短语：rabbit、key、happy、unhappy、funny、play football、play the piano、read books、sing songs、draw pictures、dance、swim。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-072"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-friendship.2f865f36.mp3",
+   "audioText": "friendship",
+   "options": ["fresh", "friendship", "friendly", "friend"],
+   "answer": "friendship",
+   "explanation": "录音读的是 friendship，意思是“友谊”。注意和 friendly、friend、fresh 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-073"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-unhappy.43dc5447.mp3",
+   "audioText": "unhappy",
+   "options": ["unhappy", "happy", "hungry", "uncle"],
+   "answer": "unhappy",
+   "explanation": "录音读的是 unhappy，意思是“不开心的”。注意和 happy、hungry、uncle 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-074"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-both.92939692.mp3",
+   "audioText": "both",
+   "options": ["ball", "bath", "boat", "both"],
+   "answer": "both",
+   "explanation": "录音读的是 both，意思是“两个都”。注意和 boat、bath、ball 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-075"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-funny.a0b7d451.mp3",
+   "audioText": "funny",
+   "options": ["sunny", "funny", "money", "fun"],
+   "answer": "funny",
+   "explanation": "录音读的是 funny，意思是“有趣的”。注意和 sunny、money、fun 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-076"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-musical.de7e630e.mp3",
+   "audioText": "musical",
+   "options": ["music", "museum", "musical", "magic"],
+   "answer": "musical",
+   "explanation": "录音读的是 musical，意思是“擅长音乐的”。注意和 music、magic、museum 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-077"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-difference.362390ce.mp3",
+   "audioText": "difference",
+   "options": ["difficult", "difference", "dinner", "different"],
+   "answer": "difference",
+   "explanation": "录音读的是 difference，意思是“差别，不同”。注意和 different、dinner、difficult 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-078"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-rabbit.09785b0f.mp3",
+   "audioText": "rabbit",
+   "options": ["carrot", "rabbit", "ribbon", "robot"],
+   "answer": "rabbit",
+   "explanation": "录音读的是 rabbit，意思是“兔子”。注意和 robot、ribbon、carrot 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-079"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-similar.a2de42ff.mp3",
+   "audioText": "similar",
+   "options": ["summer", "similar", "simple", "smile"],
+   "answer": "similar",
+   "explanation": "录音读的是 similar，意思是“相似的”。注意和 simple、smile、summer 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-080"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-parent.a4dfe1c4.mp3",
+   "audioText": "parent",
+   "options": ["paint", "parent", "present", "pair"],
+   "answer": "parent",
+   "explanation": "录音读的是 parent，意思是“父亲或母亲”。注意和 paint、present、pair 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-081"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-openly.03be75ee.mp3",
+   "audioText": "openly",
+   "options": ["early", "only", "open", "openly"],
+   "answer": "openly",
+   "explanation": "录音读的是 openly，意思是“坦诚地”。注意和 only、open、early 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心单词：friendship、unhappy、both、funny、musical、difference、rabbit、similar、parent、openly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-082"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-both-like-music.2be31f4d.mp3",
+   "audioText": "We both like music.",
+   "options": ["We both like sports.", "We both like reading.", "We all like music.", "We both like music."],
+   "answer": "We both like music.",
+   "explanation": "录音读的是 We both like music.，意思是“我们俩都喜欢音乐。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-083"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-is-very-funny.b993d885.mp3",
+   "audioText": "She is very funny.",
+   "options": ["She is very funny.", "She is very musical.", "He is very funny.", "She is very happy."],
+   "answer": "She is very funny.",
+   "explanation": "录音读的是 She is very funny.，意思是“她非常有趣。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-084"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-are-good-friends.93b758d3.mp3",
+   "audioText": "We are good friends.",
+   "options": ["They are good friends.", "We are good friends.", "We are best friends.", "We are new friends."],
+   "answer": "We are good friends.",
+   "explanation": "录音读的是 We are good friends.，意思是“我们是好朋友。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-085"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-like-reading-together.f0acfc61.mp3",
+   "audioText": "We like reading together.",
+   "options": [
+    "We like singing together.",
+    "We like reading at home.",
+    "We like reading together.",
+    "They like reading together."
+   ],
+   "answer": "We like reading together.",
+   "explanation": "录音读的是 We like reading together.，意思是“我们喜欢一起读书。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-086"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-talk-to-your-friends-openly.046c730e.mp3",
+   "audioText": "Talk to your friends openly.",
+   "options": [
+    "Talk to your parents openly.",
+    "Talk to your teachers openly.",
+    "Listen to your friends.",
+    "Talk to your friends openly."
+   ],
+   "answer": "Talk to your friends openly.",
+   "explanation": "录音读的是 Talk to your friends openly.，意思是“要坦诚地和朋友交谈。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-087"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-why-are-you-unhappy.b2983cb0.mp3",
+   "audioText": "Why are you unhappy?",
+   "options": ["Why are you happy?", "Why are you unhappy?", "Why is he unhappy?", "Are you unhappy?"],
+   "answer": "Why are you unhappy?",
+   "explanation": "录音读的是 Why are you unhappy?，意思是“你为什么不开心？”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-088"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-friend-and-i-are-similar.d376f6ff.mp3",
+   "audioText": "My friend and I are similar.",
+   "options": [
+    "My friend and I are different.",
+    "My sister and I are similar.",
+    "My friend and I are similar.",
+    "My friend and I are funny."
+   ],
+   "answer": "My friend and I are similar.",
+   "explanation": "录音读的是 My friend and I are similar.，意思是“我和我的朋友很相似。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-089"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-make-a-plan-together.cd50ad11.mp3",
+   "audioText": "Let's make a plan together.",
+   "options": [
+    "Let's make a plan together.",
+    "Let's make a kite together.",
+    "Let's make a plan today.",
+    "Let's make a cake together."
+   ],
+   "answer": "Let's make a plan together.",
+   "explanation": "录音读的是 Let's make a plan together.，意思是“我们一起制订一个计划吧。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together 核心句型：We both like … / She is funny (musical). / We like … together. / Why are you unhappy? / We are similar (different)."
+   },
+   "id": "g5t1-lw-090"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-goal.725eae5a.mp3",
+   "audioText": "goal",
+   "options": ["goal", "go to bed early", "drink water", "football match"],
+   "answer": "goal",
+   "explanation": "录音读的是 goal，意思是“目标”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-091"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-do-exercise.91804ff4.mp3",
+   "audioText": "do exercise",
+   "options": ["classroom", "medicine", "drink water", "do exercise"],
+   "answer": "do exercise",
+   "explanation": "录音读的是 do exercise，意思是“锻炼”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-092"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-test.c754e6e5.mp3",
+   "audioText": "test",
+   "options": ["go to bed early", "eat healthily", "test", "classroom"],
+   "answer": "test",
+   "explanation": "录音读的是 test，意思是“测验”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-093"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-medicine.7d359a80.mp3",
+   "audioText": "medicine",
+   "options": ["goal", "do exercise", "go to bed early", "medicine"],
+   "answer": "medicine",
+   "explanation": "录音读的是 medicine，意思是“药”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-094"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-classroom.12ccfe2c.mp3",
+   "audioText": "classroom",
+   "options": ["classroom", "football match", "eat healthily", "drink water"],
+   "answer": "classroom",
+   "explanation": "录音读的是 classroom，意思是“教室”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-095"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-football-match.36ad30d3.mp3",
+   "audioText": "football match",
+   "options": ["set a record", "goal", "eat healthily", "football match"],
+   "answer": "football match",
+   "explanation": "录音读的是 football match，意思是“足球比赛”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-096"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-set-a-record.244d86a6.mp3",
+   "audioText": "set a record",
+   "options": ["buy", "medicine", "classroom", "set a record"],
+   "answer": "set a record",
+   "explanation": "录音读的是 set a record，意思是“创造纪录”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-097"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-buy.9fe51b05.mp3",
+   "audioText": "buy",
+   "options": ["buy", "drink water", "do exercise", "classroom"],
+   "answer": "buy",
+   "explanation": "录音读的是 buy，意思是“买”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-098"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-be-late-for-school.e5790e53.mp3",
+   "audioText": "be late for school",
+   "options": ["be late for school", "classroom", "test", "eat healthily"],
+   "answer": "be late for school",
+   "explanation": "录音读的是 be late for school，意思是“上学迟到”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-099"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-go-to-bed-early.d10c17b4.mp3",
+   "audioText": "go to bed early",
+   "options": ["go to bed early", "set a record", "buy", "drink water"],
+   "answer": "go to bed early",
+   "explanation": "录音读的是 go to bed early，意思是“早睡”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-100"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-drink-water.226a319a.mp3",
+   "audioText": "drink water",
+   "options": ["buy", "set a record", "test", "drink water"],
+   "answer": "drink water",
+   "explanation": "录音读的是 drink water，意思是“喝水”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-101"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-eat-healthily.ac011dc6.mp3",
+   "audioText": "eat healthily",
+   "options": ["classroom", "eat healthily", "be late for school", "drink water"],
+   "answer": "eat healthily",
+   "explanation": "录音读的是 eat healthily，意思是“健康饮食”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词和短语：goal、do exercise、test、medicine、classroom、football match、set a record、buy、be late for school、go to bed early、drink water、eat healthily。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-102"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-goal.725eae5a.mp3",
+   "audioText": "goal",
+   "options": ["gold", "ball", "goal", "goat"],
+   "answer": "goal",
+   "explanation": "录音读的是 goal，意思是“目标”。注意和 gold、goat、ball 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-103"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-drink.077fc421.mp3",
+   "audioText": "drink",
+   "options": ["drink", "pink", "drive", "think"],
+   "answer": "drink",
+   "explanation": "录音读的是 drink，意思是“喝”。注意和 drive、think、pink 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-104"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-exercise.3c369a42.mp3",
+   "audioText": "exercise",
+   "options": ["eraser", "excited", "exercise", "excuse"],
+   "answer": "exercise",
+   "explanation": "录音读的是 exercise，意思是“锻炼，运动”。注意和 excited、excuse、eraser 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-105"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-test.c754e6e5.mp3",
+   "audioText": "test",
+   "options": ["test", "taste", "rest", "desk"],
+   "answer": "test",
+   "explanation": "录音读的是 test，意思是“测验”。注意和 taste、rest、desk 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-106"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-october.642ccbf2.mp3",
+   "audioText": "October",
+   "options": ["August", "October", "November", "doctor"],
+   "answer": "October",
+   "explanation": "录音读的是 October，意思是“十月”。注意和 August、November、doctor 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-107"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-november.7f769a67.mp3",
+   "audioText": "November",
+   "options": ["December", "remember", "November", "number"],
+   "answer": "November",
+   "explanation": "录音读的是 November，意思是“十一月”。注意和 December、number、remember 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-108"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-match.30785d98.mp3",
+   "audioText": "match",
+   "options": ["map", "watch", "match", "much"],
+   "answer": "match",
+   "explanation": "录音读的是 match，意思是“比赛”。注意和 much、watch、map 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-109"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-medicine.7d359a80.mp3",
+   "audioText": "medicine",
+   "options": ["music", "middle", "medal", "medicine"],
+   "answer": "medicine",
+   "explanation": "录音读的是 medicine，意思是“药”。注意和 medal、middle、music 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-110"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-afraid.c2bc9a50.mp3",
+   "audioText": "afraid",
+   "options": ["again", "away", "afraid", "rain"],
+   "answer": "afraid",
+   "explanation": "录音读的是 afraid，意思是“害怕的”。注意和 again、away、rain 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-111"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hurry.95ef61a2.mp3",
+   "audioText": "hurry",
+   "options": ["hurry", "carry", "hungry", "happy"],
+   "answer": "hurry",
+   "explanation": "录音读的是 hurry，意思是“赶紧，匆忙”。注意和 hungry、happy、carry 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心单词：goal、drink、exercise、test、October、November、match、medicine、afraid、hurry。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-112"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-goal-is-to-eat-healthily.d006ab91.mp3",
+   "audioText": "My goal is to eat healthily.",
+   "options": [
+    "Her goal is to eat healthily.",
+    "My goal is to eat healthily.",
+    "My goal is to sleep early.",
+    "My goal is to read more books."
+   ],
+   "answer": "My goal is to eat healthily.",
+   "explanation": "录音读的是 My goal is to eat healthily.，意思是“我的目标是健康饮食。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-113"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-want-to-drink-more-water.f8da3a6e.mp3",
+   "audioText": "I want to drink more water.",
+   "options": [
+    "I want to drink more milk.",
+    "I want to eat more fruit.",
+    "I don't want to drink cola.",
+    "I want to drink more water."
+   ],
+   "answer": "I want to drink more water.",
+   "explanation": "录音读的是 I want to drink more water.，意思是“我想多喝水。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-114"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-don-t-be-late-for-school.a80be6c4.mp3",
+   "audioText": "Don't be late for school.",
+   "options": ["Don't be late again.", "Don't be late for class.", "Don't be late for dinner.", "Don't be late for school."],
+   "answer": "Don't be late for school.",
+   "explanation": "录音读的是 Don't be late for school.，意思是“上学别迟到。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-115"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-exercise-every-morning.e9a32207.mp3",
+   "audioText": "I exercise every morning.",
+   "options": ["I exercise every morning.", "I exercise every evening.", "I read every morning.", "I exercise every day."],
+   "answer": "I exercise every morning.",
+   "explanation": "录音读的是 I exercise every morning.，意思是“我每天早上锻炼。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-116"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-don-t-be-afraid.29f0db3b.mp3",
+   "audioText": "Don't be afraid.",
+   "options": ["Don't be sad.", "Don't be late.", "Don't be afraid.", "Don't be angry."],
+   "answer": "Don't be afraid.",
+   "explanation": "录音读的是 Don't be afraid.，意思是“别害怕。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-117"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-wants-to-set-a-new-record.9c988c03.mp3",
+   "audioText": "He wants to set a new record.",
+   "options": [
+    "He wants to set a new record.",
+    "She wants to set a new record.",
+    "He wants to set a new goal.",
+    "He wants to buy a new record."
+   ],
+   "answer": "He wants to set a new record.",
+   "explanation": "录音读的是 He wants to set a new record.，意思是“他想创造一项新纪录。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-118"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-go-to-bed-before-nine.e7f5d6f3.mp3",
+   "audioText": "I go to bed before nine.",
+   "options": ["I go to bed before ten.", "I get up before seven.", "I go to bed before nine.", "I go to bed after nine."],
+   "answer": "I go to bed before nine.",
+   "explanation": "录音读的是 I go to bed before nine.，意思是“我九点以前睡觉。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-119"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-do-a-survey-in-our-class.6ad6f4e0.mp3",
+   "audioText": "Let's do a survey in our class.",
+   "options": [
+    "Let's do a survey in our school.",
+    "Let's do a survey in our class.",
+    "Let's do a project in our class.",
+    "Let's do a test in our class."
+   ],
+   "answer": "Let's do a survey in our class.",
+   "explanation": "录音读的是 Let's do a survey in our class.，意思是“我们在班里做个调查吧。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me 核心句型：My goal is to … / I want to … / Don't be late for school. / Don't be afraid. / Let's do a survey."
+   },
+   "id": "g5t1-lw-120"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-drive.4de05666.mp3",
+   "audioText": "drive",
+   "options": ["pie", "drive", "robot", "fries"],
+   "answer": "drive",
+   "explanation": "录音读的是 drive，意思是“开车”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-121"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-pet.979355d9.mp3",
+   "audioText": "pet",
+   "options": ["celebrate", "plane", "pet", "pill"],
+   "answer": "pet",
+   "explanation": "录音读的是 pet，意思是“宠物”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-122"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-space.3f30b7c3.mp3",
+   "audioText": "space",
+   "options": ["space", "pie", "robot", "pet"],
+   "answer": "space",
+   "explanation": "录音读的是 space，意思是“太空”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-123"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-danger.5316dfc7.mp3",
+   "audioText": "danger",
+   "options": ["danger", "pie", "pill", "robot"],
+   "answer": "danger",
+   "explanation": "录音读的是 danger，意思是“危险”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-124"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-celebrate.e43cd631.mp3",
+   "audioText": "celebrate",
+   "options": ["fries", "pie", "celebrate", "pill"],
+   "answer": "celebrate",
+   "explanation": "录音读的是 celebrate，意思是“庆祝”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-125"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hundred.1a7c9988.mp3",
+   "audioText": "hundred",
+   "options": ["robot", "drive", "hundred", "celebrate"],
+   "answer": "hundred",
+   "explanation": "录音读的是 hundred，意思是“一百”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-126"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-pie.766ebd0d.mp3",
+   "audioText": "pie",
+   "options": ["robot", "pie", "shape", "pet"],
+   "answer": "pie",
+   "explanation": "录音读的是 pie，意思是“馅饼”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-127"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-fries.43ddd803.mp3",
+   "audioText": "fries",
+   "options": ["drive", "fries", "robot", "danger"],
+   "answer": "fries",
+   "explanation": "录音读的是 fries，意思是“炸薯条”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-128"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shape.c883a1cb.mp3",
+   "audioText": "shape",
+   "options": ["pill", "hundred", "fries", "shape"],
+   "answer": "shape",
+   "explanation": "录音读的是 shape，意思是“形状”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-129"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-pill.b77e4472.mp3",
+   "audioText": "pill",
+   "options": ["pill", "danger", "pie", "fries"],
+   "answer": "pill",
+   "explanation": "录音读的是 pill，意思是“药丸”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-130"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-robot.26b89531.mp3",
+   "audioText": "robot",
+   "options": ["drive", "pet", "robot", "shape"],
+   "answer": "robot",
+   "explanation": "录音读的是 robot，意思是“机器人”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-131"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plane.07ea6e17.mp3",
+   "audioText": "plane",
+   "options": ["shape", "hundred", "celebrate", "plane"],
+   "answer": "plane",
+   "explanation": "录音读的是 plane，意思是“飞机”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词和短语：drive、pet、space、danger、celebrate、hundred、pie、fries、shape、pill、robot、plane。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-132"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-future.a3e4ff1f.mp3",
+   "audioText": "future",
+   "options": ["future", "fruit", "furniture", "feature"],
+   "answer": "future",
+   "explanation": "录音读的是 future，意思是“将来，未来”。注意和 furniture、feature、fruit 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-133"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-drive.4de05666.mp3",
+   "audioText": "drive",
+   "options": ["drive", "drink", "dry", "five"],
+   "answer": "drive",
+   "explanation": "录音读的是 drive，意思是“开车”。注意和 drink、five、dry 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-134"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-space.3f30b7c3.mp3",
+   "audioText": "space",
+   "options": ["place", "space", "spoon", "speak"],
+   "answer": "space",
+   "explanation": "录音读的是 space，意思是“太空”。注意和 spoon、speak、place 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-135"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-danger.5316dfc7.mp3",
+   "audioText": "danger",
+   "options": ["dancer", "orange", "danger", "dinner"],
+   "answer": "danger",
+   "explanation": "录音读的是 danger，意思是“危险”。注意和 dancer、dinner、orange 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-136"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-glass.2ddad771.mp3",
+   "audioText": "glass",
+   "options": ["glass", "class", "grass", "glad"],
+   "answer": "glass",
+   "explanation": "录音读的是 glass，意思是“玻璃”。注意和 grass、class、glad 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-137"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-celebrate.e43cd631.mp3",
+   "audioText": "celebrate",
+   "options": ["celebrate", "chocolate", "celebration", "calendar"],
+   "answer": "celebrate",
+   "explanation": "录音读的是 celebrate，意思是“庆祝”。注意和 celebration、calendar、chocolate 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-138"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hundred.1a7c9988.mp3",
+   "audioText": "hundred",
+   "options": ["hand", "hundred", "hungry", "hurry"],
+   "answer": "hundred",
+   "explanation": "录音读的是 hundred，意思是“一百”。注意和 hungry、hurry、hand 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-139"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-bright.07cc6bf1.mp3",
+   "audioText": "bright",
+   "options": ["bread", "right", "light", "bright"],
+   "answer": "bright",
+   "explanation": "录音读的是 bright，意思是“光明的，明亮的”。注意和 right、bread、light 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-140"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-shape.c883a1cb.mp3",
+   "audioText": "shape",
+   "options": ["ship", "shop", "sheep", "shape"],
+   "answer": "shape",
+   "explanation": "录音读的是 shape，意思是“形状”。注意和 sheep、ship、shop 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-141"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-pill.b77e4472.mp3",
+   "audioText": "pill",
+   "options": ["pig", "pill", "pull", "pen"],
+   "answer": "pill",
+   "explanation": "录音读的是 pill，意思是“药丸”。注意和 pig、pull、pen 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心单词：future、drive、space、danger、glass、celebrate、hundred、bright、shape、pill。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-142"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-in-the-future-i-will-be-a-teacher.bb80a850.mp3",
+   "audioText": "In the future, I will be a teacher.",
+   "options": [
+    "In the future, I will be a teacher.",
+    "In the future, he will be a teacher.",
+    "In the future, I will be a driver.",
+    "In the future, I will be a doctor."
+   ],
+   "answer": "In the future, I will be a teacher.",
+   "explanation": "录音读的是 In the future, I will be a teacher.，意思是“将来我会当一名老师。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-143"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-will-robots-help-us-at-home.d369908d.mp3",
+   "audioText": "Will robots help us at home?",
+   "options": [
+    "Will robots cook for us?",
+    "Can robots help us at home?",
+    "Will robots help us at school?",
+    "Will robots help us at home?"
+   ],
+   "answer": "Will robots help us at home?",
+   "explanation": "录音读的是 Will robots help us at home?，意思是“机器人会在家里帮助我们吗？”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-144"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-no-they-won-t.21766d2e.mp3",
+   "audioText": "No, they won't.",
+   "options": ["Yes, they can.", "No, they won't.", "No, they can't.", "Yes, they will."],
+   "answer": "No, they won't.",
+   "explanation": "录音读的是 No, they won't.，意思是“不，它们不会。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-145"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-people-will-live-in-space.da6cb080.mp3",
+   "audioText": "People will live in space.",
+   "options": [
+    "People will live in space.",
+    "People will live on the moon.",
+    "People will travel in space.",
+    "People will live under the sea."
+   ],
+   "answer": "People will live in space.",
+   "explanation": "录音读的是 People will live in space.，意思是“人们会在太空中生活。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-146"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-cars-will-fly-in-the-future.99c555c0.mp3",
+   "audioText": "Cars will fly in the future.",
+   "options": [
+    "Cars will fly in the future.",
+    "Cars will fly in the sky.",
+    "Cars will talk in the future.",
+    "Bikes will fly in the future."
+   ],
+   "answer": "Cars will fly in the future.",
+   "explanation": "录音读的是 Cars will fly in the future.，意思是“将来汽车会飞。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-147"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-will-eat-pills-for-dinner.c06660f2.mp3",
+   "audioText": "We will eat pills for dinner.",
+   "options": [
+    "We will eat pills for lunch.",
+    "We will eat fries for dinner.",
+    "We will eat pills for dinner.",
+    "We will eat pies for dinner."
+   ],
+   "answer": "We will eat pills for dinner.",
+   "explanation": "录音读的是 We will eat pills for dinner.，意思是“我们晚饭会吃药丸。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-148"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-our-future-will-be-bright.ddd037f1.mp3",
+   "audioText": "Our future will be bright.",
+   "options": ["Your future will be bright.", "Our future will be great.", "Our future is bright.", "Our future will be bright."],
+   "answer": "Our future will be bright.",
+   "explanation": "录音读的是 Our future will be bright.，意思是“我们的未来会很光明。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-149"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-celebrate-together.12d8aefb.mp3",
+   "audioText": "Let's celebrate together.",
+   "options": ["Let's celebrate tomorrow.", "Let's celebrate at home.", "Let's celebrate together.", "Let's eat together."],
+   "answer": "Let's celebrate together.",
+   "explanation": "录音读的是 Let's celebrate together.，意思是“我们一起庆祝吧。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future 核心句型：I will be … in the future. / Will robots …? Yes, they will. / No, they won't. / People will live in space."
+   },
+   "id": "g5t1-lw-150"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-mooncake.b520fe2f.mp3",
+   "audioText": "mooncake",
+   "options": ["mooncake", "present", "Christmas tree", "lantern"],
+   "answer": "mooncake",
+   "explanation": "录音读的是 mooncake，意思是“月饼”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-151"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-candle.b1438d8a.mp3",
+   "audioText": "candle",
+   "options": ["mooncake", "bell", "candle", "fireworks"],
+   "answer": "candle",
+   "explanation": "录音读的是 candle，意思是“蜡烛”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-152"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bell.f78f347a.mp3",
+   "audioText": "bell",
+   "options": ["bell", "mooncake", "dumplings", "lantern"],
+   "answer": "bell",
+   "explanation": "录音读的是 bell，意思是“铃，钟”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-153"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-christmas-tree.eb2241a5.mp3",
+   "audioText": "Christmas tree",
+   "options": ["lantern", "moon", "Christmas tree", "dragon"],
+   "answer": "Christmas tree",
+   "explanation": "录音读的是 Christmas tree，意思是“圣诞树”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-154"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-lantern.efca5a1b.mp3",
+   "audioText": "lantern",
+   "options": ["fireworks", "lantern", "present", "dumplings"],
+   "answer": "lantern",
+   "explanation": "录音读的是 lantern，意思是“灯笼”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-155"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dumplings.9daf6866.mp3",
+   "audioText": "dumplings",
+   "options": ["moon", "dumplings", "Christmas tree", "mooncake"],
+   "answer": "dumplings",
+   "explanation": "录音读的是 dumplings，意思是“饺子”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-156"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-fireworks.0f38abbe.mp3",
+   "audioText": "fireworks",
+   "options": ["lantern", "candle", "fireworks", "bell"],
+   "answer": "fireworks",
+   "explanation": "录音读的是 fireworks，意思是“烟花”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-157"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-present.6b91df68.mp3",
+   "audioText": "present",
+   "options": ["cake", "dumplings", "present", "red packet"],
+   "answer": "present",
+   "explanation": "录音读的是 present，意思是“礼物”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-158"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cake.9b725798.mp3",
+   "audioText": "cake",
+   "options": ["candle", "mooncake", "cake", "present"],
+   "answer": "cake",
+   "explanation": "录音读的是 cake，意思是“蛋糕”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-159"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-moon.2fafea80.mp3",
+   "audioText": "moon",
+   "options": ["moon", "dragon", "bell", "cake"],
+   "answer": "moon",
+   "explanation": "录音读的是 moon，意思是“月亮”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-160"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dragon.1699176d.mp3",
+   "audioText": "dragon",
+   "options": ["bell", "moon", "mooncake", "dragon"],
+   "answer": "dragon",
+   "explanation": "录音读的是 dragon，意思是“龙”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-161"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-red-packet.0a4ddb31.mp3",
+   "audioText": "red packet",
+   "options": ["mooncake", "red packet", "dumplings", "present"],
+   "answer": "red packet",
+   "explanation": "录音读的是 red packet，意思是“红包”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词和短语：mooncake、candle、bell、Christmas tree、lantern、dumplings、fireworks、present、cake、moon、dragon、red packet。听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g5t1-lw-162"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-mooncake.b520fe2f.mp3",
+   "audioText": "mooncake",
+   "options": ["cupcake", "moon", "pancake", "mooncake"],
+   "answer": "mooncake",
+   "explanation": "录音读的是 mooncake，意思是“月饼”。注意和 moon、pancake、cupcake 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-163"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-september.e3fa7bd3.mp3",
+   "audioText": "September",
+   "options": ["seventeen", "December", "November", "September"],
+   "answer": "September",
+   "explanation": "录音读的是 September，意思是“九月”。注意和 December、November、seventeen 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-164"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-zookeeper.30ba5519.mp3",
+   "audioText": "zookeeper",
+   "options": ["zoo", "shopkeeper", "zookeeper", "goalkeeper"],
+   "answer": "zookeeper",
+   "explanation": "录音读的是 zookeeper，意思是“动物园饲养员”。注意和 zoo、goalkeeper、shopkeeper 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-165"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-candle.b1438d8a.mp3",
+   "audioText": "candle",
+   "options": ["candle", "candy", "camel", "handle"],
+   "answer": "candle",
+   "explanation": "录音读的是 candle，意思是“蜡烛”。注意和 candy、handle、camel 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-166"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-merry.c5c20c2d.mp3",
+   "audioText": "merry",
+   "options": ["merry", "Mary", "cherry", "many"],
+   "answer": "merry",
+   "explanation": "录音读的是 merry，意思是“快乐的”。注意和 Mary、many、cherry 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-167"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-celebration.e5118032.mp3",
+   "audioText": "celebration",
+   "options": ["station", "decoration", "celebration", "vacation"],
+   "answer": "celebration",
+   "explanation": "录音读的是 celebration，意思是“庆祝；庆祝活动”。注意和 station、decoration、vacation 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-168"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-bell.f78f347a.mp3",
+   "audioText": "bell",
+   "options": ["bell", "ball", "belt", "tell"],
+   "answer": "bell",
+   "explanation": "录音读的是 bell，意思是“钟；铃”。注意和 ball、belt、tell 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-169"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-christmas.b8a74b30.mp3",
+   "audioText": "Christmas",
+   "options": ["chess", "kitchen", "Christmas", "cousin"],
+   "answer": "Christmas",
+   "explanation": "录音读的是 Christmas，意思是“圣诞节”。注意和 kitchen、cousin、chess 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-170"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-festival.fc8cceb0.mp3",
+   "audioText": "festival",
+   "options": ["forest", "vegetable", "favourite", "festival"],
+   "answer": "festival",
+   "explanation": "录音读的是 festival，意思是“节日”。注意和 favourite、forest、vegetable 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-171"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-lantern.efca5a1b.mp3",
+   "audioText": "lantern",
+   "options": ["letter", "lantern", "lemon", "lesson"],
+   "answer": "lantern",
+   "explanation": "录音读的是 lantern，意思是“灯笼”。注意和 lesson、letter、lemon 区分。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心单词：mooncake、September、zookeeper、candle、merry、celebration、bell、Christmas、festival、lantern。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g5t1-lw-172"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-merry-christmas.17017cdb.mp3",
+   "audioText": "Merry Christmas!",
+   "options": ["Happy New Year!", "Happy Christmas!", "Merry Christmas!", "Happy birthday!"],
+   "answer": "Merry Christmas!",
+   "explanation": "录音读的是 Merry Christmas!，意思是“圣诞快乐！”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-173"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-when-is-the-mid-autumn-festival.b937138d.mp3",
+   "audioText": "When is the Mid-Autumn Festival?",
+   "options": [
+    "When is the Mid-Autumn Festival?",
+    "What is the Mid-Autumn Festival?",
+    "When is Christmas?",
+    "When is the Spring Festival?"
+   ],
+   "answer": "When is the Mid-Autumn Festival?",
+   "explanation": "录音读的是 When is the Mid-Autumn Festival?，意思是“中秋节在什么时候？”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-174"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-in-september.8b3f06ce.mp3",
+   "audioText": "It's in September.",
+   "options": ["It's in December.", "It's in September.", "It's in October.", "It's in November."],
+   "answer": "It's in September.",
+   "explanation": "录音读的是 It's in September.，意思是“在九月。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-175"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-eat-mooncakes-and-look-at-the-moon.ab709f3e.mp3",
+   "audioText": "We eat mooncakes and look at the moon.",
+   "options": [
+    "We eat mooncakes and look at the moon.",
+    "We eat dumplings and look at the moon.",
+    "We eat mooncakes and watch fireworks.",
+    "We eat dumplings and watch fireworks."
+   ],
+   "answer": "We eat mooncakes and look at the moon.",
+   "explanation": "录音读的是 We eat mooncakes and look at the moon.，意思是“我们吃月饼、赏月。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-176"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-light-the-candles.d821ce93.mp3",
+   "audioText": "Let's light the candles.",
+   "options": ["Let's eat the cake.", "Let's light the lanterns.", "Let's ring the bell.", "Let's light the candles."],
+   "answer": "Let's light the candles.",
+   "explanation": "录音读的是 Let's light the candles.，意思是“我们来点蜡烛吧。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-177"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-do-you-do-at-the-spring-festival.63514d17.mp3",
+   "audioText": "What do you do at the Spring Festival?",
+   "options": [
+    "What do you do at the Spring Festival?",
+    "What do you eat at the Spring Festival?",
+    "What do you do at Christmas?",
+    "Where do you go at the Spring Festival?"
+   ],
+   "answer": "What do you do at the Spring Festival?",
+   "explanation": "录音读的是 What do you do at the Spring Festival?，意思是“春节你们做什么？”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-178"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-children-get-red-packets.0c989b83.mp3",
+   "audioText": "Children get red packets.",
+   "options": [
+    "Children make red lanterns.",
+    "Children get presents.",
+    "Children give red packets.",
+    "Children get red packets."
+   ],
+   "answer": "Children get red packets.",
+   "explanation": "录音读的是 Children get red packets.，意思是“孩子们会收到红包。”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-179"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-enjoy-the-celebration.e20e3c72.mp3",
+   "audioText": "Let's enjoy the celebration!",
+   "options": [
+    "Let's enjoy the festival!",
+    "Let's enjoy the celebration!",
+    "Let's join the celebration!",
+    "Let's enjoy the food!"
+   ],
+   "answer": "Let's enjoy the celebration!",
+   "explanation": "录音读的是 Let's enjoy the celebration!，意思是“我们来享受庆祝活动吧！”。几个选项只差一两个词，要听清每个关键词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals 核心句型：When is the Mid-Autumn Festival? It's in September. / What do you do at the Spring Festival? / Merry Christmas!"
+   },
+   "id": "g5t1-lw-180"
+  }
+ ]
+}

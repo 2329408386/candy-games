@@ -67,6 +67,19 @@ for (const [game, b] of chineseOf('blanks')) {
   for (const q of b.questions) {
     for (const ans of q.acceptedAnswers || [q.answers]) assert.ok(renderers.blanks.check(q, ans), `${game} ${q.id}`);
     assert.ok(!renderers.blanks.check(q, q.answers.map(() => '？？').slice()), `${game} ${q.id} wrong answer graded right`);
+    if (!q.blankOptions) continue;
+    // 修辞赏析 word cards: a blank left empty is incomplete; swapping any card into any blank is wrong unless accepted.
+    const a = renderers.blanks.init(q);
+    assert.ok(renderers.blanks.value(q, a).incomplete, `${game} ${q.id} empty template accepted`);
+    a.fills = [...q.answers];
+    assert.strictEqual(JSON.stringify(renderers.blanks.value(q, a).value), JSON.stringify(q.answers), `${game} ${q.id}`);
+    const accepted = (q.acceptedAnswers || [q.answers]).map(x => JSON.stringify(x));
+    q.answers.forEach((_, i) => {
+      for (const card of q.blankOptions) {
+        const tried = q.answers.map((x, j) => (j === i ? card : x));
+        assert.strictEqual(renderers.blanks.check(q, tried), accepted.includes(JSON.stringify(tried)), `${game} ${q.id} blank ${i} card ${card}`);
+      }
+    });
   }
 }
 
@@ -87,8 +100,11 @@ for (const q of bank('math', 'measure').questions) {
   }
 }
 // Choice: the key is right, every other option is wrong.
+const englishGames = fs.readdirSync(path.join(ROOT, 'sites/english/banks')).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
+const englishBase = game => game.replace(/^g\dt\d-/, '');  // 三下起各学期的游戏叫 <学期>-<游戏>（g4t1-grammar）
+const englishOf = base => englishGames.filter(game => englishBase(game) === base);
 for (const [site, games] of [['math', ['conversion', 'mental', 'units', 'directions']],
-  ['english', ['listen-word', 'scene']]]) {
+  ['english', [...englishOf('listen-word'), ...englishOf('scene')]]]) {
   for (const game of games) {
     for (const q of bank(site, game).questions) {
       for (const o of q.options) assert.strictEqual(renderers.choice.check(q, o), String(o) === String(q.answer), `${game} ${q.id} ${o}`);
@@ -96,12 +112,25 @@ for (const [site, games] of [['math', ['conversion', 'mental', 'units', 'directi
   }
 }
 
-// English pictures: every picture a bank names is drawn by types/english.js (plain text counts only for emoji).
-vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types/english.js'), 'utf8'), { PK, window: {} });
-const known = name => PK.pictureKeys.has(name) || !/[A-Za-z]/.test(name);
-for (const game of ['listen-word', 'scene']) {
+// English pictures: every picture a bank names is drawn by types/english.js plus the term's own types/english-<term>.js
+// (plain text counts only for emoji). Each term is loaded on its own, as its game pages load only their term's file.
+const pictureKeys = term => {
+  const P = { ...PK, figures: {} };
+  for (const file of ['english', 'english-' + term]) {
+    const f = path.join(ROOT, 'shared-static/pk/types', file + '.js');
+    if (fs.existsSync(f)) vm.runInNewContext(fs.readFileSync(f, 'utf8'), { PK: P, window: {} });
+  }
+  return P.pictureKeys;
+};
+for (const game of [...englishOf('listen-word'), ...englishOf('scene')]) {
+  const term = (game.match(/^(g\dt\d)-/) || [, 'g3t1'])[1], keys = pictureKeys(term);
+  const known = name => keys.has(name) || !/[A-Za-z]/.test(name);
+  const page = fs.readFileSync(path.join(ROOT, 'sites/english/games', game + '.html'), 'utf8');
+  if (term !== 'g3t1' && fs.existsSync(path.join(ROOT, `shared-static/pk/types/english-${term}.js`))) {
+    assert.ok(page.includes(`/pk/types/english-${term}.js?v=`), `${game}: page does not load english-${term}.js`);
+  }
   for (const q of bank('english', game).questions) {
-    if (q.pictures) for (const o of q.options) assert.ok(PK.pictureKeys.has(o), `${game} ${q.id}: no picture for option ${o}`);
+    if (q.pictures) for (const o of q.options) assert.ok(keys.has(o), `${game} ${q.id}: no picture for option ${o}`);
     for (const item of q.pic || []) {
       for (const name of typeof item === 'object' ? [item.item, item.at] : [item]) assert.ok(known(name), `${game} ${q.id}: no picture ${name}`);
     }
@@ -109,20 +138,24 @@ for (const game of ['listen-word', 'scene']) {
 }
 
 // 句子小侦探: one blank, three options, only the bank's answer is graded right, and it moves through A, B and C.
-const grammar = bank('english', 'grammar');
-for (const q of grammar.questions) {
-  assert.strictEqual(q.prompt.split('___').length, 2, `${q.id} should have one blank`);
-  assert.strictEqual(q.options.length, 3, q.id);
-  for (const o of q.options) assert.strictEqual(renderers.choice.check(q, o), o === q.answer, `${q.id} ${o}`);
+for (const game of englishOf('grammar')) {
+  const grammar = bank('english', game);
+  for (const q of grammar.questions) {
+    assert.strictEqual(q.prompt.split('___').length, 2, `${q.id} should have one blank`);
+    assert.strictEqual(q.options.length, 3, q.id);
+    for (const o of q.options) assert.strictEqual(renderers.choice.check(q, o), o === q.answer, `${q.id} ${o}`);
+  }
+  assert.strictEqual(new Set(grammar.questions.map(q => q.options.indexOf(q.answer))).size, 3, `${game}: answers should move through A, B, C`);
 }
-assert.strictEqual(new Set(grammar.questions.map(q => q.options.indexOf(q.answer))).size, 3, '句子小侦探 answers should move through A, B, C');
 
 // 读句子: a reading counts from 80 points; an unread sentence is incomplete.
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'shared-static/pk/types/read.js'), 'utf8'), { PK, window: {} });
-for (const q of bank('english', 'read').questions) {
-  assert.ok(renderers.read.value(q, { score: null }).incomplete, q.id);
-  assert.ok(renderers.read.check(q, renderers.read.value(q, { score: 80, heard: '' }).value), q.id);
-  assert.ok(!renderers.read.check(q, renderers.read.value(q, { score: 79, heard: '' }).value), q.id);
+for (const game of englishOf('read')) {
+  for (const q of bank('english', game).questions) {
+    assert.ok(renderers.read.value(q, { score: null }).incomplete, q.id);
+    assert.ok(renderers.read.check(q, renderers.read.value(q, { score: 80, heard: '' }).value), q.id);
+    assert.ok(!renderers.read.check(q, renderers.read.value(q, { score: 79, heard: '' }).value), q.id);
+  }
 }
 // 数学 B 组 (type "modes"): each mode grades its stored answer right and the typical slip wrong.
 const modes = renderers.modes;

@@ -1,0 +1,380 @@
+# 听音识词PK·三下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g3t2-listen-word.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据三年级下册各单元核心单词和句型自编，非教材原题。
+- 每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g3t2-lw-001：听录音，选出相应的图片。（录音：panda） 图片：tiger / panda / chameleon / monkey 答案：**panda**
+  - 解析：录音读的是 panda，意思是“大熊猫”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-002：听录音，选出相应的图片。（录音：elephant） 图片：elephant / bear / tiger / panda 答案：**elephant**
+  - 解析：录音读的是 elephant，意思是“大象”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-003：听录音，选出相应的图片。（录音：bear） 图片：zebra / ostrich / monkey / bear 答案：**bear**
+  - 解析：录音读的是 bear，意思是“熊”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-004：听录音，选出相应的图片。（录音：giraffe） 图片：giraffe / zebra / tiger / monkey 答案：**giraffe**
+  - 解析：录音读的是 giraffe，意思是“长颈鹿”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-005：听录音，选出相应的图片。（录音：monkey） 图片：tiger / monkey / elephant / panda 答案：**monkey**
+  - 解析：录音读的是 monkey，意思是“猴子”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-006：听录音，选出相应的图片。（录音：tiger） 图片：monkey / tiger / ostrich / lion 答案：**tiger**
+  - 解析：录音读的是 tiger，意思是“老虎”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-007：听录音，选出相应的图片。（录音：lion） 图片：bear / elephant / lion / zebra 答案：**lion**
+  - 解析：录音读的是 lion，意思是“狮子”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-008：听录音，选出相应的图片。（录音：zebra） 图片：ostrich / lion / zebra / panda 答案：**zebra**
+  - 解析：录音读的是 zebra，意思是“斑马”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-009：听录音，选出相应的图片。（录音：ostrich） 图片：elephant / ostrich / panda / tiger 答案：**ostrich**
+  - 解析：录音读的是 ostrich，意思是“鸵鸟”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-010：听录音，选出相应的图片。（录音：chameleon） 图片：tiger / chameleon / ostrich / panda 答案：**chameleon**
+  - 解析：录音读的是 chameleon，意思是“变色龙”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-011：听录音，选出相应的图片。（录音：giraffe） 图片：lion / elephant / bear / giraffe 答案：**giraffe**
+  - 解析：录音读的是 giraffe，意思是“长颈鹿”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-012：听录音，选出相应的图片。（录音：lion） 图片：ostrich / lion / monkey / zebra 答案：**lion**
+  - 解析：录音读的是 lion，意思是“狮子”。　来源：Unit 1 · 单词听辨
+- g3t2-lw-013：听录音，选出你听到的单词。（录音：animal） 选项：animal / family / orange / apple 答案：**animal**
+  - 解析：录音读的是 animal，意思是“动物”。注意和 apple、family、orange 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-014：听录音，选出你听到的单词。（录音：elephant） 选项：elephant / pencil / animal / eraser 答案：**elephant**
+  - 解析：录音读的是 elephant，意思是“大象”。注意和 eraser、pencil、animal 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-015：听录音，选出你听到的单词。（录音：tiger） 选项：green / tiger / tall / ten 答案：**tiger**
+  - 解析：录音读的是 tiger，意思是“老虎”。注意和 ten、tall、green 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-016：听录音，选出你听到的单词。（录音：monkey） 选项：milk / mum / monkey / window 答案：**monkey**
+  - 解析：录音读的是 monkey，意思是“猴子”。注意和 mum、milk、window 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-017：听录音，选出你听到的单词。（录音：giraffe） 选项：giraffe / green / grandpa / grandma 答案：**giraffe**
+  - 解析：录音读的是 giraffe，意思是“长颈鹿”。注意和 grandpa、green、grandma 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-018：听录音，选出你听到的单词。（录音：strong） 选项：short / orange / strong / ruler 答案：**strong**
+  - 解析：录音读的是 strong，意思是“强壮的”。注意和 short、ruler、orange 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-019：听录音，选出你听到的单词。（录音：short） 选项：short / sister / she / strong 答案：**short**
+  - 解析：录音读的是 short，意思是“矮的”。注意和 strong、she、sister 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-020：听录音，选出你听到的单词。（录音：tall） 选项：tiger / tall / small / two 答案：**tall**
+  - 解析：录音读的是 tall，意思是“高的”。注意和 small、tiger、two 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-021：听录音，选出你听到的单词。（录音：fast） 选项：family / five / cat / fast 答案：**fast**
+  - 解析：录音读的是 fast，意思是“快的”。注意和 five、family、cat 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-022：听录音，选出你听到的单词。（录音：cute） 选项：cat / blue / book / cute 答案：**cute**
+  - 解析：录音读的是 cute，意思是“可爱的”。注意和 cat、blue、book 区分。　来源：Unit 1 · 单词听辨
+- g3t2-lw-023：听录音，选出你听到的句子。（录音：They're pandas.） 选项：They're pandas. / It's a panda. / They're tigers. 答案：**They're pandas.**
+  - 解析：录音读的是 They're pandas. 意思是“它们是大熊猫。”。注意和 They're tigers. / It's a panda. 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-024：听录音，选出你听到的句子。（录音：Look at the elephant.） 选项：Look at the elephants. / Look at the elephant. / Look at the giraffe. 答案：**Look at the elephant.**
+  - 解析：录音读的是 Look at the elephant. 意思是“看那头大象。”。注意和 Look at the giraffe. / Look at the elephants. 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-025：听录音，选出你听到的句子。（录音：The giraffe is tall.） 选项：The monkey is tall. / The giraffe is small. / The giraffe is tall. 答案：**The giraffe is tall.**
+  - 解析：录音读的是 The giraffe is tall. 意思是“长颈鹿很高。”。注意和 The giraffe is small. / The monkey is tall. 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-026：听录音，选出你听到的句子。（录音：Are they monkeys?） 选项：They're monkeys. / Are they lions? / Are they monkeys? 答案：**Are they monkeys?**
+  - 解析：录音读的是 Are they monkeys? 意思是“它们是猴子吗？”。注意和 Are they lions? / They're monkeys. 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-027：听录音，选出你听到的句子。（录音：The tiger is strong.） 选项：The tiger is strong. / The lion is strong. / The tiger is small. 答案：**The tiger is strong.**
+  - 解析：录音读的是 The tiger is strong. 意思是“老虎很强壮。”。注意和 The tiger is small. / The lion is strong. 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-028：听录音，选出你听到的句子。（录音：What are they?） 选项：Who are they? / What are they? / What is it? 答案：**What are they?**
+  - 解析：录音读的是 What are they? 意思是“它们是什么？”。注意和 What is it? / Who are they? 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-029：听录音，选出你听到的句子。（录音：I like pandas.） 选项：I like bears. / I like pandas. / I like apples. 答案：**I like pandas.**
+  - 解析：录音读的是 I like pandas. 意思是“我喜欢大熊猫。”。注意和 I like bears. / I like apples. 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-030：听录音，选出你听到的句子。（录音：Let's go to the zoo.） 选项：Look at the zoo. / Let's go home. / Let's go to the zoo. 答案：**Let's go to the zoo.**
+  - 解析：录音读的是 Let's go to the zoo. 意思是“我们去动物园吧。”。注意和 Let's go home. / Look at the zoo. 区分。　来源：Unit 1 · 句子听辨
+- g3t2-lw-031：听录音，选出相应的图片。（录音：eye） 图片：hand / ear / body / eye 答案：**eye**
+  - 解析：录音读的是 eye，意思是“眼睛”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-032：听录音，选出相应的图片。（录音：ear） 图片：foot / ear / mouth / hand 答案：**ear**
+  - 解析：录音读的是 ear，意思是“耳朵”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-033：听录音，选出相应的图片。（录音：nose） 图片：face / ear / body / nose 答案：**nose**
+  - 解析：录音读的是 nose，意思是“鼻子”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-034：听录音，选出相应的图片。（录音：mouth） 图片：hand / mouth / face / arm 答案：**mouth**
+  - 解析：录音读的是 mouth，意思是“嘴”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-035：听录音，选出相应的图片。（录音：hand） 图片：mouth / body / ear / hand 答案：**hand**
+  - 解析：录音读的是 hand，意思是“手”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-036：听录音，选出相应的图片。（录音：arm） 图片：leg / eye / face / arm 答案：**arm**
+  - 解析：录音读的是 arm，意思是“手臂”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-037：听录音，选出相应的图片。（录音：leg） 图片：leg / face / ear / nose 答案：**leg**
+  - 解析：录音读的是 leg，意思是“腿”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-038：听录音，选出相应的图片。（录音：foot） 图片：face / eye / ear / foot 答案：**foot**
+  - 解析：录音读的是 foot，意思是“脚”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-039：听录音，选出相应的图片。（录音：face） 图片：hand / face / leg / mouth 答案：**face**
+  - 解析：录音读的是 face，意思是“脸”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-040：听录音，选出相应的图片。（录音：body） 图片：foot / face / arm / body 答案：**body**
+  - 解析：录音读的是 body，意思是“身体”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-041：听录音，选出相应的图片。（录音：ear） 图片：eye / nose / arm / ear 答案：**ear**
+  - 解析：录音读的是 ear，意思是“耳朵”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-042：听录音，选出相应的图片。（录音：foot） 图片：face / hand / foot / nose 答案：**foot**
+  - 解析：录音读的是 foot，意思是“脚”。　来源：Unit 2 · 单词听辨
+- g3t2-lw-043：听录音，选出你听到的单词。（录音：body） 选项：bed / bye / book / body 答案：**body**
+  - 解析：录音读的是 body，意思是“身体”。注意和 book、bed、bye 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-044：听录音，选出你听到的单词。（录音：head） 选项：hi / head / he / hand 答案：**head**
+  - 解析：录音读的是 head，意思是“头”。注意和 hand、hi、he 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-045：听录音，选出你听到的单词。（录音：eye） 选项：eye / I'm / eight / ear 答案：**eye**
+  - 解析：录音读的是 eye，意思是“眼睛”。注意和 ear、I'm、eight 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-046：听录音，选出你听到的单词。（录音：ear） 选项：ear / arm / eye / red 答案：**ear**
+  - 解析：录音读的是 ear，意思是“耳朵”。注意和 eye、arm、red 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-047：听录音，选出你听到的单词。（录音：mouth） 选项：mouth / mum / nose / brown 答案：**mouth**
+  - 解析：录音读的是 mouth，意思是“嘴”。注意和 mum、nose、brown 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-048：听录音，选出你听到的单词。（录音：nose） 选项：nose / mouth / nine / no 答案：**nose**
+  - 解析：录音读的是 nose，意思是“鼻子”。注意和 nine、no、mouth 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-049：听录音，选出你听到的单词。（录音：hand） 选项：head / and / arm / hand 答案：**hand**
+  - 解析：录音读的是 hand，意思是“手”。注意和 head、arm、and 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-050：听录音，选出你听到的单词。（录音：foot） 选项：foot / food / book / four 答案：**foot**
+  - 解析：录音读的是 foot，意思是“脚”。注意和 four、food、book 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-051：听录音，选出你听到的单词。（录音：hair） 选项：hair / head / hi / here 答案：**hair**
+  - 解析：录音读的是 hair，意思是“头发”。注意和 hi、head、here 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-052：听录音，选出你听到的单词。（录音：touch） 选项：two / ten / touch / tiger 答案：**touch**
+  - 解析：录音读的是 touch，意思是“触摸”。注意和 two、ten、tiger 区分。　来源：Unit 2 · 单词听辨
+- g3t2-lw-053：听录音，选出你听到的句子。（录音：I've got two eyes.） 选项：I've got two eyes. / I've got two ears. / I've got two hands. 答案：**I've got two eyes.**
+  - 解析：录音读的是 I've got two eyes. 意思是“我有两只眼睛。”。注意和 I've got two ears. / I've got two hands. 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-054：听录音，选出你听到的句子。（录音：Touch your nose.） 选项：Touch your toes. / Touch your nose. / Touch your ears. 答案：**Touch your nose.**
+  - 解析：录音读的是 Touch your nose. 意思是“摸摸你的鼻子。”。注意和 Touch your toes. / Touch your ears. 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-055：听录音，选出你听到的句子。（录音：She has got long hair.） 选项：She has got long legs. / He has got long hair. / She has got long hair. 答案：**She has got long hair.**
+  - 解析：录音读的是 She has got long hair. 意思是“她有长头发。”。注意和 He has got long hair. / She has got long legs. 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-056：听录音，选出你听到的句子。（录音：I hear with my ears.） 选项：I see with my eyes. / I eat with my mouth. / I hear with my ears. 答案：**I hear with my ears.**
+  - 解析：录音读的是 I hear with my ears. 意思是“我用耳朵听。”。注意和 I eat with my mouth. / I see with my eyes. 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-057：听录音，选出你听到的句子。（录音：He's got big feet.） 选项：He's got big feet. / He's got big ears. / He's got big hands. 答案：**He's got big feet.**
+  - 解析：录音读的是 He's got big feet. 意思是“他的脚很大。”。注意和 He's got big hands. / He's got big ears. 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-058：听录音，选出你听到的句子。（录音：This is my head.） 选项：This is my face. / This is my head. / This is my hand. 答案：**This is my head.**
+  - 解析：录音读的是 This is my head. 意思是“这是我的头。”。注意和 This is my hand. / This is my face. 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-059：听录音，选出你听到的句子。（录音：Let's make a snowman.） 选项：Look at the snowman. / Let's make a snowman. / Let's draw a snowman. 答案：**Let's make a snowman.**
+  - 解析：录音读的是 Let's make a snowman. 意思是“我们来堆雪人吧。”。注意和 Let's draw a snowman. / Look at the snowman. 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-060：听录音，选出你听到的句子。（录音：Have you got long arms?） 选项：Have you got long legs? / Has he got long arms? / Have you got long arms? 答案：**Have you got long arms?**
+  - 解析：录音读的是 Have you got long arms? 意思是“你的胳膊长吗？”。注意和 Have you got long legs? / Has he got long arms? 区分。　来源：Unit 2 · 句子听辨
+- g3t2-lw-061：听录音，选出相应的图片。（录音：strawberry） 图片：tomato / salad / noodles / strawberry 答案：**strawberry**
+  - 解析：录音读的是 strawberry，意思是“草莓”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-062：听录音，选出相应的图片。（录音：tomato） 图片：tomato / salad / fish / carrot 答案：**tomato**
+  - 解析：录音读的是 tomato，意思是“西红柿”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-063：听录音，选出相应的图片。（录音：noodles） 图片：strawberry / noodles / sandwich / grape 答案：**noodles**
+  - 解析：录音读的是 noodles，意思是“面条”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-064：听录音，选出相应的图片。（录音：carrot） 图片：sandwich / carrot / dumpling / cake 答案：**carrot**
+  - 解析：录音读的是 carrot，意思是“胡萝卜”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-065：听录音，选出相应的图片。（录音：chicken） 图片：rice / strawberry / chicken / carrot 答案：**chicken**
+  - 解析：录音读的是 chicken，意思是“鸡肉”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-066：听录音，选出相应的图片。（录音：fish） 图片：cake / noodles / fish / banana 答案：**fish**
+  - 解析：录音读的是 fish，意思是“鱼；鱼肉”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-067：听录音，选出相应的图片。（录音：rice） 图片：grape / sandwich / rice / cucumber 答案：**rice**
+  - 解析：录音读的是 rice，意思是“米饭”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-068：听录音，选出相应的图片。（录音：banana） 图片：banana / strawberry / sandwich / carrot 答案：**banana**
+  - 解析：录音读的是 banana，意思是“香蕉”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-069：听录音，选出相应的图片。（录音：grape） 图片：grape / fish / carrot / chicken 答案：**grape**
+  - 解析：录音读的是 grape，意思是“葡萄”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-070：听录音，选出相应的图片。（录音：cucumber） 图片：rice / fish / juice / cucumber 答案：**cucumber**
+  - 解析：录音读的是 cucumber，意思是“黄瓜”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-071：听录音，选出相应的图片。（录音：sandwich） 图片：chicken / dumpling / sandwich / cucumber 答案：**sandwich**
+  - 解析：录音读的是 sandwich，意思是“三明治”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-072：听录音，选出相应的图片。（录音：dumpling） 图片：dumpling / strawberry / cake / cucumber 答案：**dumpling**
+  - 解析：录音读的是 dumpling，意思是“饺子”。　来源：Unit 3 · 单词听辨
+- g3t2-lw-073：听录音，选出你听到的单词。（录音：food） 选项：foot / friend / food / four 答案：**food**
+  - 解析：录音读的是 food，意思是“食物”。注意和 foot、four、friend 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-074：听录音，选出你听到的单词。（录音：yummy） 选项：yummy / mum / you / yellow 答案：**yummy**
+  - 解析：录音读的是 yummy，意思是“美味的”。注意和 yellow、mum、you 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-075：听录音，选出你听到的单词。（录音：noodles） 选项：nose / nine / noodles / books 答案：**noodles**
+  - 解析：录音读的是 noodles，意思是“面条”。注意和 nose、nine、books 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-076：听录音，选出你听到的单词。（录音：chicken） 选项：cake / chicken / children / chair 答案：**chicken**
+  - 解析：录音读的是 chicken，意思是“鸡肉；鸡”。注意和 chair、children、cake 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-077：听录音，选出你听到的单词。（录音：rice） 选项：red / nice / rice / ruler 答案：**rice**
+  - 解析：录音读的是 rice，意思是“米饭”。注意和 red、ruler、nice 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-078：听录音，选出你听到的单词。（录音：fruit） 选项：four / food / fruit / friend 答案：**fruit**
+  - 解析：录音读的是 fruit，意思是“水果”。注意和 friend、four、food 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-079：听录音，选出你听到的单词。（录音：breakfast） 选项：brown / breakfast / brother / black 答案：**breakfast**
+  - 解析：录音读的是 breakfast，意思是“早餐”。注意和 brother、brown、black 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-080：听录音，选出你听到的单词。（录音：lunch） 选项：milk / lunch / lion / look 答案：**lunch**
+  - 解析：录音读的是 lunch，意思是“午餐”。注意和 lion、milk、look 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-081：听录音，选出你听到的单词。（录音：juice） 选项：two / cute / juice / zoo 答案：**juice**
+  - 解析：录音读的是 juice，意思是“果汁”。注意和 zoo、two、cute 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-082：听录音，选出你听到的单词。（录音：cake） 选项：cake / car / cat / kite 答案：**cake**
+  - 解析：录音读的是 cake，意思是“蛋糕”。注意和 cat、kite、car 区分。　来源：Unit 3 · 单词听辨
+- g3t2-lw-083：听录音，选出你听到的句子。（录音：I like noodles.） 选项：I like noodles. / I don't like noodles. / I like bananas. 答案：**I like noodles.**
+  - 解析：录音读的是 I like noodles. 意思是“我喜欢面条。”。注意和 I like bananas. / I don't like noodles. 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-084：听录音，选出你听到的句子。（录音：Do you like fish?） 选项：Do you like chicken? / Do you like fish? / Do you like rice? 答案：**Do you like fish?**
+  - 解析：录音读的是 Do you like fish? 意思是“你喜欢吃鱼吗？”。注意和 Do you like rice? / Do you like chicken? 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-085：听录音，选出你听到的句子。（录音：She doesn't like carrots.） 选项：She likes carrots. / She doesn't like tomatoes. / She doesn't like carrots. 答案：**She doesn't like carrots.**
+  - 解析：录音读的是 She doesn't like carrots. 意思是“她不喜欢胡萝卜。”。注意和 She likes carrots. / She doesn't like tomatoes. 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-086：听录音，选出你听到的句子。（录音：Lunch is ready.） 选项：Lunch is yummy. / Breakfast is ready. / Lunch is ready. 答案：**Lunch is ready.**
+  - 解析：录音读的是 Lunch is ready. 意思是“午饭准备好了。”。注意和 Breakfast is ready. / Lunch is yummy. 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-087：听录音，选出你听到的句子。（录音：It's yummy!） 选项：It's yummy! / It's small! / It's yellow! 答案：**It's yummy!**
+  - 解析：录音读的是 It's yummy! 意思是“真好吃！”。注意和 It's yellow! / It's small! 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-088：听录音，选出你听到的句子。（录音：We've got milk for breakfast.） 选项：We've got milk for lunch. / We've got milk for breakfast. / We've got juice for breakfast. 答案：**We've got milk for breakfast.**
+  - 解析：录音读的是 We've got milk for breakfast. 意思是“我们早餐有牛奶。”。注意和 We've got juice for breakfast. / We've got milk for lunch. 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-089：听录音，选出你听到的句子。（录音：Let's have afternoon tea.） 选项：Let's have some fruit. / Let's have afternoon tea. / Let's have lunch. 答案：**Let's have afternoon tea.**
+  - 解析：录音读的是 Let's have afternoon tea. 意思是“我们来喝下午茶吧。”。注意和 Let's have lunch. / Let's have some fruit. 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-090：听录音，选出你听到的句子。（录音：No, I don't.） 选项：Yes, I do. / No, it isn't. / No, I don't. 答案：**No, I don't.**
+  - 解析：录音读的是 No, I don't. 意思是“不，我不喜欢。”。注意和 Yes, I do. / No, it isn't. 区分。　来源：Unit 3 · 句子听辨
+- g3t2-lw-091：听录音，选出相应的图片。（录音：swim） 图片：swim / kite / ski / read 答案：**swim**
+  - 解析：录音读的是 swim，意思是“游泳”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-092：听录音，选出相应的图片。（录音：read） 图片：sing / kite / read / dance 答案：**read**
+  - 解析：录音读的是 read，意思是“读；阅读”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-093：听录音，选出相应的图片。（录音：sing） 图片：draw / kite / sing / read 答案：**sing**
+  - 解析：录音读的是 sing，意思是“唱歌”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-094：听录音，选出相应的图片。（录音：dance） 图片：insect / robot / dance / read 答案：**dance**
+  - 解析：录音读的是 dance，意思是“跳舞”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-095：听录音，选出相应的图片。（录音：draw） 图片：draw / sing / plant / skate 答案：**draw**
+  - 解析：录音读的是 draw，意思是“画画”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-096：听录音，选出相应的图片。（录音：skate） 图片：kite / insect / robot / skate 答案：**skate**
+  - 解析：录音读的是 skate，意思是“滑冰”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-097：听录音，选出相应的图片。（录音：ski） 图片：ski / skate / plant / robot 答案：**ski**
+  - 解析：录音读的是 ski，意思是“滑雪”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-098：听录音，选出相应的图片。（录音：kite） 图片：kite / sing / robot / swim 答案：**kite**
+  - 解析：录音读的是 kite，意思是“风筝”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-099：听录音，选出相应的图片。（录音：robot） 图片：draw / dance / insect / robot 答案：**robot**
+  - 解析：录音读的是 robot，意思是“机器人”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-100：听录音，选出相应的图片。（录音：insect） 图片：draw / plant / insect / sing 答案：**insect**
+  - 解析：录音读的是 insect，意思是“昆虫”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-101：听录音，选出相应的图片。（录音：plant） 图片：robot / draw / sing / plant 答案：**plant**
+  - 解析：录音读的是 plant，意思是“植物”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-102：听录音，选出相应的图片。（录音：skate） 图片：insect / robot / skate / read 答案：**skate**
+  - 解析：录音读的是 skate，意思是“滑冰”。　来源：Unit 4 · 单词听辨
+- g3t2-lw-103：听录音，选出你听到的单词。（录音：hobby） 选项：home / hello / hi / hobby 答案：**hobby**
+  - 解析：录音读的是 hobby，意思是“爱好”。注意和 home、hello、hi 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-104：听录音，选出你听到的单词。（录音：swim） 选项：swim / six / ski / sing 答案：**swim**
+  - 解析：录音读的是 swim，意思是“游泳”。注意和 sing、six、ski 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-105：听录音，选出你听到的单词。（录音：skate） 选项：eight / skate / seven / ski 答案：**skate**
+  - 解析：录音读的是 skate，意思是“滑冰”。注意和 ski、seven、eight 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-106：听录音，选出你听到的单词。（录音：ski） 选项：she / six / ski / skate 答案：**ski**
+  - 解析：录音读的是 ski，意思是“滑雪”。注意和 skate、she、six 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-107：听录音，选出你听到的单词。（录音：kite） 选项：kite / cat / cake / white 答案：**kite**
+  - 解析：录音读的是 kite，意思是“风筝”。注意和 cake、white、cat 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-108：听录音，选出你听到的单词。（录音：robot） 选项：robot / room / rice / ruler 答案：**robot**
+  - 解析：录音读的是 robot，意思是“机器人”。注意和 ruler、room、rice 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-109：听录音，选出你听到的单词。（录音：insect） 选项：animal / insect / six / pencil 答案：**insect**
+  - 解析：录音读的是 insect，意思是“昆虫”。注意和 animal、pencil、six 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-110：听录音，选出你听到的单词。（录音：plant） 选项：plant / pen / panda / pencil 答案：**plant**
+  - 解析：录音读的是 plant，意思是“植物”。注意和 panda、pen、pencil 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-111：听录音，选出你听到的单词。（录音：free） 选项：friend / free / fruit / three 答案：**free**
+  - 解析：录音读的是 free，意思是“空闲的”。注意和 three、friend、fruit 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-112：听录音，选出你听到的单词。（录音：interesting） 选项：insect / interesting / eraser / elephant 答案：**interesting**
+  - 解析：录音读的是 interesting，意思是“有趣的”。注意和 insect、eraser、elephant 区分。　来源：Unit 4 · 单词听辨
+- g3t2-lw-113：听录音，选出你听到的句子。（录音：What's your hobby?） 选项：What's your hobby? / What's your name? / What's this? 答案：**What's your hobby?**
+  - 解析：录音读的是 What's your hobby? 意思是“你的爱好是什么？”。注意和 What's your name? / What's this? 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-114：听录音，选出你听到的句子。（录音：I like swimming.） 选项：I like singing. / I like swimming. / I like skiing. 答案：**I like swimming.**
+  - 解析：录音读的是 I like swimming. 意思是“我喜欢游泳。”。注意和 I like singing. / I like skiing. 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-115：听录音，选出你听到的句子。（录音：He likes skating.） 选项：He likes dancing. / She likes skating. / He likes skating. 答案：**He likes skating.**
+  - 解析：录音读的是 He likes skating. 意思是“他喜欢滑冰。”。注意和 She likes skating. / He likes dancing. 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-116：听录音，选出你听到的句子。（录音：My hobby is flying kites.） 选项：My hobby is singing. / My hobby is drawing. / My hobby is flying kites. 答案：**My hobby is flying kites.**
+  - 解析：录音读的是 My hobby is flying kites. 意思是“我的爱好是放风筝。”。注意和 My hobby is drawing. / My hobby is singing. 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-117：听录音，选出你听到的句子。（录音：Let's go swimming.） 选项：Let's go swimming. / Let's go skating. / Let's go skiing. 答案：**Let's go swimming.**
+  - 解析：录音读的是 Let's go swimming. 意思是“我们去游泳吧。”。注意和 Let's go skating. / Let's go skiing. 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-118：听录音，选出你听到的句子。（录音：I like watching insects.） 选项：I like making robots. / I like watching insects. / I like growing plants. 答案：**I like watching insects.**
+  - 解析：录音读的是 I like watching insects. 意思是“我喜欢观察昆虫。”。注意和 I like growing plants. / I like making robots. 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-119：听录音，选出你听到的句子。（录音：What do you like doing?） 选项：What do you like? / What do you like doing? / What do you have? 答案：**What do you like doing?**
+  - 解析：录音读的是 What do you like doing? 意思是“你喜欢做什么？”。注意和 What do you like? / What do you have? 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-120：听录音，选出你听到的句子。（录音：She likes reading books.） 选项：He likes reading books. / She likes drawing pictures. / She likes reading books. 答案：**She likes reading books.**
+  - 解析：录音读的是 She likes reading books. 意思是“她喜欢读书。”。注意和 She likes drawing pictures. / He likes reading books. 区分。　来源：Unit 4 · 句子听辨
+- g3t2-lw-121：听录音，选出相应的图片。（录音：seven o'clock） 图片：half past seven / six o'clock / seven o'clock / half past eight 答案：**seven o'clock**
+  - 解析：录音读的是 seven o'clock，意思是“七点整”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-122：听录音，选出相应的图片。（录音：half past six） 图片：six o'clock / half past five / one o'clock / half past six 答案：**half past six**
+  - 解析：录音读的是 half past six，意思是“六点半”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-123：听录音，选出相应的图片。（录音：eight o'clock） 图片：half past eight / seven o'clock / eight o'clock / half past seven 答案：**eight o'clock**
+  - 解析：录音读的是 eight o'clock，意思是“八点整”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-124：听录音，选出相应的图片。（录音：half past nine） 图片：nine o'clock / half past ten / half past nine / half past five 答案：**half past nine**
+  - 解析：录音读的是 half past nine，意思是“九点半”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-125：听录音，选出相应的图片。（录音：three o'clock） 图片：half past three / three o'clock / four o'clock / half past seven 答案：**three o'clock**
+  - 解析：录音读的是 three o'clock，意思是“三点整”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-126：听录音，选出相应的图片。（录音：half past four） 图片：four o'clock / half past three / half past four / ten o'clock 答案：**half past four**
+  - 解析：录音读的是 half past four，意思是“四点半”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-127：听录音，选出相应的图片。（录音：ten o'clock） 图片：half past ten / ten o'clock / nine o'clock / half past one 答案：**ten o'clock**
+  - 解析：录音读的是 ten o'clock，意思是“十点整”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-128：听录音，选出相应的图片。（录音：half past seven） 图片：seven o'clock / half past seven / half past six / half past four 答案：**half past seven**
+  - 解析：录音读的是 half past seven，意思是“七点半”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-129：听录音，选出相应的图片。（录音：six o'clock） 图片：half past six / seven o'clock / six o'clock / half past ten 答案：**six o'clock**
+  - 解析：录音读的是 six o'clock，意思是“六点整”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-130：听录音，选出相应的图片。（录音：half past two） 图片：two o'clock / half past one / half past five / half past two 答案：**half past two**
+  - 解析：录音读的是 half past two，意思是“两点半”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-131：听录音，选出相应的图片。（录音：nine o'clock） 图片：half past nine / ten o'clock / nine o'clock / six o'clock 答案：**nine o'clock**
+  - 解析：录音读的是 nine o'clock，意思是“九点整”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-132：听录音，选出相应的图片。（录音：half past eight） 图片：eight o'clock / half past nine / half past eight / two o'clock 答案：**half past eight**
+  - 解析：录音读的是 half past eight，意思是“八点半”。　来源：Unit 5 · 单词听辨
+- g3t2-lw-133：听录音，选出你听到的单词。（录音：clock） 选项：cake / clock / class / black 答案：**clock**
+  - 解析：录音读的是 clock，意思是“钟”。注意和 cake、class、black 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-134：听录音，选出你听到的单词。（录音：fifteen） 选项：thirty / fast / five / fifteen 答案：**fifteen**
+  - 解析：录音读的是 fifteen，意思是“十五”。注意和 five、thirty、fast 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-135：听录音，选出你听到的单词。（录音：thirty） 选项：thank / fifteen / thirty / three 答案：**thirty**
+  - 解析：录音读的是 thirty，意思是“三十”。注意和 three、fifteen、thank 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-136：听录音，选出你听到的单词。（录音：half） 选项：hello / half / hand / have 答案：**half**
+  - 解析：录音读的是 half，意思是“一半”。注意和 have、hand、hello 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-137：听录音，选出你听到的单词。（录音：past） 选项：park / fast / past / pen 答案：**past**
+  - 解析：录音读的是 past，意思是“（时间）过”。注意和 park、pen、fast 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-138：听录音，选出你听到的单词。（录音：dinner） 选项：dad / lunch / dinner / desk 答案：**dinner**
+  - 解析：录音读的是 dinner，意思是“晚饭”。注意和 dad、lunch、desk 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-139：听录音，选出你听到的单词。（录音：homework） 选项：hobby / home / homework / window 答案：**homework**
+  - 解析：录音读的是 homework，意思是“家庭作业”。注意和 home、hobby、window 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-140：听录音，选出你听到的单词。（录音：evening） 选项：seven / eraser / eight / evening 答案：**evening**
+  - 解析：录音读的是 evening，意思是“晚上”。注意和 eraser、eight、seven 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-141：听录音，选出你听到的单词。（录音：call） 选项：tall / call / small / class 答案：**call**
+  - 解析：录音读的是 call，意思是“打电话”。注意和 tall、class、small 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-142：听录音，选出你听到的单词。（录音：class） 选项：clock / cat / class / black 答案：**class**
+  - 解析：录音读的是 class，意思是“课；班级”。注意和 clock、cat、black 区分。　来源：Unit 5 · 单词听辨
+- g3t2-lw-143：听录音，选出你听到的句子。（录音：It's seven o'clock.） 选项：It's seven o'clock. / It's eight o'clock. / It's half past seven. 答案：**It's seven o'clock.**
+  - 解析：录音读的是 It's seven o'clock. 意思是“现在七点整。”。注意和 It's eight o'clock. / It's half past seven. 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-144：听录音，选出你听到的句子。（录音：It's half past six.） 选项：It's six o'clock. / It's half past six. / It's half past five. 答案：**It's half past six.**
+  - 解析：录音读的是 It's half past six. 意思是“现在六点半。”。注意和 It's half past five. / It's six o'clock. 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-145：听录音，选出你听到的句子。（录音：It's nine fifteen.） 选项：It's nine thirty. / It's five fifteen. / It's nine fifteen. 答案：**It's nine fifteen.**
+  - 解析：录音读的是 It's nine fifteen. 意思是“现在九点十五分。”。注意和 It's nine thirty. / It's five fifteen. 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-146：听录音，选出你听到的句子。（录音：It's time for dinner.） 选项：It's time for class. / It's time for lunch. / It's time for dinner. 答案：**It's time for dinner.**
+  - 解析：录音读的是 It's time for dinner. 意思是“该吃晚饭了。”。注意和 It's time for lunch. / It's time for class. 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-147：听录音，选出你听到的句子。（录音：It's time to do my homework.） 选项：It's time to do my homework. / It's time to go to school. / It's time to go home. 答案：**It's time to do my homework.**
+  - 解析：录音读的是 It's time to do my homework. 意思是“我该做作业了。”。注意和 It's time to go home. / It's time to go to school. 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-148：听录音，选出你听到的句子。（录音：What time is it?） 选项：What colour is it? / What time is it? / What day is it? 答案：**What time is it?**
+  - 解析：录音读的是 What time is it? 意思是“现在几点了？”。注意和 What day is it? / What colour is it? 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-149：听录音，选出你听到的句子。（录音：Good evening!） 选项：Good afternoon! / Good evening! / Goodbye! 答案：**Good evening!**
+  - 解析：录音读的是 Good evening! 意思是“晚上好！”。注意和 Good afternoon! / Goodbye! 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-150：听录音，选出你听到的句子。（录音：I need a clock.） 选项：I like the clock. / I need a book. / I need a clock. 答案：**I need a clock.**
+  - 解析：录音读的是 I need a clock. 意思是“我需要一个钟。”。注意和 I need a book. / I like the clock. 区分。　来源：Unit 5 · 句子听辨
+- g3t2-lw-151：听录音，选出相应的图片。（录音：football） 图片：music / football / science / piano 答案：**football**
+  - 解析：录音读的是 football，意思是“足球”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-152：听录音，选出相应的图片。（录音：basketball） 图片：bookmark / basketball / computer / piano 答案：**basketball**
+  - 解析：录音读的是 basketball，意思是“篮球”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-153：听录音，选出相应的图片。（录音：piano） 图片：piano / basketball / science / art 答案：**piano**
+  - 解析：录音读的是 piano，意思是“钢琴”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-154：听录音，选出相应的图片。（录音：computer） 图片：computer / football / park / flower 答案：**computer**
+  - 解析：录音读的是 computer，意思是“电脑”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-155：听录音，选出相应的图片。（录音：music） 图片：music / computer / piano / flower 答案：**music**
+  - 解析：录音读的是 music，意思是“音乐”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-156：听录音，选出相应的图片。（录音：art） 图片：basketball / science / art / park 答案：**art**
+  - 解析：录音读的是 art，意思是“美术”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-157：听录音，选出相应的图片。（录音：park） 图片：flower / music / piano / park 答案：**park**
+  - 解析：录音读的是 park，意思是“公园”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-158：听录音，选出相应的图片。（录音：flower） 图片：music / flower / park / science 答案：**flower**
+  - 解析：录音读的是 flower，意思是“花”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-159：听录音，选出相应的图片。（录音：bookmark） 图片：science / bookmark / basketball / flower 答案：**bookmark**
+  - 解析：录音读的是 bookmark，意思是“书签”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-160：听录音，选出相应的图片。（录音：science） 图片：science / piano / computer / park 答案：**science**
+  - 解析：录音读的是 science，意思是“科学”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-161：听录音，选出相应的图片。（录音：basketball） 图片：bookmark / basketball / flower / football 答案：**basketball**
+  - 解析：录音读的是 basketball，意思是“篮球”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-162：听录音，选出相应的图片。（录音：piano） 图片：art / football / piano / science 答案：**piano**
+  - 解析：录音读的是 piano，意思是“钢琴”。　来源：Unit 6 · 单词听辨
+- g3t2-lw-163：听录音，选出你听到的单词。（录音：Monday） 选项：Sunday / monkey / mum / Monday 答案：**Monday**
+  - 解析：录音读的是 Monday，意思是“星期一”。注意和 Sunday、monkey、mum 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-164：听录音，选出你听到的单词。（录音：Tuesday） 选项：today / two / Thursday / Tuesday 答案：**Tuesday**
+  - 解析：录音读的是 Tuesday，意思是“星期二”。注意和 Thursday、two、today 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-165：听录音，选出你听到的单词。（录音：Wednesday） 选项：window / Monday / Tuesday / Wednesday 答案：**Wednesday**
+  - 解析：录音读的是 Wednesday，意思是“星期三”。注意和 Monday、window、Tuesday 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-166：听录音，选出你听到的单词。（录音：Thursday） 选项：thirty / Thursday / Tuesday / Saturday 答案：**Thursday**
+  - 解析：录音读的是 Thursday，意思是“星期四”。注意和 Tuesday、thirty、Saturday 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-167：听录音，选出你听到的单词。（录音：Friday） 选项：friend / Friday / five / Sunday 答案：**Friday**
+  - 解析：录音读的是 Friday，意思是“星期五”。注意和 friend、Sunday、five 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-168：听录音，选出你听到的单词。（录音：Saturday） 选项：Thursday / sister / Sunday / Saturday 答案：**Saturday**
+  - 解析：录音读的是 Saturday，意思是“星期六”。注意和 Sunday、Thursday、sister 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-169：听录音，选出你听到的单词。（录音：Sunday） 选项：Saturday / sister / Sunday / Monday 答案：**Sunday**
+  - 解析：录音读的是 Sunday，意思是“星期日”。注意和 Monday、Saturday、sister 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-170：听录音，选出你听到的单词。（录音：park） 选项：past / bag / park / pen 答案：**park**
+  - 解析：录音读的是 park，意思是“公园”。注意和 past、pen、bag 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-171：听录音，选出你听到的单词。（录音：maths） 选项：Monday / maths / music / mouth 答案：**maths**
+  - 解析：录音读的是 maths，意思是“数学”。注意和 music、mouth、Monday 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-172：听录音，选出你听到的单词。（录音：science） 选项：six / nice / science / sister 答案：**science**
+  - 解析：录音读的是 science，意思是“科学”。注意和 six、sister、nice 区分。　来源：Unit 6 · 单词听辨
+- g3t2-lw-173：听录音，选出你听到的句子。（录音：It's Monday.） 选项：It's Monday. / It's Sunday. / It's Friday. 答案：**It's Monday.**
+  - 解析：录音读的是 It's Monday. 意思是“今天星期一。”。注意和 It's Sunday. / It's Friday. 区分。　来源：Unit 6 · 句子听辨
+- g3t2-lw-174：听录音，选出你听到的句子。（录音：It's Tuesday today.） 选项：It's Thursday today. / It's Tuesday today. / It's Wednesday today. 答案：**It's Tuesday today.**
+  - 解析：录音读的是 It's Tuesday today. 意思是“今天星期二。”。注意和 It's Thursday today. / It's Wednesday today. 区分。　来源：Unit 6 · 句子听辨
+- g3t2-lw-175：听录音，选出你听到的句子。（录音：I have art on Wednesday.） 选项：I have music on Wednesday. / I have art on Tuesday. / I have art on Wednesday. 答案：**I have art on Wednesday.**
+  - 解析：录音读的是 I have art on Wednesday. 意思是“我星期三有美术课。”。注意和 I have music on Wednesday. / I have art on Tuesday. 区分。　来源：Unit 6 · 句子听辨
+- g3t2-lw-176：听录音，选出你听到的句子。（录音：We play football on Saturday.） 选项：We play basketball on Saturday. / We play football on Sunday. / We play football on Saturday. 答案：**We play football on Saturday.**
+  - 解析：录音读的是 We play football on Saturday. 意思是“我们星期六踢足球。”。注意和 We play basketball on Saturday. / We play football on Sunday. 区分。　来源：Unit 6 · 句子听辨
+- g3t2-lw-177：听录音，选出你听到的句子。（录音：What day is it today?） 选项：What day is it today? / What time is it? / What's your hobby? 答案：**What day is it today?**
+  - 解析：录音读的是 What day is it today? 意思是“今天星期几？”。注意和 What time is it? / What's your hobby? 区分。　来源：Unit 6 · 句子听辨
+- g3t2-lw-178：听录音，选出你听到的句子。（录音：I visit my grandma on Sunday.） 选项：I visit my grandma on Monday. / I visit my grandma on Sunday. / I visit my grandpa on Sunday. 答案：**I visit my grandma on Sunday.**
+  - 解析：录音读的是 I visit my grandma on Sunday. 意思是“我星期天去看望奶奶。”。注意和 I visit my grandpa on Sunday. / I visit my grandma on Monday. 区分。　来源：Unit 6 · 句子听辨
+- g3t2-lw-179：听录音，选出你听到的句子。（录音：Good idea!） 选项：Good afternoon! / Good idea! / Good evening! 答案：**Good idea!**
+  - 解析：录音读的是 Good idea! 意思是“好主意！”。注意和 Good evening! / Good afternoon! 区分。　来源：Unit 6 · 句子听辨
+- g3t2-lw-180：听录音，选出你听到的句子。（录音：I'm busy this week.） 选项：It's a great week. / I'm busy today. / I'm busy this week. 答案：**I'm busy this week.**
+  - 解析：录音读的是 I'm busy this week. 意思是“我这周很忙。”。注意和 It's a great week. / I'm busy today. 区分。　来源：Unit 6 · 句子听辨

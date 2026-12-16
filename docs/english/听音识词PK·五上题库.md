@@ -1,0 +1,380 @@
+# 听音识词PK·五上题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g5t1-listen-word.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据五年级上册各单元核心单词和句型自编，非教材原题。
+- 每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g5t1-lw-001：听录音，选出相应的图片。（录音：plate） 图片：nuts / meat / plate / soup 答案：**plate**
+  - 解析：录音读的是 plate，意思是“盘子”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-002：听录音，选出相应的图片。（录音：candy） 图片：bread / nuts / candy / plate 答案：**candy**
+  - 解析：录音读的是 candy，意思是“糖果”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-003：听录音，选出相应的图片。（录音：chocolate） 图片：chocolate / cola / nuts / bread 答案：**chocolate**
+  - 解析：录音读的是 chocolate，意思是“巧克力”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-004：听录音，选出相应的图片。（录音：cola） 图片：soup / cola / chips / potato 答案：**cola**
+  - 解析：录音读的是 cola，意思是“可乐”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-005：听录音，选出相应的图片。（录音：chips） 图片：candy / noodles / biscuit / chips 答案：**chips**
+  - 解析：录音读的是 chips，意思是“炸薯条”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-006：听录音，选出相应的图片。（录音：soup） 图片：biscuit / soup / candy / chocolate 答案：**soup**
+  - 解析：录音读的是 soup，意思是“汤”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-007：听录音，选出相应的图片。（录音：potato） 图片：plate / soup / potato / noodles 答案：**potato**
+  - 解析：录音读的是 potato，意思是“土豆”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-008：听录音，选出相应的图片。（录音：meat） 图片：bread / nuts / meat / soup 答案：**meat**
+  - 解析：录音读的是 meat，意思是“肉”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-009：听录音，选出相应的图片。（录音：bread） 图片：candy / soup / bread / potato 答案：**bread**
+  - 解析：录音读的是 bread，意思是“面包”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-010：听录音，选出相应的图片。（录音：biscuit） 图片：candy / biscuit / potato / bread 答案：**biscuit**
+  - 解析：录音读的是 biscuit，意思是“饼干”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-011：听录音，选出相应的图片。（录音：nuts） 图片：chocolate / cola / candy / nuts 答案：**nuts**
+  - 解析：录音读的是 nuts，意思是“坚果”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-012：听录音，选出相应的图片。（录音：noodles） 图片：cola / chips / noodles / bread 答案：**noodles**
+  - 解析：录音读的是 noodles，意思是“面条”。　来源：Unit 1 · 单词听辨
+- g5t1-lw-013：听录音，选出你听到的单词。（录音：healthy） 选项：heavy / happy / healthy / hungry 答案：**healthy**
+  - 解析：录音读的是 healthy，意思是“健康的”。注意和 heavy、happy、hungry 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-014：听录音，选出你听到的单词。（录音：heavy） 选项：healthy / happy / hurry / heavy 答案：**heavy**
+  - 解析：录音读的是 heavy，意思是“沉重的”。注意和 healthy、happy、hurry 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-015：听录音，选出你听到的单词。（录音：sleepy） 选项：slow / sweet / sleepy / sleep 答案：**sleepy**
+  - 解析：录音读的是 sleepy，意思是“困倦的”。注意和 sleep、slow、sweet 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-016：听录音，选出你听到的单词。（录音：stomach） 选项：snack / stop / story / stomach 答案：**stomach**
+  - 解析：录音读的是 stomach，意思是“胃”。注意和 snack、stop、story 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-017：听录音，选出你听到的单词。（录音：enough） 选项：enough / early / often / orange 答案：**enough**
+  - 解析：录音读的是 enough，意思是“足够”。注意和 orange、often、early 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-018：听录音，选出你听到的单词。（录音：choose） 选项：shoes / choose / cheese / juice 答案：**choose**
+  - 解析：录音读的是 choose，意思是“挑选，选择”。注意和 cheese、shoes、juice 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-019：听录音，选出你听到的单词。（录音：always） 选项：away / sometimes / always / also 答案：**always**
+  - 解析：录音读的是 always，意思是“总是”。注意和 also、away、sometimes 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-020：听录音，选出你听到的单词。（录音：problem） 选项：problem / people / purple / plate 答案：**problem**
+  - 解析：录音读的是 problem，意思是“问题”。注意和 plate、purple、people 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-021：听录音，选出你听到的单词。（录音：sugar） 选项：soup / sugar / supper / singer 答案：**sugar**
+  - 解析：录音读的是 sugar，意思是“糖”。注意和 soup、supper、singer 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-022：听录音，选出你听到的单词。（录音：snack） 选项：snack / sleepy / stomach / snake 答案：**snack**
+  - 解析：录音读的是 snack，意思是“小吃，零食”。注意和 snake、stomach、sleepy 区分。　来源：Unit 1 · 单词听辨
+- g5t1-lw-023：听录音，选出你听到的句子。（录音：You should eat more vegetables.） 选项：You should eat more fruit. / You should eat more meat. / You should drink more water. / You should eat more vegetables. 答案：**You should eat more vegetables.**
+  - 解析：录音读的是 You should eat more vegetables.，意思是“你应该多吃蔬菜。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-024：听录音，选出你听到的句子。（录音：Don't eat too much candy.） 选项：Don't eat too much candy. / Don't drink too much cola. / Don't eat too many chips. / Don't eat too much chocolate. 答案：**Don't eat too much candy.**
+  - 解析：录音读的是 Don't eat too much candy.，意思是“不要吃太多糖果。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-025：听录音，选出你听到的句子。（录音：What's on your plate?） 选项：What's in your bag? / What's on your desk? / What's on your plate? / Where's your plate? 答案：**What's on your plate?**
+  - 解析：录音读的是 What's on your plate?，意思是“你的盘子里有什么？”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-026：听录音，选出你听到的句子。（录音：I have rice and fish for lunch.） 选项：I have rice and meat for lunch. / I have rice and fish for dinner. / I have rice and fish for lunch. / I have noodles and fish for lunch. 答案：**I have rice and fish for lunch.**
+  - 解析：录音读的是 I have rice and fish for lunch.，意思是“我午饭吃米饭和鱼。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-027：听录音，选出你听到的句子。（录音：My stomach doesn't feel good.） 选项：My stomach doesn't feel good. / My stomach feels good. / My leg doesn't feel good. / My tooth doesn't feel good. 答案：**My stomach doesn't feel good.**
+  - 解析：录音读的是 My stomach doesn't feel good.，意思是“我的胃不舒服。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-028：听录音，选出你听到的句子。（录音：That's enough, thank you.） 选项：That's enough, thank you. / That's good, thank you. / That's not enough. / That's enough, Sam. 答案：**That's enough, thank you.**
+  - 解析：录音读的是 That's enough, thank you.，意思是“够了，谢谢。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-029：听录音，选出你听到的句子。（录音：Fruit is good for you.） 选项：Fruit is good for you. / Cola is good for you. / Candy is bad for you. / Fruit is bad for you. 答案：**Fruit is good for you.**
+  - 解析：录音读的是 Fruit is good for you.，意思是“水果对你有好处。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-030：听录音，选出你听到的句子。（录音：Let's choose healthy food.） 选项：Let's cook healthy food. / Let's choose healthy drinks. / Let's choose some candy. / Let's choose healthy food. 答案：**Let's choose healthy food.**
+  - 解析：录音读的是 Let's choose healthy food.，意思是“我们来选健康的食物吧。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 1 · 句子听辨
+- g5t1-lw-031：听录音，选出相应的图片。（录音：newspaper） 图片：walk to school / seat / shop / newspaper 答案：**newspaper**
+  - 解析：录音读的是 newspaper，意思是“报纸”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-032：听录音，选出相应的图片。（录音：recycle） 图片：recycle / box / ride a bike / seat 答案：**recycle**
+  - 解析：录音读的是 recycle，意思是“回收利用”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-033：听录音，选出相应的图片。（录音：shop） 图片：take the bus / recycle / shop / newspaper 答案：**shop**
+  - 解析：录音读的是 shop，意思是“商店”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-034：听录音，选出相应的图片。（录音：seat） 图片：seat / turn off the light / shop / save water 答案：**seat**
+  - 解析：录音读的是 seat，意思是“座位”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-035：听录音，选出相应的图片。（录音：plant trees） 图片：shop / newspaper / save water / plant trees 答案：**plant trees**
+  - 解析：录音读的是 plant trees，意思是“种树”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-036：听录音，选出相应的图片。（录音：ride a bike） 图片：box / ride a bike / save water / plastic bottle 答案：**ride a bike**
+  - 解析：录音读的是 ride a bike，意思是“骑自行车”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-037：听录音，选出相应的图片。（录音：take the bus） 图片：seat / newspaper / shop / take the bus 答案：**take the bus**
+  - 解析：录音读的是 take the bus，意思是“乘公共汽车”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-038：听录音，选出相应的图片。（录音：turn off the light） 图片：recycle / plastic bottle / turn off the light / shop 答案：**turn off the light**
+  - 解析：录音读的是 turn off the light，意思是“关灯”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-039：听录音，选出相应的图片。（录音：save water） 图片：save water / plastic bottle / plant trees / ride a bike 答案：**save water**
+  - 解析：录音读的是 save water，意思是“节约用水”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-040：听录音，选出相应的图片。（录音：plastic bottle） 图片：plastic bottle / ride a bike / recycle / newspaper 答案：**plastic bottle**
+  - 解析：录音读的是 plastic bottle，意思是“塑料瓶”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-041：听录音，选出相应的图片。（录音：box） 图片：walk to school / save water / take the bus / box 答案：**box**
+  - 解析：录音读的是 box，意思是“盒子”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-042：听录音，选出相应的图片。（录音：walk to school） 图片：take the bus / plant trees / recycle / walk to school 答案：**walk to school**
+  - 解析：录音读的是 walk to school，意思是“步行上学”。　来源：Unit 2 · 单词听辨
+- g5t1-lw-043：听录音，选出你听到的单词。（录音：waste） 选项：wait / water / waste / west 答案：**waste**
+  - 解析：录音读的是 waste，意思是“废弃物”。注意和 west、wait、water 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-044：听录音，选出你听到的单词。（录音：plastic） 选项：picnic / place / plate / plastic 答案：**plastic**
+  - 解析：录音读的是 plastic，意思是“塑料的”。注意和 plate、place、picnic 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-045：听录音，选出你听到的单词。（录音：throw） 选项：grow / throw / through / three 答案：**throw**
+  - 解析：录音读的是 throw，意思是“扔”。注意和 three、grow、through 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-046：听录音，选出你听到的单词。（录音：useful） 选项：useful / usually / beautiful / careful 答案：**useful**
+  - 解析：录音读的是 useful，意思是“有用的”。注意和 usually、careful、beautiful 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-047：听录音，选出你听到的单词。（录音：metal） 选项：middle / metal / medal / meat 答案：**metal**
+  - 解析：录音读的是 metal，意思是“金属”。注意和 meat、medal、middle 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-048：听录音，选出你听到的单词。（录音：newspaper） 选项：notebook / number / newspaper / paper 答案：**newspaper**
+  - 解析：录音读的是 newspaper，意思是“报纸”。注意和 paper、notebook、number 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-049：听录音，选出你听到的单词。（录音：recycle） 选项：circle / bicycle / recycle / rectangle 答案：**recycle**
+  - 解析：录音读的是 recycle，意思是“回收利用”。注意和 bicycle、circle、rectangle 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-050：听录音，选出你听到的单词。（录音：flat） 选项：flag / flat / fat / flower 答案：**flat**
+  - 解析：录音读的是 flat，意思是“平的”。注意和 flag、fat、flower 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-051：听录音，选出你听到的单词。（录音：beginning） 选项：beginning / morning / begin / building 答案：**beginning**
+  - 解析：录音读的是 beginning，意思是“开始，开端”。注意和 begin、morning、building 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-052：听录音，选出你听到的单词。（录音：land） 选项：land / lamp / hand / lunch 答案：**land**
+  - 解析：录音读的是 land，意思是“陆地”。注意和 lamp、hand、lunch 区分。　来源：Unit 2 · 单词听辨
+- g5t1-lw-053：听录音，选出你听到的句子。（录音：Don't throw waste into the river.） 选项：Don't throw waste into the river. / Don't throw waste on the ground. / Don't throw bottles into the river. / Don't throw paper into the river. 答案：**Don't throw waste into the river.**
+  - 解析：录音读的是 Don't throw waste into the river.，意思是“不要把垃圾扔进河里。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-054：听录音，选出你听到的句子。（录音：We can recycle plastic bottles.） 选项：We can recycle plastic bottles. / We can recycle old newspapers. / We can recycle metal cans. / We can't recycle plastic bottles. 答案：**We can recycle plastic bottles.**
+  - 解析：录音读的是 We can recycle plastic bottles.，意思是“我们可以回收塑料瓶。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-055：听录音，选出你听到的句子。（录音：Plastic bottles can turn into bags.） 选项：Plastic bottles can turn into toys. / Old newspapers can turn into bags. / Plastic bottles can turn into chairs. / Plastic bottles can turn into bags. 答案：**Plastic bottles can turn into bags.**
+  - 解析：录音读的是 Plastic bottles can turn into bags.，意思是“塑料瓶可以变成袋子。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-056：听录音，选出你听到的句子。（录音：Turn off the light, please.） 选项：Turn off the TV, please. / Turn on the light, please. / Turn off the light, please. / Turn off the water, please. 答案：**Turn off the light, please.**
+  - 解析：录音读的是 Turn off the light, please.，意思是“请关灯。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-057：听录音，选出你听到的句子。（录音：Let's ride bikes to school.） 选项：Let's ride bikes to the park. / Let's walk to school. / Let's ride bikes to school. / Let's take the bus to school. 答案：**Let's ride bikes to school.**
+  - 解析：录音读的是 Let's ride bikes to school.，意思是“我们骑自行车上学吧。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-058：听录音，选出你听到的句子。（录音：Take off your shoes, please.） 选项：Put on your shoes, please. / Take off your coat, please. / Take off your hat, please. / Take off your shoes, please. 答案：**Take off your shoes, please.**
+  - 解析：录音读的是 Take off your shoes, please.，意思是“请脱鞋。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-059：听录音，选出你听到的句子。（录音：We should save water.） 选项：We should save paper. / We should save water. / We shouldn't waste water. / We should plant trees. 答案：**We should save water.**
+  - 解析：录音读的是 We should save water.，意思是“我们应该节约用水。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-060：听录音，选出你听到的句子。（录音：Old things can be useful.） 选项：New things can be useful. / Old things can be fun. / Old toys can be useful. / Old things can be useful. 答案：**Old things can be useful.**
+  - 解析：录音读的是 Old things can be useful.，意思是“旧东西也可以很有用。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 2 · 句子听辨
+- g5t1-lw-061：听录音，选出相应的图片。（录音：rabbit） 图片：rabbit / swim / play football / read books 答案：**rabbit**
+  - 解析：录音读的是 rabbit，意思是“兔子”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-062：听录音，选出相应的图片。（录音：key） 图片：key / funny / read books / play the piano 答案：**key**
+  - 解析：录音读的是 key，意思是“钥匙”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-063：听录音，选出相应的图片。（录音：happy） 图片：happy / dance / play football / sing songs 答案：**happy**
+  - 解析：录音读的是 happy，意思是“开心的”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-064：听录音，选出相应的图片。（录音：unhappy） 图片：draw pictures / unhappy / happy / play football 答案：**unhappy**
+  - 解析：录音读的是 unhappy，意思是“不开心的”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-065：听录音，选出相应的图片。（录音：funny） 图片：play football / funny / play the piano / key 答案：**funny**
+  - 解析：录音读的是 funny，意思是“好笑的，有趣的”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-066：听录音，选出相应的图片。（录音：play football） 图片：play the piano / play football / happy / dance 答案：**play football**
+  - 解析：录音读的是 play football，意思是“踢足球”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-067：听录音，选出相应的图片。（录音：play the piano） 图片：play the piano / sing songs / read books / happy 答案：**play the piano**
+  - 解析：录音读的是 play the piano，意思是“弹钢琴”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-068：听录音，选出相应的图片。（录音：read books） 图片：key / read books / funny / play football 答案：**read books**
+  - 解析：录音读的是 read books，意思是“读书”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-069：听录音，选出相应的图片。（录音：sing songs） 图片：swim / play the piano / sing songs / funny 答案：**sing songs**
+  - 解析：录音读的是 sing songs，意思是“唱歌”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-070：听录音，选出相应的图片。（录音：draw pictures） 图片：rabbit / funny / play the piano / draw pictures 答案：**draw pictures**
+  - 解析：录音读的是 draw pictures，意思是“画画”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-071：听录音，选出相应的图片。（录音：dance） 图片：play football / dance / read books / sing songs 答案：**dance**
+  - 解析：录音读的是 dance，意思是“跳舞”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-072：听录音，选出相应的图片。（录音：swim） 图片：swim / play football / sing songs / funny 答案：**swim**
+  - 解析：录音读的是 swim，意思是“游泳”。　来源：Unit 3 · 单词听辨
+- g5t1-lw-073：听录音，选出你听到的单词。（录音：friendship） 选项：fresh / friendship / friendly / friend 答案：**friendship**
+  - 解析：录音读的是 friendship，意思是“友谊”。注意和 friendly、friend、fresh 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-074：听录音，选出你听到的单词。（录音：unhappy） 选项：unhappy / happy / hungry / uncle 答案：**unhappy**
+  - 解析：录音读的是 unhappy，意思是“不开心的”。注意和 happy、hungry、uncle 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-075：听录音，选出你听到的单词。（录音：both） 选项：ball / bath / boat / both 答案：**both**
+  - 解析：录音读的是 both，意思是“两个都”。注意和 boat、bath、ball 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-076：听录音，选出你听到的单词。（录音：funny） 选项：sunny / funny / money / fun 答案：**funny**
+  - 解析：录音读的是 funny，意思是“有趣的”。注意和 sunny、money、fun 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-077：听录音，选出你听到的单词。（录音：musical） 选项：music / museum / musical / magic 答案：**musical**
+  - 解析：录音读的是 musical，意思是“擅长音乐的”。注意和 music、magic、museum 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-078：听录音，选出你听到的单词。（录音：difference） 选项：difficult / difference / dinner / different 答案：**difference**
+  - 解析：录音读的是 difference，意思是“差别，不同”。注意和 different、dinner、difficult 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-079：听录音，选出你听到的单词。（录音：rabbit） 选项：carrot / rabbit / ribbon / robot 答案：**rabbit**
+  - 解析：录音读的是 rabbit，意思是“兔子”。注意和 robot、ribbon、carrot 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-080：听录音，选出你听到的单词。（录音：similar） 选项：summer / similar / simple / smile 答案：**similar**
+  - 解析：录音读的是 similar，意思是“相似的”。注意和 simple、smile、summer 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-081：听录音，选出你听到的单词。（录音：parent） 选项：paint / parent / present / pair 答案：**parent**
+  - 解析：录音读的是 parent，意思是“父亲或母亲”。注意和 paint、present、pair 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-082：听录音，选出你听到的单词。（录音：openly） 选项：early / only / open / openly 答案：**openly**
+  - 解析：录音读的是 openly，意思是“坦诚地”。注意和 only、open、early 区分。　来源：Unit 3 · 单词听辨
+- g5t1-lw-083：听录音，选出你听到的句子。（录音：We both like music.） 选项：We both like sports. / We both like reading. / We all like music. / We both like music. 答案：**We both like music.**
+  - 解析：录音读的是 We both like music.，意思是“我们俩都喜欢音乐。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-084：听录音，选出你听到的句子。（录音：She is very funny.） 选项：She is very funny. / She is very musical. / He is very funny. / She is very happy. 答案：**She is very funny.**
+  - 解析：录音读的是 She is very funny.，意思是“她非常有趣。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-085：听录音，选出你听到的句子。（录音：We are good friends.） 选项：They are good friends. / We are good friends. / We are best friends. / We are new friends. 答案：**We are good friends.**
+  - 解析：录音读的是 We are good friends.，意思是“我们是好朋友。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-086：听录音，选出你听到的句子。（录音：We like reading together.） 选项：We like singing together. / We like reading at home. / We like reading together. / They like reading together. 答案：**We like reading together.**
+  - 解析：录音读的是 We like reading together.，意思是“我们喜欢一起读书。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-087：听录音，选出你听到的句子。（录音：Talk to your friends openly.） 选项：Talk to your parents openly. / Talk to your teachers openly. / Listen to your friends. / Talk to your friends openly. 答案：**Talk to your friends openly.**
+  - 解析：录音读的是 Talk to your friends openly.，意思是“要坦诚地和朋友交谈。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-088：听录音，选出你听到的句子。（录音：Why are you unhappy?） 选项：Why are you happy? / Why are you unhappy? / Why is he unhappy? / Are you unhappy? 答案：**Why are you unhappy?**
+  - 解析：录音读的是 Why are you unhappy?，意思是“你为什么不开心？”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-089：听录音，选出你听到的句子。（录音：My friend and I are similar.） 选项：My friend and I are different. / My sister and I are similar. / My friend and I are similar. / My friend and I are funny. 答案：**My friend and I are similar.**
+  - 解析：录音读的是 My friend and I are similar.，意思是“我和我的朋友很相似。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-090：听录音，选出你听到的句子。（录音：Let's make a plan together.） 选项：Let's make a plan together. / Let's make a kite together. / Let's make a plan today. / Let's make a cake together. 答案：**Let's make a plan together.**
+  - 解析：录音读的是 Let's make a plan together.，意思是“我们一起制订一个计划吧。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 3 · 句子听辨
+- g5t1-lw-091：听录音，选出相应的图片。（录音：goal） 图片：goal / go to bed early / drink water / football match 答案：**goal**
+  - 解析：录音读的是 goal，意思是“目标”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-092：听录音，选出相应的图片。（录音：do exercise） 图片：classroom / medicine / drink water / do exercise 答案：**do exercise**
+  - 解析：录音读的是 do exercise，意思是“锻炼”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-093：听录音，选出相应的图片。（录音：test） 图片：go to bed early / eat healthily / test / classroom 答案：**test**
+  - 解析：录音读的是 test，意思是“测验”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-094：听录音，选出相应的图片。（录音：medicine） 图片：goal / do exercise / go to bed early / medicine 答案：**medicine**
+  - 解析：录音读的是 medicine，意思是“药”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-095：听录音，选出相应的图片。（录音：classroom） 图片：classroom / football match / eat healthily / drink water 答案：**classroom**
+  - 解析：录音读的是 classroom，意思是“教室”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-096：听录音，选出相应的图片。（录音：football match） 图片：set a record / goal / eat healthily / football match 答案：**football match**
+  - 解析：录音读的是 football match，意思是“足球比赛”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-097：听录音，选出相应的图片。（录音：set a record） 图片：buy / medicine / classroom / set a record 答案：**set a record**
+  - 解析：录音读的是 set a record，意思是“创造纪录”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-098：听录音，选出相应的图片。（录音：buy） 图片：buy / drink water / do exercise / classroom 答案：**buy**
+  - 解析：录音读的是 buy，意思是“买”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-099：听录音，选出相应的图片。（录音：be late for school） 图片：be late for school / classroom / test / eat healthily 答案：**be late for school**
+  - 解析：录音读的是 be late for school，意思是“上学迟到”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-100：听录音，选出相应的图片。（录音：go to bed early） 图片：go to bed early / set a record / buy / drink water 答案：**go to bed early**
+  - 解析：录音读的是 go to bed early，意思是“早睡”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-101：听录音，选出相应的图片。（录音：drink water） 图片：buy / set a record / test / drink water 答案：**drink water**
+  - 解析：录音读的是 drink water，意思是“喝水”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-102：听录音，选出相应的图片。（录音：eat healthily） 图片：classroom / eat healthily / be late for school / drink water 答案：**eat healthily**
+  - 解析：录音读的是 eat healthily，意思是“健康饮食”。　来源：Unit 4 · 单词听辨
+- g5t1-lw-103：听录音，选出你听到的单词。（录音：goal） 选项：gold / ball / goal / goat 答案：**goal**
+  - 解析：录音读的是 goal，意思是“目标”。注意和 gold、goat、ball 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-104：听录音，选出你听到的单词。（录音：drink） 选项：drink / pink / drive / think 答案：**drink**
+  - 解析：录音读的是 drink，意思是“喝”。注意和 drive、think、pink 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-105：听录音，选出你听到的单词。（录音：exercise） 选项：eraser / excited / exercise / excuse 答案：**exercise**
+  - 解析：录音读的是 exercise，意思是“锻炼，运动”。注意和 excited、excuse、eraser 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-106：听录音，选出你听到的单词。（录音：test） 选项：test / taste / rest / desk 答案：**test**
+  - 解析：录音读的是 test，意思是“测验”。注意和 taste、rest、desk 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-107：听录音，选出你听到的单词。（录音：October） 选项：August / October / November / doctor 答案：**October**
+  - 解析：录音读的是 October，意思是“十月”。注意和 August、November、doctor 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-108：听录音，选出你听到的单词。（录音：November） 选项：December / remember / November / number 答案：**November**
+  - 解析：录音读的是 November，意思是“十一月”。注意和 December、number、remember 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-109：听录音，选出你听到的单词。（录音：match） 选项：map / watch / match / much 答案：**match**
+  - 解析：录音读的是 match，意思是“比赛”。注意和 much、watch、map 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-110：听录音，选出你听到的单词。（录音：medicine） 选项：music / middle / medal / medicine 答案：**medicine**
+  - 解析：录音读的是 medicine，意思是“药”。注意和 medal、middle、music 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-111：听录音，选出你听到的单词。（录音：afraid） 选项：again / away / afraid / rain 答案：**afraid**
+  - 解析：录音读的是 afraid，意思是“害怕的”。注意和 again、away、rain 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-112：听录音，选出你听到的单词。（录音：hurry） 选项：hurry / carry / hungry / happy 答案：**hurry**
+  - 解析：录音读的是 hurry，意思是“赶紧，匆忙”。注意和 hungry、happy、carry 区分。　来源：Unit 4 · 单词听辨
+- g5t1-lw-113：听录音，选出你听到的句子。（录音：My goal is to eat healthily.） 选项：Her goal is to eat healthily. / My goal is to eat healthily. / My goal is to sleep early. / My goal is to read more books. 答案：**My goal is to eat healthily.**
+  - 解析：录音读的是 My goal is to eat healthily.，意思是“我的目标是健康饮食。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-114：听录音，选出你听到的句子。（录音：I want to drink more water.） 选项：I want to drink more milk. / I want to eat more fruit. / I don't want to drink cola. / I want to drink more water. 答案：**I want to drink more water.**
+  - 解析：录音读的是 I want to drink more water.，意思是“我想多喝水。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-115：听录音，选出你听到的句子。（录音：Don't be late for school.） 选项：Don't be late again. / Don't be late for class. / Don't be late for dinner. / Don't be late for school. 答案：**Don't be late for school.**
+  - 解析：录音读的是 Don't be late for school.，意思是“上学别迟到。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-116：听录音，选出你听到的句子。（录音：I exercise every morning.） 选项：I exercise every morning. / I exercise every evening. / I read every morning. / I exercise every day. 答案：**I exercise every morning.**
+  - 解析：录音读的是 I exercise every morning.，意思是“我每天早上锻炼。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-117：听录音，选出你听到的句子。（录音：Don't be afraid.） 选项：Don't be sad. / Don't be late. / Don't be afraid. / Don't be angry. 答案：**Don't be afraid.**
+  - 解析：录音读的是 Don't be afraid.，意思是“别害怕。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-118：听录音，选出你听到的句子。（录音：He wants to set a new record.） 选项：He wants to set a new record. / She wants to set a new record. / He wants to set a new goal. / He wants to buy a new record. 答案：**He wants to set a new record.**
+  - 解析：录音读的是 He wants to set a new record.，意思是“他想创造一项新纪录。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-119：听录音，选出你听到的句子。（录音：I go to bed before nine.） 选项：I go to bed before ten. / I get up before seven. / I go to bed before nine. / I go to bed after nine. 答案：**I go to bed before nine.**
+  - 解析：录音读的是 I go to bed before nine.，意思是“我九点以前睡觉。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-120：听录音，选出你听到的句子。（录音：Let's do a survey in our class.） 选项：Let's do a survey in our school. / Let's do a survey in our class. / Let's do a project in our class. / Let's do a test in our class. 答案：**Let's do a survey in our class.**
+  - 解析：录音读的是 Let's do a survey in our class.，意思是“我们在班里做个调查吧。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 4 · 句子听辨
+- g5t1-lw-121：听录音，选出相应的图片。（录音：drive） 图片：pie / drive / robot / fries 答案：**drive**
+  - 解析：录音读的是 drive，意思是“开车”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-122：听录音，选出相应的图片。（录音：pet） 图片：celebrate / plane / pet / pill 答案：**pet**
+  - 解析：录音读的是 pet，意思是“宠物”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-123：听录音，选出相应的图片。（录音：space） 图片：space / pie / robot / pet 答案：**space**
+  - 解析：录音读的是 space，意思是“太空”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-124：听录音，选出相应的图片。（录音：danger） 图片：danger / pie / pill / robot 答案：**danger**
+  - 解析：录音读的是 danger，意思是“危险”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-125：听录音，选出相应的图片。（录音：celebrate） 图片：fries / pie / celebrate / pill 答案：**celebrate**
+  - 解析：录音读的是 celebrate，意思是“庆祝”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-126：听录音，选出相应的图片。（录音：hundred） 图片：robot / drive / hundred / celebrate 答案：**hundred**
+  - 解析：录音读的是 hundred，意思是“一百”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-127：听录音，选出相应的图片。（录音：pie） 图片：robot / pie / shape / pet 答案：**pie**
+  - 解析：录音读的是 pie，意思是“馅饼”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-128：听录音，选出相应的图片。（录音：fries） 图片：drive / fries / robot / danger 答案：**fries**
+  - 解析：录音读的是 fries，意思是“炸薯条”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-129：听录音，选出相应的图片。（录音：shape） 图片：pill / hundred / fries / shape 答案：**shape**
+  - 解析：录音读的是 shape，意思是“形状”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-130：听录音，选出相应的图片。（录音：pill） 图片：pill / danger / pie / fries 答案：**pill**
+  - 解析：录音读的是 pill，意思是“药丸”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-131：听录音，选出相应的图片。（录音：robot） 图片：drive / pet / robot / shape 答案：**robot**
+  - 解析：录音读的是 robot，意思是“机器人”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-132：听录音，选出相应的图片。（录音：plane） 图片：shape / hundred / celebrate / plane 答案：**plane**
+  - 解析：录音读的是 plane，意思是“飞机”。　来源：Unit 5 · 单词听辨
+- g5t1-lw-133：听录音，选出你听到的单词。（录音：future） 选项：future / fruit / furniture / feature 答案：**future**
+  - 解析：录音读的是 future，意思是“将来，未来”。注意和 furniture、feature、fruit 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-134：听录音，选出你听到的单词。（录音：drive） 选项：drive / drink / dry / five 答案：**drive**
+  - 解析：录音读的是 drive，意思是“开车”。注意和 drink、five、dry 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-135：听录音，选出你听到的单词。（录音：space） 选项：place / space / spoon / speak 答案：**space**
+  - 解析：录音读的是 space，意思是“太空”。注意和 spoon、speak、place 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-136：听录音，选出你听到的单词。（录音：danger） 选项：dancer / orange / danger / dinner 答案：**danger**
+  - 解析：录音读的是 danger，意思是“危险”。注意和 dancer、dinner、orange 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-137：听录音，选出你听到的单词。（录音：glass） 选项：glass / class / grass / glad 答案：**glass**
+  - 解析：录音读的是 glass，意思是“玻璃”。注意和 grass、class、glad 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-138：听录音，选出你听到的单词。（录音：celebrate） 选项：celebrate / chocolate / celebration / calendar 答案：**celebrate**
+  - 解析：录音读的是 celebrate，意思是“庆祝”。注意和 celebration、calendar、chocolate 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-139：听录音，选出你听到的单词。（录音：hundred） 选项：hand / hundred / hungry / hurry 答案：**hundred**
+  - 解析：录音读的是 hundred，意思是“一百”。注意和 hungry、hurry、hand 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-140：听录音，选出你听到的单词。（录音：bright） 选项：bread / right / light / bright 答案：**bright**
+  - 解析：录音读的是 bright，意思是“光明的，明亮的”。注意和 right、bread、light 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-141：听录音，选出你听到的单词。（录音：shape） 选项：ship / shop / sheep / shape 答案：**shape**
+  - 解析：录音读的是 shape，意思是“形状”。注意和 sheep、ship、shop 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-142：听录音，选出你听到的单词。（录音：pill） 选项：pig / pill / pull / pen 答案：**pill**
+  - 解析：录音读的是 pill，意思是“药丸”。注意和 pig、pull、pen 区分。　来源：Unit 5 · 单词听辨
+- g5t1-lw-143：听录音，选出你听到的句子。（录音：In the future, I will be a teacher.） 选项：In the future, I will be a teacher. / In the future, he will be a teacher. / In the future, I will be a driver. / In the future, I will be a doctor. 答案：**In the future, I will be a teacher.**
+  - 解析：录音读的是 In the future, I will be a teacher.，意思是“将来我会当一名老师。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-144：听录音，选出你听到的句子。（录音：Will robots help us at home?） 选项：Will robots cook for us? / Can robots help us at home? / Will robots help us at school? / Will robots help us at home? 答案：**Will robots help us at home?**
+  - 解析：录音读的是 Will robots help us at home?，意思是“机器人会在家里帮助我们吗？”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-145：听录音，选出你听到的句子。（录音：No, they won't.） 选项：Yes, they can. / No, they won't. / No, they can't. / Yes, they will. 答案：**No, they won't.**
+  - 解析：录音读的是 No, they won't.，意思是“不，它们不会。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-146：听录音，选出你听到的句子。（录音：People will live in space.） 选项：People will live in space. / People will live on the moon. / People will travel in space. / People will live under the sea. 答案：**People will live in space.**
+  - 解析：录音读的是 People will live in space.，意思是“人们会在太空中生活。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-147：听录音，选出你听到的句子。（录音：Cars will fly in the future.） 选项：Cars will fly in the future. / Cars will fly in the sky. / Cars will talk in the future. / Bikes will fly in the future. 答案：**Cars will fly in the future.**
+  - 解析：录音读的是 Cars will fly in the future.，意思是“将来汽车会飞。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-148：听录音，选出你听到的句子。（录音：We will eat pills for dinner.） 选项：We will eat pills for lunch. / We will eat fries for dinner. / We will eat pills for dinner. / We will eat pies for dinner. 答案：**We will eat pills for dinner.**
+  - 解析：录音读的是 We will eat pills for dinner.，意思是“我们晚饭会吃药丸。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-149：听录音，选出你听到的句子。（录音：Our future will be bright.） 选项：Your future will be bright. / Our future will be great. / Our future is bright. / Our future will be bright. 答案：**Our future will be bright.**
+  - 解析：录音读的是 Our future will be bright.，意思是“我们的未来会很光明。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-150：听录音，选出你听到的句子。（录音：Let's celebrate together.） 选项：Let's celebrate tomorrow. / Let's celebrate at home. / Let's celebrate together. / Let's eat together. 答案：**Let's celebrate together.**
+  - 解析：录音读的是 Let's celebrate together.，意思是“我们一起庆祝吧。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 5 · 句子听辨
+- g5t1-lw-151：听录音，选出相应的图片。（录音：mooncake） 图片：mooncake / present / Christmas tree / lantern 答案：**mooncake**
+  - 解析：录音读的是 mooncake，意思是“月饼”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-152：听录音，选出相应的图片。（录音：candle） 图片：mooncake / bell / candle / fireworks 答案：**candle**
+  - 解析：录音读的是 candle，意思是“蜡烛”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-153：听录音，选出相应的图片。（录音：bell） 图片：bell / mooncake / dumplings / lantern 答案：**bell**
+  - 解析：录音读的是 bell，意思是“铃，钟”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-154：听录音，选出相应的图片。（录音：Christmas tree） 图片：lantern / moon / Christmas tree / dragon 答案：**Christmas tree**
+  - 解析：录音读的是 Christmas tree，意思是“圣诞树”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-155：听录音，选出相应的图片。（录音：lantern） 图片：fireworks / lantern / present / dumplings 答案：**lantern**
+  - 解析：录音读的是 lantern，意思是“灯笼”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-156：听录音，选出相应的图片。（录音：dumplings） 图片：moon / dumplings / Christmas tree / mooncake 答案：**dumplings**
+  - 解析：录音读的是 dumplings，意思是“饺子”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-157：听录音，选出相应的图片。（录音：fireworks） 图片：lantern / candle / fireworks / bell 答案：**fireworks**
+  - 解析：录音读的是 fireworks，意思是“烟花”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-158：听录音，选出相应的图片。（录音：present） 图片：cake / dumplings / present / red packet 答案：**present**
+  - 解析：录音读的是 present，意思是“礼物”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-159：听录音，选出相应的图片。（录音：cake） 图片：candle / mooncake / cake / present 答案：**cake**
+  - 解析：录音读的是 cake，意思是“蛋糕”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-160：听录音，选出相应的图片。（录音：moon） 图片：moon / dragon / bell / cake 答案：**moon**
+  - 解析：录音读的是 moon，意思是“月亮”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-161：听录音，选出相应的图片。（录音：dragon） 图片：bell / moon / mooncake / dragon 答案：**dragon**
+  - 解析：录音读的是 dragon，意思是“龙”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-162：听录音，选出相应的图片。（录音：red packet） 图片：mooncake / red packet / dumplings / present 答案：**red packet**
+  - 解析：录音读的是 red packet，意思是“红包”。　来源：Unit 6 · 单词听辨
+- g5t1-lw-163：听录音，选出你听到的单词。（录音：mooncake） 选项：cupcake / moon / pancake / mooncake 答案：**mooncake**
+  - 解析：录音读的是 mooncake，意思是“月饼”。注意和 moon、pancake、cupcake 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-164：听录音，选出你听到的单词。（录音：September） 选项：seventeen / December / November / September 答案：**September**
+  - 解析：录音读的是 September，意思是“九月”。注意和 December、November、seventeen 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-165：听录音，选出你听到的单词。（录音：zookeeper） 选项：zoo / shopkeeper / zookeeper / goalkeeper 答案：**zookeeper**
+  - 解析：录音读的是 zookeeper，意思是“动物园饲养员”。注意和 zoo、goalkeeper、shopkeeper 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-166：听录音，选出你听到的单词。（录音：candle） 选项：candle / candy / camel / handle 答案：**candle**
+  - 解析：录音读的是 candle，意思是“蜡烛”。注意和 candy、handle、camel 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-167：听录音，选出你听到的单词。（录音：merry） 选项：merry / Mary / cherry / many 答案：**merry**
+  - 解析：录音读的是 merry，意思是“快乐的”。注意和 Mary、many、cherry 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-168：听录音，选出你听到的单词。（录音：celebration） 选项：station / decoration / celebration / vacation 答案：**celebration**
+  - 解析：录音读的是 celebration，意思是“庆祝；庆祝活动”。注意和 station、decoration、vacation 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-169：听录音，选出你听到的单词。（录音：bell） 选项：bell / ball / belt / tell 答案：**bell**
+  - 解析：录音读的是 bell，意思是“钟；铃”。注意和 ball、belt、tell 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-170：听录音，选出你听到的单词。（录音：Christmas） 选项：chess / kitchen / Christmas / cousin 答案：**Christmas**
+  - 解析：录音读的是 Christmas，意思是“圣诞节”。注意和 kitchen、cousin、chess 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-171：听录音，选出你听到的单词。（录音：festival） 选项：forest / vegetable / favourite / festival 答案：**festival**
+  - 解析：录音读的是 festival，意思是“节日”。注意和 favourite、forest、vegetable 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-172：听录音，选出你听到的单词。（录音：lantern） 选项：letter / lantern / lemon / lesson 答案：**lantern**
+  - 解析：录音读的是 lantern，意思是“灯笼”。注意和 lesson、letter、lemon 区分。　来源：Unit 6 · 单词听辨
+- g5t1-lw-173：听录音，选出你听到的句子。（录音：Merry Christmas!） 选项：Happy New Year! / Happy Christmas! / Merry Christmas! / Happy birthday! 答案：**Merry Christmas!**
+  - 解析：录音读的是 Merry Christmas!，意思是“圣诞快乐！”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨
+- g5t1-lw-174：听录音，选出你听到的句子。（录音：When is the Mid-Autumn Festival?） 选项：When is the Mid-Autumn Festival? / What is the Mid-Autumn Festival? / When is Christmas? / When is the Spring Festival? 答案：**When is the Mid-Autumn Festival?**
+  - 解析：录音读的是 When is the Mid-Autumn Festival?，意思是“中秋节在什么时候？”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨
+- g5t1-lw-175：听录音，选出你听到的句子。（录音：It's in September.） 选项：It's in December. / It's in September. / It's in October. / It's in November. 答案：**It's in September.**
+  - 解析：录音读的是 It's in September.，意思是“在九月。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨
+- g5t1-lw-176：听录音，选出你听到的句子。（录音：We eat mooncakes and look at the moon.） 选项：We eat mooncakes and look at the moon. / We eat dumplings and look at the moon. / We eat mooncakes and watch fireworks. / We eat dumplings and watch fireworks. 答案：**We eat mooncakes and look at the moon.**
+  - 解析：录音读的是 We eat mooncakes and look at the moon.，意思是“我们吃月饼、赏月。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨
+- g5t1-lw-177：听录音，选出你听到的句子。（录音：Let's light the candles.） 选项：Let's eat the cake. / Let's light the lanterns. / Let's ring the bell. / Let's light the candles. 答案：**Let's light the candles.**
+  - 解析：录音读的是 Let's light the candles.，意思是“我们来点蜡烛吧。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨
+- g5t1-lw-178：听录音，选出你听到的句子。（录音：What do you do at the Spring Festival?） 选项：What do you do at the Spring Festival? / What do you eat at the Spring Festival? / What do you do at Christmas? / Where do you go at the Spring Festival? 答案：**What do you do at the Spring Festival?**
+  - 解析：录音读的是 What do you do at the Spring Festival?，意思是“春节你们做什么？”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨
+- g5t1-lw-179：听录音，选出你听到的句子。（录音：Children get red packets.） 选项：Children make red lanterns. / Children get presents. / Children give red packets. / Children get red packets. 答案：**Children get red packets.**
+  - 解析：录音读的是 Children get red packets.，意思是“孩子们会收到红包。”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨
+- g5t1-lw-180：听录音，选出你听到的句子。（录音：Let's enjoy the celebration!） 选项：Let's enjoy the festival! / Let's enjoy the celebration! / Let's join the celebration! / Let's enjoy the food! 答案：**Let's enjoy the celebration!**
+  - 解析：录音读的是 Let's enjoy the celebration!，意思是“我们来享受庆祝活动吧！”。几个选项只差一两个词，要听清每个关键词。　来源：Unit 6 · 句子听辨

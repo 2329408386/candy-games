@@ -1,0 +1,424 @@
+# 情景选择PK·六下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g6t2-scene.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 200 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：M1×2、M2×2、M3×2、M4×2、M5×2、M6×2、M7×2、M8×2、M9×2、M10×2。
+
+- 题目依据六年级下册（外研版三年级起点，Module 版）各模块核心单词和句型自编，非教材原题。
+- 情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。
+
+| 分类 | 题数 |
+|---|---:|
+| M1 | 20 |
+| M10 | 20 |
+| M2 | 20 |
+| M3 | 20 |
+| M4 | 20 |
+| M5 | 20 |
+| M6 | 20 |
+| M7 | 20 |
+| M8 | 20 |
+| M9 | 20 |
+
+## 逐题清单
+
+- g6t2-sc-001：你在快餐店，服务员问 Can I help you? 你想要一个热狗，你说：（图：热狗） 选项：I want a hot dog, please. / I'm a hot dog. / Here's a hot dog for you. 答案：**I want a hot dog, please.**
+  - 解析：I want a hot dog, please. 意思是“请给我一个热狗”。考点：点餐用 I want …, please.　来源：Module 1 · 情景交际
+- g6t2-sc-002：你是收银员，看到顾客走过来，你说：（图：顾客、钱） 选项：Enjoy your meal. / Here's your change. / Can I help you? 答案：**Can I help you?**
+  - 解析：Can I help you? 意思是“我能帮你吗？”。考点：服务员招呼顾客用 Can I help you?　来源：Module 1 · 情景交际
+- g6t2-sc-003：服务员问 Anything else? 你还想要一杯可乐，你说：（图：可乐） 选项：No, I don't. / Yes, a cola, please. / It's twelve dollars. 答案：**Yes, a cola, please.**
+  - 解析：Yes, a cola, please. 意思是“是的，请给我一杯可乐”。考点：Anything else? 意思是“还要别的吗？”　来源：Module 1 · 情景交际
+- g6t2-sc-004：服务员问 Anything else? 你不需要别的了，你说： 选项：Yes, please. / No, thank you. / You're welcome. 答案：**No, thank you.**
+  - 解析：No, thank you. 意思是“不用了，谢谢”。考点：不需要时礼貌地说 No, thank you.　来源：Module 1 · 情景交际
+- g6t2-sc-005：你想问一共多少钱，你说：（图：钱、问号） 选项：How much is it? / How many are there? / What is it? 答案：**How much is it?**
+  - 解析：How much is it? 意思是“多少钱？”。考点：问价钱用 How much is it?　来源：Module 1 · 情景交际
+- g6t2-sc-006：你是收银员，告诉顾客一共十二美元：（图：钱） 选项：They're twelve. / It's twelve o'clock now. / That's twelve dollars. 答案：**That's twelve dollars.**
+  - 解析：That's twelve dollars. 意思是“一共十二美元”。考点：dollar 美元，复数 dollars。　来源：Module 1 · 情景交际
+- g6t2-sc-007：你是收银员，把找的零钱递给顾客，你说：（图：钱、递东西） 选项：Thank you very much. / Can I help you? / Here's your change. 答案：**Here's your change.**
+  - 解析：Here's your change. 意思是“这是找你的零钱”。考点：change 在这里是“零钱”。　来源：Module 1 · 情景交际
+- g6t2-sc-008：顾客拿到了食物，服务员祝他用餐愉快：（图：汉堡包、笑脸） 选项：Good luck! / Enjoy your meal! / Be careful! 答案：**Enjoy your meal!**
+  - 解析：Enjoy your meal! 意思是“用餐愉快！”。考点：Enjoy your meal! 用餐愉快！　来源：Module 1 · 情景交际
+- g6t2-sc-009：朋友端着一碗很烫的汤，你提醒他：（图：汤、很烫） 选项：Be careful! / Enjoy your meal! / Don't worry. 答案：**Be careful!**
+  - 解析：Be careful! 意思是“小心！”。考点：提醒别人小心说 Be careful!　来源：Module 1 · 情景交际
+- g6t2-sc-010：你想问朋友想吃什么，你说：（图：餐盘、问号） 选项：What do you want to eat? / What do you want to drink? / Where do you want to go? 答案：**What do you want to eat?**
+  - 解析：What do you want to eat? 意思是“你想吃什么？”。考点：问想吃什么用 What do you want to eat?　来源：Module 1 · 情景交际
+- g6t2-sc-011：你想问朋友想喝什么，你说：（图：可乐、果汁、问号） 选项：What do you want to eat? / Where do you want to go? / What do you want to drink? 答案：**What do you want to drink?**
+  - 解析：What do you want to drink? 意思是“你想喝什么？”。考点：eat 吃，drink 喝。　来源：Module 1 · 情景交际
+- g6t2-sc-012：朋友问 What do you want to eat? 你想吃面条，你回答：（图：面条） 选项：I want a cola and chips, please. / I want noodles, please. / I like dumplings. 答案：**I want noodles, please.**
+  - 解析：I want noodles, please. 意思是“我想要面条”。考点：回答想吃什么用 I want …　来源：Module 1 · 情景交际
+- g6t2-sc-013：妈妈问 What do you want to drink? 看图回答：（图：牛奶） 选项：I want some rice. / I want some milk. / I want a sandwich. 答案：**I want some milk.**
+  - 解析：I want some milk. 意思是“我想要一些牛奶”。考点：milk 牛奶是喝的。　来源：Module 1 · 情景交际
+- g6t2-sc-014：别人问 How much is the hamburger? 你回答：（图：汉堡包、钱） 选项：It's five dollars. / It's a big hamburger. / I want two. 答案：**It's five dollars.**
+  - 解析：It's five dollars. 意思是“五美元”。考点：How much 问价钱，回答 It's … dollars.　来源：Module 1 · 情景交际
+- g6t2-sc-015：你想要两个汉堡包，你说：（图：两个汉堡包） 选项：Two hamburger, please. / One big hamburger, please. / Two hamburgers, please. 答案：**Two hamburgers, please.**
+  - 解析：Two hamburgers, please. 意思是“请给我两个汉堡包”。考点：两个以上要用复数 hamburgers。　来源：Module 1 · 情景交际
+- g6t2-sc-016：朋友请你吃三明治，你说：（图：三明治、递东西） 选项：You're welcome. / Here you are. / Thank you. 答案：**Thank you.**
+  - 解析：Thank you. 意思是“谢谢你”。考点：别人给你东西时说 Thank you.　来源：Module 1 · 情景交际
+- g6t2-sc-017：你把可乐递给朋友，你说：（图：可乐、递东西） 选项：Thank you. / Here you are. / Yes, please. 答案：**Here you are.**
+  - 解析：Here you are. 意思是“给你”。考点：递东西给别人说 Here you are.　来源：Module 1 · 情景交际
+- g6t2-sc-018：吃完饭，你觉得饭菜很好吃，你说：（图：好吃的表情） 选项：It's delicious! / It's dirty! / It's difficult! 答案：**It's delicious!**
+  - 解析：It's delicious! 意思是“真好吃！”。考点：delicious 好吃的。　来源：Module 1 · 情景交际
+- g6t2-sc-019：在英国的餐馆，你想要炸鱼和薯条，你说：（图：鱼、薯条） 选项：Fish and chips, please. / Rice and fish, please. / Chips and cola, please. 答案：**Fish and chips, please.**
+  - 解析：Fish and chips, please. 意思是“请给我炸鱼和薯条”。考点：chips 在英国英语里指“薯条”。　来源：Module 1 · 情景交际
+- g6t2-sc-020：别人问 Do you want some rice? 你不想要，你礼貌地回答：（图：米饭） 选项：Yes, please. / Yes, I do. / No, thank you. 答案：**No, thank you.**
+  - 解析：No, thank you. 意思是“不用了，谢谢”。考点：Do you want …? 不要时答 No, thank you.　来源：Module 1 · 情景交际
+- g6t2-sc-021：周末天气很好，你提议去野餐：（图：野餐篮、树） 选项：Let's go to bed. / Let's have a picnic. / It's going to rain today. 答案：**Let's have a picnic.**
+  - 解析：Let's have a picnic. 意思是“我们去野餐吧”。考点：提议做某事用 Let's …　来源：Module 2 · 情景交际
+- g6t2-sc-022：野餐时你饿了，想问大家什么时候吃饭：（图：野餐篮、问号） 选项：What are we going to eat? / When are we going to eat? / Where are we going? 答案：**When are we going to eat?**
+  - 解析：When are we going to eat? 意思是“我们什么时候吃饭？”。考点：When 问时间。　来源：Module 2 · 情景交际
+- g6t2-sc-023：别人问 When are we going to eat? 你回答：（图：一点钟） 选项：At one o'clock. / In the park near the lake. / Sandwiches. 答案：**At one o'clock.**
+  - 解析：At one o'clock. 意思是“一点钟”。考点：When 问时间，回答时间。　来源：Module 2 · 情景交际
+- g6t2-sc-024：天上乌云密布，你说：（图：乌云） 选项：It's going to be hot. / It's sunny. / It's going to rain. 答案：**It's going to rain.**
+  - 解析：It's going to rain. 意思是“要下雨了”。考点：be going to 表示根据迹象将要发生。　来源：Module 2 · 情景交际
+- g6t2-sc-025：看到池塘里有鸭子，你对朋友说：（图：鸭子） 选项：Look at the cows! / Look at the clouds! / Look at the ducks! 答案：**Look at the ducks!**
+  - 解析：Look at the ducks! 意思是“看那些鸭子！”。考点：duck 鸭子。　来源：Module 2 · 情景交际
+- g6t2-sc-026：突然下起雨来，你催大家快点：（图：下雨、跑） 选项：Have fun! / Hurry up! / Well done! 答案：**Hurry up!**
+  - 解析：Hurry up! 意思是“快点！”。考点：催别人快点说 Hurry up!　来源：Module 2 · 情景交际
+- g6t2-sc-027：你想说“那朵云看起来像一只鸭子”：（图：云、鸭子） 选项：That cloud looks like a duck. / That duck looks like a cloud. / That cloud is under a duck. 答案：**That cloud looks like a duck.**
+  - 解析：That cloud looks like a duck. 意思是“那朵云看起来像一只鸭子”。考点：look like 看起来像。　来源：Module 2 · 情景交际
+- g6t2-sc-028：天气预报：明天哈尔滨会下雪。你说：（图：雪花） 选项：It will snow in Harbin tomorrow. / It snowed in Harbin yesterday. / It is snowing in Harbin right now. 答案：**It will snow in Harbin tomorrow.**
+  - 解析：It will snow in Harbin tomorrow. 意思是“明天哈尔滨会下雪”。考点：will + 动词原形 表示将来。　来源：Module 2 · 情景交际
+- g6t2-sc-029：天气预报：明天北京有风。你说：（图：刮风） 选项：It will be sunny in Beijing. / It was windy in Beijing. / It will be windy in Beijing. 答案：**It will be windy in Beijing.**
+  - 解析：It will be windy in Beijing. 意思是“北京将会刮风”。考点：windy 有风的。　来源：Module 2 · 情景交际
+- g6t2-sc-030：你想问朋友明天天气怎么样：（图：问号） 选项：What was the weather like yesterday? / What will the weather be like tomorrow? / What's the time? 答案：**What will the weather be like tomorrow?**
+  - 解析：What will the weather be like tomorrow? 意思是“明天天气会怎么样？”。考点：问将来的天气用 What will the weather be like?　来源：Module 2 · 情景交际
+- g6t2-sc-031：别人问 What will the weather be like in Shanghai tomorrow? 看图回答：（图：下雨） 选项：It rained last night. / It will rain. / It's Monday. 答案：**It will rain.**
+  - 解析：It will rain. 意思是“将会下雨”。考点：will 问，will 答。　来源：Module 2 · 情景交际
+- g6t2-sc-032：明天会很热，你提醒妹妹：（图：很热、太阳） 选项：It will be hot tomorrow. / It will be cold tomorrow. / It was hot yesterday. 答案：**It will be hot tomorrow.**
+  - 解析：It will be hot tomorrow. 意思是“明天会很热”。考点：hot 热的，cold 冷的。　来源：Module 2 · 情景交际
+- g6t2-sc-033：明天会很冷，妈妈提醒你：（图：很冷、外套） 选项：It will be hot. Take off your coat. / It's warm. Wear your T-shirt. / It will be cold. Put on your coat. 答案：**It will be cold. Put on your coat.**
+  - 解析：It will be cold. Put on your coat. 意思是“天会很冷，穿上外套”。考点：put on 穿上，take off 脱下。　来源：Module 2 · 情景交际
+- g6t2-sc-034：明天要下雨，你提醒朋友：（图：雨伞、下雨） 选项：Take your kite. / Take off your hat and coat. / Take your umbrella. 答案：**Take your umbrella.**
+  - 解析：Take your umbrella. 意思是“带上你的伞”。考点：umbrella 雨伞。　来源：Module 2 · 情景交际
+- g6t2-sc-035：你想说“我们打算在公园里野餐”：（图：野餐篮、树） 选项：We had a picnic in the park. / We're going to have a picnic in the park. / We have a picnic in the park every Sunday. 答案：**We're going to have a picnic in the park.**
+  - 解析：We're going to have a picnic in the park. 意思是“我们打算在公园里野餐”。考点：be going to 表示打算。　来源：Module 2 · 情景交际
+- g6t2-sc-036：弟弟问 Are we going to eat now? 还没到吃饭时间，你说：（图：钟表） 选项：Not now. Later. / Yes, now. / I'm full. 答案：**Not now. Later.**
+  - 解析：Not now. Later. 意思是“不是现在，等会儿”。考点：later 后来，以后。　来源：Module 2 · 情景交际
+- g6t2-sc-037：雨停了，太阳出来了，你说：（图：太阳） 选项：It's sunny now. / It's raining now. / It's snowing now. 答案：**It's sunny now.**
+  - 解析：It's sunny now. 意思是“现在晴天了”。考点：sunny 晴朗的。　来源：Module 2 · 情景交际
+- g6t2-sc-038：天气预报说明天是晴天，你高兴地说：（图：太阳、风筝） 选项：Oh no! We can't go out. / It's cold. Let's stay at home. / Great! We can fly kites. 答案：**Great! We can fly kites.**
+  - 解析：Great! We can fly kites. 意思是“太好了！我们可以放风筝了”。考点：晴天适合户外活动。　来源：Module 2 · 情景交际
+- g6t2-sc-039：别人问 Is it going to rain? 天上一朵云也没有，你回答：（图：太阳） 选项：Yes, it is. / No, it isn't. / No, it doesn't. 答案：**No, it isn't.**
+  - 解析：No, it isn't. 意思是“不，不会”。考点：Is it going to …? 回答 Yes, it is. / No, it isn't.　来源：Module 2 · 情景交际
+- g6t2-sc-040：你想问“明天会下雪吗？”：（图：雪花、问号） 选项：Did it snow yesterday? / Will it snow tomorrow? / Is it snowing now? 答案：**Will it snow tomorrow?**
+  - 解析：Will it snow tomorrow? 意思是“明天会下雪吗？”。考点：will 一般疑问句：Will it …?　来源：Module 2 · 情景交际
+- g6t2-sc-041：你给朋友看照片，说“这是我的一张照片”：（图：照片） 选项：This is a photo of me. / This is a map of me. / This is my new phone number. 答案：**This is a photo of me.**
+  - 解析：This is a photo of me. 意思是“这是我的一张照片”。考点：a photo of … ……的照片。　来源：Module 3 · 情景交际
+- g6t2-sc-042：看图，描述太阳：（图：太阳） 选项：The moon is shining. / It's raining. / The sun is shining. 答案：**The sun is shining.**
+  - 解析：The sun is shining. 意思是“太阳正照耀着”。考点：is/are + 动词-ing 表示正在发生。　来源：Module 3 · 情景交际
+- g6t2-sc-043：看图，鸟儿们在做什么？（图：鸟、音符） 选项：The birds are eating. / The girls are singing. / The birds are singing. 答案：**The birds are singing.**
+  - 解析：The birds are singing. 意思是“鸟儿们在唱歌”。考点：现在进行时：are singing。　来源：Module 3 · 情景交际
+- g6t2-sc-044：看图，奶牛们在做什么？（图：奶牛、水） 选项：The cows are eating grass. / The cows are drinking water. / The horses are drinking water. 答案：**The cows are drinking water.**
+  - 解析：The cows are drinking water. 意思是“奶牛们在喝水”。考点：drink water 喝水。　来源：Module 3 · 情景交际
+- g6t2-sc-045：看图，兔子在做什么？（图：兔子、胡萝卜） 选项：The rabbit is eating a carrot. / The rabbit is running. / The big dog is eating a carrot. 答案：**The rabbit is eating a carrot.**
+  - 解析：The rabbit is eating a carrot. 意思是“兔子在吃胡萝卜”。考点：一只兔子用 is。　来源：Module 3 · 情景交际
+- g6t2-sc-046：看图，描述天气：（图：刮风、树叶） 选项：The wind is blowing. / The sun is shining. / The snow is falling. 答案：**The wind is blowing.**
+  - 解析：The wind is blowing. 意思是“风在吹”。考点：blow 吹，刮。　来源：Module 3 · 情景交际
+- g6t2-sc-047：看图，小男孩怎么了？（图：男孩、哭脸） 选项：A little girl is crying. / A little boy is laughing. / A little boy is crying. 答案：**A little boy is crying.**
+  - 解析：A little boy is crying. 意思是“一个小男孩在哭”。考点：cry 哭，laugh 笑。　来源：Module 3 · 情景交际
+- g6t2-sc-048：看图，大家心情怎么样？（图：三张笑脸） 选项：Everyone is sad. / Everyone is happy. / No one is here. 答案：**Everyone is happy.**
+  - 解析：Everyone is happy. 意思是“大家都很开心”。考点：everyone 后面用 is。　来源：Module 3 · 情景交际
+- g6t2-sc-049：别人问 What are the children doing? 看图回答：（图：孩子、风筝） 选项：They're flying away. / They're flying kites. / They flew kites last weekend. 答案：**They're flying kites.**
+  - 解析：They're flying kites. 意思是“他们在放风筝”。考点：What are … doing? 用现在进行时回答。　来源：Module 3 · 情景交际
+- g6t2-sc-050：看图，男孩在做什么？（图：男孩、马） 选项：A boy is riding a horse. / A boy is riding a bike. / A boy is feeding a horse. 答案：**A boy is riding a horse.**
+  - 解析：A boy is riding a horse. 意思是“一个男孩在骑马”。考点：ride a horse 骑马。　来源：Module 3 · 情景交际
+- g6t2-sc-051：看图，绵羊们在做什么？（图：绵羊、草） 选项：The sheep are drinking water. / The cows are eating grass. / The sheep are eating grass. 答案：**The sheep are eating grass.**
+  - 解析：The sheep are eating grass. 意思是“绵羊们在吃草”。考点：sheep 单复数同形。　来源：Module 3 · 情景交际
+- g6t2-sc-052：别人问 What's the girl doing? 看图回答：（图：女孩、书） 选项：She's writing a letter. / He's reading a book. / She's reading a book. 答案：**She's reading a book.**
+  - 解析：She's reading a book. 意思是“她在看书”。考点：女孩用 she。　来源：Module 3 · 情景交际
+- g6t2-sc-053：看图，人们在公园里做什么？（图：散步的人、树） 选项：People are running in the park. / People are walking in the park. / People are swimming in the park. 答案：**People are walking in the park.**
+  - 解析：People are walking in the park. 意思是“人们在公园里散步”。考点：walk 散步。　来源：Module 3 · 情景交际
+- g6t2-sc-054：看图，鸭子们在做什么？（图：鸭子、水） 选项：The ducks are swimming. / The ducks are flying. / The little fish are swimming. 答案：**The ducks are swimming.**
+  - 解析：The ducks are swimming. 意思是“鸭子们在游泳”。考点：swim 的 -ing 形式是 swimming。　来源：Module 3 · 情景交际
+- g6t2-sc-055：你想问朋友“你在做什么？”：（图：问号） 选项：What are you doing? / What do you do? / Where are you going? 答案：**What are you doing?**
+  - 解析：What are you doing? 意思是“你在做什么？”。考点：问正在做什么用 What are you doing?　来源：Module 3 · 情景交际
+- g6t2-sc-056：别人问 Are the birds singing? 看图回答：（图：鸟、音符） 选项：No, they aren't. / Yes, they do. / Yes, they are. 答案：**Yes, they are.**
+  - 解析：Yes, they are. 意思是“是的，它们在唱歌”。考点：Are …? 回答 Yes, they are.　来源：Module 3 · 情景交际
+- g6t2-sc-057：看图，风筝怎么了？（图：风筝、风） 选项：The bird is flying away. / The kite is flying away. / The kite is falling down. 答案：**The kite is flying away.**
+  - 解析：The kite is flying away. 意思是“风筝飞走了”。考点：fly away 飞走。　来源：Module 3 · 情景交际
+- g6t2-sc-058：朋友给你看他拍的照片，你称赞：（图：照片、点赞） 选项：What a mess! / What a nice photo! / What a pity! 答案：**What a nice photo!**
+  - 解析：What a nice photo! 意思是“多好的照片啊！”。考点：What a …! 表示感叹。　来源：Module 3 · 情景交际
+- g6t2-sc-059：看图，孩子们在做什么？（图：雪人、孩子） 选项：The children are making a snowman. / The children are playing football. / The children are eating ice cream. 答案：**The children are making a snowman.**
+  - 解析：The children are making a snowman. 意思是“孩子们在堆雪人”。考点：make a snowman 堆雪人。　来源：Module 3 · 情景交际
+- g6t2-sc-060：看图，马儿们在做什么？（图：奔跑的马） 选项：The horses are sleeping. / The cows are running. / The horses are running. 答案：**The horses are running.**
+  - 解析：The horses are running. 意思是“马儿们在奔跑”。考点：run 的 -ing 形式是 running。　来源：Module 3 · 情景交际
+- g6t2-sc-061：气球飞走了，你大叫：（图：气球、风） 选项：The kites are flying away! / The balloons are falling down! / The balloons are flying away! 答案：**The balloons are flying away!**
+  - 解析：The balloons are flying away! 意思是“气球飞走了！”。考点：fly away 飞走。　来源：Module 4 · 情景交际
+- g6t2-sc-062：苹果滚下了楼梯，你大叫：（图：苹果、楼梯） 选项：The oranges are falling down the stairs! / The apples are falling down the stairs! / The apples are falling off the tree! 答案：**The apples are falling down the stairs!**
+  - 解析：The apples are falling down the stairs! 意思是“苹果正滚下楼梯！”。考点：fall down the stairs 从楼梯上掉下去。　来源：Module 4 · 情景交际
+- g6t2-sc-063：你听到外面很吵，想问发生了什么事：（图：问号） 选项：What's happening? / What's your name? / What's the time? 答案：**What's happening?**
+  - 解析：What's happening? 意思是“发生什么事了？”。考点：What's happening? 发生什么事了？　来源：Module 4 · 情景交际
+- g6t2-sc-064：东西掉了一地，你说：（图：散落的水果） 选项：What a mess! / What a nice day! / What a big cake! 答案：**What a mess!**
+  - 解析：What a mess! 意思是“真是一团糟！”。考点：mess 杂乱。　来源：Module 4 · 情景交际
+- g6t2-sc-065：你需要别人帮忙，大声问：（图：求助） 选项：Can I help you with that? / Who is she? / Who can help me? 答案：**Who can help me?**
+  - 解析：Who can help me? 意思是“谁能帮帮我？”。考点：Who can …? 谁能……？　来源：Module 4 · 情景交际
+- g6t2-sc-066：同学问 Who can help me? 你愿意帮忙，你说：（图：举手） 选项：I can't help you. / I can help you. / You can help me. 答案：**I can help you.**
+  - 解析：I can help you. 意思是“我能帮你”。考点：Who can …? 回答 I can.　来源：Module 4 · 情景交际
+- g6t2-sc-067：你想告诉妈妈“我正在为聚会做准备”：（图：聚会） 选项：I went to the party. / I'm getting ready for the party. / I'm going to bed early this evening. 答案：**I'm getting ready for the party.**
+  - 解析：I'm getting ready for the party. 意思是“我正在为聚会做准备”。考点：get ready for 为……做准备。　来源：Module 4 · 情景交际
+- g6t2-sc-068：别人问 What's happening? 看图回答：（图：男孩、气球） 选项：A boy is running after a balloon. / A boy is flying a kite. / A boy is eating a big birthday cake. 答案：**A boy is running after a balloon.**
+  - 解析：A boy is running after a balloon. 意思是“一个男孩在追气球”。考点：run after 追赶。　来源：Module 4 · 情景交际
+- g6t2-sc-069：朋友摔倒了，你关心地问：（图：受伤） 选项：How old are you? / Are you ready? / Are you OK? 答案：**Are you OK?**
+  - 解析：Are you OK? 意思是“你没事吧？”。考点：关心别人问 Are you OK?　来源：Module 4 · 情景交际
+- g6t2-sc-070：你接住了一个掉下来的苹果，朋友夸你：（图：苹果、双手） 选项：Hurry up! / Be quiet! / Well done! 答案：**Well done!**
+  - 解析：Well done! 意思是“干得好！”。考点：夸奖别人说 Well done!　来源：Module 4 · 情景交际
+- g6t2-sc-071：看图，狗在做什么？（图：狗、猫） 选项：The cat is running after the dog. / The dog is running after the cat. / The dog is sleeping. 答案：**The dog is running after the cat.**
+  - 解析：The dog is running after the cat. 意思是“狗在追猫”。考点：run after 追赶。　来源：Module 4 · 情景交际
+- g6t2-sc-072：生日聚会上，大家在唱歌，你说：（图：蛋糕、音符） 选项：Everyone is singing. / Everyone is sleeping. / Everyone is crying. 答案：**Everyone is singing.**
+  - 解析：Everyone is singing. 意思是“大家都在唱歌”。考点：everyone 后面用 is。　来源：Module 4 · 情景交际
+- g6t2-sc-073：有人敲门，你问是谁：（图：门） 选项：Who's that? / What's that? / Where's that? 答案：**Who's that?**
+  - 解析：Who's that? 意思是“是谁？”。考点：问人用 Who。　来源：Module 4 · 情景交际
+- g6t2-sc-074：气球飞走了，妹妹哭了，你安慰她：（图：女孩、哭脸） 选项：Ha ha! It's funny. / Hurry up! Let's go. / Don't cry. Here's a new balloon. 答案：**Don't cry. Here's a new balloon.**
+  - 解析：Don't cry. Here's a new balloon. 意思是“别哭，这儿有个新气球”。考点：安慰别人说 Don't cry.　来源：Module 4 · 情景交际
+- g6t2-sc-075：别人问 What are the apples doing? 看图回答：（图：苹果、楼梯） 选项：They're red. / They're falling down the stairs. / They're on the table in the kitchen. 答案：**They're falling down the stairs.**
+  - 解析：They're falling down the stairs. 意思是“它们正滚下楼梯”。考点：What are … doing? 用现在进行时回答。　来源：Module 4 · 情景交际
+- g6t2-sc-076：教室里太吵了，你想让大家安静：（图：安静） 选项：Be careful, please. / Be quiet, please. / Hurry up, please. 答案：**Be quiet, please.**
+  - 解析：Be quiet, please. 意思是“请安静”。考点：quiet 安静的。　来源：Module 4 · 情景交际
+- g6t2-sc-077：奶奶要下楼梯，你提醒她：（图：奶奶、楼梯） 选项：Be careful on the stairs, Grandma. / Run down the stairs quickly, Grandma. / Jump on the stairs, Grandma. 答案：**Be careful on the stairs, Grandma.**
+  - 解析：Be careful on the stairs, Grandma. 意思是“下楼梯小心点，奶奶”。考点：Be careful 当心。　来源：Module 4 · 情景交际
+- g6t2-sc-078：看图，女孩在做什么？（图：女孩、气球） 选项：The girl is flying a kite. / The girl is eating a big red apple. / The girl is blowing up a balloon. 答案：**The girl is blowing up a balloon.**
+  - 解析：The girl is blowing up a balloon. 意思是“女孩在吹气球”。考点：blow up a balloon 吹气球。　来源：Module 4 · 情景交际
+- g6t2-sc-079：朋友帮你捡起了苹果，你说：（图：苹果、帮忙） 选项：You're welcome. / Help yourself to some apples. / Thank you for your help. 答案：**Thank you for your help.**
+  - 解析：Thank you for your help. 意思是“谢谢你的帮助”。考点：Thank you for … 因……而感谢。　来源：Module 4 · 情景交际
+- g6t2-sc-080：别人对你说 Thank you for your help. 你回答： 选项：Thank you. / You're welcome. / Yes, I can. 答案：**You're welcome.**
+  - 解析：You're welcome. 意思是“不客气”。考点：回答感谢说 You're welcome.　来源：Module 4 · 情景交际
+- g6t2-sc-081：看图，他正在吹唢呐，电话响了：（图：唢呐、电话） 选项：He is playing the suona, but the phone rings. / He is playing the drum, but the phone rings. / He is playing the suona, and his friend is singing. 答案：**He is playing the suona, but the phone rings.**
+  - 解析：He is playing the suona, but the phone rings. 意思是“他正在吹唢呐，可是电话响了”。考点：正在做某事 + but + 突然发生的事。　来源：Module 5 · 情景交际
+- g6t2-sc-082：看图，他在骑自行车，突然下雨了：（图：自行车、下雨） 选项：He's riding his bike, but it starts to rain. / He's riding his bike, and it's warm and sunny. / He's riding a horse, but it starts to rain. 答案：**He's riding his bike, but it starts to rain.**
+  - 解析：He's riding his bike, but it starts to rain. 意思是“他正在骑自行车，可是开始下雨了”。考点：start to rain 开始下雨。　来源：Module 5 · 情景交际
+- g6t2-sc-083：电话响了，你正忙着，请妈妈接一下：（图：电话） 选项：Mum, can you call me, please? / Mum, can you turn off the radio, please? / Mum, can you answer the phone, please? 答案：**Mum, can you answer the phone, please?**
+  - 解析：Mum, can you answer the phone, please? 意思是“妈妈，你能接一下电话吗？”。考点：answer the phone 接电话。　来源：Module 5 · 情景交际
+- g6t2-sc-084：你接起电话，先说：（图：电话） 选项：Goodbye, Amy. / Hello, this is Amy. / Who are you, Amy? 答案：**Hello, this is Amy.**
+  - 解析：Hello, this is Amy. 意思是“你好，我是埃米”。考点：打电话介绍自己用 This is …，不说 I'm …　来源：Module 5 · 情景交际
+- g6t2-sc-085：下雨了，你没带伞，朋友对你说：（图：雨伞） 选项：You can't use my umbrella. / You can use my umbrella. / I want your umbrella. 答案：**You can use my umbrella.**
+  - 解析：You can use my umbrella. 意思是“你可以用我的伞”。考点：umbrella 雨伞。　来源：Module 5 · 情景交际
+- g6t2-sc-086：看图，她在看电视，突然停电了：（图：电视、灯） 选项：She is watching TV, but the lights go out. / She is watching TV, and the lights are on. / She is reading, but the lights go out. 答案：**She is watching TV, but the lights go out.**
+  - 解析：She is watching TV, but the lights go out. 意思是“她正在看电视，可是灯灭了”。考点：go out （灯）熄灭。　来源：Module 5 · 情景交际
+- g6t2-sc-087：你在家里吹唢呐，邻居说太吵了，你道歉：（图：唢呐、静音） 选项：Thank you, I'll go on. / Yes, it's loud. / Sorry, I'll stop now. 答案：**Sorry, I'll stop now.**
+  - 解析：Sorry, I'll stop now. 意思是“对不起，我现在就停下来”。考点：道歉说 Sorry.　来源：Module 5 · 情景交际
+- g6t2-sc-088：别人问 What is he doing? 看图回答：（图：男孩、钢琴） 选项：He is playing football. / She is playing the piano. / He is playing the piano. 答案：**He is playing the piano.**
+  - 解析：He is playing the piano. 意思是“他在弹钢琴”。考点：play the piano 弹钢琴，乐器前用 the。　来源：Module 5 · 情景交际
+- g6t2-sc-089：爷爷唢呐吹得很好，你称赞他：（图：爷爷、唢呐） 选项：You play very badly, Grandpa. / You play very well, Grandpa. / You sing very well, Grandpa. 答案：**You play very well, Grandpa.**
+  - 解析：You play very well, Grandpa. 意思是“爷爷，您吹得真好”。考点：well 好地。　来源：Module 5 · 情景交际
+- g6t2-sc-090：开始下雨了，你提醒同学：（图：下雨） 选项：It's starting to rain. Let's go inside. / It's sunny. Let's go outside. / It's snowing. Let's go and make a snowman. 答案：**It's starting to rain. Let's go inside.**
+  - 解析：It's starting to rain. Let's go inside. 意思是“开始下雨了，我们进去吧”。考点：start to rain 开始下雨。　来源：Module 5 · 情景交际
+- g6t2-sc-091：看图，她在睡觉，闹钟响了：（图：睡觉、闹钟） 选项：She is sleeping, but the alarm clock rings. / She is reading a book, but the alarm clock rings. / She is sleeping, and the bird sings. 答案：**She is sleeping, but the alarm clock rings.**
+  - 解析：She is sleeping, but the alarm clock rings. 意思是“她正在睡觉，可是闹钟响了”。考点：ring （铃）响。　来源：Module 5 · 情景交际
+- g6t2-sc-092：门铃响了，你对家人说：（图：铃、门） 选项：I'll answer the phone. / I'll turn on the TV. / I'll open the door. 答案：**I'll open the door.**
+  - 解析：I'll open the door. 意思是“我去开门”。考点：门铃响了要开门。　来源：Module 5 · 情景交际
+- g6t2-sc-093：你被雨淋湿了，妈妈说：（图：下雨、男孩） 选项：You're dry. Go out and play. / You're wet. Change your clothes. / You're hot. Have a cold ice cream. 答案：**You're wet. Change your clothes.**
+  - 解析：You're wet. Change your clothes. 意思是“你湿了，换衣服吧”。考点：wet 湿的，dry 干的。　来源：Module 5 · 情景交际
+- g6t2-sc-094：别人问 Can you play the suona? 你会，你回答：（图：唢呐） 选项：Yes, I do. / Yes, I can. / Yes, I am. 答案：**Yes, I can.**
+  - 解析：Yes, I can. 意思是“是的，我会”。考点：Can you …? 回答 Yes, I can.　来源：Module 5 · 情景交际
+- g6t2-sc-095：看图，同学们在踢足球，突然下雨了：（图：足球、下雨） 选项：They're playing football, but it starts to rain. / They're playing basketball, but it starts to rain. / They're playing football, and it's very sunny. 答案：**They're playing football, but it starts to rain.**
+  - 解析：They're playing football, but it starts to rain. 意思是“他们正在踢足球，可是开始下雨了”。考点：正在做某事 + but + 突然发生的事。　来源：Module 5 · 情景交际
+- g6t2-sc-096：你想问朋友“你会演奏什么？”：（图：小提琴、问号） 选项：What do you want to eat? / What are you doing? / What can you play? 答案：**What can you play?**
+  - 解析：What can you play? 意思是“你会演奏什么？”。考点：play 演奏乐器。　来源：Module 5 · 情景交际
+- g6t2-sc-097：下雨了，不能放风筝了，你说：（图：风筝、下雨） 选项：Great! Let's fly our kites. / Look! The kites are flying high. / Oh no! We can't fly our kites. 答案：**Oh no! We can't fly our kites.**
+  - 解析：Oh no! We can't fly our kites. 意思是“哦不！我们不能放风筝了”。考点：can't 不能。　来源：Module 5 · 情景交际
+- g6t2-sc-098：你正在打电话，妹妹来找你玩，你说：（图：电话） 选项：OK, let's play now. / Wait a minute. I'm on the phone. / Hello, this is Sam. 答案：**Wait a minute. I'm on the phone.**
+  - 解析：Wait a minute. I'm on the phone. 意思是“等一会儿，我在打电话”。考点：be on the phone 在打电话。　来源：Module 5 · 情景交际
+- g6t2-sc-099：看图，男孩在吃午饭，小狗跳上了桌子：（图：男孩、餐盘、小狗） 选项：He is eating lunch, but the dog jumps on the table. / He is eating lunch, and the dog is sleeping. / He is cooking lunch, but the dog jumps on the table. 答案：**He is eating lunch, but the dog jumps on the table.**
+  - 解析：He is eating lunch, but the dog jumps on the table. 意思是“他正在吃午饭，可是小狗跳上了桌子”。考点：jump 跳。　来源：Module 5 · 情景交际
+- g6t2-sc-100：别人问 Where's your umbrella? 你回答：（图：雨伞、书包） 选项：It's in my bag. / It's raining. / It's red and blue. 答案：**It's in my bag.**
+  - 解析：It's in my bag. 意思是“它在我的书包里”。考点：Where 问地点。　来源：Module 5 · 情景交际
+- g6t2-sc-101：你告诉朋友“昨天是我的生日”：（图：生日蛋糕） 选项：It is my birthday today. / It will be my birthday tomorrow. / It was my birthday yesterday. 答案：**It was my birthday yesterday.**
+  - 解析：It was my birthday yesterday. 意思是“昨天是我的生日”。考点：yesterday 昨天，用过去式 was。　来源：Module 6 · 情景交际
+- g6t2-sc-102：你想问朋友“你昨天在哪里？”：（图：问号） 选项：Where are you now? / Where were you yesterday? / Where will you be tomorrow? 答案：**Where were you yesterday?**
+  - 解析：Where were you yesterday? 意思是“你昨天在哪里？”。考点：you 的过去式用 were。　来源：Module 6 · 情景交际
+- g6t2-sc-103：别人问 Where were you yesterday? 你回答：（图：房子） 选项：I am at home. / I was at home. / I'm going home. 答案：**I was at home.**
+  - 解析：I was at home. 意思是“我在家”。考点：were 问，was 答（I was）。　来源：Module 6 · 情景交际
+- g6t2-sc-104：你想说“我去年十一岁”： 选项：I was eleven last year. / I am eleven this year. / I will be eleven next year. 答案：**I was eleven last year.**
+  - 解析：I was eleven last year. 意思是“我去年十一岁”。考点：last year 去年，用 was。　来源：Module 6 · 情景交际
+- g6t2-sc-105：你给朋友看神舟五号的模型：（图：宇宙飞船） 选项：This is a photo of Shenzhou V. / This is a model of a plane. / This is a model of Shenzhou V. 答案：**This is a model of Shenzhou V.**
+  - 解析：This is a model of Shenzhou V. 意思是“这是神舟五号的模型”。考点：a model of … ……的模型。　来源：Module 6 · 情景交际
+- g6t2-sc-106：别人问 What's the name of the spaceship? 你回答：（图：宇宙飞船） 选项：It's a big ship. / It's in space. / The name of the spaceship is Shenzhou V. 答案：**The name of the spaceship is Shenzhou V.**
+  - 解析：The name of the spaceship is Shenzhou V. 意思是“这艘宇宙飞船的名字是神舟五号”。考点：the name of … ……的名字。　来源：Module 6 · 情景交际
+- g6t2-sc-107：你告诉朋友“杨利伟是中国第一位航天员”：（图：航天员） 选项：Yang Liwei was China's first football player. / Yang Liwei was China's first astronaut. / Yang Liwei is a teacher. 答案：**Yang Liwei was China's first astronaut.**
+  - 解析：Yang Liwei was China's first astronaut. 意思是“杨利伟是中国第一位航天员”。考点：astronaut 航天员，first 第一。　来源：Module 6 · 情景交际
+- g6t2-sc-108：朋友今天过生日，你祝贺他：（图：生日蛋糕、礼物） 选项：Happy birthday to you! / Happy New Year! / Good night! 答案：**Happy birthday to you!**
+  - 解析：Happy birthday to you! 意思是“祝你生日快乐！”。考点：Happy birthday! 生日快乐！　来源：Module 6 · 情景交际
+- g6t2-sc-109：别人问 Was it a good party? 你玩得很开心，你回答：（图：聚会、笑脸） 选项：Yes, it was. / Yes, it is. / No, it wasn't. 答案：**Yes, it was.**
+  - 解析：Yes, it was. 意思是“是的，很好”。考点：Was …? 回答 Yes, it was.　来源：Module 6 · 情景交际
+- g6t2-sc-110：你想问“昨天天气怎么样？”：（图：问号） 选项：What will the weather be like tomorrow? / What's the weather like today? / What was the weather like yesterday? 答案：**What was the weather like yesterday?**
+  - 解析：What was the weather like yesterday? 意思是“昨天天气怎么样？”。考点：问过去的天气用 was。　来源：Module 6 · 情景交际
+- g6t2-sc-111：昨天下雨了，你说：（图：下雨） 选项：It is rainy today. / It was rainy yesterday. / It will be rainy tomorrow. 答案：**It was rainy yesterday.**
+  - 解析：It was rainy yesterday. 意思是“昨天下雨了”。考点：yesterday 用 was。　来源：Module 6 · 情景交际
+- g6t2-sc-112：别人问 Were you at school yesterday? 你昨天在家，你回答：（图：房子） 选项：Yes, I was. I was at school. / No, I wasn't. I was at home. / No, I'm not. I'm at home. 答案：**No, I wasn't. I was at home.**
+  - 解析：No, I wasn't. I was at home. 意思是“不，我不在。我在家”。考点：Were you …? 回答 Yes, I was. / No, I wasn't.　来源：Module 6 · 情景交际
+- g6t2-sc-113：你想说“神舟五号在2003年进入太空”：（图：宇宙飞船、星空） 选项：Shenzhou V went into space in 2003. / Shenzhou V went into the sea in 2003. / Shenzhou V will go into space in 2030. 答案：**Shenzhou V went into space in 2003.**
+  - 解析：Shenzhou V went into space in 2003. 意思是“神舟五号在2003年进入太空”。考点：went 是 go 的过去式。　来源：Module 6 · 情景交际
+- g6t2-sc-114：看到航天员的照片，你很佩服地说：（图：航天员、点赞） 选项：He's a farmer! / He's a baby! / He's a hero! 答案：**He's a hero!**
+  - 解析：He's a hero! 意思是“他是英雄！”。考点：hero 英雄。　来源：Module 6 · 情景交际
+- g6t2-sc-115：你指着图片说“那是一艘很大的宇宙飞船”：（图：宇宙飞船） 选项：That is a very small ship. / That is a very big plane. / That is a very big spaceship. 答案：**That is a very big spaceship.**
+  - 解析：That is a very big spaceship. 意思是“那是一艘很大的宇宙飞船”。考点：spaceship 宇宙飞船。　来源：Module 6 · 情景交际
+- g6t2-sc-116：别人问 How old were you last year? 你回答： 选项：I'm eleven. / I was eleven. / I'll be eleven. 答案：**I was eleven.**
+  - 解析：I was eleven. 意思是“我十一岁”。考点：last year 问，用 was 答。　来源：Module 6 · 情景交际
+- g6t2-sc-117：生日聚会上朋友送你礼物，你说：（图：礼物） 选项：Thank you! It's lovely. / You're welcome. / Happy birthday! 答案：**Thank you! It's lovely.**
+  - 解析：Thank you! It's lovely. 意思是“谢谢！它真可爱”。考点：收到礼物说 Thank you!　来源：Module 6 · 情景交际
+- g6t2-sc-118：你想告诉朋友“昨天我们在公园里”：（图：树） 选项：We were in the park yesterday. / We are going to the park today. / We was in the park yesterday. 答案：**We were in the park yesterday.**
+  - 解析：We were in the park yesterday. 意思是“我们昨天在公园里”。考点：we 的过去式用 were。　来源：Module 6 · 情景交际
+- g6t2-sc-119：别人问 Who was the first Chinese astronaut? 你回答：（图：航天员） 选项：It was in 2003. / It was Shenzhou V. / Yang Liwei was. 答案：**Yang Liwei was.**
+  - 解析：Yang Liwei was. 意思是“是杨利伟”。考点：Who 问人，回答人。　来源：Module 6 · 情景交际
+- g6t2-sc-120：你想问朋友“你昨天开心吗？”：（图：笑脸、问号） 选项：Are you happy today? / Were you happy yesterday? / Was you happy yesterday? 答案：**Were you happy yesterday?**
+  - 解析：Were you happy yesterday? 意思是“你昨天开心吗？”。考点：you 的过去式用 were。　来源：Module 6 · 情景交际
+- g6t2-sc-121：你想说“他在太空中度过了大约二十一个小时”：（图：航天员、钟表） 选项：He spent about twenty-one days in space. / He spent about twenty-one hours in space. / He spent about twenty-one hours at his home. 答案：**He spent about twenty-one hours in space.**
+  - 解析：He spent about twenty-one hours in space. 意思是“他在太空中度过了大约二十一个小时”。考点：spent 是 spend 的过去式。　来源：Module 7 · 情景交际
+- g6t2-sc-122：别人问 What did he do in space? 看图回答：（图：摄像机） 选项：He made a video. / He made a cake. / He played football. 答案：**He made a video.**
+  - 解析：He made a video. 意思是“他拍了一段视频”。考点：made 是 make 的过去式。　来源：Module 7 · 情景交际
+- g6t2-sc-123：你想问“他在太空中待了多久？”：（图：宇宙飞船、问号） 选项：How old was he? / How many hours are in a day? / How long was he in space? 答案：**How long was he in space?**
+  - 解析：How long was he in space? 意思是“他在太空中待了多久？”。考点：How long 问时间长短。　来源：Module 7 · 情景交际
+- g6t2-sc-124：别人问 How long was he in space? 你回答：（图：钟表） 选项：About twenty-one years old. / About two hundred kilometres. / About twenty-one hours. 答案：**About twenty-one hours.**
+  - 解析：About twenty-one hours. 意思是“大约二十一个小时”。考点：How long 问多长时间。　来源：Module 7 · 情景交际
+- g6t2-sc-125：你介绍海伦·凯勒“她看不见也听不见”：（图：捂眼、捂耳） 选项：She could see and hear. / She couldn't see or hear. / She couldn't sing or dance. 答案：**She couldn't see or hear.**
+  - 解析：She couldn't see or hear. 意思是“她看不见也听不见”。考点：couldn't 过去不能。　来源：Module 7 · 情景交际
+- g6t2-sc-126：你想说“她学会了用手读书”：（图：手、书） 选项：She learned to read with her hands. / She learned to read with her eyes. / She learned to sing with her friends. 答案：**She learned to read with her hands.**
+  - 解析：She learned to read with her hands. 意思是“她学会了用手读书”。考点：with her hands 用她的手。　来源：Module 7 · 情景交际
+- g6t2-sc-127：别人问 Could you swim when you were five? 你那时不会，你回答：（图：游泳） 选项：No, I couldn't. / No, I can't. / Yes, I could. 答案：**No, I couldn't.**
+  - 解析：No, I couldn't. 意思是“不，我不会”。考点：Could you …? 回答 Yes, I could. / No, I couldn't.　来源：Module 7 · 情景交际
+- g6t2-sc-128：你想说“我四岁的时候就会唱歌了”：（图：小孩、音符） 选项：I couldn't sing when I was four. / I can sing when I am four. / I could sing when I was four. 答案：**I could sing when I was four.**
+  - 解析：I could sing when I was four. 意思是“我四岁时就会唱歌了”。考点：could 是 can 的过去式。　来源：Module 7 · 情景交际
+- g6t2-sc-129：你想说“他绕着地球飞了十四圈”：（图：宇宙飞船、地球） 选项：He flew around the moon fourteen times. / He flew around the Earth fourteen times. / He walked around the park fourteen times. 答案：**He flew around the Earth fourteen times.**
+  - 解析：He flew around the Earth fourteen times. 意思是“他绕着地球飞了十四圈”。考点：flew 是 fly 的过去式。　来源：Module 7 · 情景交际
+- g6t2-sc-130：读完海伦·凯勒的故事，你感动地说：（图：书、笑脸） 选项：She was a bad woman. / She was a great woman. / She was a lazy woman. 答案：**She was a great woman.**
+  - 解析：She was a great woman. 意思是“她是一位伟大的女性”。考点：great 伟大的。　来源：Module 7 · 情景交际
+- g6t2-sc-131：你告诉朋友“她写了很多书”：（图：写字、书） 选项：She wrote many books. / She bought many books. / She lost many books. 答案：**She wrote many books.**
+  - 解析：She wrote many books. 意思是“她写了很多书”。考点：wrote 是 write 的过去式。　来源：Module 7 · 情景交际
+- g6t2-sc-132：别人问 When did he come back? 你回答：（图：地球） 选项：In space. / With his friends. / The next day. 答案：**The next day.**
+  - 解析：The next day. 意思是“第二天”。考点：When 问时间。　来源：Module 7 · 情景交际
+- g6t2-sc-133：晚上你指着天上的星星问朋友：（图：星星） 选项：Can you hear that star? / Can you eat that star? / Can you see that star? 答案：**Can you see that star?**
+  - 解析：Can you see that star? 意思是“你能看见那颗星星吗？”。考点：see 看见，hear 听见。　来源：Module 7 · 情景交际
+- g6t2-sc-134：你告诉家人“我在电视上看了一段关于太空的视频”：（图：电视、航天员） 选项：I made a video about space. / I watched a video about space on TV. / I went to space with my friends yesterday. 答案：**I watched a video about space on TV.**
+  - 解析：I watched a video about space on TV. 意思是“我在电视上看了一段关于太空的视频”。考点：watched 是 watch 的过去式。　来源：Module 7 · 情景交际
+- g6t2-sc-135：同学说他看不清黑板上的字，你建议：（图：眼睛） 选项：Sit near the blackboard. / Sit at the back. / Close your eyes. 答案：**Sit near the blackboard.**
+  - 解析：Sit near the blackboard. 意思是“坐得离黑板近一点”。考点：near 靠近。　来源：Module 7 · 情景交际
+- g6t2-sc-136：别人问 What could Helen do? 你回答：（图：书、写字） 选项：She could read and write. / She could see and hear. / She could fly a spaceship. 答案：**She could read and write.**
+  - 解析：She could read and write. 意思是“她能读书写字”。考点：could 后面跟动词原形。　来源：Module 7 · 情景交际
+- g6t2-sc-137：你想说“他在太空中吃了东西”：（图：航天员、饭盒） 选项：He ate food at home. / He eats food in space every day. / He ate food in space. 答案：**He ate food in space.**
+  - 解析：He ate food in space. 意思是“他在太空中吃了东西”。考点：ate 是 eat 的过去式。　来源：Module 7 · 情景交际
+- g6t2-sc-138：你想知道太空是什么样子的，你问：（图：星空、问号） 选项：What is your name? / What is space like? / What did you eat? 答案：**What is space like?**
+  - 解析：What is space like? 意思是“太空是什么样子的？”。考点：What is … like? ……是什么样子的？　来源：Module 7 · 情景交际
+- g6t2-sc-139：别人问 Did he take photos in space? 你回答：（图：照相机） 选项：Yes, he was. / Yes, he did. / Yes, he does. 答案：**Yes, he did.**
+  - 解析：Yes, he did. 意思是“是的，他拍了”。考点：Did …? 回答 Yes, he did.　来源：Module 7 · 情景交际
+- g6t2-sc-140：你想说“我希望有一天能去太空”：（图：宇宙飞船、笑脸） 选项：I want to go into space one day. / I went into space yesterday. / I don't want to go into space at all. 答案：**I want to go into space one day.**
+  - 解析：I want to go into space one day. 意思是“我希望有一天能去太空”。考点：one day （将来）有一天。　来源：Module 7 · 情景交际
+- g6t2-sc-141：看到同学们头上顶着杯子，你好奇地问：（图：孩子、杯子） 选项：Why do you have hats on your heads? / Where are your cups? / Why do you have cups on your heads? 答案：**Why do you have cups on your heads?**
+  - 解析：Why do you have cups on your heads? 意思是“你们为什么头上顶着杯子？”。考点：Why 问原因。　来源：Module 8 · 情景交际
+- g6t2-sc-142：别人问 Why do you have cups on your heads? 你回答：（图：杯子、游戏） 选项：Because it's sunny. / Yes, we do. / Because we're playing a game. 答案：**Because we're playing a game.**
+  - 解析：Because we're playing a game. 意思是“因为我们在玩游戏”。考点：Why 问，Because 答。　来源：Module 8 · 情景交际
+- g6t2-sc-143：你想问朋友为什么戴着帽子：（图：帽子） 选项：Why are you wearing a coat? / Why are you wearing a hat? / Where is your hat? 答案：**Why are you wearing a hat?**
+  - 解析：Why are you wearing a hat? 意思是“你为什么戴着帽子？”。考点：wear 戴，穿。　来源：Module 8 · 情景交际
+- g6t2-sc-144：别人问 Why are you wearing a hat? 看图回答：（图：太阳） 选项：Because it's sunny. / Because it's cold. / Because I'm hungry. 答案：**Because it's sunny.**
+  - 解析：Because it's sunny. 意思是“因为天气晴朗”。考点：Why 问，Because 答。　来源：Module 8 · 情景交际
+- g6t2-sc-145：别人问 Why are you wearing a coat? 看图回答：（图：很冷） 选项：Because it's cold. / Because it's hot. / Because I'm happy. 答案：**Because it's cold.**
+  - 解析：Because it's cold. 意思是“因为天很冷”。考点：cold 冷的。　来源：Module 8 · 情景交际
+- g6t2-sc-146：你想问妹妹为什么哭：（图：女孩、哭脸） 选项：Why are you laughing? / What are you doing? / Why are you crying? 答案：**Why are you crying?**
+  - 解析：Why are you crying? 意思是“你为什么哭？”。考点：cry 哭。　来源：Module 8 · 情景交际
+- g6t2-sc-147：别人问 Why are you crying? 你回答：（图：气球、哭脸） 选项：Because I'm very happy. / Because I lost my balloon. / Yes, I am. 答案：**Because I lost my balloon.**
+  - 解析：Because I lost my balloon. 意思是“因为我的气球丢了”。考点：Because 说明原因。　来源：Module 8 · 情景交际
+- g6t2-sc-148：你想问朋友为什么笑：（图：大笑） 选项：Why are you crying? / Why are you laughing? / Why are you running? 答案：**Why are you laughing?**
+  - 解析：Why are you laughing? 意思是“你为什么笑？”。考点：laugh 笑。　来源：Module 8 · 情景交际
+- g6t2-sc-149：别人问 Why are you laughing? 你回答：（图：大笑、游戏） 选项：Because the game is funny. / Because I'm sad. / Because it's raining. 答案：**Because the game is funny.**
+  - 解析：Because the game is funny. 意思是“因为游戏很好笑”。考点：funny 好笑的。　来源：Module 8 · 情景交际
+- g6t2-sc-150：别人问 Why are you so tired? 你回答：（图：困倦） 选项：Because I'm full. / Because it's sunny. / Because I went to bed late. 答案：**Because I went to bed late.**
+  - 解析：Because I went to bed late. 意思是“因为我睡得晚”。考点：tired 累的。　来源：Module 8 · 情景交际
+- g6t2-sc-151：同学上课迟到了，你问他：（图：钟表、跑） 选项：Why are you here? / Where are you going? / Why are you late? 答案：**Why are you late?**
+  - 解析：Why are you late? 意思是“你为什么迟到？”。考点：late 迟到的。　来源：Module 8 · 情景交际
+- g6t2-sc-152：别人问 Why are you late? 你回答：（图：公交车） 选项：Because I'm early. / Because I missed the bus. / Because it's my birthday. 答案：**Because I missed the bus.**
+  - 解析：Because I missed the bus. 意思是“因为我没赶上公交车”。考点：miss the bus 错过公交车。　来源：Module 8 · 情景交际
+- g6t2-sc-153：别人问 Why do you like summer? 看图回答：（图：太阳、冰激凌） 选项：Because I can eat ice cream. / Because it's cold. / Because I can make a snowman. 答案：**Because I can eat ice cream.**
+  - 解析：Because I can eat ice cream. 意思是“因为我可以吃冰激凌”。考点：summer 夏天。　来源：Module 8 · 情景交际
+- g6t2-sc-154：别人问 Why do you like winter? 看图回答：（图：雪人） 选项：Because I can make a snowman. / Because I can swim in the sea. / Because it's hot. 答案：**Because I can make a snowman.**
+  - 解析：Because I can make a snowman. 意思是“因为我可以堆雪人”。考点：winter 冬天。　来源：Module 8 · 情景交际
+- g6t2-sc-155：别人问 Why are you hungry? 你回答：（图：空盘子） 选项：Because I ate a big lunch and some fruit. / Because I'm thirsty. / Because I didn't have breakfast. 答案：**Because I didn't have breakfast.**
+  - 解析：Because I didn't have breakfast. 意思是“因为我没吃早饭”。考点：hungry 饿的。　来源：Module 8 · 情景交际
+- g6t2-sc-156：玩顶杯子游戏时，你提醒队友：（图：杯子） 选项：Don't touch the ball! / Don't drop the cup! / Don't run! 答案：**Don't drop the cup!**
+  - 解析：Don't drop the cup! 意思是“别让杯子掉下来！”。考点：drop 掉下。　来源：Module 8 · 情景交际
+- g6t2-sc-157：太阳很晒，你建议朋友：（图：太阳、太阳镜） 选项：Wear your scarf. / Wear your sunglasses. / Wear your gloves. 答案：**Wear your sunglasses.**
+  - 解析：Wear your sunglasses. 意思是“戴上你的太阳镜”。考点：sunglasses 太阳镜。　来源：Module 8 · 情景交际
+- g6t2-sc-158：下雪了，妈妈让你戴手套和围巾：（图：手套、围巾） 选项：Put on your gloves and scarf. / Take off your gloves and scarf. / Put on your T-shirt and shorts. 答案：**Put on your gloves and scarf.**
+  - 解析：Put on your gloves and scarf. 意思是“戴上你的手套和围巾”。考点：put on 穿上，戴上。　来源：Module 8 · 情景交际
+- g6t2-sc-159：你赢了比赛，朋友对你说：（图：奖杯） 选项：Bad luck! You lost. / Hurry up! You're late. / Well done! You're the winner. 答案：**Well done! You're the winner.**
+  - 解析：Well done! You're the winner. 意思是“干得好！你是赢家”。考点：winner 获胜者。　来源：Module 8 · 情景交际
+- g6t2-sc-160：别人问 Why do you want to be a teacher? 你回答：（图：老师） 选项：Because I want to fly. / Yes, I do. / Because I like children. 答案：**Because I like children.**
+  - 解析：Because I like children. 意思是“因为我喜欢孩子”。考点：Why 问，Because 答。　来源：Module 8 · 情景交际
+- g6t2-sc-161：毕业了，你祝福同学：（图：毕业帽） 选项：Happy birthday to you! / Best wishes to you! / Merry Christmas to you! 答案：**Best wishes to you!**
+  - 解析：Best wishes to you! 意思是“祝你一切顺利！”。考点：Best wishes to you! 祝你一切顺利！　来源：Module 9 · 情景交际
+- g6t2-sc-162：你在贺卡上写“祝你每天幸福”：（图：贺卡） 选项：Wishing you happiness every day. / Wishing you a happy birthday, my friend. / Wishing you a good trip. 答案：**Wishing you happiness every day.**
+  - 解析：Wishing you happiness every day. 意思是“祝你每天幸福”。考点：happiness 幸福。　来源：Module 9 · 情景交际
+- g6t2-sc-163：好朋友要去别的城市读书了，你说“我会想你的”：（图：难过） 选项：I'll miss you. / I'll call you. / I'm sorry. 答案：**I'll miss you.**
+  - 解析：I'll miss you. 意思是“我会想你的”。考点：miss 想念。　来源：Module 9 · 情景交际
+- g6t2-sc-164：朋友明天要考试，你祝他好运：（图：四叶草） 选项：Good night! / Good idea! / Good luck! 答案：**Good luck!**
+  - 解析：Good luck! 意思是“祝你好运！”。考点：Good luck! 祝你好运！　来源：Module 9 · 情景交际
+- g6t2-sc-165：你想感谢老师的帮助：（图：老师） 选项：Thank you for your card. / Thank you for your help. / You're welcome. 答案：**Thank you for your help.**
+  - 解析：Thank you for your help. 意思是“谢谢您的帮助”。考点：Thank you for … 因……而感谢。　来源：Module 9 · 情景交际
+- g6t2-sc-166：同学对你说 Best wishes to you! 你回答：（图：毕业帽） 选项：You're welcome. / Thank you! Best wishes to you, too. / Yes, I do. 答案：**Thank you! Best wishes to you, too.**
+  - 解析：Thank you! Best wishes to you, too. 意思是“谢谢！也祝你一切顺利”。考点：回赠祝福加 too。　来源：Module 9 · 情景交际
+- g6t2-sc-167：你想对老师说“我们永远不会忘记您”：（图：老师、爱心） 选项：We will never forget you. / We will always forget you. / We never see you. 答案：**We will never forget you.**
+  - 解析：We will never forget you. 意思是“我们永远不会忘记您”。考点：never 从不，forget 忘记。　来源：Module 9 · 情景交际
+- g6t2-sc-168：你想问同学“你打算在卡片上写什么？”：（图：贺卡、写字） 选项：Where are you going to put the birthday card? / What did you buy? / What are you going to write on the card? 答案：**What are you going to write on the card?**
+  - 解析：What are you going to write on the card? 意思是“你打算在卡片上写什么？”。考点：be going to 打算。　来源：Module 9 · 情景交际
+- g6t2-sc-169：你想在同学的纪念册上写“你善良又乐于助人”：（图：纪念册） 选项：You are lazy and rude. / You are tall and thin. / You are kind and helpful. 答案：**You are kind and helpful.**
+  - 解析：You are kind and helpful. 意思是“你善良又乐于助人”。考点：kind 善良的，helpful 乐于助人的。　来源：Module 9 · 情景交际
+- g6t2-sc-170：别人问 Will you write to me? 你回答：（图：信） 选项：Yes, I do. / Yes, I will. / Yes, I am. 答案：**Yes, I will.**
+  - 解析：Yes, I will. 意思是“是的，我会的”。考点：Will you …? 回答 Yes, I will.　来源：Module 9 · 情景交际
+- g6t2-sc-171：拍毕业照时，你说：（图：照相机） 选项：Let's take a photo. / Let's take a bus. / Let's play a game. 答案：**Let's take a photo.**
+  - 解析：Let's take a photo. 意思是“我们拍张照片吧”。考点：take a photo 拍照。　来源：Module 9 · 情景交际
+- g6t2-sc-172：你想说“我们做了六年的同学”：（图：学校） 选项：We were classmates for six years. / We were classmates for six days. / We will be classmates for six years. 答案：**We were classmates for six years.**
+  - 解析：We were classmates for six years. 意思是“我们做了六年的同学”。考点：for six years 六年时间。　来源：Module 9 · 情景交际
+- g6t2-sc-173：你想对好朋友说“我会记住你的”：（图：爱心） 选项：I will forget you. / I remember the book. / I will remember you. 答案：**I will remember you.**
+  - 解析：I will remember you. 意思是“我会记住你的”。考点：remember 记得。　来源：Module 9 · 情景交际
+- g6t2-sc-174：你送给老师一束花，你说：（图：花束） 选项：These books are for you. / These flowers are for you. / This cake is for you. 答案：**These flowers are for you.**
+  - 解析：These flowers are for you. 意思是“这些花是送给您的”。考点：for you 给你的。　来源：Module 9 · 情景交际
+- g6t2-sc-175：别人问 What's your wish? 你回答：（图：医生） 选项：I'm a student. / I want to be a doctor. / It's a card. 答案：**I want to be a doctor.**
+  - 解析：I want to be a doctor. 意思是“我想成为一名医生”。考点：wish 愿望。　来源：Module 9 · 情景交际
+- g6t2-sc-176：朋友送你一份毕业礼物，你说：（图：礼物） 选项：Thank you. I love it. / No, thank you. / Here you are. 答案：**Thank you. I love it.**
+  - 解析：Thank you. I love it. 意思是“谢谢，我很喜欢”。考点：收到礼物说 Thank you.　来源：Module 9 · 情景交际
+- g6t2-sc-177：你想说“希望我们很快能再见面”：（图：握手） 选项：I hope we never meet again. / I hope it doesn't rain this afternoon. / I hope we can meet again soon. 答案：**I hope we can meet again soon.**
+  - 解析：I hope we can meet again soon. 意思是“希望我们很快能再见面”。考点：hope 希望。　来源：Module 9 · 情景交际
+- g6t2-sc-178：毕业后你想和朋友保持联系，你说：（图：信） 选项：Let's go to the cinema. / Let's play football. / Let's write to each other. 答案：**Let's write to each other.**
+  - 解析：Let's write to each other. 意思是“我们互相写信吧”。考点：write to … 给……写信。　来源：Module 9 · 情景交际
+- g6t2-sc-179：最后一天上学，你和老师道别：（图：学校、挥手） 选项：Hello, Ms Smart. Nice to meet you. / Goodbye, Ms Smart. We'll miss you. / Good morning, Ms Smart. How are you? 答案：**Goodbye, Ms Smart. We'll miss you.**
+  - 解析：Goodbye, Ms Smart. We'll miss you. 意思是“再见，斯玛特老师。我们会想您的”。考点：道别说 Goodbye.　来源：Module 9 · 情景交际
+- g6t2-sc-180：别人问 What are you going to give Ms Smart? 你回答：（图：花束） 选项：I'm going to give her some flowers. / I'm going to give him some flowers. / She is going to give me a card. 答案：**I'm going to give her some flowers.**
+  - 解析：I'm going to give her some flowers. 意思是“我打算送她一些花”。考点：Ms Smart 是女老师，用 her。　来源：Module 9 · 情景交际
+- g6t2-sc-181：你和好朋友要去不同的中学了，你说：（图：两所学校） 选项：We're going to different schools. / We're going to the same school together. / We went to the same school. 答案：**We're going to different schools.**
+  - 解析：We're going to different schools. 意思是“我们要去不同的学校了”。考点：different 不同的，same 相同的。　来源：Module 10 · 情景交际
+- g6t2-sc-182：你想问朋友“你打算去哪所中学？”：（图：学校、问号） 选项：Which middle school did your big brother go to? / What are you going to eat? / Which middle school are you going to go to? 答案：**Which middle school are you going to go to?**
+  - 解析：Which middle school are you going to go to? 意思是“你打算去哪所中学？”。考点：Which 哪一个。　来源：Module 10 · 情景交际
+- g6t2-sc-183：你想问朋友“你在中学打算学什么？”：（图：书、问号） 选项：What did you study? / What are you going to study? / What are you going to buy? 答案：**What are you going to study?**
+  - 解析：What are you going to study? 意思是“你打算学什么？”。考点：be going to 打算。　来源：Module 10 · 情景交际
+- g6t2-sc-184：别人问 What are you going to study? 看图回答：（图：显微镜） 选项：I'm going to study art. / I'm going to study science. / I studied science. 答案：**I'm going to study science.**
+  - 解析：I'm going to study science. 意思是“我打算学习科学”。考点：science 科学。　来源：Module 10 · 情景交际
+- g6t2-sc-185：你想说“我打算更努力地学习”：（图：书、加油） 选项：I'm going to study harder. / I'm going to play more games. / I studied hard last year. 答案：**I'm going to study harder.**
+  - 解析：I'm going to study harder. 意思是“我打算更努力地学习”。考点：harder 更努力地。　来源：Module 10 · 情景交际
+- g6t2-sc-186：你想说“我们会在中学交到新朋友”：（图：朋友） 选项：We made lots of new friends in the park last year. / We don't want new friends. / We will make new friends in middle school. 答案：**We will make new friends in middle school.**
+  - 解析：We will make new friends in middle school. 意思是“我们会在中学交到新朋友”。考点：make friends 交朋友。　来源：Module 10 · 情景交际
+- g6t2-sc-187：别人问 Are you going to study history? 你会学，你回答：（图：历史卷轴） 选项：Yes, I do. / Yes, I is. / Yes, I am. 答案：**Yes, I am.**
+  - 解析：Yes, I am. 意思是“是的，我会学”。考点：Are you going to …? 回答 Yes, I am.　来源：Module 10 · 情景交际
+- g6t2-sc-188：你想问朋友“你长大后想做什么？”：（图：问号） 选项：What do you want to eat? / What do you want to be? / Where do you want to go? 答案：**What do you want to be?**
+  - 解析：What do you want to be? 意思是“你想成为什么？”。考点：What do you want to be? 问理想。　来源：Module 10 · 情景交际
+- g6t2-sc-189：别人问 What do you want to be? 看图回答：（图：医生） 选项：I want to be a doctor. / I want to see a doctor. / I want to be a teacher. 答案：**I want to be a doctor.**
+  - 解析：I want to be a doctor. 意思是“我想成为一名医生”。考点：want to be 想成为。　来源：Module 10 · 情景交际
+- g6t2-sc-190：你想说“我非常喜欢历史”：（图：历史卷轴、爱心） 选项：I like history very much. / I don't like history. / I like maths very much. 答案：**I like history very much.**
+  - 解析：I like history very much. 意思是“我非常喜欢历史”。考点：history 历史。　来源：Module 10 · 情景交际
+- g6t2-sc-191：你想说“中学会有很多新科目”：（图：书） 选项：There were many new subjects last year. / There is one new subject. / There will be many new subjects. 答案：**There will be many new subjects.**
+  - 解析：There will be many new subjects. 意思是“会有很多新科目”。考点：There will be … 将会有……　来源：Module 10 · 情景交际
+- g6t2-sc-192：要离开好朋友了，你有点难过：（图：难过） 选项：I'm very happy. / I'm a little sad. / I'm hungry. 答案：**I'm a little sad.**
+  - 解析：I'm a little sad. 意思是“我有点难过”。考点：sad 难过的。　来源：Module 10 · 情景交际
+- g6t2-sc-193：好朋友安慰你：（图：朋友、笑脸） 选项：Don't be late. Hurry up. / Don't be sad. We can still meet at weekends. / Don't be noisy. Your little sister is sleeping. 答案：**Don't be sad. We can still meet at weekends.**
+  - 解析：Don't be sad. We can still meet at weekends. 意思是“别难过，我们周末还可以见面”。考点：安慰别人说 Don't be sad.　来源：Module 10 · 情景交际
+- g6t2-sc-194：别人问 What are you going to do this summer? 看图回答：（图：海滩） 选项：I'm going to go to the beach. / I went to the beach. / I like the beach. 答案：**I'm going to go to the beach.**
+  - 解析：I'm going to go to the beach. 意思是“我打算去海滩”。考点：be going to 问，be going to 答。　来源：Module 10 · 情景交际
+- g6t2-sc-195：你想问朋友“你的新学校大吗？”：（图：学校、问号） 选项：Was your old school big? / Is your new bag big? / Is your new school big? 答案：**Is your new school big?**
+  - 解析：Is your new school big? 意思是“你的新学校大吗？”。考点：new 新的，old 旧的。　来源：Module 10 · 情景交际
+- g6t2-sc-196：你想说“我会想念我的小学”：（图：学校、难过） 选项：I'll miss the bus. / I like my new school. / I'll miss my primary school. 答案：**I'll miss my primary school.**
+  - 解析：I'll miss my primary school. 意思是“我会想念我的小学”。考点：primary school 小学。　来源：Module 10 · 情景交际
+- g6t2-sc-197：你告诉朋友“我打算学习电脑知识”：（图：电脑） 选项：I'm going to buy a computer. / I'm going to learn about computers. / I'm going to play computer games at home. 答案：**I'm going to learn about computers.**
+  - 解析：I'm going to learn about computers. 意思是“我打算学习电脑知识”。考点：learn about 学习……的知识。　来源：Module 10 · 情景交际
+- g6t2-sc-198：别人问 Will you be in the same class? 你们会在不同的班，你回答：（图：学校） 选项：No, we won't. / No, we aren't. / Yes, we will. 答案：**No, we won't.**
+  - 解析：No, we won't. 意思是“不，不会”。考点：Will …? 回答 No, we won't.　来源：Module 10 · 情景交际
+- g6t2-sc-199：你想鼓励同学“我们一起努力吧”：（图：加油） 选项：Let's work hard together. / Let's go home together. / Let's watch TV together. 答案：**Let's work hard together.**
+  - 解析：Let's work hard together. 意思是“我们一起努力吧”。考点：work hard 努力。　来源：Module 10 · 情景交际
+- g6t2-sc-200：别人问 Which subject do you like best? 看图回答：（图：调色板） 选项：Red. / Monday. / Art. 答案：**Art.**
+  - 解析：Art. 意思是“美术”。考点：subject 科目。　来源：Module 10 · 情景交际

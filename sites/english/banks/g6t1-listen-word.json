@@ -1,0 +1,3804 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据外研版（三年级起点）六年级上册各单元核心单词和句型自编，非教材原题。", "每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "先听录音（可以点“再听一遍”），再选出答案并提交。",
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 What do you do with money? · 钱的用途",
+   "U2": "Unit 2 What's your opinion? · 观点与事实",
+   "U3": "Unit 3 Wonderful nature · 奇妙的大自然",
+   "U4": "Unit 4 We can do it! · 发明与制作",
+   "U5": "Unit 5 Health matters · 健康",
+   "U6": "Unit 6 See the world · 看世界"
+  }
+ },
+ "questions": [
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-money.cf5cd54f.mp3",
+   "audioText": "money",
+   "options": ["money", "robot", "smile", "crayon"],
+   "answer": "money",
+   "explanation": "录音读的是 money，意思是“钱”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-001"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-gold.8d859e9e.mp3",
+   "audioText": "gold",
+   "options": ["ice cream", "toy", "money", "gold"],
+   "answer": "gold",
+   "explanation": "录音读的是 gold，意思是“黄金”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-002"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-crayon.b96422e8.mp3",
+   "audioText": "crayon",
+   "options": ["gift", "crayon", "robot", "smile"],
+   "answer": "crayon",
+   "explanation": "录音读的是 crayon，意思是“彩色蜡笔”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-003"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-smile.08f73236.mp3",
+   "audioText": "smile",
+   "options": ["surprised", "smile", "king", "gold"],
+   "answer": "smile",
+   "explanation": "录音读的是 smile，意思是“微笑”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-004"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-surprised.f7bb0e7c.mp3",
+   "audioText": "surprised",
+   "options": ["shop", "crayon", "surprised", "smile"],
+   "answer": "surprised",
+   "explanation": "录音读的是 surprised，意思是“吃惊的”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-005"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-robot.26b89531.mp3",
+   "audioText": "robot",
+   "options": ["toy", "robot", "money", "ice cream"],
+   "answer": "robot",
+   "explanation": "录音读的是 robot，意思是“机器人”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-006"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-ice-cream.c57cf4d5.mp3",
+   "audioText": "ice cream",
+   "options": ["gift", "ice cream", "crayon", "gold"],
+   "answer": "ice cream",
+   "explanation": "录音读的是 ice cream，意思是“冰淇淋”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-007"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-pocket-money.4cc4e7d4.mp3",
+   "audioText": "pocket money",
+   "options": ["robot", "pocket money", "smile", "shop"],
+   "answer": "pocket money",
+   "explanation": "录音读的是 pocket money，意思是“零花钱”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-008"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shop.74ec1c5e.mp3",
+   "audioText": "shop",
+   "options": ["king", "ice cream", "toy", "shop"],
+   "answer": "shop",
+   "explanation": "录音读的是 shop，意思是“商店”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-009"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-king.578da907.mp3",
+   "audioText": "king",
+   "options": ["surprised", "king", "robot", "gold"],
+   "answer": "king",
+   "explanation": "录音读的是 king，意思是“国王”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-010"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-save.be0963bc.mp3",
+   "audioText": "save",
+   "options": ["spend", "same", "save", "safe"],
+   "answer": "save",
+   "explanation": "录音读的是 save，意思是“储蓄，存（钱）”。注意和 safe、same、spend 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-011"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-spend.760695a4.mp3",
+   "audioText": "spend",
+   "options": ["spend", "speak", "save", "send"],
+   "answer": "spend",
+   "explanation": "录音读的是 spend，意思是“用（钱），花费”。注意和 send、speak、save 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-012"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-shopkeeper.79eb35c1.mp3",
+   "audioText": "shopkeeper",
+   "options": ["shopkeeper", "shopping", "shop", "sheep"],
+   "answer": "shopkeeper",
+   "explanation": "录音读的是 shopkeeper，意思是“店主”。注意和 shopping、shop、sheep 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-013"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-gold.8d859e9e.mp3",
+   "audioText": "gold",
+   "options": ["gold", "cold", "goal", "old"],
+   "answer": "gold",
+   "explanation": "录音读的是 gold，意思是“黄金”。注意和 goal、cold、old 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-014"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-everything.9d2dabee.mp3",
+   "audioText": "everything",
+   "options": ["everyone", "every day", "everything", "anything"],
+   "answer": "everything",
+   "explanation": "录音读的是 everything，意思是“每件事物；所有事物”。注意和 every day、everyone、anything 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-015"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-smile.08f73236.mp3",
+   "audioText": "smile",
+   "options": ["smile", "mile", "small", "smell"],
+   "answer": "smile",
+   "explanation": "录音读的是 smile，意思是“微笑”。注意和 small、mile、smell 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-016"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-saving.80b693ad.mp3",
+   "audioText": "saving",
+   "options": ["waving", "having", "saving", "saying"],
+   "answer": "saving",
+   "explanation": "录音读的是 saving，意思是“存钱”。注意和 saying、having、waving 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-017"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-crayon.b96422e8.mp3",
+   "audioText": "crayon",
+   "options": ["cream", "rain", "crown", "crayon"],
+   "answer": "crayon",
+   "explanation": "录音读的是 crayon，意思是“彩色蜡笔”。注意和 cream、rain、crown 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-018"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-surprised.f7bb0e7c.mp3",
+   "audioText": "surprised",
+   "options": ["supper", "surprise", "surprised", "sunrise"],
+   "answer": "surprised",
+   "explanation": "录音读的是 surprised，意思是“吃惊的”。注意和 sunrise、supper、surprise 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-019"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词或短语。",
+   "audio": "en-pocket-money.4cc4e7d4.mp3",
+   "audioText": "pocket money",
+   "options": ["monkey", "money box", "pocket money", "pocket"],
+   "answer": "pocket money",
+   "explanation": "录音读的是 pocket money，意思是“零花钱”。注意和 pocket、money box、monkey 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-020"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词或短语。",
+   "audio": "en-golden-touch.e9dc82f6.mp3",
+   "audioText": "golden touch",
+   "options": ["gold", "golden touch", "goldfish", "touch"],
+   "answer": "golden touch",
+   "explanation": "录音读的是 golden touch，意思是“点石成金”。注意和 goldfish、touch、gold 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-021"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词或短语。",
+   "audio": "en-how-much.1c1eaff5.mp3",
+   "audioText": "how much",
+   "options": ["how long", "how old", "how much", "how many"],
+   "answer": "how much",
+   "explanation": "录音读的是 how much，意思是“多少（钱）”。注意和 how many、how old、how long 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心单词：save、spend、pocket money、shopkeeper、golden touch、gold、everything、smile、saving、crayon、surprised。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-022"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-how-much-is-the-robot.a45bb1ae.mp3",
+   "audioText": "How much is the robot?",
+   "options": ["How much is the robot?", "How much are the robots?", "How many robots are there?", "How much is the ruler?"],
+   "answer": "How much is the robot?",
+   "explanation": "录音读的是“How much is the robot?”，意思是“这个机器人多少钱？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-023"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-thirty-five-yuan.d20d9f11.mp3",
+   "audioText": "It's thirty-five yuan.",
+   "options": ["It's twenty-five yuan.", "It's thirty-nine yuan.", "It's thirty-five yuan.", "It's thirty-five years."],
+   "answer": "It's thirty-five yuan.",
+   "explanation": "录音读的是“It's thirty-five yuan.”，意思是“它三十五元。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-024"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-they-re-eight-yuan-each.268bad05.mp3",
+   "audioText": "They're eight yuan each.",
+   "options": ["They're eight years old.", "They're eighty yuan each.", "It's eight yuan.", "They're eight yuan each."],
+   "answer": "They're eight yuan each.",
+   "explanation": "录音读的是“They're eight yuan each.”，意思是“它们每个八元。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-025"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-ll-take-it.e5316dbb.mp3",
+   "audioText": "I'll take it.",
+   "options": ["I'll take it.", "I'll make it.", "I like it.", "I'll take them."],
+   "answer": "I'll take it.",
+   "explanation": "录音读的是“I'll take it.”，意思是“我买下它了。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-026"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-save-my-pocket-money.855c83bd.mp3",
+   "audioText": "I save my pocket money.",
+   "options": ["I save my pocket money.", "I share my pocket money.", "I spend my pocket money.", "I save my pocket."],
+   "answer": "I save my pocket money.",
+   "explanation": "录音读的是“I save my pocket money.”，意思是“我把零花钱存起来。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-027"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-spend-it-on-books.1fe42218.mp3",
+   "audioText": "I spend it on books.",
+   "options": ["I save it for books.", "I spend it on toys.", "I spend it on books.", "I send it to books."],
+   "answer": "I spend it on books.",
+   "explanation": "录音读的是“I spend it on books.”，意思是“我把它花在买书上。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-028"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-gold-isn-t-everything.4ac93681.mp3",
+   "audioText": "Gold isn't everything.",
+   "options": ["Good isn't everything.", "Gold is everything.", "Gold isn't anything.", "Gold isn't everything."],
+   "answer": "Gold isn't everything.",
+   "explanation": "录音读的是“Gold isn't everything.”，意思是“金子并不是一切。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-029"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-do-you-do-with-money.797cf06b.mp3",
+   "audioText": "What do you do with money?",
+   "options": [
+    "What do you do with books?",
+    "What do you buy with money?",
+    "What do you do on Monday?",
+    "What do you do with money?"
+   ],
+   "answer": "What do you do with money?",
+   "explanation": "录音读的是“What do you do with money?”，意思是“你用钱做什么？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 1 What do you do with money?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What do you do with money? 核心句型：How much is …? It's … yuan. / How much are …? They're … yuan each. / I'll take it. / I save / spend / share …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-030"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dinosaur.c0e4ebff.mp3",
+   "audioText": "dinosaur",
+   "options": ["dinosaur", "elephant", "fairy tale", "apple"],
+   "answer": "dinosaur",
+   "explanation": "录音读的是 dinosaur，意思是“恐龙”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-031"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-grey.1a8bf84f.mp3",
+   "audioText": "grey",
+   "options": ["grey", "sweets", "crayon", "dinosaur"],
+   "answer": "grey",
+   "explanation": "录音读的是 grey，意思是“灰色”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-032"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-fairy-tale.f042ca1c.mp3",
+   "audioText": "fairy tale",
+   "options": ["banana", "dinosaur", "fairy tale", "cake"],
+   "answer": "fairy tale",
+   "explanation": "录音读的是 fairy tale，意思是“童话”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-033"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-apple.5cb204f0.mp3",
+   "audioText": "apple",
+   "options": ["banana", "carrot", "sweets", "apple"],
+   "answer": "apple",
+   "explanation": "录音读的是 apple，意思是“苹果”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-034"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-elephant.6b1a7f37.mp3",
+   "audioText": "elephant",
+   "options": ["elephant", "dinosaur", "mouse", "apple"],
+   "answer": "elephant",
+   "explanation": "录音读的是 elephant，意思是“大象”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-035"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sweets.b9117c80.mp3",
+   "audioText": "sweets",
+   "options": ["apple", "grey", "sweets", "cake"],
+   "answer": "sweets",
+   "explanation": "录音读的是 sweets，意思是“糖果”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-036"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-carrot.bfabed6b.mp3",
+   "audioText": "carrot",
+   "options": ["banana", "elephant", "carrot", "apple"],
+   "answer": "carrot",
+   "explanation": "录音读的是 carrot，意思是“胡萝卜”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-037"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-crayon.b96422e8.mp3",
+   "audioText": "crayon",
+   "options": ["grey", "crayon", "fairy tale", "carrot"],
+   "answer": "crayon",
+   "explanation": "录音读的是 crayon，意思是“彩色蜡笔”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-038"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-mouse.83501f7e.mp3",
+   "audioText": "mouse",
+   "options": ["cake", "elephant", "dinosaur", "mouse"],
+   "answer": "mouse",
+   "explanation": "录音读的是 mouse，意思是“老鼠”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-039"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cake.9b725798.mp3",
+   "audioText": "cake",
+   "options": ["fairy tale", "cake", "sweets", "carrot"],
+   "answer": "cake",
+   "explanation": "录音读的是 cake，意思是“蛋糕”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-040"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-opinion.8d6282f2.mp3",
+   "audioText": "opinion",
+   "options": ["million", "opinion", "open", "onion"],
+   "answer": "opinion",
+   "explanation": "录音读的是 opinion，意思是“意见，看法”。注意和 onion、open、million 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-041"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-fact.606717b7.mp3",
+   "audioText": "fact",
+   "options": ["face", "back", "fact", "fat"],
+   "answer": "fact",
+   "explanation": "录音读的是 fact，意思是“事实”。注意和 fat、back、face 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-042"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-peel.16719b4a.mp3",
+   "audioText": "peel",
+   "options": ["peel", "feel", "pear", "pull"],
+   "answer": "peel",
+   "explanation": "录音读的是 peel，意思是“（水果和蔬菜的）外皮”。注意和 pull、feel、pear 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-043"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-health.349371d2.mp3",
+   "audioText": "health",
+   "options": ["help", "health", "healthy", "heart"],
+   "answer": "health",
+   "explanation": "录音读的是 health，意思是“健康”。注意和 help、healthy、heart 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-044"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-than.da4c343a.mp3",
+   "audioText": "than",
+   "options": ["thank", "than", "that", "then"],
+   "answer": "than",
+   "explanation": "录音读的是 than，意思是“比”。注意和 then、that、thank 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-045"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-grey.1a8bf84f.mp3",
+   "audioText": "grey",
+   "options": ["grass", "green", "great", "grey"],
+   "answer": "grey",
+   "explanation": "录音读的是 grey，意思是“灰色；灰色的”。注意和 great、green、grass 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-046"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dinosaur.c0e4ebff.mp3",
+   "audioText": "dinosaur",
+   "options": ["dancer", "doctor", "dinner", "dinosaur"],
+   "answer": "dinosaur",
+   "explanation": "录音读的是 dinosaur，意思是“恐龙”。注意和 dinner、dancer、doctor 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-047"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-debate.f395599b.mp3",
+   "audioText": "debate",
+   "options": ["debate", "decide", "deep", "date"],
+   "answer": "debate",
+   "explanation": "录音读的是 debate，意思是“讨论，辩论”。注意和 date、deep、decide 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-048"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词或短语。",
+   "audio": "en-fairy-tale.f042ca1c.mp3",
+   "audioText": "fairy tale",
+   "options": ["fairy tale", "family", "fairy", "very tall"],
+   "answer": "fairy tale",
+   "explanation": "录音读的是 fairy tale，意思是“童话”。注意和 fairy、very tall、family 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-049"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-explore.3c94bb8f.mp3",
+   "audioText": "explore",
+   "options": ["exercise", "expect", "explain", "explore"],
+   "answer": "explore",
+   "explanation": "录音读的是 explore，意思是“探讨，探究”。注意和 explain、exercise、expect 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-050"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-truth.64f67b6e.mp3",
+   "audioText": "truth",
+   "options": ["true", "tooth", "truck", "truth"],
+   "answer": "truth",
+   "explanation": "录音读的是 truth，意思是“事实，真相”。注意和 true、tooth、truck 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-051"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-reason.6ff13320.mp3",
+   "audioText": "reason",
+   "options": ["season", "reading", "reason", "ready"],
+   "answer": "reason",
+   "explanation": "录音读的是 reason，意思是“原因，理由”。注意和 season、reading、ready 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心单词：opinion、fact、peel、health、than、grey、dinosaur、line、debate、fairy tale、explore、truth、reason。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-052"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-s-your-opinion.8bd4b322.mp3",
+   "audioText": "What's your opinion?",
+   "options": ["What's your name?", "What's your job?", "What's your opinion?", "Where's your opinion?"],
+   "answer": "What's your opinion?",
+   "explanation": "录音读的是“What's your opinion?”，意思是“你的看法是什么？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-053"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-in-my-opinion-apples-are-good-for-us.42bc6425.mp3",
+   "audioText": "In my opinion, apples are good for us.",
+   "options": [
+    "In my opinion, apples are good for us.",
+    "In my opinion, apples are good for dogs.",
+    "In my opinion, apples are bad for us.",
+    "In my opinion, oranges are good for us."
+   ],
+   "answer": "In my opinion, apples are good for us.",
+   "explanation": "录音读的是“In my opinion, apples are good for us.”，意思是“在我看来，苹果对我们有好处。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-054"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-some-dinosaurs-were-bigger-than-elephants.3c8e0db8.mp3",
+   "audioText": "Some dinosaurs were bigger than elephants.",
+   "options": [
+    "Some dinosaurs were smaller than elephants.",
+    "Some elephants were bigger than dinosaurs.",
+    "Some dinosaurs were bigger than houses.",
+    "Some dinosaurs were bigger than elephants."
+   ],
+   "answer": "Some dinosaurs were bigger than elephants.",
+   "explanation": "录音读的是“Some dinosaurs were bigger than elephants.”，意思是“有些恐龙比大象还大。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-055"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-is-it-a-fact-or-an-opinion.42079795.mp3",
+   "audioText": "Is it a fact or an opinion?",
+   "options": [
+    "Is it a cat or a dog?",
+    "It's a fact, not an opinion.",
+    "Is it a fact or a story?",
+    "Is it a fact or an opinion?"
+   ],
+   "answer": "Is it a fact or an opinion?",
+   "explanation": "录音读的是“Is it a fact or an opinion?”，意思是“这是事实还是观点？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-056"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-apple-peel-is-good-for-your-health.1e56ddd6.mp3",
+   "audioText": "Apple peel is good for your health.",
+   "options": [
+    "Apple pie is good for your health.",
+    "Apple juice is good for your health.",
+    "Apple peel is bad for your teeth.",
+    "Apple peel is good for your health."
+   ],
+   "answer": "Apple peel is good for your health.",
+   "explanation": "录音读的是“Apple peel is good for your health.”，意思是“苹果皮对你的健康有好处。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-057"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-don-t-agree-with-you.253d3046.mp3",
+   "audioText": "I don't agree with you.",
+   "options": ["I don't agree with him.", "I agree with you.", "I don't agree with you.", "I don't play with you."],
+   "answer": "I don't agree with you.",
+   "explanation": "录音读的是“I don't agree with you.”，意思是“我不同意你的看法。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-058"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-why-not-eat-more-fruit.551aad9b.mp3",
+   "audioText": "Why not eat more fruit?",
+   "options": ["Why not eat more meat?", "Why not eat more fruit?", "Why not eat more sweets?", "Why not drink more water?"],
+   "answer": "Why not eat more fruit?",
+   "explanation": "录音读的是“Why not eat more fruit?”，意思是“为什么不多吃点水果呢？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-059"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-fairy-tales-are-more-interesting-than-science-books.8daea556.mp3",
+   "audioText": "Fairy tales are more interesting than science books.",
+   "options": [
+    "Fairy tales are more interesting than films.",
+    "Fairy tales are more interesting than science books.",
+    "Fairy tales are less interesting than science books.",
+    "Science books are more interesting than fairy tales."
+   ],
+   "answer": "Fairy tales are more interesting than science books.",
+   "explanation": "录音读的是“Fairy tales are more interesting than science books.”，意思是“童话比科学书更有趣。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 2 What's your opinion?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 What's your opinion? 核心句型：What's your opinion? / In my opinion, … / I think … / Is it a fact or an opinion? / A is bigger than B. / Why not …?。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-060"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-desert.ab491e4f.mp3",
+   "audioText": "desert",
+   "options": ["mountain", "desert", "lake", "forest"],
+   "answer": "desert",
+   "explanation": "录音读的是 desert，意思是“沙漠”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-061"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-lake.869d84cb.mp3",
+   "audioText": "lake",
+   "options": ["lake", "forest", "desert", "waterfall"],
+   "answer": "lake",
+   "explanation": "录音读的是 lake，意思是“湖”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-062"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-waterfall.753ccf99.mp3",
+   "audioText": "waterfall",
+   "options": ["waterfall", "lake", "mountain", "grassland"],
+   "answer": "waterfall",
+   "explanation": "录音读的是 waterfall，意思是“瀑布”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-063"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-grassland.a4c3226e.mp3",
+   "audioText": "grassland",
+   "options": ["forest", "grassland", "lake", "desert"],
+   "answer": "grassland",
+   "explanation": "录音读的是 grassland，意思是“草原”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-064"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plateau.d6551589.mp3",
+   "audioText": "plateau",
+   "options": ["sea", "plateau", "waterfall", "forest"],
+   "answer": "plateau",
+   "explanation": "录音读的是 plateau，意思是“高原”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-065"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-mountain.2cbb9b2e.mp3",
+   "audioText": "mountain",
+   "options": ["lake", "desert", "island", "mountain"],
+   "answer": "mountain",
+   "explanation": "录音读的是 mountain，意思是“山”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-066"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-forest.a7f1349c.mp3",
+   "audioText": "forest",
+   "options": ["sea", "forest", "desert", "grassland"],
+   "answer": "forest",
+   "explanation": "录音读的是 forest，意思是“森林”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-067"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sea.440a4692.mp3",
+   "audioText": "sea",
+   "options": ["mountain", "forest", "desert", "sea"],
+   "answer": "sea",
+   "explanation": "录音读的是 sea，意思是“大海”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-068"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-island.52ca9ae5.mp3",
+   "audioText": "island",
+   "options": ["island", "desert", "grassland", "waterfall"],
+   "answer": "island",
+   "explanation": "录音读的是 island，意思是“岛”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-069"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-river.9c6206a5.mp3",
+   "audioText": "river",
+   "options": ["forest", "desert", "mountain", "river"],
+   "answer": "river",
+   "explanation": "录音读的是 river，意思是“河流”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-070"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-desert.ab491e4f.mp3",
+   "audioText": "desert",
+   "options": ["desk", "desert", "dentist", "decide"],
+   "answer": "desert",
+   "explanation": "录音读的是 desert，意思是“沙漠”。注意和 dentist、decide、desk 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-071"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-lake.869d84cb.mp3",
+   "audioText": "lake",
+   "options": ["make", "lake", "like", "late"],
+   "answer": "lake",
+   "explanation": "录音读的是 lake，意思是“湖”。注意和 like、late、make 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-072"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-deep.6735da0e.mp3",
+   "audioText": "deep",
+   "options": ["keep", "deep", "sheep", "jeep"],
+   "answer": "deep",
+   "explanation": "录音读的是 deep，意思是“深的”。注意和 sheep、jeep、keep 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-073"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-wide.f44c6d5e.mp3",
+   "audioText": "wide",
+   "options": ["white", "wide", "ride", "wild"],
+   "answer": "wide",
+   "explanation": "录音读的是 wide，意思是“宽的”。注意和 white、wild、ride 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-074"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-natural.1206f203.mp3",
+   "audioText": "natural",
+   "options": ["national", "nurse", "natural", "number"],
+   "answer": "natural",
+   "explanation": "录音读的是 natural，意思是“自然的，天然的”。注意和 national、nurse、number 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-075"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-wonder.eac719ac.mp3",
+   "audioText": "wonder",
+   "options": ["window", "winter", "wonder", "under"],
+   "answer": "wonder",
+   "explanation": "录音读的是 wonder，意思是“奇迹，奇观”。注意和 winter、under、window 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-076"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-plateau.d6551589.mp3",
+   "audioText": "plateau",
+   "options": ["potato", "plateau", "plate", "photo"],
+   "answer": "plateau",
+   "explanation": "录音读的是 plateau，意思是“高原”。注意和 plate、potato、photo 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-077"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-waterfall.753ccf99.mp3",
+   "audioText": "waterfall",
+   "options": ["wonderful", "water", "football", "waterfall"],
+   "answer": "waterfall",
+   "explanation": "录音读的是 waterfall，意思是“瀑布”。注意和 water、football、wonderful 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-078"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-famous.47e06ffa.mp3",
+   "audioText": "famous",
+   "options": ["funny", "farmer", "family", "famous"],
+   "answer": "famous",
+   "explanation": "录音读的是 famous，意思是“著名的”。注意和 farmer、family、funny 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-079"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-traveller.688e81ec.mp3",
+   "audioText": "traveller",
+   "options": ["tractor", "teacher", "traveller", "travel"],
+   "answer": "traveller",
+   "explanation": "录音读的是 traveller，意思是“旅行者”。注意和 travel、tractor、teacher 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-080"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-interested.ff42968b.mp3",
+   "audioText": "interested",
+   "options": ["interested", "internet", "introduce", "interesting"],
+   "answer": "interested",
+   "explanation": "录音读的是 interested，意思是“感兴趣的”。注意和 interesting、internet、introduce 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-081"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-young.c8cfd679.mp3",
+   "audioText": "young",
+   "options": ["long", "yummy", "yellow", "young"],
+   "answer": "young",
+   "explanation": "录音读的是 young，意思是“年轻的；年幼的”。注意和 yellow、yummy、long 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心单词：desert、grassland、lake、natural、wonder、square kilometre、deep、plateau、waterfall、wide、famous、traveller、interested、young。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-082"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-the-highest-mountain-in-the-world.902a9bd7.mp3",
+   "audioText": "It's the highest mountain in the world.",
+   "options": [
+    "It's the longest river in the world.",
+    "It's the biggest lake in the world.",
+    "It's the highest mountain in China.",
+    "It's the highest mountain in the world."
+   ],
+   "answer": "It's the highest mountain in the world.",
+   "explanation": "录音读的是“It's the highest mountain in the world.”，意思是“它是世界上最高的山。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-083"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-yangtze-river-is-the-longest-river-in-china.929bd805.mp3",
+   "audioText": "The Yangtze River is the longest river in China.",
+   "options": [
+    "The Yangtze River is the widest river in China.",
+    "The Yangtze River is the longest river in China.",
+    "The Yangtze River is the longest river in the world.",
+    "The Yellow River is the longest river in China."
+   ],
+   "answer": "The Yangtze River is the longest river in China.",
+   "explanation": "录音读的是“The Yangtze River is the longest river in China.”，意思是“长江是中国最长的河。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-084"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-this-lake-is-very-deep.d791cd3a.mp3",
+   "audioText": "This lake is very deep.",
+   "options": ["This lake is very big.", "This lake is very deep.", "This cake is very sweet.", "This lake is very wide."],
+   "answer": "This lake is very deep.",
+   "explanation": "录音读的是“This lake is very deep.”，意思是“这个湖很深。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-085"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-river-is-about-two-hundred-metres-wide.67a4bd2a.mp3",
+   "audioText": "The river is about two hundred metres wide.",
+   "options": [
+    "The river is about three hundred metres wide.",
+    "The river is about two hundred metres deep.",
+    "The river is about two hundred metres wide.",
+    "The river is about two hundred metres long."
+   ],
+   "answer": "The river is about two hundred metres wide.",
+   "explanation": "录音读的是“The river is about two hundred metres wide.”，意思是“这条河大约两百米宽。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-086"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-was-a-famous-traveller.d2a8dec8.mp3",
+   "audioText": "He was a famous traveller.",
+   "options": ["He is a famous traveller.", "He was a famous writer.", "He was a famous traveller.", "He was a famous teacher."],
+   "answer": "He was a famous traveller.",
+   "explanation": "录音读的是“He was a famous traveller.”，意思是“他是一位著名的旅行家。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-087"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-was-interested-in-nature.35160fe5.mp3",
+   "audioText": "He was interested in nature.",
+   "options": [
+    "He was interested in music.",
+    "He was interested in nature.",
+    "He was interested in maths.",
+    "He is interested in nature."
+   ],
+   "answer": "He was interested in nature.",
+   "explanation": "录音读的是“He was interested in nature.”，意思是“他对大自然很感兴趣。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-088"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-a-wonderful-waterfall.92e11e69.mp3",
+   "audioText": "What a wonderful waterfall!",
+   "options": ["What a wonderful world!", "What a wonderful waterfall!", "What a beautiful waterfall!", "What a wonderful lake!"],
+   "answer": "What a wonderful waterfall!",
+   "explanation": "录音读的是“What a wonderful waterfall!”，意思是“多么奇妙的瀑布啊！”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-089"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-desert-is-very-hot-and-dry.8cc04737.mp3",
+   "audioText": "The desert is very hot and dry.",
+   "options": [
+    "The desert is very cold and dry.",
+    "The desert is very hot and dry.",
+    "The desert is very big and dry.",
+    "The forest is very hot and dry."
+   ],
+   "answer": "The desert is very hot and dry.",
+   "explanation": "录音读的是“The desert is very hot and dry.”，意思是“沙漠非常炎热干燥。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 3 Wonderful nature",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Wonderful nature 核心句型：It's the highest / longest / biggest … in the world. / one of the … / How deep / long / wide is …? / He was interested in …。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-090"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-wheelchair.2dd6b209.mp3",
+   "audioText": "wheelchair",
+   "options": ["wheelchair", "umbrella", "phone", "drum"],
+   "answer": "wheelchair",
+   "explanation": "录音读的是 wheelchair，意思是“轮椅”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-091"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-phone.5f94e933.mp3",
+   "audioText": "phone",
+   "options": ["tooth", "computer", "phone", "string"],
+   "answer": "phone",
+   "explanation": "录音读的是 phone，意思是“电话”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-092"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-umbrella.0e90c9b5.mp3",
+   "audioText": "umbrella",
+   "options": ["wheelchair", "umbrella", "glue", "fan"],
+   "answer": "umbrella",
+   "explanation": "录音读的是 umbrella，意思是“雨伞”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-093"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-drum.feb1821e.mp3",
+   "audioText": "drum",
+   "options": ["scissors", "guitar", "phone", "drum"],
+   "answer": "drum",
+   "explanation": "录音读的是 drum，意思是“鼓”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-094"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-string.702c5b17.mp3",
+   "audioText": "string",
+   "options": ["cloth", "glue", "paper", "string"],
+   "answer": "string",
+   "explanation": "录音读的是 string，意思是“线，细绳”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-095"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-glue.f6dc0399.mp3",
+   "audioText": "glue",
+   "options": ["glue", "umbrella", "string", "scissors"],
+   "answer": "glue",
+   "explanation": "录音读的是 glue，意思是“胶水”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-096"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-fan.8eb1e47b.mp3",
+   "audioText": "fan",
+   "options": ["fan", "drum", "paper", "umbrella"],
+   "answer": "fan",
+   "explanation": "录音读的是 fan，意思是“扇子”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-097"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-tooth.113ea7a9.mp3",
+   "audioText": "tooth",
+   "options": ["tooth", "phone", "fan", "string"],
+   "answer": "tooth",
+   "explanation": "录音读的是 tooth，意思是“牙齿”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-098"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cloth.280100c9.mp3",
+   "audioText": "cloth",
+   "options": ["cloth", "glue", "drum", "paper"],
+   "answer": "cloth",
+   "explanation": "录音读的是 cloth，意思是“布料”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-099"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bird-feeder.38cd1489.mp3",
+   "audioText": "bird feeder",
+   "options": ["wheelchair", "guitar", "bird feeder", "string"],
+   "answer": "bird feeder",
+   "explanation": "录音读的是 bird feeder，意思是“鸟食罐”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-100"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-invention.84b4fe62.mp3",
+   "audioText": "invention",
+   "options": ["inventor", "invitation", "interesting", "invention"],
+   "answer": "invention",
+   "explanation": "录音读的是 invention，意思是“发明（物）”。注意和 inventor、invitation、interesting 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-101"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-inventor.36b10a0d.mp3",
+   "audioText": "inventor",
+   "options": ["interview", "invention", "inventor", "instrument"],
+   "answer": "inventor",
+   "explanation": "录音读的是 inventor，意思是“发明者，发明家”。注意和 invention、instrument、interview 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-102"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-easily.909acb34.mp3",
+   "audioText": "easily",
+   "options": ["easily", "easy", "eastern", "early"],
+   "answer": "easily",
+   "explanation": "录音读的是 easily，意思是“容易地，轻易地”。注意和 early、easy、eastern 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-103"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-middle.c48a5d36.mp3",
+   "audioText": "middle",
+   "options": ["little", "midnight", "puzzle", "middle"],
+   "answer": "middle",
+   "explanation": "录音读的是 middle，意思是“中间，中部”。注意和 little、midnight、puzzle 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-104"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-bottom.84702be1.mp3",
+   "audioText": "bottom",
+   "options": ["button", "bottle", "bottom", "autumn"],
+   "answer": "bottom",
+   "explanation": "录音读的是 bottom，意思是“底部”。注意和 bottle、button、autumn 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-105"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-fine.037c8d2c.mp3",
+   "audioText": "fine",
+   "options": ["nine", "five", "fine", "find"],
+   "answer": "fine",
+   "explanation": "录音读的是 fine，意思是“健康的；好的”。注意和 five、find、nine 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-106"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cloth.280100c9.mp3",
+   "audioText": "cloth",
+   "options": ["cloud", "close", "clothes", "cloth"],
+   "answer": "cloth",
+   "explanation": "录音读的是 cloth，意思是“布料”。注意和 clothes、close、cloud 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-107"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-string.702c5b17.mp3",
+   "audioText": "string",
+   "options": ["string", "strong", "spring", "sing"],
+   "answer": "string",
+   "explanation": "录音读的是 string，意思是“线，细绳”。注意和 strong、spring、sing 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-108"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-glue.f6dc0399.mp3",
+   "audioText": "glue",
+   "options": ["clue", "blue", "glove", "glue"],
+   "answer": "glue",
+   "explanation": "录音读的是 glue，意思是“黏合，粘贴；胶水”。注意和 blue、glove、clue 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-109"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-fold.1af5e3b0.mp3",
+   "audioText": "fold",
+   "options": ["food", "fold", "hold", "cold"],
+   "answer": "fold",
+   "explanation": "录音读的是 fold，意思是“折叠”。注意和 hold、cold、food 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-110"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-instrument.aa788bd2.mp3",
+   "audioText": "instrument",
+   "options": ["important", "interesting", "instrument", "invention"],
+   "answer": "instrument",
+   "explanation": "录音读的是 instrument，意思是“乐器”。注意和 invention、interesting、important 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-111"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-material.21870081.mp3",
+   "audioText": "material",
+   "options": ["mirror", "matter", "material", "metal"],
+   "answer": "material",
+   "explanation": "录音读的是 material，意思是“材料”。注意和 metal、matter、mirror 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心单词：invention、wheelchair、phone、tooth (teeth)、easily、inventor、middle、bottom、fine、bird feeder、cloth、string、glue、fold、fan、instrument、material、drum。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-112"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-are-you-doing.ccf82232.mp3",
+   "audioText": "What are you doing?",
+   "options": ["What are you making?", "Where are you going?", "What are you doing?", "What do you do?"],
+   "answer": "What are you doing?",
+   "explanation": "录音读的是“What are you doing?”，意思是“你在做什么？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-113"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-m-making-a-bird-feeder.a330897f.mp3",
+   "audioText": "I'm making a bird feeder.",
+   "options": ["I'm making a bird feeder.", "I'm making a paper fan.", "I'm making a bird's nest.", "I'm feeding a bird."],
+   "answer": "I'm making a bird feeder.",
+   "explanation": "录音读的是“I'm making a bird feeder.”，意思是“我在做一个鸟食罐。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-114"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-fold-the-paper-in-the-middle.7add3460.mp3",
+   "audioText": "Fold the paper in the middle.",
+   "options": [
+    "Hold the paper in the middle.",
+    "Fold the paper in the middle.",
+    "Fold the paper at the bottom.",
+    "Fold the cloth in the middle."
+   ],
+   "answer": "Fold the paper in the middle.",
+   "explanation": "录音读的是“Fold the paper in the middle.”，意思是“把纸从中间对折。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-115"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-glue-the-string-to-the-bottom.7844b45d.mp3",
+   "audioText": "Glue the string to the bottom.",
+   "options": [
+    "Glue the paper to the bottom.",
+    "Glue the string to the top.",
+    "Glue the string to the bottom.",
+    "Cut the string at the bottom."
+   ],
+   "answer": "Glue the string to the bottom.",
+   "explanation": "录音读的是“Glue the string to the bottom.”，意思是“把绳子粘到底部。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-116"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-lu-ban-invented-the-umbrella.b5851b56.mp3",
+   "audioText": "Lu Ban invented the umbrella.",
+   "options": [
+    "Lu Ban invented the saw.",
+    "Lu Ban opened the umbrella.",
+    "Lu Ban liked the umbrella.",
+    "Lu Ban invented the umbrella."
+   ],
+   "answer": "Lu Ban invented the umbrella.",
+   "explanation": "录音读的是“Lu Ban invented the umbrella.”，意思是“鲁班发明了伞。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-117"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-can-make-a-drum-with-a-box.6f2dbc52.mp3",
+   "audioText": "We can make a drum with a box.",
+   "options": [
+    "We can make a box with a drum.",
+    "We can play the drum with sticks.",
+    "We can make a drum with a box.",
+    "We can make a fan with paper."
+   ],
+   "answer": "We can make a drum with a box.",
+   "explanation": "录音读的是“We can make a drum with a box.”，意思是“我们可以用一个盒子做一面鼓。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-118"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-wheelchair-helps-people-move-easily.8a2e2614.mp3",
+   "audioText": "The wheelchair helps people move easily.",
+   "options": [
+    "The wheelchair helps people move quickly.",
+    "The wheelchair helps people sleep easily.",
+    "The wheelchair helps people move easily.",
+    "The phone helps people talk easily."
+   ],
+   "answer": "The wheelchair helps people move easily.",
+   "explanation": "录音读的是“The wheelchair helps people move easily.”，意思是“轮椅帮助人们轻松地行动。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-119"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-can-do-it.14a51e66.mp3",
+   "audioText": "We can do it!",
+   "options": ["We can draw it!", "We can't do it!", "We can do it!", "You can do it!"],
+   "answer": "We can do it!",
+   "explanation": "录音读的是“We can do it!”，意思是“我们能做到！”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 4 We can do it!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 We can do it! 核心句型：What are you doing? I'm making … / What do we need? We need … / First, … Then, … / … invented … / We can do it!。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-120"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-fever.a682f814.mp3",
+   "audioText": "fever",
+   "options": ["medicine", "virus", "headache", "fever"],
+   "answer": "fever",
+   "explanation": "录音读的是 fever，意思是“发烧”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-121"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-headache.387319bd.mp3",
+   "audioText": "headache",
+   "options": ["headache", "glasses", "virus", "doctor"],
+   "answer": "headache",
+   "explanation": "录音读的是 headache，意思是“头痛”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-122"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-runny-nose.e9df3d10.mp3",
+   "audioText": "runny nose",
+   "options": ["fever", "sleep", "medicine", "runny nose"],
+   "answer": "runny nose",
+   "explanation": "录音读的是 runny nose，意思是“流鼻涕”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-123"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-toothache.d697207c.mp3",
+   "audioText": "toothache",
+   "options": ["doctor", "headache", "water", "toothache"],
+   "answer": "toothache",
+   "explanation": "录音读的是 toothache，意思是“牙痛”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-124"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-virus.dea0fcf9.mp3",
+   "audioText": "virus",
+   "options": ["virus", "glasses", "blackboard", "medicine"],
+   "answer": "virus",
+   "explanation": "录音读的是 virus，意思是“病毒”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-125"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-medicine.7d359a80.mp3",
+   "audioText": "medicine",
+   "options": ["virus", "glasses", "water", "medicine"],
+   "answer": "medicine",
+   "explanation": "录音读的是 medicine，意思是“药”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-126"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-doctor.c6963417.mp3",
+   "audioText": "doctor",
+   "options": ["sleep", "hospital", "medicine", "doctor"],
+   "answer": "doctor",
+   "explanation": "录音读的是 doctor，意思是“医生”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-127"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-blackboard.abc5b9d3.mp3",
+   "audioText": "blackboard",
+   "options": ["doctor", "toothache", "blackboard", "glasses"],
+   "answer": "blackboard",
+   "explanation": "录音读的是 blackboard，意思是“黑板”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-128"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-glasses.a2c4a193.mp3",
+   "audioText": "glasses",
+   "options": ["runny nose", "blackboard", "medicine", "glasses"],
+   "answer": "glasses",
+   "explanation": "录音读的是 glasses，意思是“眼镜”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-129"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hospital.02ff59ba.mp3",
+   "audioText": "hospital",
+   "options": ["doctor", "virus", "blackboard", "hospital"],
+   "answer": "hospital",
+   "explanation": "录音读的是 hospital，意思是“医院”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-130"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-matter.bc89d3e9.mp3",
+   "audioText": "matter",
+   "options": ["letter", "mother", "matter", "water"],
+   "answer": "matter",
+   "explanation": "录音读的是 matter，意思是“重要；事情”。注意和 mother、water、letter 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-131"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-fever.a682f814.mp3",
+   "audioText": "fever",
+   "options": ["fever", "river", "flower", "never"],
+   "answer": "fever",
+   "explanation": "录音读的是 fever，意思是“发烧”。注意和 never、river、flower 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-132"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-runny.fec470ca.mp3",
+   "audioText": "runny",
+   "options": ["funny", "rainy", "runny", "sunny"],
+   "answer": "runny",
+   "explanation": "录音读的是 runny，意思是“流鼻涕的”。注意和 sunny、funny、rainy 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-133"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sore.f113a5c2.mp3",
+   "audioText": "sore",
+   "options": ["sure", "sore", "store", "four"],
+   "answer": "sore",
+   "explanation": "录音读的是 sore，意思是“疼痛的”。注意和 sure、four、store 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-134"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-throat.9960dd20.mp3",
+   "audioText": "throat",
+   "options": ["three", "throat", "throw", "boat"],
+   "answer": "throat",
+   "explanation": "录音读的是 throat，意思是“喉咙”。注意和 throw、boat、three 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-135"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-headache.387319bd.mp3",
+   "audioText": "headache",
+   "options": ["heavy", "headache", "head", "toothache"],
+   "answer": "headache",
+   "explanation": "录音读的是 headache，意思是“头痛”。注意和 head、toothache、heavy 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-136"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-toothache.d697207c.mp3",
+   "audioText": "toothache",
+   "options": ["toothache", "take", "tooth", "headache"],
+   "answer": "toothache",
+   "explanation": "录音读的是 toothache，意思是“牙痛”。注意和 tooth、headache、take 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-137"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-flu.afbfe6de.mp3",
+   "audioText": "flu",
+   "options": ["flower", "few", "fly", "flu"],
+   "answer": "flu",
+   "explanation": "录音读的是 flu，意思是“流感”。注意和 fly、flower、few 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-138"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-virus.dea0fcf9.mp3",
+   "audioText": "virus",
+   "options": ["very", "virus", "video", "visit"],
+   "answer": "virus",
+   "explanation": "录音读的是 virus，意思是“病毒”。注意和 visit、video、very 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-139"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-blackboard.abc5b9d3.mp3",
+   "audioText": "blackboard",
+   "options": ["black cat", "keyboard", "cupboard", "blackboard"],
+   "answer": "blackboard",
+   "explanation": "录音读的是 blackboard，意思是“黑板”。注意和 black cat、cupboard、keyboard 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-140"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dark.f37c36c5.mp3",
+   "audioText": "dark",
+   "options": ["dark", "park", "duck", "dog"],
+   "answer": "dark",
+   "explanation": "录音读的是 dark，意思是“昏暗的；暗处”。注意和 duck、park、dog 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-141"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-gladly.fe8e8253.mp3",
+   "audioText": "gladly",
+   "options": ["sadly", "badly", "gladly", "glad"],
+   "answer": "gladly",
+   "explanation": "录音读的是 gladly，意思是“高兴地，乐意地”。注意和 glad、sadly、badly 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心单词：matter、fever、runny (nose)、sore、throat、headache、toothache、flu、virus、blackboard、dark、gladly。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-142"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-s-the-matter.299462b6.mp3",
+   "audioText": "What's the matter?",
+   "options": ["What's the time?", "What's the matter?", "What's the number?", "What's the weather?"],
+   "answer": "What's the matter?",
+   "explanation": "录音读的是“What's the matter?”，意思是“怎么了？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-143"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-have-a-fever.567c4f51.mp3",
+   "audioText": "I have a fever.",
+   "options": ["I had a fever.", "I have a fan.", "I have a sister.", "I have a fever."],
+   "answer": "I have a fever.",
+   "explanation": "录音读的是“I have a fever.”，意思是“我发烧了。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-144"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-has-a-sore-throat.9731452c.mp3",
+   "audioText": "She has a sore throat.",
+   "options": ["He has a sore throat.", "She has a sore eye.", "She has a sore throat.", "She has a sore foot."],
+   "answer": "She has a sore throat.",
+   "explanation": "录音读的是“She has a sore throat.”，意思是“她嗓子疼。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-145"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-you-should-see-a-doctor.636e7a6a.mp3",
+   "audioText": "You should see a doctor.",
+   "options": ["You should be a doctor.", "You should see a dentist.", "You shouldn't see a doctor.", "You should see a doctor."],
+   "answer": "You should see a doctor.",
+   "explanation": "录音读的是“You should see a doctor.”，意思是“你应该去看医生。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-146"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-you-shouldn-t-read-in-the-dark.f952c39f.mp3",
+   "audioText": "You shouldn't read in the dark.",
+   "options": [
+    "You shouldn't read in bed.",
+    "You shouldn't run in the dark.",
+    "You shouldn't read in the dark.",
+    "You should read in the park."
+   ],
+   "answer": "You shouldn't read in the dark.",
+   "explanation": "录音读的是“You shouldn't read in the dark.”，意思是“你不应该在暗处看书。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-147"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-drink-more-water-and-have-a-good-rest.c5e1bbf1.mp3",
+   "audioText": "Drink more water and have a good rest.",
+   "options": [
+    "Drink more water and have a good dream.",
+    "Drink more water and have a good rest.",
+    "Drink more water and have a good lunch.",
+    "Drink more milk and have a good rest."
+   ],
+   "answer": "Drink more water and have a good rest.",
+   "explanation": "录音读的是“Drink more water and have a good rest.”，意思是“多喝水，好好休息。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-148"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-wash-your-hands-often.e7d20d70.mp3",
+   "audioText": "Wash your hands often.",
+   "options": ["Wash your hands often.", "Wash your hair often.", "Wash your face often.", "Wash your hands after school."],
+   "answer": "Wash your hands often.",
+   "explanation": "录音读的是“Wash your hands often.”，意思是“要经常洗手。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-149"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-health-is-very-important.ab1d8e19.mp3",
+   "audioText": "Health is very important.",
+   "options": ["Health is very interesting.", "Health is very important.", "Help is very important.", "Health is very easy."],
+   "answer": "Health is very important.",
+   "explanation": "录音读的是“Health is very important.”，意思是“健康非常重要。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 5 Health matters",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Health matters 核心句型：What's the matter? I have a fever. / He has a headache. / You should … / You shouldn't … / Don't read in the dark.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-150"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bridge.4c3f95c9.mp3",
+   "audioText": "bridge",
+   "options": ["tower", "ship", "bridge", "map"],
+   "answer": "bridge",
+   "explanation": "录音读的是 bridge，意思是“桥”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-151"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-splash.b2686a20.mp3",
+   "audioText": "splash",
+   "options": ["camera", "plane", "splash", "world"],
+   "answer": "splash",
+   "explanation": "录音读的是 splash，意思是“泼水，溅湿”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-152"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-camera.32a1a16b.mp3",
+   "audioText": "camera",
+   "options": ["train", "camera", "map", "suitcase"],
+   "answer": "camera",
+   "explanation": "录音读的是 camera，意思是“照相机”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-153"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plane.07ea6e17.mp3",
+   "audioText": "plane",
+   "options": ["bridge", "ship", "plane", "train"],
+   "answer": "plane",
+   "explanation": "录音读的是 plane，意思是“飞机”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-154"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-map.591a1551.mp3",
+   "audioText": "map",
+   "options": ["map", "camera", "suitcase", "tower"],
+   "answer": "map",
+   "explanation": "录音读的是 map，意思是“地图”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-155"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-world.7eeb7c92.mp3",
+   "audioText": "world",
+   "options": ["bridge", "splash", "plane", "world"],
+   "answer": "world",
+   "explanation": "录音读的是 world，意思是“世界”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-156"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-suitcase.e4cc7006.mp3",
+   "audioText": "suitcase",
+   "options": ["suitcase", "world", "camera", "ship"],
+   "answer": "suitcase",
+   "explanation": "录音读的是 suitcase，意思是“行李箱”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-157"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-tower.466d18f4.mp3",
+   "audioText": "tower",
+   "options": ["tower", "train", "splash", "bridge"],
+   "answer": "tower",
+   "explanation": "录音读的是 tower，意思是“塔”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-158"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-train.1274d351.mp3",
+   "audioText": "train",
+   "options": ["map", "train", "ship", "plane"],
+   "answer": "train",
+   "explanation": "录音读的是 train，意思是“火车”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-159"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-ship.943ed1d4.mp3",
+   "audioText": "ship",
+   "options": ["suitcase", "train", "tower", "ship"],
+   "answer": "ship",
+   "explanation": "录音读的是 ship，意思是“轮船”。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g6t1-lw-160"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-view.7d514156.mp3",
+   "audioText": "view",
+   "options": ["new", "two", "few", "view"],
+   "answer": "view",
+   "explanation": "录音读的是 view，意思是“景色；视野”。注意和 few、new、two 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-161"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-bridge.4c3f95c9.mp3",
+   "audioText": "bridge",
+   "options": ["bridge", "bread", "fridge", "bring"],
+   "answer": "bridge",
+   "explanation": "录音读的是 bridge，意思是“桥”。注意和 bring、fridge、bread 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-162"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-neck.34825ee9.mp3",
+   "audioText": "neck",
+   "options": ["neck", "net", "desk", "next"],
+   "answer": "neck",
+   "explanation": "录音读的是 neck，意思是“脖子”。注意和 next、net、desk 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-163"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-luck.bbab3283.mp3",
+   "audioText": "luck",
+   "options": ["luck", "look", "lunch", "lake"],
+   "answer": "luck",
+   "explanation": "录音读的是 luck，意思是“好运”。注意和 lake、look、lunch 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-164"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-speak.433f2b1b.mp3",
+   "audioText": "speak",
+   "options": ["sport", "speak", "sleep", "spell"],
+   "answer": "speak",
+   "explanation": "录音读的是 speak，意思是“说（某种语言）”。注意和 sleep、spell、sport 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-165"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-april.fe818f9c.mp3",
+   "audioText": "April",
+   "options": ["appear", "August", "apple", "April"],
+   "answer": "April",
+   "explanation": "录音读的是 April，意思是“四月”。注意和 apple、August、appear 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-166"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-splash.b2686a20.mp3",
+   "audioText": "splash",
+   "options": ["slip", "splash", "spoon", "flash"],
+   "answer": "splash",
+   "explanation": "录音读的是 splash，意思是“泼水，溅湿”。注意和 flash、slip、spoon 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-167"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cultural.42177dad.mp3",
+   "audioText": "cultural",
+   "options": ["cartoon", "colourful", "careful", "cultural"],
+   "answer": "cultural",
+   "explanation": "录音读的是 cultural，意思是“文化的”。注意和 colourful、cartoon、careful 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-168"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-pretty.84f58633.mp3",
+   "audioText": "pretty",
+   "options": ["puppy", "party", "pity", "pretty"],
+   "answer": "pretty",
+   "explanation": "录音读的是 pretty，意思是“好看的，漂亮的”。注意和 party、pity、puppy 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-169"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-travel.d400eb9f.mp3",
+   "audioText": "travel",
+   "options": ["travel", "train", "table", "tower"],
+   "answer": "travel",
+   "explanation": "录音读的是 travel，意思是“旅行”。注意和 train、tower、table 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-170"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-festival.fc8cceb0.mp3",
+   "audioText": "festival",
+   "options": ["forest", "family", "fifty", "festival"],
+   "answer": "festival",
+   "explanation": "录音读的是 festival，意思是“节日”。注意和 family、forest、fifty 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-171"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-country.0c1d12d5.mp3",
+   "audioText": "country",
+   "options": ["cousin", "coffee", "country", "colour"],
+   "answer": "country",
+   "explanation": "录音读的是 country，意思是“国家”。注意和 cousin、colour、coffee 区分。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心单词：view、bridge、neck、luck、speak、April、splash、cultural、pretty。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g6t1-lw-172"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-a-beautiful-view.c8e39d16.mp3",
+   "audioText": "What a beautiful view!",
+   "options": ["What a big view!", "What a beautiful view!", "What a beautiful bridge!", "What a beautiful room!"],
+   "answer": "What a beautiful view!",
+   "explanation": "录音读的是“What a beautiful view!”，意思是“多么美丽的景色啊！”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-173"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-one-of-the-most-famous-bridges-in-the-world.15d1ce42.mp3",
+   "audioText": "It's one of the most famous bridges in the world.",
+   "options": [
+    "It's the most famous bridge in China.",
+    "It's one of the oldest bridges in the world.",
+    "It's one of the most famous towers in the world.",
+    "It's one of the most famous bridges in the world."
+   ],
+   "answer": "It's one of the most famous bridges in the world.",
+   "explanation": "录音读的是“It's one of the most famous bridges in the world.”，意思是“它是世界上最著名的桥之一。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-174"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-people-splash-water-on-each-other.6fa78cc8.mp3",
+   "audioText": "People splash water on each other.",
+   "options": [
+    "People splash water on each other.",
+    "People give water to each other.",
+    "People throw snow at each other.",
+    "People splash water on the flowers."
+   ],
+   "answer": "People splash water on each other.",
+   "explanation": "录音读的是“People splash water on each other.”，意思是“人们互相泼水。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-175"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-water-splashing-festival-is-in-april.a67eaab0.mp3",
+   "audioText": "The Water-Splashing Festival is in April.",
+   "options": [
+    "The Water-Splashing Festival is in April.",
+    "The Water-Splashing Festival is in May.",
+    "The Spring Festival is in winter.",
+    "The Water-Splashing Festival is in autumn."
+   ],
+   "answer": "The Water-Splashing Festival is in April.",
+   "explanation": "录音读的是“The Water-Splashing Festival is in April.”，意思是“泼水节在四月。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-176"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-water-brings-good-luck.d42b4e4f.mp3",
+   "audioText": "Water brings good luck.",
+   "options": ["Wind brings good luck.", "Water brings bad luck.", "Water brings good luck.", "Water brings good food."],
+   "answer": "Water brings good luck.",
+   "explanation": "录音读的是“Water brings good luck.”，意思是“水会带来好运。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-177"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-can-you-speak-english.24852068.mp3",
+   "audioText": "Can you speak English?",
+   "options": ["Can you spell English?", "Can you speak English?", "Can you speak Chinese?", "Can you read English?"],
+   "answer": "Can you speak English?",
+   "explanation": "录音读的是“Can you speak English?”，意思是“你会说英语吗？”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-178"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-want-to-see-the-world-with-my-own-eyes.a4dd5cd9.mp3",
+   "audioText": "I want to see the world with my own eyes.",
+   "options": [
+    "I want to see the world with my mum.",
+    "I want to see the zoo with my own eyes.",
+    "I want to see the world with my friends.",
+    "I want to see the world with my own eyes."
+   ],
+   "answer": "I want to see the world with my own eyes.",
+   "explanation": "录音读的是“I want to see the world with my own eyes.”，意思是“我想亲眼看看这个世界。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-179"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-last-summer-i-travelled-to-thailand.542a8fab.mp3",
+   "audioText": "Last summer, I travelled to Thailand.",
+   "options": [
+    "Last summer, I travelled to Japan.",
+    "Next summer, I will travel to Thailand.",
+    "Last winter, I travelled to Thailand.",
+    "Last summer, I travelled to Thailand."
+   ],
+   "answer": "Last summer, I travelled to Thailand.",
+   "explanation": "录音读的是“Last summer, I travelled to Thailand.”，意思是“去年夏天，我去泰国旅行了。”。注意听清每个关键词。",
+   "source": {
+    "book": "六年级上册英语（单元知识点）",
+    "unit": "Unit 6 See the world",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 See the world 核心句型：What a beautiful view! / It's one of the most famous … / People splash water on each other. / Water brings good luck. / When in Rome, do as the Romans do.。听音选句要听清句中的关键词。"
+   },
+   "id": "g6t1-lw-180"
+  }
+ ]
+}

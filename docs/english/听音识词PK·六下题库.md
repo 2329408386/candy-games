@@ -1,0 +1,424 @@
+# 听音识词PK·六下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g6t2-listen-word.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 200 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：M1×2、M2×2、M3×2、M4×2、M5×2、M6×2、M7×2、M8×2、M9×2、M10×2。
+
+- 题目依据六年级下册（外研版三年级起点，Module 版）各模块核心单词和句型自编，非教材原题。
+- 每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。
+
+| 分类 | 题数 |
+|---|---:|
+| M1 | 20 |
+| M10 | 20 |
+| M2 | 20 |
+| M3 | 20 |
+| M4 | 20 |
+| M5 | 20 |
+| M6 | 20 |
+| M7 | 20 |
+| M8 | 20 |
+| M9 | 20 |
+
+## 逐题清单
+
+- g6t2-lw-001：听录音，选出相应的图片。（录音：hot dog） 图片：hot dog / hamburger / cola / chips 答案：**hot dog**
+  - 解析：录音读的是 hot dog，意思是“热狗”。　来源：Module 1 · 单词听辨
+- g6t2-lw-002：听录音，选出相应的图片。（录音：hamburger） 图片：hot dog / hamburger / sandwich / noodles 答案：**hamburger**
+  - 解析：录音读的是 hamburger，意思是“汉堡包”。　来源：Module 1 · 单词听辨
+- g6t2-lw-003：听录音，选出你听到的单词。（录音：dollar） 选项：doll / dinner / dollar / cola 答案：**dollar**
+  - 解析：录音读的是 dollar，意思是“美元”。注意和 doll、dinner、cola 区分。　来源：Module 1 · 单词听辨
+- g6t2-lw-004：听录音，选出你听到的句子。（录音：I want a hot dog, please.） 选项：I want a hamburger, please. / I want a cola, please. / I want a hot drink, please. / I want a hot dog, please. 答案：**I want a hot dog, please.**
+  - 解析：录音读的是 I want a hot dog, please. 意思是“请给我一个热狗”。考点：点餐用 I want …, please.　来源：Module 1 · 句子听辨
+- g6t2-lw-005：听录音，选出相应的图片。（录音：cola） 图片：cola / juice / milk / soup 答案：**cola**
+  - 解析：录音读的是 cola，意思是“可乐”。　来源：Module 1 · 单词听辨
+- g6t2-lw-006：听录音，选出相应的图片。（录音：chips） 图片：rice / chips / fish / hot dog 答案：**chips**
+  - 解析：录音读的是 chips，意思是“薯条”。　来源：Module 1 · 单词听辨
+- g6t2-lw-007：听录音，选出你听到的单词。（录音：cashier） 选项：careful / carry / cashier / chair 答案：**cashier**
+  - 解析：录音读的是 cashier，意思是“收银员”。注意和 careful、carry、chair 区分。　来源：Module 1 · 单词听辨
+- g6t2-lw-008：听录音，选出你听到的句子。（录音：What do you want to eat?） 选项：What do you want to drink? / What do you want to buy? / Where do you want to eat? / What do you want to eat? 答案：**What do you want to eat?**
+  - 解析：录音读的是 What do you want to eat? 意思是“你想吃什么”。考点：eat 吃，drink 喝。　来源：Module 1 · 句子听辨
+- g6t2-lw-009：听录音，选出相应的图片。（录音：noodles） 图片：noodles / rice / soup / sandwich 答案：**noodles**
+  - 解析：录音读的是 noodles，意思是“面条”。　来源：Module 1 · 单词听辨
+- g6t2-lw-010：听录音，选出相应的图片。（录音：rice） 图片：noodles / rice / fish / chips 答案：**rice**
+  - 解析：录音读的是 rice，意思是“米饭”。　来源：Module 1 · 单词听辨
+- g6t2-lw-011：听录音，选出你听到的单词。（录音：enjoy） 选项：eight / else / enjoy / any 答案：**enjoy**
+  - 解析：录音读的是 enjoy，意思是“享用；享受”。注意和 eight、else、any 区分。　来源：Module 1 · 单词听辨
+- g6t2-lw-012：听录音，选出你听到的句子。（录音：Anything else?） 选项：Anything nice? / Is that all? / Anything to drink? / Anything else? 答案：**Anything else?**
+  - 解析：录音读的是 Anything else? 意思是“还要别的吗”。　来源：Module 1 · 句子听辨
+- g6t2-lw-013：听录音，选出相应的图片。（录音：soup） 图片：soup / cola / noodles / hamburger 答案：**soup**
+  - 解析：录音读的是 soup，意思是“汤”。　来源：Module 1 · 单词听辨
+- g6t2-lw-014：听录音，选出相应的图片。（录音：sandwich） 图片：hamburger / sandwich / hot dog / juice 答案：**sandwich**
+  - 解析：录音读的是 sandwich，意思是“三明治”。　来源：Module 1 · 单词听辨
+- g6t2-lw-015：听录音，选出你听到的单词。（录音：careful） 选项：cashier / colourful / careful / helpful 答案：**careful**
+  - 解析：录音读的是 careful，意思是“小心的”。注意和 cashier、colourful、helpful 区分。　来源：Module 1 · 单词听辨
+- g6t2-lw-016：听录音，选出你听到的句子。（录音：How much is it?） 选项：How many are there? / How old is it? / How much are they? / How much is it? 答案：**How much is it?**
+  - 解析：录音读的是 How much is it? 意思是“它多少钱”。考点：问价钱用 How much，问数量用 How many。　来源：Module 1 · 句子听辨
+- g6t2-lw-017：听录音，选出相应的图片。（录音：juice） 图片：juice / milk / cola / rice 答案：**juice**
+  - 解析：录音读的是 juice，意思是“果汁”。　来源：Module 1 · 单词听辨
+- g6t2-lw-018：听录音，选出你听到的单词。（录音：cent） 选项：ten / cent / seven / sit 答案：**cent**
+  - 解析：录音读的是 cent，意思是“美分”。注意和 ten、seven、sit 区分。　来源：Module 1 · 单词听辨
+- g6t2-lw-019：听录音，选出你听到的句子。（录音：Enjoy your meal!） 选项：Enjoy your trip! / Enjoy your day! / Enjoy your meal! / Enjoy the music! 答案：**Enjoy your meal!**
+  - 解析：录音读的是 Enjoy your meal! 意思是“用餐愉快”。　来源：Module 1 · 句子听辨
+- g6t2-lw-020：听录音，选出你听到的单词。（录音：meal） 选项：milk / meat / me / meal 答案：**meal**
+  - 解析：录音读的是 meal，意思是“一餐饭”。注意和 milk、meat、me 区分。　来源：Module 1 · 单词听辨
+- g6t2-lw-021：听录音，选出相应的图片。（录音：picnic） 图片：picnic / duck / cloud / rain 答案：**picnic**
+  - 解析：录音读的是 picnic，意思是“野餐”。　来源：Module 2 · 单词听辨
+- g6t2-lw-022：听录音，选出相应的图片。（录音：duck） 图片：bird / duck / picnic / cloud 答案：**duck**
+  - 解析：录音读的是 duck，意思是“鸭子”。　来源：Module 2 · 单词听辨
+- g6t2-lw-023：听录音，选出你听到的单词。（录音：pond） 选项：point / put / pond / pen 答案：**pond**
+  - 解析：录音读的是 pond，意思是“池塘”。注意和 point、put、pen 区分。　来源：Module 2 · 单词听辨
+- g6t2-lw-024：听录音，选出你听到的句子。（录音：When are we going to eat?） 选项：Where are we going to eat? / What are we going to eat? / When are we going to sleep? / When are we going to eat? 答案：**When are we going to eat?**
+  - 解析：录音读的是 When are we going to eat? 意思是“我们什么时候吃饭”。考点：When 问时间，Where 问地点，What 问什么。　来源：Module 2 · 句子听辨
+- g6t2-lw-025：听录音，选出相应的图片。（录音：cloud） 图片：cloud / rain / snow / sunny 答案：**cloud**
+  - 解析：录音读的是 cloud，意思是“云”。　来源：Module 2 · 单词听辨
+- g6t2-lw-026：听录音，选出相应的图片。（录音：rain） 图片：snow / rain / cloud / windy 答案：**rain**
+  - 解析：录音读的是 rain，意思是“雨；下雨”。　来源：Module 2 · 单词听辨
+- g6t2-lw-027：听录音，选出你听到的单词。（录音：later） 选项：letter / water / later / lake 答案：**later**
+  - 解析：录音读的是 later，意思是“后来；以后”。注意和 letter、water、lake 区分。　来源：Module 2 · 单词听辨
+- g6t2-lw-028：听录音，选出你听到的句子。（录音：It's going to rain.） 选项：It's going to snow. / It's raining. / It's going to be sunny. / It's going to rain. 答案：**It's going to rain.**
+  - 解析：录音读的是 It's going to rain. 意思是“要下雨了”。考点：be going to 表示将要发生。　来源：Module 2 · 句子听辨
+- g6t2-lw-029：听录音，选出相应的图片。（录音：snow） 图片：snow / rain / sunny / hot 答案：**snow**
+  - 解析：录音读的是 snow，意思是“雪；下雪”。　来源：Module 2 · 单词听辨
+- g6t2-lw-030：听录音，选出相应的图片。（录音：sunny） 图片：windy / sunny / rain / cloud 答案：**sunny**
+  - 解析：录音读的是 sunny，意思是“晴朗的”。　来源：Module 2 · 单词听辨
+- g6t2-lw-031：听录音，选出你听到的单词。（录音：dry） 选项：try / cry / dry / draw 答案：**dry**
+  - 解析：录音读的是 dry，意思是“干的”。注意和 try、cry、draw 区分。　来源：Module 2 · 单词听辨
+- g6t2-lw-032：听录音，选出你听到的句子。（录音：It will snow in Harbin.） 选项：It will rain in Harbin. / It will snow in Beijing. / It was snowy in Harbin. / It will snow in Harbin. 答案：**It will snow in Harbin.**
+  - 解析：录音读的是 It will snow in Harbin. 意思是“哈尔滨将会下雪”。考点：will + 动词原形 表示将来。　来源：Module 2 · 句子听辨
+- g6t2-lw-033：听录音，选出相应的图片。（录音：windy） 图片：windy / sunny / snow / hot 答案：**windy**
+  - 解析：录音读的是 windy，意思是“有风的”。　来源：Module 2 · 单词听辨
+- g6t2-lw-034：听录音，选出相应的图片。（录音：hot） 图片：cold / hot / windy / rain 答案：**hot**
+  - 解析：录音读的是 hot，意思是“热的”。　来源：Module 2 · 单词听辨
+- g6t2-lw-035：听录音，选出你听到的单词。（录音：hurry） 选项：happy / heavy / hurry / hungry 答案：**hurry**
+  - 解析：录音读的是 hurry，意思是“赶快”。注意和 happy、heavy、hungry 区分。　来源：Module 2 · 单词听辨
+- g6t2-lw-036：听录音，选出你听到的句子。（录音：Let's have a picnic.） 选项：Let's have a party. / Let's have lunch. / Let's play a game. / Let's have a picnic. 答案：**Let's have a picnic.**
+  - 解析：录音读的是 Let's have a picnic. 意思是“我们去野餐吧”。　来源：Module 2 · 句子听辨
+- g6t2-lw-037：听录音，选出相应的图片。（录音：cold） 图片：cold / hot / sunny / rain 答案：**cold**
+  - 解析：录音读的是 cold，意思是“冷的”。　来源：Module 2 · 单词听辨
+- g6t2-lw-038：听录音，选出你听到的单词。（录音：tomorrow） 选项：today / tomorrow / tonight / morning 答案：**tomorrow**
+  - 解析：录音读的是 tomorrow，意思是“明天”。注意和 today、tonight、morning 区分。　来源：Module 2 · 单词听辨
+- g6t2-lw-039：听录音，选出你听到的句子。（录音：It will be windy tomorrow.） 选项：It will be sunny tomorrow. / It was windy yesterday. / It will be windy tomorrow. / It will be windy today. 答案：**It will be windy tomorrow.**
+  - 解析：录音读的是 It will be windy tomorrow. 意思是“明天会刮风”。　来源：Module 2 · 句子听辨
+- g6t2-lw-040：听录音，选出你听到的单词。（录音：weather） 选项：water / weekend / together / weather 答案：**weather**
+  - 解析：录音读的是 weather，意思是“天气”。注意和 water、weekend、together 区分。　来源：Module 2 · 单词听辨
+- g6t2-lw-041：听录音，选出相应的图片。（录音：sun） 图片：sun / bird / kite / tree 答案：**sun**
+  - 解析：录音读的是 sun，意思是“太阳”。　来源：Module 3 · 单词听辨
+- g6t2-lw-042：听录音，选出相应的图片。（录音：bird） 图片：kite / bird / cow / rabbit 答案：**bird**
+  - 解析：录音读的是 bird，意思是“鸟”。　来源：Module 3 · 单词听辨
+- g6t2-lw-043：听录音，选出你听到的单词。（录音：shine） 选项：shop / sing / shine / fine 答案：**shine**
+  - 解析：录音读的是 shine，意思是“照耀”。注意和 shop、sing、fine 区分。　来源：Module 3 · 单词听辨
+- g6t2-lw-044：听录音，选出你听到的句子。（录音：The sun is shining.） 选项：The moon is shining. / The sun was shining. / The sun is setting. / The sun is shining. 答案：**The sun is shining.**
+  - 解析：录音读的是 The sun is shining. 意思是“太阳正照耀着”。考点：is/are + 动词-ing 表示正在发生。　来源：Module 3 · 句子听辨
+- g6t2-lw-045：听录音，选出相应的图片。（录音：cow） 图片：cow / horse / sheep / rabbit 答案：**cow**
+  - 解析：录音读的是 cow，意思是“奶牛”。　来源：Module 3 · 单词听辨
+- g6t2-lw-046：听录音，选出相应的图片。（录音：rabbit） 图片：cow / rabbit / bird / horse 答案：**rabbit**
+  - 解析：录音读的是 rabbit，意思是“兔子”。　来源：Module 3 · 单词听辨
+- g6t2-lw-047：听录音，选出你听到的单词。（录音：cry） 选项：dry / try / cry / fly 答案：**cry**
+  - 解析：录音读的是 cry，意思是“哭”。注意和 dry、try、fly 区分。　来源：Module 3 · 单词听辨
+- g6t2-lw-048：听录音，选出你听到的句子。（录音：The cows are drinking water.） 选项：The cows are eating grass. / The cow is drinking water. / The horses are drinking water. / The cows are drinking water. 答案：**The cows are drinking water.**
+  - 解析：录音读的是 The cows are drinking water. 意思是“奶牛们正在喝水”。考点：注意 cow 和 cows、is 和 are。　来源：Module 3 · 句子听辨
+- g6t2-lw-049：听录音，选出相应的图片。（录音：horse） 图片：horse / cow / sheep / bird 答案：**horse**
+  - 解析：录音读的是 horse，意思是“马”。　来源：Module 3 · 单词听辨
+- g6t2-lw-050：听录音，选出相应的图片。（录音：kite） 图片：bird / kite / sun / flower 答案：**kite**
+  - 解析：录音读的是 kite，意思是“风筝”。　来源：Module 3 · 单词听辨
+- g6t2-lw-051：听录音，选出你听到的单词。（录音：everyone） 选项：every day / everything / everyone / someone 答案：**everyone**
+  - 解析：录音读的是 everyone，意思是“每人；大家”。注意和 every day、everything、someone 区分。　来源：Module 3 · 单词听辨
+- g6t2-lw-052：听录音，选出你听到的句子。（录音：The birds are singing.） 选项：The birds are flying. / The girls are singing. / The bird is singing. / The birds are singing. 答案：**The birds are singing.**
+  - 解析：录音读的是 The birds are singing. 意思是“鸟儿们在唱歌”。　来源：Module 3 · 句子听辨
+- g6t2-lw-053：听录音，选出相应的图片。（录音：sheep） 图片：sheep / cow / horse / rabbit 答案：**sheep**
+  - 解析：录音读的是 sheep，意思是“绵羊”。　来源：Module 3 · 单词听辨
+- g6t2-lw-054：听录音，选出相应的图片。（录音：tree） 图片：grass / tree / flower / sun 答案：**tree**
+  - 解析：录音读的是 tree，意思是“树”。　来源：Module 3 · 单词听辨
+- g6t2-lw-055：听录音，选出你听到的单词。（录音：blow） 选项：blue / slow / blow / bowl 答案：**blow**
+  - 解析：录音读的是 blow，意思是“吹；刮”。注意和 blue、slow、bowl 区分。　来源：Module 3 · 单词听辨
+- g6t2-lw-056：听录音，选出你听到的句子。（录音：The wind is blowing.） 选项：The wind is cold. / The kite is flying. / The wind was blowing. / The wind is blowing. 答案：**The wind is blowing.**
+  - 解析：录音读的是 The wind is blowing. 意思是“风在吹”。　来源：Module 3 · 句子听辨
+- g6t2-lw-057：听录音，选出相应的图片。（录音：grass） 图片：grass / tree / flower / cow 答案：**grass**
+  - 解析：录音读的是 grass，意思是“草”。　来源：Module 3 · 单词听辨
+- g6t2-lw-058：听录音，选出你听到的单词。（录音：photo） 选项：phone / photo / potato / hello 答案：**photo**
+  - 解析：录音读的是 photo，意思是“照片”。注意和 phone、potato、hello 区分。　来源：Module 3 · 单词听辨
+- g6t2-lw-059：听录音，选出你听到的句子。（录音：Everyone is happy.） 选项：Everyone is hungry. / Everyone was happy. / Everyone is happy. / Everybody is here. 答案：**Everyone is happy.**
+  - 解析：录音读的是 Everyone is happy. 意思是“大家都很开心”。　来源：Module 3 · 句子听辨
+- g6t2-lw-060：听录音，选出你听到的单词。（录音：drink） 选项：think / pink / drum / drink 答案：**drink**
+  - 解析：录音读的是 drink，意思是“喝”。注意和 think、pink、drum 区分。　来源：Module 3 · 单词听辨
+- g6t2-lw-061：听录音，选出相应的图片。（录音：balloon） 图片：balloon / kite / cake / present 答案：**balloon**
+  - 解析：录音读的是 balloon，意思是“气球”。　来源：Module 4 · 单词听辨
+- g6t2-lw-062：听录音，选出相应的图片。（录音：stairs） 图片：door / stairs / window / desk 答案：**stairs**
+  - 解析：录音读的是 stairs，意思是“楼梯”。　来源：Module 4 · 单词听辨
+- g6t2-lw-063：听录音，选出你听到的单词。（录音：fall） 选项：ball / tall / fall / full 答案：**fall**
+  - 解析：录音读的是 fall，意思是“落下；掉下”。注意和 ball、tall、full 区分。　来源：Module 4 · 单词听辨
+- g6t2-lw-064：听录音，选出你听到的句子。（录音：The balloons are flying away!） 选项：The balloons are flying high! / The birds are flying away! / The balloon is flying away! / The balloons are flying away! 答案：**The balloons are flying away!**
+  - 解析：录音读的是 The balloons are flying away! 意思是“气球飞走了”。考点：fly away 飞走。　来源：Module 4 · 句子听辨
+- g6t2-lw-065：听录音，选出相应的图片。（录音：cake） 图片：cake / balloon / present / apple 答案：**cake**
+  - 解析：录音读的是 cake，意思是“蛋糕”。　来源：Module 4 · 单词听辨
+- g6t2-lw-066：听录音，选出相应的图片。（录音：present） 图片：cake / present / balloon / bag 答案：**present**
+  - 解析：录音读的是 present，意思是“礼物”。　来源：Module 4 · 单词听辨
+- g6t2-lw-067：听录音，选出你听到的单词。（录音：stairs） 选项：stars / stays / stairs / chairs 答案：**stairs**
+  - 解析：录音读的是 stairs，意思是“楼梯”。注意和 stars、stays、chairs 区分。　来源：Module 4 · 单词听辨
+- g6t2-lw-068：听录音，选出你听到的句子。（录音：The apples are falling down the stairs.） 选项：The apples are falling off the tree. / The oranges are falling down the stairs. / The apple is falling down the stairs. / The apples are falling down the stairs. 答案：**The apples are falling down the stairs.**
+  - 解析：录音读的是 The apples are falling down the stairs. 意思是“苹果正滚下楼梯”。考点：fall down the stairs 从楼梯上掉下去。　来源：Module 4 · 句子听辨
+- g6t2-lw-069：听录音，选出相应的图片。（录音：apple） 图片：apple / banana / pear / cake 答案：**apple**
+  - 解析：录音读的是 apple，意思是“苹果”。　来源：Module 4 · 单词听辨
+- g6t2-lw-070：听录音，选出相应的图片。（录音：banana） 图片：apple / banana / pear / balloon 答案：**banana**
+  - 解析：录音读的是 banana，意思是“香蕉”。　来源：Module 4 · 单词听辨
+- g6t2-lw-071：听录音，选出你听到的单词。（录音：mess） 选项：miss / mouse / mess / much 答案：**mess**
+  - 解析：录音读的是 mess，意思是“杂乱”。注意和 miss、mouse、much 区分。　来源：Module 4 · 单词听辨
+- g6t2-lw-072：听录音，选出你听到的句子。（录音：What's happening?） 选项：What happened? / What's this? / What's the matter? / What's happening? 答案：**What's happening?**
+  - 解析：录音读的是 What's happening? 意思是“发生什么事了”。　来源：Module 4 · 句子听辨
+- g6t2-lw-073：听录音，选出相应的图片。（录音：pear） 图片：pear / apple / banana / present 答案：**pear**
+  - 解析：录音读的是 pear，意思是“梨”。　来源：Module 4 · 单词听辨
+- g6t2-lw-074：听录音，选出相应的图片。（录音：party） 图片：cake / party / kite / box 答案：**party**
+  - 解析：录音读的是 party，意思是“聚会”。　来源：Module 4 · 单词听辨
+- g6t2-lw-075：听录音，选出你听到的单词。（录音：happen） 选项：happy / open / happen / apple 答案：**happen**
+  - 解析：录音读的是 happen，意思是“发生”。注意和 happy、open、apple 区分。　来源：Module 4 · 单词听辨
+- g6t2-lw-076：听录音，选出你听到的句子。（录音：What a mess!） 选项：What a day! / What a pity! / What a nice dress! / What a mess! 答案：**What a mess!**
+  - 解析：录音读的是 What a mess! 意思是“真是一团糟”。　来源：Module 4 · 句子听辨
+- g6t2-lw-077：听录音，选出相应的图片。（录音：box） 图片：box / bag / cake / balloon 答案：**box**
+  - 解析：录音读的是 box，意思是“盒子”。　来源：Module 4 · 单词听辨
+- g6t2-lw-078：听录音，选出你听到的单词。（录音：laugh） 选项：late / laugh / last / leaf 答案：**laugh**
+  - 解析：录音读的是 laugh，意思是“笑”。注意和 late、last、leaf 区分。　来源：Module 4 · 单词听辨
+- g6t2-lw-079：听录音，选出你听到的句子。（录音：Who can help me?） 选项：Who can help him? / Who can see me? / Who can help me? / Can you help me? 答案：**Who can help me?**
+  - 解析：录音读的是 Who can help me? 意思是“谁能帮帮我”。　来源：Module 4 · 句子听辨
+- g6t2-lw-080：听录音，选出你听到的单词。（录音：catch） 选项：cat / match / cake / catch 答案：**catch**
+  - 解析：录音读的是 catch，意思是“接住；抓住”。注意和 cat、match、cake 区分。　来源：Module 4 · 单词听辨
+- g6t2-lw-081：听录音，选出相应的图片。（录音：suona） 图片：suona / drum / piano / guitar 答案：**suona**
+  - 解析：录音读的是 suona，意思是“唢呐”。　来源：Module 5 · 单词听辨
+- g6t2-lw-082：听录音，选出相应的图片。（录音：phone） 图片：TV / phone / light / bike 答案：**phone**
+  - 解析：录音读的是 phone，意思是“电话”。　来源：Module 5 · 单词听辨
+- g6t2-lw-083：听录音，选出你听到的单词。（录音：ring） 选项：rain / sing / ring / wing 答案：**ring**
+  - 解析：录音读的是 ring，意思是“（铃）响”。注意和 rain、sing、wing 区分。　来源：Module 5 · 单词听辨
+- g6t2-lw-084：听录音，选出你听到的句子。（录音：He is playing the suona, but the phone rings.） 选项：He is playing the drum, but the phone rings. / He is playing the suona, and the phone rings. / He is playing football, but it starts to rain. / He is playing the suona, but the phone rings. 答案：**He is playing the suona, but the phone rings.**
+  - 解析：录音读的是 He is playing the suona, but the phone rings. 意思是“他正在吹唢呐，可是电话响了”。考点：正在做某事 + but + 突然发生的事。　来源：Module 5 · 句子听辨
+- g6t2-lw-085：听录音，选出相应的图片。（录音：bike） 图片：bike / bus / car / phone 答案：**bike**
+  - 解析：录音读的是 bike，意思是“自行车”。　来源：Module 5 · 单词听辨
+- g6t2-lw-086：听录音，选出相应的图片。（录音：umbrella） 图片：hat / umbrella / bike / phone 答案：**umbrella**
+  - 解析：录音读的是 umbrella，意思是“雨伞”。　来源：Module 5 · 单词听辨
+- g6t2-lw-087：听录音，选出你听到的单词。（录音：start） 选项：star / stop / start / stand 答案：**start**
+  - 解析：录音读的是 start，意思是“开始”。注意和 star、stop、stand 区分。　来源：Module 5 · 单词听辨
+- g6t2-lw-088：听录音，选出你听到的句子。（录音：It starts to rain.） 选项：It starts to snow. / It stops raining. / It's going to rain. / It starts to rain. 答案：**It starts to rain.**
+  - 解析：录音读的是 It starts to rain. 意思是“开始下雨了”。考点：start to do 开始做某事。　来源：Module 5 · 句子听辨
+- g6t2-lw-089：听录音，选出相应的图片。（录音：drum） 图片：drum / piano / guitar / suona 答案：**drum**
+  - 解析：录音读的是 drum，意思是“鼓”。　来源：Module 5 · 单词听辨
+- g6t2-lw-090：听录音，选出相应的图片。（录音：piano） 图片：drum / piano / violin / guitar 答案：**piano**
+  - 解析：录音读的是 piano，意思是“钢琴”。　来源：Module 5 · 单词听辨
+- g6t2-lw-091：听录音，选出你听到的单词。（录音：rain） 选项：ring / run / rain / train 答案：**rain**
+  - 解析：录音读的是 rain，意思是“下雨”。注意和 ring、run、train 区分。　来源：Module 5 · 单词听辨
+- g6t2-lw-092：听录音，选出你听到的句子。（录音：He's riding his bike, but it starts to rain.） 选项：He's riding his horse, but it starts to rain. / He's riding his bike, and it starts to rain. / He rides his bike when it rains. / He's riding his bike, but it starts to rain. 答案：**He's riding his bike, but it starts to rain.**
+  - 解析：录音读的是 He's riding his bike, but it starts to rain. 意思是“他正在骑自行车，可是开始下雨了”。　来源：Module 5 · 句子听辨
+- g6t2-lw-093：听录音，选出相应的图片。（录音：guitar） 图片：guitar / violin / piano / drum 答案：**guitar**
+  - 解析：录音读的是 guitar，意思是“吉他”。　来源：Module 5 · 单词听辨
+- g6t2-lw-094：听录音，选出相应的图片。（录音：TV） 图片：phone / TV / light / computer 答案：**TV**
+  - 解析：录音读的是 TV，意思是“电视”。　来源：Module 5 · 单词听辨
+- g6t2-lw-095：听录音，选出你听到的单词。（录音：ride） 选项：rice / read / ride / write 答案：**ride**
+  - 解析：录音读的是 ride，意思是“骑”。注意和 rice、read、write 区分。　来源：Module 5 · 单词听辨
+- g6t2-lw-096：听录音，选出你听到的句子。（录音：Please answer the phone.） 选项：Please answer the question. / Please call me. / Please turn off the phone. / Please answer the phone. 答案：**Please answer the phone.**
+  - 解析：录音读的是 Please answer the phone. 意思是“请接一下电话”。　来源：Module 5 · 句子听辨
+- g6t2-lw-097：听录音，选出相应的图片。（录音：light） 图片：light / TV / phone / sun 答案：**light**
+  - 解析：录音读的是 light，意思是“灯”。　来源：Module 5 · 单词听辨
+- g6t2-lw-098：听录音，选出你听到的单词。（录音：loudly） 选项：lovely / loudly / slowly / cloudy 答案：**loudly**
+  - 解析：录音读的是 loudly，意思是“大声地”。注意和 lovely、slowly、cloudy 区分。　来源：Module 5 · 单词听辨
+- g6t2-lw-099：听录音，选出你听到的句子。（录音：Don't worry.） 选项：Don't hurry. / Don't run. / Don't worry. / Don't cry. 答案：**Don't worry.**
+  - 解析：录音读的是 Don't worry. 意思是“别担心”。　来源：Module 5 · 句子听辨
+- g6t2-lw-100：听录音，选出你听到的单词。（录音：play） 选项：please / plane / place / play 答案：**play**
+  - 解析：录音读的是 play，意思是“演奏；玩”。注意和 please、plane、place 区分。　来源：Module 5 · 单词听辨
+- g6t2-lw-101：听录音，选出相应的图片。（录音：card） 图片：card / present / cake / letter 答案：**card**
+  - 解析：录音读的是 card，意思是“卡片”。　来源：Module 6 · 单词听辨
+- g6t2-lw-102：听录音，选出相应的图片。（录音：spaceship） 图片：plane / spaceship / star / moon 答案：**spaceship**
+  - 解析：录音读的是 spaceship，意思是“宇宙飞船”。　来源：Module 6 · 单词听辨
+- g6t2-lw-103：听录音，选出你听到的单词。（录音：yesterday） 选项：today / Tuesday / yesterday / yes 答案：**yesterday**
+  - 解析：录音读的是 yesterday，意思是“昨天”。注意和 today、Tuesday、yes 区分。　来源：Module 6 · 单词听辨
+- g6t2-lw-104：听录音，选出你听到的句子。（录音：It was Sam's birthday yesterday.） 选项：It is Sam's birthday today. / It was Sam's birthday last week. / It was Amy's birthday yesterday. / It was Sam's birthday yesterday. 答案：**It was Sam's birthday yesterday.**
+  - 解析：录音读的是 It was Sam's birthday yesterday. 意思是“昨天是萨姆的生日”。考点：was 是 is 的过去式。　来源：Module 6 · 句子听辨
+- g6t2-lw-105：听录音，选出相应的图片。（录音：astronaut） 图片：astronaut / doctor / teacher / spaceship 答案：**astronaut**
+  - 解析：录音读的是 astronaut，意思是“航天员”。　来源：Module 6 · 单词听辨
+- g6t2-lw-106：听录音，选出相应的图片。（录音：moon） 图片：star / moon / sun / Earth 答案：**moon**
+  - 解析：录音读的是 moon，意思是“月亮”。　来源：Module 6 · 单词听辨
+- g6t2-lw-107：听录音，选出你听到的单词。（录音：spaceship） 选项：space / sheep / spaceship / ship 答案：**spaceship**
+  - 解析：录音读的是 spaceship，意思是“宇宙飞船”。注意和 space、sheep、ship 区分。　来源：Module 6 · 单词听辨
+- g6t2-lw-108：听录音，选出你听到的句子。（录音：This is a model of a spaceship.） 选项：This is a model of a plane. / This is a photo of a spaceship. / That is a model of a ship. / This is a model of a spaceship. 答案：**This is a model of a spaceship.**
+  - 解析：录音读的是 This is a model of a spaceship. 意思是“这是一个宇宙飞船模型”。　来源：Module 6 · 句子听辨
+- g6t2-lw-109：听录音，选出相应的图片。（录音：star） 图片：star / moon / sun / spaceship 答案：**star**
+  - 解析：录音读的是 star，意思是“星星”。　来源：Module 6 · 单词听辨
+- g6t2-lw-110：听录音，选出相应的图片。（录音：Earth） 图片：moon / Earth / star / sun 答案：**Earth**
+  - 解析：录音读的是 Earth，意思是“地球”。　来源：Module 6 · 单词听辨
+- g6t2-lw-111：听录音，选出你听到的单词。（录音：name） 选项：nine / game / name / same 答案：**name**
+  - 解析：录音读的是 name，意思是“名字”。注意和 nine、game、same 区分。　来源：Module 6 · 单词听辨
+- g6t2-lw-112：听录音，选出你听到的句子。（录音：How old was he?） 选项：How old is he? / How tall was he? / How old were they? / How old was he? 答案：**How old was he?**
+  - 解析：录音读的是 How old was he? 意思是“他（那时）多大”。　来源：Module 6 · 句子听辨
+- g6t2-lw-113：听录音，选出相应的图片。（录音：chocolate） 图片：chocolate / cake / sweets / ice cream 答案：**chocolate**
+  - 解析：录音读的是 chocolate，意思是“巧克力”。　来源：Module 6 · 单词听辨
+- g6t2-lw-114：听录音，选出相应的图片。（录音：plane） 图片：spaceship / plane / bike / bus 答案：**plane**
+  - 解析：录音读的是 plane，意思是“飞机”。　来源：Module 6 · 单词听辨
+- g6t2-lw-115：听录音，选出你听到的单词。（录音：first） 选项：fast / fish / first / last 答案：**first**
+  - 解析：录音读的是 first，意思是“第一”。注意和 fast、fish、last 区分。　来源：Module 6 · 单词听辨
+- g6t2-lw-116：听录音，选出你听到的句子。（录音：He was twelve years old.） 选项：He is twelve years old. / He was eleven years old. / She was twelve years old. / He was twelve years old. 答案：**He was twelve years old.**
+  - 解析：录音读的是 He was twelve years old. 意思是“他（那时）十二岁”。　来源：Module 6 · 句子听辨
+- g6t2-lw-117：听录音，选出相应的图片。（录音：sweets） 图片：sweets / chocolate / cake / ice cream 答案：**sweets**
+  - 解析：录音读的是 sweets，意思是“糖果”。　来源：Module 6 · 单词听辨
+- g6t2-lw-118：听录音，选出你听到的单词。（录音：model） 选项：middle / model / mother / mouth 答案：**model**
+  - 解析：录音读的是 model，意思是“模型”。注意和 middle、mother、mouth 区分。　来源：Module 6 · 单词听辨
+- g6t2-lw-119：听录音，选出你听到的句子。（录音：Were you at home yesterday?） 选项：Were you at school yesterday? / Are you at home today? / Were you at home yesterday? / Was he at home yesterday? 答案：**Were you at home yesterday?**
+  - 解析：录音读的是 Were you at home yesterday? 意思是“你昨天在家吗”。考点：you、we、they 的过去式用 were。　来源：Module 6 · 句子听辨
+- g6t2-lw-120：听录音，选出你听到的单词。（录音：were） 选项：where / wear / was / were 答案：**were**
+  - 解析：录音读的是 were，意思是“是（were 用于 you、we、they）”。注意和 where、wear、was 区分。　来源：Module 6 · 单词听辨
+- g6t2-lw-121：听录音，选出相应的图片。（录音：video） 图片：video / camera / TV / computer 答案：**video**
+  - 解析：录音读的是 video，意思是“视频”。　来源：Module 7 · 单词听辨
+- g6t2-lw-122：听录音，选出相应的图片。（录音：computer） 图片：TV / computer / phone / video 答案：**computer**
+  - 解析：录音读的是 computer，意思是“电脑”。　来源：Module 7 · 单词听辨
+- g6t2-lw-123：听录音，选出你听到的单词。（录音：spent） 选项：sent / spoon / spent / speak 答案：**spent**
+  - 解析：录音读的是 spent，意思是“花费（spend 的过去式）”。注意和 sent、spoon、speak 区分。　来源：Module 7 · 单词听辨
+- g6t2-lw-124：听录音，选出你听到的句子。（录音：He spent about twenty-one hours in space.） 选项：He spent about twenty hours in space. / He spent about twenty-one days in space. / He spent about twenty-one hours at home. / He spent about twenty-one hours in space. 答案：**He spent about twenty-one hours in space.**
+  - 解析：录音读的是 He spent about twenty-one hours in space. 意思是“他在太空中度过了大约二十一个小时”。考点：spent 是 spend 的过去式。　来源：Module 7 · 句子听辨
+- g6t2-lw-125：听录音，选出相应的图片。（录音：letter） 图片：letter / card / book / video 答案：**letter**
+  - 解析：录音读的是 letter，意思是“信”。　来源：Module 7 · 单词听辨
+- g6t2-lw-126：听录音，选出相应的图片。（录音：hear） 图片：see / hear / write / read 答案：**hear**
+  - 解析：录音读的是 hear，意思是“听见”。　来源：Module 7 · 单词听辨
+- g6t2-lw-127：听录音，选出你听到的单词。（录音：hour） 选项：house / flower / hour / hot 答案：**hour**
+  - 解析：录音读的是 hour，意思是“小时”。注意和 house、flower、hot 区分。　来源：Module 7 · 单词听辨
+- g6t2-lw-128：听录音，选出你听到的句子。（录音：She couldn't see or hear.） 选项：She couldn't sing or dance. / She could see and hear. / He couldn't see or hear. / She couldn't see or hear. 答案：**She couldn't see or hear.**
+  - 解析：录音读的是 She couldn't see or hear. 意思是“她看不见也听不见”。考点：couldn't = could not，过去不能。　来源：Module 7 · 句子听辨
+- g6t2-lw-129：听录音，选出相应的图片。（录音：see） 图片：see / hear / write / read 答案：**see**
+  - 解析：录音读的是 see，意思是“看见”。　来源：Module 7 · 单词听辨
+- g6t2-lw-130：听录音，选出相应的图片。（录音：write） 图片：read / write / see / hear 答案：**write**
+  - 解析：录音读的是 write，意思是“写”。　来源：Module 7 · 单词听辨
+- g6t2-lw-131：听录音，选出你听到的单词。（录音：space） 选项：place / face / space / speak 答案：**space**
+  - 解析：录音读的是 space，意思是“太空”。注意和 place、face、speak 区分。　来源：Module 7 · 单词听辨
+- g6t2-lw-132：听录音，选出你听到的句子。（录音：He made a video in space.） 选项：He watched a video in space. / He made a video at school. / He made a model in space. / He made a video in space. 答案：**He made a video in space.**
+  - 解析：录音读的是 He made a video in space. 意思是“他在太空中拍了一段视频”。考点：made 是 make 的过去式。　来源：Module 7 · 句子听辨
+- g6t2-lw-133：听录音，选出相应的图片。（录音：read） 图片：read / write / letter / hear 答案：**read**
+  - 解析：录音读的是 read，意思是“读”。　来源：Module 7 · 单词听辨
+- g6t2-lw-134：听录音，选出相应的图片。（录音：Earth） 图片：moon / Earth / star / spaceship 答案：**Earth**
+  - 解析：录音读的是 Earth，意思是“地球”。　来源：Module 7 · 单词听辨
+- g6t2-lw-135：听录音，选出你听到的单词。（录音：about） 选项：above / around / about / again 答案：**about**
+  - 解析：录音读的是 about，意思是“大约”。注意和 above、around、again 区分。　来源：Module 7 · 单词听辨
+- g6t2-lw-136：听录音，选出你听到的句子。（录音：She learned to read and write.） 选项：She learned to sing and dance. / She liked to read and write. / He learned to read and write. / She learned to read and write. 答案：**She learned to read and write.**
+  - 解析：录音读的是 She learned to read and write. 意思是“她学会了读和写”。　来源：Module 7 · 句子听辨
+- g6t2-lw-137：听录音，选出相应的图片。（录音：teacher） 图片：teacher / doctor / farmer / astronaut 答案：**teacher**
+  - 解析：录音读的是 teacher，意思是“老师”。　来源：Module 7 · 单词听辨
+- g6t2-lw-138：听录音，选出你听到的单词。（录音：could） 选项：cold / could / would / good 答案：**could**
+  - 解析：录音读的是 could，意思是“能（can 的过去式）”。注意和 cold、would、good 区分。　来源：Module 7 · 单词听辨
+- g6t2-lw-139：听录音，选出你听到的句子。（录音：He flew around the Earth.） 选项：He flew to the moon. / He walked around the lake. / He flew around the Earth. / He drove around the city. 答案：**He flew around the Earth.**
+  - 解析：录音读的是 He flew around the Earth. 意思是“他绕着地球飞行”。考点：flew 是 fly 的过去式。　来源：Module 7 · 句子听辨
+- g6t2-lw-140：听录音，选出你听到的单词。（录音：learn） 选项：lunch / turn / leave / learn 答案：**learn**
+  - 解析：录音读的是 learn，意思是“学习”。注意和 lunch、turn、leave 区分。　来源：Module 7 · 单词听辨
+- g6t2-lw-141：听录音，选出相应的图片。（录音：cup） 图片：cup / hat / cap / box 答案：**cup**
+  - 解析：录音读的是 cup，意思是“杯子”。　来源：Module 8 · 单词听辨
+- g6t2-lw-142：听录音，选出相应的图片。（录音：hat） 图片：cap / hat / coat / scarf 答案：**hat**
+  - 解析：录音读的是 hat，意思是“帽子”。　来源：Module 8 · 单词听辨
+- g6t2-lw-143：听录音，选出你听到的单词。（录音：why） 选项：white / what / why / way 答案：**why**
+  - 解析：录音读的是 why，意思是“为什么”。注意和 white、what、way 区分。　来源：Module 8 · 单词听辨
+- g6t2-lw-144：听录音，选出你听到的句子。（录音：Why do you have cups on your heads?） 选项：Why do you have hats on your heads? / Why do you have cups in your hands? / Why does he have a cup on his head? / Why do you have cups on your heads? 答案：**Why do you have cups on your heads?**
+  - 解析：录音读的是 Why do you have cups on your heads? 意思是“你们为什么头上顶着杯子”。考点：Why 问原因，回答用 Because …　来源：Module 8 · 句子听辨
+- g6t2-lw-145：听录音，选出相应的图片。（录音：cap） 图片：cap / hat / T-shirt / gloves 答案：**cap**
+  - 解析：录音读的是 cap，意思是“鸭舌帽”。　来源：Module 8 · 单词听辨
+- g6t2-lw-146：听录音，选出相应的图片。（录音：coat） 图片：T-shirt / coat / scarf / shorts 答案：**coat**
+  - 解析：录音读的是 coat，意思是“外套”。　来源：Module 8 · 单词听辨
+- g6t2-lw-147：听录音，选出你听到的单词。（录音：because） 选项：before / become / because / box 答案：**because**
+  - 解析：录音读的是 because，意思是“因为”。注意和 before、become、box 区分。　来源：Module 8 · 单词听辨
+- g6t2-lw-148：听录音，选出你听到的句子。（录音：Why are you wearing a hat?） 选项：Why are you wearing a coat? / Are you wearing a hat? / Why is she wearing a hat? / Why are you wearing a hat? 答案：**Why are you wearing a hat?**
+  - 解析：录音读的是 Why are you wearing a hat? 意思是“你为什么戴着帽子”。　来源：Module 8 · 句子听辨
+- g6t2-lw-149：听录音，选出相应的图片。（录音：scarf） 图片：scarf / gloves / coat / hat 答案：**scarf**
+  - 解析：录音读的是 scarf，意思是“围巾”。　来源：Module 8 · 单词听辨
+- g6t2-lw-150：听录音，选出相应的图片。（录音：gloves） 图片：scarf / gloves / cap / boots 答案：**gloves**
+  - 解析：录音读的是 gloves，意思是“手套”。　来源：Module 8 · 单词听辨
+- g6t2-lw-151：听录音，选出你听到的单词。（录音：head） 选项：hat / bed / head / hand 答案：**head**
+  - 解析：录音读的是 head，意思是“头”。注意和 hat、bed、hand 区分。　来源：Module 8 · 单词听辨
+- g6t2-lw-152：听录音，选出你听到的句子。（录音：Because it's sunny.） 选项：Because it's rainy. / Because it's Sunday. / Because it's windy. / Because it's sunny. 答案：**Because it's sunny.**
+  - 解析：录音读的是 Because it's sunny. 意思是“因为天气晴朗”。考点：注意 sunny 和 Sunday 读音不同。　来源：Module 8 · 句子听辨
+- g6t2-lw-153：听录音，选出相应的图片。（录音：sunglasses） 图片：sunglasses / hat / cap / cup 答案：**sunglasses**
+  - 解析：录音读的是 sunglasses，意思是“太阳镜”。　来源：Module 8 · 单词听辨
+- g6t2-lw-154：听录音，选出相应的图片。（录音：T-shirt） 图片：coat / T-shirt / shorts / cap 答案：**T-shirt**
+  - 解析：录音读的是 T-shirt，意思是“T恤衫”。　来源：Module 8 · 单词听辨
+- g6t2-lw-155：听录音，选出你听到的单词。（录音：funny） 选项：money / sunny / funny / honey 答案：**funny**
+  - 解析：录音读的是 funny，意思是“好笑的”。注意和 money、sunny、honey 区分。　来源：Module 8 · 单词听辨
+- g6t2-lw-156：听录音，选出你听到的句子。（录音：We're playing a game.） 选项：We're playing football. / We were playing a game. / They're playing a game. / We're playing a game. 答案：**We're playing a game.**
+  - 解析：录音读的是 We're playing a game. 意思是“我们在玩游戏”。　来源：Module 8 · 句子听辨
+- g6t2-lw-157：听录音，选出相应的图片。（录音：shorts） 图片：shorts / T-shirt / coat / boots 答案：**shorts**
+  - 解析：录音读的是 shorts，意思是“短裤”。　来源：Module 8 · 单词听辨
+- g6t2-lw-158：听录音，选出你听到的单词。（录音：wear） 选项：we / wear / wet / year 答案：**wear**
+  - 解析：录音读的是 wear，意思是“穿；戴”。注意和 we、wet、year 区分。　来源：Module 8 · 单词听辨
+- g6t2-lw-159：听录音，选出你听到的句子。（录音：Why are you laughing?） 选项：Why are you crying? / Why are you late? / Why are you laughing? / Why is he laughing? 答案：**Why are you laughing?**
+  - 解析：录音读的是 Why are you laughing? 意思是“你为什么在笑”。　来源：Module 8 · 句子听辨
+- g6t2-lw-160：听录音，选出你听到的单词。（录音：game） 选项：name / came / green / game 答案：**game**
+  - 解析：录音读的是 game，意思是“游戏”。注意和 name、came、green 区分。　来源：Module 8 · 单词听辨
+- g6t2-lw-161：听录音，选出相应的图片。（录音：card） 图片：card / letter / present / flower 答案：**card**
+  - 解析：录音读的是 card，意思是“卡片”。　来源：Module 9 · 单词听辨
+- g6t2-lw-162：听录音，选出相应的图片。（录音：present） 图片：card / present / cake / box 答案：**present**
+  - 解析：录音读的是 present，意思是“礼物”。　来源：Module 9 · 单词听辨
+- g6t2-lw-163：听录音，选出你听到的单词。（录音：wish） 选项：fish / watch / wish / wash 答案：**wish**
+  - 解析：录音读的是 wish，意思是“祝愿”。注意和 fish、watch、wash 区分。　来源：Module 9 · 单词听辨
+- g6t2-lw-164：听录音，选出你听到的句子。（录音：Best wishes to you!） 选项：Best wishes to her! / Good luck to you! / Happy birthday to you! / Best wishes to you! 答案：**Best wishes to you!**
+  - 解析：录音读的是 Best wishes to you! 意思是“祝你一切顺利”。　来源：Module 9 · 句子听辨
+- g6t2-lw-165：听录音，选出相应的图片。（录音：flower） 图片：flower / tree / grass / card 答案：**flower**
+  - 解析：录音读的是 flower，意思是“花”。　来源：Module 9 · 单词听辨
+- g6t2-lw-166：听录音，选出相应的图片。（录音：teacher） 图片：doctor / teacher / farmer / astronaut 答案：**teacher**
+  - 解析：录音读的是 teacher，意思是“老师”。　来源：Module 9 · 单词听辨
+- g6t2-lw-167：听录音，选出你听到的单词。（录音：happiness） 选项：happy / hungry / happiness / heavy 答案：**happiness**
+  - 解析：录音读的是 happiness，意思是“幸福”。注意和 happy、hungry、heavy 区分。　来源：Module 9 · 单词听辨
+- g6t2-lw-168：听录音，选出你听到的句子。（录音：Wishing you happiness every day.） 选项：Wishing you good luck every day. / Wishing you happiness every year. / Wishing you a happy new year. / Wishing you happiness every day. 答案：**Wishing you happiness every day.**
+  - 解析：录音读的是 Wishing you happiness every day. 意思是“祝你每天幸福”。　来源：Module 9 · 句子听辨
+- g6t2-lw-169：听录音，选出相应的图片。（录音：school） 图片：school / hospital / shop / home 答案：**school**
+  - 解析：录音读的是 school，意思是“学校”。　来源：Module 9 · 单词听辨
+- g6t2-lw-170：听录音，选出相应的图片。（录音：photo） 图片：camera / photo / card / letter 答案：**photo**
+  - 解析：录音读的是 photo，意思是“照片”。　来源：Module 9 · 单词听辨
+- g6t2-lw-171：听录音，选出你听到的单词。（录音：luck） 选项：look / lunch / luck / lock 答案：**luck**
+  - 解析：录音读的是 luck，意思是“运气”。注意和 look、lunch、lock 区分。　来源：Module 9 · 单词听辨
+- g6t2-lw-172：听录音，选出你听到的句子。（录音：I'll miss you.） 选项：I'll meet you. / I miss you. / I'll call you. / I'll miss you. 答案：**I'll miss you.**
+  - 解析：录音读的是 I'll miss you. 意思是“我会想念你的”。考点：I'll = I will。　来源：Module 9 · 句子听辨
+- g6t2-lw-173：听录音，选出相应的图片。（录音：camera） 图片：camera / photo / phone / computer 答案：**camera**
+  - 解析：录音读的是 camera，意思是“照相机”。　来源：Module 9 · 单词听辨
+- g6t2-lw-174：听录音，选出相应的图片。（录音：happy） 图片：sad / happy / angry / tired 答案：**happy**
+  - 解析：录音读的是 happy，意思是“高兴的”。　来源：Module 9 · 单词听辨
+- g6t2-lw-175：听录音，选出你听到的单词。（录音：miss） 选项：mess / mix / miss / kiss 答案：**miss**
+  - 解析：录音读的是 miss，意思是“想念”。注意和 mess、mix、kiss 区分。　来源：Module 9 · 单词听辨
+- g6t2-lw-176：听录音，选出你听到的句子。（录音：Good luck!） 选项：Good night! / Good job! / Look out! / Good luck! 答案：**Good luck!**
+  - 解析：录音读的是 Good luck! 意思是“祝你好运”。　来源：Module 9 · 句子听辨
+- g6t2-lw-177：听录音，选出相应的图片。（录音：sad） 图片：sad / happy / angry / tired 答案：**sad**
+  - 解析：录音读的是 sad，意思是“难过的”。　来源：Module 9 · 单词听辨
+- g6t2-lw-178：听录音，选出你听到的单词。（录音：future） 选项：few / future / fruit / funny 答案：**future**
+  - 解析：录音读的是 future，意思是“将来”。注意和 few、fruit、funny 区分。　来源：Module 9 · 单词听辨
+- g6t2-lw-179：听录音，选出你听到的句子。（录音：Thank you for your help.） 选项：Thank you for your card. / Thanks for your help. / Thank you for your help. / Thank you for your present. 答案：**Thank you for your help.**
+  - 解析：录音读的是 Thank you for your help. 意思是“谢谢你的帮助”。　来源：Module 9 · 句子听辨
+- g6t2-lw-180：听录音，选出你听到的单词。（录音：remember） 选项：December / number / November / remember 答案：**remember**
+  - 解析：录音读的是 remember，意思是“记得”。注意和 December、number、November 区分。　来源：Module 9 · 单词听辨
+- g6t2-lw-181：听录音，选出相应的图片。（录音：computer） 图片：computer / TV / phone / video 答案：**computer**
+  - 解析：录音读的是 computer，意思是“电脑”。　来源：Module 10 · 单词听辨
+- g6t2-lw-182：听录音，选出相应的图片。（录音：science） 图片：maths / science / art / music 答案：**science**
+  - 解析：录音读的是 science，意思是“科学”。　来源：Module 10 · 单词听辨
+- g6t2-lw-183：听录音，选出你听到的单词。（录音：middle） 选项：model / little / middle / needle 答案：**middle**
+  - 解析：录音读的是 middle，意思是“中间的”。注意和 model、little、needle 区分。　来源：Module 10 · 单词听辨
+- g6t2-lw-184：听录音，选出你听到的句子。（录音：We're going to different schools.） 选项：We're going to the same school. / We're going to different shops. / We went to different schools. / We're going to different schools. 答案：**We're going to different schools.**
+  - 解析：录音读的是 We're going to different schools. 意思是“我们要去不同的学校了”。　来源：Module 10 · 句子听辨
+- g6t2-lw-185：听录音，选出相应的图片。（录音：art） 图片：art / music / science / PE 答案：**art**
+  - 解析：录音读的是 art，意思是“美术”。　来源：Module 10 · 单词听辨
+- g6t2-lw-186：听录音，选出相应的图片。（录音：music） 图片：art / music / PE / maths 答案：**music**
+  - 解析：录音读的是 music，意思是“音乐”。　来源：Module 10 · 单词听辨
+- g6t2-lw-187：听录音，选出你听到的单词。（录音：different） 选项：difficult / dinner / different / delicious 答案：**different**
+  - 解析：录音读的是 different，意思是“不同的”。注意和 difficult、dinner、delicious 区分。　来源：Module 10 · 单词听辨
+- g6t2-lw-188：听录音，选出你听到的句子。（录音：What are you going to study?） 选项：What are you going to do? / What are you going to buy? / What did you study? / What are you going to study? 答案：**What are you going to study?**
+  - 解析：录音读的是 What are you going to study? 意思是“你打算学习什么”。考点：be going to 表示打算做某事。　来源：Module 10 · 句子听辨
+- g6t2-lw-189：听录音，选出相应的图片。（录音：maths） 图片：maths / science / art / history 答案：**maths**
+  - 解析：录音读的是 maths，意思是“数学”。　来源：Module 10 · 单词听辨
+- g6t2-lw-190：听录音，选出相应的图片。（录音：PE） 图片：music / PE / art / science 答案：**PE**
+  - 解析：录音读的是 PE，意思是“体育”。　来源：Module 10 · 单词听辨
+- g6t2-lw-191：听录音，选出你听到的单词。（录音：study） 选项：student / sunny / study / story 答案：**study**
+  - 解析：录音读的是 study，意思是“学习”。注意和 student、sunny、story 区分。　来源：Module 10 · 单词听辨
+- g6t2-lw-192：听录音，选出你听到的句子。（录音：I'm going to study science.） 选项：I'm going to study history. / I'm going to teach science. / I'm going to study Chinese. / I'm going to study science. 答案：**I'm going to study science.**
+  - 解析：录音读的是 I'm going to study science. 意思是“我打算学习科学”。　来源：Module 10 · 句子听辨
+- g6t2-lw-193：听录音，选出相应的图片。（录音：history） 图片：history / maths / art / map 答案：**history**
+  - 解析：录音读的是 history，意思是“历史”。　来源：Module 10 · 单词听辨
+- g6t2-lw-194：听录音，选出相应的图片。（录音：map） 图片：history / map / science / computer 答案：**map**
+  - 解析：录音读的是 map，意思是“地图”。　来源：Module 10 · 单词听辨
+- g6t2-lw-195：听录音，选出你听到的单词。（录音：history） 选项：story / his / history / sister 答案：**history**
+  - 解析：录音读的是 history，意思是“历史”。注意和 story、his、sister 区分。　来源：Module 10 · 单词听辨
+- g6t2-lw-196：听录音，选出你听到的句子。（录音：I'm going to go to middle school.） 选项：I'm going to go to the zoo. / I went to middle school. / I'm going to a big school. / I'm going to go to middle school. 答案：**I'm going to go to middle school.**
+  - 解析：录音读的是 I'm going to go to middle school. 意思是“我要去上中学了”。　来源：Module 10 · 句子听辨
+- g6t2-lw-197：听录音，选出相应的图片。（录音：doctor） 图片：doctor / teacher / farmer / astronaut 答案：**doctor**
+  - 解析：录音读的是 doctor，意思是“医生”。　来源：Module 10 · 单词听辨
+- g6t2-lw-198：听录音，选出你听到的单词。（录音：science） 选项：scientist / science / sister / seven 答案：**science**
+  - 解析：录音读的是 science，意思是“科学”。注意和 scientist、sister、seven 区分。　来源：Module 10 · 单词听辨
+- g6t2-lw-199：听录音，选出你听到的句子。（录音：We will always be friends.） 选项：We will always be happy. / We were always friends. / We will always be friends. / We will always help you. 答案：**We will always be friends.**
+  - 解析：录音读的是 We will always be friends. 意思是“我们会永远是朋友”。　来源：Module 10 · 句子听辨
+- g6t2-lw-200：听录音，选出你听到的单词。（录音：together） 选项：tomorrow / weather / teacher / together 答案：**together**
+  - 解析：录音读的是 together，意思是“一起”。注意和 tomorrow、weather、teacher 区分。　来源：Module 10 · 单词听辨

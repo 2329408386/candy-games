@@ -1,0 +1,3791 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据四年级下册各单元核心单词和句型自编，非教材原题。", "每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "先听录音（可以点“再听一遍”），再选出答案并提交。",
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 People at work · 职业",
+   "U2": "Unit 2 How do you feel today? · 感受",
+   "U3": "Unit 3 Everyone's got talent! · 才艺",
+   "U4": "Unit 4 Plant life · 植物",
+   "U5": "Unit 5 School activities · 校园活动",
+   "U6": "Unit 6 Cool clothes · 服装"
+  }
+ },
+ "questions": [
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-doctor.c6963417.mp3",
+   "audioText": "doctor",
+   "options": ["doctor", "police officer", "cook", "writer"],
+   "answer": "doctor",
+   "explanation": "录音读的是 doctor，意思是“医生”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-001"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-nurse.a8bea1cd.mp3",
+   "audioText": "nurse",
+   "options": ["police officer", "nurse", "scientist", "cook"],
+   "answer": "nurse",
+   "explanation": "录音读的是 nurse，意思是“护士”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-002"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-fireman.f2bca24c.mp3",
+   "audioText": "fireman",
+   "options": ["painter", "worker", "fireman", "doctor"],
+   "answer": "fireman",
+   "explanation": "录音读的是 fireman，意思是“消防员”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-003"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-farmer.57018478.mp3",
+   "audioText": "farmer",
+   "options": ["taxi", "bee", "cook", "farmer"],
+   "answer": "farmer",
+   "explanation": "录音读的是 farmer，意思是“农民”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-004"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cook.fbfe48c5.mp3",
+   "audioText": "cook",
+   "options": ["cook", "fireman", "scientist", "nurse"],
+   "answer": "cook",
+   "explanation": "录音读的是 cook，意思是“厨师”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-005"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-police-officer.42cc0598.mp3",
+   "audioText": "police officer",
+   "options": ["fireman", "police officer", "taxi", "worker"],
+   "answer": "police officer",
+   "explanation": "录音读的是 police officer，意思是“警察”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-006"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-painter.e4034254.mp3",
+   "audioText": "painter",
+   "options": ["worker", "doctor", "painter", "writer"],
+   "answer": "painter",
+   "explanation": "录音读的是 painter，意思是“画家”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-007"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-scientist.68de656c.mp3",
+   "audioText": "scientist",
+   "options": ["worker", "doctor", "bee", "scientist"],
+   "answer": "scientist",
+   "explanation": "录音读的是 scientist，意思是“科学家”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-008"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-worker.1e2256fc.mp3",
+   "audioText": "worker",
+   "options": ["worker", "taxi", "fireman", "bee"],
+   "answer": "worker",
+   "explanation": "录音读的是 worker，意思是“工人”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-009"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-writer.3006daa3.mp3",
+   "audioText": "writer",
+   "options": ["doctor", "writer", "painter", "fireman"],
+   "answer": "writer",
+   "explanation": "录音读的是 writer，意思是“作家”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-010"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-taxi.19973889.mp3",
+   "audioText": "taxi",
+   "options": ["worker", "scientist", "taxi", "doctor"],
+   "answer": "taxi",
+   "explanation": "录音读的是 taxi，意思是“出租车”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-011"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bee.13ace69c.mp3",
+   "audioText": "bee",
+   "options": ["worker", "taxi", "fireman", "bee"],
+   "answer": "bee",
+   "explanation": "录音读的是 bee，意思是“蜜蜂”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-012"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-doctor.c6963417.mp3",
+   "audioText": "doctor",
+   "options": ["doctor", "dog", "driver", "door"],
+   "answer": "doctor",
+   "explanation": "录音读的是 doctor，意思是“医生”。注意和 dog、driver、door 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-013"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-nurse.a8bea1cd.mp3",
+   "audioText": "nurse",
+   "options": ["horse", "nurse", "nose", "nine"],
+   "answer": "nurse",
+   "explanation": "录音读的是 nurse，意思是“护士”。注意和 horse、nose、nine 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-014"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-farmer.57018478.mp3",
+   "audioText": "farmer",
+   "options": ["fireman", "father", "farmer", "family"],
+   "answer": "farmer",
+   "explanation": "录音读的是 farmer，意思是“农民”。注意和 fireman、father、family 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-015"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-fireman.f2bca24c.mp3",
+   "audioText": "fireman",
+   "options": ["fine", "farmer", "five", "fireman"],
+   "answer": "fireman",
+   "explanation": "录音读的是 fireman，意思是“消防员”。注意和 fine、farmer、five 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-016"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cook.fbfe48c5.mp3",
+   "audioText": "cook",
+   "options": ["cook", "book", "cake", "look"],
+   "answer": "cook",
+   "explanation": "录音读的是 cook，意思是“厨师”。注意和 book、cake、look 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-017"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-driver.1dc7d738.mp3",
+   "audioText": "driver",
+   "options": ["doctor", "driver", "river", "dinner"],
+   "answer": "driver",
+   "explanation": "录音读的是 driver，意思是“司机”。注意和 doctor、river、dinner 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-018"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-scientist.68de656c.mp3",
+   "audioText": "scientist",
+   "options": ["seven", "sister", "scientist", "science"],
+   "answer": "scientist",
+   "explanation": "录音读的是 scientist，意思是“科学家”。注意和 seven、sister、science 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-019"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-writer.3006daa3.mp3",
+   "audioText": "writer",
+   "options": ["water", "winter", "white", "writer"],
+   "answer": "writer",
+   "explanation": "录音读的是 writer，意思是“作家”。注意和 water、winter、white 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-020"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-postman.681cb233.mp3",
+   "audioText": "postman",
+   "options": ["postman", "police", "fireman", "pencil"],
+   "answer": "postman",
+   "explanation": "录音读的是 postman，意思是“邮递员”。注意和 police、fireman、pencil 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-021"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-night.5474a9cd.mp3",
+   "audioText": "night",
+   "options": ["nice", "night", "nine", "light"],
+   "answer": "night",
+   "explanation": "录音读的是 night，意思是“夜晚”。注意和 nice、nine、light 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心单词：doctor、nurse、fireman、farmer、cook、police officer、driver、painter、scientist、writer、worker、postman、night。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-022"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-does-he-do.c6bbce32.mp3",
+   "audioText": "What does he do?",
+   "options": ["What does she do?", "Where does he work?", "What does he do?", "What do you do?"],
+   "answer": "What does he do?",
+   "explanation": "录音读的是 What does he do? 意思是“他是做什么工作的？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-023"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-s-a-nurse.1e88c358.mp3",
+   "audioText": "She's a nurse.",
+   "options": ["She's a cook.", "She's a doctor.", "He's a nurse.", "She's a nurse."],
+   "answer": "She's a nurse.",
+   "explanation": "录音读的是 She's a nurse. 意思是“她是一名护士。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-024"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-s-a-fireman.142f108f.mp3",
+   "audioText": "He's a fireman.",
+   "options": ["He's a fireman.", "She's a fireman.", "He's a painter.", "He's a farmer."],
+   "answer": "He's a fireman.",
+   "explanation": "录音读的是 He's a fireman. 意思是“他是一名消防员。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-025"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-works-in-a-hospital.75ff2760.mp3",
+   "audioText": "He works in a hospital.",
+   "options": ["She works in a hospital.", "He works in a hospital.", "He works on a farm.", "He works in a school."],
+   "answer": "He works in a hospital.",
+   "explanation": "录音读的是 He works in a hospital. 意思是“他在医院工作。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-026"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-aunt-is-a-police-officer.bcb264e8.mp3",
+   "audioText": "My aunt is a police officer.",
+   "options": [
+    "My mum is a police officer.",
+    "My aunt is a doctor.",
+    "My aunt is a police officer.",
+    "My uncle is a police officer."
+   ],
+   "answer": "My aunt is a police officer.",
+   "explanation": "录音读的是 My aunt is a police officer. 意思是“我的阿姨是一名警察。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-027"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-often-works-at-night.610bb9dc.mp3",
+   "audioText": "She often works at night.",
+   "options": [
+    "He often works at night.",
+    "She often works on Sunday.",
+    "She often sleeps at night.",
+    "She often works at night."
+   ],
+   "answer": "She often works at night.",
+   "explanation": "录音读的是 She often works at night. 意思是“她经常在夜里工作。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-028"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-farmer-works-in-the-field.36cb26a0.mp3",
+   "audioText": "The farmer works in the field.",
+   "options": [
+    "The farmer works in the field.",
+    "The farmer works in the garden.",
+    "The farmer plays in the field.",
+    "The painter works in the field."
+   ],
+   "answer": "The farmer works in the field.",
+   "explanation": "录音读的是 The farmer works in the field. 意思是“农民在田里工作。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-029"
+  },
+  {
+   "unit": "U1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-does-your-dad-do.c5b56d33.mp3",
+   "audioText": "What does your dad do?",
+   "options": ["What do you do?", "What does your dad do?", "What does your mum do?", "Where does your dad work?"],
+   "answer": "What does your dad do?",
+   "explanation": "录音读的是 What does your dad do? 意思是“你爸爸是做什么工作的？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 1 People at work",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 People at work 核心句型：What does he/she do? He's/She's a … Where does he/she work? He/She works in/on …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-030"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-happy.930db320.mp3",
+   "audioText": "happy",
+   "options": ["tired", "happy", "gift", "sad"],
+   "answer": "happy",
+   "explanation": "录音读的是 happy，意思是“开心的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-031"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sad.f486e093.mp3",
+   "audioText": "sad",
+   "options": ["tired", "laugh", "sad", "angry"],
+   "answer": "sad",
+   "explanation": "录音读的是 sad，意思是“难过的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-032"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-scared.8a5c8cf2.mp3",
+   "audioText": "scared",
+   "options": ["angry", "opera", "tired", "scared"],
+   "answer": "scared",
+   "explanation": "录音读的是 scared，意思是“害怕的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-033"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-angry.24f51f5c.mp3",
+   "audioText": "angry",
+   "options": ["angry", "cough", "tired", "happy"],
+   "answer": "angry",
+   "explanation": "录音读的是 angry，意思是“生气的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-034"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-excited.b1fa24cb.mp3",
+   "audioText": "excited",
+   "options": ["angry", "excited", "cough", "sad"],
+   "answer": "excited",
+   "explanation": "录音读的是 excited，意思是“兴奋的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-035"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-tired.11b41573.mp3",
+   "audioText": "tired",
+   "options": ["sad", "scared", "tired", "opera"],
+   "answer": "tired",
+   "explanation": "录音读的是 tired，意思是“累的”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-036"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-laugh.24cbe606.mp3",
+   "audioText": "laugh",
+   "options": ["cough", "angry", "sad", "laugh"],
+   "answer": "laugh",
+   "explanation": "录音读的是 laugh，意思是“笑”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-037"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cough.422ee506.mp3",
+   "audioText": "cough",
+   "options": ["cough", "sad", "model plane", "shout"],
+   "answer": "cough",
+   "explanation": "录音读的是 cough，意思是“咳嗽”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-038"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-gift.4e825765.mp3",
+   "audioText": "gift",
+   "options": ["tired", "gift", "excited", "opera"],
+   "answer": "gift",
+   "explanation": "录音读的是 gift，意思是“礼物”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-039"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-opera.e4e5767b.mp3",
+   "audioText": "opera",
+   "options": ["model plane", "sad", "opera", "cough"],
+   "answer": "opera",
+   "explanation": "录音读的是 opera，意思是“戏曲；歌剧”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-040"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-model-plane.d8166c83.mp3",
+   "audioText": "model plane",
+   "options": ["shout", "sad", "cough", "model plane"],
+   "answer": "model plane",
+   "explanation": "录音读的是 model plane，意思是“飞机模型”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-041"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shout.e1b02d3c.mp3",
+   "audioText": "shout",
+   "options": ["shout", "opera", "laugh", "angry"],
+   "answer": "shout",
+   "explanation": "录音读的是 shout，意思是“大喊”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-042"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-happy.930db320.mp3",
+   "audioText": "happy",
+   "options": ["hungry", "happy", "hello", "hat"],
+   "answer": "happy",
+   "explanation": "录音读的是 happy，意思是“开心的”。注意和 hungry、hello、hat 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-043"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sad.f486e093.mp3",
+   "audioText": "sad",
+   "options": ["bad", "sun", "sad", "dad"],
+   "answer": "sad",
+   "explanation": "录音读的是 sad，意思是“难过的”。注意和 bad、sun、dad 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-044"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-angry.24f51f5c.mp3",
+   "audioText": "angry",
+   "options": ["any", "apple", "hungry", "angry"],
+   "answer": "angry",
+   "explanation": "录音读的是 angry，意思是“生气的”。注意和 any、apple、hungry 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-045"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-scared.8a5c8cf2.mp3",
+   "audioText": "scared",
+   "options": ["scared", "school", "scarf", "skirt"],
+   "answer": "scared",
+   "explanation": "录音读的是 scared，意思是“害怕的”。注意和 school、scarf、skirt 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-046"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-excited.b1fa24cb.mp3",
+   "audioText": "excited",
+   "options": ["eleven", "excited", "exercise", "exciting"],
+   "answer": "excited",
+   "explanation": "录音读的是 excited，意思是“兴奋的”。注意和 eleven、exercise、exciting 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-047"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-tired.11b41573.mp3",
+   "audioText": "tired",
+   "options": ["tiger", "tidy", "tired", "tree"],
+   "answer": "tired",
+   "explanation": "录音读的是 tired，意思是“累的”。注意和 tiger、tidy、tree 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-048"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-worried.d26e0747.mp3",
+   "audioText": "worried",
+   "options": ["warm", "windy", "world", "worried"],
+   "answer": "worried",
+   "explanation": "录音读的是 worried，意思是“担心的”。注意和 warm、windy、world 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-049"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-laugh.24cbe606.mp3",
+   "audioText": "laugh",
+   "options": ["laugh", "left", "late", "leaf"],
+   "answer": "laugh",
+   "explanation": "录音读的是 laugh，意思是“笑”。注意和 left、late、leaf 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-050"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cough.422ee506.mp3",
+   "audioText": "cough",
+   "options": ["coffee", "cough", "cat", "cook"],
+   "answer": "cough",
+   "explanation": "录音读的是 cough，意思是“咳嗽”。注意和 coffee、cat、cook 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-051"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-better.deffbb32.mp3",
+   "audioText": "better",
+   "options": ["bed", "letter", "better", "butter"],
+   "answer": "better",
+   "explanation": "录音读的是 better，意思是“（身体）好些的”。注意和 bed、letter、butter 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心单词：happy、sad、scared、angry、excited、tired、worried、laugh、cough、better、gift。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-052"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-how-do-you-feel-today.56807120.mp3",
+   "audioText": "How do you feel today?",
+   "options": ["How do you go to school?", "How does he feel today?", "How are you today?", "How do you feel today?"],
+   "answer": "How do you feel today?",
+   "explanation": "录音读的是 How do you feel today? 意思是“你今天感觉怎么样？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-053"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-feel-happy.6cef01f0.mp3",
+   "audioText": "I feel happy.",
+   "options": ["I feel happy.", "I'm happy.", "I feel sad.", "I feel hungry."],
+   "answer": "I feel happy.",
+   "explanation": "录音读的是 I feel happy. 意思是“我感到很开心。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-054"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-feels-scared.e7137991.mp3",
+   "audioText": "He feels scared.",
+   "options": ["He feels sad.", "He feels scared.", "She feels scared.", "He feels tired."],
+   "answer": "He feels scared.",
+   "explanation": "录音读的是 He feels scared. 意思是“他感到害怕。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-055"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-is-she-feeling-tired.668c0559.mp3",
+   "audioText": "Is she feeling tired?",
+   "options": ["Is he feeling tired?", "Is she feeling sad?", "Is she feeling tired?", "Is she feeling excited?"],
+   "answer": "Is she feeling tired?",
+   "explanation": "录音读的是 Is she feeling tired? 意思是“她感到累吗？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-056"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-ve-got-a-cough.c2d2cbc9.mp3",
+   "audioText": "I've got a cough.",
+   "options": ["He's got a cough.", "I've got a book.", "I've got a cold.", "I've got a cough."],
+   "answer": "I've got a cough.",
+   "explanation": "录音读的是 I've got a cough. 意思是“我咳嗽了。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-057"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-you-should-drink-some-water.d77c51c3.mp3",
+   "audioText": "You should drink some water.",
+   "options": [
+    "You should drink some water.",
+    "You should eat some fruit.",
+    "We should drink some water.",
+    "You should drink some milk."
+   ],
+   "answer": "You should drink some water.",
+   "explanation": "录音读的是 You should drink some water. 意思是“你应该喝点水。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-058"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-feel-better-now.06178ab0.mp3",
+   "audioText": "I feel better now.",
+   "options": ["I feel bad now.", "I feel better now.", "I feel tired now.", "He feels better now."],
+   "answer": "I feel better now.",
+   "explanation": "录音读的是 I feel better now. 意思是“我现在感觉好些了。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-059"
+  },
+  {
+   "unit": "U2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-s-wrong.3090b63c.mp3",
+   "audioText": "What's wrong?",
+   "options": ["What's this?", "What's the weather like?", "What's wrong?", "What's your name?"],
+   "answer": "What's wrong?",
+   "explanation": "录音读的是 What's wrong? 意思是“怎么了？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 2 How do you feel today?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 How do you feel today? 核心句型：How do you feel today? I feel … Is he/she feeling …? What's wrong? I've got a cough. You should …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-060"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dancer.e81b8ce8.mp3",
+   "audioText": "dancer",
+   "options": ["play the piano", "play chess", "dancer", "magic"],
+   "answer": "dancer",
+   "explanation": "录音读的是 dancer，意思是“舞蹈演员”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-061"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-magic.10335fb1.mp3",
+   "audioText": "magic",
+   "options": ["win", "draw", "swim", "magic"],
+   "answer": "magic",
+   "explanation": "录音读的是 magic，意思是“魔术”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-062"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-puzzle.d0cf5e22.mp3",
+   "audioText": "puzzle",
+   "options": ["puzzle", "win", "act", "sing"],
+   "answer": "puzzle",
+   "explanation": "录音读的是 puzzle，意思是“拼图”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-063"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-act.88bde4ee.mp3",
+   "audioText": "act",
+   "options": ["play the piano", "act", "sing", "puzzle"],
+   "answer": "act",
+   "explanation": "录音读的是 act，意思是“表演”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-064"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-win.6a400600.mp3",
+   "audioText": "win",
+   "options": ["act", "puzzle", "win", "play chess"],
+   "answer": "win",
+   "explanation": "录音读的是 win，意思是“赢”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-065"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sing.3113ae78.mp3",
+   "audioText": "sing",
+   "options": ["play chess", "win", "swim", "sing"],
+   "answer": "sing",
+   "explanation": "录音读的是 sing，意思是“唱歌”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-066"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-play-the-piano.b18c9d98.mp3",
+   "audioText": "play the piano",
+   "options": ["play the piano", "ride a bike", "sing", "swim"],
+   "answer": "play the piano",
+   "explanation": "录音读的是 play the piano，意思是“弹钢琴”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-067"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-play-the-violin.52460cf4.mp3",
+   "audioText": "play the violin",
+   "options": ["swim", "play the violin", "play chess", "magic"],
+   "answer": "play the violin",
+   "explanation": "录音读的是 play the violin，意思是“拉小提琴”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-068"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-play-chess.f1642899.mp3",
+   "audioText": "play chess",
+   "options": ["win", "play the piano", "play chess", "act"],
+   "answer": "play chess",
+   "explanation": "录音读的是 play chess，意思是“下棋”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-069"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-draw.cebeb398.mp3",
+   "audioText": "draw",
+   "options": ["magic", "win", "swim", "draw"],
+   "answer": "draw",
+   "explanation": "录音读的是 draw，意思是“画画”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-070"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-swim.d0b1dd1d.mp3",
+   "audioText": "swim",
+   "options": ["swim", "act", "play the violin", "sing"],
+   "answer": "swim",
+   "explanation": "录音读的是 swim，意思是“游泳”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-071"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-ride-a-bike.0a64096e.mp3",
+   "audioText": "ride a bike",
+   "options": ["dancer", "ride a bike", "play the piano", "play the violin"],
+   "answer": "ride a bike",
+   "explanation": "录音读的是 ride a bike，意思是“骑自行车”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-072"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-talent.bf582ba0.mp3",
+   "audioText": "talent",
+   "options": ["tiger", "tall", "talent", "table"],
+   "answer": "talent",
+   "explanation": "录音读的是 talent，意思是“才能，天赋”。注意和 tiger、tall、table 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-073"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-magic.10335fb1.mp3",
+   "audioText": "magic",
+   "options": ["music", "maths", "match", "magic"],
+   "answer": "magic",
+   "explanation": "录音读的是 magic，意思是“魔术”。注意和 music、maths、match 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-074"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-puzzle.d0cf5e22.mp3",
+   "audioText": "puzzle",
+   "options": ["puzzle", "people", "purple", "pencil"],
+   "answer": "puzzle",
+   "explanation": "录音读的是 puzzle，意思是“拼图”。注意和 people、purple、pencil 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-075"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dancer.e81b8ce8.mp3",
+   "audioText": "dancer",
+   "options": ["danger", "dancer", "dance", "dinner"],
+   "answer": "dancer",
+   "explanation": "录音读的是 dancer，意思是“舞蹈演员”。注意和 danger、dance、dinner 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-076"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-act.88bde4ee.mp3",
+   "audioText": "act",
+   "options": ["art", "ask", "act", "eight"],
+   "answer": "act",
+   "explanation": "录音读的是 act，意思是“表演”。注意和 art、ask、eight 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-077"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-win.6a400600.mp3",
+   "audioText": "win",
+   "options": ["window", "when", "wind", "win"],
+   "answer": "win",
+   "explanation": "录音读的是 win，意思是“赢”。注意和 window、when、wind 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-078"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-shine.357ddaf4.mp3",
+   "audioText": "shine",
+   "options": ["shine", "sun", "nine", "she"],
+   "answer": "shine",
+   "explanation": "录音读的是 shine，意思是“闪耀；表现突出”。注意和 sun、nine、she 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-079"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-slowly.67a78b69.mp3",
+   "audioText": "slowly",
+   "options": ["sleepy", "slowly", "sorry", "lovely"],
+   "answer": "slowly",
+   "explanation": "录音读的是 slowly，意思是“慢慢地”。注意和 sleepy、sorry、lovely 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-080"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-boy.399780f8.mp3",
+   "audioText": "boy",
+   "options": ["buy", "bye", "boy", "toy"],
+   "answer": "boy",
+   "explanation": "录音读的是 boy，意思是“男孩”。注意和 buy、bye、toy 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-081"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-just.e2459675.mp3",
+   "audioText": "just",
+   "options": ["jump", "must", "juice", "just"],
+   "answer": "just",
+   "explanation": "录音读的是 just，意思是“只是；就”。注意和 jump、must、juice 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心单词：talent、act、magic、puzzle、dancer、win、shine、slowly；才艺短语 play the piano、play the violin、play chess。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-082"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-s-your-talent.0cc8d0e5.mp3",
+   "audioText": "What's your talent?",
+   "options": ["What's your talent?", "Where's your teacher?", "What's your name?", "What's his talent?"],
+   "answer": "What's your talent?",
+   "explanation": "录音读的是 What's your talent? 意思是“你的才艺是什么？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-083"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-can-do-magic.da30ac5c.mp3",
+   "audioText": "I can do magic.",
+   "options": ["I can do puzzles.", "I can do magic.", "I can't do magic.", "He can do magic."],
+   "answer": "I can do magic.",
+   "explanation": "录音读的是 I can do magic. 意思是“我会变魔术。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-084"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-s-good-at-dancing.539b1424.mp3",
+   "audioText": "She's good at dancing.",
+   "options": ["He's good at dancing.", "She's good at singing.", "She's good at dancing.", "She's good at drawing."],
+   "answer": "She's good at dancing.",
+   "explanation": "录音读的是 She's good at dancing. 意思是“她擅长跳舞。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-085"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-can-play-the-violin.68c7b4e3.mp3",
+   "audioText": "He can play the violin.",
+   "options": ["He can play the piano.", "She can play the violin.", "He can't play the violin.", "He can play the violin."],
+   "answer": "He can play the violin.",
+   "explanation": "录音读的是 He can play the violin. 意思是“他会拉小提琴。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-086"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-duck-can-swim-well.f80c58bb.mp3",
+   "audioText": "The duck can swim well.",
+   "options": ["The duck can swim well.", "The duck can sing well.", "The chick can swim well.", "The dog can swim well."],
+   "answer": "The duck can swim well.",
+   "explanation": "录音读的是 The duck can swim well. 意思是“鸭子游泳游得很好。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-087"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-can-you-act-yes-i-can.fc288988.mp3",
+   "audioText": "Can you act? Yes, I can.",
+   "options": ["Can you dance? Yes, I can.", "Can you act? Yes, I can.", "Can he act? Yes, he can.", "Can you act? No, I can't."],
+   "answer": "Can you act? Yes, I can.",
+   "explanation": "录音读的是 Can you act? Yes, I can. 意思是“你会表演吗？是的，我会。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-088"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-tortoise-walks-slowly.6866aaf4.mp3",
+   "audioText": "The tortoise walks slowly.",
+   "options": ["The rabbit walks slowly.", "The tortoise runs fast.", "The tortoise walks slowly.", "The tortoise swims slowly."],
+   "answer": "The tortoise walks slowly.",
+   "explanation": "录音读的是 The tortoise walks slowly. 意思是“乌龟走得很慢。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-089"
+  },
+  {
+   "unit": "U3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-everyone-s-got-talent.4074d5e2.mp3",
+   "audioText": "Everyone's got talent!",
+   "options": ["Everyone can dance!", "Everyone's got a puzzle!", "Everyone's got a gift!", "Everyone's got talent!"],
+   "answer": "Everyone's got talent!",
+   "explanation": "录音读的是 Everyone's got talent! 意思是“每个人都有才能！”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 3 Everyone's got talent!",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Everyone's got talent! 核心句型：What's your talent? I can … He's/She's good at …-ing. Can you …? Yes, I can./No, I can't.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-090"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-seed.3f714624.mp3",
+   "audioText": "seed",
+   "options": ["flower", "water", "sun", "seed"],
+   "answer": "seed",
+   "explanation": "录音读的是 seed，意思是“种子”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-091"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-earth-2.4571e6f6.mp3",
+   "audioText": "earth",
+   "options": ["earth", "root", "seed", "sun"],
+   "answer": "earth",
+   "explanation": "录音读的是 earth，意思是“泥土”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-092"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-root.cc83366b.mp3",
+   "audioText": "root",
+   "options": ["seed", "root", "tree", "flower"],
+   "answer": "root",
+   "explanation": "录音读的是 root，意思是“根”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-093"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-stem.dfcb1ac6.mp3",
+   "audioText": "stem",
+   "options": ["sun", "water", "stem", "sleep"],
+   "answer": "stem",
+   "explanation": "录音读的是 stem，意思是“茎”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-094"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-leaf.d5055f5a.mp3",
+   "audioText": "leaf",
+   "options": ["seed", "root", "sunflower", "leaf"],
+   "answer": "leaf",
+   "explanation": "录音读的是 leaf，意思是“叶子”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-095"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sunflower.e84633e2.mp3",
+   "audioText": "sunflower",
+   "options": ["sunflower", "seed", "tree", "water"],
+   "answer": "sunflower",
+   "explanation": "录音读的是 sunflower，意思是“向日葵”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-096"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-flower.d72b2885.mp3",
+   "audioText": "flower",
+   "options": ["paper", "flower", "earth", "root"],
+   "answer": "flower",
+   "explanation": "录音读的是 flower，意思是“花”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-097"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-tree.018fda22.mp3",
+   "audioText": "tree",
+   "options": ["sun", "root", "tree", "seed"],
+   "answer": "tree",
+   "explanation": "录音读的是 tree，意思是“树”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-098"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-paper.40a9e518.mp3",
+   "audioText": "paper",
+   "options": ["sleep", "sunflower", "sun", "paper"],
+   "answer": "paper",
+   "explanation": "录音读的是 paper，意思是“纸”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-099"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sleep.0c069b98.mp3",
+   "audioText": "sleep",
+   "options": ["sleep", "stem", "sun", "earth"],
+   "answer": "sleep",
+   "explanation": "录音读的是 sleep，意思是“睡觉”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-100"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-water.62a90c77.mp3",
+   "audioText": "water",
+   "options": ["sunflower", "water", "sleep", "leaf"],
+   "answer": "water",
+   "explanation": "录音读的是 water，意思是“水”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-101"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sun.0e7672f3.mp3",
+   "audioText": "sun",
+   "options": ["paper", "earth", "sun", "tree"],
+   "answer": "sun",
+   "explanation": "录音读的是 sun，意思是“太阳”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-102"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-seed.3f714624.mp3",
+   "audioText": "seed",
+   "options": ["need", "sea", "sit", "seed"],
+   "answer": "seed",
+   "explanation": "录音读的是 seed，意思是“种子”。注意和 need、sea、sit 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-103"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-root.cc83366b.mp3",
+   "audioText": "root",
+   "options": ["root", "room", "rain", "roof"],
+   "answer": "root",
+   "explanation": "录音读的是 root，意思是“根”。注意和 room、rain、roof 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-104"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-stem.dfcb1ac6.mp3",
+   "audioText": "stem",
+   "options": ["step", "stem", "them", "ten"],
+   "answer": "stem",
+   "explanation": "录音读的是 stem，意思是“茎”。注意和 step、them、ten 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-105"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-leaf.d5055f5a.mp3",
+   "audioText": "leaf",
+   "options": ["left", "life", "leaf", "laugh"],
+   "answer": "leaf",
+   "explanation": "录音读的是 leaf，意思是“叶子”。注意和 left、life、laugh 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-106"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-earth-2.4571e6f6.mp3",
+   "audioText": "earth",
+   "options": ["eight", "bird", "ear", "earth"],
+   "answer": "earth",
+   "explanation": "录音读的是 earth，意思是“泥土”。注意和 eight、bird、ear 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-107"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-thin.f353bbf4.mp3",
+   "audioText": "thin",
+   "options": ["thin", "fish", "ten", "think"],
+   "answer": "thin",
+   "explanation": "录音读的是 thin，意思是“细的；薄的”。注意和 fish、ten、think 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-108"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dig.e571de26.mp3",
+   "audioText": "dig",
+   "options": ["big", "dig", "dog", "duck"],
+   "answer": "dig",
+   "explanation": "录音读的是 dig，意思是“挖”。注意和 big、dog、duck 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-109"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sunflower.e84633e2.mp3",
+   "audioText": "sunflower",
+   "options": ["summer", "sunny", "sunflower", "flower"],
+   "answer": "sunflower",
+   "explanation": "录音读的是 sunflower，意思是“向日葵”。注意和 summer、sunny、flower 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-110"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dream.6e19f7bc.mp3",
+   "audioText": "dream",
+   "options": ["drink", "green", "dress", "dream"],
+   "answer": "dream",
+   "explanation": "录音读的是 dream，意思是“梦想”。注意和 drink、green、dress 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-111"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-paper.40a9e518.mp3",
+   "audioText": "paper",
+   "options": ["paper", "pepper", "pencil", "purple"],
+   "answer": "paper",
+   "explanation": "录音读的是 paper，意思是“纸”。注意和 pepper、pencil、purple 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心单词：seed、earth、root、stem、leaf（复数 leaves）、thin、dig、sunflower、plant、dream、paper。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-112"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-plants-need-water-and-sun.68d23775.mp3",
+   "audioText": "Plants need water and sun.",
+   "options": [
+    "Plants need food and sun.",
+    "Plants need water and sun.",
+    "Animals need water and sun.",
+    "Plants need water and air."
+   ],
+   "answer": "Plants need water and sun.",
+   "explanation": "录音读的是 Plants need water and sun. 意思是“植物需要水和阳光。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-113"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-dig-a-hole-in-the-earth.fa92bc75.mp3",
+   "audioText": "Dig a hole in the earth.",
+   "options": ["Dig a hole in the garden.", "Put a seed in the earth.", "Dig a hole in the earth.", "Dig a hole in the sand."],
+   "answer": "Dig a hole in the earth.",
+   "explanation": "录音读的是 Dig a hole in the earth. 意思是“在泥土里挖一个坑。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-114"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-put-the-seed-in-the-earth.bcbe8503.mp3",
+   "audioText": "Put the seed in the earth.",
+   "options": [
+    "Put the seed on the desk.",
+    "Put the seed in the box.",
+    "Put the leaf in the earth.",
+    "Put the seed in the earth."
+   ],
+   "answer": "Put the seed in the earth.",
+   "explanation": "录音读的是 Put the seed in the earth. 意思是“把种子放进泥土里。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-115"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-seed-will-grow.7f7342f3.mp3",
+   "audioText": "The seed will grow.",
+   "options": ["The seed will grow.", "The seed will sleep.", "The seed can grow.", "The tree will grow."],
+   "answer": "The seed will grow.",
+   "explanation": "录音读的是 The seed will grow. 意思是“种子会长大。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-116"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-stem-is-thin.fa11368b.mp3",
+   "audioText": "The stem is thin.",
+   "options": ["The stem is tall.", "The stem is thin.", "The root is thin.", "The stem is green."],
+   "answer": "The stem is thin.",
+   "explanation": "录音读的是 The stem is thin. 意思是“茎很细。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-117"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-leaves-are-green.54ca3923.mp3",
+   "audioText": "The leaves are green.",
+   "options": ["The leaves are big.", "The leaves are yellow.", "The leaves are green.", "The trees are green."],
+   "answer": "The leaves are green.",
+   "explanation": "录音读的是 The leaves are green. 意思是“叶子是绿色的。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-118"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-will-grow-into-a-sunflower.234d44f9.mp3",
+   "audioText": "It will grow into a sunflower.",
+   "options": [
+    "It will grow into a flower.",
+    "It will grow into a tree.",
+    "It will grow into an apple tree.",
+    "It will grow into a sunflower."
+   ],
+   "answer": "It will grow into a sunflower.",
+   "explanation": "录音读的是 It will grow into a sunflower. 意思是“它会长成一棵向日葵。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-119"
+  },
+  {
+   "unit": "U4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-my-dream-will-come-true.a09bc5e0.mp3",
+   "audioText": "My dream will come true.",
+   "options": ["My dream will come true.", "My dream will come soon.", "His dream will come true.", "Your dream will come true."],
+   "answer": "My dream will come true.",
+   "explanation": "录音读的是 My dream will come true. 意思是“我的梦想会实现。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 4 Plant life",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Plant life 核心句型：Plants need … Dig a hole. Put the seed in the earth. It will grow into …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-120"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-drama.ec796fa0.mp3",
+   "audioText": "drama",
+   "options": ["drama", "book fair", "school trip", "raindrop"],
+   "answer": "drama",
+   "explanation": "录音读的是 drama，意思是“戏剧”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-121"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-school-trip.7c03f2c2.mp3",
+   "audioText": "school trip",
+   "options": ["drama", "school trip", "sports day", "hometown"],
+   "answer": "school trip",
+   "explanation": "录音读的是 school trip，意思是“学校郊游”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-122"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-book-fair.943883f8.mp3",
+   "audioText": "book fair",
+   "options": ["drama", "raindrop", "book fair", "science fair"],
+   "answer": "book fair",
+   "explanation": "录音读的是 book fair，意思是“书市”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-123"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sports-day.6470bc86.mp3",
+   "audioText": "sports day",
+   "options": ["art festival", "book fair", "raindrop", "sports day"],
+   "answer": "sports day",
+   "explanation": "录音读的是 sports day，意思是“运动会”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-124"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-music-festival.a9ab0645.mp3",
+   "audioText": "music festival",
+   "options": ["music festival", "science fair", "art festival", "book fair"],
+   "answer": "music festival",
+   "explanation": "录音读的是 music festival，意思是“音乐节”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-125"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-science-fair.8b562189.mp3",
+   "audioText": "science fair",
+   "options": ["vote", "science fair", "drama", "school trip"],
+   "answer": "science fair",
+   "explanation": "录音读的是 science fair，意思是“科学展”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-126"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-art-festival.b6bf1bed.mp3",
+   "audioText": "art festival",
+   "options": ["student", "raindrop", "art festival", "sports day"],
+   "answer": "art festival",
+   "explanation": "录音读的是 art festival，意思是“艺术节”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-127"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-raindrop.64a0ab93.mp3",
+   "audioText": "raindrop",
+   "options": ["art festival", "drama", "school trip", "raindrop"],
+   "answer": "raindrop",
+   "explanation": "录音读的是 raindrop，意思是“雨点”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-128"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-note.16b2e328.mp3",
+   "audioText": "note",
+   "options": ["note", "student", "art festival", "vote"],
+   "answer": "note",
+   "explanation": "录音读的是 note，意思是“笔记”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-129"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-vote.4d1a359b.mp3",
+   "audioText": "vote",
+   "options": ["school trip", "vote", "raindrop", "art festival"],
+   "answer": "vote",
+   "explanation": "录音读的是 vote，意思是“投票”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-130"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-student.078cbdc7.mp3",
+   "audioText": "student",
+   "options": ["music festival", "note", "student", "art festival"],
+   "answer": "student",
+   "explanation": "录音读的是 student，意思是“学生”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-131"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hometown.9d992e5f.mp3",
+   "audioText": "hometown",
+   "options": ["sports day", "vote", "science fair", "hometown"],
+   "answer": "hometown",
+   "explanation": "录音读的是 hometown，意思是“家乡”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-132"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-drama.ec796fa0.mp3",
+   "audioText": "drama",
+   "options": ["drama", "dream", "draw", "drum"],
+   "answer": "drama",
+   "explanation": "录音读的是 drama，意思是“戏剧”。注意和 dream、draw、drum 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-133"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-trip.c71e246a.mp3",
+   "audioText": "trip",
+   "options": ["tree", "trip", "ship", "tip"],
+   "answer": "trip",
+   "explanation": "录音读的是 trip，意思是“旅行；出行”。注意和 tree、ship、tip 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-134"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-fair.8b53c87d.mp3",
+   "audioText": "fair",
+   "options": ["hair", "fire", "fair", "four"],
+   "answer": "fair",
+   "explanation": "录音读的是 fair，意思是“集市；展会”。注意和 hair、fire、four 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-135"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-festival.fc8cceb0.mp3",
+   "audioText": "festival",
+   "options": ["fast", "forest", "first", "festival"],
+   "answer": "festival",
+   "explanation": "录音读的是 festival，意思是“节日；汇演”。注意和 fast、forest、first 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-136"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-special.9b4f6c30.mp3",
+   "audioText": "special",
+   "options": ["special", "spell", "speak", "spider"],
+   "answer": "special",
+   "explanation": "录音读的是 special，意思是“特别的”。注意和 spell、speak、spider 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-137"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-student.078cbdc7.mp3",
+   "audioText": "student",
+   "options": ["study", "student", "stand", "station"],
+   "answer": "student",
+   "explanation": "录音读的是 student，意思是“学生”。注意和 study、stand、station 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-138"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hour.bfa4ae9d.mp3",
+   "audioText": "hour",
+   "options": ["horse", "how", "hour", "house"],
+   "answer": "hour",
+   "explanation": "录音读的是 hour，意思是“小时”。注意和 horse、how、house 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-139"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-note.16b2e328.mp3",
+   "audioText": "note",
+   "options": ["nut", "nose", "not", "note"],
+   "answer": "note",
+   "explanation": "录音读的是 note，意思是“笔记”。注意和 nut、nose、not 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-140"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-vote.4d1a359b.mp3",
+   "audioText": "vote",
+   "options": ["vote", "vest", "boat", "note"],
+   "answer": "vote",
+   "explanation": "录音读的是 vote，意思是“投票”。注意和 vest、boat、note 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-141"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hometown.9d992e5f.mp3",
+   "audioText": "hometown",
+   "options": ["homework", "hometown", "home", "town"],
+   "answer": "hometown",
+   "explanation": "录音读的是 hometown，意思是“家乡”。注意和 homework、home、town 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心单词：drama、trip、fair、festival、special、student、hour、note、vote、design、hometown。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-142"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-have-a-school-trip-today.cee412f4.mp3",
+   "audioText": "We have a school trip today.",
+   "options": [
+    "We have a book fair today.",
+    "We have a school trip tomorrow.",
+    "We have a school trip today.",
+    "They have a school trip today."
+   ],
+   "answer": "We have a school trip today.",
+   "explanation": "录音读的是 We have a school trip today. 意思是“我们今天学校郊游。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-143"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-go-to-the-book-fair.78761f8d.mp3",
+   "audioText": "Let's go to the book fair.",
+   "options": [
+    "Let's go to the park.",
+    "Let's go to the science fair.",
+    "Let's go to the bookshop.",
+    "Let's go to the book fair."
+   ],
+   "answer": "Let's go to the book fair.",
+   "explanation": "录音读的是 Let's go to the book fair. 意思是“我们去书市吧。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-144"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-s-your-favourite-school-activity.84a3d569.mp3",
+   "audioText": "What's your favourite school activity?",
+   "options": [
+    "What's your favourite school activity?",
+    "What's your favourite colour?",
+    "What's his favourite school activity?",
+    "What's your favourite subject?"
+   ],
+   "answer": "What's your favourite school activity?",
+   "explanation": "录音读的是 What's your favourite school activity? 意思是“你最喜欢的学校活动是什么？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-145"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-like-the-drama-festival.d8fefb84.mp3",
+   "audioText": "I like the drama festival.",
+   "options": [
+    "He likes the drama festival.",
+    "I like the drama festival.",
+    "I like the drama club.",
+    "I like the music festival."
+   ],
+   "answer": "I like the drama festival.",
+   "explanation": "录音读的是 I like the drama festival. 意思是“我喜欢戏剧节。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-146"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-sports-day-is-on-friday.eb2b5fd9.mp3",
+   "audioText": "The sports day is on Friday.",
+   "options": [
+    "The sports day is on Monday.",
+    "The art day is on Friday.",
+    "The sports day is on Friday.",
+    "The sports day is in May."
+   ],
+   "answer": "The sports day is on Friday.",
+   "explanation": "录音读的是 The sports day is on Friday. 意思是“运动会在星期五。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-147"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-vote-for-the-best-design.3ff60266.mp3",
+   "audioText": "Let's vote for the best design.",
+   "options": [
+    "Let's vote for the best song.",
+    "Let's vote for the best drawing.",
+    "Let's look at the best design.",
+    "Let's vote for the best design."
+   ],
+   "answer": "Let's vote for the best design.",
+   "explanation": "录音读的是 Let's vote for the best design. 意思是“我们来投票选出最好的设计吧。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-148"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-please-take-notes.f474a43e.mp3",
+   "audioText": "Please take notes.",
+   "options": ["Please take notes.", "Please take photos.", "Please sit down.", "Please take your bag."],
+   "answer": "Please take notes.",
+   "explanation": "录音读的是 Please take notes. 意思是“请做笔记。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-149"
+  },
+  {
+   "unit": "U5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-show-is-one-hour-long.1127e299.mp3",
+   "audioText": "The show is one hour long.",
+   "options": [
+    "The show is two hours long.",
+    "The show is one hour long.",
+    "The trip is one hour long.",
+    "The class is one hour long."
+   ],
+   "answer": "The show is one hour long.",
+   "explanation": "录音读的是 The show is one hour long. 意思是“演出有一个小时长。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 5 School activities",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 School activities 核心句型：What's your favourite school activity? I like … When is …? It's on/in … Let's …。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-150"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-t-shirt.fbbe204f.mp3",
+   "audioText": "T-shirt",
+   "options": ["coat", "T-shirt", "trousers", "dress"],
+   "answer": "T-shirt",
+   "explanation": "录音读的是 T-shirt，意思是“T恤衫”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-151"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-skirt.1595b305.mp3",
+   "audioText": "skirt",
+   "options": ["trousers", "sweater", "skirt", "shirt"],
+   "answer": "skirt",
+   "explanation": "录音读的是 skirt，意思是“裙子”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-152"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shorts.82f57849.mp3",
+   "audioText": "shorts",
+   "options": ["hat", "shoes", "dress", "shorts"],
+   "answer": "shorts",
+   "explanation": "录音读的是 shorts，意思是“短裤”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-153"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shirt.0b861d3b.mp3",
+   "audioText": "shirt",
+   "options": ["shirt", "shoes", "skirt", "sweater"],
+   "answer": "shirt",
+   "explanation": "录音读的是 shirt，意思是“衬衫”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-154"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-trousers.40208b87.mp3",
+   "audioText": "trousers",
+   "options": ["skirt", "trousers", "sweater", "T-shirt"],
+   "answer": "trousers",
+   "explanation": "录音读的是 trousers，意思是“裤子”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-155"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-scarf.254945e0.mp3",
+   "audioText": "scarf",
+   "options": ["whale", "shoes", "scarf", "dress"],
+   "answer": "scarf",
+   "explanation": "录音读的是 scarf，意思是“围巾”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-156"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sweater.37318bf3.mp3",
+   "audioText": "sweater",
+   "options": ["shoes", "scarf", "skirt", "sweater"],
+   "answer": "sweater",
+   "explanation": "录音读的是 sweater，意思是“毛衣”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-157"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-dress.bc8a71ba.mp3",
+   "audioText": "dress",
+   "options": ["dress", "sweater", "shoes", "whale"],
+   "answer": "dress",
+   "explanation": "录音读的是 dress，意思是“连衣裙”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-158"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-coat.a6565eb0.mp3",
+   "audioText": "coat",
+   "options": ["hat", "coat", "dress", "trousers"],
+   "answer": "coat",
+   "explanation": "录音读的是 coat，意思是“外套”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-159"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hat.4679c884.mp3",
+   "audioText": "hat",
+   "options": ["shoes", "trousers", "hat", "sweater"],
+   "answer": "hat",
+   "explanation": "录音读的是 hat，意思是“帽子”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-160"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shoes.5a20144c.mp3",
+   "audioText": "shoes",
+   "options": ["hat", "T-shirt", "shorts", "shoes"],
+   "answer": "shoes",
+   "explanation": "录音读的是 shoes，意思是“鞋”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-161"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-whale.b548ff50.mp3",
+   "audioText": "whale",
+   "options": ["whale", "scarf", "dress", "T-shirt"],
+   "answer": "whale",
+   "explanation": "录音读的是 whale，意思是“鲸”。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "pictures": true,
+   "id": "g4t2-lw-162"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-t-shirt.fbbe204f.mp3",
+   "audioText": "T-shirt",
+   "options": ["shirt", "T-shirt", "skirt", "tea"],
+   "answer": "T-shirt",
+   "explanation": "录音读的是 T-shirt，意思是“T恤衫”。注意和 shirt、skirt、tea 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-163"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-skirt.1595b305.mp3",
+   "audioText": "skirt",
+   "options": ["sky", "shirt", "skirt", "skate"],
+   "answer": "skirt",
+   "explanation": "录音读的是 skirt，意思是“裙子”。注意和 sky、shirt、skate 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-164"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-shorts.82f57849.mp3",
+   "audioText": "shorts",
+   "options": ["shoes", "shirt", "sports", "shorts"],
+   "answer": "shorts",
+   "explanation": "录音读的是 shorts，意思是“短裤”。注意和 shoes、shirt、sports 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-165"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-trousers.40208b87.mp3",
+   "audioText": "trousers",
+   "options": ["trousers", "tomatoes", "flowers", "trees"],
+   "answer": "trousers",
+   "explanation": "录音读的是 trousers，意思是“裤子”。注意和 tomatoes、flowers、trees 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-166"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-scarf.254945e0.mp3",
+   "audioText": "scarf",
+   "options": ["star", "scarf", "car", "scared"],
+   "answer": "scarf",
+   "explanation": "录音读的是 scarf，意思是“围巾”。注意和 star、car、scared 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-167"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-sweater.37318bf3.mp3",
+   "audioText": "sweater",
+   "options": ["winter", "water", "sweater", "sweet"],
+   "answer": "sweater",
+   "explanation": "录音读的是 sweater，意思是“毛衣”。注意和 winter、water、sweet 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-168"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dress.bc8a71ba.mp3",
+   "audioText": "dress",
+   "options": ["drama", "dance", "desk", "dress"],
+   "answer": "dress",
+   "explanation": "录音读的是 dress，意思是“连衣裙”。注意和 drama、dance、desk 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-169"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-wrong.dd667462.mp3",
+   "audioText": "wrong",
+   "options": ["wrong", "ring", "long", "strong"],
+   "answer": "wrong",
+   "explanation": "录音读的是 wrong，意思是“错误的”。注意和 ring、long、strong 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-170"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-clever.904ad54a.mp3",
+   "audioText": "clever",
+   "options": ["never", "clever", "clean", "colour"],
+   "answer": "clever",
+   "explanation": "录音读的是 clever，意思是“聪明的”。注意和 never、clean、colour 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-171"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-uniform.2dd1f38f.mp3",
+   "audioText": "uniform",
+   "options": ["unit", "uncle", "uniform", "umbrella"],
+   "answer": "uniform",
+   "explanation": "录音读的是 uniform，意思是“制服”。注意和 unit、uncle、umbrella 区分。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心单词：T-shirt、skirt、shorts、shirt、trousers、scarf、sweater、dress、uniform、clever、wrong、whale。听音辨词、听音选图是单元听力第一大题。"
+   },
+   "id": "g4t2-lw-172"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-are-you-wearing.567f66fd.mp3",
+   "audioText": "What are you wearing?",
+   "options": ["What are you doing?", "What is he wearing?", "What are you eating?", "What are you wearing?"],
+   "answer": "What are you wearing?",
+   "explanation": "录音读的是 What are you wearing? 意思是“你穿着什么？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-173"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-m-wearing-a-red-t-shirt.0854db00.mp3",
+   "audioText": "I'm wearing a red T-shirt.",
+   "options": [
+    "I'm wearing a red T-shirt.",
+    "I'm wearing a blue T-shirt.",
+    "I'm wearing a red shirt.",
+    "He's wearing a red T-shirt."
+   ],
+   "answer": "I'm wearing a red T-shirt.",
+   "explanation": "录音读的是 I'm wearing a red T-shirt. 意思是“我穿着一件红色T恤衫。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-174"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-s-wearing-a-yellow-skirt.ee386672.mp3",
+   "audioText": "She's wearing a yellow skirt.",
+   "options": [
+    "She's wearing a yellow dress.",
+    "She's wearing a yellow skirt.",
+    "He's wearing a yellow shirt.",
+    "She's wearing a green skirt."
+   ],
+   "answer": "She's wearing a yellow skirt.",
+   "explanation": "录音读的是 She's wearing a yellow skirt. 意思是“她穿着一条黄色的裙子。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-175"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-these-shorts-are-cool.14bc379d.mp3",
+   "audioText": "These shorts are cool.",
+   "options": ["These shoes are cool.", "Those shorts are cool.", "These shorts are cool.", "These trousers are cool."],
+   "answer": "These shorts are cool.",
+   "explanation": "录音读的是 These shorts are cool. 意思是“这条短裤很酷。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-176"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-put-on-your-scarf.255b83bb.mp3",
+   "audioText": "Put on your scarf.",
+   "options": ["Take off your scarf.", "Put on your sweater.", "Put on your hat.", "Put on your scarf."],
+   "answer": "Put on your scarf.",
+   "explanation": "录音读的是 Put on your scarf. 意思是“戴上你的围巾。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-177"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-whose-sweater-is-this.6004df35.mp3",
+   "audioText": "Whose sweater is this?",
+   "options": ["Whose sweater is this?", "Whose scarf is this?", "Whose sweater is that?", "Where's my sweater?"],
+   "answer": "Whose sweater is this?",
+   "explanation": "录音读的是 Whose sweater is this? 意思是“这是谁的毛衣？”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-178"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-this-is-my-school-uniform.e7227d33.mp3",
+   "audioText": "This is my school uniform.",
+   "options": [
+    "This is your school uniform.",
+    "This is my school uniform.",
+    "That is my school uniform.",
+    "This is my school bag."
+   ],
+   "answer": "This is my school uniform.",
+   "explanation": "录音读的是 This is my school uniform. 意思是“这是我的校服。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-179"
+  },
+  {
+   "unit": "U6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-trousers-are-too-long.ee54b468.mp3",
+   "audioText": "The trousers are too long.",
+   "options": [
+    "The skirt is too long.",
+    "The trousers are too big.",
+    "The trousers are too long.",
+    "The trousers are too short."
+   ],
+   "answer": "The trousers are too long.",
+   "explanation": "录音读的是 The trousers are too long. 意思是“这条裤子太长了。”。注意听清句子里的关键词。",
+   "source": {
+    "book": "四年级下册英语（单元知识点）",
+    "unit": "Unit 6 Cool clothes",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Cool clothes 核心句型：What are you wearing? I'm wearing … He's/She's wearing … Whose … is this? It's …'s.。听音选句要听清整句话里的每个关键词。"
+   },
+   "id": "g4t2-lw-180"
+  }
+ ]
+}

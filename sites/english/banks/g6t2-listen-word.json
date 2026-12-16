@@ -1,0 +1,4211 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据六年级下册（外研版三年级起点，Module 版）各模块核心单词和句型自编，非教材原题。", "每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。"]},
+ "draw": {
+  "by": ["unit"],
+  "counts": {"M1": 2, "M2": 2, "M3": 2, "M4": 2, "M5": 2, "M6": 2, "M7": 2, "M8": 2, "M9": 2, "M10": 2}
+ },
+ "ui": {
+  "instruction": "先听录音（可以点“再听一遍”），再选出答案并提交。",
+  "units": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10"],
+  "unitNames": {
+   "M1": "Module 1 · 点餐",
+   "M2": "Module 2 · 野餐和天气预报",
+   "M3": "Module 3 · 描述图片",
+   "M4": "Module 4 · 正在发生的事",
+   "M5": "Module 5 · 正做事时……",
+   "M6": "Module 6 · 过去的事和神舟五号",
+   "M7": "Module 7 · 太空之旅和海伦·凯勒",
+   "M8": "Module 8 · 问原因",
+   "M9": "Module 9 · 毕业祝福",
+   "M10": "Module 10 · 升入中学"
+  }
+ },
+ "questions": [
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hot-dog.58a92ba0.mp3",
+   "audioText": "hot dog",
+   "options": ["hot dog", "hamburger", "cola", "chips"],
+   "answer": "hot dog",
+   "explanation": "录音读的是 hot dog，意思是“热狗”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-001"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hamburger.29643365.mp3",
+   "audioText": "hamburger",
+   "options": ["hot dog", "hamburger", "sandwich", "noodles"],
+   "answer": "hamburger",
+   "explanation": "录音读的是 hamburger，意思是“汉堡包”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-002"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dollar.e6ef3e7c.mp3",
+   "audioText": "dollar",
+   "options": ["doll", "dinner", "dollar", "cola"],
+   "answer": "dollar",
+   "explanation": "录音读的是 dollar，意思是“美元”。注意和 doll、dinner、cola 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-003"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-want-a-hot-dog-please.f69d0ea8.mp3",
+   "audioText": "I want a hot dog, please.",
+   "options": [
+    "I want a hamburger, please.",
+    "I want a cola, please.",
+    "I want a hot drink, please.",
+    "I want a hot dog, please."
+   ],
+   "answer": "I want a hot dog, please.",
+   "explanation": "录音读的是 I want a hot dog, please. 意思是“请给我一个热狗”。考点：点餐用 I want …, please.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-004"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cola.0cac3ed1.mp3",
+   "audioText": "cola",
+   "options": ["cola", "juice", "milk", "soup"],
+   "answer": "cola",
+   "explanation": "录音读的是 cola，意思是“可乐”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-005"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-chips.684c959e.mp3",
+   "audioText": "chips",
+   "options": ["rice", "chips", "fish", "hot dog"],
+   "answer": "chips",
+   "explanation": "录音读的是 chips，意思是“薯条”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-006"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cashier.5a7e1e0a.mp3",
+   "audioText": "cashier",
+   "options": ["careful", "carry", "cashier", "chair"],
+   "answer": "cashier",
+   "explanation": "录音读的是 cashier，意思是“收银员”。注意和 careful、carry、chair 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-007"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-do-you-want-to-eat.3b85be22.mp3",
+   "audioText": "What do you want to eat?",
+   "options": ["What do you want to drink?", "What do you want to buy?", "Where do you want to eat?", "What do you want to eat?"],
+   "answer": "What do you want to eat?",
+   "explanation": "录音读的是 What do you want to eat? 意思是“你想吃什么”。考点：eat 吃，drink 喝。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-008"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-noodles.427082d9.mp3",
+   "audioText": "noodles",
+   "options": ["noodles", "rice", "soup", "sandwich"],
+   "answer": "noodles",
+   "explanation": "录音读的是 noodles，意思是“面条”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-009"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-rice.51a934f2.mp3",
+   "audioText": "rice",
+   "options": ["noodles", "rice", "fish", "chips"],
+   "answer": "rice",
+   "explanation": "录音读的是 rice，意思是“米饭”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-010"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-enjoy.1069607c.mp3",
+   "audioText": "enjoy",
+   "options": ["eight", "else", "enjoy", "any"],
+   "answer": "enjoy",
+   "explanation": "录音读的是 enjoy，意思是“享用；享受”。注意和 eight、else、any 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-011"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-anything-else.e2e3c0e8.mp3",
+   "audioText": "Anything else?",
+   "options": ["Anything nice?", "Is that all?", "Anything to drink?", "Anything else?"],
+   "answer": "Anything else?",
+   "explanation": "录音读的是 Anything else? 意思是“还要别的吗”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-012"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-soup.231f50c1.mp3",
+   "audioText": "soup",
+   "options": ["soup", "cola", "noodles", "hamburger"],
+   "answer": "soup",
+   "explanation": "录音读的是 soup，意思是“汤”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-013"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sandwich.6c8d2a80.mp3",
+   "audioText": "sandwich",
+   "options": ["hamburger", "sandwich", "hot dog", "juice"],
+   "answer": "sandwich",
+   "explanation": "录音读的是 sandwich，意思是“三明治”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-014"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-careful.c7aa7f32.mp3",
+   "audioText": "careful",
+   "options": ["cashier", "colourful", "careful", "helpful"],
+   "answer": "careful",
+   "explanation": "录音读的是 careful，意思是“小心的”。注意和 cashier、colourful、helpful 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-015"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-how-much-is-it.008e367f.mp3",
+   "audioText": "How much is it?",
+   "options": ["How many are there?", "How old is it?", "How much are they?", "How much is it?"],
+   "answer": "How much is it?",
+   "explanation": "录音读的是 How much is it? 意思是“它多少钱”。考点：问价钱用 How much，问数量用 How many。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-016"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-juice.eb0880ff.mp3",
+   "audioText": "juice",
+   "options": ["juice", "milk", "cola", "rice"],
+   "answer": "juice",
+   "explanation": "录音读的是 juice，意思是“果汁”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-017"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cent.fcb6edb7.mp3",
+   "audioText": "cent",
+   "options": ["ten", "cent", "seven", "sit"],
+   "answer": "cent",
+   "explanation": "录音读的是 cent，意思是“美分”。注意和 ten、seven、sit 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-018"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-enjoy-your-meal.e8c36411.mp3",
+   "audioText": "Enjoy your meal!",
+   "options": ["Enjoy your trip!", "Enjoy your day!", "Enjoy your meal!", "Enjoy the music!"],
+   "answer": "Enjoy your meal!",
+   "explanation": "录音读的是 Enjoy your meal! 意思是“用餐愉快”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-019"
+  },
+  {
+   "unit": "M1",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-meal.e9f81819.mp3",
+   "audioText": "meal",
+   "options": ["milk", "meat", "me", "meal"],
+   "answer": "meal",
+   "explanation": "录音读的是 meal，意思是“一餐饭”。注意和 milk、meat、me 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? 核心单词：hot dog、hamburger、cola、chips、sandwich、noodles、rice、soup、juice、cashier、dollar、cent、enjoy、meal、careful；核心句型：Can I help you? I want a hot dog, please. Anything else? How much is it? Here's your change. Enjoy your meal! What do you want to eat/drink? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-020"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-picnic.8a7bf786.mp3",
+   "audioText": "picnic",
+   "options": ["picnic", "duck", "cloud", "rain"],
+   "answer": "picnic",
+   "explanation": "录音读的是 picnic，意思是“野餐”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-021"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-duck.3d603405.mp3",
+   "audioText": "duck",
+   "options": ["bird", "duck", "picnic", "cloud"],
+   "answer": "duck",
+   "explanation": "录音读的是 duck，意思是“鸭子”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-022"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-pond.de1fc6b7.mp3",
+   "audioText": "pond",
+   "options": ["point", "put", "pond", "pen"],
+   "answer": "pond",
+   "explanation": "录音读的是 pond，意思是“池塘”。注意和 point、put、pen 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-023"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-when-are-we-going-to-eat.0eeb26d3.mp3",
+   "audioText": "When are we going to eat?",
+   "options": [
+    "Where are we going to eat?",
+    "What are we going to eat?",
+    "When are we going to sleep?",
+    "When are we going to eat?"
+   ],
+   "answer": "When are we going to eat?",
+   "explanation": "录音读的是 When are we going to eat? 意思是“我们什么时候吃饭”。考点：When 问时间，Where 问地点，What 问什么。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-024"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cloud.e0119d95.mp3",
+   "audioText": "cloud",
+   "options": ["cloud", "rain", "snow", "sunny"],
+   "answer": "cloud",
+   "explanation": "录音读的是 cloud，意思是“云”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-025"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-rain.21f409e8.mp3",
+   "audioText": "rain",
+   "options": ["snow", "rain", "cloud", "windy"],
+   "answer": "rain",
+   "explanation": "录音读的是 rain，意思是“雨；下雨”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-026"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-later.1f4d1042.mp3",
+   "audioText": "later",
+   "options": ["letter", "water", "later", "lake"],
+   "answer": "later",
+   "explanation": "录音读的是 later，意思是“后来；以后”。注意和 letter、water、lake 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-027"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-s-going-to-rain.fa5f97ba.mp3",
+   "audioText": "It's going to rain.",
+   "options": ["It's going to snow.", "It's raining.", "It's going to be sunny.", "It's going to rain."],
+   "answer": "It's going to rain.",
+   "explanation": "录音读的是 It's going to rain. 意思是“要下雨了”。考点：be going to 表示将要发生。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-028"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-snow.ac565cd7.mp3",
+   "audioText": "snow",
+   "options": ["snow", "rain", "sunny", "hot"],
+   "answer": "snow",
+   "explanation": "录音读的是 snow，意思是“雪；下雪”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-029"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sunny.4832335f.mp3",
+   "audioText": "sunny",
+   "options": ["windy", "sunny", "rain", "cloud"],
+   "answer": "sunny",
+   "explanation": "录音读的是 sunny，意思是“晴朗的”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-030"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-dry.ed307f84.mp3",
+   "audioText": "dry",
+   "options": ["try", "cry", "dry", "draw"],
+   "answer": "dry",
+   "explanation": "录音读的是 dry，意思是“干的”。注意和 try、cry、draw 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-031"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-will-snow-in-harbin.f95c4f1c.mp3",
+   "audioText": "It will snow in Harbin.",
+   "options": ["It will rain in Harbin.", "It will snow in Beijing.", "It was snowy in Harbin.", "It will snow in Harbin."],
+   "answer": "It will snow in Harbin.",
+   "explanation": "录音读的是 It will snow in Harbin. 意思是“哈尔滨将会下雪”。考点：will + 动词原形 表示将来。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-032"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-windy.b845cc2c.mp3",
+   "audioText": "windy",
+   "options": ["windy", "sunny", "snow", "hot"],
+   "answer": "windy",
+   "explanation": "录音读的是 windy，意思是“有风的”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-033"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hot.56cb52cb.mp3",
+   "audioText": "hot",
+   "options": ["cold", "hot", "windy", "rain"],
+   "answer": "hot",
+   "explanation": "录音读的是 hot，意思是“热的”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-034"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hurry.95ef61a2.mp3",
+   "audioText": "hurry",
+   "options": ["happy", "heavy", "hurry", "hungry"],
+   "answer": "hurry",
+   "explanation": "录音读的是 hurry，意思是“赶快”。注意和 happy、heavy、hungry 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-035"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-let-s-have-a-picnic.fd6924d0.mp3",
+   "audioText": "Let's have a picnic.",
+   "options": ["Let's have a party.", "Let's have lunch.", "Let's play a game.", "Let's have a picnic."],
+   "answer": "Let's have a picnic.",
+   "explanation": "录音读的是 Let's have a picnic. 意思是“我们去野餐吧”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-036"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cold.2a037e18.mp3",
+   "audioText": "cold",
+   "options": ["cold", "hot", "sunny", "rain"],
+   "answer": "cold",
+   "explanation": "录音读的是 cold，意思是“冷的”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-037"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-tomorrow.febb8111.mp3",
+   "audioText": "tomorrow",
+   "options": ["today", "tomorrow", "tonight", "morning"],
+   "answer": "tomorrow",
+   "explanation": "录音读的是 tomorrow，意思是“明天”。注意和 today、tonight、morning 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-038"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-will-be-windy-tomorrow.18d592c3.mp3",
+   "audioText": "It will be windy tomorrow.",
+   "options": ["It will be sunny tomorrow.", "It was windy yesterday.", "It will be windy tomorrow.", "It will be windy today."],
+   "answer": "It will be windy tomorrow.",
+   "explanation": "录音读的是 It will be windy tomorrow. 意思是“明天会刮风”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-039"
+  },
+  {
+   "unit": "M2",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-weather.47fc4d7b.mp3",
+   "audioText": "weather",
+   "options": ["water", "weekend", "together", "weather"],
+   "answer": "weather",
+   "explanation": "录音读的是 weather，意思是“天气”。注意和 water、weekend、together 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. 核心单词：picnic、duck、pond、cloud、later、hurry、dry、look like、rain、snow、sunny、windy、hot、cold、tomorrow、weather；核心句型：When are we going to eat? We're going to have a picnic. It's going to rain. It will snow in Harbin. It will be windy/sunny/hot/cold. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-040"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sun.0e7672f3.mp3",
+   "audioText": "sun",
+   "options": ["sun", "bird", "kite", "tree"],
+   "answer": "sun",
+   "explanation": "录音读的是 sun，意思是“太阳”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-041"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bird.8335424b.mp3",
+   "audioText": "bird",
+   "options": ["kite", "bird", "cow", "rabbit"],
+   "answer": "bird",
+   "explanation": "录音读的是 bird，意思是“鸟”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-042"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-shine.357ddaf4.mp3",
+   "audioText": "shine",
+   "options": ["shop", "sing", "shine", "fine"],
+   "answer": "shine",
+   "explanation": "录音读的是 shine，意思是“照耀”。注意和 shop、sing、fine 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-043"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-sun-is-shining.88f1c6d5.mp3",
+   "audioText": "The sun is shining.",
+   "options": ["The moon is shining.", "The sun was shining.", "The sun is setting.", "The sun is shining."],
+   "answer": "The sun is shining.",
+   "explanation": "录音读的是 The sun is shining. 意思是“太阳正照耀着”。考点：is/are + 动词-ing 表示正在发生。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-044"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cow.3d50915e.mp3",
+   "audioText": "cow",
+   "options": ["cow", "horse", "sheep", "rabbit"],
+   "answer": "cow",
+   "explanation": "录音读的是 cow，意思是“奶牛”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-045"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-rabbit.09785b0f.mp3",
+   "audioText": "rabbit",
+   "options": ["cow", "rabbit", "bird", "horse"],
+   "answer": "rabbit",
+   "explanation": "录音读的是 rabbit，意思是“兔子”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-046"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-cry.f9ef023e.mp3",
+   "audioText": "cry",
+   "options": ["dry", "try", "cry", "fly"],
+   "answer": "cry",
+   "explanation": "录音读的是 cry，意思是“哭”。注意和 dry、try、fly 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-047"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-cows-are-drinking-water.644ce52c.mp3",
+   "audioText": "The cows are drinking water.",
+   "options": [
+    "The cows are eating grass.",
+    "The cow is drinking water.",
+    "The horses are drinking water.",
+    "The cows are drinking water."
+   ],
+   "answer": "The cows are drinking water.",
+   "explanation": "录音读的是 The cows are drinking water. 意思是“奶牛们正在喝水”。考点：注意 cow 和 cows、is 和 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-048"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-horse.1645645c.mp3",
+   "audioText": "horse",
+   "options": ["horse", "cow", "sheep", "bird"],
+   "answer": "horse",
+   "explanation": "录音读的是 horse，意思是“马”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-049"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-kite.ecfedc2d.mp3",
+   "audioText": "kite",
+   "options": ["bird", "kite", "sun", "flower"],
+   "answer": "kite",
+   "explanation": "录音读的是 kite，意思是“风筝”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-050"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-everyone.883f91db.mp3",
+   "audioText": "everyone",
+   "options": ["every day", "everything", "everyone", "someone"],
+   "answer": "everyone",
+   "explanation": "录音读的是 everyone，意思是“每人；大家”。注意和 every day、everything、someone 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-051"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-birds-are-singing.363c1c24.mp3",
+   "audioText": "The birds are singing.",
+   "options": ["The birds are flying.", "The girls are singing.", "The bird is singing.", "The birds are singing."],
+   "answer": "The birds are singing.",
+   "explanation": "录音读的是 The birds are singing. 意思是“鸟儿们在唱歌”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-052"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sheep.d92a37a5.mp3",
+   "audioText": "sheep",
+   "options": ["sheep", "cow", "horse", "rabbit"],
+   "answer": "sheep",
+   "explanation": "录音读的是 sheep，意思是“绵羊”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-053"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-tree.018fda22.mp3",
+   "audioText": "tree",
+   "options": ["grass", "tree", "flower", "sun"],
+   "answer": "tree",
+   "explanation": "录音读的是 tree，意思是“树”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-054"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-blow.bc642f2b.mp3",
+   "audioText": "blow",
+   "options": ["blue", "slow", "blow", "bowl"],
+   "answer": "blow",
+   "explanation": "录音读的是 blow，意思是“吹；刮”。注意和 blue、slow、bowl 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-055"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-wind-is-blowing.d91d7226.mp3",
+   "audioText": "The wind is blowing.",
+   "options": ["The wind is cold.", "The kite is flying.", "The wind was blowing.", "The wind is blowing."],
+   "answer": "The wind is blowing.",
+   "explanation": "录音读的是 The wind is blowing. 意思是“风在吹”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-056"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-grass.efd28465.mp3",
+   "audioText": "grass",
+   "options": ["grass", "tree", "flower", "cow"],
+   "answer": "grass",
+   "explanation": "录音读的是 grass，意思是“草”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-057"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-photo.d5a66c7a.mp3",
+   "audioText": "photo",
+   "options": ["phone", "photo", "potato", "hello"],
+   "answer": "photo",
+   "explanation": "录音读的是 photo，意思是“照片”。注意和 phone、potato、hello 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-058"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-everyone-is-happy.6414991f.mp3",
+   "audioText": "Everyone is happy.",
+   "options": ["Everyone is hungry.", "Everyone was happy.", "Everyone is happy.", "Everybody is here."],
+   "answer": "Everyone is happy.",
+   "explanation": "录音读的是 Everyone is happy. 意思是“大家都很开心”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-059"
+  },
+  {
+   "unit": "M3",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-drink.077fc421.mp3",
+   "audioText": "drink",
+   "options": ["think", "pink", "drum", "drink"],
+   "answer": "drink",
+   "explanation": "录音读的是 drink，意思是“喝”。注意和 think、pink、drum 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. 核心单词：shine、sun、bird、cry、everyone、fly away、photo、cow、rabbit、horse、sheep、blow、grass、drink；核心句型：The sun is shining. The birds are singing. Everyone is happy. The cows are drinking water. What are they doing? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-060"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-balloon.4fc27d6c.mp3",
+   "audioText": "balloon",
+   "options": ["balloon", "kite", "cake", "present"],
+   "answer": "balloon",
+   "explanation": "录音读的是 balloon，意思是“气球”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-061"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-stairs.d9efa5e0.mp3",
+   "audioText": "stairs",
+   "options": ["door", "stairs", "window", "desk"],
+   "answer": "stairs",
+   "explanation": "录音读的是 stairs，意思是“楼梯”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-062"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-fall.6ffdefaa.mp3",
+   "audioText": "fall",
+   "options": ["ball", "tall", "fall", "full"],
+   "answer": "fall",
+   "explanation": "录音读的是 fall，意思是“落下；掉下”。注意和 ball、tall、full 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-063"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-balloons-are-flying-away.04bae54a.mp3",
+   "audioText": "The balloons are flying away!",
+   "options": [
+    "The balloons are flying high!",
+    "The birds are flying away!",
+    "The balloon is flying away!",
+    "The balloons are flying away!"
+   ],
+   "answer": "The balloons are flying away!",
+   "explanation": "录音读的是 The balloons are flying away! 意思是“气球飞走了”。考点：fly away 飞走。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-064"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cake.9b725798.mp3",
+   "audioText": "cake",
+   "options": ["cake", "balloon", "present", "apple"],
+   "answer": "cake",
+   "explanation": "录音读的是 cake，意思是“蛋糕”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-065"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-present.6b91df68.mp3",
+   "audioText": "present",
+   "options": ["cake", "present", "balloon", "bag"],
+   "answer": "present",
+   "explanation": "录音读的是 present，意思是“礼物”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-066"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-stairs.d9efa5e0.mp3",
+   "audioText": "stairs",
+   "options": ["stars", "stays", "stairs", "chairs"],
+   "answer": "stairs",
+   "explanation": "录音读的是 stairs，意思是“楼梯”。注意和 stars、stays、chairs 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-067"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-the-apples-are-falling-down-the-stairs.d318b305.mp3",
+   "audioText": "The apples are falling down the stairs.",
+   "options": [
+    "The apples are falling off the tree.",
+    "The oranges are falling down the stairs.",
+    "The apple is falling down the stairs.",
+    "The apples are falling down the stairs."
+   ],
+   "answer": "The apples are falling down the stairs.",
+   "explanation": "录音读的是 The apples are falling down the stairs. 意思是“苹果正滚下楼梯”。考点：fall down the stairs 从楼梯上掉下去。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-068"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-apple.5cb204f0.mp3",
+   "audioText": "apple",
+   "options": ["apple", "banana", "pear", "cake"],
+   "answer": "apple",
+   "explanation": "录音读的是 apple，意思是“苹果”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-069"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-banana.4c8c7bc2.mp3",
+   "audioText": "banana",
+   "options": ["apple", "banana", "pear", "balloon"],
+   "answer": "banana",
+   "explanation": "录音读的是 banana，意思是“香蕉”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-070"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-mess.48ecaa37.mp3",
+   "audioText": "mess",
+   "options": ["miss", "mouse", "mess", "much"],
+   "answer": "mess",
+   "explanation": "录音读的是 mess，意思是“杂乱”。注意和 miss、mouse、much 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-071"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-s-happening.04a269ca.mp3",
+   "audioText": "What's happening?",
+   "options": ["What happened?", "What's this?", "What's the matter?", "What's happening?"],
+   "answer": "What's happening?",
+   "explanation": "录音读的是 What's happening? 意思是“发生什么事了”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-072"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-pear.7af65f64.mp3",
+   "audioText": "pear",
+   "options": ["pear", "apple", "banana", "present"],
+   "answer": "pear",
+   "explanation": "录音读的是 pear，意思是“梨”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-073"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-party.2b95f4ea.mp3",
+   "audioText": "party",
+   "options": ["cake", "party", "kite", "box"],
+   "answer": "party",
+   "explanation": "录音读的是 party，意思是“聚会”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-074"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-happen.67de2309.mp3",
+   "audioText": "happen",
+   "options": ["happy", "open", "happen", "apple"],
+   "answer": "happen",
+   "explanation": "录音读的是 happen，意思是“发生”。注意和 happy、open、apple 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-075"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-a-mess.54467d36.mp3",
+   "audioText": "What a mess!",
+   "options": ["What a day!", "What a pity!", "What a nice dress!", "What a mess!"],
+   "answer": "What a mess!",
+   "explanation": "录音读的是 What a mess! 意思是“真是一团糟”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-076"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-box.0e2683ce.mp3",
+   "audioText": "box",
+   "options": ["box", "bag", "cake", "balloon"],
+   "answer": "box",
+   "explanation": "录音读的是 box，意思是“盒子”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-077"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-laugh.24cbe606.mp3",
+   "audioText": "laugh",
+   "options": ["late", "laugh", "last", "leaf"],
+   "answer": "laugh",
+   "explanation": "录音读的是 laugh，意思是“笑”。注意和 late、last、leaf 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-078"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-who-can-help-me.e238ed1c.mp3",
+   "audioText": "Who can help me?",
+   "options": ["Who can help him?", "Who can see me?", "Who can help me?", "Can you help me?"],
+   "answer": "Who can help me?",
+   "explanation": "录音读的是 Who can help me? 意思是“谁能帮帮我”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-079"
+  },
+  {
+   "unit": "M4",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-catch.6d2715de.mp3",
+   "audioText": "catch",
+   "options": ["cat", "match", "cake", "catch"],
+   "answer": "catch",
+   "explanation": "录音读的是 catch，意思是“接住；抓住”。注意和 cat、match、cake 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. 核心单词：balloon、fly away、party、cake、present、stairs、fall down、apple、mess、happen、help、laugh、catch；核心句型：The balloons are flying away! The apples are falling down the stairs. What's happening? What a mess! Who can help me? 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-080"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-suona.b96c4cac.mp3",
+   "audioText": "suona",
+   "options": ["suona", "drum", "piano", "guitar"],
+   "answer": "suona",
+   "explanation": "录音读的是 suona，意思是“唢呐”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-081"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-phone.5f94e933.mp3",
+   "audioText": "phone",
+   "options": ["TV", "phone", "light", "bike"],
+   "answer": "phone",
+   "explanation": "录音读的是 phone，意思是“电话”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-082"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-ring.e4b4d2d8.mp3",
+   "audioText": "ring",
+   "options": ["rain", "sing", "ring", "wing"],
+   "answer": "ring",
+   "explanation": "录音读的是 ring，意思是“（铃）响”。注意和 rain、sing、wing 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-083"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-is-playing-the-suona-but-the-phone-rings.fff1cf03.mp3",
+   "audioText": "He is playing the suona, but the phone rings.",
+   "options": [
+    "He is playing the drum, but the phone rings.",
+    "He is playing the suona, and the phone rings.",
+    "He is playing football, but it starts to rain.",
+    "He is playing the suona, but the phone rings."
+   ],
+   "answer": "He is playing the suona, but the phone rings.",
+   "explanation": "录音读的是 He is playing the suona, but the phone rings. 意思是“他正在吹唢呐，可是电话响了”。考点：正在做某事 + but + 突然发生的事。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-084"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-bike.45ab107f.mp3",
+   "audioText": "bike",
+   "options": ["bike", "bus", "car", "phone"],
+   "answer": "bike",
+   "explanation": "录音读的是 bike，意思是“自行车”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-085"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-umbrella.0e90c9b5.mp3",
+   "audioText": "umbrella",
+   "options": ["hat", "umbrella", "bike", "phone"],
+   "answer": "umbrella",
+   "explanation": "录音读的是 umbrella，意思是“雨伞”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-086"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-start.e3358763.mp3",
+   "audioText": "start",
+   "options": ["star", "stop", "start", "stand"],
+   "answer": "start",
+   "explanation": "录音读的是 start，意思是“开始”。注意和 star、stop、stand 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-087"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-starts-to-rain.362bb76e.mp3",
+   "audioText": "It starts to rain.",
+   "options": ["It starts to snow.", "It stops raining.", "It's going to rain.", "It starts to rain."],
+   "answer": "It starts to rain.",
+   "explanation": "录音读的是 It starts to rain. 意思是“开始下雨了”。考点：start to do 开始做某事。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-088"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-drum.feb1821e.mp3",
+   "audioText": "drum",
+   "options": ["drum", "piano", "guitar", "suona"],
+   "answer": "drum",
+   "explanation": "录音读的是 drum，意思是“鼓”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-089"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-piano.6f112b77.mp3",
+   "audioText": "piano",
+   "options": ["drum", "piano", "violin", "guitar"],
+   "answer": "piano",
+   "explanation": "录音读的是 piano，意思是“钢琴”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-090"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-rain.21f409e8.mp3",
+   "audioText": "rain",
+   "options": ["ring", "run", "rain", "train"],
+   "answer": "rain",
+   "explanation": "录音读的是 rain，意思是“下雨”。注意和 ring、run、train 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-091"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-s-riding-his-bike-but-it-starts-to-rain.70e42cef.mp3",
+   "audioText": "He's riding his bike, but it starts to rain.",
+   "options": [
+    "He's riding his horse, but it starts to rain.",
+    "He's riding his bike, and it starts to rain.",
+    "He rides his bike when it rains.",
+    "He's riding his bike, but it starts to rain."
+   ],
+   "answer": "He's riding his bike, but it starts to rain.",
+   "explanation": "录音读的是 He's riding his bike, but it starts to rain. 意思是“他正在骑自行车，可是开始下雨了”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-092"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-guitar.4b74a335.mp3",
+   "audioText": "guitar",
+   "options": ["guitar", "violin", "piano", "drum"],
+   "answer": "guitar",
+   "explanation": "录音读的是 guitar，意思是“吉他”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-093"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-tv.e8f1b540.mp3",
+   "audioText": "TV",
+   "options": ["phone", "TV", "light", "computer"],
+   "answer": "TV",
+   "explanation": "录音读的是 TV，意思是“电视”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-094"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-ride.1db82a07.mp3",
+   "audioText": "ride",
+   "options": ["rice", "read", "ride", "write"],
+   "answer": "ride",
+   "explanation": "录音读的是 ride，意思是“骑”。注意和 rice、read、write 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-095"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-please-answer-the-phone.6760e119.mp3",
+   "audioText": "Please answer the phone.",
+   "options": ["Please answer the question.", "Please call me.", "Please turn off the phone.", "Please answer the phone."],
+   "answer": "Please answer the phone.",
+   "explanation": "录音读的是 Please answer the phone. 意思是“请接一下电话”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-096"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-light.32b7a29e.mp3",
+   "audioText": "light",
+   "options": ["light", "TV", "phone", "sun"],
+   "answer": "light",
+   "explanation": "录音读的是 light，意思是“灯”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-097"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-loudly.0c52a4e7.mp3",
+   "audioText": "loudly",
+   "options": ["lovely", "loudly", "slowly", "cloudy"],
+   "answer": "loudly",
+   "explanation": "录音读的是 loudly，意思是“大声地”。注意和 lovely、slowly、cloudy 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-098"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-don-t-worry.55e10f7a.mp3",
+   "audioText": "Don't worry.",
+   "options": ["Don't hurry.", "Don't run.", "Don't worry.", "Don't cry."],
+   "answer": "Don't worry.",
+   "explanation": "录音读的是 Don't worry. 意思是“别担心”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-099"
+  },
+  {
+   "unit": "M5",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-play.0134ba49.mp3",
+   "audioText": "play",
+   "options": ["please", "plane", "place", "play"],
+   "answer": "play",
+   "explanation": "录音读的是 play，意思是“演奏；玩”。注意和 please、plane、place 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. 核心单词：suona、phone、ring、start、rain、bike、ride、umbrella、music、piano、drum、violin、loud、wet；核心句型：He is playing the suona, but the phone rings. He's riding his bike, but it starts to rain. （正在做某事 + but + 突然发生的事） 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-100"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-card.b367ec01.mp3",
+   "audioText": "card",
+   "options": ["card", "present", "cake", "letter"],
+   "answer": "card",
+   "explanation": "录音读的是 card，意思是“卡片”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-101"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-spaceship.b9def531.mp3",
+   "audioText": "spaceship",
+   "options": ["plane", "spaceship", "star", "moon"],
+   "answer": "spaceship",
+   "explanation": "录音读的是 spaceship，意思是“宇宙飞船”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-102"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-yesterday.3184531f.mp3",
+   "audioText": "yesterday",
+   "options": ["today", "Tuesday", "yesterday", "yes"],
+   "answer": "yesterday",
+   "explanation": "录音读的是 yesterday，意思是“昨天”。注意和 today、Tuesday、yes 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-103"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-it-was-sam-s-birthday-yesterday.b7450969.mp3",
+   "audioText": "It was Sam's birthday yesterday.",
+   "options": [
+    "It is Sam's birthday today.",
+    "It was Sam's birthday last week.",
+    "It was Amy's birthday yesterday.",
+    "It was Sam's birthday yesterday."
+   ],
+   "answer": "It was Sam's birthday yesterday.",
+   "explanation": "录音读的是 It was Sam's birthday yesterday. 意思是“昨天是萨姆的生日”。考点：was 是 is 的过去式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-104"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-astronaut.c5be0dbd.mp3",
+   "audioText": "astronaut",
+   "options": ["astronaut", "doctor", "teacher", "spaceship"],
+   "answer": "astronaut",
+   "explanation": "录音读的是 astronaut，意思是“航天员”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-105"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-moon.2fafea80.mp3",
+   "audioText": "moon",
+   "options": ["star", "moon", "sun", "Earth"],
+   "answer": "moon",
+   "explanation": "录音读的是 moon，意思是“月亮”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-106"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-spaceship.b9def531.mp3",
+   "audioText": "spaceship",
+   "options": ["space", "sheep", "spaceship", "ship"],
+   "answer": "spaceship",
+   "explanation": "录音读的是 spaceship，意思是“宇宙飞船”。注意和 space、sheep、ship 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-107"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-this-is-a-model-of-a-spaceship.350721ee.mp3",
+   "audioText": "This is a model of a spaceship.",
+   "options": [
+    "This is a model of a plane.",
+    "This is a photo of a spaceship.",
+    "That is a model of a ship.",
+    "This is a model of a spaceship."
+   ],
+   "answer": "This is a model of a spaceship.",
+   "explanation": "录音读的是 This is a model of a spaceship. 意思是“这是一个宇宙飞船模型”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-108"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-star.d6b57645.mp3",
+   "audioText": "star",
+   "options": ["star", "moon", "sun", "spaceship"],
+   "answer": "star",
+   "explanation": "录音读的是 star，意思是“星星”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-109"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-earth.9a0f412e.mp3",
+   "audioText": "Earth",
+   "options": ["moon", "Earth", "star", "sun"],
+   "answer": "Earth",
+   "explanation": "录音读的是 Earth，意思是“地球”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-110"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-name.e8f3847e.mp3",
+   "audioText": "name",
+   "options": ["nine", "game", "name", "same"],
+   "answer": "name",
+   "explanation": "录音读的是 name，意思是“名字”。注意和 nine、game、same 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-111"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-how-old-was-he.46758ebc.mp3",
+   "audioText": "How old was he?",
+   "options": ["How old is he?", "How tall was he?", "How old were they?", "How old was he?"],
+   "answer": "How old was he?",
+   "explanation": "录音读的是 How old was he? 意思是“他（那时）多大”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-112"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-chocolate.19665acc.mp3",
+   "audioText": "chocolate",
+   "options": ["chocolate", "cake", "sweets", "ice cream"],
+   "answer": "chocolate",
+   "explanation": "录音读的是 chocolate，意思是“巧克力”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-113"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-plane.07ea6e17.mp3",
+   "audioText": "plane",
+   "options": ["spaceship", "plane", "bike", "bus"],
+   "answer": "plane",
+   "explanation": "录音读的是 plane，意思是“飞机”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-114"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-first.e18cfe55.mp3",
+   "audioText": "first",
+   "options": ["fast", "fish", "first", "last"],
+   "answer": "first",
+   "explanation": "录音读的是 first，意思是“第一”。注意和 fast、fish、last 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-115"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-was-twelve-years-old.da75c194.mp3",
+   "audioText": "He was twelve years old.",
+   "options": ["He is twelve years old.", "He was eleven years old.", "She was twelve years old.", "He was twelve years old."],
+   "answer": "He was twelve years old.",
+   "explanation": "录音读的是 He was twelve years old. 意思是“他（那时）十二岁”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-116"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sweets.b9117c80.mp3",
+   "audioText": "sweets",
+   "options": ["sweets", "chocolate", "cake", "ice cream"],
+   "answer": "sweets",
+   "explanation": "录音读的是 sweets，意思是“糖果”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-117"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-model.3c62e8ff.mp3",
+   "audioText": "model",
+   "options": ["middle", "model", "mother", "mouth"],
+   "answer": "model",
+   "explanation": "录音读的是 model，意思是“模型”。注意和 middle、mother、mouth 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-118"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-were-you-at-home-yesterday.29fe0803.mp3",
+   "audioText": "Were you at home yesterday?",
+   "options": [
+    "Were you at school yesterday?",
+    "Are you at home today?",
+    "Were you at home yesterday?",
+    "Was he at home yesterday?"
+   ],
+   "answer": "Were you at home yesterday?",
+   "explanation": "录音读的是 Were you at home yesterday? 意思是“你昨天在家吗”。考点：you、we、they 的过去式用 were。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-119"
+  },
+  {
+   "unit": "M6",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-were.be80fc2a.mp3",
+   "audioText": "were",
+   "options": ["where", "wear", "was", "were"],
+   "answer": "were",
+   "explanation": "录音读的是 were，意思是“是（were 用于 you、we、they）”。注意和 where、wear、was 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. 核心单词：yesterday、was、were、birthday、party、cake、card、spaceship、astronaut、model、name、first、space、moon、Earth；核心句型：It was Daming's birthday yesterday. Where were you yesterday? I was at home. The name of the spaceship is Shenzhou V. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-120"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-video.c22ba5db.mp3",
+   "audioText": "video",
+   "options": ["video", "camera", "TV", "computer"],
+   "answer": "video",
+   "explanation": "录音读的是 video，意思是“视频”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-121"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-computer.4ded65f0.mp3",
+   "audioText": "computer",
+   "options": ["TV", "computer", "phone", "video"],
+   "answer": "computer",
+   "explanation": "录音读的是 computer，意思是“电脑”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-122"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-spent.c7caaf94.mp3",
+   "audioText": "spent",
+   "options": ["sent", "spoon", "spent", "speak"],
+   "answer": "spent",
+   "explanation": "录音读的是 spent，意思是“花费（spend 的过去式）”。注意和 sent、spoon、speak 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-123"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-spent-about-twenty-one-hours-in-space.ae19f321.mp3",
+   "audioText": "He spent about twenty-one hours in space.",
+   "options": [
+    "He spent about twenty hours in space.",
+    "He spent about twenty-one days in space.",
+    "He spent about twenty-one hours at home.",
+    "He spent about twenty-one hours in space."
+   ],
+   "answer": "He spent about twenty-one hours in space.",
+   "explanation": "录音读的是 He spent about twenty-one hours in space. 意思是“他在太空中度过了大约二十一个小时”。考点：spent 是 spend 的过去式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-124"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-letter.edb5b60a.mp3",
+   "audioText": "letter",
+   "options": ["letter", "card", "book", "video"],
+   "answer": "letter",
+   "explanation": "录音读的是 letter，意思是“信”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-125"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hear.770b1dc8.mp3",
+   "audioText": "hear",
+   "options": ["see", "hear", "write", "read"],
+   "answer": "hear",
+   "explanation": "录音读的是 hear，意思是“听见”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-126"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-hour.bfa4ae9d.mp3",
+   "audioText": "hour",
+   "options": ["house", "flower", "hour", "hot"],
+   "answer": "hour",
+   "explanation": "录音读的是 hour，意思是“小时”。注意和 house、flower、hot 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-127"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-couldn-t-see-or-hear.ab114421.mp3",
+   "audioText": "She couldn't see or hear.",
+   "options": ["She couldn't sing or dance.", "She could see and hear.", "He couldn't see or hear.", "She couldn't see or hear."],
+   "answer": "She couldn't see or hear.",
+   "explanation": "录音读的是 She couldn't see or hear. 意思是“她看不见也听不见”。考点：couldn't = could not，过去不能。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-128"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-see.a85f13eb.mp3",
+   "audioText": "see",
+   "options": ["see", "hear", "write", "read"],
+   "answer": "see",
+   "explanation": "录音读的是 see，意思是“看见”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-129"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-write.4689cc7b.mp3",
+   "audioText": "write",
+   "options": ["read", "write", "see", "hear"],
+   "answer": "write",
+   "explanation": "录音读的是 write，意思是“写”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-130"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-space.3f30b7c3.mp3",
+   "audioText": "space",
+   "options": ["place", "face", "space", "speak"],
+   "answer": "space",
+   "explanation": "录音读的是 space，意思是“太空”。注意和 place、face、speak 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-131"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-made-a-video-in-space.ddab574c.mp3",
+   "audioText": "He made a video in space.",
+   "options": [
+    "He watched a video in space.",
+    "He made a video at school.",
+    "He made a model in space.",
+    "He made a video in space."
+   ],
+   "answer": "He made a video in space.",
+   "explanation": "录音读的是 He made a video in space. 意思是“他在太空中拍了一段视频”。考点：made 是 make 的过去式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-132"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-read.1d856ead.mp3",
+   "audioText": "read",
+   "options": ["read", "write", "letter", "hear"],
+   "answer": "read",
+   "explanation": "录音读的是 read，意思是“读”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-133"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-earth.9a0f412e.mp3",
+   "audioText": "Earth",
+   "options": ["moon", "Earth", "star", "spaceship"],
+   "answer": "Earth",
+   "explanation": "录音读的是 Earth，意思是“地球”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-134"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-about.bc34fdcc.mp3",
+   "audioText": "about",
+   "options": ["above", "around", "about", "again"],
+   "answer": "about",
+   "explanation": "录音读的是 about，意思是“大约”。注意和 above、around、again 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-135"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-she-learned-to-read-and-write.f67e34f7.mp3",
+   "audioText": "She learned to read and write.",
+   "options": [
+    "She learned to sing and dance.",
+    "She liked to read and write.",
+    "He learned to read and write.",
+    "She learned to read and write."
+   ],
+   "answer": "She learned to read and write.",
+   "explanation": "录音读的是 She learned to read and write. 意思是“她学会了读和写”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-136"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-teacher.053b9164.mp3",
+   "audioText": "teacher",
+   "options": ["teacher", "doctor", "farmer", "astronaut"],
+   "answer": "teacher",
+   "explanation": "录音读的是 teacher，意思是“老师”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-137"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-could.59917222.mp3",
+   "audioText": "could",
+   "options": ["cold", "could", "would", "good"],
+   "answer": "could",
+   "explanation": "录音读的是 could，意思是“能（can 的过去式）”。注意和 cold、would、good 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-138"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-he-flew-around-the-earth.463e8907.mp3",
+   "audioText": "He flew around the Earth.",
+   "options": ["He flew to the moon.", "He walked around the lake.", "He flew around the Earth.", "He drove around the city."],
+   "answer": "He flew around the Earth.",
+   "explanation": "录音读的是 He flew around the Earth. 意思是“他绕着地球飞行”。考点：flew 是 fly 的过去式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-139"
+  },
+  {
+   "unit": "M7",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-learn.95612b39.mp3",
+   "audioText": "learn",
+   "options": ["lunch", "turn", "leave", "learn"],
+   "answer": "learn",
+   "explanation": "录音读的是 learn，意思是“学习”。注意和 lunch、turn、leave 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. 核心单词：spend/spent、about、hour、space、video、Earth、fly/flew、could/couldn't、see、hear、learn、read、write/wrote；核心句型：He spent about twenty-one hours in space. He made a video. She couldn't see or hear. She learned to read and write. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-140"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cup.a9dc1b89.mp3",
+   "audioText": "cup",
+   "options": ["cup", "hat", "cap", "box"],
+   "answer": "cup",
+   "explanation": "录音读的是 cup，意思是“杯子”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-141"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-hat.4679c884.mp3",
+   "audioText": "hat",
+   "options": ["cap", "hat", "coat", "scarf"],
+   "answer": "hat",
+   "explanation": "录音读的是 hat，意思是“帽子”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-142"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-why.421f6038.mp3",
+   "audioText": "why",
+   "options": ["white", "what", "why", "way"],
+   "answer": "why",
+   "explanation": "录音读的是 why，意思是“为什么”。注意和 white、what、way 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-143"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-why-do-you-have-cups-on-your-heads.96870524.mp3",
+   "audioText": "Why do you have cups on your heads?",
+   "options": [
+    "Why do you have hats on your heads?",
+    "Why do you have cups in your hands?",
+    "Why does he have a cup on his head?",
+    "Why do you have cups on your heads?"
+   ],
+   "answer": "Why do you have cups on your heads?",
+   "explanation": "录音读的是 Why do you have cups on your heads? 意思是“你们为什么头上顶着杯子”。考点：Why 问原因，回答用 Because …",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-144"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-cap.8269640c.mp3",
+   "audioText": "cap",
+   "options": ["cap", "hat", "T-shirt", "gloves"],
+   "answer": "cap",
+   "explanation": "录音读的是 cap，意思是“鸭舌帽”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-145"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-coat.a6565eb0.mp3",
+   "audioText": "coat",
+   "options": ["T-shirt", "coat", "scarf", "shorts"],
+   "answer": "coat",
+   "explanation": "录音读的是 coat，意思是“外套”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-146"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-because.ae453873.mp3",
+   "audioText": "because",
+   "options": ["before", "become", "because", "box"],
+   "answer": "because",
+   "explanation": "录音读的是 because，意思是“因为”。注意和 before、become、box 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-147"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-why-are-you-wearing-a-hat.ba904b4b.mp3",
+   "audioText": "Why are you wearing a hat?",
+   "options": [
+    "Why are you wearing a coat?",
+    "Are you wearing a hat?",
+    "Why is she wearing a hat?",
+    "Why are you wearing a hat?"
+   ],
+   "answer": "Why are you wearing a hat?",
+   "explanation": "录音读的是 Why are you wearing a hat? 意思是“你为什么戴着帽子”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-148"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-scarf.254945e0.mp3",
+   "audioText": "scarf",
+   "options": ["scarf", "gloves", "coat", "hat"],
+   "answer": "scarf",
+   "explanation": "录音读的是 scarf，意思是“围巾”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-149"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-gloves.85e710a0.mp3",
+   "audioText": "gloves",
+   "options": ["scarf", "gloves", "cap", "boots"],
+   "answer": "gloves",
+   "explanation": "录音读的是 gloves，意思是“手套”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-150"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-head.2ce7d552.mp3",
+   "audioText": "head",
+   "options": ["hat", "bed", "head", "hand"],
+   "answer": "head",
+   "explanation": "录音读的是 head，意思是“头”。注意和 hat、bed、hand 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-151"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-because-it-s-sunny.4b6616dd.mp3",
+   "audioText": "Because it's sunny.",
+   "options": ["Because it's rainy.", "Because it's Sunday.", "Because it's windy.", "Because it's sunny."],
+   "answer": "Because it's sunny.",
+   "explanation": "录音读的是 Because it's sunny. 意思是“因为天气晴朗”。考点：注意 sunny 和 Sunday 读音不同。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-152"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sunglasses.9fe010d0.mp3",
+   "audioText": "sunglasses",
+   "options": ["sunglasses", "hat", "cap", "cup"],
+   "answer": "sunglasses",
+   "explanation": "录音读的是 sunglasses，意思是“太阳镜”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-153"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-t-shirt.fbbe204f.mp3",
+   "audioText": "T-shirt",
+   "options": ["coat", "T-shirt", "shorts", "cap"],
+   "answer": "T-shirt",
+   "explanation": "录音读的是 T-shirt，意思是“T恤衫”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-154"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-funny.a0b7d451.mp3",
+   "audioText": "funny",
+   "options": ["money", "sunny", "funny", "honey"],
+   "answer": "funny",
+   "explanation": "录音读的是 funny，意思是“好笑的”。注意和 money、sunny、honey 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-155"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-re-playing-a-game.4509eaf5.mp3",
+   "audioText": "We're playing a game.",
+   "options": ["We're playing football.", "We were playing a game.", "They're playing a game.", "We're playing a game."],
+   "answer": "We're playing a game.",
+   "explanation": "录音读的是 We're playing a game. 意思是“我们在玩游戏”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-156"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-shorts.82f57849.mp3",
+   "audioText": "shorts",
+   "options": ["shorts", "T-shirt", "coat", "boots"],
+   "answer": "shorts",
+   "explanation": "录音读的是 shorts，意思是“短裤”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-157"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-wear.654cc642.mp3",
+   "audioText": "wear",
+   "options": ["we", "wear", "wet", "year"],
+   "answer": "wear",
+   "explanation": "录音读的是 wear，意思是“穿；戴”。注意和 we、wet、year 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-158"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-why-are-you-laughing.15a50e39.mp3",
+   "audioText": "Why are you laughing?",
+   "options": ["Why are you crying?", "Why are you late?", "Why are you laughing?", "Why is he laughing?"],
+   "answer": "Why are you laughing?",
+   "explanation": "录音读的是 Why are you laughing? 意思是“你为什么在笑”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-159"
+  },
+  {
+   "unit": "M8",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-game.a13d373f.mp3",
+   "audioText": "game",
+   "options": ["name", "came", "green", "game"],
+   "answer": "game",
+   "explanation": "录音读的是 game，意思是“游戏”。注意和 name、came、green 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? 核心单词：why、because、cup、head、game、funny、laugh、wear、hat、cap、coat、scarf、gloves、sunglasses；核心句型：Why do you have cups on your heads? Because we're playing a game. Why are you wearing a hat? Because it's sunny. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-160"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-card.b367ec01.mp3",
+   "audioText": "card",
+   "options": ["card", "letter", "present", "flower"],
+   "answer": "card",
+   "explanation": "录音读的是 card，意思是“卡片”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-161"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-present.6b91df68.mp3",
+   "audioText": "present",
+   "options": ["card", "present", "cake", "box"],
+   "answer": "present",
+   "explanation": "录音读的是 present，意思是“礼物”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-162"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-wish.3a7cf383.mp3",
+   "audioText": "wish",
+   "options": ["fish", "watch", "wish", "wash"],
+   "answer": "wish",
+   "explanation": "录音读的是 wish，意思是“祝愿”。注意和 fish、watch、wash 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-163"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-best-wishes-to-you.ee9b28c5.mp3",
+   "audioText": "Best wishes to you!",
+   "options": ["Best wishes to her!", "Good luck to you!", "Happy birthday to you!", "Best wishes to you!"],
+   "answer": "Best wishes to you!",
+   "explanation": "录音读的是 Best wishes to you! 意思是“祝你一切顺利”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-164"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-flower.d72b2885.mp3",
+   "audioText": "flower",
+   "options": ["flower", "tree", "grass", "card"],
+   "answer": "flower",
+   "explanation": "录音读的是 flower，意思是“花”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-165"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-teacher.053b9164.mp3",
+   "audioText": "teacher",
+   "options": ["doctor", "teacher", "farmer", "astronaut"],
+   "answer": "teacher",
+   "explanation": "录音读的是 teacher，意思是“老师”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-166"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-happiness.0a403a37.mp3",
+   "audioText": "happiness",
+   "options": ["happy", "hungry", "happiness", "heavy"],
+   "answer": "happiness",
+   "explanation": "录音读的是 happiness，意思是“幸福”。注意和 happy、hungry、heavy 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-167"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-wishing-you-happiness-every-day.91cb458f.mp3",
+   "audioText": "Wishing you happiness every day.",
+   "options": [
+    "Wishing you good luck every day.",
+    "Wishing you happiness every year.",
+    "Wishing you a happy new year.",
+    "Wishing you happiness every day."
+   ],
+   "answer": "Wishing you happiness every day.",
+   "explanation": "录音读的是 Wishing you happiness every day. 意思是“祝你每天幸福”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-168"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-school.0c19bbc8.mp3",
+   "audioText": "school",
+   "options": ["school", "hospital", "shop", "home"],
+   "answer": "school",
+   "explanation": "录音读的是 school，意思是“学校”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-169"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-photo.d5a66c7a.mp3",
+   "audioText": "photo",
+   "options": ["camera", "photo", "card", "letter"],
+   "answer": "photo",
+   "explanation": "录音读的是 photo，意思是“照片”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-170"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-luck.bbab3283.mp3",
+   "audioText": "luck",
+   "options": ["look", "lunch", "luck", "lock"],
+   "answer": "luck",
+   "explanation": "录音读的是 luck，意思是“运气”。注意和 look、lunch、lock 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-171"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-ll-miss-you.98b74c28.mp3",
+   "audioText": "I'll miss you.",
+   "options": ["I'll meet you.", "I miss you.", "I'll call you.", "I'll miss you."],
+   "answer": "I'll miss you.",
+   "explanation": "录音读的是 I'll miss you. 意思是“我会想念你的”。考点：I'll = I will。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-172"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-camera.32a1a16b.mp3",
+   "audioText": "camera",
+   "options": ["camera", "photo", "phone", "computer"],
+   "answer": "camera",
+   "explanation": "录音读的是 camera，意思是“照相机”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-173"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-happy.930db320.mp3",
+   "audioText": "happy",
+   "options": ["sad", "happy", "angry", "tired"],
+   "answer": "happy",
+   "explanation": "录音读的是 happy，意思是“高兴的”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-174"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-miss.86ec5258.mp3",
+   "audioText": "miss",
+   "options": ["mess", "mix", "miss", "kiss"],
+   "answer": "miss",
+   "explanation": "录音读的是 miss，意思是“想念”。注意和 mess、mix、kiss 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-175"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-good-luck.3417d203.mp3",
+   "audioText": "Good luck!",
+   "options": ["Good night!", "Good job!", "Look out!", "Good luck!"],
+   "answer": "Good luck!",
+   "explanation": "录音读的是 Good luck! 意思是“祝你好运”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-176"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-sad.f486e093.mp3",
+   "audioText": "sad",
+   "options": ["sad", "happy", "angry", "tired"],
+   "answer": "sad",
+   "explanation": "录音读的是 sad，意思是“难过的”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-177"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-future.a3e4ff1f.mp3",
+   "audioText": "future",
+   "options": ["few", "future", "fruit", "funny"],
+   "answer": "future",
+   "explanation": "录音读的是 future，意思是“将来”。注意和 few、fruit、funny 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-178"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-thank-you-for-your-help.7729c1fe.mp3",
+   "audioText": "Thank you for your help.",
+   "options": ["Thank you for your card.", "Thanks for your help.", "Thank you for your help.", "Thank you for your present."],
+   "answer": "Thank you for your help.",
+   "explanation": "录音读的是 Thank you for your help. 意思是“谢谢你的帮助”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-179"
+  },
+  {
+   "unit": "M9",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-remember.78a44508.mp3",
+   "audioText": "remember",
+   "options": ["December", "number", "November", "remember"],
+   "answer": "remember",
+   "explanation": "录音读的是 remember，意思是“记得”。注意和 December、number、November 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. 核心单词：wish、best wishes、happiness、luck、miss、remember、forget、card、present、flower、photo、kind、helpful、future；核心句型：Best wishes to you! Wishing you happiness every day. Good luck! I'll miss you. Thank you for your help. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-180"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-computer.4ded65f0.mp3",
+   "audioText": "computer",
+   "options": ["computer", "TV", "phone", "video"],
+   "answer": "computer",
+   "explanation": "录音读的是 computer，意思是“电脑”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-181"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-science.119bed42.mp3",
+   "audioText": "science",
+   "options": ["maths", "science", "art", "music"],
+   "answer": "science",
+   "explanation": "录音读的是 science，意思是“科学”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-182"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-middle.c48a5d36.mp3",
+   "audioText": "middle",
+   "options": ["model", "little", "middle", "needle"],
+   "answer": "middle",
+   "explanation": "录音读的是 middle，意思是“中间的”。注意和 model、little、needle 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-183"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-re-going-to-different-schools.0d21fe45.mp3",
+   "audioText": "We're going to different schools.",
+   "options": [
+    "We're going to the same school.",
+    "We're going to different shops.",
+    "We went to different schools.",
+    "We're going to different schools."
+   ],
+   "answer": "We're going to different schools.",
+   "explanation": "录音读的是 We're going to different schools. 意思是“我们要去不同的学校了”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-184"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-art.9622ff6c.mp3",
+   "audioText": "art",
+   "options": ["art", "music", "science", "PE"],
+   "answer": "art",
+   "explanation": "录音读的是 art，意思是“美术”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-185"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-music.740f4a63.mp3",
+   "audioText": "music",
+   "options": ["art", "music", "PE", "maths"],
+   "answer": "music",
+   "explanation": "录音读的是 music，意思是“音乐”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-186"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-different.8ed8aace.mp3",
+   "audioText": "different",
+   "options": ["difficult", "dinner", "different", "delicious"],
+   "answer": "different",
+   "explanation": "录音读的是 different，意思是“不同的”。注意和 difficult、dinner、delicious 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-187"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-what-are-you-going-to-study.1832325d.mp3",
+   "audioText": "What are you going to study?",
+   "options": ["What are you going to do?", "What are you going to buy?", "What did you study?", "What are you going to study?"],
+   "answer": "What are you going to study?",
+   "explanation": "录音读的是 What are you going to study? 意思是“你打算学习什么”。考点：be going to 表示打算做某事。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-188"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-maths.7c3196d5.mp3",
+   "audioText": "maths",
+   "options": ["maths", "science", "art", "history"],
+   "answer": "maths",
+   "explanation": "录音读的是 maths，意思是“数学”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-189"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-pe.0e98d692.mp3",
+   "audioText": "PE",
+   "options": ["music", "PE", "art", "science"],
+   "answer": "PE",
+   "explanation": "录音读的是 PE，意思是“体育”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-190"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-study.bebc79e0.mp3",
+   "audioText": "study",
+   "options": ["student", "sunny", "study", "story"],
+   "answer": "study",
+   "explanation": "录音读的是 study，意思是“学习”。注意和 student、sunny、story 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-191"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-m-going-to-study-science.f2ad9900.mp3",
+   "audioText": "I'm going to study science.",
+   "options": [
+    "I'm going to study history.",
+    "I'm going to teach science.",
+    "I'm going to study Chinese.",
+    "I'm going to study science."
+   ],
+   "answer": "I'm going to study science.",
+   "explanation": "录音读的是 I'm going to study science. 意思是“我打算学习科学”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-192"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-history.8b0b7759.mp3",
+   "audioText": "history",
+   "options": ["history", "maths", "art", "map"],
+   "answer": "history",
+   "explanation": "录音读的是 history，意思是“历史”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-193"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-map.591a1551.mp3",
+   "audioText": "map",
+   "options": ["history", "map", "science", "computer"],
+   "answer": "map",
+   "explanation": "录音读的是 map，意思是“地图”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-194"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-history.8b0b7759.mp3",
+   "audioText": "history",
+   "options": ["story", "his", "history", "sister"],
+   "answer": "history",
+   "explanation": "录音读的是 history，意思是“历史”。注意和 story、his、sister 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-195"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-i-m-going-to-go-to-middle-school.05af79e9.mp3",
+   "audioText": "I'm going to go to middle school.",
+   "options": [
+    "I'm going to go to the zoo.",
+    "I went to middle school.",
+    "I'm going to a big school.",
+    "I'm going to go to middle school."
+   ],
+   "answer": "I'm going to go to middle school.",
+   "explanation": "录音读的是 I'm going to go to middle school. 意思是“我要去上中学了”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-196"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选图",
+   "prompt": "听录音，选出相应的图片。",
+   "audio": "en-doctor.c6963417.mp3",
+   "audioText": "doctor",
+   "options": ["doctor", "teacher", "farmer", "astronaut"],
+   "answer": "doctor",
+   "explanation": "录音读的是 doctor，意思是“医生”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "pictures": true,
+   "id": "g6t2-lw-197"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-science.119bed42.mp3",
+   "audioText": "science",
+   "options": ["scientist", "science", "sister", "seven"],
+   "answer": "science",
+   "explanation": "录音读的是 science，意思是“科学”。注意和 scientist、sister、seven 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-198"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选句",
+   "prompt": "听录音，选出你听到的句子。",
+   "audio": "en-we-will-always-be-friends.03dfd36b.mp3",
+   "audioText": "We will always be friends.",
+   "options": ["We will always be happy.", "We were always friends.", "We will always be friends.", "We will always help you."],
+   "answer": "We will always be friends.",
+   "explanation": "录音读的是 We will always be friends. 意思是“我们会永远是朋友”。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "句子听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 句子听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-199"
+  },
+  {
+   "unit": "M10",
+   "category": "听音选词",
+   "prompt": "听录音，选出你听到的单词。",
+   "audio": "en-together.1115536f.mp3",
+   "audioText": "together",
+   "options": ["tomorrow", "weather", "teacher", "together"],
+   "answer": "together",
+   "explanation": "录音读的是 together，意思是“一起”。注意和 tomorrow、weather、teacher 区分。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "单词听辨",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 单词听辨",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? 核心单词：different、middle school、study、subject、science、history、maths、art、music、PE、computer、together；核心句型：We're going to different schools. What are you going to study? I'm going to study science. I'm going to go to middle school. 听音选图、听音选词、听音选句是单元听力的常见题型。"
+   },
+   "id": "g6t2-lw-200"
+  }
+ ]
+}

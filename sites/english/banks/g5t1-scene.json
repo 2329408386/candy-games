@@ -1,0 +1,3872 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据五年级上册各单元核心单词和句型自编，非教材原题。", "情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "看图读情景，选出最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 What's on your plate? · 健康饮食",
+   "U2": "Unit 2 A green life · 绿色生活",
+   "U3": "Unit 3 Happy together · 快乐相处",
+   "U4": "Unit 4 A better me · 更好的自己",
+   "U5": "Unit 5 Look into the future · 展望未来",
+   "U6": "Unit 6 Enjoy the festivals · 欢度节日"
+  }
+ },
+ "questions": [
+  {
+   "id": "g5t1-sc-001",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友午饭只吃糖果和薯条，你建议他多吃蔬菜，你说：",
+   "options": ["You should eat more vegetables.", "You should eat more candy and chips.", "You shouldn't eat vegetables."],
+   "answer": "You should eat more vegetables.",
+   "explanation": "You should eat more vegetables. 意思是“你应该多吃蔬菜。”。考点：提建议用 You should …（你应该……）",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 提建议用 You should …（你应该……）"
+   },
+   "figure": "pic",
+   "pic": ["🍬", "🍟", "🥦"],
+   "picText": "图：糖果、薯条、西兰花"
+  },
+  {
+   "id": "g5t1-sc-002",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "弟弟想再喝一瓶可乐，你劝他别喝太多，你说：",
+   "options": ["Let's drink more cola together.", "Here's some more cola for you.", "Don't drink too much cola."],
+   "answer": "Don't drink too much cola.",
+   "explanation": "Don't drink too much cola. 意思是“不要喝太多可乐。”。考点：劝别人不要做某事用 Don't + 动词原形；cola 不可数，用 too much",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 劝别人不要做某事用 Don't + 动词原形；cola 不可数，用 too much"
+   },
+   "figure": "pic",
+   "pic": ["🥤", "🥤", "🥤"],
+   "picText": "图：可乐、可乐、可乐"
+  },
+  {
+   "id": "g5t1-sc-003",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "同学问 What's on your plate? 你回答：",
+   "options": ["It's on the table in the kitchen.", "Some rice, fish and vegetables.", "Yes, it is."],
+   "answer": "Some rice, fish and vegetables.",
+   "explanation": "Some rice, fish and vegetables. 意思是“一些米饭、鱼和蔬菜。”。考点：What's on your plate? 问盘子里有什么，回答盘子里的食物",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · What's on your plate? 问盘子里有什么，回答盘子里的食物"
+   },
+   "figure": "pic",
+   "pic": ["🍽️", "🍚", "🐟", "🥦"],
+   "picText": "图：盘子、米饭、鱼、西兰花"
+  },
+  {
+   "id": "g5t1-sc-004",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想问朋友午饭吃什么，你说：",
+   "options": ["When do you have lunch?", "What do you have for lunch?", "Where do you usually have lunch?"],
+   "answer": "What do you have for lunch?",
+   "explanation": "What do you have for lunch? 意思是“你午饭吃什么？”。考点：问三餐吃什么用 What do you have for breakfast / lunch / dinner?",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 问三餐吃什么用 What do you have for breakfast / lunch / dinner?"
+   }
+  },
+  {
+   "id": "g5t1-sc-005",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "同学问 What do you have for breakfast? 你回答：",
+   "options": ["I have milk and bread.", "I have lunch at school.", "I like red."],
+   "answer": "I have milk and bread.",
+   "explanation": "I have milk and bread. 意思是“我吃牛奶和面包。”。考点：What do you have for breakfast? 用 I have … 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · What do you have for breakfast? 用 I have … 回答"
+   },
+   "figure": "pic",
+   "pic": ["🥛", "🍞"],
+   "picText": "图：牛奶、面包"
+  },
+  {
+   "id": "g5t1-sc-006",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "妈妈又给你盛了一大碗饭，你已经吃饱了，你说：",
+   "options": ["Here you are.", "More, please! I'm very hungry.", "That's enough, thank you."],
+   "answer": "That's enough, thank you.",
+   "explanation": "That's enough, thank you. 意思是“够了，谢谢。”。考点：表示“够了”用 That's enough.",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 表示“够了”用 That's enough."
+   },
+   "figure": "pic",
+   "pic": ["🍚", "🍚", "🍚"],
+   "picText": "图：米饭、米饭、米饭"
+  },
+  {
+   "id": "g5t1-sc-007",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你肚子不舒服，告诉妈妈，你说：",
+   "options": ["I like my stomach.", "My stomach is very big and round.", "My stomach doesn't feel good."],
+   "answer": "My stomach doesn't feel good.",
+   "explanation": "My stomach doesn't feel good. 意思是“我的胃不舒服。”。考点：stomach 胃；说身体不舒服：… doesn't feel good.",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · stomach 胃；说身体不舒服：… doesn't feel good."
+   },
+   "figure": "pic",
+   "pic": ["😣"],
+   "picText": "图：难受的表情"
+  },
+  {
+   "id": "g5t1-sc-008",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想告诉同学“糖果对牙齿不好”，你说：",
+   "options": ["Candy is bad for your teeth.", "Candy is on your teeth.", "Candy is good for your teeth."],
+   "answer": "Candy is bad for your teeth.",
+   "explanation": "Candy is bad for your teeth. 意思是“糖果对你的牙齿不好。”。考点：be good for 对……有益；be bad for 对……有害",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · be good for 对……有益；be bad for 对……有害"
+   },
+   "figure": "pic",
+   "pic": ["🍬", "🦷"],
+   "picText": "图：糖果、牙齿"
+  },
+  {
+   "id": "g5t1-sc-009",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想告诉朋友“水果对你有好处”，你说：",
+   "options": ["Fruit is not for you.", "Fruit is good for you.", "Fruit is bad for you and me."],
+   "answer": "Fruit is good for you.",
+   "explanation": "Fruit is good for you. 意思是“水果对你有好处。”。考点：be good for 对……有益",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · be good for 对……有益"
+   },
+   "figure": "pic",
+   "pic": ["🍎", "🍌"],
+   "picText": "图：苹果、香蕉"
+  },
+  {
+   "id": "g5t1-sc-010",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想问朋友喜欢哪种食物，你说：",
+   "options": ["Which food do you like?", "Where is your food?", "Which plate is yours, the red one?"],
+   "answer": "Which food do you like?",
+   "explanation": "Which food do you like? 意思是“你喜欢哪种食物？”。考点：问喜欢哪一种用 Which … do you like?",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 问喜欢哪一种用 Which … do you like?"
+   }
+  },
+  {
+   "id": "g5t1-sc-011",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "同学问 Is cola healthy? 你回答：",
+   "options": ["No, I don't.", "Yes, it is. It has no sugar in it at all.", "No, it isn't. It has too much sugar."],
+   "answer": "No, it isn't. It has too much sugar.",
+   "explanation": "No, it isn't. It has too much sugar. 意思是“不，它不健康。它含糖太多。”。考点：Is …? 用 Yes, it is. / No, it isn't. 回答；sugar 糖",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · Is …? 用 Yes, it is. / No, it isn't. 回答；sugar 糖"
+   },
+   "figure": "pic",
+   "pic": ["🥤", "❓"],
+   "picText": "图：可乐、问号"
+  },
+  {
+   "id": "g5t1-sc-012",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你只想要几块饼干，你说：",
+   "options": ["A lot of biscuits and cakes, please.", "Just a few biscuits, please.", "No biscuits, please."],
+   "answer": "Just a few biscuits, please.",
+   "explanation": "Just a few biscuits, please. 意思是“只要几块饼干，谢谢。”。考点：a few 几个，一些，后接可数名词复数",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · a few 几个，一些，后接可数名词复数"
+   },
+   "figure": "pic",
+   "pic": ["🍪", "🍪", "🍪"],
+   "picText": "图：饼干、饼干、饼干"
+  },
+  {
+   "id": "g5t1-sc-013",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "同学吃面条吃得太快，你劝他，你说：",
+   "options": ["Slow down! Don't eat so fast.", "Hurry up! Eat your noodles faster.", "Let's eat more noodles."],
+   "answer": "Slow down! Don't eat so fast.",
+   "explanation": "Slow down! Don't eat so fast. 意思是“慢点！别吃那么快。”。考点：slow down 慢下来；Don't + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · slow down 慢下来；Don't + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["🍜", "💨"],
+   "picText": "图：面条、很快"
+  },
+  {
+   "id": "g5t1-sc-014",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友说 I'm always sleepy in class. 你建议他早点睡，你说：",
+   "options": ["You should eat more candy.", "You should go to bed late every night.", "You should go to bed early."],
+   "answer": "You should go to bed early.",
+   "explanation": "You should go to bed early. 意思是“你应该早点睡觉。”。考点：You should … 给出建议；sleepy 困倦的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · You should … 给出建议；sleepy 困倦的"
+   },
+   "figure": "pic",
+   "pic": ["😴"],
+   "picText": "图：犯困"
+  },
+  {
+   "id": "g5t1-sc-015",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友说 I feel heavy after lunch. 你建议他少吃点，你说：",
+   "options": ["Have some more chips.", "Don't eat too much.", "Eat more meat."],
+   "answer": "Don't eat too much.",
+   "explanation": "Don't eat too much. 意思是“别吃太多。”。考点：too much 太多；heavy 沉重的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · too much 太多；heavy 沉重的"
+   },
+   "figure": "pic",
+   "pic": ["🍖", "🍟"],
+   "picText": "图：肉、薯条"
+  },
+  {
+   "id": "g5t1-sc-016",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想和朋友一起挑选健康的食物，你说：",
+   "options": ["Let's choose candy and cola.", "Let's go home.", "Let's choose healthy food."],
+   "answer": "Let's choose healthy food.",
+   "explanation": "Let's choose healthy food. 意思是“我们来选健康的食物吧。”。考点：Let's + 动词原形 表示提议；choose 挑选",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · Let's + 动词原形 表示提议；choose 挑选"
+   },
+   "figure": "pic",
+   "pic": ["🥦", "🍎", "🐟"],
+   "picText": "图：西兰花、苹果、鱼"
+  },
+  {
+   "id": "g5t1-sc-017",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "问句选答语：Do you often eat vegetables?",
+   "options": ["Yes, I am.", "Yes, I do. I eat them every day.", "No, it isn't."],
+   "answer": "Yes, I do. I eat them every day.",
+   "explanation": "Yes, I do. I eat them every day. 意思是“是的，我每天都吃。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · Do you …? 用 Yes, I do. / No, I don't. 回答"
+   }
+  },
+  {
+   "id": "g5t1-sc-018",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "问句选答语：Does Sam like chocolate?",
+   "options": ["Yes, he does.", "Yes, he is.", "Yes, I do."],
+   "answer": "Yes, he does.",
+   "explanation": "Yes, he does. 意思是“是的，他喜欢。”。考点：Does he / she …? 用 Yes, he / she does. 或 No, he / she doesn't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · Does he / she …? 用 Yes, he / she does. 或 No, he / she doesn't. 回答"
+   },
+   "figure": "pic",
+   "pic": ["👦", "🍫"],
+   "picText": "图：男孩、巧克力"
+  },
+  {
+   "id": "g5t1-sc-019",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你给朋友端来一碗汤，你说：",
+   "options": ["Here's some soup for you.", "Where's the soup?", "Here are a soup for you, Grandpa."],
+   "answer": "Here's some soup for you.",
+   "explanation": "Here's some soup for you. 意思是“给你一些汤。”。考点：soup 汤，不可数，用 some soup 或 a bowl of soup",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · soup 汤，不可数，用 some soup 或 a bowl of soup"
+   },
+   "figure": "pic",
+   "pic": ["🍲"],
+   "picText": "图：汤"
+  },
+  {
+   "id": "g5t1-sc-020",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想问盘子里有没有肉，你说：",
+   "options": ["Are there any meat on the plate?", "Is there any meat on the plate?", "Is there a meats on the plate?"],
+   "answer": "Is there any meat on the plate?",
+   "explanation": "Is there any meat on the plate? 意思是“盘子里有肉吗？”。考点：meat 不可数，用 Is there any meat …?",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · meat 不可数，用 Is there any meat …?"
+   },
+   "figure": "pic",
+   "pic": ["🍽️", "❓"],
+   "picText": "图：盘子、问号"
+  },
+  {
+   "id": "g5t1-sc-021",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你给好朋友 Sally 写信，开头写：",
+   "options": ["Goodbye, Sally.", "Thank you, Sally.", "Dear Sally,"],
+   "answer": "Dear Sally,",
+   "explanation": "Dear Sally, 意思是“亲爱的萨莉：”。考点：写信开头用 Dear …,（亲爱的……）",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 写信开头用 Dear …,（亲爱的……）"
+   },
+   "figure": "pic",
+   "pic": ["✉️"],
+   "picText": "图：信"
+  },
+  {
+   "id": "g5t1-sc-022",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友每顿只吃肉、不吃蔬菜，你说：",
+   "options": ["That's very healthy.", "That's a plate.", "That's a problem."],
+   "answer": "That's a problem.",
+   "explanation": "That's a problem. 意思是“那是个问题。”。考点：problem 问题",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · problem 问题"
+   },
+   "figure": "pic",
+   "pic": ["🍖", "🍖"],
+   "picText": "图：肉、肉"
+  },
+  {
+   "id": "g5t1-sc-023",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想问同学你的午餐健不健康，你说：",
+   "options": ["Is my lunch heavy?", "Is my lunch healthy?", "Where is my lunch?"],
+   "answer": "Is my lunch healthy?",
+   "explanation": "Is my lunch healthy? 意思是“我的午餐健康吗？”。考点：healthy 健康的；heavy 沉重的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · healthy 健康的；heavy 沉重的"
+   }
+  },
+  {
+   "id": "g5t1-sc-024",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "早餐你吃燕麦粥，朋友问 What's this? 你说：",
+   "options": ["It's oats with milk.", "It's a cup of cola.", "They're bananas and apples."],
+   "answer": "It's oats with milk.",
+   "explanation": "It's oats with milk. 意思是“这是燕麦加牛奶。”。考点：oats 燕麦",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · oats 燕麦"
+   },
+   "figure": "pic",
+   "pic": ["🥣", "🥛"],
+   "picText": "图：燕麦粥、牛奶"
+  },
+  {
+   "id": "g5t1-sc-025",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想告诉朋友“我总是吃早饭”，你说：",
+   "options": ["I never have breakfast.", "I have always breakfast.", "I always have breakfast."],
+   "answer": "I always have breakfast.",
+   "explanation": "I always have breakfast. 意思是“我总是吃早饭。”。考点：always 总是，放在实义动词前",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · always 总是，放在实义动词前"
+   }
+  },
+  {
+   "id": "g5t1-sc-026",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友想往茶里加三茶匙糖，你劝他，你说：",
+   "options": ["Three teaspoons of sugar, please.", "One teaspoon of sugar is enough.", "Sugar is good for your teeth."],
+   "answer": "One teaspoon of sugar is enough.",
+   "explanation": "One teaspoon of sugar is enough. 意思是“一茶匙糖就够了。”。考点：a teaspoon of sugar 一茶匙糖；enough 足够",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · a teaspoon of sugar 一茶匙糖；enough 足够"
+   },
+   "figure": "pic",
+   "pic": ["🥄", "🍵"],
+   "picText": "图：茶匙、茶"
+  },
+  {
+   "id": "g5t1-sc-027",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你在商店想买一瓶水，你说：",
+   "options": ["A bottle of water, please.", "A plate of water, please.", "A big bottle of cola, please."],
+   "answer": "A bottle of water, please.",
+   "explanation": "A bottle of water, please. 意思是“请给我一瓶水。”。考点：a bottle of … 一瓶……",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · a bottle of … 一瓶……"
+   },
+   "figure": "pic",
+   "pic": ["🏪", "💧"],
+   "picText": "图：商店、水"
+  },
+  {
+   "id": "g5t1-sc-028",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你建议朋友别拿薯条当零食，改吃水果，你说：",
+   "options": ["Have some snacks for fruit.", "Have some fruit for a snack.", "Have some chips for a snack."],
+   "answer": "Have some fruit for a snack.",
+   "explanation": "Have some fruit for a snack. 意思是“吃些水果当零食吧。”。考点：snack 小吃，零食",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · snack 小吃，零食"
+   },
+   "figure": "pic",
+   "pic": ["🍎", "🍌"],
+   "picText": "图：苹果、香蕉"
+  },
+  {
+   "id": "g5t1-sc-029",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "问句选答语：What's your favourite food?",
+   "options": ["My favourite food is noodles.", "It's on the plate.", "I'm fine, thank you. And you?"],
+   "answer": "My favourite food is noodles.",
+   "explanation": "My favourite food is noodles. 意思是“我最喜欢的食物是面条。”。考点：What's your favourite …? 用 My favourite … is … 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · What's your favourite …? 用 My favourite … is … 回答"
+   },
+   "figure": "pic",
+   "pic": ["🍜"],
+   "picText": "图：面条"
+  },
+  {
+   "id": "g5t1-sc-030",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "问句选答语：Why are you sleepy?",
+   "options": ["Yes, I am.", "Because I eat healthy food.", "Because I go to bed late."],
+   "answer": "Because I go to bed late.",
+   "explanation": "Because I go to bed late. 意思是“因为我睡得晚。”。考点：Why …? 用 Because … 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · Why …? 用 Because … 回答"
+   },
+   "figure": "pic",
+   "pic": ["😴"],
+   "picText": "图：犯困"
+  },
+  {
+   "id": "g5t1-sc-031",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "同学把废纸扔在地上，你劝他，你说：",
+   "options": ["It's on the ground.", "Don't throw waste on the ground.", "Please throw it on the ground here."],
+   "answer": "Don't throw waste on the ground.",
+   "explanation": "Don't throw waste on the ground. 意思是“不要把垃圾扔在地上。”。考点：Don't + 动词原形 表示劝阻；throw 扔，waste 废弃物",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Don't + 动词原形 表示劝阻；throw 扔，waste 废弃物"
+   },
+   "figure": "pic",
+   "pic": ["📄", "🚯"],
+   "picText": "图：纸、禁止乱扔垃圾"
+  },
+  {
+   "id": "g5t1-sc-032",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你看到水龙头一直开着，你说：",
+   "options": ["Let's play with the water.", "Please turn on the water.", "Please turn off the water."],
+   "answer": "Please turn off the water.",
+   "explanation": "Please turn off the water. 意思是“请把水关掉。”。考点：turn off 关掉；save water 节约用水",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · turn off 关掉；save water 节约用水"
+   },
+   "figure": "pic",
+   "pic": ["🚰", "💧"],
+   "picText": "图：水龙头、水"
+  },
+  {
+   "id": "g5t1-sc-033",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "放学离开教室时灯还亮着，你说：",
+   "options": ["Turn off the lights, please.", "Take off the lights, please.", "Turn on the lights, please."],
+   "answer": "Turn off the lights, please.",
+   "explanation": "Turn off the lights, please. 意思是“请关灯。”。考点：turn off 关（电器）；take off 脱下，拿掉",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · turn off 关（电器）；take off 脱下，拿掉"
+   },
+   "figure": "pic",
+   "pic": ["💡", "🏫"],
+   "picText": "图：灯、学校"
+  },
+  {
+   "id": "g5t1-sc-034",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想告诉朋友塑料瓶可以回收，你说：",
+   "options": [
+    "We can recycle plastic bottles.",
+    "We can throw plastic bottles into the river.",
+    "We can't recycle plastic bottles."
+   ],
+   "answer": "We can recycle plastic bottles.",
+   "explanation": "We can recycle plastic bottles. 意思是“我们可以回收塑料瓶。”。考点：recycle 回收利用；plastic 塑料的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · recycle 回收利用；plastic 塑料的"
+   },
+   "figure": "pic",
+   "pic": ["♻️", "plastic bottle"],
+   "picText": "图：回收标志、塑料瓶"
+  },
+  {
+   "id": "g5t1-sc-035",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“旧报纸可以变成新纸”，你说：",
+   "options": [
+    "Old newspapers can take off new paper.",
+    "Old newspapers can turn into new paper.",
+    "Old newspapers can turn off the new lights."
+   ],
+   "answer": "Old newspapers can turn into new paper.",
+   "explanation": "Old newspapers can turn into new paper. 意思是“旧报纸可以变成新纸。”。考点：turn into 变成",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · turn into 变成"
+   },
+   "figure": "pic",
+   "pic": ["📰", "➡️", "📄"],
+   "picText": "图：报纸、箭头、纸"
+  },
+  {
+   "id": "g5t1-sc-036",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "同学想扔掉一个旧盒子，你觉得它还能用，你说：",
+   "options": ["It's a box. Goodbye.", "Throw it away. It's not useful any more.", "Don't throw it away. It's still useful."],
+   "answer": "Don't throw it away. It's still useful.",
+   "explanation": "Don't throw it away. It's still useful. 意思是“别扔掉，它还有用。”。考点：useful 有用的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · useful 有用的"
+   },
+   "figure": "pic",
+   "pic": ["📦"],
+   "picText": "图：纸箱"
+  },
+  {
+   "id": "g5t1-sc-037",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你建议大家骑自行车上学，你说：",
+   "options": ["Let's ride a car to school.", "Let's drive bikes to the moon.", "Let's ride bikes to school."],
+   "answer": "Let's ride bikes to school.",
+   "explanation": "Let's ride bikes to school. 意思是“我们骑自行车上学吧。”。考点：ride a bike 骑自行车，是绿色出行",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · ride a bike 骑自行车，是绿色出行"
+   },
+   "figure": "pic",
+   "pic": ["🚲", "🏫"],
+   "picText": "图：自行车、学校"
+  },
+  {
+   "id": "g5t1-sc-038",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想问“我们能做些什么来节约用水？”，你说：",
+   "options": ["What can we do to save water?", "Where can we swim in the water?", "What can we do with water?"],
+   "answer": "What can we do to save water?",
+   "explanation": "What can we do to save water? 意思是“我们能做些什么来节约用水？”。考点：What can we do to …? 我们能做什么来……？",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · What can we do to …? 我们能做什么来……？"
+   },
+   "figure": "pic",
+   "pic": ["💧", "❓"],
+   "picText": "图：水、问号"
+  },
+  {
+   "id": "g5t1-sc-039",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "问句选答语：What can we do to save paper?",
+   "options": ["Yes, we can.", "We can use both sides of the paper.", "We can throw the paper into the river."],
+   "answer": "We can use both sides of the paper.",
+   "explanation": "We can use both sides of the paper. 意思是“我们可以使用纸的两面。”。考点：save paper 节约用纸",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · save paper 节约用纸"
+   },
+   "figure": "pic",
+   "pic": ["📄"],
+   "picText": "图：纸"
+  },
+  {
+   "id": "g5t1-sc-040",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "公共汽车上，你给老奶奶让座，你说：",
+   "options": ["Please take off my seat.", "Please take my seat.", "This is my seat. Go away."],
+   "answer": "Please take my seat.",
+   "explanation": "Please take my seat. 意思是“请坐我的座位。”。考点：seat 座位；take my seat 坐我的座位",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · seat 座位；take my seat 坐我的座位"
+   },
+   "figure": "pic",
+   "pic": ["🚌", "👵", "💺"],
+   "picText": "图：公共汽车、老奶奶、座位"
+  },
+  {
+   "id": "g5t1-sc-041",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "进活动室前，老师让大家把鞋脱掉，老师说：",
+   "options": ["Please take off your shoes.", "Please take your shoes into.", "Please turn off your shoes."],
+   "answer": "Please take off your shoes.",
+   "explanation": "Please take off your shoes. 意思是“请把鞋脱掉。”。考点：take off 脱下，拿掉",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · take off 脱下，拿掉"
+   },
+   "figure": "pic",
+   "pic": ["👟", "🚪"],
+   "picText": "图：鞋、门"
+  },
+  {
+   "id": "g5t1-sc-042",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你给朋友写信，结尾署名前写：",
+   "options": ["Hello, Amy!", "Dear Amy,", "Yours, Amy"],
+   "answer": "Yours, Amy",
+   "explanation": "Yours, Amy 意思是“你真挚的，埃米”。考点：Yours 用于书信结尾，后面写自己的名字",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Yours 用于书信结尾，后面写自己的名字"
+   },
+   "figure": "pic",
+   "pic": ["✉️"],
+   "picText": "图：信"
+  },
+  {
+   "id": "g5t1-sc-043",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我们每个人都能出一份力”，你说：",
+   "options": ["Each of us can't help.", "Each of us can help.", "Each us can help."],
+   "answer": "Each of us can help.",
+   "explanation": "Each of us can help. 意思是“我们每个人都能帮忙。”。考点：each 每个，各；each of us 我们每个人",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · each 每个，各；each of us 我们每个人"
+   },
+   "figure": "pic",
+   "pic": ["👧", "👦", "👩"],
+   "picText": "图：女孩、男孩、女士"
+  },
+  {
+   "id": "g5t1-sc-044",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“塑料袋对地球不好”，你说：",
+   "options": ["Plastic bags are bad for the earth.", "Plastic bags are on the earth.", "Plastic bags are good for the earth."],
+   "answer": "Plastic bags are bad for the earth.",
+   "explanation": "Plastic bags are bad for the earth. 意思是“塑料袋对地球不好。”。考点：be bad for 对……有害",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · be bad for 对……有害"
+   },
+   "figure": "pic",
+   "pic": ["🛍️", "🌍"],
+   "picText": "图：购物袋、地球"
+  },
+  {
+   "id": "g5t1-sc-045",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "妈妈去商店购物，你提醒她自带购物袋，你说：",
+   "options": ["Take a new plastic bag every time.", "Take the shop to your bag.", "Take your own bag to the shop."],
+   "answer": "Take your own bag to the shop.",
+   "explanation": "Take your own bag to the shop. 意思是“带上自己的袋子去商店。”。考点：shop 商店；自带购物袋是绿色生活",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · shop 商店；自带购物袋是绿色生活"
+   },
+   "figure": "pic",
+   "pic": ["🏪", "🛍️"],
+   "picText": "图：商店、购物袋"
+  },
+  {
+   "id": "g5t1-sc-046",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想告诉同学金属罐也可以回收，你说：",
+   "options": ["We can't recycle metal.", "We can recycle metal cans too.", "We can eat metal cans for dinner too."],
+   "answer": "We can recycle metal cans too.",
+   "explanation": "We can recycle metal cans too. 意思是“我们也可以回收金属罐。”。考点：metal 金属；recycle 回收利用",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · metal 金属；recycle 回收利用"
+   },
+   "figure": "pic",
+   "pic": ["🥫", "♻️"],
+   "picText": "图：金属罐、回收标志"
+  },
+  {
+   "id": "g5t1-sc-047",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“地球是我们的家”，你说：",
+   "options": ["The earth is our home.", "The earth is our school.", "Our home is the moon."],
+   "answer": "The earth is our home.",
+   "explanation": "The earth is our home. 意思是“地球是我们的家。”。考点：爱护地球，过绿色生活",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · 爱护地球，过绿色生活"
+   },
+   "figure": "pic",
+   "pic": ["🌍", "🏠"],
+   "picText": "图：地球、家"
+  },
+  {
+   "id": "g5t1-sc-048",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "问句选答语：How do you go to school?",
+   "options": ["Yes, I do.", "I go to school at seven.", "I walk to school."],
+   "answer": "I walk to school.",
+   "explanation": "I walk to school. 意思是“我走路上学。”。考点：How do you go to …? 问交通方式",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · How do you go to …? 问交通方式"
+   },
+   "figure": "pic",
+   "pic": ["🚶", "🏫"],
+   "picText": "图：走路、学校"
+  },
+  {
+   "id": "g5t1-sc-049",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你看到小朋友往河里扔瓶子，你说：",
+   "options": ["Don't throw bottles into the river.", "Throw your bottles into the river, please.", "Let's swim in the bottles."],
+   "answer": "Don't throw bottles into the river.",
+   "explanation": "Don't throw bottles into the river. 意思是“不要往河里扔瓶子。”。考点：Don't + 动词原形；throw … into … 把……扔进……",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Don't + 动词原形；throw … into … 把……扔进……"
+   },
+   "figure": "pic",
+   "pic": ["🌊", "🚯"],
+   "picText": "图：河水、禁止乱扔垃圾"
+  },
+  {
+   "id": "g5t1-sc-050",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你倡议大家从今天开始绿色生活，你说：",
+   "options": ["Let's paint our life green.", "Let's start a green life today.", "Let's eat a green apple today."],
+   "answer": "Let's start a green life today.",
+   "explanation": "Let's start a green life today. 意思是“我们今天就开始绿色生活吧。”。考点：a green life 绿色（环保低碳的）生活，green 不只是“绿色的”",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · a green life 绿色（环保低碳的）生活，green 不只是“绿色的”"
+   },
+   "figure": "pic",
+   "pic": ["🌱"],
+   "picText": "图：幼苗"
+  },
+  {
+   "id": "g5t1-sc-051",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "植树节到了，你提议去种树，你说：",
+   "options": ["Let's climb trees.", "Let's plant bikes.", "Let's plant trees."],
+   "answer": "Let's plant trees.",
+   "explanation": "Let's plant trees. 意思是“我们去种树吧。”。考点：plant trees 种树",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · plant trees 种树"
+   },
+   "figure": "pic",
+   "pic": ["🌳", "🌱"],
+   "picText": "图：树、幼苗"
+  },
+  {
+   "id": "g5t1-sc-052",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "回收纸箱前要先压扁，你说：",
+   "options": ["Make the boxes big, please.", "Make the boxes flat, please.", "Make the boxes wet, please."],
+   "answer": "Make the boxes flat, please.",
+   "explanation": "Make the boxes flat, please. 意思是“请把箱子压扁。”。考点：flat 平的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · flat 平的"
+   },
+   "figure": "pic",
+   "pic": ["📦"],
+   "picText": "图：纸箱"
+  },
+  {
+   "id": "g5t1-sc-053",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "问句选答语：Is this bottle plastic?",
+   "options": ["Yes, it is. It's a plastic bottle.", "Yes, it does.", "No, I'm not."],
+   "answer": "Yes, it is. It's a plastic bottle.",
+   "explanation": "Yes, it is. It's a plastic bottle. 意思是“是的，这是一个塑料瓶。”。考点：Is this …? 用 Yes, it is. / No, it isn't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Is this …? 用 Yes, it is. / No, it isn't. 回答"
+   },
+   "figure": "pic",
+   "pic": ["plastic bottle"],
+   "picText": "图：塑料瓶"
+  },
+  {
+   "id": "g5t1-sc-054",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想告诉大家“旧东西也可以很有用”，你说：",
+   "options": ["Old things are always waste.", "Useful things can be old bags.", "Old things can be useful."],
+   "answer": "Old things can be useful.",
+   "explanation": "Old things can be useful. 意思是“旧东西也可以很有用。”。考点：useful 有用的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · useful 有用的"
+   }
+  },
+  {
+   "id": "g5t1-sc-055",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "妈妈每天开车去附近的商店，你建议走路去，你说：",
+   "options": ["Let's walk to the shop.", "Let's drive to the shop every day.", "Let's walk to the moon."],
+   "answer": "Let's walk to the shop.",
+   "explanation": "Let's walk to the shop. 意思是“我们走路去商店吧。”。考点：walk to … 步行去……，绿色出行",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · walk to … 步行去……，绿色出行"
+   },
+   "figure": "pic",
+   "pic": ["🚶", "🏪"],
+   "picText": "图：走路、商店"
+  },
+  {
+   "id": "g5t1-sc-056",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "同学把空瓶放在草地上，你请他扔进垃圾桶，你说：",
+   "options": ["Please throw it on the grass.", "Please put it in the bin.", "Please put it in your bag."],
+   "answer": "Please put it in the bin.",
+   "explanation": "Please put it in the bin. 意思是“请把它放进垃圾桶。”。考点：put … in … 把……放进……",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · put … in … 把……放进……"
+   },
+   "figure": "pic",
+   "pic": ["🗑️"],
+   "picText": "图：垃圾桶"
+  },
+  {
+   "id": "g5t1-sc-057",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你用旧报纸做了一顶帽子，朋友问 What's this? 你说：",
+   "options": ["It's a metal hat.", "It's a hat shop.", "It's a newspaper hat."],
+   "answer": "It's a newspaper hat.",
+   "explanation": "It's a newspaper hat. 意思是“这是一顶报纸帽子。”。考点：newspaper 报纸；旧物可以再利用",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · newspaper 报纸；旧物可以再利用"
+   },
+   "figure": "pic",
+   "pic": ["📰", "👒"],
+   "picText": "图：报纸、帽子"
+  },
+  {
+   "id": "g5t1-sc-058",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "问句选答语：Can we recycle paper?",
+   "options": ["No, it isn't.", "Yes, we can.", "Yes, we are."],
+   "answer": "Yes, we can.",
+   "explanation": "Yes, we can. 意思是“是的，可以。”。考点：Can we …? 用 Yes, we can. / No, we can't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Can we …? 用 Yes, we can. / No, we can't. 回答"
+   },
+   "figure": "pic",
+   "pic": ["📄", "♻️"],
+   "picText": "图：纸、回收标志"
+  },
+  {
+   "id": "g5t1-sc-059",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我们不应该用太多塑料袋”，你说：",
+   "options": [
+    "We should throw plastic bags.",
+    "We should use more and more plastic bags.",
+    "We shouldn't use too many plastic bags."
+   ],
+   "answer": "We shouldn't use too many plastic bags.",
+   "explanation": "We shouldn't use too many plastic bags. 意思是“我们不应该用太多塑料袋。”。考点：shouldn't 不应该；too many + 可数名词复数",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · shouldn't 不应该；too many + 可数名词复数"
+   },
+   "figure": "pic",
+   "pic": ["🛍️", "🛍️", "🛍️"],
+   "picText": "图：购物袋、购物袋、购物袋"
+  },
+  {
+   "id": "g5t1-sc-060",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“青蛙可以生活在陆地上，也可以生活在水里”，你说：",
+   "options": ["Frogs can live on land and in water.", "Frogs can fly in the sky.", "Frogs can live on the moon and in space."],
+   "answer": "Frogs can live on land and in water.",
+   "explanation": "Frogs can live on land and in water. 意思是“青蛙可以生活在陆地上和水里。”。考点：land 陆地；on land 在陆地上",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · land 陆地；on land 在陆地上"
+   },
+   "figure": "pic",
+   "pic": ["🐸", "🏞️"],
+   "picText": "图：青蛙、河边"
+  },
+  {
+   "id": "g5t1-sc-061",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我和我的朋友都喜欢音乐”，你说：",
+   "options": ["My friend and I like both music.", "My friend and I both likes music.", "My friend and I both like music."],
+   "answer": "My friend and I both like music.",
+   "explanation": "My friend and I both like music. 意思是“我和我的朋友都喜欢音乐。”。考点：both 两个都，放在实义动词前",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · both 两个都，放在实义动词前"
+   },
+   "figure": "pic",
+   "pic": ["👫", "🎵"],
+   "picText": "图：一对朋友、音乐"
+  },
+  {
+   "id": "g5t1-sc-062",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友看起来不开心，你问他，你说：",
+   "options": ["Are you funny?", "Why are you unhappy?", "Why are you happy?"],
+   "answer": "Why are you unhappy?",
+   "explanation": "Why are you unhappy? 意思是“你为什么不开心？”。考点：unhappy 不开心的；Why …? 为什么……？",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · unhappy 不开心的；Why …? 为什么……？"
+   },
+   "figure": "pic",
+   "pic": ["😢"],
+   "picText": "图：难过"
+  },
+  {
+   "id": "g5t1-sc-063",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友讲了一个笑话，大家都笑了，你说：",
+   "options": ["You're so funny!", "You're so sleepy!", "You're so unhappy!"],
+   "answer": "You're so funny!",
+   "explanation": "You're so funny! 意思是“你真有趣！”。考点：funny 有趣的，好笑的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · funny 有趣的，好笑的"
+   },
+   "figure": "pic",
+   "pic": ["😂"],
+   "picText": "图：大笑"
+  },
+  {
+   "id": "g5t1-sc-064",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想介绍你的朋友很有音乐天赋，你说：",
+   "options": ["She's very musical.", "She can't sing at all.", "She's very sleepy today."],
+   "answer": "She's very musical.",
+   "explanation": "She's very musical. 意思是“她很有音乐天赋。”。考点：musical 擅长音乐的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · musical 擅长音乐的"
+   },
+   "figure": "pic",
+   "pic": ["👧", "🎹", "🎤"],
+   "picText": "图：女孩、钢琴、唱歌"
+  },
+  {
+   "id": "g5t1-sc-065",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你和朋友很不一样，但还是好朋友，你说：",
+   "options": [
+    "We are the same, but we are good friends.",
+    "We are very different, so we aren't friends now.",
+    "We are different, but we are good friends."
+   ],
+   "answer": "We are different, but we are good friends.",
+   "explanation": "We are different, but we are good friends. 意思是“我们很不一样，但我们是好朋友。”。考点：different 不同的；but 但是",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · different 不同的；but 但是"
+   },
+   "figure": "pic",
+   "pic": ["👦", "👧"],
+   "picText": "图：男孩、女孩"
+  },
+  {
+   "id": "g5t1-sc-066",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你和朋友有很多相同的地方，你说：",
+   "options": ["We are very sleepy.", "We are very similar.", "We are very different."],
+   "answer": "We are very similar.",
+   "explanation": "We are very similar. 意思是“我们很相似。”。考点：similar 相似的，反义词是 different",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · similar 相似的，反义词是 different"
+   },
+   "figure": "pic",
+   "pic": ["👦", "👦"],
+   "picText": "图：男孩、男孩"
+  },
+  {
+   "id": "g5t1-sc-067",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "问句选答语：What do you like doing together?",
+   "options": ["We like playing football together.", "Yes, we do.", "We like football shoes and football shirts."],
+   "answer": "We like playing football together.",
+   "explanation": "We like playing football together. 意思是“我们喜欢一起踢足球。”。考点：like doing 喜欢做某事；together 一起",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · like doing 喜欢做某事；together 一起"
+   },
+   "figure": "pic",
+   "pic": ["⚽"],
+   "picText": "图：足球"
+  },
+  {
+   "id": "g5t1-sc-068",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想邀请朋友周末一起看书，你说：",
+   "options": ["Let's read books alone.", "Let's reads books together this weekend.", "Let's read books together this weekend."],
+   "answer": "Let's read books together this weekend.",
+   "explanation": "Let's read books together this weekend. 意思是“这个周末我们一起看书吧。”。考点：Let's + 动词原形；together 一起",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · Let's + 动词原形；together 一起"
+   },
+   "figure": "pic",
+   "pic": ["📚"],
+   "picText": "图：书"
+  },
+  {
+   "id": "g5t1-sc-069",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想知道怎样才能有一个幸福的家，你问：",
+   "options": ["What's the family?", "What's the key to a happy family?", "Where's the key to my home?"],
+   "answer": "What's the key to a happy family?",
+   "explanation": "What's the key to a happy family? 意思是“幸福家庭的关键是什么？”。考点：key 关键（也有“钥匙”的意思）",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · key 关键（也有“钥匙”的意思）"
+   },
+   "figure": "pic",
+   "pic": ["🔑", "👨‍👩‍👧"],
+   "picText": "图：钥匙、一家人"
+  },
+  {
+   "id": "g5t1-sc-070",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友问你交友的秘诀，你说：",
+   "options": ["Never talk to your friends about problems.", "Talk and don't listen.", "Talk openly and listen to each other."],
+   "answer": "Talk openly and listen to each other.",
+   "explanation": "Talk openly and listen to each other. 意思是“坦诚交谈，互相倾听。”。考点：openly 坦诚地，修饰动词 talk",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · openly 坦诚地，修饰动词 talk"
+   },
+   "figure": "pic",
+   "pic": ["🤝"],
+   "picText": "图：握手"
+  },
+  {
+   "id": "g5t1-sc-071",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你很想养一只兔子，你说：",
+   "options": ["I want to have a rabbit.", "I want to be a rabbit.", "I want to have a robot."],
+   "answer": "I want to have a rabbit.",
+   "explanation": "I want to have a rabbit. 意思是“我想养一只兔子。”。考点：rabbit 兔子；want to + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · rabbit 兔子；want to + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["🐰"],
+   "picText": "图：兔子"
+  },
+  {
+   "id": "g5t1-sc-072",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友和同学吵架了，你给他一个建议，你说：",
+   "options": ["Here's a tip: be angry.", "Here's a tip: say sorry first.", "Here's a tip: never say sorry."],
+   "answer": "Here's a tip: say sorry first.",
+   "explanation": "Here's a tip: say sorry first. 意思是“给你一个建议：先说对不起。”。考点：tip 窍门，建议",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · tip 窍门，建议"
+   },
+   "figure": "pic",
+   "pic": ["🤝"],
+   "picText": "图：握手"
+  },
+  {
+   "id": "g5t1-sc-073",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你和朋友吵架后想和好，你说：",
+   "options": ["I'm sorry. Let's fight again.", "I'm sorry. Let's be friends again.", "Thank you. Goodbye."],
+   "answer": "I'm sorry. Let's be friends again.",
+   "explanation": "I'm sorry. Let's be friends again. 意思是“对不起，我们和好吧。”。考点：道歉用 I'm sorry.；Let's be friends. 我们做朋友吧",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 道歉用 I'm sorry.；Let's be friends. 我们做朋友吧"
+   },
+   "figure": "pic",
+   "pic": ["🤝"],
+   "picText": "图：握手"
+  },
+  {
+   "id": "g5t1-sc-074",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我和姐姐都喜欢兔子”，你说：",
+   "options": ["My sister and I both like rabbits.", "My sister and I both likes rabbits.", "My sister and I like both rabbit."],
+   "answer": "My sister and I both like rabbits.",
+   "explanation": "My sister and I both like rabbits. 意思是“我和姐姐都喜欢兔子。”。考点：both 放在实义动词前；喜欢一类东西用复数",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · both 放在实义动词前；喜欢一类东西用复数"
+   },
+   "figure": "pic",
+   "pic": ["👧", "👧", "🐰"],
+   "picText": "图：女孩、女孩、兔子"
+  },
+  {
+   "id": "g5t1-sc-075",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "问句选答语：How are you and your friend different?",
+   "options": ["We are both good friends.", "Yes, we are different.", "She likes sports, but I like music."],
+   "answer": "She likes sports, but I like music.",
+   "explanation": "She likes sports, but I like music. 意思是“她喜欢运动，而我喜欢音乐。”。考点：说不同点用 … but …",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 说不同点用 … but …"
+   },
+   "figure": "pic",
+   "pic": ["👧", "⚽", "🎵"],
+   "picText": "图：女孩、足球、音乐"
+  },
+  {
+   "id": "g5t1-sc-076",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“和家人在一起我很开心”，你说：",
+   "options": ["I'm unhappy with my family.", "My family is a happy.", "I'm happy with my family."],
+   "answer": "I'm happy with my family.",
+   "explanation": "I'm happy with my family. 意思是“和家人在一起我很开心。”。考点：happy together 在一起很快乐",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · happy together 在一起很快乐"
+   },
+   "figure": "pic",
+   "pic": ["👨‍👩‍👧‍👦", "😊"],
+   "picText": "图：一家人、笑脸"
+  },
+  {
+   "id": "g5t1-sc-077",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你和朋友想安排周末一起做什么，你说：",
+   "options": [
+    "Let's play a plan in the weekend, please.",
+    "Let's make a plan for the weekend.",
+    "Let's make a cake for the plan."
+   ],
+   "answer": "Let's make a plan for the weekend.",
+   "explanation": "Let's make a plan for the weekend. 意思是“我们给周末订个计划吧。”。考点：make a plan 制订计划",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · make a plan 制订计划"
+   },
+   "figure": "pic",
+   "pic": ["📅"],
+   "picText": "图：日历"
+  },
+  {
+   "id": "g5t1-sc-078",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "问句选答语：Do you and your friend like the same things?",
+   "options": ["Yes, we both like drawing.", "No, he is twelve.", "Yes, we both likes drawing."],
+   "answer": "Yes, we both like drawing.",
+   "explanation": "Yes, we both like drawing. 意思是“是的，我们俩都喜欢画画。”。考点：both 两个都；both 后的动词用原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · both 两个都；both 后的动词用原形"
+   }
+  },
+  {
+   "id": "g5t1-sc-079",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我的爸爸妈妈都是老师”，你说：",
+   "options": ["My parent are teachers.", "My parents are both teachers.", "My parents is both teachers."],
+   "answer": "My parents are both teachers.",
+   "explanation": "My parents are both teachers. 意思是“我的父母都是老师。”。考点：parent 父亲或母亲，parents 父母；both 放在 be 动词后",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · parent 父亲或母亲，parents 父母；both 放在 be 动词后"
+   },
+   "figure": "pic",
+   "pic": ["👨", "👩", "🏫"],
+   "picText": "图：爸爸、女士、学校"
+  },
+  {
+   "id": "g5t1-sc-080",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你难过时朋友一直陪着你，你说：",
+   "options": ["You're a bad friend. Thank you!", "You're welcome.", "You're a good friend. Thank you!"],
+   "answer": "You're a good friend. Thank you!",
+   "explanation": "You're a good friend. Thank you! 意思是“你是我的好朋友，谢谢你！”。考点：friendship 友谊；向朋友道谢",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · friendship 友谊；向朋友道谢"
+   },
+   "figure": "pic",
+   "pic": ["🤝"],
+   "picText": "图：握手"
+  },
+  {
+   "id": "g5t1-sc-081",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友说 I'm unhappy. My rabbit is ill. 你安慰他，你说：",
+   "options": ["I'm sorry to hear that.", "That's great!", "Me too. I'm happy."],
+   "answer": "I'm sorry to hear that.",
+   "explanation": "I'm sorry to hear that. 意思是“听到这个消息我很难过。”。考点：听到坏消息时说 I'm sorry to hear that.",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 听到坏消息时说 I'm sorry to hear that."
+   },
+   "figure": "pic",
+   "pic": ["🐰", "🤒"],
+   "picText": "图：兔子、生病"
+  },
+  {
+   "id": "g5t1-sc-082",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想和朋友一起去公园，你说：",
+   "options": ["Let's goes to the park.", "Let's go to the park together.", "Let's go to the park alone, without you."],
+   "answer": "Let's go to the park together.",
+   "explanation": "Let's go to the park together. 意思是“我们一起去公园吧。”。考点：together 一起；Let's + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · together 一起；Let's + 动词原形"
+   }
+  },
+  {
+   "id": "g5t1-sc-083",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "问句选答语：What do you and your parents do together?",
+   "options": ["We often go for a walk together.", "They're my parents.", "We often goes for a walk together."],
+   "answer": "We often go for a walk together.",
+   "explanation": "We often go for a walk together. 意思是“我们经常一起散步。”。考点：often 经常；together 一起",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · often 经常；together 一起"
+   },
+   "figure": "pic",
+   "pic": ["👨‍👩‍👧", "🚶"],
+   "picText": "图：一家人、走路"
+  },
+  {
+   "id": "g5t1-sc-084",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“友谊很重要”，你说：",
+   "options": ["Friendship is boring.", "Friendship is a ship.", "Friendship is important."],
+   "answer": "Friendship is important.",
+   "explanation": "Friendship is important. 意思是“友谊很重要。”。考点：friendship 友谊",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · friendship 友谊"
+   },
+   "figure": "pic",
+   "pic": ["🤝"],
+   "picText": "图：握手"
+  },
+  {
+   "id": "g5t1-sc-085",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友问 Can I use your ruler? 你很乐意，你说：",
+   "options": ["Yes, I am.", "No. It's my ruler. Go away.", "Sure. Here you are."],
+   "answer": "Sure. Here you are.",
+   "explanation": "Sure. Here you are. 意思是“当然，给你。”。考点：朋友之间要乐于分享；递东西说 Here you are.",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 朋友之间要乐于分享；递东西说 Here you are."
+   },
+   "figure": "pic",
+   "pic": ["📏"],
+   "picText": "图：尺子"
+  },
+  {
+   "id": "g5t1-sc-086",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你发现两只兔子长得很像，你说：",
+   "options": ["The two rabbits are similar.", "The two rabbits are different.", "The two rabbit is similar."],
+   "answer": "The two rabbits are similar.",
+   "explanation": "The two rabbits are similar. 意思是“这两只兔子很像。”。考点：similar 相似的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · similar 相似的"
+   },
+   "figure": "pic",
+   "pic": ["🐰", "🐰"],
+   "picText": "图：兔子、兔子"
+  },
+  {
+   "id": "g5t1-sc-087",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我们之间有一个不同点”，你说：",
+   "options": ["There are no friends between us.", "There is one difference between us.", "There is one different between us."],
+   "answer": "There is one difference between us.",
+   "explanation": "There is one difference between us. 意思是“我们之间有一个不同点。”。考点：difference 名词“不同点”，different 形容词“不同的”",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · difference 名词“不同点”，different 形容词“不同的”"
+   }
+  },
+  {
+   "id": "g5t1-sc-088",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "问句选答语：Why are you happy today?",
+   "options": ["Because my best friend is here.", "Yes, I'm happy.", "Because I'm very unhappy today."],
+   "answer": "Because my best friend is here.",
+   "explanation": "Because my best friend is here. 意思是“因为我最好的朋友来了。”。考点：Why …? 用 Because … 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · Why …? 用 Because … 回答"
+   },
+   "figure": "pic",
+   "pic": ["😊"],
+   "picText": "图：笑脸"
+  },
+  {
+   "id": "g5t1-sc-089",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你和朋友合作完成了一幅大画，你说：",
+   "options": ["We make a great problem!", "We make a great team!", "You are not my friend."],
+   "answer": "We make a great team!",
+   "explanation": "We make a great team! 意思是“我们真是一个很棒的团队！”。考点：合作才快乐：Happy together!",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 合作才快乐：Happy together!"
+   },
+   "figure": "pic",
+   "pic": ["🎨"],
+   "picText": "图：画画"
+  },
+  {
+   "id": "g5t1-sc-090",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我和朋友都很有趣”，你说：",
+   "options": ["We are funny both.", "We both is funny.", "We are both funny."],
+   "answer": "We are both funny.",
+   "explanation": "We are both funny. 意思是“我们俩都很有趣。”。考点：both 放在 be 动词之后",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · both 放在 be 动词之后"
+   },
+   "figure": "pic",
+   "pic": ["👦", "👧", "😂"],
+   "picText": "图：男孩、女孩、大笑"
+  },
+  {
+   "id": "g5t1-sc-091",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我的目标是每天跑步”，你说：",
+   "options": ["My goal is to run every day.", "My goal is to running every day.", "My goal is late for school."],
+   "answer": "My goal is to run every day.",
+   "explanation": "My goal is to run every day. 意思是“我的目标是每天跑步。”。考点：My goal is to + 动词原形（我的目标是……）",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · My goal is to + 动词原形（我的目标是……）"
+   },
+   "figure": "pic",
+   "pic": ["🎯", "🏃"],
+   "picText": "图：目标、跑步"
+  },
+  {
+   "id": "g5t1-sc-092",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "同学问 What's your goal for October? 你回答：",
+   "options": ["It's in October, not November.", "I want to read five books.", "Yes, it's my goal."],
+   "answer": "I want to read five books.",
+   "explanation": "I want to read five books. 意思是“我想读五本书。”。考点：October 十月；want to + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · October 十月；want to + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["📚"],
+   "picText": "图：书"
+  },
+  {
+   "id": "g5t1-sc-093",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友经常迟到，你建议他早点起床，你说：",
+   "options": ["You should get up late.", "You should be late for school.", "You should get up early."],
+   "answer": "You should get up early.",
+   "explanation": "You should get up early. 意思是“你应该早点起床。”。考点：be late for school 上学迟到",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · be late for school 上学迟到"
+   },
+   "figure": "pic",
+   "pic": ["⏰", "🏫"],
+   "picText": "图：闹钟、学校"
+  },
+  {
+   "id": "g5t1-sc-094",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "快七点半了你还在慢慢吃早饭，妈妈催你，她说：",
+   "options": ["Hurry up! It's seven thirty.", "Go to bed now.", "Slow down! You have time."],
+   "answer": "Hurry up! It's seven thirty.",
+   "explanation": "Hurry up! It's seven thirty. 意思是“快点！七点半了。”。考点：hurry up 赶快",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · hurry up 赶快"
+   },
+   "figure": "pic",
+   "pic": ["⏰", "🏃"],
+   "picText": "图：闹钟、跑步"
+  },
+  {
+   "id": "g5t1-sc-095",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我们应该健康地饮食”，你说：",
+   "options": ["We should eat heavy.", "We should eat healthily.", "We should eat health."],
+   "answer": "We should eat healthily.",
+   "explanation": "We should eat healthily. 意思是“我们应该健康饮食。”。考点：healthily 健康地，副词修饰动词 eat",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · healthily 健康地，副词修饰动词 eat"
+   },
+   "figure": "pic",
+   "pic": ["🥦", "🍎"],
+   "picText": "图：西兰花、苹果"
+  },
+  {
+   "id": "g5t1-sc-096",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想在班里做一个调查，你说：",
+   "options": ["Let's be late for our class together.", "Let's sell our class.", "Let's do a survey in our class."],
+   "answer": "Let's do a survey in our class.",
+   "explanation": "Let's do a survey in our class. 意思是“我们在班里做个调查吧。”。考点：do a survey 做调查",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · do a survey 做调查"
+   },
+   "figure": "pic",
+   "pic": ["📋"],
+   "picText": "图：调查表"
+  },
+  {
+   "id": "g5t1-sc-097",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "问句选答语：Do you exercise every day?",
+   "options": ["No, I'm not.", "Yes, I am.", "Yes, I do. I run every morning."],
+   "answer": "Yes, I do. I run every morning.",
+   "explanation": "Yes, I do. I run every morning. 意思是“是的，我每天早上跑步。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · Do you …? 用 Yes, I do. / No, I don't. 回答"
+   },
+   "figure": "pic",
+   "pic": ["🏃"],
+   "picText": "图：跑步"
+  },
+  {
+   "id": "g5t1-sc-098",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你明天要考试，朋友说 Good luck with your test! 你说：",
+   "options": ["Thank you!", "Yes, I am.", "You're welcome."],
+   "answer": "Thank you!",
+   "explanation": "Thank you! 意思是“谢谢！”。考点：别人祝福你时回答 Thank you.",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 别人祝福你时回答 Thank you."
+   },
+   "figure": "pic",
+   "pic": ["📝", "🍀"],
+   "picText": "图：试卷、幸运草"
+  },
+  {
+   "id": "g5t1-sc-099",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你去药店给奶奶买药，你说：",
+   "options": ["I want to sell some medicine.", "I want to buy some medicine.", "I want to be some medicine."],
+   "answer": "I want to buy some medicine.",
+   "explanation": "I want to buy some medicine. 意思是“我想买些药。”。考点：buy 买；sell 卖",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · buy 买；sell 卖"
+   },
+   "figure": "pic",
+   "pic": ["💊", "🏪"],
+   "picText": "图：药、商店"
+  },
+  {
+   "id": "g5t1-sc-100",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想知道这家商店卖不卖铅笔，你问：",
+   "options": ["Do you buy pencils here?", "Do you sell pencils here?", "Are you pencils here?"],
+   "answer": "Do you sell pencils here?",
+   "explanation": "Do you sell pencils here? 意思是“这里卖铅笔吗？”。考点：sell 卖；buy 买",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · sell 卖；buy 买"
+   },
+   "figure": "pic",
+   "pic": ["✏️", "🏪"],
+   "picText": "图：铅笔、商店"
+  },
+  {
+   "id": "g5t1-sc-101",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你很害怕考试，朋友安慰你，他说：",
+   "options": ["Don't be late. Hurry!", "Be afraid. You can't do it, I think.", "Don't be afraid. You can do it!"],
+   "answer": "Don't be afraid. You can do it!",
+   "explanation": "Don't be afraid. You can do it! 意思是“别害怕，你能行！”。考点：Don't be afraid. 别害怕",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · Don't be afraid. 别害怕"
+   },
+   "figure": "pic",
+   "pic": ["😨", "💪"],
+   "picText": "图：害怕、加油"
+  },
+  {
+   "id": "g5t1-sc-102",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你看了一场精彩的足球比赛，你说：",
+   "options": ["What a great match!", "What a late match!", "What a great medicine!"],
+   "answer": "What a great match!",
+   "explanation": "What a great match! 意思是“多么精彩的比赛啊！”。考点：match 比赛",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · match 比赛"
+   },
+   "figure": "pic",
+   "pic": ["⚽", "🏆"],
+   "picText": "图：足球、奖杯"
+  },
+  {
+   "id": "g5t1-sc-103",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我想在比赛中创造新纪录”，你说：",
+   "options": [
+    "I want to sell a new record.",
+    "I want to be late for the football match.",
+    "I want to set a new record in the match."
+   ],
+   "answer": "I want to set a new record in the match.",
+   "explanation": "I want to set a new record in the match. 意思是“我想在比赛中创造新纪录。”。考点：set a record 创造纪录",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · set a record 创造纪录"
+   },
+   "figure": "pic",
+   "pic": ["🥇"],
+   "picText": "图：金牌"
+  },
+  {
+   "id": "g5t1-sc-104",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "问句选答语：What's your goal this year?",
+   "options": ["It's my goal.", "I want to swim better.", "Yes, I want."],
+   "answer": "I want to swim better.",
+   "explanation": "I want to swim better. 意思是“我想游得更好。”。考点：want to + 动词原形 说目标",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · want to + 动词原形 说目标"
+   },
+   "figure": "pic",
+   "pic": ["🏊"],
+   "picText": "图：游泳"
+  },
+  {
+   "id": "g5t1-sc-105",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我睡觉前读书”，你说：",
+   "options": ["I read before I go to bed.", "I read before go to bed.", "I read after I sleep."],
+   "answer": "I read before I go to bed.",
+   "explanation": "I read before I go to bed. 意思是“我睡觉前读书。”。考点：before 在……以前",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · before 在……以前"
+   },
+   "figure": "pic",
+   "pic": ["📖", "🛏️"],
+   "picText": "图：书、床"
+  },
+  {
+   "id": "g5t1-sc-106",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你提醒弟弟饭前洗手，你说：",
+   "options": ["Don't wash your hands.", "Wash your meals before hands.", "Wash your hands before meals."],
+   "answer": "Wash your hands before meals.",
+   "explanation": "Wash your hands before meals. 意思是“饭前要洗手。”。考点：before meals 饭前",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · before meals 饭前"
+   },
+   "figure": "pic",
+   "pic": ["👐", "🍚"],
+   "picText": "图：双手、米饭"
+  },
+  {
+   "id": "g5t1-sc-107",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友每天喝很多可乐，你建议他，你说：",
+   "options": ["You shouldn't drink water.", "You should drink more water.", "You should drink more cola every day."],
+   "answer": "You should drink more water.",
+   "explanation": "You should drink more water. 意思是“你应该多喝水。”。考点：drink 喝；You should … 提建议",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · drink 喝；You should … 提建议"
+   },
+   "figure": "pic",
+   "pic": ["🥤", "💧"],
+   "picText": "图：可乐、水"
+  },
+  {
+   "id": "g5t1-sc-108",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "老师让大家把句子补充完整，老师说：",
+   "options": ["Please complete the sentences.", "Please sell the sentences.", "Please complete the match."],
+   "answer": "Please complete the sentences.",
+   "explanation": "Please complete the sentences. 意思是“请把句子补充完整。”。考点：complete 使完整；complete the sentences 补全句子",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · complete 使完整；complete the sentences 补全句子"
+   },
+   "figure": "pic",
+   "pic": ["📝"],
+   "picText": "图：试卷"
+  },
+  {
+   "id": "g5t1-sc-109",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我们十一月有运动会”，你说：",
+   "options": ["We have a sports day in November.", "We have a sports day on November.", "We have a sports day at November."],
+   "answer": "We have a sports day in November.",
+   "explanation": "We have a sports day in November. 意思是“我们十一月有运动会。”。考点：在某月用 in：in November",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 在某月用 in：in November"
+   },
+   "figure": "pic",
+   "pic": ["🗓️", "🏅"],
+   "picText": "图：日历、奖牌"
+  },
+  {
+   "id": "g5t1-sc-110",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "同学问 Are you afraid of the dark? 你一点也不怕，你说：",
+   "options": ["No, I don't.", "Yes, I'm not.", "No, I'm not."],
+   "answer": "No, I'm not.",
+   "explanation": "No, I'm not. 意思是“不，我不怕。”。考点：Are you …? 用 Yes, I am. / No, I'm not. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · Are you …? 用 Yes, I am. / No, I'm not. 回答"
+   },
+   "figure": "pic",
+   "pic": ["🌑"],
+   "picText": "图：黑夜"
+  },
+  {
+   "id": "g5t1-sc-111",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我想成为更好的自己”，你说：",
+   "options": ["I want to be a bad me.", "I want to be a better me.", "I want a better meat."],
+   "answer": "I want to be a better me.",
+   "explanation": "I want to be a better me. 意思是“我想成为更好的自己。”。考点：a better me 更好的自己",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · a better me 更好的自己"
+   },
+   "figure": "pic",
+   "pic": ["🌟"],
+   "picText": "图：星星"
+  },
+  {
+   "id": "g5t1-sc-112",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想鼓励朋友多运动，你说：",
+   "options": ["Exercise is a sentence.", "Exercise is good for you.", "Exercise is bad for you."],
+   "answer": "Exercise is good for you.",
+   "explanation": "Exercise is good for you. 意思是“运动对你有好处。”。考点：exercise 运动，锻炼",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · exercise 运动，锻炼"
+   },
+   "figure": "pic",
+   "pic": ["🏃"],
+   "picText": "图：跑步"
+  },
+  {
+   "id": "g5t1-sc-113",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "上课铃响了，你和同学还在操场上，你说：",
+   "options": ["Slow down! Let's go to the shop first.", "Hurry! Let's go home.", "Hurry! Let's go to the classroom."],
+   "answer": "Hurry! Let's go to the classroom.",
+   "explanation": "Hurry! Let's go to the classroom. 意思是“快！我们回教室吧。”。考点：hurry 赶紧；classroom 教室",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · hurry 赶紧；classroom 教室"
+   },
+   "figure": "pic",
+   "pic": ["🔔", "🏫"],
+   "picText": "图：铃、学校"
+  },
+  {
+   "id": "g5t1-sc-114",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "老师问 Why are you late? 你说：",
+   "options": ["Sorry, my bike is broken.", "Because I'm early every day.", "Yes, I'm late."],
+   "answer": "Sorry, my bike is broken.",
+   "explanation": "Sorry, my bike is broken. 意思是“对不起，我的自行车坏了。”。考点：迟到时先说 Sorry，再说明原因",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 迟到时先说 Sorry，再说明原因"
+   },
+   "figure": "pic",
+   "pic": ["🚲"],
+   "picText": "图：自行车"
+  },
+  {
+   "id": "g5t1-sc-115",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我每天十点前睡觉”，你说：",
+   "options": ["I go to bed before ten every days.", "I go bed before ten.", "I go to bed before ten every day."],
+   "answer": "I go to bed before ten every day.",
+   "explanation": "I go to bed before ten every day. 意思是“我每天十点前睡觉。”。考点：before 在……以前",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · before 在……以前"
+   },
+   "figure": "pic",
+   "pic": ["🛏️"],
+   "picText": "图：床"
+  },
+  {
+   "id": "g5t1-sc-116",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "比赛输了，你不灰心，你说：",
+   "options": ["It's OK. I can sell it.", "It's OK. I can try again next time.", "I'm afraid. I don't want to try again."],
+   "answer": "It's OK. I can try again next time.",
+   "explanation": "It's OK. I can try again next time. 意思是“没关系，我下次可以再试试。”。考点：遇到失败要积极面对",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 遇到失败要积极面对"
+   },
+   "figure": "pic",
+   "pic": ["💪"],
+   "picText": "图：加油"
+  },
+  {
+   "id": "g5t1-sc-117",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想问调查里最受欢迎的运动是什么，你说：",
+   "options": ["What's the top sport in the survey?", "Who is the survey?", "Where's the top sport?"],
+   "answer": "What's the top sport in the survey?",
+   "explanation": "What's the top sport in the survey? 意思是“调查里排第一的运动是什么？”。考点：top 最高的，排第一的；survey 调查",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · top 最高的，排第一的；survey 调查"
+   },
+   "figure": "pic",
+   "pic": ["📊"],
+   "picText": "图：调查结果"
+  },
+  {
+   "id": "g5t1-sc-118",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友说 I always eat too much candy. 你建议他，你说：",
+   "options": ["You should eat more candy.", "You shouldn't change.", "You should make a change."],
+   "answer": "You should make a change.",
+   "explanation": "You should make a change. 意思是“你应该做出改变。”。考点：change 变化，改变",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · change 变化，改变"
+   },
+   "figure": "pic",
+   "pic": ["🍬"],
+   "picText": "图：糖果"
+  },
+  {
+   "id": "g5t1-sc-119",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "问句选答语：What do you want to buy?",
+   "options": ["I want to buy a new notebook.", "I want to sell it to the shop.", "Yes, I want."],
+   "answer": "I want to buy a new notebook.",
+   "explanation": "I want to buy a new notebook. 意思是“我想买一个新笔记本。”。考点：want to buy … 想买……",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · want to buy … 想买……"
+   },
+   "figure": "pic",
+   "pic": ["📓"],
+   "picText": "图：笔记本"
+  },
+  {
+   "id": "g5t1-sc-120",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我上学从不迟到”，你说：",
+   "options": ["I never late for school.", "I'm never late for school.", "I'm always late for school."],
+   "answer": "I'm never late for school.",
+   "explanation": "I'm never late for school. 意思是“我上学从不迟到。”。考点：never 从不；be late for school 上学迟到",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · never 从不；be late for school 上学迟到"
+   },
+   "figure": "pic",
+   "pic": ["🏫"],
+   "picText": "图：学校"
+  },
+  {
+   "id": "g5t1-sc-121",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来我会当一名医生”，你说：",
+   "options": ["I will a doctor in the future.", "I will be a doctor in the future.", "I am a doctor now."],
+   "answer": "I will be a doctor in the future.",
+   "explanation": "I will be a doctor in the future. 意思是“将来我会当一名医生。”。考点：will + 动词原形 表示将来；in the future 将来",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形 表示将来；in the future 将来"
+   },
+   "figure": "pic",
+   "pic": ["👨‍⚕️"],
+   "picText": "图：医生"
+  },
+  {
+   "id": "g5t1-sc-122",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "问句选答语：What will you be in the future?",
+   "options": ["I am eleven.", "Yes, I will.", "I will be a teacher."],
+   "answer": "I will be a teacher.",
+   "explanation": "I will be a teacher. 意思是“我会当一名老师。”。考点：What will you be …? 用 I will be … 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · What will you be …? 用 I will be … 回答"
+   },
+   "figure": "pic",
+   "pic": ["👩‍🏫"],
+   "picText": "图：老师"
+  },
+  {
+   "id": "g5t1-sc-123",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "问句选答语：Will robots do our homework?",
+   "options": ["No, they won't.", "No, they don't.", "Yes, they do."],
+   "answer": "No, they won't.",
+   "explanation": "No, they won't. 意思是“不，它们不会。”。考点：Will …? 用 Yes, … will. / No, … won't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · Will …? 用 Yes, … will. / No, … won't. 回答"
+   },
+   "figure": "pic",
+   "pic": ["🤖", "📝"],
+   "picText": "图：机器人、试卷"
+  },
+  {
+   "id": "g5t1-sc-124",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来人们会在太空中生活”，你说：",
+   "options": [
+    "People will lives in space in the future.",
+    "People will live in space in the future.",
+    "People live in space now."
+   ],
+   "answer": "People will live in space in the future.",
+   "explanation": "People will live in space in the future. 意思是“将来人们会在太空中生活。”。考点：will 后接动词原形；space 太空",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will 后接动词原形；space 太空"
+   },
+   "figure": "pic",
+   "pic": ["🪐", "🏠"],
+   "picText": "图：太空、家"
+  },
+  {
+   "id": "g5t1-sc-125",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来汽车会飞”，你说：",
+   "options": ["Cars are fly in the future.", "Cars will flies in the future.", "Cars will fly in the future."],
+   "answer": "Cars will fly in the future.",
+   "explanation": "Cars will fly in the future. 意思是“将来汽车会飞。”。考点：will + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["🚗", "☁️"],
+   "picText": "图：汽车、云"
+  },
+  {
+   "id": "g5t1-sc-126",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "弟弟想去摸插座，你赶紧提醒他，你说：",
+   "options": ["Danger! Don't touch it.", "Danger! Let's play with it.", "Great! Touch it."],
+   "answer": "Danger! Don't touch it.",
+   "explanation": "Danger! Don't touch it. 意思是“危险！别碰它。”。考点：danger 危险",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · danger 危险"
+   },
+   "figure": "pic",
+   "pic": ["⚠️", "🔌"],
+   "picText": "图：危险标志、插座"
+  },
+  {
+   "id": "g5t1-sc-127",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来我会有一只机器宠物”，你说：",
+   "options": ["I will a robot pet.", "I will has a robot pet.", "I will have a robot pet."],
+   "answer": "I will have a robot pet.",
+   "explanation": "I will have a robot pet. 意思是“我将会有一只机器宠物。”。考点：pet 宠物；will + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · pet 宠物；will + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["🤖", "🐶"],
+   "picText": "图：机器人、小狗"
+  },
+  {
+   "id": "g5t1-sc-128",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“总有一天我会开车”，你说：",
+   "options": ["I will drive a car one day.", "I drive a car every day.", "I will drive a bike one day."],
+   "answer": "I will drive a car one day.",
+   "explanation": "I will drive a car one day. 意思是“总有一天我会开车。”。考点：drive a car 开车；ride a bike 骑自行车",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · drive a car 开车；ride a bike 骑自行车"
+   },
+   "figure": "pic",
+   "pic": ["🚗"],
+   "picText": "图：汽车"
+  },
+  {
+   "id": "g5t1-sc-129",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "朋友问 Will you be a teacher? 你想当的是科学家，你说：",
+   "options": ["Yes, I will. I will be a scientist.", "No, I won't. I will be a scientist.", "No, I don't."],
+   "answer": "No, I won't. I will be a scientist.",
+   "explanation": "No, I won't. I will be a scientist. 意思是“不，我不会。我会当科学家。”。考点：No, I won't. 我不会；won't = will not",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · No, I won't. 我不会；won't = will not"
+   }
+  },
+  {
+   "id": "g5t1-sc-130",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来我们晚饭会吃药丸”，你说：",
+   "options": ["We will eat pies for dinner.", "We will eat pills for dinner.", "We will eats pills for dinner."],
+   "answer": "We will eat pills for dinner.",
+   "explanation": "We will eat pills for dinner. 意思是“将来我们晚饭会吃药丸。”。考点：pill 药丸，pie 馅饼，注意区分",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · pill 药丸，pie 馅饼，注意区分"
+   },
+   "figure": "pic",
+   "pic": ["💊", "🍽️"],
+   "picText": "图：药、盘子"
+  },
+  {
+   "id": "g5t1-sc-131",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“未来的房子会有玻璃墙”，你说：",
+   "options": ["Houses will have glass water.", "Houses will has glass walls.", "Houses will have glass walls."],
+   "answer": "Houses will have glass walls.",
+   "explanation": "Houses will have glass walls. 意思是“房子会有玻璃墙。”。考点：glass 玻璃",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · glass 玻璃"
+   },
+   "figure": "pic",
+   "pic": ["🏠", "✨"],
+   "picText": "图：家、闪亮"
+  },
+  {
+   "id": "g5t1-sc-132",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你祝朋友前途光明，你说：",
+   "options": ["You will have a bright future!", "You have a bright yesterday!", "You will have a dark and sad future!"],
+   "answer": "You will have a bright future!",
+   "explanation": "You will have a bright future! 意思是“你会有光明的前途！”。考点：bright 光明的；future 未来",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · bright 光明的；future 未来"
+   },
+   "figure": "pic",
+   "pic": ["🌟"],
+   "picText": "图：星星"
+  },
+  {
+   "id": "g5t1-sc-133",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "爷爷明年就一百岁了，你提议一起庆祝，你说：",
+   "options": [
+    "Grandpa will be one hundred! Let's celebrate!",
+    "Grandpa will be one hundred! Let's be very sad.",
+    "Grandpa will be one hundred! Let's sell it."
+   ],
+   "answer": "Grandpa will be one hundred! Let's celebrate!",
+   "explanation": "Grandpa will be one hundred! Let's celebrate! 意思是“爷爷要一百岁了！我们来庆祝吧！”。考点：hundred 一百；celebrate 庆祝",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · hundred 一百；celebrate 庆祝"
+   },
+   "figure": "pic",
+   "pic": ["👴", "💯", "🎂"],
+   "picText": "图：爷爷、一百、生日蛋糕"
+  },
+  {
+   "id": "g5t1-sc-134",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "问句选答语：What will you do this weekend?",
+   "options": ["I visit my grandma yesterday.", "Yes, I will.", "I will visit my grandma."],
+   "answer": "I will visit my grandma.",
+   "explanation": "I will visit my grandma. 意思是“我会去看望奶奶。”。考点：What will you do …? 用 I will … 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · What will you do …? 用 I will … 回答"
+   },
+   "figure": "pic",
+   "pic": ["👵"],
+   "picText": "图：老奶奶"
+  },
+  {
+   "id": "g5t1-sc-135",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来的食物会有各种形状”，你说：",
+   "options": ["Food will is in different shapes.", "Food will be in different shapes.", "Food will be different sheep."],
+   "answer": "Food will be in different shapes.",
+   "explanation": "Food will be in different shapes. 意思是“食物会有各种不同的形状。”。考点：shape 形状",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · shape 形状"
+   },
+   "figure": "pic",
+   "pic": ["🔷", "🔺", "🍪"],
+   "picText": "图：菱形、三角形、饼干"
+  },
+  {
+   "id": "g5t1-sc-136",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想问“将来我们会住在月球上吗？”，你说：",
+   "options": ["Will we live on the moon?", "Do we will live on the moon?", "Will we lives on the moon?"],
+   "answer": "Will we live on the moon?",
+   "explanation": "Will we live on the moon? 意思是“我们会住在月球上吗？”。考点：一般疑问句：Will + 主语 + 动词原形 …?",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · 一般疑问句：Will + 主语 + 动词原形 …?"
+   },
+   "figure": "pic",
+   "pic": ["🌕", "❓"],
+   "picText": "图：月亮、问号"
+  },
+  {
+   "id": "g5t1-sc-137",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "天气预报说明天下雨，你说：",
+   "options": ["It is rain tomorrow.", "It will rains tomorrow.", "It will rain tomorrow."],
+   "answer": "It will rain tomorrow.",
+   "explanation": "It will rain tomorrow. 意思是“明天会下雨。”。考点：will + 动词原形；tomorrow 明天",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形；tomorrow 明天"
+   },
+   "figure": "pic",
+   "pic": ["🌧️"],
+   "picText": "图：下雨"
+  },
+  {
+   "id": "g5t1-sc-138",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "问句选答语：Will cars fly in the future?",
+   "options": ["Maybe they do.", "Maybe they will.", "Yes, they are."],
+   "answer": "Maybe they will.",
+   "explanation": "Maybe they will. 意思是“也许会吧。”。考点：Will …? 不确定时可以说 Maybe they will.",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · Will …? 不确定时可以说 Maybe they will."
+   },
+   "figure": "pic",
+   "pic": ["🚗", "❓"],
+   "picText": "图：汽车、问号"
+  },
+  {
+   "id": "g5t1-sc-139",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想提醒大家太空中有危险，你说：",
+   "options": ["Be careful! There's danger in space.", "Be careful! There's dinner in space.", "Don't be careful in space."],
+   "answer": "Be careful! There's danger in space.",
+   "explanation": "Be careful! There's danger in space. 意思是“小心！太空中有危险。”。考点：danger 危险（名词）",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · danger 危险（名词）"
+   },
+   "figure": "pic",
+   "pic": ["🪐", "⚠️"],
+   "picText": "图：太空、危险标志"
+  },
+  {
+   "id": "g5t1-sc-140",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你打算明天和爸爸去公园，你说：",
+   "options": [
+    "I go to the park with Dad yesterday.",
+    "I will go to the park with Dad tomorrow.",
+    "I will goes to the park with Dad tomorrow."
+   ],
+   "answer": "I will go to the park with Dad tomorrow.",
+   "explanation": "I will go to the park with Dad tomorrow. 意思是“明天我会和爸爸去公园。”。考点：tomorrow 明天，用 will + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · tomorrow 明天，用 will + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["👨", "🌳"],
+   "picText": "图：爸爸、树"
+  },
+  {
+   "id": "g5t1-sc-141",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“机器人会在家里帮助我们”，你说：",
+   "options": ["Robots will helps us at home.", "Robots won't at home.", "Robots will help us at home."],
+   "answer": "Robots will help us at home.",
+   "explanation": "Robots will help us at home. 意思是“机器人会在家里帮助我们。”。考点：will + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["🤖", "🏠"],
+   "picText": "图：机器人、家"
+  },
+  {
+   "id": "g5t1-sc-142",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你下决心少吃薯条，你说：",
+   "options": ["I will not eats fries.", "I won't eat too much fries.", "I won't eat too many fries."],
+   "answer": "I won't eat too many fries.",
+   "explanation": "I won't eat too many fries. 意思是“我不会吃太多炸薯条。”。考点：won't = will not；fries 可数，用 too many",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · won't = will not；fries 可数，用 too many"
+   },
+   "figure": "pic",
+   "pic": ["🍟"],
+   "picText": "图：薯条"
+  },
+  {
+   "id": "g5t1-sc-143",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想问朋友“将来你会养宠物吗？”，你说：",
+   "options": ["Do you will have a pet in the future?", "Will you have a pet in the future?", "Will you has a pet?"],
+   "answer": "Will you have a pet in the future?",
+   "explanation": "Will you have a pet in the future? 意思是“将来你会养宠物吗？”。考点：Will you + 动词原形 …?",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · Will you + 动词原形 …?"
+   },
+   "figure": "pic",
+   "pic": ["🐶", "❓"],
+   "picText": "图：小狗、问号"
+  },
+  {
+   "id": "g5t1-sc-144",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你提议用苹果派来庆祝，你说：",
+   "options": ["Let's celebrate with an apple pie!", "Let's celebrate with an apple pill!", "Let's celebrate with a apple pie!"],
+   "answer": "Let's celebrate with an apple pie!",
+   "explanation": "Let's celebrate with an apple pie! 意思是“我们用苹果派来庆祝吧！”。考点：元音音素开头的词前用 an：an apple pie；pie 馅饼",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · 元音音素开头的词前用 an：an apple pie；pie 馅饼"
+   },
+   "figure": "pic",
+   "pic": ["🥧", "🎉"],
+   "picText": "图：馅饼、庆祝"
+  },
+  {
+   "id": "g5t1-sc-145",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "问句选答语：Will you go to the zoo tomorrow?",
+   "options": ["Yes, I will.", "Yes, I am.", "Yes, I do."],
+   "answer": "Yes, I will.",
+   "explanation": "Yes, I will. 意思是“是的，我会去。”。考点：Will you …? 用 Yes, I will. / No, I won't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · Will you …? 用 Yes, I will. / No, I won't. 回答"
+   },
+   "figure": "pic",
+   "pic": ["🐼"],
+   "picText": "图：熊猫"
+  },
+  {
+   "id": "g5t1-sc-146",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来的学校会很不一样”，你说：",
+   "options": [
+    "Schools will is very different in the future.",
+    "Schools will very different.",
+    "Schools will be very different in the future."
+   ],
+   "answer": "Schools will be very different in the future.",
+   "explanation": "Schools will be very different in the future. 意思是“将来的学校会很不一样。”。考点：will be + 形容词",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will be + 形容词"
+   },
+   "figure": "pic",
+   "pic": ["🏫"],
+   "picText": "图：学校"
+  },
+  {
+   "id": "g5t1-sc-147",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“将来我们会去太空旅行”，你说：",
+   "options": ["We will travels to space.", "We will travel to space.", "We will traveling to space."],
+   "answer": "We will travel to space.",
+   "explanation": "We will travel to space. 意思是“我们会去太空旅行。”。考点：will + 动词原形",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形"
+   },
+   "figure": "pic",
+   "pic": ["🪐"],
+   "picText": "图：太空"
+  },
+  {
+   "id": "g5t1-sc-148",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "朋友担心将来，你鼓励他，你说：",
+   "options": [
+    "Don't worry. The future will is great.",
+    "Don't worry. The future will be great.",
+    "Don't worry. The future will great."
+   ],
+   "answer": "Don't worry. The future will be great.",
+   "explanation": "Don't worry. The future will be great. 意思是“别担心，未来会很美好。”。考点：future 未来；will be + 形容词",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · future 未来；will be + 形容词"
+   },
+   "figure": "pic",
+   "pic": ["🌟"],
+   "picText": "图：星星"
+  },
+  {
+   "id": "g5t1-sc-149",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "问句选答语：What will people eat in the future?",
+   "options": ["Maybe they will eat pills.", "Maybe they eat pills yesterday.", "Yes, they will."],
+   "answer": "Maybe they will eat pills.",
+   "explanation": "Maybe they will eat pills. 意思是“也许他们会吃药丸。”。考点：What will …? 用 … will … 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · What will …? 用 … will … 回答"
+   },
+   "figure": "pic",
+   "pic": ["💊"],
+   "picText": "图：药"
+  },
+  {
+   "id": "g5t1-sc-150",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想说“一百年后，人们会住在海底”，你说：",
+   "options": [
+    "In one hundred year, people will live under the sea.",
+    "In one hundred years, people will lives under the sea.",
+    "In one hundred years, people will live under the sea."
+   ],
+   "answer": "In one hundred years, people will live under the sea.",
+   "explanation": "In one hundred years, people will live under the sea. 意思是“一百年后，人们会住在海底。”。考点：hundred 一百；one hundred years 一百年（years 用复数）",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · hundred 一百；one hundred years 一百年（years 用复数）"
+   },
+   "figure": "pic",
+   "pic": ["💯", "🌊"],
+   "picText": "图：一百、河水"
+  },
+  {
+   "id": "g5t1-sc-151",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "圣诞节到了，你向朋友送上祝福，你说：",
+   "options": ["Merry Christmas!", "Happy birthday!", "Happy Mid-Autumn Festival!"],
+   "answer": "Merry Christmas!",
+   "explanation": "Merry Christmas! 意思是“圣诞快乐！”。考点：圣诞节祝福：Merry Christmas!",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 圣诞节祝福：Merry Christmas!"
+   },
+   "figure": "pic",
+   "pic": ["🎄", "🎅"],
+   "picText": "图：圣诞树、圣诞老人"
+  },
+  {
+   "id": "g5t1-sc-152",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "春节到了，你向亲戚送上祝福，你说：",
+   "options": ["Merry Christmas!", "Happy birthday!", "Happy New Year!"],
+   "answer": "Happy New Year!",
+   "explanation": "Happy New Year! 意思是“新年快乐！”。考点：春节祝福：Happy New Year! 或 Happy Spring Festival!",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 春节祝福：Happy New Year! 或 Happy Spring Festival!"
+   },
+   "figure": "pic",
+   "pic": ["🧧", "🏮"],
+   "picText": "图：红包、灯笼"
+  },
+  {
+   "id": "g5t1-sc-153",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：What do you eat at the Mid-Autumn Festival?",
+   "options": ["We light candles.", "We eat mooncakes.", "It's in September."],
+   "answer": "We eat mooncakes.",
+   "explanation": "We eat mooncakes. 意思是“我们吃月饼。”。考点：Mid-Autumn Festival 中秋节，吃 mooncakes 月饼",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Mid-Autumn Festival 中秋节，吃 mooncakes 月饼"
+   },
+   "figure": "pic",
+   "pic": ["🥮", "🌕"],
+   "picText": "图：月饼、月亮"
+  },
+  {
+   "id": "g5t1-sc-154",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：When is the Mid-Autumn Festival?",
+   "options": ["It's in December.", "We eat mooncakes.", "It's in September or October."],
+   "answer": "It's in September or October.",
+   "explanation": "It's in September or October. 意思是“在九月或十月。”。考点：When is …? 问时间；在某月用 in",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · When is …? 问时间；在某月用 in"
+   },
+   "figure": "pic",
+   "pic": ["🌕", "🗓️"],
+   "picText": "图：月亮、日历"
+  },
+  {
+   "id": "g5t1-sc-155",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：When is Christmas?",
+   "options": ["It's a big tree.", "It's in December.", "It's in September."],
+   "answer": "It's in December.",
+   "explanation": "It's in December. 意思是“在十二月。”。考点：Christmas 圣诞节在 December（十二月）",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Christmas 圣诞节在 December（十二月）"
+   },
+   "figure": "pic",
+   "pic": ["🎄", "🗓️"],
+   "picText": "图：圣诞树、日历"
+  },
+  {
+   "id": "g5t1-sc-156",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“人们在圣诞树上挂铃铛”，你说：",
+   "options": [
+    "People put bells on the Christmas tree.",
+    "People put bells on the moon.",
+    "People put mooncakes on the Christmas tree."
+   ],
+   "answer": "People put bells on the Christmas tree.",
+   "explanation": "People put bells on the Christmas tree. 意思是“人们在圣诞树上挂铃铛。”。考点：bell 铃；Christmas tree 圣诞树",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · bell 铃；Christmas tree 圣诞树"
+   },
+   "figure": "pic",
+   "pic": ["🎄", "🔔"],
+   "picText": "图：圣诞树、铃"
+  },
+  {
+   "id": "g5t1-sc-157",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "生日蛋糕端上来了，你提议点蜡烛，你说：",
+   "options": ["Let's eat the candles.", "Let's light the candles.", "Let's ring the candles."],
+   "answer": "Let's light the candles.",
+   "explanation": "Let's light the candles. 意思是“我们来点蜡烛吧。”。考点：candle 蜡烛；light the candles 点蜡烛",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · candle 蜡烛；light the candles 点蜡烛"
+   },
+   "figure": "pic",
+   "pic": ["🎂", "🕯️"],
+   "picText": "图：生日蛋糕、蜡烛"
+  },
+  {
+   "id": "g5t1-sc-158",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：What do people do at the Spring Festival?",
+   "options": [
+    "They eat mooncakes and look at the moon.",
+    "It's in January or February.",
+    "They eat dumplings and watch fireworks."
+   ],
+   "answer": "They eat dumplings and watch fireworks.",
+   "explanation": "They eat dumplings and watch fireworks. 意思是“他们吃饺子、看烟花。”。考点：Spring Festival 春节：eat dumplings, watch fireworks",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Spring Festival 春节：eat dumplings, watch fireworks"
+   },
+   "figure": "pic",
+   "pic": ["🥟", "🎆"],
+   "picText": "图：饺子、烟花"
+  },
+  {
+   "id": "g5t1-sc-159",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“我最喜欢的节日是春节”，你说：",
+   "options": [
+    "My favourite festival is the Spring Festival.",
+    "My favourite food is the Spring Festival.",
+    "My favourite festival are the Spring Festival."
+   ],
+   "answer": "My favourite festival is the Spring Festival.",
+   "explanation": "My favourite festival is the Spring Festival. 意思是“我最喜欢的节日是春节。”。考点：favourite 最喜欢的",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · favourite 最喜欢的"
+   },
+   "figure": "pic",
+   "pic": ["🧧", "🏮"],
+   "picText": "图：红包、灯笼"
+  },
+  {
+   "id": "g5t1-sc-160",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想介绍这位叔叔是动物园饲养员，你说：",
+   "options": ["He is a zookeeper.", "He is a zoo.", "He is a goalkeeper."],
+   "answer": "He is a zookeeper.",
+   "explanation": "He is a zookeeper. 意思是“他是一名动物园饲养员。”。考点：zookeeper 动物园饲养员",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · zookeeper 动物园饲养员"
+   },
+   "figure": "pic",
+   "pic": ["🧑", "🐼"],
+   "picText": "图：饲养员、熊猫"
+  },
+  {
+   "id": "g5t1-sc-161",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "学校有节日庆祝活动，你邀请朋友参加，你说：",
+   "options": ["Come and join our celebrate tonight!", "Come and join our celebration!", "Go away from our celebration!"],
+   "answer": "Come and join our celebration!",
+   "explanation": "Come and join our celebration! 意思是“来参加我们的庆祝活动吧！”。考点：celebration 名词“庆祝活动”，celebrate 动词“庆祝”",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · celebration 名词“庆祝活动”，celebrate 动词“庆祝”"
+   },
+   "figure": "pic",
+   "pic": ["🎉"],
+   "picText": "图：庆祝"
+  },
+  {
+   "id": "g5t1-sc-162",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想问外国朋友“你们怎么过圣诞节？”，你说：",
+   "options": ["When do you celebrate Christmas?", "How do you celebration Christmas?", "How do you celebrate Christmas?"],
+   "answer": "How do you celebrate Christmas?",
+   "explanation": "How do you celebrate Christmas? 意思是“你们怎么庆祝圣诞节？”。考点：celebrate 动词，庆祝；How do you …? 问方式",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · celebrate 动词，庆祝；How do you …? 问方式"
+   },
+   "figure": "pic",
+   "pic": ["🎄", "❓"],
+   "picText": "图：圣诞树、问号"
+  },
+  {
+   "id": "g5t1-sc-163",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：How do you celebrate the Mid-Autumn Festival?",
+   "options": ["We eat mooncakes and look at the moon.", "We give presents and sing Christmas songs.", "It's in September."],
+   "answer": "We eat mooncakes and look at the moon.",
+   "explanation": "We eat mooncakes and look at the moon. 意思是“我们吃月饼、赏月。”。考点：中秋节：eat mooncakes, look at the moon",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 中秋节：eat mooncakes, look at the moon"
+   },
+   "figure": "pic",
+   "pic": ["🥮", "🌕"],
+   "picText": "图：月饼、月亮"
+  },
+  {
+   "id": "g5t1-sc-164",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你收到了一份节日礼物，你说：",
+   "options": ["You're welcome.", "Thank you! I love it.", "It's my present. Go away."],
+   "answer": "Thank you! I love it.",
+   "explanation": "Thank you! I love it. 意思是“谢谢！我很喜欢。”。考点：收到礼物先道谢",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 收到礼物先道谢"
+   },
+   "figure": "pic",
+   "pic": ["🎁"],
+   "picText": "图：礼物"
+  },
+  {
+   "id": "g5t1-sc-165",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "春节奶奶给你一个红包，你说：",
+   "options": ["Merry Christmas, Grandma!", "No, thank you. Goodbye.", "Thank you, Grandma! Happy New Year!"],
+   "answer": "Thank you, Grandma! Happy New Year!",
+   "explanation": "Thank you, Grandma! Happy New Year! 意思是“谢谢奶奶！新年快乐！”。考点：春节祝福：Happy New Year!",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 春节祝福：Happy New Year!"
+   },
+   "figure": "pic",
+   "pic": ["👵", "🧧"],
+   "picText": "图：老奶奶、红包"
+  },
+  {
+   "id": "g5t1-sc-166",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "春节时街上挂满了红灯笼，你说：",
+   "options": [
+    "There are many red lanterns in the street.",
+    "There are many red lantern in the street.",
+    "There is many red lanterns in the streets."
+   ],
+   "answer": "There are many red lanterns in the street.",
+   "explanation": "There are many red lanterns in the street. 意思是“街上有很多红灯笼。”。考点：There are + 复数名词；lantern 灯笼",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · There are + 复数名词；lantern 灯笼"
+   },
+   "figure": "pic",
+   "pic": ["🏮", "🏮", "🏮"],
+   "picText": "图：灯笼、灯笼、灯笼"
+  },
+  {
+   "id": "g5t1-sc-167",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“我们在家里庆祝节日”，你说：",
+   "options": [
+    "We celebration the festival at home.",
+    "We celebrate the festival at home.",
+    "We celebrates the festival at home."
+   ],
+   "answer": "We celebrate the festival at home.",
+   "explanation": "We celebrate the festival at home. 意思是“我们在家里庆祝节日。”。考点：We + 动词原形；celebrate 庆祝",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · We + 动词原形；celebrate 庆祝"
+   },
+   "figure": "pic",
+   "pic": ["🏠", "🎉"],
+   "picText": "图：家、庆祝"
+  },
+  {
+   "id": "g5t1-sc-168",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：What's your favourite festival?",
+   "options": ["Yes, it is.", "It's in September.", "The Mid-Autumn Festival. I love mooncakes."],
+   "answer": "The Mid-Autumn Festival. I love mooncakes.",
+   "explanation": "The Mid-Autumn Festival. I love mooncakes. 意思是“中秋节，我喜欢吃月饼。”。考点：What's your favourite …? 回答最喜欢的东西",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · What's your favourite …? 回答最喜欢的东西"
+   },
+   "figure": "pic",
+   "pic": ["🥮"],
+   "picText": "图：月饼"
+  },
+  {
+   "id": "g5t1-sc-169",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "圣诞夜，远处传来铃声，你说：",
+   "options": ["Listen! The candles are ringing.", "Listen! The bells are ringing.", "Look! The bells are eating."],
+   "answer": "Listen! The bells are ringing.",
+   "explanation": "Listen! The bells are ringing. 意思是“听！铃声响了。”。考点：bell 钟，铃；ring 响",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · bell 钟，铃；ring 响"
+   },
+   "figure": "pic",
+   "pic": ["🔔", "🎶"],
+   "picText": "图：铃、钟声"
+  },
+  {
+   "id": "g5t1-sc-170",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“今年的中秋节在九月”，你说：",
+   "options": [
+    "The Mid-Autumn Festival is in September this year.",
+    "The Mid-Autumn Festival is on September this year.",
+    "The Mid-Autumn Festival is at September this year."
+   ],
+   "answer": "The Mid-Autumn Festival is in September this year.",
+   "explanation": "The Mid-Autumn Festival is in September this year. 意思是“今年的中秋节在九月。”。考点：September 九月；在某月用 in",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · September 九月；在某月用 in"
+   },
+   "figure": "pic",
+   "pic": ["🌕", "🗓️"],
+   "picText": "图：月亮、日历"
+  },
+  {
+   "id": "g5t1-sc-171",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“春节前我们打扫房子”，你说：",
+   "options": [
+    "We break our house before the Spring Festival.",
+    "We cleans our house before the Spring Festival.",
+    "We clean our house before the Spring Festival."
+   ],
+   "answer": "We clean our house before the Spring Festival.",
+   "explanation": "We clean our house before the Spring Festival. 意思是“春节前我们打扫房子。”。考点：before 在……以前",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · before 在……以前"
+   },
+   "figure": "pic",
+   "pic": ["🧹", "🏠"],
+   "picText": "图：扫帚、家"
+  },
+  {
+   "id": "g5t1-sc-172",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想介绍端午节的习俗，你说：",
+   "options": [
+    "People give presents to Father Christmas.",
+    "People eat mooncakes and look at the moon.",
+    "People have dragon boat races."
+   ],
+   "answer": "People have dragon boat races.",
+   "explanation": "People have dragon boat races. 意思是“人们赛龙舟。”。考点：Dragon Boat Festival 端午节：dragon boat races 赛龙舟",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Dragon Boat Festival 端午节：dragon boat races 赛龙舟"
+   },
+   "figure": "pic",
+   "pic": ["🐉", "🚣"],
+   "picText": "图：龙、划船"
+  },
+  {
+   "id": "g5t1-sc-173",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：Do you like the Spring Festival?",
+   "options": ["Yes, I am.", "Yes, I do. It's fun.", "No, it isn't."],
+   "answer": "Yes, I do. It's fun.",
+   "explanation": "Yes, I do. It's fun. 意思是“是的，我喜欢，很有意思。”。考点：Do you like …? 用 Yes, I do. / No, I don't. 回答",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Do you like …? 用 Yes, I do. / No, I don't. 回答"
+   },
+   "figure": "pic",
+   "pic": ["🧧"],
+   "picText": "图：红包"
+  },
+  {
+   "id": "g5t1-sc-174",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“过节时我们和家人团聚”，你说：",
+   "options": [
+    "We get together with our family at festivals.",
+    "We get together with our family at festival.",
+    "We get away from our family at every festival."
+   ],
+   "answer": "We get together with our family at festivals.",
+   "explanation": "We get together with our family at festivals. 意思是“过节时我们和家人团聚。”。考点：get together 团聚",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · get together 团聚"
+   },
+   "figure": "pic",
+   "pic": ["👨‍👩‍👧‍👦"],
+   "picText": "图：一家人"
+  },
+  {
+   "id": "g5t1-sc-175",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "新年钟声敲响，大家一起欢呼：",
+   "options": ["Happy New Year!", "Merry Christmas!", "Happy birthday!"],
+   "answer": "Happy New Year!",
+   "explanation": "Happy New Year! 意思是“新年快乐！”。考点：新年祝福 Happy New Year!",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 新年祝福 Happy New Year!"
+   },
+   "figure": "pic",
+   "pic": ["🎆", "🎉"],
+   "picText": "图：烟花、庆祝"
+  },
+  {
+   "id": "g5t1-sc-176",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“圣诞老人给孩子们送礼物”，你说：",
+   "options": [
+    "Father Christmas gives children to presents.",
+    "Father Christmas gives presents to children.",
+    "Father Christmas give presents to children."
+   ],
+   "answer": "Father Christmas gives presents to children.",
+   "explanation": "Father Christmas gives presents to children. 意思是“圣诞老人给孩子们送礼物。”。考点：单数主语后动词加 s：gives；give … to … 把……给……",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 单数主语后动词加 s：gives；give … to … 把……给……"
+   },
+   "figure": "pic",
+   "pic": ["🎅", "🎁"],
+   "picText": "图：圣诞老人、礼物"
+  },
+  {
+   "id": "g5t1-sc-177",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "问句选答语：What do you want for Christmas?",
+   "options": ["I want to Christmas.", "It's in December.", "I want a new bike."],
+   "answer": "I want a new bike.",
+   "explanation": "I want a new bike. 意思是“我想要一辆新自行车。”。考点：want + 名词：想要……",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · want + 名词：想要……"
+   },
+   "figure": "pic",
+   "pic": ["🎁", "🚲"],
+   "picText": "图：礼物、自行车"
+  },
+  {
+   "id": "g5t1-sc-178",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想告诉外国朋友中秋节是什么样的节日，你说：",
+   "options": ["It's a festival for candles.", "It's a festival for family.", "It's a festival for shopping."],
+   "answer": "It's a festival for family.",
+   "explanation": "It's a festival for family. 意思是“这是一个家人团聚的节日。”。考点：中秋节是家人团圆的节日",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 中秋节是家人团圆的节日"
+   },
+   "figure": "pic",
+   "pic": ["🌕", "👨‍👩‍👧‍👦"],
+   "picText": "图：月亮、一家人"
+  },
+  {
+   "id": "g5t1-sc-179",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想问外国朋友“你们国家有什么节日？”，你说：",
+   "options": [
+    "What festivals do you have in your country?",
+    "What festival are you have in your country?",
+    "Where are your festivals?"
+   ],
+   "answer": "What festivals do you have in your country?",
+   "explanation": "What festivals do you have in your country? 意思是“你们国家有什么节日？”。考点：What … do you have …? 问有哪些",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · What … do you have …? 问有哪些"
+   },
+   "figure": "pic",
+   "pic": ["❓"],
+   "picText": "图：问号"
+  },
+  {
+   "id": "g5t1-sc-180",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“我们九月开学”，你说：",
+   "options": ["Our school start in September.", "Our school starts on September.", "Our school starts in September."],
+   "answer": "Our school starts in September.",
+   "explanation": "Our school starts in September. 意思是“我们九月开学。”。考点：September 九月；在某月用 in；第三人称单数 starts",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · September 九月；在某月用 in；第三人称单数 starts"
+   },
+   "figure": "pic",
+   "pic": ["🏫", "🗓️"],
+   "picText": "图：学校、日历"
+  }
+ ]
+}

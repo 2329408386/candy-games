@@ -1,0 +1,380 @@
+# 情景选择PK·四下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g4t2-scene.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据四年级下册各单元核心单词和句型自编，非教材原题。
+- 情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g4t2-sc-001：你想问别人“他是做什么工作的？”，你说：（图：男士、问号） 选项：What does he do? / What is he doing? / How old is he? 答案：**What does he do?**
+  - 解析：What does he do? 意思是“他是做什么工作的？”。考点：问职业用 What does he/she do?　来源：Unit 1 · 情景交际
+- g4t2-sc-002：同学问 What does your dad do? 你爸爸是医生，你回答：（图：医生） 选项：She's a doctor. / He's a doctor. / He's a farmer. 答案：**He's a doctor.**
+  - 解析：He's a doctor. 意思是“他是一名医生。”。考点：回答职业用 He's/She's a …；爸爸用 he。　来源：Unit 1 · 情景交际
+- g4t2-sc-003：看图，选出正确的句子：（图：消防员） 选项：He's a farmer. / He's a police officer. / He's a fireman. 答案：**He's a fireman.**
+  - 解析：He's a fireman. 意思是“他是一名消防员。”。考点：fireman 消防员。　来源：Unit 1 · 情景交际
+- g4t2-sc-004：看图，选出正确的句子：（图：女农民） 选项：She's a farmer. / She's a painter. / He's a farmer. 答案：**She's a farmer.**
+  - 解析：She's a farmer. 意思是“她是一名农民。”。考点：farmer 农民；女性用 she。　来源：Unit 1 · 情景交际
+- g4t2-sc-005：看图，他在哪里工作？（图：厨师、餐盘） 选项：He works in a hospital. / He works in a restaurant. / He works in a police station. 答案：**He works in a restaurant.**
+  - 解析：He works in a restaurant. 意思是“他在餐馆工作。”。考点：cook 厨师，在 restaurant（餐馆）工作。　来源：Unit 1 · 情景交际
+- g4t2-sc-006：别人问 Where does the nurse work? 你回答：（图：护士、医院） 选项：She works on a farm. / She works in a fire station. / She works in a hospital. 答案：**She works in a hospital.**
+  - 解析：She works in a hospital. 意思是“她在医院工作。”。考点：问工作地点用 Where does he/she work? 回答 He/She works in …　来源：Unit 1 · 情景交际
+- g4t2-sc-007：你想知道朋友的爸爸做什么工作，你问：（图：爸爸） 选项：What does your dad do? / Where is your dad now? / How is your dad today? 答案：**What does your dad do?**
+  - 解析：What does your dad do? 意思是“你爸爸是做什么工作的？”。考点：问职业用 What does … do?　来源：Unit 1 · 情景交际
+- g4t2-sc-008：你的叔叔是出租车司机，你说：（图：男士、出租车） 选项：My aunt is a taxi driver. / My uncle is a taxi driver. / My uncle is a police officer. 答案：**My uncle is a taxi driver.**
+  - 解析：My uncle is a taxi driver. 意思是“我叔叔是一名出租车司机。”。考点：uncle 叔叔；taxi driver 出租车司机。　来源：Unit 1 · 情景交际
+- g4t2-sc-009：看图，警察在哪里工作？（图：警察、警车） 选项：He works in a field. / He works on a farm. / He works in a police station. 答案：**He works in a police station.**
+  - 解析：He works in a police station. 意思是“他在警察局工作。”。考点：police officer 警察，police station 警察局。　来源：Unit 1 · 情景交际
+- g4t2-sc-010：着火了！要请谁来帮忙？（图：着火了） 选项：A fireman. / A painter. / A writer. 答案：**A fireman.**
+  - 解析：A fireman. 意思是“消防员。”。考点：fireman 消防员。　来源：Unit 1 · 情景交际
+- g4t2-sc-011：你生病了，要去看谁？（图：发烧的人） 选项：A farmer. / A doctor. / A cook. 答案：**A doctor.**
+  - 解析：A doctor. 意思是“医生。”。考点：doctor 医生。　来源：Unit 1 · 情景交际
+- g4t2-sc-012：你想问“她在哪里工作？”，你说：（图：女士、问号） 选项：What does she do? / Where is she from, please? / Where does she work? 答案：**Where does she work?**
+  - 解析：Where does she work? 意思是“她在哪里工作？”。考点：问工作地点用 Where does she work?　来源：Unit 1 · 情景交际
+- g4t2-sc-013：你想告诉别人“她经常在夜里工作”：（图：护士、月亮） 选项：She often works at night. / She often sleeps at night. / She often works in the morning. 答案：**She often works at night.**
+  - 解析：She often works at night. 意思是“她经常在夜里工作。”。考点：often 经常；at night 在夜里。　来源：Unit 1 · 情景交际
+- g4t2-sc-014：朋友说 My mum is a scientist. 你回应：（图：女士、显微镜） 选项：Thank you very much. / Wow, that's cool! / Goodbye, see you later. 答案：**Wow, that's cool!**
+  - 解析：Wow, that's cool! 意思是“哇，真酷！”。考点：听到别人介绍有趣的事，可以说 Wow, that's cool!　来源：Unit 1 · 情景交际
+- g4t2-sc-015：看图，选出正确的句子：（图：画家） 选项：She's a writer. She uses a brush. / She's a cook. She uses a brush. / She's a painter. She uses a brush. 答案：**She's a painter. She uses a brush.**
+  - 解析：She's a painter. She uses a brush. 意思是“她是一名画家，她用画笔。”。考点：painter 画家；use 使用，brush 刷子、画笔。　来源：Unit 1 · 情景交际
+- g4t2-sc-016：每天给大家送信的人是：（图：信封） 选项：A postman. / A police officer. / A farmer. 答案：**A postman.**
+  - 解析：A postman. 意思是“邮递员。”。考点：postman 邮递员。　来源：Unit 1 · 情景交际
+- g4t2-sc-017：在田里种庄稼的人用英语怎么说？（图：稻谷） 选项：fireman / farmer / father 答案：**farmer**
+  - 解析：farmer 意思是“农民”。考点：farmer 农民，fireman 消防员，father 父亲。　来源：Unit 1 · 情景交际
+- g4t2-sc-018：写书的人用英语怎么说？（图：一摞书） 选项：worker / painter / writer 答案：**writer**
+  - 解析：writer 意思是“作家”。考点：writer 作家（write 写 + r）。　来源：Unit 1 · 情景交际
+- g4t2-sc-019：奶奶说你总是很晚才睡，是个“夜猫子”，她会说：（图：猫头鹰、月亮） 选项：You're a night owl! / You're a busy bee! / You're a very good cook! 答案：**You're a night owl!**
+  - 解析：You're a night owl! 意思是“你是个夜猫子！”。考点：night owl 夜猫子（喜欢熬夜的人）。　来源：Unit 1 · 情景交际
+- g4t2-sc-020：同学问 Is your dad a doctor? 你爸爸是厨师，你回答：（图：厨师） 选项：Yes, he is. He's a cook. / No, he isn't. He's a cook. / No, she isn't. She's a cook. 答案：**No, he isn't. He's a cook.**
+  - 解析：No, he isn't. He's a cook. 意思是“不，他不是。他是一名厨师。”。考点：Is he …? 否定回答 No, he isn't.　来源：Unit 1 · 情景交际
+- g4t2-sc-021：同学问 Is your aunt a nurse? 她是护士，你回答：（图：护士） 选项：Yes, he is. / No, she isn't. / Yes, she is. 答案：**Yes, she is.**
+  - 解析：Yes, she is. 意思是“是的，她是。”。考点：aunt 阿姨（女性），回答用 she。　来源：Unit 1 · 情景交际
+- g4t2-sc-022：你想告诉别人“我爸爸在农场工作”：（图：男士、拖拉机） 选项：My dad works on a farm. / My dad work on a farm. / My dad works in a hospital. 答案：**My dad works on a farm.**
+  - 解析：My dad works on a farm. 意思是“我爸爸在农场工作。”。考点：主语是 my dad（他），动词加 s：works。　来源：Unit 1 · 情景交际
+- g4t2-sc-023：看图，选出正确的句子：（图：科学家） 选项：He's a writer. / He's a scientist. / He's a police officer. 答案：**He's a scientist.**
+  - 解析：He's a scientist. 意思是“他是一名科学家。”。考点：scientist 科学家。　来源：Unit 1 · 情景交际
+- g4t2-sc-024：看图，工人在盖房子：（图：工人、工地） 选项：He's a writer. / He's a driver. / He's a worker. 答案：**He's a worker.**
+  - 解析：He's a worker. 意思是“他是一名工人。”。考点：worker 工人（work 工作 + er）。　来源：Unit 1 · 情景交际
+- g4t2-sc-025：消防员叔叔帮了你，你想感谢他，你说：（图：消防员） 选项：Thank you very much! / You're welcome. / Here you are, Mr Fireman. 答案：**Thank you very much!**
+  - 解析：Thank you very much! 意思是“非常感谢！”。考点：表示感谢用 Thank you very much!　来源：Unit 1 · 情景交际
+- g4t2-sc-026：问句选答语：What does she do? 选项：She's at home now. / She's a teacher. / She works very hard. 答案：**She's a teacher.**
+  - 解析：She's a teacher. 意思是“她是一名老师。”。考点：What does she do? 问职业，回答 She's a …　来源：Unit 1 · 情景交际
+- g4t2-sc-027：问句选答语：Where does he work? 选项：He's a farmer. / Yes, he works every day. / He works in a school. 答案：**He works in a school.**
+  - 解析：He works in a school. 意思是“他在一所学校工作。”。考点：Where does he work? 问工作地点，回答 He works in …　来源：Unit 1 · 情景交际
+- g4t2-sc-028：蜜蜂整天忙个不停，“蜜蜂工作很努力”怎么说？（图：蜜蜂） 选项：Bees work hard. / Bees sleep all day. / Bees are scared. 答案：**Bees work hard.**
+  - 解析：Bees work hard. 意思是“蜜蜂工作很努力。”。考点：work hard 努力工作。　来源：Unit 1 · 情景交际
+- g4t2-sc-029：同学问 What does your grandpa do? 爷爷是公交车司机，你回答：（图：爷爷、公交车） 选项：He's a writer. / He's a driver. / She's a driver. 答案：**He's a driver.**
+  - 解析：He's a driver. 意思是“他是一名司机。”。考点：driver 司机；爷爷用 he。　来源：Unit 1 · 情景交际
+- g4t2-sc-030：你想说“我的阿姨是一名警察”：（图：女士、警察） 选项：My uncle is a police officer. / My aunt is a police station. / My aunt is a police officer. 答案：**My aunt is a police officer.**
+  - 解析：My aunt is a police officer. 意思是“我的阿姨是一名警察。”。考点：aunt 阿姨；police officer 警察，police station 警察局。　来源：Unit 1 · 情景交际
+- g4t2-sc-031：你想问朋友今天感觉怎么样，你说：（图：男孩、女孩） 选项：What do you do today? / How do you feel today? / Where are you going today? 答案：**How do you feel today?**
+  - 解析：How do you feel today? 意思是“你今天感觉怎么样？”。考点：问感受用 How do you feel today?　来源：Unit 2 · 情景交际
+- g4t2-sc-032：你收到了生日礼物，朋友问 How do you feel? 你回答：（图：礼物、笑脸） 选项：I feel sad. / I feel angry. / I feel happy. 答案：**I feel happy.**
+  - 解析：I feel happy. 意思是“我感到很开心。”。考点：回答感受用 I feel + 表示心情的词。　来源：Unit 2 · 情景交际
+- g4t2-sc-033：看图，选出正确的句子：（图：女孩、哭脸） 选项：She feels sad. / She feels happy. / He feels sad. 答案：**She feels sad.**
+  - 解析：She feels sad. 意思是“她感到很难过。”。考点：sad 难过的；女孩用 she。　来源：Unit 2 · 情景交际
+- g4t2-sc-034：看图，选出正确的句子：（图：男孩、生气的脸） 选项：He feels tired. / He feels angry. / She feels angry. 答案：**He feels angry.**
+  - 解析：He feels angry. 意思是“他感到很生气。”。考点：angry 生气的；he feels（主语是他，feel 加 s）。　来源：Unit 2 · 情景交际
+- g4t2-sc-035：打雷了，小狗吓得发抖：（图：小狗、闪电、害怕的脸） 选项：The dog feels excited. / The dog feels hungry. / The dog feels scared. 答案：**The dog feels scared.**
+  - 解析：The dog feels scared. 意思是“小狗感到很害怕。”。考点：scared 害怕的。　来源：Unit 2 · 情景交际
+- g4t2-sc-036：明天要去郊游，你很兴奋，你说：（图：校车、兴奋的脸） 选项：I feel excited. / I feel scared. / I feel tired. 答案：**I feel excited.**
+  - 解析：I feel excited. 意思是“我感到很兴奋。”。考点：excited 兴奋的。　来源：Unit 2 · 情景交际
+- g4t2-sc-037：跑完长跑，你很累，你说：（图：跑步、疲惫的脸） 选项：I feel angry. / I feel tired. / I feel scared. 答案：**I feel tired.**
+  - 解析：I feel tired. 意思是“我感到很累。”。考点：tired 累的。　来源：Unit 2 · 情景交际
+- g4t2-sc-038：朋友看起来不舒服，你关心地问：（图：戴口罩的脸） 选项：What's this? / What colour is it? / What's wrong? 答案：**What's wrong?**
+  - 解析：What's wrong? 意思是“怎么了？”。考点：关心别人用 What's wrong?（怎么了？）　来源：Unit 2 · 情景交际
+- g4t2-sc-039：你咳嗽了，你告诉老师：（图：戴口罩的脸） 选项：I've got a cough. / I've got a gift. / I've got a model. 答案：**I've got a cough.**
+  - 解析：I've got a cough. 意思是“我咳嗽了。”。考点：I've got a cough. 我咳嗽了。　来源：Unit 2 · 情景交际
+- g4t2-sc-040：朋友咳嗽了，你建议他多喝水：（图：戴口罩的脸、水） 选项：You should eat ice cream. / You should drink some water. / You should play in the rain. 答案：**You should drink some water.**
+  - 解析：You should drink some water. 意思是“你应该喝点水。”。考点：提建议用 You should …（你应该……）　来源：Unit 2 · 情景交际
+- g4t2-sc-041：朋友发烧了，你建议他去看医生：（图：发烧的人、医生） 选项：You should go to school. / You should go swimming. / You should see a doctor. 答案：**You should see a doctor.**
+  - 解析：You should see a doctor. 意思是“你应该去看医生。”。考点：You should see a doctor. 你应该去看医生。　来源：Unit 2 · 情景交际
+- g4t2-sc-042：休息了一会儿，你觉得好多了，你说：（图：微笑的脸） 选项：I feel better now. / I feel tired now. / I feel scared now. 答案：**I feel better now.**
+  - 解析：I feel better now. 意思是“我现在感觉好些了。”。考点：better（身体）好些的。　来源：Unit 2 · 情景交际
+- g4t2-sc-043：问句选答语：How does she feel? 选项：She's ten years old. / She feels worried. / She's a nurse. 答案：**She feels worried.**
+  - 解析：She feels worried. 意思是“她感到担心。”。考点：How does she feel? 问感受，回答 She feels …　来源：Unit 2 · 情景交际
+- g4t2-sc-044：看图回答：Is he feeling sad?（图：男孩、笑脸） 选项：Yes, he is. / No, she isn't. She's sad. / No, he isn't. He's happy. 答案：**No, he isn't. He's happy.**
+  - 解析：No, he isn't. He's happy. 意思是“不，他不难过。他很开心。”。考点：Is he feeling …? 回答 Yes, he is. / No, he isn't.　来源：Unit 2 · 情景交际
+- g4t2-sc-045：问句选答语：Are you feeling scared? 你一点也不害怕： 选项：No, I'm not. / Yes, I am. / No, I don't. 答案：**No, I'm not.**
+  - 解析：No, I'm not. 意思是“不，我不害怕。”。考点：Are you …? 否定回答 No, I'm not.　来源：Unit 2 · 情景交际
+- g4t2-sc-046：看图，这是什么表演？（图：脸谱面具） 选项：It's a puzzle. / It's Beijing opera. / It's a model plane. 答案：**It's Beijing opera.**
+  - 解析：It's Beijing opera. 意思是“这是京剧。”。考点：Beijing opera 京剧。　来源：Unit 2 · 情景交际
+- g4t2-sc-047：你收到一个飞机模型作礼物，你说：（图：礼物、飞机） 选项：You're welcome, my friend. / Here you are. / Thank you for the gift! 答案：**Thank you for the gift!**
+  - 解析：Thank you for the gift! 意思是“谢谢你的礼物！”。考点：感谢别人送礼物：Thank you for the gift!　来源：Unit 2 · 情景交际
+- g4t2-sc-048：朋友送你礼物并说 Happy birthday! 你回答：（图：蛋糕、礼物） 选项：Thank you! / Happy birthday! / You're welcome. 答案：**Thank you!**
+  - 解析：Thank you! 意思是“谢谢！”。考点：别人祝你生日快乐，回答 Thank you!　来源：Unit 2 · 情景交际
+- g4t2-sc-049：开心的时候你会怎么做？选出合适的句子：（图：大笑的脸） 选项：When I feel sad, I laugh. / When I feel happy, I laugh. / When I feel angry, I laugh. 答案：**When I feel happy, I laugh.**
+  - 解析：When I feel happy, I laugh. 意思是“我开心的时候会笑。”。考点：When I feel …, I …（我感到……的时候，就……）　来源：Unit 2 · 情景交际
+- g4t2-sc-050：生气的时候，下面哪种做法最好？（图：生气的脸） 选项：I hit the door. / I shout at my friends. / I count to ten. 答案：**I count to ten.**
+  - 解析：I count to ten. 意思是“我数到十。”。考点：生气时可以 count to ten（数到十），不要 shout（大喊）、hit（打）。　来源：Unit 2 · 情景交际
+- g4t2-sc-051：小朋友在马路边踢球，你提醒他们：（图：汽车、足球） 选项：Don't play in the street. / Let's play in the street. / Play in the street, please. 答案：**Don't play in the street.**
+  - 解析：Don't play in the street. 意思是“不要在街上玩。”。考点：Don't … 不要……；street 街道。　来源：Unit 2 · 情景交际
+- g4t2-sc-052：看图，选出正确的句子：（图：男孩、女孩、兴奋的脸） 选项：They feel sad. / They feel excited. / They feel scared. 答案：**They feel excited.**
+  - 解析：They feel excited. 意思是“他们感到很兴奋。”。考点：excited 兴奋的。　来源：Unit 2 · 情景交际
+- g4t2-sc-053：下面哪个词表示心情？ 选项：street / gift / worried 答案：**worried**
+  - 解析：worried 意思是“担心的”。考点：worried 担心的；street 街道，gift 礼物。　来源：Unit 2 · 情景交际
+- g4t2-sc-054：看到朋友很难过，你安慰他：（图：哭脸） 选项：Don't be sad. / Don't be happy. / Be sad. 答案：**Don't be sad.**
+  - 解析：Don't be sad. 意思是“别难过。”。考点：安慰别人说 Don't be sad.　来源：Unit 2 · 情景交际
+- g4t2-sc-055：哥哥在看恐怖故事，好像很害怕，你问他：（图：男孩、鬼怪） 选项：Are you feeling happy? / Are you feeling scared? / Are you a fireman, brother? 答案：**Are you feeling scared?**
+  - 解析：Are you feeling scared? 意思是“你感到害怕吗？”。考点：Are you feeling …? 你感到……吗？　来源：Unit 2 · 情景交际
+- g4t2-sc-056：问句选答语：What's wrong? 选项：It's a gift. / I'm a student. / I'm tired. 答案：**I'm tired.**
+  - 解析：I'm tired. 意思是“我累了。”。考点：What's wrong? 问怎么了，回答自己的情况：I'm tired. / I've got a cough.　来源：Unit 2 · 情景交际
+- g4t2-sc-057：明天要考试，你很担心，你说：（图：试卷、担心的脸） 选项：I feel worried. / I feel excited. / I feel better. 答案：**I feel worried.**
+  - 解析：I feel worried. 意思是“我感到很担心。”。考点：worried 担心的。　来源：Unit 2 · 情景交际
+- g4t2-sc-058：看到一个巨大的蛋糕，你说：（图：蛋糕） 选项：It's very small. / Wow! It's huge! / Oh no! I'm sad. 答案：**Wow! It's huge!**
+  - 解析：Wow! It's huge! 意思是“哇！它好大！”。考点：huge 巨大的。　来源：Unit 2 · 情景交际
+- g4t2-sc-059：朋友摔倒了，你关心地问：（图：受伤的脸） 选项：Are you excited? / Are you a doctor? / Are you OK? 答案：**Are you OK?**
+  - 解析：Are you OK? 意思是“你还好吗？”。考点：关心别人用 Are you OK?　来源：Unit 2 · 情景交际
+- g4t2-sc-060：你想问“他感觉怎么样？”，你说：（图：男孩） 选项：How does he feel? / How do he feel? / How is he feel? 答案：**How does he feel?**
+  - 解析：How does he feel? 意思是“他感觉怎么样？”。考点：问他/她的感受用 How does he/she feel?　来源：Unit 2 · 情景交际
+- g4t2-sc-061：你想问朋友有什么才艺，你说：（图：男孩、问号） 选项：What's your name? / What's the weather like? / What's your talent? 答案：**What's your talent?**
+  - 解析：What's your talent? 意思是“你的才艺是什么？”。考点：问才艺用 What's your talent?　来源：Unit 3 · 情景交际
+- g4t2-sc-062：朋友问 What's your talent? 你会变魔术，你回答：（图：魔术帽） 选项：I can do magic. / I can do puzzles. / I can swim. 答案：**I can do magic.**
+  - 解析：I can do magic. 意思是“我会变魔术。”。考点：do magic 变魔术。　来源：Unit 3 · 情景交际
+- g4t2-sc-063：看图，选出正确的句子：（图：跳舞的人） 选项：She's a good cook. / She's a good dancer. / She's a good writer. 答案：**She's a good dancer.**
+  - 解析：She's a good dancer. 意思是“她是一位好舞者。”。考点：dancer 舞蹈演员（dance 跳舞 + r）。　来源：Unit 3 · 情景交际
+- g4t2-sc-064：看图，选出正确的句子：（图：男孩、钢琴） 选项：He can play the violin. / He can play football. / He can play the piano. 答案：**He can play the piano.**
+  - 解析：He can play the piano. 意思是“他会弹钢琴。”。考点：play the piano 弹钢琴。　来源：Unit 3 · 情景交际
+- g4t2-sc-065：看图，选出正确的句子：（图：女孩、小提琴） 选项：She's good at playing the violin. / She's good at playing the piano. / He's good at playing the violin. 答案：**She's good at playing the violin.**
+  - 解析：She's good at playing the violin. 意思是“她擅长拉小提琴。”。考点：be good at + 动词-ing：擅长做某事。　来源：Unit 3 · 情景交际
+- g4t2-sc-066：看图回答：Can you swim?（图：游泳） 选项：Yes, I am. / Yes, I can. / No, I'm not. 答案：**Yes, I can.**
+  - 解析：Yes, I can. 意思是“是的，我会。”。考点：Can you …? 回答 Yes, I can. / No, I can't.　来源：Unit 3 · 情景交际
+- g4t2-sc-067：看图回答：Can he play chess?（图：男孩、棋子、叉号） 选项：No, he isn't. / Yes, he is. / No, he can't. 答案：**No, he can't.**
+  - 解析：No, he can't. 意思是“不，他不会。”。考点：Can he …? 否定回答 No, he can't.　来源：Unit 3 · 情景交际
+- g4t2-sc-068：朋友的表演很精彩，你夸奖他：（图：鼓掌） 选项：Well done! / Sorry! / You're welcome. 答案：**Well done!**
+  - 解析：Well done! 意思是“做得好！”。考点：夸奖别人用 Well done!　来源：Unit 3 · 情景交际
+- g4t2-sc-069：比赛结束，你们队赢了，你高兴地说：（图：奖杯） 选项：Oh no! We're late! / Hooray! We win! / Goodbye! 答案：**Hooray! We win!**
+  - 解析：Hooray! We win! 意思是“好耶！我们赢了！”。考点：win 赢。　来源：Unit 3 · 情景交际
+- g4t2-sc-070：朋友比赛没赢，很难过，你安慰他：（图：哭脸） 选项：Ha ha! You can't win! / Well done! / Don't be sad. Try again! 答案：**Don't be sad. Try again!**
+  - 解析：Don't be sad. Try again! 意思是“别难过，再试一次！”。考点：安慰和鼓励：Don't be sad. Try again!　来源：Unit 3 · 情景交际
+- g4t2-sc-071：小鸡不会游泳，但它唱歌很好听：（图：小鸡、麦克风） 选项：The chick can sing well. / The chick can swim well. / The duck can sing well. 答案：**The chick can sing well.**
+  - 解析：The chick can sing well. 意思是“小鸡唱歌唱得很好。”。考点：can + 动词原形；well 好地。　来源：Unit 3 · 情景交际
+- g4t2-sc-072：看图，选出正确的句子：（图：男孩、拼图） 选项：He's doing magic. / He's doing a puzzle. / He's playing chess. 答案：**He's doing a puzzle.**
+  - 解析：He's doing a puzzle. 意思是“他在拼拼图。”。考点：do a puzzle 拼拼图。　来源：Unit 3 · 情景交际
+- g4t2-sc-073：看图，他们在舞台上演戏：（图：场记板） 选项：They're dancing. / They're swimming. / They're acting. 答案：**They're acting.**
+  - 解析：They're acting. 意思是“他们在表演。”。考点：act 表演，acting 正在表演。　来源：Unit 3 · 情景交际
+- g4t2-sc-074：学校要举行才艺表演，你邀请朋友：（图：星星、麦克风） 选项：Let's join the talent show! / Let's go to bed! / Let's go and see a doctor! 答案：**Let's join the talent show!**
+  - 解析：Let's join the talent show! 意思是“我们一起参加才艺表演吧！”。考点：talent show 才艺表演；Let's … 我们一起……吧。　来源：Unit 3 · 情景交际
+- g4t2-sc-075：朋友说 I can't sing well. 你鼓励他：（图：星星） 选项：You're right. You can't. / Everyone's got talent! / Goodbye! 答案：**Everyone's got talent!**
+  - 解析：Everyone's got talent! 意思是“每个人都有才能！”。考点：Everyone's got talent! 每个人都有才能。　来源：Unit 3 · 情景交际
+- g4t2-sc-076：下面哪个词表示“舞蹈演员”？ 选项：dance / doctor / dancer 答案：**dancer**
+  - 解析：dancer 意思是“舞蹈演员”。考点：dance 跳舞，dancer 舞蹈演员。　来源：Unit 3 · 情景交际
+- g4t2-sc-077：你想说“我擅长画画”：（图：蜡笔） 选项：I'm good at drawing. / I'm good at draw. / I good at drawing. 答案：**I'm good at drawing.**
+  - 解析：I'm good at drawing. 意思是“我擅长画画。”。考点：be good at + 动词-ing：I'm good at drawing.　来源：Unit 3 · 情景交际
+- g4t2-sc-078：你想问“他擅长什么？”：（图：男孩） 选项：What's he doing? / What's he good at? / Where is he going? 答案：**What's he good at?**
+  - 解析：What's he good at? 意思是“他擅长什么？”。考点：What's he good at? 他擅长什么？　来源：Unit 3 · 情景交际
+- g4t2-sc-079：乌龟爬得很慢，你说：（图：乌龟） 选项：The tortoise runs fast. / The rabbit walks slowly. / The tortoise walks slowly. 答案：**The tortoise walks slowly.**
+  - 解析：The tortoise walks slowly. 意思是“乌龟走得很慢。”。考点：slowly 慢慢地。　来源：Unit 3 · 情景交际
+- g4t2-sc-080：兔子跑得很快，你说：（图：兔子） 选项：The rabbit runs fast. / The rabbit swims well. / The rabbit runs slowly. 答案：**The rabbit runs fast.**
+  - 解析：The rabbit runs fast. 意思是“兔子跑得很快。”。考点：fast 快地，slowly 慢慢地。　来源：Unit 3 · 情景交际
+- g4t2-sc-081：你会骑自行车，你说：（图：骑自行车） 选项：I can't ride a bike. / I can ride a bike. / I can play chess. 答案：**I can ride a bike.**
+  - 解析：I can ride a bike. 意思是“我会骑自行车。”。考点：ride a bike 骑自行车。　来源：Unit 3 · 情景交际
+- g4t2-sc-082：你要给大家表演魔术，你说：（图：魔术帽） 选项：Look! I'm a doctor! / Look! I can do a puzzle! / Look! I can do magic! 答案：**Look! I can do magic!**
+  - 解析：Look! I can do magic! 意思是“看！我会变魔术！”。考点：do magic 变魔术。　来源：Unit 3 · 情景交际
+- g4t2-sc-083：朋友唱完歌，你夸他：（图：麦克风） 选项：You sing very well! / You're very tired! / You're a good fireman! 答案：**You sing very well!**
+  - 解析：You sing very well! 意思是“你唱得真好！”。考点：sing well 唱得好。　来源：Unit 3 · 情景交际
+- g4t2-sc-084：问句选答语：What can you do? 选项：I'm nine years old. / I can play chess. / It's a puzzle. 答案：**I can play chess.**
+  - 解析：I can play chess. 意思是“我会下棋。”。考点：What can you do? 你会做什么？回答 I can …　来源：Unit 3 · 情景交际
+- g4t2-sc-085：看图回答：Is she good at singing?（图：女孩、麦克风、对号） 选项：Yes, she can. / No, she can't. / Yes, she is. 答案：**Yes, she is.**
+  - 解析：Yes, she is. 意思是“是的，她擅长。”。考点：Is she good at …? 回答 Yes, she is. / No, she isn't.　来源：Unit 3 · 情景交际
+- g4t2-sc-086：你想邀请朋友一起下棋：（图：棋子） 选项：Let's play chess. / Let's play the chess. / Let's do chess. 答案：**Let's play chess.**
+  - 解析：Let's play chess. 意思是“我们一起下棋吧。”。考点：play chess 下棋，chess 前不加 the。　来源：Unit 3 · 情景交际
+- g4t2-sc-087：你想问朋友“你会表演吗？”：（图：场记板） 选项：Can you acting? / Can you act? / Are you act? 答案：**Can you act?**
+  - 解析：Can you act? 意思是“你会表演吗？”。考点：Can you + 动词原形？　来源：Unit 3 · 情景交际
+- g4t2-sc-088：看图，他游得飞快：（图：游泳、一阵风） 选项：He runs fast. / He swims slowly. / He swims fast. 答案：**He swims fast.**
+  - 解析：He swims fast. 意思是“他游得很快。”。考点：swim 游泳；fast 快。　来源：Unit 3 · 情景交际
+- g4t2-sc-089：下面哪句话说的是“每个人都有才能”？（图：男孩、女孩、星星） 选项：Everyone's got talent! / Everyone's got a cough! / Everyone's got a taxi! 答案：**Everyone's got talent!**
+  - 解析：Everyone's got talent! 意思是“每个人都有才能！”。考点：talent 才能，天赋。　来源：Unit 3 · 情景交际
+- g4t2-sc-090：你们队在比赛中得了第一，你说：（图：奖杯） 选项：Our team sleeps! / Our team wins! / Our team cooks! 答案：**Our team wins!**
+  - 解析：Our team wins! 意思是“我们队赢了！”。考点：win 赢；team 是一个整体，动词加 s。　来源：Unit 3 · 情景交际
+- g4t2-sc-091：看图，这是什么？（图：种子） 选项：It's a seed. / It's a leaf. / It's a root. 答案：**It's a seed.**
+  - 解析：It's a seed. 意思是“这是一颗种子。”。考点：seed 种子。　来源：Unit 4 · 情景交际
+- g4t2-sc-092：看图，这是什么花？（图：向日葵） 选项：It's a tree. / It's a sunflower. / It's a little seed. 答案：**It's a sunflower.**
+  - 解析：It's a sunflower. 意思是“这是一棵向日葵。”。考点：sunflower 向日葵（sun 太阳 + flower 花）。　来源：Unit 4 · 情景交际
+- g4t2-sc-093：植物长在泥土里、吸收水分的部分是： 选项：leaf / stem / root 答案：**root**
+  - 解析：root 意思是“根”。考点：root 根，leaf 叶子，stem 茎。　来源：Unit 4 · 情景交际
+- g4t2-sc-094：种种子之前，先要挖个坑：（图：泥土） 选项：First, dig a hole. / First, eat the seed. / First, go to bed. 答案：**First, dig a hole.**
+  - 解析：First, dig a hole. 意思是“首先，挖一个坑。”。考点：dig a hole 挖一个坑；first 首先。　来源：Unit 4 · 情景交际
+- g4t2-sc-095：把种子放进泥土里，你说：（图：种子、泥土） 选项：Put the seed in your bag. / Put the seed in the earth. / Put the seed on the desk. 答案：**Put the seed in the earth.**
+  - 解析：Put the seed in the earth. 意思是“把种子放进泥土里。”。考点：in the earth 在泥土里。　来源：Unit 4 · 情景交际
+- g4t2-sc-096：种子种好了，接下来要：（图：嫩芽、水） 选项：Then eat it. / Then hit it. / Then water it. 答案：**Then water it.**
+  - 解析：Then water it. 意思是“然后给它浇水。”。考点：water 作动词是“浇水”；then 然后。　来源：Unit 4 · 情景交际
+- g4t2-sc-097：问句选答语：What do plants need?（图：嫩芽、太阳） 选项：They need water and sun. / They need a taxi. / They need a doctor and a nurse. 答案：**They need water and sun.**
+  - 解析：They need water and sun. 意思是“它们需要水和阳光。”。考点：plants need … 植物需要……　来源：Unit 4 · 情景交际
+- g4t2-sc-098：你种下一颗向日葵种子，你说：（图：种子变成向日葵） 选项：It will grow into a cat. / It will grow into a sunflower. / It will grow into a bee. 答案：**It will grow into a sunflower.**
+  - 解析：It will grow into a sunflower. 意思是“它会长成一棵向日葵。”。考点：will + 动词原形：将会……；grow into 长成。　来源：Unit 4 · 情景交际
+- g4t2-sc-099：看图，选出正确的句子：（图：叶子） 选项：The leaf is blue. / The root is green. / The leaf is green. 答案：**The leaf is green.**
+  - 解析：The leaf is green. 意思是“这片叶子是绿色的。”。考点：leaf 叶子。　来源：Unit 4 · 情景交际
+- g4t2-sc-100：看图，这根茎细细的：（图：茎） 选项：The stem is thin. / The stem is red. / The seed is thin. 答案：**The stem is thin.**
+  - 解析：The stem is thin. 意思是“茎很细。”。考点：stem 茎；thin 细的。　来源：Unit 4 · 情景交际
+- g4t2-sc-101：你想问“这是什么植物？”：（图：嫩芽、问号） 选项：Where's the plant? / What plant is this? / Who is this boy? 答案：**What plant is this?**
+  - 解析：What plant is this? 意思是“这是什么植物？”。考点：plant 植物。　来源：Unit 4 · 情景交际
+- g4t2-sc-102：种子在泥土里“睡觉”，你说：（图：种子、泥土、睡觉） 选项：The seed sleeps in the bed. / The seed eats in the earth. / The seed sleeps in the earth. 答案：**The seed sleeps in the earth.**
+  - 解析：The seed sleeps in the earth. 意思是“种子在泥土里睡觉。”。考点：in the earth 在泥土里；sleep 睡觉。　来源：Unit 4 · 情景交际
+- g4t2-sc-103：纸是用树木做成的，你说：（图：树变成纸） 选项：We make paper from trees. / We make paper from water. / We make trees from paper. 答案：**We make paper from trees.**
+  - 解析：We make paper from trees. 意思是“我们用树木造纸。”。考点：make … from … 用……做……　来源：Unit 4 · 情景交际
+- g4t2-sc-104：朋友说 My dream is to be a scientist. 你说：（图：想法、科学家） 选项：Your dream will sleep! / Your dream will come true! / You're welcome, my friend! 答案：**Your dream will come true!**
+  - 解析：Your dream will come true! 意思是“你的梦想会实现的！”。考点：come true 实现；dream 梦想。　来源：Unit 4 · 情景交际
+- g4t2-sc-105：问句选答语：Will the seed grow? 选项：Yes, it is. / Yes, it does. / Yes, it will. 答案：**Yes, it will.**
+  - 解析：Yes, it will. 意思是“是的，它会。”。考点：Will …? 回答 Yes, it will. / No, it won't.　来源：Unit 4 · 情景交际
+- g4t2-sc-106：看图回答：Will it grow into a tree?（图：种子变成向日葵） 选项：No, it won't. It will grow into a sunflower. / Yes, it will. It will grow into a sunflower. / No, it isn't. 答案：**No, it won't. It will grow into a sunflower.**
+  - 解析：No, it won't. It will grow into a sunflower. 意思是“不，不会。它会长成一棵向日葵。”。考点：won't = will not。　来源：Unit 4 · 情景交际
+- g4t2-sc-107：妈妈说 Let's plant some flowers! 你回答：（图：花、泥土） 选项：OK! Let's go to bed. / OK! Let's dig a hole first. / OK! Let's eat all the seeds. 答案：**OK! Let's dig a hole first.**
+  - 解析：OK! Let's dig a hole first. 意思是“好的！我们先挖个坑吧。”。考点：plant 种植；dig a hole 挖坑。　来源：Unit 4 · 情景交际
+- g4t2-sc-108：下面哪个词是植物的一部分？ 选项：street / station / stem 答案：**stem**
+  - 解析：stem 意思是“茎”。考点：stem 茎；street 街道，station 车站。　来源：Unit 4 · 情景交际
+- g4t2-sc-109：看图，根在哪里？（图：泥土下的根） 选项：The roots are under the earth. / The roots are in the sky. / The leaves are under the earth. 答案：**The roots are under the earth.**
+  - 解析：The roots are under the earth. 意思是“根在泥土下面。”。考点：under the earth 在泥土下面。　来源：Unit 4 · 情景交际
+- g4t2-sc-110：向日葵总是朝着太阳，你说：（图：向日葵、太阳） 选项：Sunflowers like the moon. / Sunflowers like the sun. / Sunflowers like the night. 答案：**Sunflowers like the sun.**
+  - 解析：Sunflowers like the sun. 意思是“向日葵喜欢太阳。”。考点：sunflower 向日葵。　来源：Unit 4 · 情景交际
+- g4t2-sc-111：花园里开满了花，你说：（图：三朵花） 选项：Look at the yellow taxi! / Look at the doctor! / Look at the beautiful flowers! 答案：**Look at the beautiful flowers!**
+  - 解析：Look at the beautiful flowers! 意思是“看这些漂亮的花！”。考点：look at 看；flower 花。　来源：Unit 4 · 情景交际
+- g4t2-sc-112：植物需要阳光，花盆应该放在哪里？（图：窗户、太阳） 选项：Put it by the window. / Put it under the bed. / Put it in the box. 答案：**Put it by the window.**
+  - 解析：Put it by the window. 意思是“把它放在窗户边。”。考点：by the window 在窗户旁边。　来源：Unit 4 · 情景交际
+- g4t2-sc-113：一棵小树苗慢慢长大，你说：（图：嫩芽） 选项：It sleeps slowly. / It grows slowly. / It grows into a cat. 答案：**It grows slowly.**
+  - 解析：It grows slowly. 意思是“它长得很慢。”。考点：grow 生长；slowly 慢慢地。　来源：Unit 4 · 情景交际
+- g4t2-sc-114：看图回答：How many leaves are there?（图：三片叶子） 选项：There is one. / It's green and big. / There are three. 答案：**There are three.**
+  - 解析：There are three. 意思是“有三片。”。考点：leaf 的复数是 leaves。　来源：Unit 4 · 情景交际
+- g4t2-sc-115：看图，选出正确的句子：（图：一堆泥土） 选项：This is earth. Plants grow in it. / This is water. Plants grow in it. / This is paper. Plants grow in it. 答案：**This is earth. Plants grow in it.**
+  - 解析：This is earth. Plants grow in it. 意思是“这是泥土，植物在里面生长。”。考点：earth 泥土。　来源：Unit 4 · 情景交际
+- g4t2-sc-116：晚上九点了，妈妈说：（图：月亮、床） 选项：It's time to dig. / It's time to sleep. / It's time to plant. 答案：**It's time to sleep.**
+  - 解析：It's time to sleep. 意思是“该睡觉了。”。考点：It's time to … 该……了；sleep 睡觉。　来源：Unit 4 · 情景交际
+- g4t2-sc-117：你的种子发芽了，你兴奋地说：（图：嫩芽、兴奋的脸） 选项：Look! My seed is sleeping! / Look! My seed is crying! / Look! My seed is growing! 答案：**Look! My seed is growing!**
+  - 解析：Look! My seed is growing! 意思是“看！我的种子在长大！”。考点：grow 生长，growing 正在生长。　来源：Unit 4 · 情景交际
+- g4t2-sc-118：你想问“种子需要什么？”：（图：种子、问号） 选项：What does the seed need? / What do the seed need? / What is the seed need? 答案：**What does the seed need?**
+  - 解析：What does the seed need? 意思是“种子需要什么？”。考点：主语是 the seed（单个），用 does。　来源：Unit 4 · 情景交际
+- g4t2-sc-119：问句选答语：What's your dream? 选项：It's a big sunflower. / I want to be a doctor. / I feel happy. 答案：**I want to be a doctor.**
+  - 解析：I want to be a doctor. 意思是“我想成为一名医生。”。考点：dream 梦想；I want to be … 我想成为……　来源：Unit 4 · 情景交际
+- g4t2-sc-120：植树节到了，你对同学说：（图：树、泥土） 选项：Let's eat trees! / Let's sleep in the tree! / Let's plant trees! 答案：**Let's plant trees!**
+  - 解析：Let's plant trees! 意思是“我们去种树吧！”。考点：plant trees 种树。　来源：Unit 4 · 情景交际
+- g4t2-sc-121：看图，学校今天开运动会，你说：（图：奖牌） 选项：It's a music festival. / It's sports day today. / It's a book fair. 答案：**It's sports day today.**
+  - 解析：It's sports day today. 意思是“今天是运动会。”。考点：sports day 运动会。　来源：Unit 5 · 情景交际
+- g4t2-sc-122：看图，你欢迎大家来书市：（图：一摞书） 选项：Welcome to our sports day! / Welcome to the hospital! / Welcome to our book fair! 答案：**Welcome to our book fair!**
+  - 解析：Welcome to our book fair! 意思是“欢迎来到我们的书市！”。考点：book fair 书市，fair 集市、展会。　来源：Unit 5 · 情景交际
+- g4t2-sc-123：你想邀请朋友一起去科学展：（图：显微镜） 选项：Let's go to the science fair! / Let's go to the police station! / Let's go to bed! 答案：**Let's go to the science fair!**
+  - 解析：Let's go to the science fair! 意思是“我们一起去科学展吧！”。考点：science fair 科学展。　来源：Unit 5 · 情景交际
+- g4t2-sc-124：问句选答语：What's your favourite school activity? 选项：I like apples. / I like the school trip. / It's on Monday morning. 答案：**I like the school trip.**
+  - 解析：I like the school trip. 意思是“我喜欢学校郊游。”。考点：favourite school activity 最喜欢的学校活动。　来源：Unit 5 · 情景交际
+- g4t2-sc-125：问句选答语：When is the art festival? 选项：It's lovely. / It's a drama. / It's in June. 答案：**It's in June.**
+  - 解析：It's in June. 意思是“在六月。”。考点：When is …? 问时间，月份前用 in。　来源：Unit 5 · 情景交际
+- g4t2-sc-126：今天学校组织郊游，你兴奋地说：（图：校车、兴奋的脸） 选项：Hooray! It's our school trip today! / Sorry, I'm late for school. / Good night! 答案：**Hooray! It's our school trip today!**
+  - 解析：Hooray! It's our school trip today! 意思是“好耶！今天是我们的学校郊游！”。考点：school trip 学校郊游。　来源：Unit 5 · 情景交际
+- g4t2-sc-127：你在戏剧节上演一只猫，你说：（图：戏剧面具、猫） 选项：I'm a doctor in the hospital. / I'm a cat in the drama. / I'm a cat in the tree. 答案：**I'm a cat in the drama.**
+  - 解析：I'm a cat in the drama. 意思是“我在戏剧里演一只猫。”。考点：drama 戏剧。　来源：Unit 5 · 情景交际
+- g4t2-sc-128：大家要选出最好的设计，老师说：（图：投票箱） 选项：Let's dig! / Let's cook! / Let's vote! 答案：**Let's vote!**
+  - 解析：Let's vote! 意思是“我们来投票吧！”。考点：vote 投票。　来源：Unit 5 · 情景交际
+- g4t2-sc-129：上课时老师提醒大家做笔记：（图：笔记） 选项：Please take notes. / Please go to sleep. / Please shout. 答案：**Please take notes.**
+  - 解析：Please take notes. 意思是“请做笔记。”。考点：take notes 做笔记。　来源：Unit 5 · 情景交际
+- g4t2-sc-130：下雨了，你看见窗外的雨点：（图：雨点） 选项：Look at the sunflower! / Look at the raindrops! / Look at the sun! 答案：**Look at the raindrops!**
+  - 解析：Look at the raindrops! 意思是“看那些雨点！”。考点：raindrop 雨点（rain 雨 + drop 滴）。　来源：Unit 5 · 情景交际
+- g4t2-sc-131：你向外国朋友介绍你的家乡：（图：房子） 选项：This is my homework. / This is my hospital. / This is my hometown. 答案：**This is my hometown.**
+  - 解析：This is my hometown. 意思是“这是我的家乡。”。考点：hometown 家乡；homework 作业。　来源：Unit 5 · 情景交际
+- g4t2-sc-132：艺术节上，同学的画很漂亮，你说：（图：调色盘） 选项：What a lovely picture! / What a sad picture! / What a huge birthday cake! 答案：**What a lovely picture!**
+  - 解析：What a lovely picture! 意思是“多漂亮的画呀！”。考点：lovely 可爱的，美好的。　来源：Unit 5 · 情景交际
+- g4t2-sc-133：你想问朋友喜欢哪项活动：（图：问号） 选项：Where do you like? / Which activity do you like? / Which day is it? 答案：**Which activity do you like?**
+  - 解析：Which activity do you like? 意思是“你喜欢哪项活动？”。考点：Which … do you like? 你喜欢哪个……？　来源：Unit 5 · 情景交际
+- g4t2-sc-134：问句选答语：Do you like the music festival? 选项：Yes, I am. / No, it isn't on Monday. / Yes, I do. I like singing. 答案：**Yes, I do. I like singing.**
+  - 解析：Yes, I do. I like singing. 意思是“是的，我喜欢。我喜欢唱歌。”。考点：Do you like …? 回答 Yes, I do. / No, I don't.　来源：Unit 5 · 情景交际
+- g4t2-sc-135：你想让朋友看一样东西，先叫他：（图：挥手、眼睛） 选项：Hey! Look at this! / Thank you! Look at this! / Sorry! Look at this! 答案：**Hey! Look at this!**
+  - 解析：Hey! Look at this! 意思是“嘿！看这个！”。考点：hey 嘿（引起别人注意）。　来源：Unit 5 · 情景交际
+- g4t2-sc-136：“学生”用英语怎么说？（图：学生） 选项：street / student / station 答案：**student**
+  - 解析：student 意思是“学生”。考点：student 学生。　来源：Unit 5 · 情景交际
+- g4t2-sc-137：看图，你在音乐节上唱歌：（图：音符、麦克风） 选项：I read at the book fair. / I swim at the music festival. / I sing at the music festival. 答案：**I sing at the music festival.**
+  - 解析：I sing at the music festival. 意思是“我在音乐节上唱歌。”。考点：music festival 音乐节。　来源：Unit 5 · 情景交际
+- g4t2-sc-138：看图，他在动物园照顾动物：（图：男士、狮子、长颈鹿） 选项：He's a zoo keeper. / He's a writer. / He's a taxi driver. 答案：**He's a zoo keeper.**
+  - 解析：He's a zoo keeper. 意思是“他是一名动物园管理员。”。考点：keeper 看守人，zoo keeper 动物园管理员。　来源：Unit 5 · 情景交际
+- g4t2-sc-139：今天是学校的文化节，你觉得这一天很特别：（图：彩带） 选项：It's a sad day! / It's a special day! / It's a rainy day! 答案：**It's a special day!**
+  - 解析：It's a special day! 意思是“这是特别的一天！”。考点：special 特别的。　来源：Unit 5 · 情景交际
+- g4t2-sc-140：同学问 Can I have more paper? 你递给他：（图：纸） 选项：No, thank you. / You're welcome. Goodbye. / Sure. Here you are. 答案：**Sure. Here you are.**
+  - 解析：Sure. Here you are. 意思是“当然。给你。”。考点：递东西给别人说 Here you are.　来源：Unit 5 · 情景交际
+- g4t2-sc-141：下面哪一项是学校活动？ 选项：a book fair / a night owl / a sunflower 答案：**a book fair**
+  - 解析：a book fair 意思是“书市”。考点：book fair 书市是学校活动。　来源：Unit 5 · 情景交际
+- g4t2-sc-142：你们小组设计了一张海报，你说：（图：画框） 选项：Look at our dream! / Look at our design! / Look at our yellow taxi! 答案：**Look at our design!**
+  - 解析：Look at our design! 意思是“看我们的设计！”。考点：design 设计。　来源：Unit 5 · 情景交际
+- g4t2-sc-143：问句选答语：What do you do at the book fair? 选项：We sleep in bed. / We dig holes in the earth. / We buy and read books. 答案：**We buy and read books.**
+  - 解析：We buy and read books. 意思是“我们买书、看书。”。考点：book fair 书市：buy books 买书，read books 看书。　来源：Unit 5 · 情景交际
+- g4t2-sc-144：运动会上你得了第一名，同学说 Well done! 你回答：（图：奖牌、奖杯） 选项：Thank you! / Well done! / Sorry! 答案：**Thank you!**
+  - 解析：Thank you! 意思是“谢谢！”。考点：别人夸奖你，回答 Thank you!　来源：Unit 5 · 情景交际
+- g4t2-sc-145：你想说“我们每年都有艺术节”：（图：调色盘） 选项：We have a art festival every year. / We have an art festival every year. / We has an art festival every year. 答案：**We have an art festival every year.**
+  - 解析：We have an art festival every year. 意思是“我们每年都有艺术节。”。考点：art 以元音音素开头，用 an：an art festival。　来源：Unit 5 · 情景交际
+- g4t2-sc-146：郊游时老师提醒大家：（图：校车） 选项：Go away, please. / Shout loudly, please. / Stay together, please. 答案：**Stay together, please.**
+  - 解析：Stay together, please. 意思是“请大家待在一起。”。考点：郊游时要 stay together（待在一起）。　来源：Unit 5 · 情景交际
+- g4t2-sc-147：学校的戏剧演出很精彩，你说：（图：戏剧面具、鼓掌） 选项：The drama is wonderful! / The drama is a seed. / The drama is a thin stem. 答案：**The drama is wonderful!**
+  - 解析：The drama is wonderful! 意思是“这部戏剧太精彩了！”。考点：wonderful 精彩的。　来源：Unit 5 · 情景交际
+- g4t2-sc-148：问句选答语：Is the science fair on Tuesday? 选项：No, it doesn't. / No, it isn't. It's on Thursday. / Yes, I do. I like science. 答案：**No, it isn't. It's on Thursday.**
+  - 解析：No, it isn't. It's on Thursday. 意思是“不，不是。在星期四。”。考点：Is …? 回答 Yes, it is. / No, it isn't.　来源：Unit 5 · 情景交际
+- g4t2-sc-149：你想问“书市在哪里？”：（图：一摞书、问号） 选项：When is the book fair? / What is the book fair? / Where is the book fair? 答案：**Where is the book fair?**
+  - 解析：Where is the book fair? 意思是“书市在哪里？”。考点：where 哪里，when 什么时候。　来源：Unit 5 · 情景交际
+- g4t2-sc-150：学校要举办文化节，你告诉家人：（图：灯笼） 选项：We have a culture festival at school. / We have a cough at school. / We have a yellow taxi at school. 答案：**We have a culture festival at school.**
+  - 解析：We have a culture festival at school. 意思是“我们学校有文化节。”。考点：culture 文化，culture festival 文化节。　来源：Unit 5 · 情景交际
+- g4t2-sc-151：你想问朋友穿着什么，你说：（图：女孩、问号） 选项：What are you doing? / What do you do at school? / What are you wearing? 答案：**What are you wearing?**
+  - 解析：What are you wearing? 意思是“你穿着什么？”。考点：问穿着用 What are you wearing?　来源：Unit 6 · 情景交际
+- g4t2-sc-152：看图，你穿着一件T恤衫，你说：（图：T恤衫） 选项：I'm wearing a T-shirt. / I'm wearing a dress. / I'm wearing a scarf. 答案：**I'm wearing a T-shirt.**
+  - 解析：I'm wearing a T-shirt. 意思是“我穿着一件T恤衫。”。考点：I'm wearing … 我穿着……　来源：Unit 6 · 情景交际
+- g4t2-sc-153：看图，选出正确的句子：（图：女孩、连衣裙） 选项：She's wearing shorts. / She's wearing a dress. / He's wearing a yellow dress. 答案：**She's wearing a dress.**
+  - 解析：She's wearing a dress. 意思是“她穿着一条连衣裙。”。考点：dress 连衣裙；女孩用 she。　来源：Unit 6 · 情景交际
+- g4t2-sc-154：看图，选出正确的句子：（图：男孩、短裤） 选项：He's wearing a shorts. / She's wearing shorts. / He's wearing shorts. 答案：**He's wearing shorts.**
+  - 解析：He's wearing shorts. 意思是“他穿着短裤。”。考点：shorts（短裤）总是用复数，前面不加 a。　来源：Unit 6 · 情景交际
+- g4t2-sc-155：天冷了，妈妈提醒你：（图：雪花、毛衣） 选项：It's cold. Put on your sweater. / It's hot. Put on your sweater. / It's cold. Take off your coat. 答案：**It's cold. Put on your sweater.**
+  - 解析：It's cold. Put on your sweater. 意思是“天冷了，穿上你的毛衣。”。考点：put on 穿上，take off 脱下。　来源：Unit 6 · 情景交际
+- g4t2-sc-156：天很热，你说：（图：太阳、短裤） 选项：It's hot. I'm wearing a scarf. / It's hot. I'm wearing shorts. / It's cold. I'm wearing shorts. 答案：**It's hot. I'm wearing shorts.**
+  - 解析：It's hot. I'm wearing shorts. 意思是“天很热，我穿着短裤。”。考点：hot 热的；shorts 短裤。　来源：Unit 6 · 情景交际
+- g4t2-sc-157：你捡到一条围巾，想问是谁的：（图：围巾、问号） 选项：What colour is this? / Whose is scarf this? / Whose scarf is this? 答案：**Whose scarf is this?**
+  - 解析：Whose scarf is this? 意思是“这是谁的围巾？”。考点：问是谁的用 Whose … is this?　来源：Unit 6 · 情景交际
+- g4t2-sc-158：问句选答语：Whose skirt is this? 选项：It's Amy's. / It's Amy. / It's a skirt. 答案：**It's Amy's.**
+  - 解析：It's Amy's. 意思是“它是埃米的。”。考点：Whose …? 回答用名词所有格：Amy's（埃米的）。　来源：Unit 6 · 情景交际
+- g4t2-sc-159：朋友穿了新T恤衫，你夸他：（图：T恤衫） 选项：Your T-shirt is wrong! / Your T-shirt is cool! / Your T-shirt is sad! 答案：**Your T-shirt is cool!**
+  - 解析：Your T-shirt is cool! 意思是“你的T恤衫真酷！”。考点：cool 酷的。　来源：Unit 6 · 情景交际
+- g4t2-sc-160：朋友说 I like your dress! 你回答：（图：连衣裙） 选项：You're welcome. / I'm sorry. / Thank you! 答案：**Thank you!**
+  - 解析：Thank you! 意思是“谢谢！”。考点：别人夸你，回答 Thank you!　来源：Unit 6 · 情景交际
+- g4t2-sc-161：看图，这条裤子太长了：（图：裤子） 选项：The trousers are too long. / The trousers is too long. / The trousers are too short. 答案：**The trousers are too long.**
+  - 解析：The trousers are too long. 意思是“这条裤子太长了。”。考点：trousers（裤子）是复数，用 are。　来源：Unit 6 · 情景交际
+- g4t2-sc-162：看图，你的T恤衫上有一头鲸：（图：T恤衫、鲸） 选项：There's a bee on my T-shirt. / There's a whale on my T-shirt. / There's a whale on my skirt. 答案：**There's a whale on my T-shirt.**
+  - 解析：There's a whale on my T-shirt. 意思是“我的T恤衫上有一头鲸。”。考点：whale 鲸。　来源：Unit 6 · 情景交际
+- g4t2-sc-163：你向新同学介绍你的校服：（图：衬衫、裤子） 选项：This is my school bag. / This is my school trip today. / This is my school uniform. 答案：**This is my school uniform.**
+  - 解析：This is my school uniform. 意思是“这是我的校服。”。考点：school uniform 校服。　来源：Unit 6 · 情景交际
+- g4t2-sc-164：做衣服的裁缝用英语怎么说？（图：线团、剪刀） 选项：dressmaker / dancer / driver and writer 答案：**dressmaker**
+  - 解析：dressmaker 意思是“裁缝”。考点：dressmaker 裁缝（dress 衣服 + maker 制作者）。　来源：Unit 6 · 情景交际
+- g4t2-sc-165：你的鞋子穿反了，朋友提醒你：（图：鞋） 选项：Your shoes are very clever! / Your shoes are on the wrong feet! / Your shoes are on the desk! 答案：**Your shoes are on the wrong feet!**
+  - 解析：Your shoes are on the wrong feet! 意思是“你的鞋子穿反了！”。考点：wrong 错误的。　来源：Unit 6 · 情景交际
+- g4t2-sc-166：这个男孩想出了好办法，你夸他：（图：男孩、灯泡） 选项：You're very tired! / You're very wrong, boy! / You're very clever! 答案：**You're very clever!**
+  - 解析：You're very clever! 意思是“你真聪明！”。考点：clever 聪明的。　来源：Unit 6 · 情景交际
+- g4t2-sc-167：看图回答：What's he wearing?（图：男孩、外套） 选项：He's wearing a coat. / He's a coat. / He's wearing a big hat. 答案：**He's wearing a coat.**
+  - 解析：He's wearing a coat. 意思是“他穿着一件外套。”。考点：What's he wearing? 回答 He's wearing …　来源：Unit 6 · 情景交际
+- g4t2-sc-168：下雪了，出门要穿什么？（图：雪花、雪人） 选项：A T-shirt and shorts. / A coat and a scarf. / A skirt. 答案：**A coat and a scarf.**
+  - 解析：A coat and a scarf. 意思是“外套和围巾。”。考点：天冷穿 coat（外套），戴 scarf（围巾）。　来源：Unit 6 · 情景交际
+- g4t2-sc-169：你喜欢那条裙子，你说：（图：裙子） 选项：I like those skirt. / I like that skirts. / I like that skirt. 答案：**I like that skirt.**
+  - 解析：I like that skirt. 意思是“我喜欢那条裙子。”。考点：that + 单数名词：that skirt。　来源：Unit 6 · 情景交际
+- g4t2-sc-170：你问妈妈“我的袜子在哪里？”：（图：袜子、问号） 选项：Where are my socks? / Where is my socks? / Whose are my socks? 答案：**Where are my socks?**
+  - 解析：Where are my socks? 意思是“我的袜子在哪里？”。考点：socks 是复数，用 Where are …?　来源：Unit 6 · 情景交际
+- g4t2-sc-171：下面哪一组都是衣服？ 选项：seed, root, stem / shirt, dress, sweater / doctor, nurse, cook, farmer 答案：**shirt, dress, sweater**
+  - 解析：shirt, dress, sweater 意思是“衬衫、连衣裙、毛衣”。考点：shirt 衬衫，dress 连衣裙，sweater 毛衣。　来源：Unit 6 · 情景交际
+- g4t2-sc-172：你想说“我穿着一件蓝色的衬衫”：（图：衬衫、蓝色） 选项：I wearing a blue shirt. / I'm wear a blue shirt. / I'm wearing a blue shirt. 答案：**I'm wearing a blue shirt.**
+  - 解析：I'm wearing a blue shirt. 意思是“我穿着一件蓝色的衬衫。”。考点：I'm wearing … = I am wearing …　来源：Unit 6 · 情景交际
+- g4t2-sc-173：朋友问 Do you like my hat? 你回答：（图：帽子） 选项：Yes. It's cool! / Yes. It's wrong! / Yes, I am. 答案：**Yes. It's cool!**
+  - 解析：Yes. It's cool! 意思是“喜欢，它很酷！”。考点：Do you like …? 回答 Yes, I do. / Yes. It's cool!　来源：Unit 6 · 情景交际
+- g4t2-sc-174：看图，史密斯先生穿着什么？（图：男士、衬衫、裤子） 选项：Mr Smith is wearing a skirt and trousers. / Mr Smith is wearing a shirt and trousers. / Mr Smith is wearing a dress and shoes. 答案：**Mr Smith is wearing a shirt and trousers.**
+  - 解析：Mr Smith is wearing a shirt and trousers. 意思是“史密斯先生穿着衬衫和裤子。”。考点：Mr 先生；shirt 衬衫，trousers 裤子。　来源：Unit 6 · 情景交际
+- g4t2-sc-175：在海边，你看见一头鲸，你说：（图：鲸） 选项：Look! A bee! / Look! A dress! / Look! A whale! 答案：**Look! A whale!**
+  - 解析：Look! A whale! 意思是“看！一头鲸！”。考点：whale 鲸。　来源：Unit 6 · 情景交际
+- g4t2-sc-176：看图回答：Are these your trousers?（图：裤子） 选项：No, they aren't. / No, it isn't. / No, I'm not. I'm Tom. 答案：**No, they aren't.**
+  - 解析：No, they aren't. 意思是“不，它们不是。”。考点：these 是复数，回答用 they：No, they aren't.　来源：Unit 6 · 情景交际
+- g4t2-sc-177：看图回答：Is this your sweater?（图：毛衣） 选项：Yes, they are. / Yes, it is. / Yes, I do. 答案：**Yes, it is.**
+  - 解析：Yes, it is. 意思是“是的，它是。”。考点：this 是单数，回答用 it：Yes, it is.　来源：Unit 6 · 情景交际
+- g4t2-sc-178：进屋后很热，你说：（图：外套、很热的脸） 选项：It's hot. Let me put on my coat. / It's cold. Let me take off my coat. / It's hot. Let me take off my coat. 答案：**It's hot. Let me take off my coat.**
+  - 解析：It's hot. Let me take off my coat. 意思是“好热，我把外套脱了吧。”。考点：take off 脱下，put on 穿上。　来源：Unit 6 · 情景交际
+- g4t2-sc-179：看图，这件长袍很漂亮：（图：长袍） 选项：The robe is beautiful. / The robe is a whale. / The robe is sad and angry. 答案：**The robe is beautiful.**
+  - 解析：The robe is beautiful. 意思是“这件长袍很漂亮。”。考点：robe 长袍。　来源：Unit 6 · 情景交际
+- g4t2-sc-180：你穿了新衣服，问朋友好不好看，朋友说：（图：T恤衫、裤子） 选项：You look hungry! / You look cool! / You're welcome! 答案：**You look cool!**
+  - 解析：You look cool! 意思是“你看起来很酷！”。考点：You look cool! 你看起来很酷！　来源：Unit 6 · 情景交际

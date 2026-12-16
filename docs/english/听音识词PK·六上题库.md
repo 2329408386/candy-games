@@ -1,0 +1,380 @@
+# 听音识词PK·六上题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g6t1-listen-word.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据外研版（三年级起点）六年级上册各单元核心单词和句型自编，非教材原题。
+- 每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g6t1-lw-001：听录音，选出相应的图片。（录音：money） 图片：money / robot / smile / crayon 答案：**money**
+  - 解析：录音读的是 money，意思是“钱”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-002：听录音，选出相应的图片。（录音：gold） 图片：ice cream / toy / money / gold 答案：**gold**
+  - 解析：录音读的是 gold，意思是“黄金”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-003：听录音，选出相应的图片。（录音：crayon） 图片：gift / crayon / robot / smile 答案：**crayon**
+  - 解析：录音读的是 crayon，意思是“彩色蜡笔”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-004：听录音，选出相应的图片。（录音：smile） 图片：surprised / smile / king / gold 答案：**smile**
+  - 解析：录音读的是 smile，意思是“微笑”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-005：听录音，选出相应的图片。（录音：surprised） 图片：shop / crayon / surprised / smile 答案：**surprised**
+  - 解析：录音读的是 surprised，意思是“吃惊的”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-006：听录音，选出相应的图片。（录音：robot） 图片：toy / robot / money / ice cream 答案：**robot**
+  - 解析：录音读的是 robot，意思是“机器人”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-007：听录音，选出相应的图片。（录音：ice cream） 图片：gift / ice cream / crayon / gold 答案：**ice cream**
+  - 解析：录音读的是 ice cream，意思是“冰淇淋”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-008：听录音，选出相应的图片。（录音：pocket money） 图片：robot / pocket money / smile / shop 答案：**pocket money**
+  - 解析：录音读的是 pocket money，意思是“零花钱”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-009：听录音，选出相应的图片。（录音：shop） 图片：king / ice cream / toy / shop 答案：**shop**
+  - 解析：录音读的是 shop，意思是“商店”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-010：听录音，选出相应的图片。（录音：king） 图片：surprised / king / robot / gold 答案：**king**
+  - 解析：录音读的是 king，意思是“国王”。　来源：Unit 1 · 单词听辨
+- g6t1-lw-011：听录音，选出你听到的单词。（录音：save） 选项：spend / same / save / safe 答案：**save**
+  - 解析：录音读的是 save，意思是“储蓄，存（钱）”。注意和 safe、same、spend 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-012：听录音，选出你听到的单词。（录音：spend） 选项：spend / speak / save / send 答案：**spend**
+  - 解析：录音读的是 spend，意思是“用（钱），花费”。注意和 send、speak、save 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-013：听录音，选出你听到的单词。（录音：shopkeeper） 选项：shopkeeper / shopping / shop / sheep 答案：**shopkeeper**
+  - 解析：录音读的是 shopkeeper，意思是“店主”。注意和 shopping、shop、sheep 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-014：听录音，选出你听到的单词。（录音：gold） 选项：gold / cold / goal / old 答案：**gold**
+  - 解析：录音读的是 gold，意思是“黄金”。注意和 goal、cold、old 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-015：听录音，选出你听到的单词。（录音：everything） 选项：everyone / every day / everything / anything 答案：**everything**
+  - 解析：录音读的是 everything，意思是“每件事物；所有事物”。注意和 every day、everyone、anything 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-016：听录音，选出你听到的单词。（录音：smile） 选项：smile / mile / small / smell 答案：**smile**
+  - 解析：录音读的是 smile，意思是“微笑”。注意和 small、mile、smell 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-017：听录音，选出你听到的单词。（录音：saving） 选项：waving / having / saving / saying 答案：**saving**
+  - 解析：录音读的是 saving，意思是“存钱”。注意和 saying、having、waving 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-018：听录音，选出你听到的单词。（录音：crayon） 选项：cream / rain / crown / crayon 答案：**crayon**
+  - 解析：录音读的是 crayon，意思是“彩色蜡笔”。注意和 cream、rain、crown 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-019：听录音，选出你听到的单词。（录音：surprised） 选项：supper / surprise / surprised / sunrise 答案：**surprised**
+  - 解析：录音读的是 surprised，意思是“吃惊的”。注意和 sunrise、supper、surprise 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-020：听录音，选出你听到的单词或短语。（录音：pocket money） 选项：monkey / money box / pocket money / pocket 答案：**pocket money**
+  - 解析：录音读的是 pocket money，意思是“零花钱”。注意和 pocket、money box、monkey 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-021：听录音，选出你听到的单词或短语。（录音：golden touch） 选项：gold / golden touch / goldfish / touch 答案：**golden touch**
+  - 解析：录音读的是 golden touch，意思是“点石成金”。注意和 goldfish、touch、gold 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-022：听录音，选出你听到的单词或短语。（录音：how much） 选项：how long / how old / how much / how many 答案：**how much**
+  - 解析：录音读的是 how much，意思是“多少（钱）”。注意和 how many、how old、how long 区分。　来源：Unit 1 · 单词听辨
+- g6t1-lw-023：听录音，选出你听到的句子。（录音：How much is the robot?） 选项：How much is the robot? / How much are the robots? / How many robots are there? / How much is the ruler? 答案：**How much is the robot?**
+  - 解析：录音读的是“How much is the robot?”，意思是“这个机器人多少钱？”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-024：听录音，选出你听到的句子。（录音：It's thirty-five yuan.） 选项：It's twenty-five yuan. / It's thirty-nine yuan. / It's thirty-five yuan. / It's thirty-five years. 答案：**It's thirty-five yuan.**
+  - 解析：录音读的是“It's thirty-five yuan.”，意思是“它三十五元。”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-025：听录音，选出你听到的句子。（录音：They're eight yuan each.） 选项：They're eight years old. / They're eighty yuan each. / It's eight yuan. / They're eight yuan each. 答案：**They're eight yuan each.**
+  - 解析：录音读的是“They're eight yuan each.”，意思是“它们每个八元。”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-026：听录音，选出你听到的句子。（录音：I'll take it.） 选项：I'll take it. / I'll make it. / I like it. / I'll take them. 答案：**I'll take it.**
+  - 解析：录音读的是“I'll take it.”，意思是“我买下它了。”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-027：听录音，选出你听到的句子。（录音：I save my pocket money.） 选项：I save my pocket money. / I share my pocket money. / I spend my pocket money. / I save my pocket. 答案：**I save my pocket money.**
+  - 解析：录音读的是“I save my pocket money.”，意思是“我把零花钱存起来。”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-028：听录音，选出你听到的句子。（录音：I spend it on books.） 选项：I save it for books. / I spend it on toys. / I spend it on books. / I send it to books. 答案：**I spend it on books.**
+  - 解析：录音读的是“I spend it on books.”，意思是“我把它花在买书上。”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-029：听录音，选出你听到的句子。（录音：Gold isn't everything.） 选项：Good isn't everything. / Gold is everything. / Gold isn't anything. / Gold isn't everything. 答案：**Gold isn't everything.**
+  - 解析：录音读的是“Gold isn't everything.”，意思是“金子并不是一切。”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-030：听录音，选出你听到的句子。（录音：What do you do with money?） 选项：What do you do with books? / What do you buy with money? / What do you do on Monday? / What do you do with money? 答案：**What do you do with money?**
+  - 解析：录音读的是“What do you do with money?”，意思是“你用钱做什么？”。注意听清每个关键词。　来源：Unit 1 · 句子听辨
+- g6t1-lw-031：听录音，选出相应的图片。（录音：dinosaur） 图片：dinosaur / elephant / fairy tale / apple 答案：**dinosaur**
+  - 解析：录音读的是 dinosaur，意思是“恐龙”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-032：听录音，选出相应的图片。（录音：grey） 图片：grey / sweets / crayon / dinosaur 答案：**grey**
+  - 解析：录音读的是 grey，意思是“灰色”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-033：听录音，选出相应的图片。（录音：fairy tale） 图片：banana / dinosaur / fairy tale / cake 答案：**fairy tale**
+  - 解析：录音读的是 fairy tale，意思是“童话”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-034：听录音，选出相应的图片。（录音：apple） 图片：banana / carrot / sweets / apple 答案：**apple**
+  - 解析：录音读的是 apple，意思是“苹果”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-035：听录音，选出相应的图片。（录音：elephant） 图片：elephant / dinosaur / mouse / apple 答案：**elephant**
+  - 解析：录音读的是 elephant，意思是“大象”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-036：听录音，选出相应的图片。（录音：sweets） 图片：apple / grey / sweets / cake 答案：**sweets**
+  - 解析：录音读的是 sweets，意思是“糖果”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-037：听录音，选出相应的图片。（录音：carrot） 图片：banana / elephant / carrot / apple 答案：**carrot**
+  - 解析：录音读的是 carrot，意思是“胡萝卜”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-038：听录音，选出相应的图片。（录音：crayon） 图片：grey / crayon / fairy tale / carrot 答案：**crayon**
+  - 解析：录音读的是 crayon，意思是“彩色蜡笔”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-039：听录音，选出相应的图片。（录音：mouse） 图片：cake / elephant / dinosaur / mouse 答案：**mouse**
+  - 解析：录音读的是 mouse，意思是“老鼠”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-040：听录音，选出相应的图片。（录音：cake） 图片：fairy tale / cake / sweets / carrot 答案：**cake**
+  - 解析：录音读的是 cake，意思是“蛋糕”。　来源：Unit 2 · 单词听辨
+- g6t1-lw-041：听录音，选出你听到的单词。（录音：opinion） 选项：million / opinion / open / onion 答案：**opinion**
+  - 解析：录音读的是 opinion，意思是“意见，看法”。注意和 onion、open、million 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-042：听录音，选出你听到的单词。（录音：fact） 选项：face / back / fact / fat 答案：**fact**
+  - 解析：录音读的是 fact，意思是“事实”。注意和 fat、back、face 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-043：听录音，选出你听到的单词。（录音：peel） 选项：peel / feel / pear / pull 答案：**peel**
+  - 解析：录音读的是 peel，意思是“（水果和蔬菜的）外皮”。注意和 pull、feel、pear 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-044：听录音，选出你听到的单词。（录音：health） 选项：help / health / healthy / heart 答案：**health**
+  - 解析：录音读的是 health，意思是“健康”。注意和 help、healthy、heart 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-045：听录音，选出你听到的单词。（录音：than） 选项：thank / than / that / then 答案：**than**
+  - 解析：录音读的是 than，意思是“比”。注意和 then、that、thank 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-046：听录音，选出你听到的单词。（录音：grey） 选项：grass / green / great / grey 答案：**grey**
+  - 解析：录音读的是 grey，意思是“灰色；灰色的”。注意和 great、green、grass 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-047：听录音，选出你听到的单词。（录音：dinosaur） 选项：dancer / doctor / dinner / dinosaur 答案：**dinosaur**
+  - 解析：录音读的是 dinosaur，意思是“恐龙”。注意和 dinner、dancer、doctor 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-048：听录音，选出你听到的单词。（录音：debate） 选项：debate / decide / deep / date 答案：**debate**
+  - 解析：录音读的是 debate，意思是“讨论，辩论”。注意和 date、deep、decide 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-049：听录音，选出你听到的单词或短语。（录音：fairy tale） 选项：fairy tale / family / fairy / very tall 答案：**fairy tale**
+  - 解析：录音读的是 fairy tale，意思是“童话”。注意和 fairy、very tall、family 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-050：听录音，选出你听到的单词。（录音：explore） 选项：exercise / expect / explain / explore 答案：**explore**
+  - 解析：录音读的是 explore，意思是“探讨，探究”。注意和 explain、exercise、expect 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-051：听录音，选出你听到的单词。（录音：truth） 选项：true / tooth / truck / truth 答案：**truth**
+  - 解析：录音读的是 truth，意思是“事实，真相”。注意和 true、tooth、truck 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-052：听录音，选出你听到的单词。（录音：reason） 选项：season / reading / reason / ready 答案：**reason**
+  - 解析：录音读的是 reason，意思是“原因，理由”。注意和 season、reading、ready 区分。　来源：Unit 2 · 单词听辨
+- g6t1-lw-053：听录音，选出你听到的句子。（录音：What's your opinion?） 选项：What's your name? / What's your job? / What's your opinion? / Where's your opinion? 答案：**What's your opinion?**
+  - 解析：录音读的是“What's your opinion?”，意思是“你的看法是什么？”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-054：听录音，选出你听到的句子。（录音：In my opinion, apples are good for us.） 选项：In my opinion, apples are good for us. / In my opinion, apples are good for dogs. / In my opinion, apples are bad for us. / In my opinion, oranges are good for us. 答案：**In my opinion, apples are good for us.**
+  - 解析：录音读的是“In my opinion, apples are good for us.”，意思是“在我看来，苹果对我们有好处。”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-055：听录音，选出你听到的句子。（录音：Some dinosaurs were bigger than elephants.） 选项：Some dinosaurs were smaller than elephants. / Some elephants were bigger than dinosaurs. / Some dinosaurs were bigger than houses. / Some dinosaurs were bigger than elephants. 答案：**Some dinosaurs were bigger than elephants.**
+  - 解析：录音读的是“Some dinosaurs were bigger than elephants.”，意思是“有些恐龙比大象还大。”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-056：听录音，选出你听到的句子。（录音：Is it a fact or an opinion?） 选项：Is it a cat or a dog? / It's a fact, not an opinion. / Is it a fact or a story? / Is it a fact or an opinion? 答案：**Is it a fact or an opinion?**
+  - 解析：录音读的是“Is it a fact or an opinion?”，意思是“这是事实还是观点？”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-057：听录音，选出你听到的句子。（录音：Apple peel is good for your health.） 选项：Apple pie is good for your health. / Apple juice is good for your health. / Apple peel is bad for your teeth. / Apple peel is good for your health. 答案：**Apple peel is good for your health.**
+  - 解析：录音读的是“Apple peel is good for your health.”，意思是“苹果皮对你的健康有好处。”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-058：听录音，选出你听到的句子。（录音：I don't agree with you.） 选项：I don't agree with him. / I agree with you. / I don't agree with you. / I don't play with you. 答案：**I don't agree with you.**
+  - 解析：录音读的是“I don't agree with you.”，意思是“我不同意你的看法。”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-059：听录音，选出你听到的句子。（录音：Why not eat more fruit?） 选项：Why not eat more meat? / Why not eat more fruit? / Why not eat more sweets? / Why not drink more water? 答案：**Why not eat more fruit?**
+  - 解析：录音读的是“Why not eat more fruit?”，意思是“为什么不多吃点水果呢？”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-060：听录音，选出你听到的句子。（录音：Fairy tales are more interesting than science books.） 选项：Fairy tales are more interesting than films. / Fairy tales are more interesting than science books. / Fairy tales are less interesting than science books. / Science books are more interesting than fairy tales. 答案：**Fairy tales are more interesting than science books.**
+  - 解析：录音读的是“Fairy tales are more interesting than science books.”，意思是“童话比科学书更有趣。”。注意听清每个关键词。　来源：Unit 2 · 句子听辨
+- g6t1-lw-061：听录音，选出相应的图片。（录音：desert） 图片：mountain / desert / lake / forest 答案：**desert**
+  - 解析：录音读的是 desert，意思是“沙漠”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-062：听录音，选出相应的图片。（录音：lake） 图片：lake / forest / desert / waterfall 答案：**lake**
+  - 解析：录音读的是 lake，意思是“湖”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-063：听录音，选出相应的图片。（录音：waterfall） 图片：waterfall / lake / mountain / grassland 答案：**waterfall**
+  - 解析：录音读的是 waterfall，意思是“瀑布”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-064：听录音，选出相应的图片。（录音：grassland） 图片：forest / grassland / lake / desert 答案：**grassland**
+  - 解析：录音读的是 grassland，意思是“草原”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-065：听录音，选出相应的图片。（录音：plateau） 图片：sea / plateau / waterfall / forest 答案：**plateau**
+  - 解析：录音读的是 plateau，意思是“高原”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-066：听录音，选出相应的图片。（录音：mountain） 图片：lake / desert / island / mountain 答案：**mountain**
+  - 解析：录音读的是 mountain，意思是“山”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-067：听录音，选出相应的图片。（录音：forest） 图片：sea / forest / desert / grassland 答案：**forest**
+  - 解析：录音读的是 forest，意思是“森林”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-068：听录音，选出相应的图片。（录音：sea） 图片：mountain / forest / desert / sea 答案：**sea**
+  - 解析：录音读的是 sea，意思是“大海”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-069：听录音，选出相应的图片。（录音：island） 图片：island / desert / grassland / waterfall 答案：**island**
+  - 解析：录音读的是 island，意思是“岛”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-070：听录音，选出相应的图片。（录音：river） 图片：forest / desert / mountain / river 答案：**river**
+  - 解析：录音读的是 river，意思是“河流”。　来源：Unit 3 · 单词听辨
+- g6t1-lw-071：听录音，选出你听到的单词。（录音：desert） 选项：desk / desert / dentist / decide 答案：**desert**
+  - 解析：录音读的是 desert，意思是“沙漠”。注意和 dentist、decide、desk 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-072：听录音，选出你听到的单词。（录音：lake） 选项：make / lake / like / late 答案：**lake**
+  - 解析：录音读的是 lake，意思是“湖”。注意和 like、late、make 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-073：听录音，选出你听到的单词。（录音：deep） 选项：keep / deep / sheep / jeep 答案：**deep**
+  - 解析：录音读的是 deep，意思是“深的”。注意和 sheep、jeep、keep 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-074：听录音，选出你听到的单词。（录音：wide） 选项：white / wide / ride / wild 答案：**wide**
+  - 解析：录音读的是 wide，意思是“宽的”。注意和 white、wild、ride 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-075：听录音，选出你听到的单词。（录音：natural） 选项：national / nurse / natural / number 答案：**natural**
+  - 解析：录音读的是 natural，意思是“自然的，天然的”。注意和 national、nurse、number 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-076：听录音，选出你听到的单词。（录音：wonder） 选项：window / winter / wonder / under 答案：**wonder**
+  - 解析：录音读的是 wonder，意思是“奇迹，奇观”。注意和 winter、under、window 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-077：听录音，选出你听到的单词。（录音：plateau） 选项：potato / plateau / plate / photo 答案：**plateau**
+  - 解析：录音读的是 plateau，意思是“高原”。注意和 plate、potato、photo 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-078：听录音，选出你听到的单词。（录音：waterfall） 选项：wonderful / water / football / waterfall 答案：**waterfall**
+  - 解析：录音读的是 waterfall，意思是“瀑布”。注意和 water、football、wonderful 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-079：听录音，选出你听到的单词。（录音：famous） 选项：funny / farmer / family / famous 答案：**famous**
+  - 解析：录音读的是 famous，意思是“著名的”。注意和 farmer、family、funny 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-080：听录音，选出你听到的单词。（录音：traveller） 选项：tractor / teacher / traveller / travel 答案：**traveller**
+  - 解析：录音读的是 traveller，意思是“旅行者”。注意和 travel、tractor、teacher 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-081：听录音，选出你听到的单词。（录音：interested） 选项：interested / internet / introduce / interesting 答案：**interested**
+  - 解析：录音读的是 interested，意思是“感兴趣的”。注意和 interesting、internet、introduce 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-082：听录音，选出你听到的单词。（录音：young） 选项：long / yummy / yellow / young 答案：**young**
+  - 解析：录音读的是 young，意思是“年轻的；年幼的”。注意和 yellow、yummy、long 区分。　来源：Unit 3 · 单词听辨
+- g6t1-lw-083：听录音，选出你听到的句子。（录音：It's the highest mountain in the world.） 选项：It's the longest river in the world. / It's the biggest lake in the world. / It's the highest mountain in China. / It's the highest mountain in the world. 答案：**It's the highest mountain in the world.**
+  - 解析：录音读的是“It's the highest mountain in the world.”，意思是“它是世界上最高的山。”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-084：听录音，选出你听到的句子。（录音：The Yangtze River is the longest river in China.） 选项：The Yangtze River is the widest river in China. / The Yangtze River is the longest river in China. / The Yangtze River is the longest river in the world. / The Yellow River is the longest river in China. 答案：**The Yangtze River is the longest river in China.**
+  - 解析：录音读的是“The Yangtze River is the longest river in China.”，意思是“长江是中国最长的河。”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-085：听录音，选出你听到的句子。（录音：This lake is very deep.） 选项：This lake is very big. / This lake is very deep. / This cake is very sweet. / This lake is very wide. 答案：**This lake is very deep.**
+  - 解析：录音读的是“This lake is very deep.”，意思是“这个湖很深。”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-086：听录音，选出你听到的句子。（录音：The river is about two hundred metres wide.） 选项：The river is about three hundred metres wide. / The river is about two hundred metres deep. / The river is about two hundred metres wide. / The river is about two hundred metres long. 答案：**The river is about two hundred metres wide.**
+  - 解析：录音读的是“The river is about two hundred metres wide.”，意思是“这条河大约两百米宽。”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-087：听录音，选出你听到的句子。（录音：He was a famous traveller.） 选项：He is a famous traveller. / He was a famous writer. / He was a famous traveller. / He was a famous teacher. 答案：**He was a famous traveller.**
+  - 解析：录音读的是“He was a famous traveller.”，意思是“他是一位著名的旅行家。”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-088：听录音，选出你听到的句子。（录音：He was interested in nature.） 选项：He was interested in music. / He was interested in nature. / He was interested in maths. / He is interested in nature. 答案：**He was interested in nature.**
+  - 解析：录音读的是“He was interested in nature.”，意思是“他对大自然很感兴趣。”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-089：听录音，选出你听到的句子。（录音：What a wonderful waterfall!） 选项：What a wonderful world! / What a wonderful waterfall! / What a beautiful waterfall! / What a wonderful lake! 答案：**What a wonderful waterfall!**
+  - 解析：录音读的是“What a wonderful waterfall!”，意思是“多么奇妙的瀑布啊！”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-090：听录音，选出你听到的句子。（录音：The desert is very hot and dry.） 选项：The desert is very cold and dry. / The desert is very hot and dry. / The desert is very big and dry. / The forest is very hot and dry. 答案：**The desert is very hot and dry.**
+  - 解析：录音读的是“The desert is very hot and dry.”，意思是“沙漠非常炎热干燥。”。注意听清每个关键词。　来源：Unit 3 · 句子听辨
+- g6t1-lw-091：听录音，选出相应的图片。（录音：wheelchair） 图片：wheelchair / umbrella / phone / drum 答案：**wheelchair**
+  - 解析：录音读的是 wheelchair，意思是“轮椅”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-092：听录音，选出相应的图片。（录音：phone） 图片：tooth / computer / phone / string 答案：**phone**
+  - 解析：录音读的是 phone，意思是“电话”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-093：听录音，选出相应的图片。（录音：umbrella） 图片：wheelchair / umbrella / glue / fan 答案：**umbrella**
+  - 解析：录音读的是 umbrella，意思是“雨伞”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-094：听录音，选出相应的图片。（录音：drum） 图片：scissors / guitar / phone / drum 答案：**drum**
+  - 解析：录音读的是 drum，意思是“鼓”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-095：听录音，选出相应的图片。（录音：string） 图片：cloth / glue / paper / string 答案：**string**
+  - 解析：录音读的是 string，意思是“线，细绳”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-096：听录音，选出相应的图片。（录音：glue） 图片：glue / umbrella / string / scissors 答案：**glue**
+  - 解析：录音读的是 glue，意思是“胶水”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-097：听录音，选出相应的图片。（录音：fan） 图片：fan / drum / paper / umbrella 答案：**fan**
+  - 解析：录音读的是 fan，意思是“扇子”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-098：听录音，选出相应的图片。（录音：tooth） 图片：tooth / phone / fan / string 答案：**tooth**
+  - 解析：录音读的是 tooth，意思是“牙齿”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-099：听录音，选出相应的图片。（录音：cloth） 图片：cloth / glue / drum / paper 答案：**cloth**
+  - 解析：录音读的是 cloth，意思是“布料”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-100：听录音，选出相应的图片。（录音：bird feeder） 图片：wheelchair / guitar / bird feeder / string 答案：**bird feeder**
+  - 解析：录音读的是 bird feeder，意思是“鸟食罐”。　来源：Unit 4 · 单词听辨
+- g6t1-lw-101：听录音，选出你听到的单词。（录音：invention） 选项：inventor / invitation / interesting / invention 答案：**invention**
+  - 解析：录音读的是 invention，意思是“发明（物）”。注意和 inventor、invitation、interesting 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-102：听录音，选出你听到的单词。（录音：inventor） 选项：interview / invention / inventor / instrument 答案：**inventor**
+  - 解析：录音读的是 inventor，意思是“发明者，发明家”。注意和 invention、instrument、interview 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-103：听录音，选出你听到的单词。（录音：easily） 选项：easily / easy / eastern / early 答案：**easily**
+  - 解析：录音读的是 easily，意思是“容易地，轻易地”。注意和 early、easy、eastern 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-104：听录音，选出你听到的单词。（录音：middle） 选项：little / midnight / puzzle / middle 答案：**middle**
+  - 解析：录音读的是 middle，意思是“中间，中部”。注意和 little、midnight、puzzle 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-105：听录音，选出你听到的单词。（录音：bottom） 选项：button / bottle / bottom / autumn 答案：**bottom**
+  - 解析：录音读的是 bottom，意思是“底部”。注意和 bottle、button、autumn 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-106：听录音，选出你听到的单词。（录音：fine） 选项：nine / five / fine / find 答案：**fine**
+  - 解析：录音读的是 fine，意思是“健康的；好的”。注意和 five、find、nine 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-107：听录音，选出你听到的单词。（录音：cloth） 选项：cloud / close / clothes / cloth 答案：**cloth**
+  - 解析：录音读的是 cloth，意思是“布料”。注意和 clothes、close、cloud 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-108：听录音，选出你听到的单词。（录音：string） 选项：string / strong / spring / sing 答案：**string**
+  - 解析：录音读的是 string，意思是“线，细绳”。注意和 strong、spring、sing 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-109：听录音，选出你听到的单词。（录音：glue） 选项：clue / blue / glove / glue 答案：**glue**
+  - 解析：录音读的是 glue，意思是“黏合，粘贴；胶水”。注意和 blue、glove、clue 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-110：听录音，选出你听到的单词。（录音：fold） 选项：food / fold / hold / cold 答案：**fold**
+  - 解析：录音读的是 fold，意思是“折叠”。注意和 hold、cold、food 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-111：听录音，选出你听到的单词。（录音：instrument） 选项：important / interesting / instrument / invention 答案：**instrument**
+  - 解析：录音读的是 instrument，意思是“乐器”。注意和 invention、interesting、important 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-112：听录音，选出你听到的单词。（录音：material） 选项：mirror / matter / material / metal 答案：**material**
+  - 解析：录音读的是 material，意思是“材料”。注意和 metal、matter、mirror 区分。　来源：Unit 4 · 单词听辨
+- g6t1-lw-113：听录音，选出你听到的句子。（录音：What are you doing?） 选项：What are you making? / Where are you going? / What are you doing? / What do you do? 答案：**What are you doing?**
+  - 解析：录音读的是“What are you doing?”，意思是“你在做什么？”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-114：听录音，选出你听到的句子。（录音：I'm making a bird feeder.） 选项：I'm making a bird feeder. / I'm making a paper fan. / I'm making a bird's nest. / I'm feeding a bird. 答案：**I'm making a bird feeder.**
+  - 解析：录音读的是“I'm making a bird feeder.”，意思是“我在做一个鸟食罐。”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-115：听录音，选出你听到的句子。（录音：Fold the paper in the middle.） 选项：Hold the paper in the middle. / Fold the paper in the middle. / Fold the paper at the bottom. / Fold the cloth in the middle. 答案：**Fold the paper in the middle.**
+  - 解析：录音读的是“Fold the paper in the middle.”，意思是“把纸从中间对折。”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-116：听录音，选出你听到的句子。（录音：Glue the string to the bottom.） 选项：Glue the paper to the bottom. / Glue the string to the top. / Glue the string to the bottom. / Cut the string at the bottom. 答案：**Glue the string to the bottom.**
+  - 解析：录音读的是“Glue the string to the bottom.”，意思是“把绳子粘到底部。”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-117：听录音，选出你听到的句子。（录音：Lu Ban invented the umbrella.） 选项：Lu Ban invented the saw. / Lu Ban opened the umbrella. / Lu Ban liked the umbrella. / Lu Ban invented the umbrella. 答案：**Lu Ban invented the umbrella.**
+  - 解析：录音读的是“Lu Ban invented the umbrella.”，意思是“鲁班发明了伞。”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-118：听录音，选出你听到的句子。（录音：We can make a drum with a box.） 选项：We can make a box with a drum. / We can play the drum with sticks. / We can make a drum with a box. / We can make a fan with paper. 答案：**We can make a drum with a box.**
+  - 解析：录音读的是“We can make a drum with a box.”，意思是“我们可以用一个盒子做一面鼓。”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-119：听录音，选出你听到的句子。（录音：The wheelchair helps people move easily.） 选项：The wheelchair helps people move quickly. / The wheelchair helps people sleep easily. / The wheelchair helps people move easily. / The phone helps people talk easily. 答案：**The wheelchair helps people move easily.**
+  - 解析：录音读的是“The wheelchair helps people move easily.”，意思是“轮椅帮助人们轻松地行动。”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-120：听录音，选出你听到的句子。（录音：We can do it!） 选项：We can draw it! / We can't do it! / We can do it! / You can do it! 答案：**We can do it!**
+  - 解析：录音读的是“We can do it!”，意思是“我们能做到！”。注意听清每个关键词。　来源：Unit 4 · 句子听辨
+- g6t1-lw-121：听录音，选出相应的图片。（录音：fever） 图片：medicine / virus / headache / fever 答案：**fever**
+  - 解析：录音读的是 fever，意思是“发烧”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-122：听录音，选出相应的图片。（录音：headache） 图片：headache / glasses / virus / doctor 答案：**headache**
+  - 解析：录音读的是 headache，意思是“头痛”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-123：听录音，选出相应的图片。（录音：runny nose） 图片：fever / sleep / medicine / runny nose 答案：**runny nose**
+  - 解析：录音读的是 runny nose，意思是“流鼻涕”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-124：听录音，选出相应的图片。（录音：toothache） 图片：doctor / headache / water / toothache 答案：**toothache**
+  - 解析：录音读的是 toothache，意思是“牙痛”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-125：听录音，选出相应的图片。（录音：virus） 图片：virus / glasses / blackboard / medicine 答案：**virus**
+  - 解析：录音读的是 virus，意思是“病毒”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-126：听录音，选出相应的图片。（录音：medicine） 图片：virus / glasses / water / medicine 答案：**medicine**
+  - 解析：录音读的是 medicine，意思是“药”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-127：听录音，选出相应的图片。（录音：doctor） 图片：sleep / hospital / medicine / doctor 答案：**doctor**
+  - 解析：录音读的是 doctor，意思是“医生”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-128：听录音，选出相应的图片。（录音：blackboard） 图片：doctor / toothache / blackboard / glasses 答案：**blackboard**
+  - 解析：录音读的是 blackboard，意思是“黑板”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-129：听录音，选出相应的图片。（录音：glasses） 图片：runny nose / blackboard / medicine / glasses 答案：**glasses**
+  - 解析：录音读的是 glasses，意思是“眼镜”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-130：听录音，选出相应的图片。（录音：hospital） 图片：doctor / virus / blackboard / hospital 答案：**hospital**
+  - 解析：录音读的是 hospital，意思是“医院”。　来源：Unit 5 · 单词听辨
+- g6t1-lw-131：听录音，选出你听到的单词。（录音：matter） 选项：letter / mother / matter / water 答案：**matter**
+  - 解析：录音读的是 matter，意思是“重要；事情”。注意和 mother、water、letter 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-132：听录音，选出你听到的单词。（录音：fever） 选项：fever / river / flower / never 答案：**fever**
+  - 解析：录音读的是 fever，意思是“发烧”。注意和 never、river、flower 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-133：听录音，选出你听到的单词。（录音：runny） 选项：funny / rainy / runny / sunny 答案：**runny**
+  - 解析：录音读的是 runny，意思是“流鼻涕的”。注意和 sunny、funny、rainy 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-134：听录音，选出你听到的单词。（录音：sore） 选项：sure / sore / store / four 答案：**sore**
+  - 解析：录音读的是 sore，意思是“疼痛的”。注意和 sure、four、store 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-135：听录音，选出你听到的单词。（录音：throat） 选项：three / throat / throw / boat 答案：**throat**
+  - 解析：录音读的是 throat，意思是“喉咙”。注意和 throw、boat、three 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-136：听录音，选出你听到的单词。（录音：headache） 选项：heavy / headache / head / toothache 答案：**headache**
+  - 解析：录音读的是 headache，意思是“头痛”。注意和 head、toothache、heavy 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-137：听录音，选出你听到的单词。（录音：toothache） 选项：toothache / take / tooth / headache 答案：**toothache**
+  - 解析：录音读的是 toothache，意思是“牙痛”。注意和 tooth、headache、take 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-138：听录音，选出你听到的单词。（录音：flu） 选项：flower / few / fly / flu 答案：**flu**
+  - 解析：录音读的是 flu，意思是“流感”。注意和 fly、flower、few 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-139：听录音，选出你听到的单词。（录音：virus） 选项：very / virus / video / visit 答案：**virus**
+  - 解析：录音读的是 virus，意思是“病毒”。注意和 visit、video、very 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-140：听录音，选出你听到的单词。（录音：blackboard） 选项：black cat / keyboard / cupboard / blackboard 答案：**blackboard**
+  - 解析：录音读的是 blackboard，意思是“黑板”。注意和 black cat、cupboard、keyboard 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-141：听录音，选出你听到的单词。（录音：dark） 选项：dark / park / duck / dog 答案：**dark**
+  - 解析：录音读的是 dark，意思是“昏暗的；暗处”。注意和 duck、park、dog 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-142：听录音，选出你听到的单词。（录音：gladly） 选项：sadly / badly / gladly / glad 答案：**gladly**
+  - 解析：录音读的是 gladly，意思是“高兴地，乐意地”。注意和 glad、sadly、badly 区分。　来源：Unit 5 · 单词听辨
+- g6t1-lw-143：听录音，选出你听到的句子。（录音：What's the matter?） 选项：What's the time? / What's the matter? / What's the number? / What's the weather? 答案：**What's the matter?**
+  - 解析：录音读的是“What's the matter?”，意思是“怎么了？”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-144：听录音，选出你听到的句子。（录音：I have a fever.） 选项：I had a fever. / I have a fan. / I have a sister. / I have a fever. 答案：**I have a fever.**
+  - 解析：录音读的是“I have a fever.”，意思是“我发烧了。”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-145：听录音，选出你听到的句子。（录音：She has a sore throat.） 选项：He has a sore throat. / She has a sore eye. / She has a sore throat. / She has a sore foot. 答案：**She has a sore throat.**
+  - 解析：录音读的是“She has a sore throat.”，意思是“她嗓子疼。”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-146：听录音，选出你听到的句子。（录音：You should see a doctor.） 选项：You should be a doctor. / You should see a dentist. / You shouldn't see a doctor. / You should see a doctor. 答案：**You should see a doctor.**
+  - 解析：录音读的是“You should see a doctor.”，意思是“你应该去看医生。”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-147：听录音，选出你听到的句子。（录音：You shouldn't read in the dark.） 选项：You shouldn't read in bed. / You shouldn't run in the dark. / You shouldn't read in the dark. / You should read in the park. 答案：**You shouldn't read in the dark.**
+  - 解析：录音读的是“You shouldn't read in the dark.”，意思是“你不应该在暗处看书。”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-148：听录音，选出你听到的句子。（录音：Drink more water and have a good rest.） 选项：Drink more water and have a good dream. / Drink more water and have a good rest. / Drink more water and have a good lunch. / Drink more milk and have a good rest. 答案：**Drink more water and have a good rest.**
+  - 解析：录音读的是“Drink more water and have a good rest.”，意思是“多喝水，好好休息。”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-149：听录音，选出你听到的句子。（录音：Wash your hands often.） 选项：Wash your hands often. / Wash your hair often. / Wash your face often. / Wash your hands after school. 答案：**Wash your hands often.**
+  - 解析：录音读的是“Wash your hands often.”，意思是“要经常洗手。”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-150：听录音，选出你听到的句子。（录音：Health is very important.） 选项：Health is very interesting. / Health is very important. / Help is very important. / Health is very easy. 答案：**Health is very important.**
+  - 解析：录音读的是“Health is very important.”，意思是“健康非常重要。”。注意听清每个关键词。　来源：Unit 5 · 句子听辨
+- g6t1-lw-151：听录音，选出相应的图片。（录音：bridge） 图片：tower / ship / bridge / map 答案：**bridge**
+  - 解析：录音读的是 bridge，意思是“桥”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-152：听录音，选出相应的图片。（录音：splash） 图片：camera / plane / splash / world 答案：**splash**
+  - 解析：录音读的是 splash，意思是“泼水，溅湿”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-153：听录音，选出相应的图片。（录音：camera） 图片：train / camera / map / suitcase 答案：**camera**
+  - 解析：录音读的是 camera，意思是“照相机”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-154：听录音，选出相应的图片。（录音：plane） 图片：bridge / ship / plane / train 答案：**plane**
+  - 解析：录音读的是 plane，意思是“飞机”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-155：听录音，选出相应的图片。（录音：map） 图片：map / camera / suitcase / tower 答案：**map**
+  - 解析：录音读的是 map，意思是“地图”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-156：听录音，选出相应的图片。（录音：world） 图片：bridge / splash / plane / world 答案：**world**
+  - 解析：录音读的是 world，意思是“世界”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-157：听录音，选出相应的图片。（录音：suitcase） 图片：suitcase / world / camera / ship 答案：**suitcase**
+  - 解析：录音读的是 suitcase，意思是“行李箱”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-158：听录音，选出相应的图片。（录音：tower） 图片：tower / train / splash / bridge 答案：**tower**
+  - 解析：录音读的是 tower，意思是“塔”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-159：听录音，选出相应的图片。（录音：train） 图片：map / train / ship / plane 答案：**train**
+  - 解析：录音读的是 train，意思是“火车”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-160：听录音，选出相应的图片。（录音：ship） 图片：suitcase / train / tower / ship 答案：**ship**
+  - 解析：录音读的是 ship，意思是“轮船”。　来源：Unit 6 · 单词听辨
+- g6t1-lw-161：听录音，选出你听到的单词。（录音：view） 选项：new / two / few / view 答案：**view**
+  - 解析：录音读的是 view，意思是“景色；视野”。注意和 few、new、two 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-162：听录音，选出你听到的单词。（录音：bridge） 选项：bridge / bread / fridge / bring 答案：**bridge**
+  - 解析：录音读的是 bridge，意思是“桥”。注意和 bring、fridge、bread 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-163：听录音，选出你听到的单词。（录音：neck） 选项：neck / net / desk / next 答案：**neck**
+  - 解析：录音读的是 neck，意思是“脖子”。注意和 next、net、desk 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-164：听录音，选出你听到的单词。（录音：luck） 选项：luck / look / lunch / lake 答案：**luck**
+  - 解析：录音读的是 luck，意思是“好运”。注意和 lake、look、lunch 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-165：听录音，选出你听到的单词。（录音：speak） 选项：sport / speak / sleep / spell 答案：**speak**
+  - 解析：录音读的是 speak，意思是“说（某种语言）”。注意和 sleep、spell、sport 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-166：听录音，选出你听到的单词。（录音：April） 选项：appear / August / apple / April 答案：**April**
+  - 解析：录音读的是 April，意思是“四月”。注意和 apple、August、appear 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-167：听录音，选出你听到的单词。（录音：splash） 选项：slip / splash / spoon / flash 答案：**splash**
+  - 解析：录音读的是 splash，意思是“泼水，溅湿”。注意和 flash、slip、spoon 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-168：听录音，选出你听到的单词。（录音：cultural） 选项：cartoon / colourful / careful / cultural 答案：**cultural**
+  - 解析：录音读的是 cultural，意思是“文化的”。注意和 colourful、cartoon、careful 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-169：听录音，选出你听到的单词。（录音：pretty） 选项：puppy / party / pity / pretty 答案：**pretty**
+  - 解析：录音读的是 pretty，意思是“好看的，漂亮的”。注意和 party、pity、puppy 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-170：听录音，选出你听到的单词。（录音：travel） 选项：travel / train / table / tower 答案：**travel**
+  - 解析：录音读的是 travel，意思是“旅行”。注意和 train、tower、table 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-171：听录音，选出你听到的单词。（录音：festival） 选项：forest / family / fifty / festival 答案：**festival**
+  - 解析：录音读的是 festival，意思是“节日”。注意和 family、forest、fifty 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-172：听录音，选出你听到的单词。（录音：country） 选项：cousin / coffee / country / colour 答案：**country**
+  - 解析：录音读的是 country，意思是“国家”。注意和 cousin、colour、coffee 区分。　来源：Unit 6 · 单词听辨
+- g6t1-lw-173：听录音，选出你听到的句子。（录音：What a beautiful view!） 选项：What a big view! / What a beautiful view! / What a beautiful bridge! / What a beautiful room! 答案：**What a beautiful view!**
+  - 解析：录音读的是“What a beautiful view!”，意思是“多么美丽的景色啊！”。注意听清每个关键词。　来源：Unit 6 · 句子听辨
+- g6t1-lw-174：听录音，选出你听到的句子。（录音：It's one of the most famous bridges in the world.） 选项：It's the most famous bridge in China. / It's one of the oldest bridges in the world. / It's one of the most famous towers in the world. / It's one of the most famous bridges in the world. 答案：**It's one of the most famous bridges in the world.**
+  - 解析：录音读的是“It's one of the most famous bridges in the world.”，意思是“它是世界上最著名的桥之一。”。注意听清每个关键词。　来源：Unit 6 · 句子听辨
+- g6t1-lw-175：听录音，选出你听到的句子。（录音：People splash water on each other.） 选项：People splash water on each other. / People give water to each other. / People throw snow at each other. / People splash water on the flowers. 答案：**People splash water on each other.**
+  - 解析：录音读的是“People splash water on each other.”，意思是“人们互相泼水。”。注意听清每个关键词。　来源：Unit 6 · 句子听辨
+- g6t1-lw-176：听录音，选出你听到的句子。（录音：The Water-Splashing Festival is in April.） 选项：The Water-Splashing Festival is in April. / The Water-Splashing Festival is in May. / The Spring Festival is in winter. / The Water-Splashing Festival is in autumn. 答案：**The Water-Splashing Festival is in April.**
+  - 解析：录音读的是“The Water-Splashing Festival is in April.”，意思是“泼水节在四月。”。注意听清每个关键词。　来源：Unit 6 · 句子听辨
+- g6t1-lw-177：听录音，选出你听到的句子。（录音：Water brings good luck.） 选项：Wind brings good luck. / Water brings bad luck. / Water brings good luck. / Water brings good food. 答案：**Water brings good luck.**
+  - 解析：录音读的是“Water brings good luck.”，意思是“水会带来好运。”。注意听清每个关键词。　来源：Unit 6 · 句子听辨
+- g6t1-lw-178：听录音，选出你听到的句子。（录音：Can you speak English?） 选项：Can you spell English? / Can you speak English? / Can you speak Chinese? / Can you read English? 答案：**Can you speak English?**
+  - 解析：录音读的是“Can you speak English?”，意思是“你会说英语吗？”。注意听清每个关键词。　来源：Unit 6 · 句子听辨
+- g6t1-lw-179：听录音，选出你听到的句子。（录音：I want to see the world with my own eyes.） 选项：I want to see the world with my mum. / I want to see the zoo with my own eyes. / I want to see the world with my friends. / I want to see the world with my own eyes. 答案：**I want to see the world with my own eyes.**
+  - 解析：录音读的是“I want to see the world with my own eyes.”，意思是“我想亲眼看看这个世界。”。注意听清每个关键词。　来源：Unit 6 · 句子听辨
+- g6t1-lw-180：听录音，选出你听到的句子。（录音：Last summer, I travelled to Thailand.） 选项：Last summer, I travelled to Japan. / Next summer, I will travel to Thailand. / Last winter, I travelled to Thailand. / Last summer, I travelled to Thailand. 答案：**Last summer, I travelled to Thailand.**
+  - 解析：录音读的是“Last summer, I travelled to Thailand.”，意思是“去年夏天，我去泰国旅行了。”。注意听清每个关键词。　来源：Unit 6 · 句子听辨

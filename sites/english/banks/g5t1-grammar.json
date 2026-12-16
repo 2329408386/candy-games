@@ -1,0 +1,3270 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据五年级上册各单元核心单词和句型自编，非教材原题。", "每题考一个简单语法点，只有一个选项正确；正确选项在 A、B、C 中轮换。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "读句子，找出填进横线最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 What's on your plate? · 健康饮食",
+   "U2": "Unit 2 A green life · 绿色生活",
+   "U3": "Unit 3 Happy together · 快乐相处",
+   "U4": "Unit 4 A better me · 更好的自己",
+   "U5": "Unit 5 Look into the future · 展望未来",
+   "U6": "Unit 6 Enjoy the festivals · 欢度节日"
+  }
+ },
+ "questions": [
+  {
+   "id": "g5t1-gr-001",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "You should ___ more vegetables.",
+   "options": ["eats", "eat", "eating"],
+   "answer": "eat",
+   "explanation": "You should eat more vegetables. 意思是“你应该多吃蔬菜”。考点：should / shouldn't 后面接动词原形：You should eat …（你应该……）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "should + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · should + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · should / shouldn't 后面接动词原形：You should eat …（你应该……）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-002",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "You ___ eat too much candy. It's bad for your teeth.",
+   "options": ["should", "isn't", "shouldn't"],
+   "answer": "shouldn't",
+   "explanation": "You shouldn't eat too much candy. It's bad for your teeth. 意思是“你不应该吃太多糖果，它对牙齿不好”。考点：should / shouldn't 后面接动词原形：You should eat …（你应该……）；看后半句“对牙齿不好”，用否定。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "should / shouldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · should / shouldn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · should / shouldn't 后面接动词原形：You should eat …（你应该……）；看后半句“对牙齿不好”，用否定。"
+   }
+  },
+  {
+   "id": "g5t1-gr-003",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ drink too much cola.",
+   "options": ["Don't", "Doesn't", "Not"],
+   "answer": "Don't",
+   "explanation": "Don't drink too much cola. 意思是“不要喝太多可乐”。考点：祈使句否定：Don't + 动词原形（不要……）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "Don't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Don't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 祈使句否定：Don't + 动词原形（不要……）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-004",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Don't eat too ___ chips.",
+   "options": ["many", "a", "much"],
+   "answer": "many",
+   "explanation": "Don't eat too many chips. 意思是“不要吃太多薯条”。考点：too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "too many / too much",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · too many / too much",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-005",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Don't drink too ___ cola.",
+   "options": ["more", "many", "much"],
+   "answer": "much",
+   "explanation": "Don't drink too much cola. 意思是“不要喝太多可乐”。考点：too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "too many / too much",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · too many / too much",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-006",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "There is too ___ sugar in it.",
+   "options": ["many", "much", "few"],
+   "answer": "much",
+   "explanation": "There is too much sugar in it. 意思是“里面糖太多了”。考点：too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "too many / too much",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · too many / too much",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-007",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I'd like a ___ biscuits, please.",
+   "options": ["few", "little", "lot"],
+   "answer": "few",
+   "explanation": "I'd like a few biscuits, please. 意思是“请给我几块饼干”。考点：a few 几个，一些，后接可数名词复数：a few biscuits。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "a few",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a few",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · a few 几个，一些，后接可数名词复数：a few biscuits。"
+   }
+  },
+  {
+   "id": "g5t1-gr-008",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Can I have some ___, please?",
+   "options": ["potatos", "potato", "potatoes"],
+   "answer": "potatoes",
+   "explanation": "Can I have some potatoes, please? 意思是“请给我一些土豆好吗”。考点：以 o 结尾的 potato、tomato 变复数加 es：potatoes。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 以 o 结尾的 potato、tomato 变复数加 es：potatoes。"
+   }
+  },
+  {
+   "id": "g5t1-gr-009",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What's ___ your plate?",
+   "options": ["at", "on", "of"],
+   "answer": "on",
+   "explanation": "What's on your plate? 意思是“你的盘子里有什么”。考点：盘子是平的，食物放在盘子上用 on：on your plate。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "介词 on",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 介词 on",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 盘子是平的，食物放在盘子上用 on：on your plate。"
+   }
+  },
+  {
+   "id": "g5t1-gr-010",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Fruit is good ___ you.",
+   "options": ["at", "in", "for"],
+   "answer": "for",
+   "explanation": "Fruit is good for you. 意思是“水果对你有益”。考点：be good for 对……有益；be bad for 对……有害。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "be good for",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · be good for",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · be good for 对……有益；be bad for 对……有害。"
+   }
+  },
+  {
+   "id": "g5t1-gr-011",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Candy is bad ___ your teeth.",
+   "options": ["at", "for", "of"],
+   "answer": "for",
+   "explanation": "Candy is bad for your teeth. 意思是“糖果对你的牙齿有害”。考点：be good for 对……有益；be bad for 对……有害。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "be bad for",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · be bad for",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · be good for 对……有益；be bad for 对……有害。"
+   }
+  },
+  {
+   "id": "g5t1-gr-012",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I have bread and milk ___ breakfast.",
+   "options": ["for", "in", "at"],
+   "answer": "for",
+   "explanation": "I have bread and milk for breakfast. 意思是“我早饭吃面包、喝牛奶”。考点：早饭 / 午饭 / 晚饭吃什么：have … for breakfast / lunch / dinner。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "have … for breakfast",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · have … for breakfast",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 早饭 / 午饭 / 晚饭吃什么：have … for breakfast / lunch / dinner。"
+   }
+  },
+  {
+   "id": "g5t1-gr-013",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What ___ you have for lunch?",
+   "options": ["does", "do", "are"],
+   "answer": "do",
+   "explanation": "What do you have for lunch? 意思是“你午饭吃什么”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "do / does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · do / does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-014",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What ___ Sam have for lunch?",
+   "options": ["does", "is", "do"],
+   "answer": "does",
+   "explanation": "What does Sam have for lunch? 意思是“萨姆午饭吃什么”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "do / does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · do / does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-015",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Amy ___ fish and rice for lunch.",
+   "options": ["having", "have", "has"],
+   "answer": "has",
+   "explanation": "Amy has fish and rice for lunch. 意思是“埃米午饭吃鱼和米饭”。考点：主语是 he、she 或单个人名时，have 要变成 has。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "have / has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · have / has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 主语是 he、she 或单个人名时，have 要变成 has。"
+   }
+  },
+  {
+   "id": "g5t1-gr-016",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Sam ___ eats vegetables. He doesn't like them.",
+   "options": ["always", "never", "often"],
+   "answer": "never",
+   "explanation": "Sam never eats vegetables. He doesn't like them. 意思是“萨姆从不吃蔬菜，他不喜欢蔬菜”。考点：always 总是，often 经常，never 从不；看后半句“他不喜欢”，用 never。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "频度副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 频度副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · always 总是，often 经常，never 从不；看后半句“他不喜欢”，用 never。"
+   }
+  },
+  {
+   "id": "g5t1-gr-017",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I ___ have breakfast. It's good for me.",
+   "options": ["always", "am", "never"],
+   "answer": "always",
+   "explanation": "I always have breakfast. It's good for me. 意思是“我总是吃早饭，这对我有好处”。考点：always 总是，放在实义动词前；看后半句“对我有好处”，用 always。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "频度副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 频度副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · always 总是，放在实义动词前；看后半句“对我有好处”，用 always。"
+   }
+  },
+  {
+   "id": "g5t1-gr-018",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Which food ___ healthy, cola or milk?",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "Which food is healthy, cola or milk? 意思是“可乐和牛奶，哪种食物健康”。考点：I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-019",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Vegetables ___ good for us.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "Vegetables are good for us. 意思是“蔬菜对我们有好处”。考点：I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-020",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Let's ___ healthy food.",
+   "options": ["chooses", "choose", "choosing"],
+   "answer": "choose",
+   "explanation": "Let's choose healthy food. 意思是“我们来选健康的食物吧”。考点：Let's + 动词原形（让我们……吧）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · Let's + 动词原形（让我们……吧）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-021",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "He ___ healthy food every day.",
+   "options": ["choose", "choosing", "chooses"],
+   "answer": "chooses",
+   "explanation": "He chooses healthy food every day. 意思是“他每天都选健康的食物”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-022",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Two bowls of rice? That's ___, thank you.",
+   "options": ["many", "much", "enough"],
+   "answer": "enough",
+   "explanation": "Two bowls of rice? That's enough, thank you. 意思是“两碗米饭？够了，谢谢”。考点：That's enough. 够了。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "enough",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · enough",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · That's enough. 够了。"
+   }
+  },
+  {
+   "id": "g5t1-gr-023",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My stomach ___ feel good.",
+   "options": ["doesn't", "don't", "isn't"],
+   "answer": "doesn't",
+   "explanation": "My stomach doesn't feel good. 意思是“我的胃不舒服”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es；否定句：doesn't + 动词原形。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "don't / doesn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · don't / doesn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es；否定句：doesn't + 动词原形。"
+   }
+  },
+  {
+   "id": "g5t1-gr-024",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "A ___ of water, please.",
+   "options": ["piece", "bottle", "bottles"],
+   "answer": "bottle",
+   "explanation": "A bottle of water, please. 意思是“请给我一瓶水”。考点：a bottle of … 一瓶……；water 不可数，不能说 a piece of water。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "a bottle of",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a bottle of",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · a bottle of … 一瓶……；water 不可数，不能说 a piece of water。"
+   }
+  },
+  {
+   "id": "g5t1-gr-025",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Two ___ of sugar, please.",
+   "options": ["teaspoones", "teaspoon", "teaspoons"],
+   "answer": "teaspoons",
+   "explanation": "Two teaspoons of sugar, please. 意思是“请放两茶匙糖”。考点：two 后面的名词用复数：two teaspoons of sugar。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · two 后面的名词用复数：two teaspoons of sugar。"
+   }
+  },
+  {
+   "id": "g5t1-gr-026",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I want ___ apple for a snack.",
+   "options": ["an", "two", "a"],
+   "answer": "an",
+   "explanation": "I want an apple for a snack. 意思是“我想吃一个苹果当零食”。考点：元音音素开头的词前用 an：an apple；其他用 a。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 元音音素开头的词前用 an：an apple；其他用 a。"
+   }
+  },
+  {
+   "id": "g5t1-gr-027",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "These nut bars ___ healthy snacks.",
+   "options": ["am", "are", "is"],
+   "answer": "are",
+   "explanation": "These nut bars are healthy snacks. 意思是“这些坚果棒是健康的零食”。考点：I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-028",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Chips ___ too much oil.",
+   "options": ["have", "having", "has"],
+   "answer": "have",
+   "explanation": "Chips have too much oil. 意思是“炸薯条含油太多”。考点：复数主语用 have，单数主语用 has。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "have / has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · have / has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 复数主语用 have，单数主语用 has。"
+   }
+  },
+  {
+   "id": "g5t1-gr-029",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Slow ___! Don't eat so fast.",
+   "options": ["in", "off", "down"],
+   "answer": "down",
+   "explanation": "Slow down! Don't eat so fast. 意思是“慢点！别吃那么快”。考点：slow down 慢下来。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · slow down 慢下来。"
+   }
+  },
+  {
+   "id": "g5t1-gr-030",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ food do you like, fish or meat?",
+   "options": ["Who", "Which", "Where"],
+   "answer": "Which",
+   "explanation": "Which food do you like, fish or meat? 意思是“鱼和肉，你喜欢哪种食物”。考点：在几样东西中问“哪一个”用 which。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 1 What's on your plate?",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 What's on your plate? · 在几样东西中问“哪一个”用 which。"
+   }
+  },
+  {
+   "id": "g5t1-gr-031",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Don't ___ waste into the river.",
+   "options": ["throws", "throw", "throwing"],
+   "answer": "throw",
+   "explanation": "Don't throw waste into the river. 意思是“不要把垃圾扔进河里”。考点：祈使句否定：Don't + 动词原形（不要……）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "Don't + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · Don't + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · 祈使句否定：Don't + 动词原形（不要……）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-032",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We can ___ plastic bottles.",
+   "options": ["recycling", "recycles", "recycle"],
+   "answer": "recycle",
+   "explanation": "We can recycle plastic bottles. 意思是“我们可以回收塑料瓶”。考点：can 后面接动词原形。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · can 后面接动词原形。"
+   }
+  },
+  {
+   "id": "g5t1-gr-033",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Old newspapers can turn ___ new paper.",
+   "options": ["into", "off", "on"],
+   "answer": "into",
+   "explanation": "Old newspapers can turn into new paper. 意思是“旧报纸可以变成新纸”。考点：turn into 变成；turn on 打开；turn off 关掉。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "turn into",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · turn into",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · turn into 变成；turn on 打开；turn off 关掉。"
+   }
+  },
+  {
+   "id": "g5t1-gr-034",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Please turn ___ the lights when you leave.",
+   "options": ["into", "off", "of"],
+   "answer": "off",
+   "explanation": "Please turn off the lights when you leave. 意思是“离开时请关灯”。考点：turn off 关掉（电器）；turn into 变成。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "turn off",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · turn off",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · turn off 关掉（电器）；turn into 变成。"
+   }
+  },
+  {
+   "id": "g5t1-gr-035",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Please take ___ your shoes.",
+   "options": ["off", "into", "at"],
+   "answer": "off",
+   "explanation": "Please take off your shoes. 意思是“请脱鞋”。考点：take off 脱下，拿掉。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "take off",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · take off",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · take off 脱下，拿掉。"
+   }
+  },
+  {
+   "id": "g5t1-gr-036",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Plastic bottles are very ___.",
+   "options": ["use", "usefully", "useful"],
+   "answer": "useful",
+   "explanation": "Plastic bottles are very useful. 意思是“塑料瓶很有用”。考点：be 动词后面用形容词：useful 有用的。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · be 动词后面用形容词：useful 有用的。"
+   }
+  },
+  {
+   "id": "g5t1-gr-037",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ student has a green bag.",
+   "options": ["Each", "Both", "All"],
+   "answer": "Each",
+   "explanation": "Each student has a green bag. 意思是“每个学生都有一个环保袋”。考点：each 每个，后面接单数名词：each student；all、both 后接复数。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "each",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · each",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · each 每个，后面接单数名词：each student；all、both 后接复数。"
+   }
+  },
+  {
+   "id": "g5t1-gr-038",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We should ___ water.",
+   "options": ["saving", "saves", "save"],
+   "answer": "save",
+   "explanation": "We should save water. 意思是“我们应该节约用水”。考点：should / shouldn't 后面接动词原形：You should eat …（你应该……）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "should + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · should + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · should / shouldn't 后面接动词原形：You should eat …（你应该……）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-039",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "What can we do ___ save water?",
+   "options": ["at", "to", "for"],
+   "answer": "to",
+   "explanation": "What can we do to save water? 意思是“我们能做什么来节约用水”。考点：What can we do to …? 我们能做什么来……？to 后面接动词原形。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "to + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · to + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · What can we do to …? 我们能做什么来……？to 后面接动词原形。"
+   }
+  },
+  {
+   "id": "g5t1-gr-040",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Let's ___ a green life.",
+   "options": ["living", "live", "lives"],
+   "answer": "live",
+   "explanation": "Let's live a green life. 意思是“让我们过绿色生活吧”。考点：Let's + 动词原形（让我们……吧）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Let's + 动词原形（让我们……吧）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-041",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "There ___ some newspapers on the desk.",
+   "options": ["am", "is", "are"],
+   "answer": "are",
+   "explanation": "There are some newspapers on the desk. 意思是“桌子上有一些报纸”。考点：There is + 单数或不可数名词；There are + 复数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "there is / there are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · there is / there are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · There is + 单数或不可数名词；There are + 复数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-042",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "There ___ a metal can on the ground.",
+   "options": ["is", "be", "are"],
+   "answer": "is",
+   "explanation": "There is a metal can on the ground. 意思是“地上有一个金属罐”。考点：There is + 单数或不可数名词；There are + 复数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "there is / there are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · there is / there are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · There is + 单数或不可数名词；There are + 复数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-043",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We ___ throw plastic bags into the river.",
+   "options": ["aren't", "shouldn't", "should"],
+   "answer": "shouldn't",
+   "explanation": "We shouldn't throw plastic bags into the river. 意思是“我们不应该把塑料袋扔进河里”。考点：should / shouldn't 后面接动词原形：You should eat …（你应该……）；往河里扔垃圾不对，用 shouldn't。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "should / shouldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · should / shouldn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · should / shouldn't 后面接动词原形：You should eat …（你应该……）；往河里扔垃圾不对，用 shouldn't。"
+   }
+  },
+  {
+   "id": "g5t1-gr-044",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "This is the ___ of a green life.",
+   "options": ["beginning", "begins", "begin"],
+   "answer": "beginning",
+   "explanation": "This is the beginning of a green life. 意思是“这是绿色生活的开始”。考点：the 后面用名词：beginning 开始，开端。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · the 后面用名词：beginning 开始，开端。"
+   }
+  },
+  {
+   "id": "g5t1-gr-045",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Please make the boxes ___.",
+   "options": ["flats", "flatly", "flat"],
+   "answer": "flat",
+   "explanation": "Please make the boxes flat. 意思是“请把箱子压扁”。考点：make the boxes flat 把箱子压扁；flat 平的。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "make + 名词 + 形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · make + 名词 + 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · make the boxes flat 把箱子压扁；flat 平的。"
+   }
+  },
+  {
+   "id": "g5t1-gr-046",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Frogs can live on ___ and in water.",
+   "options": ["a land", "land", "lands"],
+   "answer": "land",
+   "explanation": "Frogs can live on land and in water. 意思是“青蛙可以生活在陆地上和水里”。考点：on land 在陆地上。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · on land 在陆地上。"
+   }
+  },
+  {
+   "id": "g5t1-gr-047",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "My mum often ___ to the shop.",
+   "options": ["walk", "walking", "walks"],
+   "answer": "walks",
+   "explanation": "My mum often walks to the shop. 意思是“我妈妈经常步行去商店”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-048",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Let's go to school ___ bike.",
+   "options": ["by", "with", "at"],
+   "answer": "by",
+   "explanation": "Let's go to school by bike. 意思是“我们骑自行车上学吧”。考点：by bike / by bus 表示交通方式，中间不加 a。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "by + 交通工具",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · by + 交通工具",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · by bike / by bus 表示交通方式，中间不加 a。"
+   }
+  },
+  {
+   "id": "g5t1-gr-049",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I ride ___ bike to school.",
+   "options": ["me", "my", "I"],
+   "answer": "my",
+   "explanation": "I ride my bike to school. 意思是“我骑我的自行车上学”。考点：名词前用 my、your、his、her、our、their。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "形容词性物主代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 形容词性物主代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · 名词前用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g5t1-gr-050",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Please take ___ seat.",
+   "options": ["yours", "you", "your"],
+   "answer": "your",
+   "explanation": "Please take your seat. 意思是“请坐”。考点：名词前用 my、your、his、her、our、their。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "形容词性物主代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 形容词性物主代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · 名词前用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g5t1-gr-051",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Can we recycle paper? Yes, we ___.",
+   "options": ["can", "are", "do"],
+   "answer": "can",
+   "explanation": "Can we recycle paper? Yes, we can. 意思是“我们能回收纸吗？是的，可以”。考点：Can we …? 用 Yes, we can. / No, we can't. 回答。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Can we …? 用 Yes, we can. / No, we can't. 回答。"
+   }
+  },
+  {
+   "id": "g5t1-gr-052",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We can use ___ sides of the paper.",
+   "options": ["every", "each", "both"],
+   "answer": "both",
+   "explanation": "We can use both sides of the paper. 意思是“我们可以使用纸的两面”。考点：both 两个都，后接复数名词：both sides；each、every 后接单数。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "both",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · both",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · both 两个都，后接复数名词：both sides；each、every 后接单数。"
+   }
+  },
+  {
+   "id": "g5t1-gr-053",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Plastic is bad ___ the earth.",
+   "options": ["for", "at", "of"],
+   "answer": "for",
+   "explanation": "Plastic is bad for the earth. 意思是“塑料对地球有害”。考点：be good for 对……有益；be bad for 对……有害。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "be bad for",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · be bad for",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · be good for 对……有益；be bad for 对……有害。"
+   }
+  },
+  {
+   "id": "g5t1-gr-054",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "How ___ plastic bags do you use every week?",
+   "options": ["old", "many", "much"],
+   "answer": "many",
+   "explanation": "How many plastic bags do you use every week? 意思是“你每周用多少个塑料袋”。考点：How many + 可数名词复数；How much + 不可数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "how many / how much",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · how many / how much",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · How many + 可数名词复数；How much + 不可数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-055",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "How ___ water do we use every day?",
+   "options": ["many", "old", "much"],
+   "answer": "much",
+   "explanation": "How much water do we use every day? 意思是“我们每天用多少水”。考点：How many + 可数名词复数；How much + 不可数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "how many / how much",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · how many / how much",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · How many + 可数名词复数；How much + 不可数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-056",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Tom ___ his bike to school every day.",
+   "options": ["rides", "riding", "ride"],
+   "answer": "rides",
+   "explanation": "Tom rides his bike to school every day. 意思是“汤姆每天骑自行车上学”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-057",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Let's ___ off the TV.",
+   "options": ["turns", "turn", "turning"],
+   "answer": "turn",
+   "explanation": "Let's turn off the TV. 意思是“我们把电视关掉吧”。考点：Let's + 动词原形（让我们……吧）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · Let's + 动词原形（让我们……吧）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-058",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Don't use ___ plastic bags.",
+   "options": ["too", "too many", "too much"],
+   "answer": "too many",
+   "explanation": "Don't use too many plastic bags. 意思是“不要用太多塑料袋”。考点：too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "too many / too much",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · too many / too much",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · too many + 可数名词复数；too much + 不可数名词（cola、sugar、water、candy）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-059",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Old toys can turn into ___ things.",
+   "options": ["uses", "use", "useful"],
+   "answer": "useful",
+   "explanation": "Old toys can turn into useful things. 意思是“旧玩具可以变成有用的东西”。考点：名词前用形容词修饰：useful things 有用的东西。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · 名词前用形容词修饰：useful things 有用的东西。"
+   }
+  },
+  {
+   "id": "g5t1-gr-060",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We ___ recycle old things. It's good for the earth.",
+   "options": ["should", "shouldn't", "don't"],
+   "answer": "should",
+   "explanation": "We should recycle old things. It's good for the earth. 意思是“我们应该回收旧东西，这对地球有好处”。考点：should / shouldn't 后面接动词原形：You should eat …（你应该……）；看后半句“对地球有好处”，用 should。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 2 A green life",
+    "point": "should / shouldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · should / shouldn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 A green life · should / shouldn't 后面接动词原形：You should eat …（你应该……）；看后半句“对地球有好处”，用 should。"
+   }
+  },
+  {
+   "id": "g5t1-gr-061",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Lily and I ___ like music.",
+   "options": ["both", "is", "are"],
+   "answer": "both",
+   "explanation": "Lily and I both like music. 意思是“我和莉莉都喜欢音乐”。考点：both 两个都，放在实义动词前：both like。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "both",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · both",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · both 两个都，放在实义动词前：both like。"
+   }
+  },
+  {
+   "id": "g5t1-gr-062",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "My parents are ___ teachers.",
+   "options": ["each", "every", "both"],
+   "answer": "both",
+   "explanation": "My parents are both teachers. 意思是“我的父母都是老师”。考点：both 放在 be 动词之后：are both。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "both",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · both",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · both 放在 be 动词之后：are both。"
+   }
+  },
+  {
+   "id": "g5t1-gr-063",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She is very ___. We always laugh with her.",
+   "options": ["sleepy", "funny", "unhappy"],
+   "answer": "funny",
+   "explanation": "She is very funny. We always laugh with her. 意思是“她很有趣，我们总是和她一起哈哈大笑”。考点：funny 有趣的，好笑的；看后半句“我们总是和她一起笑”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · funny 有趣的，好笑的；看后半句“我们总是和她一起笑”。"
+   }
+  },
+  {
+   "id": "g5t1-gr-064",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Why are you ___? Is your rabbit ill?",
+   "options": ["unhappy", "funny", "happy"],
+   "answer": "unhappy",
+   "explanation": "Why are you unhappy? Is your rabbit ill? 意思是“你为什么不开心？你的兔子生病了吗”。考点：unhappy 不开心的，是 happy 的反义词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · unhappy 不开心的，是 happy 的反义词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-065",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We like ___ football together.",
+   "options": ["plays", "playing", "play"],
+   "answer": "playing",
+   "explanation": "We like playing football together. 意思是“我们喜欢一起踢足球”。考点：like doing 喜欢做某事；want to + 动词原形 想要做某事。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "like doing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · like doing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · like doing 喜欢做某事；want to + 动词原形 想要做某事。"
+   }
+  },
+  {
+   "id": "g5t1-gr-066",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She likes ___ books with her friend.",
+   "options": ["reads", "read", "reading"],
+   "answer": "reading",
+   "explanation": "She likes reading books with her friend. 意思是“她喜欢和朋友一起看书”。考点：like doing 喜欢做某事；want to + 动词原形 想要做某事。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "like doing",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · like doing",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · like doing 喜欢做某事；want to + 动词原形 想要做某事。"
+   }
+  },
+  {
+   "id": "g5t1-gr-067",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Talk to your friends ___.",
+   "options": ["opens", "openly", "open"],
+   "answer": "openly",
+   "explanation": "Talk to your friends openly. 意思是“要坦诚地和朋友交谈”。考点：副词修饰动词：talk openly 坦诚地交谈。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 副词修饰动词：talk openly 坦诚地交谈。"
+   }
+  },
+  {
+   "id": "g5t1-gr-068",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We are different. That's the ___ between us.",
+   "options": ["differently", "different", "difference"],
+   "answer": "difference",
+   "explanation": "We are different. That's the difference between us. 意思是“我们不一样，那是我们之间的不同点”。考点：the 后面用名词 difference（不同点）；different 是形容词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "名词 / 形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 名词 / 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · the 后面用名词 difference（不同点）；different 是形容词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-069",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Tom and I are ___. We both like sports.",
+   "options": ["similar", "differently", "difference"],
+   "answer": "similar",
+   "explanation": "Tom and I are similar. We both like sports. 意思是“汤姆和我很相似，我们都喜欢运动”。考点：be 动词后面用形容词：similar 相似的。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · be 动词后面用形容词：similar 相似的。"
+   }
+  },
+  {
+   "id": "g5t1-gr-070",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We are good friends, ___ we are different.",
+   "options": ["so", "but", "or"],
+   "answer": "but",
+   "explanation": "We are good friends, but we are different. 意思是“我们是好朋友，但我们不一样”。考点：but 但是，表示转折。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · but 但是，表示转折。"
+   }
+  },
+  {
+   "id": "g5t1-gr-071",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "He ___ a funny brother.",
+   "options": ["has", "is", "have"],
+   "answer": "has",
+   "explanation": "He has a funny brother. 意思是“他有一个有趣的弟弟”。考点：主语是 he、she 或单个人名时，have 要变成 has。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "have / has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · have / has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 主语是 he、she 或单个人名时，have 要变成 has。"
+   }
+  },
+  {
+   "id": "g5t1-gr-072",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "My friend ___ the piano very well.",
+   "options": ["playing", "play", "plays"],
+   "answer": "plays",
+   "explanation": "My friend plays the piano very well. 意思是“我的朋友钢琴弹得很好”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-073",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Let's make a ___ for the weekend.",
+   "options": ["plans", "plan", "planning"],
+   "answer": "plan",
+   "explanation": "Let's make a plan for the weekend. 意思是“我们给周末订个计划吧”。考点：make a plan 制订计划；a 后面用单数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "a + 单数名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · a + 单数名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · make a plan 制订计划；a 后面用单数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-074",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Here ___ a tip for you.",
+   "options": ["is", "am", "are"],
+   "answer": "is",
+   "explanation": "Here is a tip for you. 意思是“给你一个建议”。考点：I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-075",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What's the key ___ friendship?",
+   "options": ["at", "on", "to"],
+   "answer": "to",
+   "explanation": "What's the key to friendship? 意思是“友谊的关键是什么”。考点：the key to … ……的关键。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · the key to … ……的关键。"
+   }
+  },
+  {
+   "id": "g5t1-gr-076",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "My sister and I ___ rabbits.",
+   "options": ["both likes", "like both", "both like"],
+   "answer": "both like",
+   "explanation": "My sister and I both like rabbits. 意思是“我和姐姐都喜欢兔子”。考点：both 放在实义动词前，动词用原形：both like。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "both",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · both",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · both 放在实义动词前，动词用原形：both like。"
+   }
+  },
+  {
+   "id": "g5t1-gr-077",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I ___ happy with my friends.",
+   "options": ["are", "am", "is"],
+   "answer": "am",
+   "explanation": "I am happy with my friends. 意思是“和朋友在一起我很开心”。考点：I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-078",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We ___ happy together.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "We are happy together. 意思是“我们在一起很快乐”。考点：I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · I 后面用 am；he、she、it 和单个的人或物后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-079",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ you like reading together?",
+   "options": ["Does", "Do", "Are"],
+   "answer": "Do",
+   "explanation": "Do you like reading together? 意思是“你们喜欢一起读书吗”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "do / does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · do / does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-080",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ your friend like music?",
+   "options": ["Does", "Is", "Do"],
+   "answer": "Does",
+   "explanation": "Does your friend like music? 意思是“你的朋友喜欢音乐吗”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "do / does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · do / does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-081",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Does Amy like rabbits? Yes, she ___.",
+   "options": ["is", "do", "does"],
+   "answer": "does",
+   "explanation": "Does Amy like rabbits? Yes, she does. 意思是“埃米喜欢兔子吗？是的，她喜欢”。考点：Does she …? 用 Yes, she does. / No, she doesn't. 回答。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "do / does",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · do / does",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · Does she …? 用 Yes, she does. / No, she doesn't. 回答。"
+   }
+  },
+  {
+   "id": "g5t1-gr-082",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I often play with ___. He is my best friend.",
+   "options": ["he", "his", "him"],
+   "answer": "him",
+   "explanation": "I often play with him. He is my best friend. 意思是“我经常和他一起玩，他是我最好的朋友”。考点：动词或介词后面用宾格：me、you、him、her、it、us、them。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "人称代词宾格",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 人称代词宾格",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 动词或介词后面用宾格：me、you、him、her、it、us、them。"
+   }
+  },
+  {
+   "id": "g5t1-gr-083",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "She is my friend. I like ___ very much.",
+   "options": ["her", "hers", "she"],
+   "answer": "her",
+   "explanation": "She is my friend. I like her very much. 意思是“她是我的朋友，我很喜欢她”。考点：动词或介词后面用宾格：me、you、him、her、it、us、them。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "人称代词宾格",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 人称代词宾格",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 动词或介词后面用宾格：me、you、him、her、it、us、them。"
+   }
+  },
+  {
+   "id": "g5t1-gr-084",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "These are my parents. I love ___.",
+   "options": ["they", "them", "their"],
+   "answer": "them",
+   "explanation": "These are my parents. I love them. 意思是“这是我的父母，我爱他们”。考点：动词或介词后面用宾格：me、you、him、her、it、us、them。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "人称代词宾格",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 人称代词宾格",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · 动词或介词后面用宾格：me、you、him、her、it、us、them。"
+   }
+  },
+  {
+   "id": "g5t1-gr-085",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Good friends help ___ other.",
+   "options": ["both", "all", "each"],
+   "answer": "each",
+   "explanation": "Good friends help each other. 意思是“好朋友互相帮助”。考点：each other 互相。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · each other 互相。"
+   }
+  },
+  {
+   "id": "g5t1-gr-086",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "He is ___ musical boy.",
+   "options": ["two", "a", "an"],
+   "answer": "a",
+   "explanation": "He is a musical boy. 意思是“他是一个擅长音乐的男孩”。考点：musical 以辅音音素开头，前面用 a。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · musical 以辅音音素开头，前面用 a。"
+   }
+  },
+  {
+   "id": "g5t1-gr-087",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Be kind ___ your friends.",
+   "options": ["to", "for", "at"],
+   "answer": "to",
+   "explanation": "Be kind to your friends. 意思是“要善待你的朋友”。考点：be kind to … 对……友好。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · be kind to … 对……友好。"
+   }
+  },
+  {
+   "id": "g5t1-gr-088",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I'm sorry ___ hear that.",
+   "options": ["to", "at", "for"],
+   "answer": "to",
+   "explanation": "I'm sorry to hear that. 意思是“听到这个消息我很难过”。考点：I'm sorry to hear that. 听到坏消息时的安慰语。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · I'm sorry to hear that. 听到坏消息时的安慰语。"
+   }
+  },
+  {
+   "id": "g5t1-gr-089",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "My friend is good ___ drawing.",
+   "options": ["in", "at", "on"],
+   "answer": "at",
+   "explanation": "My friend is good at drawing. 意思是“我的朋友擅长画画”。考点：be good at … 擅长……。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · be good at … 擅长……。"
+   }
+  },
+  {
+   "id": "g5t1-gr-090",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Friends should ___ each other.",
+   "options": ["helps", "helping", "help"],
+   "answer": "help",
+   "explanation": "Friends should help each other. 意思是“朋友之间应该互相帮助”。考点：should / shouldn't 后面接动词原形：You should eat …（你应该……）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 3 Happy together",
+    "point": "should + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · should + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Happy together · should / shouldn't 后面接动词原形：You should eat …（你应该……）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-091",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My goal is ___ more books.",
+   "options": ["to read", "to reads", "reads"],
+   "answer": "to read",
+   "explanation": "My goal is to read more books. 意思是“我的目标是读更多的书”。考点：My goal is to + 动词原形（我的目标是……）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "My goal is to …",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · My goal is to …",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · My goal is to + 动词原形（我的目标是……）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-092",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I want ___ exercise every day.",
+   "options": ["at", "for", "to"],
+   "answer": "to",
+   "explanation": "I want to exercise every day. 意思是“我想每天锻炼”。考点：like doing 喜欢做某事；want to + 动词原形 想要做某事。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "want to",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · want to",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · like doing 喜欢做某事；want to + 动词原形 想要做某事。"
+   }
+  },
+  {
+   "id": "g5t1-gr-093",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "We should eat ___.",
+   "options": ["health", "healthily", "heavy"],
+   "answer": "healthily",
+   "explanation": "We should eat healthily. 意思是“我们应该健康饮食”。考点：副词修饰动词：eat healthily 健康地吃；healthy 是形容词，healthily 是副词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 副词修饰动词：eat healthily 健康地吃；healthy 是形容词，healthily 是副词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-094",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Don't be late ___ school.",
+   "options": ["in", "for", "on"],
+   "answer": "for",
+   "explanation": "Don't be late for school. 意思是“上学别迟到”。考点：be late for … ……迟到。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "be late for",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · be late for",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · be late for … ……迟到。"
+   }
+  },
+  {
+   "id": "g5t1-gr-095",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Hurry ___! The bus is coming.",
+   "options": ["up", "on", "off"],
+   "answer": "up",
+   "explanation": "Hurry up! The bus is coming. 意思是“快点！公共汽车来了”。考点：hurry up 赶快。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "hurry up",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · hurry up",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · hurry up 赶快。"
+   }
+  },
+  {
+   "id": "g5t1-gr-096",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I'm afraid ___ dogs.",
+   "options": ["at", "to", "of"],
+   "answer": "of",
+   "explanation": "I'm afraid of dogs. 意思是“我怕狗”。考点：be afraid of … 害怕……。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "be afraid of",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · be afraid of",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · be afraid of … 害怕……。"
+   }
+  },
+  {
+   "id": "g5t1-gr-097",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I get up at seven and have breakfast at half past seven. I get up ___ breakfast.",
+   "options": ["at", "after", "before"],
+   "answer": "before",
+   "explanation": "I get up at seven and have breakfast at half past seven. I get up before breakfast. 意思是“我七点起床，七点半吃早饭。我在早饭前起床”。考点：before 在……以前；after 在……以后。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "before / after",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · before / after",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · before 在……以前；after 在……以后。"
+   }
+  },
+  {
+   "id": "g5t1-gr-098",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The sports day is ___ October.",
+   "options": ["on", "in", "at"],
+   "answer": "in",
+   "explanation": "The sports day is in October. 意思是“运动会在十月”。考点：在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "介词 in / on / at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词 in / on / at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-099",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My birthday is ___ November.",
+   "options": ["in", "on", "at"],
+   "answer": "in",
+   "explanation": "My birthday is in November. 意思是“我的生日在十一月”。考点：在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "介词 in / on / at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词 in / on / at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-100",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Let's do a ___ about our hobbies.",
+   "options": ["survey", "surveys", "surveying"],
+   "answer": "survey",
+   "explanation": "Let's do a survey about our hobbies. 意思是“我们来做一个关于爱好的调查吧”。考点：do a survey 做调查；a 后面用单数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "a + 单数名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · a + 单数名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · do a survey 做调查；a 后面用单数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-101",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "He wants to ___ a new record.",
+   "options": ["sets", "set", "setting"],
+   "answer": "set",
+   "explanation": "He wants to set a new record. 意思是“他想创造一项新纪录”。考点：like doing 喜欢做某事；want to + 动词原形 想要做某事。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "want to + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · want to + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · like doing 喜欢做某事；want to + 动词原形 想要做某事。"
+   }
+  },
+  {
+   "id": "g5t1-gr-102",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "We ___ a football match on Friday.",
+   "options": ["has", "having", "have"],
+   "answer": "have",
+   "explanation": "We have a football match on Friday. 意思是“我们星期五有一场足球比赛”。考点：主语是 I、you、we、they 时用 have；he、she、it 用 has。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "have / has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · have / has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 主语是 I、you、we、they 时用 have；he、she、it 用 has。"
+   }
+  },
+  {
+   "id": "g5t1-gr-103",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Shops ___ food and drinks.",
+   "options": ["sell", "sells", "selling"],
+   "answer": "sell",
+   "explanation": "Shops sell food and drinks. 意思是“商店卖食物和饮料”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-104",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My mum ___ fruit at the shop every week.",
+   "options": ["buy", "buying", "buys"],
+   "answer": "buys",
+   "explanation": "My mum buys fruit at the shop every week. 意思是“我妈妈每周在商店买水果”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-105",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "She ___ every morning.",
+   "options": ["exercising", "exercises", "exercise"],
+   "answer": "exercises",
+   "explanation": "She exercises every morning. 意思是“她每天早上锻炼”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-106",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Please ___ the sentences.",
+   "options": ["completes", "completing", "complete"],
+   "answer": "complete",
+   "explanation": "Please complete the sentences. 意思是“请把句子补充完整”。考点：祈使句用动词原形开头：Please complete …。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 祈使句用动词原形开头：Please complete …。"
+   }
+  },
+  {
+   "id": "g5t1-gr-107",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Swimming is the ___ sport in our class.",
+   "options": ["top", "topping", "tops"],
+   "answer": "top",
+   "explanation": "Swimming is the top sport in our class. 意思是“游泳是我们班最受欢迎的运动”。考点：the top sport 排第一的运动；top 最高的。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · the top sport 排第一的运动；top 最高的。"
+   }
+  },
+  {
+   "id": "g5t1-gr-108",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "You ___ take this medicine. It's good for you.",
+   "options": ["don't", "should", "shouldn't"],
+   "answer": "should",
+   "explanation": "You should take this medicine. It's good for you. 意思是“你应该吃这个药，它对你有好处”。考点：should / shouldn't 后面接动词原形：You should eat …（你应该……）；看后半句“对你有好处”，用 should。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "should / shouldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · should / shouldn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · should / shouldn't 后面接动词原形：You should eat …（你应该……）；看后半句“对你有好处”，用 should。"
+   }
+  },
+  {
+   "id": "g5t1-gr-109",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I ___ late for school. I always get up early.",
+   "options": ["am never", "never", "never am"],
+   "answer": "am never",
+   "explanation": "I am never late for school. I always get up early. 意思是“我上学从不迟到，我总是早起”。考点：never 放在 be 动词之后：I am never late.。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "频度副词的位置",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 频度副词的位置",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · never 放在 be 动词之后：I am never late.。"
+   }
+  },
+  {
+   "id": "g5t1-gr-110",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "He ___ late for school.",
+   "options": ["never is", "never", "is never"],
+   "answer": "is never",
+   "explanation": "He is never late for school. 意思是“他上学从不迟到”。考点：never 放在 be 动词之后：He is never late.。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "频度副词的位置",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 频度副词的位置",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · never 放在 be 动词之后：He is never late.。"
+   }
+  },
+  {
+   "id": "g5t1-gr-111",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I want to be a ___ me.",
+   "options": ["well", "better", "best"],
+   "answer": "better",
+   "explanation": "I want to be a better me. 意思是“我想成为更好的自己”。考点：a better me 更好的自己；better 更好的。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "better",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · better",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · a better me 更好的自己；better 更好的。"
+   }
+  },
+  {
+   "id": "g5t1-gr-112",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ do you want to do this year?",
+   "options": ["Where", "Who", "What"],
+   "answer": "What",
+   "explanation": "What do you want to do this year? 意思是“你今年想做什么”。考点：问“做什么”用 what。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 问“做什么”用 what。"
+   }
+  },
+  {
+   "id": "g5t1-gr-113",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ do you go to bed? At nine.",
+   "options": ["When", "What", "Who"],
+   "answer": "When",
+   "explanation": "When do you go to bed? At nine. 意思是“你什么时候睡觉？九点”。考点：问时间用 when 或 what time。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 问时间用 when 或 what time。"
+   }
+  },
+  {
+   "id": "g5t1-gr-114",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Doing sports ___ good for us.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "Doing sports is good for us. 意思是“做运动对我们有好处”。考点：动词 -ing 短语作主语时，看作单数，用 is。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 动词 -ing 短语作主语时，看作单数，用 is。"
+   }
+  },
+  {
+   "id": "g5t1-gr-115",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "There ___ a test tomorrow.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "There is a test tomorrow. 意思是“明天有一次测验”。考点：There is + 单数名词；There are + 复数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "there is / there are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · there is / there are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · There is + 单数名词；There are + 复数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-116",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Tom ___ want to be late.",
+   "options": ["doesn't", "don't", "isn't"],
+   "answer": "doesn't",
+   "explanation": "Tom doesn't want to be late. 意思是“汤姆不想迟到”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es；否定句：doesn't + 动词原形。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "don't / doesn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · don't / doesn't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es；否定句：doesn't + 动词原形。"
+   }
+  },
+  {
+   "id": "g5t1-gr-117",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "She wants to drink ___ water.",
+   "options": ["a", "more", "many"],
+   "answer": "more",
+   "explanation": "She wants to drink more water. 意思是“她想多喝水”。考点：more 更多的；water 不可数，不能用 many 或 a。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "more",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · more",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · more 更多的；water 不可数，不能用 many 或 a。"
+   }
+  },
+  {
+   "id": "g5t1-gr-118",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Don't be afraid. You can ___ it!",
+   "options": ["doing", "do", "does"],
+   "answer": "do",
+   "explanation": "Don't be afraid. You can do it! 意思是“别怕，你能做到”。考点：can 后面接动词原形。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · can 后面接动词原形。"
+   }
+  },
+  {
+   "id": "g5t1-gr-119",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "We ___ a test every month.",
+   "options": ["are", "has", "have"],
+   "answer": "have",
+   "explanation": "We have a test every month. 意思是“我们每个月有一次测验”。考点：主语是 I、you、we、they 时用 have；he、she、it 用 has。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "have / has",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · have / has",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · 主语是 I、you、we、they 时用 have；he、she、it 用 has。"
+   }
+  },
+  {
+   "id": "g5t1-gr-120",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I'm never late ___ class.",
+   "options": ["for", "in", "on"],
+   "answer": "for",
+   "explanation": "I'm never late for class. 意思是“我上课从不迟到”。考点：be late for … ……迟到。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 4 A better me",
+    "point": "be late for",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · be late for",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 A better me · be late for … ……迟到。"
+   }
+  },
+  {
+   "id": "g5t1-gr-121",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I ___ be a teacher in the future.",
+   "options": ["am", "do", "will"],
+   "answer": "will",
+   "explanation": "I will be a teacher in the future. 意思是“将来我会当一名老师”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-122",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Robots will ___ us at home.",
+   "options": ["helps", "help", "helping"],
+   "answer": "help",
+   "explanation": "Robots will help us at home. 意思是“机器人会在家里帮助我们”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-123",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Will people live in space? Yes, they ___.",
+   "options": ["will", "are", "do"],
+   "answer": "will",
+   "explanation": "Will people live in space? Yes, they will. 意思是“人们会在太空中生活吗？是的，会的”。考点：Will …? 的回答：Yes, … will. / No, … won't.。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · Will …? 的回答：Yes, … will. / No, … won't.。"
+   }
+  },
+  {
+   "id": "g5t1-gr-124",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Will cars fly? No, they ___.",
+   "options": ["aren't", "won't", "don't"],
+   "answer": "won't",
+   "explanation": "Will cars fly? No, they won't. 意思是“汽车会飞吗？不，不会”。考点：Will …? 的回答：Yes, … will. / No, … won't.。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · Will …? 的回答：Yes, … will. / No, … won't.。"
+   }
+  },
+  {
+   "id": "g5t1-gr-125",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "___ we live on the moon in the future?",
+   "options": ["Will", "Are", "Does"],
+   "answer": "Will",
+   "explanation": "Will we live on the moon in the future? 意思是“将来我们会住在月球上吗”。考点：一般疑问句：Will + 主语 + 动词原形 …?。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will 的一般疑问句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will 的一般疑问句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · 一般疑问句：Will + 主语 + 动词原形 …?。"
+   }
+  },
+  {
+   "id": "g5t1-gr-126",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "She will ___ a doctor.",
+   "options": ["is", "are", "be"],
+   "answer": "be",
+   "explanation": "She will be a doctor. 意思是“她会成为一名医生”。考点：will 后面用动词原形，am / is / are 的原形是 be。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will be",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will be",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will 后面用动词原形，am / is / are 的原形是 be。"
+   }
+  },
+  {
+   "id": "g5t1-gr-127",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We will ___ pills for dinner.",
+   "options": ["eating", "eats", "eat"],
+   "answer": "eat",
+   "explanation": "We will eat pills for dinner. 意思是“我们晚饭会吃药丸”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-128",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It ___ rain tomorrow.",
+   "options": ["is", "will", "does"],
+   "answer": "will",
+   "explanation": "It will rain tomorrow. 意思是“明天会下雨”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not；tomorrow 明天。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not；tomorrow 明天。"
+   }
+  },
+  {
+   "id": "g5t1-gr-129",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "What ___ you be in the future?",
+   "options": ["will", "are", "do"],
+   "answer": "will",
+   "explanation": "What will you be in the future? 意思是“将来你会成为什么人”。考点：What will you be …? 问将来会成为什么（职业）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · What will you be …? 问将来会成为什么（职业）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-130",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I will ___ my grandma tomorrow.",
+   "options": ["visit", "visiting", "visits"],
+   "answer": "visit",
+   "explanation": "I will visit my grandma tomorrow. 意思是“明天我会去看望奶奶”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-131",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "There will ___ robots in every home.",
+   "options": ["is", "are", "be"],
+   "answer": "be",
+   "explanation": "There will be robots in every home. 意思是“每个家庭都会有机器人”。考点：将来“会有”用 There will be …。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "there will be",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · there will be",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · 将来“会有”用 There will be …。"
+   }
+  },
+  {
+   "id": "g5t1-gr-132",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "My dad will ___ me to school.",
+   "options": ["driving", "drive", "drives"],
+   "answer": "drive",
+   "explanation": "My dad will drive me to school. 意思是“我爸爸会开车送我上学”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-133",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "People will live ___ space.",
+   "options": ["in", "at", "on"],
+   "answer": "in",
+   "explanation": "People will live in space. 意思是“人们会在太空中生活”。考点：in space 在太空中（space 前不加 the）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · in space 在太空中（space 前不加 the）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-134",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We will live ___ the moon.",
+   "options": ["at", "in", "on"],
+   "answer": "on",
+   "explanation": "We will live on the moon. 意思是“我们会住在月球上”。考点：on the moon 在月球上。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · on the moon 在月球上。"
+   }
+  },
+  {
+   "id": "g5t1-gr-135",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I will have a robot ___.",
+   "options": ["petting", "pet", "pets"],
+   "answer": "pet",
+   "explanation": "I will have a robot pet. 意思是“我会有一只机器宠物”。考点：a 后面用单数名词：a robot pet。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "a + 单数名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · a + 单数名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · a 后面用单数名词：a robot pet。"
+   }
+  },
+  {
+   "id": "g5t1-gr-136",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Your future will be ___.",
+   "options": ["brightly", "brights", "bright"],
+   "answer": "bright",
+   "explanation": "Your future will be bright. 意思是“你的未来会很光明”。考点：be 动词后面用形容词：bright 光明的。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will be + 形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will be + 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · be 动词后面用形容词：bright 光明的。"
+   }
+  },
+  {
+   "id": "g5t1-gr-137",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Let's ___ Grandma's birthday.",
+   "options": ["celebrate", "celebration", "celebrates"],
+   "answer": "celebrate",
+   "explanation": "Let's celebrate Grandma's birthday. 意思是“我们来庆祝奶奶的生日吧”。考点：Let's + 动词原形（让我们……吧）；celebrate 是动词，celebration 是名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · Let's + 动词原形（让我们……吧）；celebrate 是动词，celebration 是名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-138",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Grandpa will be one ___ next year.",
+   "options": ["hundreds", "hundred", "hundredth"],
+   "answer": "hundred",
+   "explanation": "Grandpa will be one hundred next year. 意思是“爷爷明年就一百岁了”。考点：one hundred 一百；hundred 前有具体数字时不加 s。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "hundred",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · hundred",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · one hundred 一百；hundred 前有具体数字时不加 s。"
+   }
+  },
+  {
+   "id": "g5t1-gr-139",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "There are three ___ students in our school.",
+   "options": ["hundred", "hundreds of", "hundreds"],
+   "answer": "hundred",
+   "explanation": "There are three hundred students in our school. 意思是“我们学校有三百名学生”。考点：hundred 前有具体数字时不加 s，也不加 of：three hundred students。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "hundred",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · hundred",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · hundred 前有具体数字时不加 s，也不加 of：three hundred students。"
+   }
+  },
+  {
+   "id": "g5t1-gr-140",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We will eat food in different ___.",
+   "options": ["shaping", "shape", "shapes"],
+   "answer": "shapes",
+   "explanation": "We will eat food in different shapes. 意思是“我们会吃各种不同形状的食物”。考点：different 后面用名词复数：different shapes。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · different 后面用名词复数：different shapes。"
+   }
+  },
+  {
+   "id": "g5t1-gr-141",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I ___ go to the park tomorrow. I will stay at home.",
+   "options": ["am", "won't", "will"],
+   "answer": "won't",
+   "explanation": "I won't go to the park tomorrow. I will stay at home. 意思是“明天我不去公园，我会待在家里”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not；看后半句“待在家里”，用 won't。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "won't",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · won't",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not；看后半句“待在家里”，用 won't。"
+   }
+  },
+  {
+   "id": "g5t1-gr-142",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Tomorrow we ___ have a picnic.",
+   "options": ["are", "does", "will"],
+   "answer": "will",
+   "explanation": "Tomorrow we will have a picnic. 意思是“明天我们会去野餐”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-143",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Will you ___ a car in the future?",
+   "options": ["driving", "drive", "drives"],
+   "answer": "drive",
+   "explanation": "Will you drive a car in the future? 意思是“将来你会开车吗”。考点：一般疑问句：Will + 主语 + 动词原形 …?。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · 一般疑问句：Will + 主语 + 动词原形 …?。"
+   }
+  },
+  {
+   "id": "g5t1-gr-144",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Houses will have ___ walls.",
+   "options": ["glass", "glasses", "a glass"],
+   "answer": "glass",
+   "explanation": "Houses will have glass walls. 意思是“房子会有玻璃墙”。考点：glass 表示“玻璃”这种材料时不可数，前面不加 a、后面不加 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "glass 不可数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · glass 不可数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · glass 表示“玻璃”这种材料时不可数，前面不加 a、后面不加 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-145",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I'd like an apple ___.",
+   "options": ["pie", "pill", "pies"],
+   "answer": "pie",
+   "explanation": "I'd like an apple pie. 意思是“我想要一个苹果派”。考点：an 后面用单数名词：an apple pie；pie 馅饼，pill 药丸。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "an + 单数名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · an + 单数名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · an 后面用单数名词：an apple pie；pie 馅饼，pill 药丸。"
+   }
+  },
+  {
+   "id": "g5t1-gr-146",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Cars ___ fly in the future.",
+   "options": ["are", "does", "will"],
+   "answer": "will",
+   "explanation": "Cars will fly in the future. 意思是“将来汽车会飞”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-147",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Maybe robots ___ teach us.",
+   "options": ["does", "will", "are"],
+   "answer": "will",
+   "explanation": "Maybe robots will teach us. 意思是“也许机器人会教我们”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-148",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "What will people ___ in the future?",
+   "options": ["eat", "eating", "eats"],
+   "answer": "eat",
+   "explanation": "What will people eat in the future? 意思是“将来人们会吃什么”。考点：will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "will + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · will + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · will + 动词原形，表示将来要做的事或将来会发生的事；否定 won't = will not。"
+   }
+  },
+  {
+   "id": "g5t1-gr-149",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We will have a big ___ for Grandpa's birthday.",
+   "options": ["celebrate", "celebration", "celebrates"],
+   "answer": "celebration",
+   "explanation": "We will have a big celebration for Grandpa's birthday. 意思是“我们会为爷爷的生日举行盛大的庆祝活动”。考点：a big 后面用名词：celebration 庆祝活动；celebrate 是动词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "名词 / 动词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词 / 动词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · a big 后面用名词：celebration 庆祝活动；celebrate 是动词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-150",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "There is ___ in space. Be careful!",
+   "options": ["dancer", "dangers", "danger"],
+   "answer": "danger",
+   "explanation": "There is danger in space. Be careful! 意思是“太空中有危险，要小心”。考点：danger 危险，这里不可数，不加 s；dancer 是“舞蹈演员”。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 5 Look into the future",
+    "point": "名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Look into the future · danger 危险，这里不可数，不加 s；dancer 是“舞蹈演员”。"
+   }
+  },
+  {
+   "id": "g5t1-gr-151",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Christmas is ___ December.",
+   "options": ["on", "in", "at"],
+   "answer": "in",
+   "explanation": "Christmas is in December. 意思是“圣诞节在十二月”。考点：在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "介词 in / on / at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词 in / on / at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-152",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The Mid-Autumn Festival is ___ September or October.",
+   "options": ["on", "at", "in"],
+   "answer": "in",
+   "explanation": "The Mid-Autumn Festival is in September or October. 意思是“中秋节在九月或十月”。考点：在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "介词 in / on / at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词 in / on / at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-153",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We eat mooncakes ___ the Mid-Autumn Festival.",
+   "options": ["at", "in", "of"],
+   "answer": "at",
+   "explanation": "We eat mooncakes at the Mid-Autumn Festival. 意思是“我们在中秋节吃月饼”。考点：在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "介词 in / on / at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词 in / on / at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-154",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ is the Spring Festival? It's in January or February.",
+   "options": ["What", "When", "Who"],
+   "answer": "When",
+   "explanation": "When is the Spring Festival? It's in January or February. 意思是“春节在什么时候？在一月或二月”。考点：问时间用 when。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 问时间用 when。"
+   }
+  },
+  {
+   "id": "g5t1-gr-155",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ do you do at Christmas? We sing songs.",
+   "options": ["Who", "When", "What"],
+   "answer": "What",
+   "explanation": "What do you do at Christmas? We sing songs. 意思是“圣诞节你们做什么？我们唱歌”。考点：问“做什么”用 what。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 问“做什么”用 what。"
+   }
+  },
+  {
+   "id": "g5t1-gr-156",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "How do you ___ the Spring Festival?",
+   "options": ["celebrate", "celebrates", "celebration"],
+   "answer": "celebrate",
+   "explanation": "How do you celebrate the Spring Festival? 意思是“你们怎么庆祝春节”。考点：do you 后面用动词原形；celebrate 是动词，celebration 是名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "do + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · do + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · do you 后面用动词原形；celebrate 是动词，celebration 是名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-157",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We have a big ___ at school.",
+   "options": ["celebrates", "celebration", "celebrate"],
+   "answer": "celebration",
+   "explanation": "We have a big celebration at school. 意思是“我们在学校举行盛大的庆祝活动”。考点：a big 后面用名词：celebration 庆祝活动；celebrate 是动词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "名词 / 动词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 名词 / 动词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · a big 后面用名词：celebration 庆祝活动；celebrate 是动词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-158",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ Christmas!",
+   "options": ["Many", "Marry", "Merry"],
+   "answer": "Merry",
+   "explanation": "Merry Christmas! 意思是“圣诞快乐”。考点：Merry Christmas! 圣诞快乐！merry 快乐的。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "节日祝福",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 节日祝福",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Merry Christmas! 圣诞快乐！merry 快乐的。"
+   }
+  },
+  {
+   "id": "g5t1-gr-159",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "People eat ___ at the Spring Festival.",
+   "options": ["dumplings", "dumpling", "a dumplings"],
+   "answer": "dumplings",
+   "explanation": "People eat dumplings at the Spring Festival. 意思是“人们在春节吃饺子”。考点：泛指一类食物时用复数：dumplings。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 泛指一类食物时用复数：dumplings。"
+   }
+  },
+  {
+   "id": "g5t1-gr-160",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Father Christmas ___ presents to children.",
+   "options": ["gives", "giving", "give"],
+   "answer": "gives",
+   "explanation": "Father Christmas gives presents to children. 意思是“圣诞老人给孩子们送礼物”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-161",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "My grandma ___ mooncakes every year.",
+   "options": ["make", "making", "makes"],
+   "answer": "makes",
+   "explanation": "My grandma makes mooncakes every year. 意思是“我奶奶每年都做月饼”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-162",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "There ___ many lanterns in the street.",
+   "options": ["am", "are", "is"],
+   "answer": "are",
+   "explanation": "There are many lanterns in the street. 意思是“街上有很多灯笼”。考点：There is + 单数名词；There are + 复数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "there is / there are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · there is / there are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · There is + 单数名词；There are + 复数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-163",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Children ___ red packets at the Spring Festival.",
+   "options": ["getting", "gets", "get"],
+   "answer": "get",
+   "explanation": "Children get red packets at the Spring Festival. 意思是“孩子们春节时收到红包”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-164",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Let's ___ the candles.",
+   "options": ["light", "lighting", "lights"],
+   "answer": "light",
+   "explanation": "Let's light the candles. 意思是“我们来点蜡烛吧”。考点：Let's + 动词原形（让我们……吧）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Let's + 动词原形（让我们……吧）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-165",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Listen! The bells ___ ringing.",
+   "options": ["am", "are", "is"],
+   "answer": "are",
+   "explanation": "Listen! The bells are ringing. 意思是“听！铃声响了”。考点：现在进行时：am / is / are + 动词 -ing；the bells 是复数，用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 现在进行时：am / is / are + 动词 -ing；the bells 是复数，用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-166",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Look! They ___ watching the fireworks.",
+   "options": ["am", "is", "are"],
+   "answer": "are",
+   "explanation": "Look! They are watching the fireworks. 意思是“看！他们正在看烟花”。考点：现在进行时：am / is / are + 动词 -ing；they 用 are。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 现在进行时：am / is / are + 动词 -ing；they 用 are。"
+   }
+  },
+  {
+   "id": "g5t1-gr-167",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "What's your ___ festival?",
+   "options": ["love", "favourite", "like"],
+   "answer": "favourite",
+   "explanation": "What's your favourite festival? 意思是“你最喜欢的节日是什么”。考点：favourite 最喜欢的，放在名词前。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "favourite",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · favourite",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · favourite 最喜欢的，放在名词前。"
+   }
+  },
+  {
+   "id": "g5t1-gr-168",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "My birthday is ___ September.",
+   "options": ["in", "at", "on"],
+   "answer": "in",
+   "explanation": "My birthday is in September. 意思是“我的生日在九月”。考点：在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "介词 in / on / at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词 in / on / at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-169",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The festival is ___ Sunday this year.",
+   "options": ["at", "in", "on"],
+   "answer": "on",
+   "explanation": "The festival is on Sunday this year. 意思是“今年这个节日在星期天”。考点：在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "介词 in / on / at",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词 in / on / at",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 在某月用 in（in October）；在节日用 at（at the Spring Festival）；在星期几用 on（on Sunday）。"
+   }
+  },
+  {
+   "id": "g5t1-gr-170",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We look ___ the moon at the Mid-Autumn Festival.",
+   "options": ["in", "at", "on"],
+   "answer": "at",
+   "explanation": "We look at the moon at the Mid-Autumn Festival. 意思是“中秋节我们赏月”。考点：look at … 看……。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · look at … 看……。"
+   }
+  },
+  {
+   "id": "g5t1-gr-171",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The zookeeper ___ the animals every day.",
+   "options": ["feeds", "feed", "feeding"],
+   "answer": "feeds",
+   "explanation": "The zookeeper feeds the animals every day. 意思是“动物园饲养员每天喂动物”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-172",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "My uncle is a ___. He works at the zoo.",
+   "options": ["zoo", "zookeeper", "zookeepers"],
+   "answer": "zookeeper",
+   "explanation": "My uncle is a zookeeper. He works at the zoo. 意思是“我叔叔是动物园饲养员，他在动物园工作”。考点：a 后面用单数名词；zookeeper 动物园饲养员。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "a + 单数名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · a + 单数名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · a 后面用单数名词；zookeeper 动物园饲养员。"
+   }
+  },
+  {
+   "id": "g5t1-gr-173",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Do you like Christmas? Yes, I ___.",
+   "options": ["does", "am", "do"],
+   "answer": "do",
+   "explanation": "Do you like Christmas? Yes, I do. 意思是“你喜欢圣诞节吗？是的，我喜欢”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "do 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · do 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Do you …? 用 Yes, I do. / No, I don't. 回答。"
+   }
+  },
+  {
+   "id": "g5t1-gr-174",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We often get together ___ our family at festivals.",
+   "options": ["with", "and", "to"],
+   "answer": "with",
+   "explanation": "We often get together with our family at festivals. 意思是“过节时我们常和家人团聚”。考点：get together with … 和……团聚。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "固定搭配",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定搭配",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · get together with … 和……团聚。"
+   }
+  },
+  {
+   "id": "g5t1-gr-175",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "It's ___ festival for family.",
+   "options": ["two", "a", "an"],
+   "answer": "a",
+   "explanation": "It's a festival for family. 意思是“这是一个家人团聚的节日”。考点：festival 以辅音音素开头，前面用 a。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · festival 以辅音音素开头，前面用 a。"
+   }
+  },
+  {
+   "id": "g5t1-gr-176",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The Dragon Boat Festival is ___ important festival.",
+   "options": ["an", "two", "a"],
+   "answer": "an",
+   "explanation": "The Dragon Boat Festival is an important festival. 意思是“端午节是一个重要的节日”。考点：important 以元音音素开头，前面用 an。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · important 以元音音素开头，前面用 an。"
+   }
+  },
+  {
+   "id": "g5t1-gr-177",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Do people eat mooncakes at Christmas? No, they ___.",
+   "options": ["doesn't", "aren't", "don't"],
+   "answer": "don't",
+   "explanation": "Do people eat mooncakes at Christmas? No, they don't. 意思是“人们在圣诞节吃月饼吗？不，不吃”。考点：Do they …? 用 Yes, they do. / No, they don't. 回答。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "do 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · do 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · Do they …? 用 Yes, they do. / No, they don't. 回答。"
+   }
+  },
+  {
+   "id": "g5t1-gr-178",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We ___ our house before the Spring Festival.",
+   "options": ["cleans", "cleaning", "clean"],
+   "answer": "clean",
+   "explanation": "We clean our house before the Spring Festival. 意思是“春节前我们打扫房子”。考点：主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · 主语是 I、you、we、they 和复数时用 do / 动词原形；主语是 he、she、it 和单个的人或物时用 does / 动词加 s 或 es。"
+   }
+  },
+  {
+   "id": "g5t1-gr-179",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "There is a ___ on the Christmas tree.",
+   "options": ["bell", "bells", "two bells"],
+   "answer": "bell",
+   "explanation": "There is a bell on the Christmas tree. 意思是“圣诞树上有一个铃铛”。考点：There is a + 单数名词。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "a + 单数名词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · a + 单数名词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · There is a + 单数名词。"
+   }
+  },
+  {
+   "id": "g5t1-gr-180",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "How many candles ___ there on the cake?",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "How many candles are there on the cake? 意思是“蛋糕上有多少根蜡烛”。考点：How many + 复数名词 + are there …?。",
+   "source": {
+    "book": "五年级上册英语（单元知识点）",
+    "unit": "Unit 6 Enjoy the festivals",
+    "point": "there is / there are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · there is / there are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Enjoy the festivals · How many + 复数名词 + are there …?。"
+   }
+  }
+ ]
+}

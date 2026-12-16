@@ -1,0 +1,3627 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据六年级下册（外研版三年级起点，Module 版）各模块核心单词和句型自编，非教材原题。", "每题考一个语法点，只有一个选项正确；正确选项在 A、B、C 中轮换。"]},
+ "draw": {
+  "by": ["unit"],
+  "counts": {"M1": 2, "M2": 2, "M3": 2, "M4": 2, "M5": 2, "M6": 2, "M7": 2, "M8": 2, "M9": 2, "M10": 2}
+ },
+ "ui": {
+  "instruction": "读句子，找出填进横线最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10"],
+  "unitNames": {
+   "M1": "Module 1 · 点餐",
+   "M2": "Module 2 · 野餐和天气预报",
+   "M3": "Module 3 · 描述图片",
+   "M4": "Module 4 · 正在发生的事",
+   "M5": "Module 5 · 正做事时……",
+   "M6": "Module 6 · 过去的事和神舟五号",
+   "M7": "Module 7 · 太空之旅和海伦·凯勒",
+   "M8": "Module 8 · 问原因",
+   "M9": "Module 9 · 毕业祝福",
+   "M10": "Module 10 · 升入中学"
+  }
+ },
+ "questions": [
+  {
+   "id": "g6t2-gr-001",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "I want ___ hot dog, please.",
+   "options": ["a", "an", "some"],
+   "answer": "a",
+   "explanation": "I want a hot dog, please. 意思是“我想要一个热狗”。考点：辅音音素开头的词前用 a，元音音素开头的词前用 an：a hot dog，an ice cream。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 辅音音素开头的词前用 a，元音音素开头的词前用 an：a hot dog，an ice cream。"
+   }
+  },
+  {
+   "id": "g6t2-gr-002",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "I want ___ ice cream.",
+   "options": ["a", "many", "an"],
+   "answer": "an",
+   "explanation": "I want an ice cream. 意思是“我想要一个冰激凌”。考点：辅音音素开头的词前用 a，元音音素开头的词前用 an：a hot dog，an ice cream。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 辅音音素开头的词前用 a，元音音素开头的词前用 an：a hot dog，an ice cream。"
+   }
+  },
+  {
+   "id": "g6t2-gr-003",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "What do you want ___ eat?",
+   "options": ["for", "and", "to"],
+   "answer": "to",
+   "explanation": "What do you want to eat? 意思是“你想吃什么？”。考点：want to 后面跟动词原形：want to eat，want to drink。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "want to do",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · want to do",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · want to 后面跟动词原形：want to eat，want to drink。"
+   }
+  },
+  {
+   "id": "g6t2-gr-004",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "I want two ___, please.",
+   "options": ["hamburger", "hamburgers", "a hamburger"],
+   "answer": "hamburgers",
+   "explanation": "I want two hamburgers, please. 意思是“请给我两个汉堡包”。考点：两个及以上要用名词复数：two hamburgers，some noodles。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 两个及以上要用名词复数：two hamburgers，some noodles。"
+   }
+  },
+  {
+   "id": "g6t2-gr-005",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "How ___ is it? It's twelve dollars.",
+   "options": ["much", "many", "old"],
+   "answer": "much",
+   "explanation": "How much is it? It's twelve dollars. 意思是“它多少钱？十二美元”。考点：问价钱用 How much，问可数名词的数量用 How many。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "How much / How many",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · How much / How many",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 问价钱用 How much，问可数名词的数量用 How many。"
+   }
+  },
+  {
+   "id": "g6t2-gr-006",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Here ___ your hot dog.",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "Here is your hot dog. 意思是“这是你的热狗”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-007",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Here ___ your chips.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "Here are your chips. 意思是“这是你的薯条”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-008",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "___ you want some juice?",
+   "options": ["Are", "Do", "Is"],
+   "answer": "Do",
+   "explanation": "Do you want some juice? 意思是“你想要一些果汁吗？”。考点：一般现在时的问句和否定句：I、you、we、they 用 do / don't，he、she、it 用 does / doesn't。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "do / does",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · do / does",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 一般现在时的问句和否定句：I、you、we、they 用 do / don't，he、she、it 用 does / doesn't。"
+   }
+  },
+  {
+   "id": "g6t2-gr-009",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "She ___ a sandwich.",
+   "options": ["want", "wants", "wanting"],
+   "answer": "wants",
+   "explanation": "She wants a sandwich. 意思是“她想要一个三明治”。考点：主语是 he、she、it 或单个的人和物时，一般现在时的动词要加 s 或 es。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 主语是 he、she、it 或单个的人和物时，一般现在时的动词要加 s 或 es。"
+   }
+  },
+  {
+   "id": "g6t2-gr-010",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "I want some ___.",
+   "options": ["noodles", "noodle", "a noodles"],
+   "answer": "noodles",
+   "explanation": "I want some noodles. 意思是“我想要一些面条”。考点：两个及以上要用名词复数：two hamburgers，some noodles。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 两个及以上要用名词复数：two hamburgers，some noodles。"
+   }
+  },
+  {
+   "id": "g6t2-gr-011",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Can I help ___?",
+   "options": ["your", "yours", "you"],
+   "answer": "you",
+   "explanation": "Can I help you? 意思是“我能帮你吗？”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-012",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "That will ___ twelve dollars.",
+   "options": ["is", "are", "be"],
+   "answer": "be",
+   "explanation": "That will be twelve dollars. 意思是“一共十二美元”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-013",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "What does she want ___ drink?",
+   "options": ["for", "to", "of"],
+   "answer": "to",
+   "explanation": "What does she want to drink? 意思是“她想喝什么？”。考点：want to 后面跟动词原形：want to eat，want to drink。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "want to do",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · want to do",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · want to 后面跟动词原形：want to eat，want to drink。"
+   }
+  },
+  {
+   "id": "g6t2-gr-014",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Anything ___?",
+   "options": ["else", "another", "others"],
+   "answer": "else",
+   "explanation": "Anything else? 意思是“还要别的吗？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-015",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Enjoy ___ meal!",
+   "options": ["your", "you", "yours"],
+   "answer": "your",
+   "explanation": "Enjoy your meal! 意思是“用餐愉快！”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-016",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "Be ___! The soup is hot.",
+   "options": ["care", "carefully", "careful"],
+   "answer": "careful",
+   "explanation": "Be careful! The soup is hot. 意思是“小心！汤很烫”。考点：形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud."
+   }
+  },
+  {
+   "id": "g6t2-gr-017",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "My brother ___ want any milk.",
+   "options": ["don't", "doesn't", "isn't"],
+   "answer": "doesn't",
+   "explanation": "My brother doesn't want any milk. 意思是“我弟弟不想要牛奶”。考点：一般现在时的问句和否定句：I、you、we、they 用 do / don't，he、she、it 用 does / doesn't。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "do / does",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · do / does",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 一般现在时的问句和否定句：I、you、we、they 用 do / don't，he、she、it 用 does / doesn't。"
+   }
+  },
+  {
+   "id": "g6t2-gr-018",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "These hamburgers ___ for you.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "These hamburgers are for you. 意思是“这些汉堡包是给你的”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-019",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "I want a hamburger ___ a cola.",
+   "options": ["and", "of", "to"],
+   "answer": "and",
+   "explanation": "I want a hamburger and a cola. 意思是“我想要一个汉堡包和一杯可乐”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-020",
+   "unit": "M1",
+   "category": "choice",
+   "prompt": "___ do you want to eat? Noodles, please.",
+   "options": ["Where", "Who", "What"],
+   "answer": "What",
+   "explanation": "What do you want to eat? Noodles, please. 意思是“你想吃什么？请给我面条”。考点：What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 1 I want a hot dog, please. / What do you want to eat?",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 1 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Module 1 I want a hot dog, please. / What do you want to eat? · What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。"
+   }
+  },
+  {
+   "id": "g6t2-gr-021",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "When ___ we going to eat?",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "When are we going to eat? 意思是“我们什么时候吃饭？”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-022",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "We are going ___ have a picnic.",
+   "options": ["for", "to", "at"],
+   "answer": "to",
+   "explanation": "We are going to have a picnic. 意思是“我们打算去野餐”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-023",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It ___ snow in Harbin tomorrow.",
+   "options": ["will", "is", "was"],
+   "answer": "will",
+   "explanation": "It will snow in Harbin tomorrow. 意思是“明天哈尔滨会下雪”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-024",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It will ___ windy in Beijing.",
+   "options": ["be", "is", "are"],
+   "answer": "be",
+   "explanation": "It will be windy in Beijing. 意思是“北京将会刮风”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-025",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It's going to ___.",
+   "options": ["rains", "raining", "rain"],
+   "answer": "rain",
+   "explanation": "It's going to rain. 意思是“要下雨了”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-026",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "I'm going to ___ my grandma tomorrow.",
+   "options": ["visits", "visit", "visited"],
+   "answer": "visit",
+   "explanation": "I'm going to visit my grandma tomorrow. 意思是“我明天打算去看望我奶奶”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-027",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "___ will the weather be like tomorrow?",
+   "options": ["Where", "What", "Who"],
+   "answer": "What",
+   "explanation": "What will the weather be like tomorrow? 意思是“明天天气会怎么样？”。考点：What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。"
+   }
+  },
+  {
+   "id": "g6t2-gr-028",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "That cloud looks ___ a duck.",
+   "options": ["like", "at", "as"],
+   "answer": "like",
+   "explanation": "That cloud looks like a duck. 意思是“那朵云看起来像一只鸭子”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-029",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Look ___ the ducks!",
+   "options": ["on", "to", "at"],
+   "answer": "at",
+   "explanation": "Look at the ducks! 意思是“看那些鸭子！”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-030",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "There ___ lots of clouds in the sky.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "There are lots of clouds in the sky. 意思是“天上有很多云”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-031",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Hurry ___! It's going to rain.",
+   "options": ["on", "up", "in"],
+   "answer": "up",
+   "explanation": "Hurry up! It's going to rain. 意思是“快点！要下雨了”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-032",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Will it rain tomorrow? Yes, it ___.",
+   "options": ["will", "is", "does"],
+   "answer": "will",
+   "explanation": "Will it rain tomorrow? Yes, it will. 意思是“明天会下雨吗？是的，会下”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-033",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "Will it be hot tomorrow? No, it ___.",
+   "options": ["won't", "isn't", "doesn't"],
+   "answer": "won't",
+   "explanation": "Will it be hot tomorrow? No, it won't. 意思是“明天会热吗？不，不会”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-034",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "She ___ going to fly a kite.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "She is going to fly a kite. 意思是“她打算去放风筝”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-035",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It ___ rain tomorrow. It will be sunny.",
+   "options": ["doesn't", "won't", "isn't"],
+   "answer": "won't",
+   "explanation": "It won't rain tomorrow. It will be sunny. 意思是“明天不会下雨，会是晴天”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-036",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "We're going to eat ___ one o'clock.",
+   "options": ["in", "at", "on"],
+   "answer": "at",
+   "explanation": "We're going to eat at one o'clock. 意思是“我们打算一点钟吃饭”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-037",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It will be sunny ___ Shanghai.",
+   "options": ["in", "on", "at"],
+   "answer": "in",
+   "explanation": "It will be sunny in Shanghai. 意思是“上海将会是晴天”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-038",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It's going to be ___ tomorrow.",
+   "options": ["sun", "suns", "sunny"],
+   "answer": "sunny",
+   "explanation": "It's going to be sunny tomorrow. 意思是“明天将是晴天”。考点：形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · 形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud."
+   }
+  },
+  {
+   "id": "g6t2-gr-039",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "___ are you going to do tomorrow?",
+   "options": ["When", "Where", "What"],
+   "answer": "What",
+   "explanation": "What are you going to do tomorrow? 意思是“你明天打算做什么？”。考点：What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。"
+   }
+  },
+  {
+   "id": "g6t2-gr-040",
+   "unit": "M2",
+   "category": "choice",
+   "prompt": "It ___ cold yesterday, but it will be warm tomorrow.",
+   "options": ["is", "was", "will"],
+   "answer": "was",
+   "explanation": "It was cold yesterday, but it will be warm tomorrow. 意思是“昨天很冷，但明天会暖和”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 2 When are we going to eat? / It will snow in Harbin.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 2 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 2 When are we going to eat? / It will snow in Harbin. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-041",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "The sun is ___.",
+   "options": ["shining", "shine", "shines"],
+   "answer": "shining",
+   "explanation": "The sun is shining. 意思是“太阳正照耀着”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-042",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "The birds ___ singing.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "The birds are singing. 意思是“鸟儿们在唱歌”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-043",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "The cows are ___ water.",
+   "options": ["drink", "drinks", "drinking"],
+   "answer": "drinking",
+   "explanation": "The cows are drinking water. 意思是“奶牛们在喝水”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-044",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "A little boy ___ crying.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "A little boy is crying. 意思是“一个小男孩在哭”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-045",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Look! The children are ___ in the park.",
+   "options": ["runing", "running", "run"],
+   "answer": "running",
+   "explanation": "Look! The children are running in the park. 意思是“看！孩子们在公园里跑”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-046",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "The wind ___ blowing.",
+   "options": ["is", "are", "be"],
+   "answer": "is",
+   "explanation": "The wind is blowing. 意思是“风在吹”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-047",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Everyone ___ happy.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "Everyone is happy. 意思是“大家都很开心”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-048",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "What ___ the cows doing?",
+   "options": ["is", "do", "are"],
+   "answer": "are",
+   "explanation": "What are the cows doing? 意思是“奶牛们在做什么？”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-049",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "What is the girl ___?",
+   "options": ["do", "doing", "does"],
+   "answer": "doing",
+   "explanation": "What is the girl doing? 意思是“那个女孩在做什么？”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-050",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "They're ___ kites.",
+   "options": ["flying", "fly", "flies"],
+   "answer": "flying",
+   "explanation": "They're flying kites. 意思是“他们在放风筝”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-051",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Here's a photo ___ my family.",
+   "options": ["of", "to", "at"],
+   "answer": "of",
+   "explanation": "Here's a photo of my family. 意思是“这是我家人的一张照片”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-052",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "The man is ___ on a chair.",
+   "options": ["siting", "sit", "sitting"],
+   "answer": "sitting",
+   "explanation": "The man is sitting on a chair. 意思是“那个男人坐在椅子上”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-053",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Are the ducks swimming? Yes, they ___.",
+   "options": ["do", "are", "is"],
+   "answer": "are",
+   "explanation": "Are the ducks swimming? Yes, they are. 意思是“鸭子们在游泳吗？是的，在游”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-054",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Is the rabbit eating? No, it ___.",
+   "options": ["doesn't", "isn't", "aren't"],
+   "answer": "isn't",
+   "explanation": "Is the rabbit eating? No, it isn't. 意思是“兔子在吃东西吗？不，没有”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-055",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Amy is ___ a photo.",
+   "options": ["taking", "take", "takes"],
+   "answer": "taking",
+   "explanation": "Amy is taking a photo. 意思是“埃米在拍照”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-056",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Two horses ___ eating grass.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "Two horses are eating grass. 意思是“两匹马在吃草”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-057",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "We ___ having a picnic now.",
+   "options": ["is", "am", "are"],
+   "answer": "are",
+   "explanation": "We are having a picnic now. 意思是“我们现在正在野餐”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-058",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Many sheep ___ eating grass on the hill.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "Many sheep are eating grass on the hill. 意思是“许多绵羊在山坡上吃草”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-059",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "Look ___ the photo.",
+   "options": ["at", "of", "on"],
+   "answer": "at",
+   "explanation": "Look at the photo. 意思是“看这张照片”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-060",
+   "unit": "M3",
+   "category": "choice",
+   "prompt": "It's ___ now. Take your umbrella.",
+   "options": ["raining", "rain", "rains"],
+   "answer": "raining",
+   "explanation": "It's raining now. Take your umbrella. 意思是“现在正在下雨，带上你的伞”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 3 The sun is shining. / The cows are drinking water.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 3 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 3 The sun is shining. / The cows are drinking water. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-061",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "The balloons are flying ___!",
+   "options": ["way", "for", "away"],
+   "answer": "away",
+   "explanation": "The balloons are flying away! 意思是“气球飞走了！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-062",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "The apples are falling ___ the stairs.",
+   "options": ["at", "down", "of"],
+   "answer": "down",
+   "explanation": "The apples are falling down the stairs. 意思是“苹果正滚下楼梯”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-063",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "What's ___? The apples are falling down!",
+   "options": ["happen", "happening", "happens"],
+   "answer": "happening",
+   "explanation": "What's happening? The apples are falling down! 意思是“发生什么事了？苹果掉下来了！”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-064",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "What ___ mess!",
+   "options": ["a", "an", "the"],
+   "answer": "a",
+   "explanation": "What a mess! 意思是“真是一团糟！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-065",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Who can ___ me?",
+   "options": ["helps", "helping", "help"],
+   "answer": "help",
+   "explanation": "Who can help me? 意思是“谁能帮帮我？”。考点：can、can't 后面跟动词原形；Who can …? 谁能……？",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · can、can't 后面跟动词原形；Who can …? 谁能……？"
+   }
+  },
+  {
+   "id": "g6t2-gr-066",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Look! The balloon ___ flying away.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "Look! The balloon is flying away. 意思是“看！那个气球飞走了”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-067",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "The apples ___ falling down the stairs.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "The apples are falling down the stairs. 意思是“苹果正滚下楼梯”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-068",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "The boy is ___ after the apples.",
+   "options": ["running", "runing", "runs"],
+   "answer": "running",
+   "explanation": "The boy is running after the apples. 意思是“男孩在追苹果”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-069",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Look at the apples! I can catch ___!",
+   "options": ["them", "they", "their"],
+   "answer": "them",
+   "explanation": "Look at the apples! I can catch them! 意思是“看那些苹果！我能接住它们！”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-070",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Let's get ready ___ the party.",
+   "options": ["to", "at", "for"],
+   "answer": "for",
+   "explanation": "Let's get ready for the party. 意思是“我们来为聚会做准备吧”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-071",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "The cat is playing ___ the balloon.",
+   "options": ["and", "with", "at"],
+   "answer": "with",
+   "explanation": "The cat is playing with the balloon. 意思是“猫在玩气球”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-072",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Amy is ___ up a balloon.",
+   "options": ["blow", "blowing", "blows"],
+   "answer": "blowing",
+   "explanation": "Amy is blowing up a balloon. 意思是“埃米在吹气球”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-073",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "There ___ lots of apples on the stairs.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "There are lots of apples on the stairs. 意思是“楼梯上有很多苹果”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-074",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Be careful ___ the stairs!",
+   "options": ["in", "at", "on"],
+   "answer": "on",
+   "explanation": "Be careful on the stairs! 意思是“下楼梯小心！”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-075",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Thank you ___ your help.",
+   "options": ["to", "of", "for"],
+   "answer": "for",
+   "explanation": "Thank you for your help. 意思是“谢谢你的帮助”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-076",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "The bag ___ too heavy.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "The bag is too heavy. 意思是“这个包太重了”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-077",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "What are the boys doing? They ___ playing football.",
+   "options": ["are", "is", "do"],
+   "answer": "are",
+   "explanation": "What are the boys doing? They are playing football. 意思是“男孩们在做什么？他们在踢足球”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-078",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Who ___ help us?",
+   "options": ["can", "is", "are"],
+   "answer": "can",
+   "explanation": "Who can help us? 意思是“谁能帮帮我们？”。考点：can、can't 后面跟动词原形；Who can …? 谁能……？",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · can、can't 后面跟动词原形；Who can …? 谁能……？"
+   }
+  },
+  {
+   "id": "g6t2-gr-079",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "Sam is laughing ___ the funny dog.",
+   "options": ["on", "to", "at"],
+   "answer": "at",
+   "explanation": "Sam is laughing at the funny dog. 意思是“萨姆在笑那只有趣的狗”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-080",
+   "unit": "M4",
+   "category": "choice",
+   "prompt": "The balloons are going higher and ___.",
+   "options": ["high", "higher", "highest"],
+   "answer": "higher",
+   "explanation": "The balloons are going higher and higher. 意思是“气球越飞越高”。考点：两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 4 The balloons are flying away! / The apples are falling down the stairs.",
+    "point": "比较级",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 4 · 比较级",
+    "detailTitle": "查看考点",
+    "detail": "Module 4 The balloons are flying away! / The apples are falling down the stairs. · 两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。"
+   }
+  },
+  {
+   "id": "g6t2-gr-081",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "He's playing the suona, but the phone ___.",
+   "options": ["ring", "rings", "ringing"],
+   "answer": "rings",
+   "explanation": "He's playing the suona, but the phone rings. 意思是“他正在吹唢呐，可是电话响了”。考点：“正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "正在做……可是……",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 正在做……可是……",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · “正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。"
+   }
+  },
+  {
+   "id": "g6t2-gr-082",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "He's riding his bike, but it ___ to rain.",
+   "options": ["starts", "start", "starting"],
+   "answer": "starts",
+   "explanation": "He's riding his bike, but it starts to rain. 意思是“他正在骑自行车，可是开始下雨了”。考点：“正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "正在做……可是……",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 正在做……可是……",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · “正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。"
+   }
+  },
+  {
+   "id": "g6t2-gr-083",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "She is ___ TV, but the lights go out.",
+   "options": ["watch", "watches", "watching"],
+   "answer": "watching",
+   "explanation": "She is watching TV, but the lights go out. 意思是“她正在看电视，可是灯灭了”。考点：“正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "正在做……可是……",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 正在做……可是……",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · “正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。"
+   }
+  },
+  {
+   "id": "g6t2-gr-084",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "It's starting ___ rain.",
+   "options": ["for", "at", "to"],
+   "answer": "to",
+   "explanation": "It's starting to rain. 意思是“开始下雨了”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-085",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "He ___ playing the piano.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "He is playing the piano. 意思是“他在弹钢琴”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-086",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "She is reading, but the lights ___ out.",
+   "options": ["go", "goes", "going"],
+   "answer": "go",
+   "explanation": "She is reading, but the lights go out. 意思是“她正在看书，可是灯灭了”。考点：“正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "正在做……可是……",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 正在做……可是……",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · “正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。"
+   }
+  },
+  {
+   "id": "g6t2-gr-087",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Listen! The phone is ___.",
+   "options": ["ringing", "ring", "rings"],
+   "answer": "ringing",
+   "explanation": "Listen! The phone is ringing. 意思是“听！电话在响”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-088",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "He is playing ___ drums.",
+   "options": ["a", "an", "the"],
+   "answer": "the",
+   "explanation": "He is playing the drums. 意思是“他在打鼓”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-089",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "She plays the piano very ___.",
+   "options": ["good", "well", "nice"],
+   "answer": "well",
+   "explanation": "She plays the piano very well. 意思是“她钢琴弹得很好”。考点：修饰动词用副词：play very well，study harder。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "副词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 副词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 修饰动词用副词：play very well，study harder。"
+   }
+  },
+  {
+   "id": "g6t2-gr-090",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "They are playing football, but it ___ to rain.",
+   "options": ["start", "starts", "starting"],
+   "answer": "starts",
+   "explanation": "They are playing football, but it starts to rain. 意思是“他们正在踢足球，可是开始下雨了”。考点：“正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "正在做……可是……",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 正在做……可是……",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · “正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。"
+   }
+  },
+  {
+   "id": "g6t2-gr-091",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "I am reading a book, but my little sister ___ crying.",
+   "options": ["starts", "start", "starting"],
+   "answer": "starts",
+   "explanation": "I am reading a book, but my little sister starts crying. 意思是“我正在看书，可是我妹妹开始哭了”。考点：“正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "正在做……可是……",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 正在做……可是……",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · “正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。"
+   }
+  },
+  {
+   "id": "g6t2-gr-092",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "He is eating, but the dog ___ on the table.",
+   "options": ["jump", "jumping", "jumps"],
+   "answer": "jumps",
+   "explanation": "He is eating, but the dog jumps on the table. 意思是“他正在吃饭，可是狗跳上了桌子”。考点：“正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "正在做……可是……",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 正在做……可是……",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · “正在做某事 + but + 突然发生的事”：前半句用现在进行时，后半句用一般现在时，主语是第三人称单数时动词加 s。"
+   }
+  },
+  {
+   "id": "g6t2-gr-093",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Mr Li plays the suona ___ the evening.",
+   "options": ["on", "at", "in"],
+   "answer": "in",
+   "explanation": "Mr Li plays the suona in the evening. 意思是“李先生在晚上吹唢呐”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-094",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "He ___ and answers the phone.",
+   "options": ["stop", "stops", "stopping"],
+   "answer": "stops",
+   "explanation": "He stops and answers the phone. 意思是“他停下来接电话”。考点：主语是 he、she、it 或单个的人和物时，一般现在时的动词要加 s 或 es。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 主语是 he、she、it 或单个的人和物时，一般现在时的动词要加 s 或 es。"
+   }
+  },
+  {
+   "id": "g6t2-gr-095",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Where ___ your umbrella?",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "Where is your umbrella? 意思是“你的伞在哪里？”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-096",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Sam is riding ___ bike.",
+   "options": ["his", "he", "him"],
+   "answer": "his",
+   "explanation": "Sam is riding his bike. 意思是“萨姆在骑他的自行车”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-097",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "It's raining. We ___ play outside.",
+   "options": ["isn't", "aren't", "can't"],
+   "answer": "can't",
+   "explanation": "It's raining. We can't play outside. 意思是“下雨了，我们不能在外面玩”。考点：can、can't 后面跟动词原形；Who can …? 谁能……？",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · can、can't 后面跟动词原形；Who can …? 谁能……？"
+   }
+  },
+  {
+   "id": "g6t2-gr-098",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "She ___ the violin every day.",
+   "options": ["play", "plays", "playing"],
+   "answer": "plays",
+   "explanation": "She plays the violin every day. 意思是“她每天拉小提琴”。考点：主语是 he、she、it 或单个的人和物时，一般现在时的动词要加 s 或 es。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "动词第三人称单数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 动词第三人称单数",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 主语是 he、she、it 或单个的人和物时，一般现在时的动词要加 s 或 es。"
+   }
+  },
+  {
+   "id": "g6t2-gr-099",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "Listen! Someone ___ singing.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "Listen! Someone is singing. 意思是“听！有人在唱歌”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-100",
+   "unit": "M5",
+   "category": "choice",
+   "prompt": "The music is very ___.",
+   "options": ["loud", "loudly", "louder"],
+   "answer": "loud",
+   "explanation": "The music is very loud. 意思是“音乐声很大”。考点：形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain.",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 5 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 5 He is playing the suona, but the phone rings. / He's riding his bike, but it starts to rain. · 形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud."
+   }
+  },
+  {
+   "id": "g6t2-gr-101",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "It ___ Daming's birthday yesterday.",
+   "options": ["is", "were", "was"],
+   "answer": "was",
+   "explanation": "It was Daming's birthday yesterday. 意思是“昨天是大明的生日”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-102",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Where ___ you yesterday?",
+   "options": ["was", "are", "were"],
+   "answer": "were",
+   "explanation": "Where were you yesterday? 意思是“你昨天在哪里？”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-103",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "I ___ at home yesterday.",
+   "options": ["were", "was", "am"],
+   "answer": "was",
+   "explanation": "I was at home yesterday. 意思是“我昨天在家”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-104",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "We ___ in the park last Sunday.",
+   "options": ["were", "was", "are"],
+   "answer": "were",
+   "explanation": "We were in the park last Sunday. 意思是“上周日我们在公园里”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-105",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "The name ___ the spaceship is Shenzhou V.",
+   "options": ["of", "to", "at"],
+   "answer": "of",
+   "explanation": "The name of the spaceship is Shenzhou V. 意思是“这艘宇宙飞船的名字是神舟五号”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-106",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "___ you at school yesterday? Yes, I was.",
+   "options": ["Was", "Are", "Were"],
+   "answer": "Were",
+   "explanation": "Were you at school yesterday? Yes, I was. 意思是“你昨天在学校吗？是的，我在”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-107",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Was it sunny yesterday? No, it ___.",
+   "options": ["isn't", "wasn't", "weren't"],
+   "answer": "wasn't",
+   "explanation": "Was it sunny yesterday? No, it wasn't. 意思是“昨天是晴天吗？不，不是”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-108",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "He ___ eleven last year. Now he is twelve.",
+   "options": ["is", "was", "were"],
+   "answer": "was",
+   "explanation": "He was eleven last year. Now he is twelve. 意思是“他去年十一岁，现在十二岁了”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-109",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Yang Liwei was China's ___ astronaut.",
+   "options": ["first", "one", "once"],
+   "answer": "first",
+   "explanation": "Yang Liwei was China's first astronaut. 意思是“杨利伟是中国第一位航天员”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-110",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "This is a model ___ Shenzhou V.",
+   "options": ["for", "in", "of"],
+   "answer": "of",
+   "explanation": "This is a model of Shenzhou V. 意思是“这是神舟五号的模型”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-111",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "There ___ a big cake at the party yesterday.",
+   "options": ["is", "were", "was"],
+   "answer": "was",
+   "explanation": "There was a big cake at the party yesterday. 意思是“昨天的聚会上有一个大蛋糕”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-112",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "There ___ lots of presents at the party yesterday.",
+   "options": ["was", "were", "are"],
+   "answer": "were",
+   "explanation": "There were lots of presents at the party yesterday. 意思是“昨天的聚会上有很多礼物”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-113",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "She ___ ten last year.",
+   "options": ["was", "is", "were"],
+   "answer": "was",
+   "explanation": "She was ten last year. 意思是“她去年十岁”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-114",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Shenzhou V went into space ___ 2003.",
+   "options": ["in", "on", "at"],
+   "answer": "in",
+   "explanation": "Shenzhou V went into space in 2003. 意思是“神舟五号在2003年进入太空”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-115",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "My friends ___ at my birthday party.",
+   "options": ["was", "is", "were"],
+   "answer": "were",
+   "explanation": "My friends were at my birthday party. 意思是“我的朋友们都来参加了我的生日聚会”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-116",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "___ was the weather like yesterday?",
+   "options": ["How", "What", "Who"],
+   "answer": "What",
+   "explanation": "What was the weather like yesterday? 意思是“昨天天气怎么样？”。考点：What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。"
+   }
+  },
+  {
+   "id": "g6t2-gr-117",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "It ___ rainy last Monday.",
+   "options": ["is", "was", "were"],
+   "answer": "was",
+   "explanation": "It was rainy last Monday. 意思是“上周一下雨了”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-118",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Were they happy? Yes, they ___.",
+   "options": ["were", "was", "are"],
+   "answer": "were",
+   "explanation": "Were they happy? Yes, they were. 意思是“他们开心吗？是的，很开心”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-119",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "Daming ___ a big birthday party yesterday.",
+   "options": ["has", "have", "had"],
+   "answer": "had",
+   "explanation": "Daming had a big birthday party yesterday. 意思是“大明昨天开了一个盛大的生日聚会”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-120",
+   "unit": "M6",
+   "category": "choice",
+   "prompt": "It was ___ birthday yesterday.",
+   "options": ["I", "me", "my"],
+   "answer": "my",
+   "explanation": "It was my birthday yesterday. 意思是“昨天是我的生日”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V.",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 6 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 6 It was Daming's birthday yesterday. / The name of the spaceship is Shenzhou V. · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-121",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "He ___ about twenty-one hours in space in 2003.",
+   "options": ["spend", "spent", "spends"],
+   "answer": "spent",
+   "explanation": "He spent about twenty-one hours in space in 2003. 意思是“2003年，他在太空中度过了大约二十一个小时”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-122",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Last year he ___ a video about space.",
+   "options": ["made", "make", "makes"],
+   "answer": "made",
+   "explanation": "Last year he made a video about space. 意思是“去年他拍了一段关于太空的视频”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-123",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She couldn't see ___ hear.",
+   "options": ["or", "and", "but"],
+   "answer": "or",
+   "explanation": "She couldn't see or hear. 意思是“她看不见也听不见”。考点：could 是 can 的过去式，couldn't = could not，后面跟动词原形。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "could / couldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · could / couldn't",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · could 是 can 的过去式，couldn't = could not，后面跟动词原形。"
+   }
+  },
+  {
+   "id": "g6t2-gr-124",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She was ill. After that, she ___ see or hear.",
+   "options": ["can't", "doesn't", "couldn't"],
+   "answer": "couldn't",
+   "explanation": "She was ill. After that, she couldn't see or hear. 意思是“她生了病，从那以后她就看不见也听不见了”。考点：could 是 can 的过去式，couldn't = could not，后面跟动词原形。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "could / couldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · could / couldn't",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · could 是 can 的过去式，couldn't = could not，后面跟动词原形。"
+   }
+  },
+  {
+   "id": "g6t2-gr-125",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "He flew around the Earth fourteen ___.",
+   "options": ["time", "times", "timing"],
+   "answer": "times",
+   "explanation": "He flew around the Earth fourteen times. 意思是“他绕地球飞行了十四圈”。考点：两个及以上要用名词复数：two hamburgers，some noodles。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 两个及以上要用名词复数：two hamburgers，some noodles。"
+   }
+  },
+  {
+   "id": "g6t2-gr-126",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Helen learned ___ read and write.",
+   "options": ["for", "to", "at"],
+   "answer": "to",
+   "explanation": "Helen learned to read and write. 意思是“海伦学会了读和写”。考点：want to 后面跟动词原形：want to eat，want to drink。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "want to do",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · want to do",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · want to 后面跟动词原形：want to eat，want to drink。"
+   }
+  },
+  {
+   "id": "g6t2-gr-127",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She ___ many books when she grew up.",
+   "options": ["wrote", "write", "writes"],
+   "answer": "wrote",
+   "explanation": "She wrote many books when she grew up. 意思是“她长大后写了很多书”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-128",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Could you swim when you were five? No, I ___.",
+   "options": ["can't", "don't", "couldn't"],
+   "answer": "couldn't",
+   "explanation": "Could you swim when you were five? No, I couldn't. 意思是“你五岁时会游泳吗？不，我不会”。考点：could 是 can 的过去式，couldn't = could not，后面跟动词原形。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "could / couldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · could / couldn't",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · could 是 can 的过去式，couldn't = could not，后面跟动词原形。"
+   }
+  },
+  {
+   "id": "g6t2-gr-129",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "I ___ ride a bike when I was six.",
+   "options": ["can", "does", "could"],
+   "answer": "could",
+   "explanation": "I could ride a bike when I was six. 意思是“我六岁时就会骑自行车了”。考点：could 是 can 的过去式，couldn't = could not，后面跟动词原形。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "could / couldn't",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · could / couldn't",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · could 是 can 的过去式，couldn't = could not，后面跟动词原形。"
+   }
+  },
+  {
+   "id": "g6t2-gr-130",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "He came back ___ Earth the next day.",
+   "options": ["at", "to", "in"],
+   "answer": "to",
+   "explanation": "He came back to Earth the next day. 意思是“第二天他回到了地球”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-131",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "He spent about twenty-one ___ in space.",
+   "options": ["hours", "hour", "an hour"],
+   "answer": "hours",
+   "explanation": "He spent about twenty-one hours in space. 意思是“他在太空中度过了大约二十一个小时”。考点：两个及以上要用名词复数：two hamburgers，some noodles。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 两个及以上要用名词复数：two hamburgers，some noodles。"
+   }
+  },
+  {
+   "id": "g6t2-gr-132",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Yang Liwei ___ into space in 2003.",
+   "options": ["went", "go", "goes"],
+   "answer": "went",
+   "explanation": "Yang Liwei went into space in 2003. 意思是“杨利伟在2003年进入太空”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-133",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Yesterday I ___ a lot of photos.",
+   "options": ["take", "takes", "took"],
+   "answer": "took",
+   "explanation": "Yesterday I took a lot of photos. 意思是“昨天我拍了很多照片”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-134",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She learned to read ___ her hands.",
+   "options": ["by", "with", "on"],
+   "answer": "with",
+   "explanation": "She learned to read with her hands. 意思是“她学会了用手读书”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-135",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "In space, he ___ Chinese food.",
+   "options": ["eat", "ate", "eats"],
+   "answer": "ate",
+   "explanation": "In space, he ate Chinese food. 意思是“在太空中，他吃了中国菜”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-136",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "It was a great day ___ China.",
+   "options": ["for", "of", "at"],
+   "answer": "for",
+   "explanation": "It was a great day for China. 意思是“那是中国的一个伟大日子”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-137",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Did he come back safely? Yes, he ___.",
+   "options": ["was", "does", "did"],
+   "answer": "did",
+   "explanation": "Did he come back safely? Yes, he did. 意思是“他安全返回了吗？是的”。考点：过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "一般过去时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 一般过去时",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 过去发生的事用动词过去式：spend → spent，make → made，fly → flew，go → went，write → wrote，take → took，eat → ate。"
+   }
+  },
+  {
+   "id": "g6t2-gr-138",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "___ could she read? With her hands.",
+   "options": ["What", "Who", "How"],
+   "answer": "How",
+   "explanation": "How could she read? With her hands. 意思是“她是怎样读书的？用她的手”。考点：What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。"
+   }
+  },
+  {
+   "id": "g6t2-gr-139",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "Helen Keller ___ a great woman.",
+   "options": ["were", "was", "be"],
+   "answer": "was",
+   "explanation": "Helen Keller was a great woman. 意思是“海伦·凯勒是一位伟大的女性”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-140",
+   "unit": "M7",
+   "category": "choice",
+   "prompt": "She couldn't hear, ___ she learned to speak.",
+   "options": ["but", "so", "or"],
+   "answer": "but",
+   "explanation": "She couldn't hear, but she learned to speak. 意思是“她听不见，但是她学会了说话”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 7 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 7 He spent about twenty-one hours in space. / She couldn't see or hear. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-141",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why ___ you have cups on your heads?",
+   "options": ["do", "are", "does"],
+   "answer": "do",
+   "explanation": "Why do you have cups on your heads? 意思是“你们为什么头上顶着杯子？”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-142",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why ___ you wearing a hat?",
+   "options": ["do", "is", "are"],
+   "answer": "are",
+   "explanation": "Why are you wearing a hat? 意思是“你为什么戴着帽子？”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-143",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why are you wearing a hat? ___ it's sunny.",
+   "options": ["Why", "Because", "What"],
+   "answer": "Because",
+   "explanation": "Why are you wearing a hat? Because it's sunny. 意思是“你为什么戴着帽子？因为天气晴朗”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-144",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why ___ she have a cup on her head?",
+   "options": ["do", "does", "is"],
+   "answer": "does",
+   "explanation": "Why does she have a cup on her head? 意思是“她为什么头上顶着一个杯子？”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-145",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why is he ___ a coat?",
+   "options": ["wearing", "wear", "wears"],
+   "answer": "wearing",
+   "explanation": "Why is he wearing a coat? 意思是“他为什么穿着外套？”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-146",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "We have cups on our ___.",
+   "options": ["head", "a head", "heads"],
+   "answer": "heads",
+   "explanation": "We have cups on our heads. 意思是“我们头上顶着杯子”。考点：两个及以上要用名词复数：two hamburgers，some noodles。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 两个及以上要用名词复数：two hamburgers，some noodles。"
+   }
+  },
+  {
+   "id": "g6t2-gr-147",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "___ are you laughing? Because the game is funny.",
+   "options": ["What", "Who", "Why"],
+   "answer": "Why",
+   "explanation": "Why are you laughing? Because the game is funny. 意思是“你为什么笑？因为游戏很好笑”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-148",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why is she ___? Because she lost her kite.",
+   "options": ["cry", "crying", "cries"],
+   "answer": "crying",
+   "explanation": "Why is she crying? Because she lost her kite. 意思是“她为什么哭？因为她的风筝丢了”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-149",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "He has a cup on ___ head.",
+   "options": ["his", "he", "him"],
+   "answer": "his",
+   "explanation": "He has a cup on his head. 意思是“他头上顶着一个杯子”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-150",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "I'm wearing a hat ___ it's sunny.",
+   "options": ["because", "why", "what"],
+   "answer": "because",
+   "explanation": "I'm wearing a hat because it's sunny. 意思是“我戴着帽子，因为天气晴朗”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-151",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why ___ he late yesterday? Because he missed the bus.",
+   "options": ["were", "did", "was"],
+   "answer": "was",
+   "explanation": "Why was he late yesterday? Because he missed the bus. 意思是“他昨天为什么迟到？因为他没赶上公交车”。考点：一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "was / were",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · was / were",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 一般过去时：I、he、she、it 用 was，you、we、they 用 were；yesterday、last year 是过去时的标志。"
+   }
+  },
+  {
+   "id": "g6t2-gr-152",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why do you ___ football? Because it's fun.",
+   "options": ["likes", "like", "liking"],
+   "answer": "like",
+   "explanation": "Why do you like football? Because it's fun. 意思是“你为什么喜欢足球？因为它很有趣”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-153",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why ___ Sam like science? Because it's interesting.",
+   "options": ["do", "does", "is"],
+   "answer": "does",
+   "explanation": "Why does Sam like science? Because it's interesting. 意思是“萨姆为什么喜欢科学？因为它很有趣”。考点：Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "Why … ? Because …",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · Why … ? Because …",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · Why 问原因，回答用 Because …；Why do/does + 动词原形，Why am/is/are + 动词-ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-154",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "They are ___ a game.",
+   "options": ["playing", "play", "plays"],
+   "answer": "playing",
+   "explanation": "They are playing a game. 意思是“他们在玩游戏”。考点：现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "现在进行时",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 现在进行时",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 现在进行时：am / is / are + 动词-ing。shine 去 e 加 ing（shining），run、sit、swim 双写末尾字母再加 ing。"
+   }
+  },
+  {
+   "id": "g6t2-gr-155",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Why are you so ___? Because I'm going to the zoo.",
+   "options": ["happily", "happiness", "happy"],
+   "answer": "happy",
+   "explanation": "Why are you so happy? Because I'm going to the zoo. 意思是“你为什么这么开心？因为我要去动物园”。考点：形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud."
+   }
+  },
+  {
+   "id": "g6t2-gr-156",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "We can't ___ our hands in this game.",
+   "options": ["uses", "using", "use"],
+   "answer": "use",
+   "explanation": "We can't use our hands in this game. 意思是“这个游戏里我们不能用手”。考点：can、can't 后面跟动词原形；Who can …? 谁能……？",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · can、can't 后面跟动词原形；Who can …? 谁能……？"
+   }
+  },
+  {
+   "id": "g6t2-gr-157",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "Don't ___ the cup!",
+   "options": ["drops", "drop", "dropping"],
+   "answer": "drop",
+   "explanation": "Don't drop the cup! 意思是“别让杯子掉下来！”。考点：祈使句用动词原形开头；否定在前面加 Don't。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 祈使句用动词原形开头；否定在前面加 Don't。"
+   }
+  },
+  {
+   "id": "g6t2-gr-158",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "My mum is wearing ___ sunglasses.",
+   "options": ["her", "she", "hers"],
+   "answer": "her",
+   "explanation": "My mum is wearing her sunglasses. 意思是“我妈妈戴着她的太阳镜”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-159",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "It's cold. Put ___ your coat.",
+   "options": ["on", "in", "at"],
+   "answer": "on",
+   "explanation": "It's cold. Put on your coat. 意思是“天冷了，穿上你的外套”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-160",
+   "unit": "M8",
+   "category": "choice",
+   "prompt": "This game is very ___.",
+   "options": ["laugh", "happily", "funny"],
+   "answer": "funny",
+   "explanation": "This game is very funny. 意思是“这个游戏很好笑”。考点：形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat?",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 8 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 8 Why do you have cups on your heads? / Why are you wearing a hat? · 形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud."
+   }
+  },
+  {
+   "id": "g6t2-gr-161",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Best wishes ___ you!",
+   "options": ["of", "to", "at"],
+   "answer": "to",
+   "explanation": "Best wishes to you! 意思是“祝你一切顺利！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-162",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Wishing you happiness ___ day.",
+   "options": ["all", "every", "many"],
+   "answer": "every",
+   "explanation": "Wishing you happiness every day. 意思是“祝你每天幸福”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-163",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "I ___ miss you.",
+   "options": ["will", "am", "was"],
+   "answer": "will",
+   "explanation": "I will miss you. 意思是“我会想念你的”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-164",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We ___ remember you forever.",
+   "options": ["are", "is", "will"],
+   "answer": "will",
+   "explanation": "We will remember you forever. 意思是“我们会永远记得你”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-165",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Thank you ___ your help.",
+   "options": ["to", "of", "for"],
+   "answer": "for",
+   "explanation": "Thank you for your help. 意思是“谢谢你的帮助”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-166",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Thank you for ___ me.",
+   "options": ["help", "helping", "helps"],
+   "answer": "helping",
+   "explanation": "Thank you for helping me. 意思是“谢谢你帮助我”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-167",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Good ___ in your new school!",
+   "options": ["luck", "lucky", "luckily"],
+   "answer": "luck",
+   "explanation": "Good luck in your new school! 意思是“祝你在新学校好运！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-168",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "You ___ always kind to us.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "You are always kind to us. 意思是“你总是对我们很好”。考点：I 用 am，单数用 is，复数和 you、we、they 用 are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · I 用 am，单数用 is，复数和 you、we、they 用 are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-169",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "This card is ___ you.",
+   "options": ["of", "at", "for"],
+   "answer": "for",
+   "explanation": "This card is for you. 意思是“这张卡片是给你的”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-170",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "What are you going ___ write?",
+   "options": ["for", "to", "at"],
+   "answer": "to",
+   "explanation": "What are you going to write? 意思是“你打算写什么？”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-171",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "I hope ___ will be happy.",
+   "options": ["your", "you", "yours"],
+   "answer": "you",
+   "explanation": "I hope you will be happy. 意思是“我希望你会快乐”。考点：人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 人称代词作宾语用 me、you、him、her、us、them；表示“……的”用 my、your、his、her、our、their。"
+   }
+  },
+  {
+   "id": "g6t2-gr-172",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We were classmates ___ six years.",
+   "options": ["for", "in", "at"],
+   "answer": "for",
+   "explanation": "We were classmates for six years. 意思是“我们做了六年的同学”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-173",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "She is kind and ___.",
+   "options": ["help", "helps", "helpful"],
+   "answer": "helpful",
+   "explanation": "She is kind and helpful. 意思是“她善良又乐于助人”。考点：形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud."
+   }
+  },
+  {
+   "id": "g6t2-gr-174",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Will you write ___ me?",
+   "options": ["for", "at", "to"],
+   "answer": "to",
+   "explanation": "Will you write to me? 意思是“你会给我写信吗？”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-175",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "I'll ___ you an email.",
+   "options": ["sends", "send", "sending"],
+   "answer": "send",
+   "explanation": "I'll send you an email. 意思是“我会给你发电子邮件”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-176",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "These are photos ___ our class.",
+   "options": ["of", "at", "in"],
+   "answer": "of",
+   "explanation": "These are photos of our class. 意思是“这些是我们班的照片”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-177",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We will never ___ you.",
+   "options": ["forget", "forgets", "forgot"],
+   "answer": "forget",
+   "explanation": "We will never forget you. 意思是“我们永远不会忘记你”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-178",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "You are the ___ teacher in the world.",
+   "options": ["good", "better", "best"],
+   "answer": "best",
+   "explanation": "You are the best teacher in the world. 意思是“您是世界上最好的老师”。考点：两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "比较级",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 比较级",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。"
+   }
+  },
+  {
+   "id": "g6t2-gr-179",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "We had a lot of fun ___ school.",
+   "options": ["on", "at", "for"],
+   "answer": "at",
+   "explanation": "We had a lot of fun at school. 意思是“我们在学校里过得很开心”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-180",
+   "unit": "M9",
+   "category": "choice",
+   "prompt": "Let's ___ a photo together.",
+   "options": ["takes", "take", "taking"],
+   "answer": "take",
+   "explanation": "Let's take a photo together. 意思是“我们一起拍张照片吧”。考点：祈使句用动词原形开头；否定在前面加 Don't。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 9 Best wishes to you! / Wishing you happiness every day.",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 9 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Module 9 Best wishes to you! / Wishing you happiness every day. · 祈使句用动词原形开头；否定在前面加 Don't。"
+   }
+  },
+  {
+   "id": "g6t2-gr-181",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We're going to ___ schools.",
+   "options": ["different", "difference", "differently"],
+   "answer": "different",
+   "explanation": "We're going to different schools. 意思是“我们要去不同的学校了”。考点：形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 形容词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 形容词修饰名词或放在 be 动词后面：It's sunny. Be careful! The music is loud."
+   }
+  },
+  {
+   "id": "g6t2-gr-182",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "What are you going to ___?",
+   "options": ["studies", "studying", "study"],
+   "answer": "study",
+   "explanation": "What are you going to study? 意思是“你打算学习什么？”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-183",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I'm going ___ study science.",
+   "options": ["for", "at", "to"],
+   "answer": "to",
+   "explanation": "I'm going to study science. 意思是“我打算学习科学”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-184",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "She ___ going to go to middle school.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "She is going to go to middle school. 意思是“她要去上中学了”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-185",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We ___ going to make new friends.",
+   "options": ["are", "is", "am"],
+   "answer": "are",
+   "explanation": "We are going to make new friends. 意思是“我们会交到新朋友”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-186",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "___ are you going to study? History.",
+   "options": ["What", "Where", "When"],
+   "answer": "What",
+   "explanation": "What are you going to study? History. 意思是“你打算学什么？历史”。考点：What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · What 问什么，When 问时间，Where 问地点，Who 问人，Why 问原因，How 问方式。"
+   }
+  },
+  {
+   "id": "g6t2-gr-187",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "He's going to go ___ a new school.",
+   "options": ["in", "at", "to"],
+   "answer": "to",
+   "explanation": "He's going to go to a new school. 意思是“他要去一所新学校了”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-188",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Which school ___ you going to go to?",
+   "options": ["do", "are", "is"],
+   "answer": "are",
+   "explanation": "Which school are you going to go to? 意思是“你打算去哪所学校？”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-189",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I want to be ___ doctor.",
+   "options": ["an", "a", "two"],
+   "answer": "a",
+   "explanation": "I want to be a doctor. 意思是“我想成为一名医生”。考点：辅音音素开头的词前用 a，元音音素开头的词前用 an：a hot dog，an ice cream。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "a 和 an",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · a 和 an",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 辅音音素开头的词前用 a，元音音素开头的词前用 an：a hot dog，an ice cream。"
+   }
+  },
+  {
+   "id": "g6t2-gr-190",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I'm going to study ___ than before.",
+   "options": ["harder", "hard", "hardest"],
+   "answer": "harder",
+   "explanation": "I'm going to study harder than before. 意思是“我打算比以前更努力地学习”。考点：两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "比较级",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 比较级",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。"
+   }
+  },
+  {
+   "id": "g6t2-gr-191",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "My new school is ___ than my old school.",
+   "options": ["big", "biggest", "bigger"],
+   "answer": "bigger",
+   "explanation": "My new school is bigger than my old school. 意思是“我的新学校比旧学校大”。考点：两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "比较级",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 比较级",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 两者比较用形容词比较级，后面常跟 than：bigger than；higher and higher 越来越高。"
+   }
+  },
+  {
+   "id": "g6t2-gr-192",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Are you going to study history? Yes, I ___.",
+   "options": ["do", "is", "am"],
+   "answer": "am",
+   "explanation": "Are you going to study history? Yes, I am. 意思是“你打算学历史吗？是的”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-193",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We will ___ each other.",
+   "options": ["misses", "miss", "missing"],
+   "answer": "miss",
+   "explanation": "We will miss each other. 意思是“我们会想念彼此的”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-194",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "There ___ be many new subjects.",
+   "options": ["will", "is", "are"],
+   "answer": "will",
+   "explanation": "There will be many new subjects. 意思是“将会有很多新科目”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-195",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Simon is going to ___ back to the US.",
+   "options": ["go", "goes", "going"],
+   "answer": "go",
+   "explanation": "Simon is going to go back to the US. 意思是“西蒙要回美国了”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-196",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "I'm going to learn ___ computers.",
+   "options": ["at", "to", "about"],
+   "answer": "about",
+   "explanation": "I'm going to learn about computers. 意思是“我打算学习电脑知识”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  },
+  {
+   "id": "g6t2-gr-197",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We are good friends. We will ___ friends forever.",
+   "options": ["are", "be", "is"],
+   "answer": "be",
+   "explanation": "We are good friends. We will be friends forever. 意思是“我们是好朋友，我们会永远是朋友”。考点：will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't.",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "will",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · will",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · will + 动词原形 表示将来；否定是 won't；问句 Will …? 回答 Yes, … will. / No, … won't."
+   }
+  },
+  {
+   "id": "g6t2-gr-198",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "___ you going to study maths?",
+   "options": ["Do", "Are", "Is"],
+   "answer": "Are",
+   "explanation": "Are you going to study maths? 意思是“你打算学数学吗？”。考点：be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "be going to",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · be going to",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · be going to + 动词原形 表示打算或将要做某事，be 要随主语变成 am / is / are。"
+   }
+  },
+  {
+   "id": "g6t2-gr-199",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "Maths is my favourite ___.",
+   "options": ["subject", "subjects", "a subject"],
+   "answer": "subject",
+   "explanation": "Maths is my favourite subject. 意思是“数学是我最喜欢的科目”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g6t2-gr-200",
+   "unit": "M10",
+   "category": "choice",
+   "prompt": "We'll be in middle school ___ September.",
+   "options": ["on", "at", "in"],
+   "answer": "in",
+   "explanation": "We'll be in middle school in September. 意思是“九月我们就上中学了”。考点：介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。",
+   "source": {
+    "book": "六年级下册英语（单元知识点）",
+    "unit": "Module 10 We're going to different schools. / What are you going to study?",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Module 10 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Module 10 We're going to different schools. / What are you going to study? · 介词要和后面的词搭配：at + 钟点，in + 年份/城市，on the stairs，look at，look like。"
+   }
+  }
+ ]
+}

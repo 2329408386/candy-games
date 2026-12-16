@@ -1,0 +1,380 @@
+# 情景选择PK·四上题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g4t1-scene.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据四年级上册（外研版三起 2025 秋新教材）各单元核心单词和句型自编，非教材原题。
+- 情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g4t1-sc-001：你想问朋友最喜欢什么运动，你说：（图：男孩、问号、足球、篮球） 选项：What's your favourite sport? / What's your name? / What time is it? 答案：**What's your favourite sport?**
+  - 解析：What's your favourite sport? 意思是“你最喜欢的运动是什么？”。考点：询问对方最喜欢的运动用 What's your favourite sport?　来源：Unit 1 · 情景交际
+- g4t1-sc-002：朋友问 What's your favourite sport? 你最喜欢乒乓球，你回答：（图：乒乓球） 选项：I'm nine. / I love ping-pong. / It's a ball. 答案：**I love ping-pong.**
+  - 解析：I love ping-pong. 意思是“我喜欢乒乓球。”。考点：回答最喜欢的运动用 I love … 或 My favourite sport is …　来源：Unit 1 · 情景交际
+- g4t1-sc-003：你想知道同学能不能跳得高，你问：（图：向上跳） 选项：Can you jump far? / Can you jump high? / Do you like milk? 答案：**Can you jump high?**
+  - 解析：Can you jump high? 意思是“你能跳得高吗？”。考点：Can you …? 询问对方能否做某事；jump high 跳得高，jump far 跳得远。　来源：Unit 1 · 情景交际
+- g4t1-sc-004：同学问 Can you swim? 你会游泳，你回答：（图：游泳、点赞） 选项：No, I can't. / Yes, I can. / Yes, I am. 答案：**Yes, I can.**
+  - 解析：Yes, I can. 意思是“是的，我会。”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.　来源：Unit 1 · 情景交际
+- g4t1-sc-005：同学问 Can you play volleyball? 你不会，你回答：（图：排球、叉号） 选项：Yes, I can. / No, I can't. / No, it isn't. 答案：**No, I can't.**
+  - 解析：No, I can't. 意思是“不，我不会。”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.　来源：Unit 1 · 情景交际
+- g4t1-sc-006：你想告诉别人你能跳得很远，你说：（图：跳起、向前箭头） 选项：I can jump high. / I can jump far. / I can run fast. 答案：**I can jump far.**
+  - 解析：I can jump far. 意思是“我能跳得很远。”。考点：jump far 跳得远，jump high 跳得高，run fast 跑得快。　来源：Unit 1 · 情景交际
+- g4t1-sc-007：你想邀请朋友一起打篮球，你说：（图：篮球） 选项：Let's play football. / Let's play basketball. / I like basketball. 答案：**Let's play basketball.**
+  - 解析：Let's play basketball. 意思是“我们一起打篮球吧。”。考点：提出建议用 Let's + 动词原形 …　来源：Unit 1 · 情景交际
+- g4t1-sc-008：朋友比赛前很紧张，你鼓励他说：（图：跑步的人、加油） 选项：Try your best! / Happy birthday! / Goodbye! 答案：**Try your best!**
+  - 解析：Try your best! 意思是“尽你最大的努力！”。考点：鼓励别人用 Try your best!（尽力而为！）　来源：Unit 1 · 情景交际
+- g4t1-sc-009：你跑步摔倒了，但不想放弃，你对自己说：（图：跑步的人、创可贴） 选项：Never give up! / I'm sorry. / Nice to meet you. 答案：**Never give up!**
+  - 解析：Never give up! 意思是“永不放弃！”。考点：never give up 永不放弃。　来源：Unit 1 · 情景交际
+- g4t1-sc-010：看图，他最喜欢什么运动？（图：男孩、足球） 选项：He loves ping-pong. / He loves basketball. / He loves football. 答案：**He loves football.**
+  - 解析：He loves football. 意思是“他喜欢足球。”。考点：football 足球，ping-pong 乒乓球，basketball 篮球。　来源：Unit 1 · 情景交际
+- g4t1-sc-011：看图，她会做什么？（图：女孩、游泳） 选项：She can run. / She can swim. / She can jump. 答案：**She can swim.**
+  - 解析：She can swim. 意思是“她会游泳。”。考点：She can + 动词原形，表示她会做某事。　来源：Unit 1 · 情景交际
+- g4t1-sc-012：看图，选出正确的句子：（图：乒乓球） 选项：I can play volleyball. / I can play basketball. / I can play ping-pong. 答案：**I can play ping-pong.**
+  - 解析：I can play ping-pong. 意思是“我会打乒乓球。”。考点：play + 球类运动：play ping-pong 打乒乓球。　来源：Unit 1 · 情景交际
+- g4t1-sc-013：看图，选出正确的句子：（图：两个小朋友、排球） 选项：We can play volleyball. / We can play football. / We can swim. 答案：**We can play volleyball.**
+  - 解析：We can play volleyball. 意思是“我们会打排球。”。考点：volleyball 排球。　来源：Unit 1 · 情景交际
+- g4t1-sc-014：你想说“我能跑得很快”，你说：（图：跑步、一阵风） 选项：I can't run fast. / I can jump far. / I can run fast. 答案：**I can run fast.**
+  - 解析：I can run fast. 意思是“我能跑得很快。”。考点：can 能，can't 不能；run fast 跑得快。　来源：Unit 1 · 情景交际
+- g4t1-sc-015：你想告诉朋友你不会打乒乓球，你说：（图：乒乓球、叉号） 选项：I can play ping-pong. / I like ping-pong. / I can't play ping-pong. 答案：**I can't play ping-pong.**
+  - 解析：I can't play ping-pong. 意思是“我不会打乒乓球。”。考点：can't = cannot，表示不能、不会。　来源：Unit 1 · 情景交际
+- g4t1-sc-016：别人问 Can he jump high? 图中男孩跳得很高，你回答：（图：男孩跳得很高） 选项：Yes, he can. / Yes, she can. / No, he can't. 答案：**Yes, he can.**
+  - 解析：Yes, he can. 意思是“是的，他能。”。考点：问句用 he，答语也用 he；能就答 Yes, he can.　来源：Unit 1 · 情景交际
+- g4t1-sc-017：别人问 Can she run fast? 图中女孩跑得很慢，你回答：（图：女孩、乌龟（很慢）） 选项：No, she can't. / Yes, she can. / No, he can't. 答案：**No, she can't.**
+  - 解析：No, she can't. 意思是“不，她不能。”。考点：问句用 she，答语也用 she；不能就答 No, she can't.　来源：Unit 1 · 情景交际
+- g4t1-sc-018：问句选答语：What's your favourite sport? 选项：It's nine o'clock. / I'm fine. / Volleyball. 答案：**Volleyball.**
+  - 解析：Volleyball. 意思是“排球。”。考点：问最喜欢的运动，直接回答运动的名称。　来源：Unit 1 · 情景交际
+- g4t1-sc-019：问句选答语：Can you play basketball? 选项：Yes, I do. / Yes, I can. / It's basketball. 答案：**Yes, I can.**
+  - 解析：Yes, I can. 意思是“是的，我会。”。考点：用 Can 提问，就用 can 回答：Yes, I can. / No, I can't.　来源：Unit 1 · 情景交际
+- g4t1-sc-020：问句选答语：Do you like sports? 选项：Yes, I can. / Yes, it is. / Yes, I do. 答案：**Yes, I do.**
+  - 解析：Yes, I do. 意思是“是的，我喜欢。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答。　来源：Unit 1 · 情景交际
+- g4t1-sc-021：你看到朋友乒乓球打得很好，你夸他：（图：乒乓球、点赞） 选项：You're a good player! / You're welcome. / I'm sorry. 答案：**You're a good player!**
+  - 解析：You're a good player! 意思是“你是个好选手！”。考点：player 运动员，选手。　来源：Unit 1 · 情景交际
+- g4t1-sc-022：体育课上要比赛跳远，“跳远”英语怎么说？ 选项：jump far / jump high / run fast 答案：**jump far**
+  - 解析：jump far 意思是“跳远”。考点：jump far 跳远，jump high 跳高，run fast 快跑。　来源：Unit 1 · 情景交际
+- g4t1-sc-023：下面哪个单词表示“排球”？ 选项：basketball / football / volleyball 答案：**volleyball**
+  - 解析：volleyball 意思是“排球”。考点：volleyball 排球，basketball 篮球，football 足球。　来源：Unit 1 · 情景交际
+- g4t1-sc-024：下面哪个单词表示“乒乓球”？ 选项：volleyball / basketball / ping-pong 答案：**ping-pong**
+  - 解析：ping-pong 意思是“乒乓球”。考点：ping-pong 乒乓球。　来源：Unit 1 · 情景交际
+- g4t1-sc-025：你想问朋友“你能跳得远吗？”，你说： 选项：Can you jump high? / You can jump far. / Can you jump far? 答案：**Can you jump far?**
+  - 解析：Can you jump far? 意思是“你能跳得远吗？”。考点：一般疑问句把 can 放在句首：Can you …?　来源：Unit 1 · 情景交际
+- g4t1-sc-026：同学跑步时摔倒了，你关心地问：（图：跑步的人、受伤） 选项：Are you OK? / How old are you? / What's this? 答案：**Are you OK?**
+  - 解析：Are you OK? 意思是“你还好吗？”。考点：关心别人用 Are you OK?　来源：Unit 1 · 情景交际
+- g4t1-sc-027：看图回答 What sport is it?（图：篮球） 选项：It's basketball. / It's football. / It's volleyball. 答案：**It's basketball.**
+  - 解析：It's basketball. 意思是“是篮球。”。考点：basketball 篮球。　来源：Unit 1 · 情景交际
+- g4t1-sc-028：数一数，有几个排球？How many volleyballs?（图：3个排球） 选项：Two. / Three. / Four. 答案：**Three.**
+  - 解析：Three. 意思是“三个。”。考点：How many 问数量，回答用数字。　来源：Unit 1 · 情景交际
+- g4t1-sc-029：你想说“我喜欢运动”，你说：（图：足球、篮球、乒乓球） 选项：I love shops. / I'm a sport. / I love sports. 答案：**I love sports.**
+  - 解析：I love sports. 意思是“我喜欢运动。”。考点：sport 运动，泛指各种运动常用复数 sports。　来源：Unit 1 · 情景交际
+- g4t1-sc-030：下面句子书写正确的是： 选项：Can you swims? / Can you swim? / Can swim you? 答案：**Can you swim?**
+  - 解析：Can you swim? 意思是“你会游泳吗？”。考点：can 后面用动词原形；一般疑问句 Can 放在句首。　来源：Unit 1 · 情景交际
+- g4t1-sc-031：妈妈在洗碗，你想帮忙，你说：（图：妈妈、洗碗） 选项：Can you help me, Mum? / Thank you, Mum. / May I help you, Mum? 答案：**May I help you, Mum?**
+  - 解析：May I help you, Mum? 意思是“妈妈，我可以帮你吗？”。考点：主动提出帮忙用 May I help you?　来源：Unit 2 · 情景交际
+- g4t1-sc-032：你想请爸爸帮你扫地，你说：（图：爸爸、扫地） 选项：Can you help me sweep the floor? / May I sweep the floor? / I can sweep the floor. 答案：**Can you help me sweep the floor?**
+  - 解析：Can you help me sweep the floor? 意思是“你能帮我扫地吗？”。考点：请别人帮忙用 Can you help me + 动词原形 …?　来源：Unit 2 · 情景交际
+- g4t1-sc-033：妈妈问 Can you help me wash the dishes? 你愿意帮忙，你说：（图：洗碗） 选项：No, thanks. / You're welcome. / OK! 答案：**OK!**
+  - 解析：OK! 意思是“好的！”。考点：答应别人的请求用 OK! / Sure! / Yes, I can.　来源：Unit 2 · 情景交际
+- g4t1-sc-034：你帮妈妈扫完地，妈妈表扬你，她会说：（图：扫地、点赞） 选项：Good night! / I'm sorry. / Good job! 答案：**Good job!**
+  - 解析：Good job! 意思是“干得好！”。考点：表扬别人做得好用 Good job!　来源：Unit 2 · 情景交际
+- g4t1-sc-035：弟弟的房间很脏，你说：（图：房间、垃圾） 选项：Your room is dirty. / Your room is tidy. / This is my room. 答案：**Your room is dirty.**
+  - 解析：Your room is dirty. 意思是“你的房间很脏。”。考点：dirty 脏的，tidy 整洁的。　来源：Unit 2 · 情景交际
+- g4t1-sc-036：你把房间收拾得干干净净，你说：（图：房间、闪闪发亮） 选项：My room is dirty now. / My room is big. / My room is tidy now. 答案：**My room is tidy now.**
+  - 解析：My room is tidy now. 意思是“现在我的房间很整洁。”。考点：tidy 整洁的，dirty 脏的。　来源：Unit 2 · 情景交际
+- g4t1-sc-037：扫了很久的地，你觉得很累，你说：（图：扫地、流汗） 选项：I'm helpful. / I'm tired. / I'm nine. 答案：**I'm tired.**
+  - 解析：I'm tired. 意思是“我累了。”。考点：tired 累的，疲惫的。　来源：Unit 2 · 情景交际
+- g4t1-sc-038：妹妹总帮家里干活，你夸她：（图：女孩、洗碗、点赞） 选项：You're tired. / You're helpful. / You're welcome. 答案：**You're helpful.**
+  - 解析：You're helpful. 意思是“你真是乐于助人。”。考点：helpful 乐于助人的。　来源：Unit 2 · 情景交际
+- g4t1-sc-039：看图，说说他会做什么家务：（图：男孩、喂狗） 选项：He can feed the dog. / He can sweep the floor. / He can wash the dishes. 答案：**He can feed the dog.**
+  - 解析：He can feed the dog. 意思是“他会喂狗。”。考点：feed 喂养：feed the dog 喂狗。　来源：Unit 2 · 情景交际
+- g4t1-sc-040：看图，说说她会做什么家务：（图：女孩、浇花） 选项：She can cut the grass. / She can water the flowers. / She can pick apples. 答案：**She can water the flowers.**
+  - 解析：She can water the flowers. 意思是“她会浇花。”。考点：water 作动词表示“给……浇水”：water the flowers 浇花。　来源：Unit 2 · 情景交际
+- g4t1-sc-041：看图，选出正确的句子：（图：垃圾桶） 选项：I can take out the rubbish. / I can wash the dishes. / I can feed the dog. 答案：**I can take out the rubbish.**
+  - 解析：I can take out the rubbish. 意思是“我会倒垃圾。”。考点：take out the rubbish 倒垃圾。　来源：Unit 2 · 情景交际
+- g4t1-sc-042：看图，选出正确的句子：（图：剪刀、青草） 选项：I can cut the grass. / I can water the flowers. / I can sweep the floor. 答案：**I can cut the grass.**
+  - 解析：I can cut the grass. 意思是“我会修剪草坪。”。考点：cut the grass 修剪草坪。　来源：Unit 2 · 情景交际
+- g4t1-sc-043：看图，选出正确的句子：（图：两个小朋友、摘苹果） 选项：We can feed the dog. / We can wash the dishes. / We can pick apples. 答案：**We can pick apples.**
+  - 解析：We can pick apples. 意思是“我们会摘苹果。”。考点：pick 采，摘：pick apples 摘苹果。　来源：Unit 2 · 情景交际
+- g4t1-sc-044：你想问奶奶“我可以帮你浇花吗？”，你说：（图：奶奶、浇花） 选项：May I help you water the flowers? / Can you water the flowers? / I can water the flowers. 答案：**May I help you water the flowers?**
+  - 解析：May I help you water the flowers? 意思是“我可以帮你浇花吗？”。考点：May I help you + 动词原形 …? 主动提出帮忙。　来源：Unit 2 · 情景交际
+- g4t1-sc-045：你想去外面玩，先问问妈妈：（图：男孩、大树） 选项：May I go outside? / Can you go outside? / Let's go home. 答案：**May I go outside?**
+  - 解析：May I go outside? 意思是“我可以出去吗？”。考点：May I …? 用来请求许可。　来源：Unit 2 · 情景交际
+- g4t1-sc-046：问句选答语：May I go outside, Mum?（妈妈同意了） 选项：Yes, I can. / Yes, you can. / No, I can't. 答案：**Yes, you can.**
+  - 解析：Yes, you can. 意思是“是的，你可以。”。考点：May I …? 同意时回答 Yes, you can. 或 Sure.　来源：Unit 2 · 情景交际
+- g4t1-sc-047：问句选答语：Can you help me clean the desk?（图：书桌） 选项：Good job! / OK. / You're tired. 答案：**OK.**
+  - 解析：OK. 意思是“好的。”。考点：答应别人的请求用 OK. / Sure.　来源：Unit 2 · 情景交际
+- g4t1-sc-048：哥哥帮你倒了垃圾，你说：（图：垃圾桶、男孩） 选项：You're welcome. / Thank you. / I'm sorry. 答案：**Thank you.**
+  - 解析：Thank you. 意思是“谢谢你。”。考点：别人帮了你，要说 Thank you.　来源：Unit 2 · 情景交际
+- g4t1-sc-049：你看到地板很脏，你说： 选项：The floor is tidy. / The floor is dirty. / The desk is dirty. 答案：**The floor is dirty.**
+  - 解析：The floor is dirty. 意思是“地板很脏。”。考点：floor 地板，dirty 脏的。　来源：Unit 2 · 情景交际
+- g4t1-sc-050：你告诉同学你会帮爷爷喂猪，你说：（图：爷爷、猪） 选项：I can help Grandpa feed the pigs. / I can help Grandpa feed the cows. / I can help Grandpa cut the grass. 答案：**I can help Grandpa feed the pigs.**
+  - 解析：I can help Grandpa feed the pigs. 意思是“我会帮爷爷喂猪。”。考点：help sb + 动词原形：帮某人做某事；pig 猪，cow 奶牛。　来源：Unit 2 · 情景交际
+- g4t1-sc-051：在农场看到一头奶牛，你说：（图：奶牛） 选项：Look! It's a pig. / Look! It's a dog. / Look! It's a cow. 答案：**Look! It's a cow.**
+  - 解析：Look! It's a cow. 意思是“看！是一头奶牛。”。考点：cow 奶牛，pig 猪。　来源：Unit 2 · 情景交际
+- g4t1-sc-052：看图，这是什么动物？（图：猪） 选项：It's a cow. / It's a cat. / It's a pig. 答案：**It's a pig.**
+  - 解析：It's a pig. 意思是“它是一头猪。”。考点：pig 猪。　来源：Unit 2 · 情景交际
+- g4t1-sc-053：下面哪个单词表示“家务活”？ 选项：chair / chore / car 答案：**chore**
+  - 解析：chore 意思是“家务活”。考点：chore 家庭杂务，chair 椅子。　来源：Unit 2 · 情景交际
+- g4t1-sc-054：下面哪个短语表示“扫地”？ 选项：sweep the floor / wash the dishes / feed the dog 答案：**sweep the floor**
+  - 解析：sweep the floor 意思是“扫地”。考点：sweep the floor 扫地，wash the dishes 洗碗，feed the dog 喂狗。　来源：Unit 2 · 情景交际
+- g4t1-sc-055：下面哪个短语表示“洗碗”？ 选项：water the flowers / take out the rubbish / wash the dishes 答案：**wash the dishes**
+  - 解析：wash the dishes 意思是“洗碗”。考点：wash the dishes 洗碗，water the flowers 浇花，take out the rubbish 倒垃圾。　来源：Unit 2 · 情景交际
+- g4t1-sc-056：你提醒弟弟吃饭前要洗手，你说：（图：男孩、肥皂） 选项：You must wash the dishes. / You must feed the dog. / You must wash your hands. 答案：**You must wash your hands.**
+  - 解析：You must wash your hands. 意思是“你应该洗手。”。考点：must 应该，必须，后面跟动词原形。　来源：Unit 2 · 情景交际
+- g4t1-sc-057：你想问朋友“你在家帮忙做家务吗？”，你说： 选项：Can you help me? / Do you help at home? / May I help you? 答案：**Do you help at home?**
+  - 解析：Do you help at home? 意思是“你在家帮忙吗？”。考点：Do you …? 询问对方平常是否做某事。　来源：Unit 2 · 情景交际
+- g4t1-sc-058：问句选答语：Do you help at home? 选项：Yes, I can. I'm tired. / No, it isn't. / Yes, I do. I sweep the floor. 答案：**Yes, I do. I sweep the floor.**
+  - 解析：Yes, I do. I sweep the floor. 意思是“是的，我扫地。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答。　来源：Unit 2 · 情景交际
+- g4t1-sc-059：你想说“有时我帮爸爸洗车”，你说：（图：爸爸、小汽车、水） 选项：Sometimes I help Dad wash the car. / Sometimes I help Dad wash the dishes. / Sometimes I help Mum wash the car. 答案：**Sometimes I help Dad wash the car.**
+  - 解析：Sometimes I help Dad wash the car. 意思是“有时我帮爸爸洗车。”。考点：sometimes 有时；help sb + 动词原形。　来源：Unit 2 · 情景交际
+- g4t1-sc-060：下面句子书写正确的是： 选项：May I helps you? / May I help you? / May I to help you? 答案：**May I help you?**
+  - 解析：May I help you? 意思是“我可以帮你吗？”。考点：May I 后面用动词原形。　来源：Unit 2 · 情景交际
+- g4t1-sc-061：你想问朋友今天天气怎么样，你说：（图：问号、晴、多云、雨） 选项：What's the weather like today? / What day is it today? / What's your favourite sport? 答案：**What's the weather like today?**
+  - 解析：What's the weather like today? 意思是“今天天气怎么样？”。考点：询问天气用 What's the weather like?　来源：Unit 3 · 情景交际
+- g4t1-sc-062：看图回答 What's the weather like today?（图：太阳） 选项：It's rainy. / It's sunny. / It's windy. 答案：**It's sunny.**
+  - 解析：It's sunny. 意思是“天气晴朗。”。考点：sunny 晴朗的。　来源：Unit 3 · 情景交际
+- g4t1-sc-063：看图回答 What's the weather like today?（图：云） 选项：It's sunny. / It's cloudy. / It's rainy. 答案：**It's cloudy.**
+  - 解析：It's cloudy. 意思是“天气多云。”。考点：cloudy 多云的（cloud 云 + y）。　来源：Unit 3 · 情景交际
+- g4t1-sc-064：看图回答 What's the weather like today?（图：刮风、树叶） 选项：It's cloudy. / It's sunny. / It's windy. 答案：**It's windy.**
+  - 解析：It's windy. 意思是“风很大。”。考点：windy 刮风的（wind 风 + y）。　来源：Unit 3 · 情景交际
+- g4t1-sc-065：看图回答 What's the weather like today?（图：下雨、雨伞） 选项：It's rainy. / It's windy. / It's sunny. 答案：**It's rainy.**
+  - 解析：It's rainy. 意思是“下雨了。”。考点：rainy 下雨的（rain 雨 + y）。　来源：Unit 3 · 情景交际
+- g4t1-sc-066：外面下雪了，非常冷，你说：（图：雪花、雪人） 选项：It's cold. / It's hot. / It's sunny. 答案：**It's cold.**
+  - 解析：It's cold. 意思是“天很冷。”。考点：cold 冷的，hot 热的。　来源：Unit 3 · 情景交际
+- g4t1-sc-067：天气很冷，妈妈提醒你：（图：冷、外套） 选项：Take off your coat. / Put on your coat. / Let's eat ice cream. 答案：**Put on your coat.**
+  - 解析：Put on your coat. 意思是“穿上你的外套。”。考点：put on 穿上，coat 外套。　来源：Unit 3 · 情景交际
+- g4t1-sc-068：下雨了，你对朋友说：（图：下雨、房子） 选项：It's rainy. Let's play outside. / It's rainy. Let's play at home. / It's sunny. Let's play at home. 答案：**It's rainy. Let's play at home.**
+  - 解析：It's rainy. Let's play at home. 意思是“下雨了，我们在家玩吧。”。考点：rainy 下雨的；Let's + 动词原形 提建议。　来源：Unit 3 · 情景交际
+- g4t1-sc-069：天气晴朗，你约朋友出去玩：（图：太阳、足球） 选项：It's rainy. Let's play outside. / It's sunny. Let's play outside. / It's cold. Let's eat ice cream. 答案：**It's sunny. Let's play outside.**
+  - 解析：It's sunny. Let's play outside. 意思是“天气晴朗，我们到外面玩吧。”。考点：sunny 晴朗的；outside 在外面。　来源：Unit 3 · 情景交际
+- g4t1-sc-070：看图回答 Is it windy today?（图：刮风） 选项：No, it isn't. / Yes, it is. / Yes, I can. 答案：**Yes, it is.**
+  - 解析：Yes, it is. 意思是“是的，刮风。”。考点：Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't.　来源：Unit 3 · 情景交际
+- g4t1-sc-071：看图回答 Is it rainy today?（图：太阳） 选项：Yes, it is. It's rainy. / No, I can't. / No, it isn't. It's sunny. 答案：**No, it isn't. It's sunny.**
+  - 解析：No, it isn't. It's sunny. 意思是“不，没下雨，天气晴朗。”。考点：Is it …? 否定回答 No, it isn't.　来源：Unit 3 · 情景交际
+- g4t1-sc-072：你想看电视里的天气预报，你说：（图：电视） 选项：Let's turn left. / Let's play football. / Let's turn on the TV. 答案：**Let's turn on the TV.**
+  - 解析：Let's turn on the TV. 意思是“我们打开电视吧。”。考点：turn on 打开（电视、灯等）。　来源：Unit 3 · 情景交际
+- g4t1-sc-073：你吃了一口冰激凌，觉得很好吃，你说：（图：冰激凌、好吃） 选项：It tastes good. / It's windy. / It's a coat. 答案：**It tastes good.**
+  - 解析：It tastes good. 意思是“它尝起来很好吃。”。考点：taste 尝起来：It tastes good. 很好吃。　来源：Unit 3 · 情景交际
+- g4t1-sc-074：你想问“是晴天还是雨天？”，你说：（图：晴、问号、雨） 选项：Is it sunny and rainy? / Is it sunny or rainy? / It's sunny or rainy. 答案：**Is it sunny or rainy?**
+  - 解析：Is it sunny or rainy? 意思是“是晴天还是雨天？”。考点：or 表示“还是”，用在选择疑问句中。　来源：Unit 3 · 情景交际
+- g4t1-sc-075：看图回答 Is it cold or hot today?（图：冷） 选项：It's cold. / Yes, it is. / No, it isn't. 答案：**It's cold.**
+  - 解析：It's cold. 意思是“天冷。”。考点：选择疑问句（… or …?）不能用 Yes / No 回答，要从中选一个。　来源：Unit 3 · 情景交际
+- g4t1-sc-076：你每天都写日记，“日记”英语怎么说？ 选项：dinner / dirty / diary 答案：**diary**
+  - 解析：diary 意思是“日记”。考点：diary 日记，dinner 晚饭，dirty 脏的。　来源：Unit 3 · 情景交际
+- g4t1-sc-077：下面哪个单词表示“刮风的”？ 选项：window / winter / windy 答案：**windy**
+  - 解析：windy 意思是“刮风的”。考点：wind 风 + y = windy 刮风的；window 窗户，winter 冬天。　来源：Unit 3 · 情景交际
+- g4t1-sc-078：下面哪个单词表示“多云的”？ 选项：cloud / cloudy / colour 答案：**cloudy**
+  - 解析：cloudy 意思是“多云的”。考点：cloud 云 + y = cloudy 多云的。　来源：Unit 3 · 情景交际
+- g4t1-sc-079：天气预报说今天下雨，你告诉妈妈： 选项：It's rainy today. / It's windy today. / It's sunny today. 答案：**It's rainy today.**
+  - 解析：It's rainy today. 意思是“今天下雨。”。考点：rainy 下雨的。　来源：Unit 3 · 情景交际
+- g4t1-sc-080：朋友问 What's the weather like in Harbin? 哈尔滨冬天下大雪，你回答：（图：雪花、冻得发抖） 选项：It's very cold. / It's very hot. / It's sunny and hot. 答案：**It's very cold.**
+  - 解析：It's very cold. 意思是“天气非常冷。”。考点：cold 冷的，hot 热的。　来源：Unit 3 · 情景交际
+- g4t1-sc-081：天气很热，你想吃冰激凌，你说：（图：太阳、冰激凌） 选项：I want a coat. / I want a TV. / I want an ice cream. 答案：**I want an ice cream.**
+  - 解析：I want an ice cream. 意思是“我想要一个冰激凌。”。考点：ice cream 冰激凌，以元音音素开头，前面用 an。　来源：Unit 3 · 情景交际
+- g4t1-sc-082：你想说“我喜欢晴天”，你说：（图：太阳、爱心） 选项：I like sunny days. / I like rainy days. / I like windy days. 答案：**I like sunny days.**
+  - 解析：I like sunny days. 意思是“我喜欢晴天。”。考点：sunny days 晴天，rainy days 雨天。　来源：Unit 3 · 情景交际
+- g4t1-sc-083：你看到窗外下雨了，你说：（图：窗户、下雨） 选项：Look! It's sunny. / Look! It's windy. / Look! It's rainy. 答案：**Look! It's rainy.**
+  - 解析：Look! It's rainy. 意思是“看！下雨了。”。考点：rainy 下雨的。　来源：Unit 3 · 情景交际
+- g4t1-sc-084：看图，这是什么？（图：外套） 选项：It's a cat. / It's a coat. / It's a bag. 答案：**It's a coat.**
+  - 解析：It's a coat. 意思是“它是一件外套。”。考点：coat 外套。　来源：Unit 3 · 情景交际
+- g4t1-sc-085：看图回答 What's the weather like today?（图：云） 选项：It's Monday. / It's cloudy. / It's nine o'clock. 答案：**It's cloudy.**
+  - 解析：It's cloudy. 意思是“天气多云。”。考点：问天气回答天气，不要回答星期或时间。　来源：Unit 3 · 情景交际
+- g4t1-sc-086：问句选答语：Do you like rainy days? 选项：Yes, I do. / Yes, it is. / Yes, I can. 答案：**Yes, I do.**
+  - 解析：Yes, I do. 意思是“是的，我喜欢。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答。　来源：Unit 3 · 情景交际
+- g4t1-sc-087：你想说“今天北京刮风”，你说： 选项：It's sunny in Beijing today. / It's cloudy in Beijing today. / It's windy in Beijing today. 答案：**It's windy in Beijing today.**
+  - 解析：It's windy in Beijing today. 意思是“今天北京刮风。”。考点：windy 刮风的；in + 地点。　来源：Unit 3 · 情景交际
+- g4t1-sc-088：你想问“天冷吗？”，你说： 选项：It's cold. / Are you cold? / Is it cold? 答案：**Is it cold?**
+  - 解析：Is it cold? 意思是“天冷吗？”。考点：问天气冷不冷用 Is it cold?；Are you cold? 是问“你冷吗？”。　来源：Unit 3 · 情景交际
+- g4t1-sc-089：看图，选出正确的句子：（图：太阳、刮风） 选项：It's sunny and windy. / It's rainy and windy. / It's cloudy and cold. 答案：**It's sunny and windy.**
+  - 解析：It's sunny and windy. 意思是“天气晴朗，风很大。”。考点：sunny 晴朗的，windy 刮风的；and 连接两种天气。　来源：Unit 3 · 情景交际
+- g4t1-sc-090：下面句子书写正确的是： 选项：What's the weather likes? / What the weather like? / What's the weather like? 答案：**What's the weather like?**
+  - 解析：What's the weather like? 意思是“天气怎么样？”。考点：询问天气的固定说法：What's the weather like?　来源：Unit 3 · 情景交际
+- g4t1-sc-091：你想问朋友最喜欢哪个季节，你说：（图：春、夏、秋、冬） 选项：What's your favourite sport? / What's your favourite season? / What's the weather like? 答案：**What's your favourite season?**
+  - 解析：What's your favourite season? 意思是“你最喜欢哪个季节？”。考点：询问最喜欢的季节用 What's your favourite season?　来源：Unit 4 · 情景交际
+- g4t1-sc-092：朋友问 What's your favourite season? 你最喜欢春天，你回答：（图：春天的花） 选项：My favourite sport is spring. / My favourite season is spring. / It's sunny. 答案：**My favourite season is spring.**
+  - 解析：My favourite season is spring. 意思是“我最喜欢的季节是春天。”。考点：回答用 My favourite season is …　来源：Unit 4 · 情景交际
+- g4t1-sc-093：看图，这是哪个季节？（图：夏日太阳、西瓜） 选项：It's summer. / It's winter. / It's spring. 答案：**It's summer.**
+  - 解析：It's summer. 意思是“是夏天。”。考点：summer 夏天。　来源：Unit 4 · 情景交际
+- g4t1-sc-094：看图，这是哪个季节？（图：枫叶、苹果） 选项：It's summer. / It's spring. / It's autumn. 答案：**It's autumn.**
+  - 解析：It's autumn. 意思是“是秋天。”。考点：autumn 秋天。　来源：Unit 4 · 情景交际
+- g4t1-sc-095：看图，这是哪个季节？（图：雪人、雪花） 选项：It's winter. / It's autumn. / It's summer. 答案：**It's winter.**
+  - 解析：It's winter. 意思是“是冬天。”。考点：winter 冬天。　来源：Unit 4 · 情景交际
+- g4t1-sc-096：你想说你喜欢夏天，因为可以游泳，你说：（图：夏日太阳、游泳） 选项：I like winter because I can swim. / I like summer because I can swim. / I like summer because it's cold. 答案：**I like summer because I can swim.**
+  - 解析：I like summer because I can swim. 意思是“我喜欢夏天，因为我可以游泳。”。考点：because 因为，用来说明原因。　来源：Unit 4 · 情景交际
+- g4t1-sc-097：你想说你喜欢春天，因为可以放风筝，你说：（图：春天的花、风筝） 选项：I like autumn because I can fly a kite. / I like spring because it's cold. / I like spring because I can fly a kite. 答案：**I like spring because I can fly a kite.**
+  - 解析：I like spring because I can fly a kite. 意思是“我喜欢春天，因为我可以放风筝。”。考点：fly a kite 放风筝；because 因为。　来源：Unit 4 · 情景交际
+- g4t1-sc-098：冬天下雪了，你约朋友：（图：雪人、雪花） 选项：Let's fly a kite. / Let's make a snowman. / Let's eat ice cream. 答案：**Let's make a snowman.**
+  - 解析：Let's make a snowman. 意思是“我们来堆雪人吧。”。考点：make a snowman 堆雪人。　来源：Unit 4 · 情景交际
+- g4t1-sc-099：问句选答语：What can you do in autumn?（图：枫叶、苹果） 选项：It's autumn. / I can pick apples. / Yes, I can. 答案：**I can pick apples.**
+  - 解析：I can pick apples. 意思是“我可以摘苹果。”。考点：What can you do …? 用 I can + 动词原形 … 回答。　来源：Unit 4 · 情景交际
+- g4t1-sc-100：问句选答语：What's the weather like in summer?（图：夏日太阳） 选项：It's cold. / It's hot. / It's spring. 答案：**It's hot.**
+  - 解析：It's hot. 意思是“天气很热。”。考点：夏天 hot（热），冬天 cold（冷）。　来源：Unit 4 · 情景交际
+- g4t1-sc-101：问句选答语：What's the weather like in spring?（图：春天的花） 选项：It's cold. / It's warm. / It's summer. 答案：**It's warm.**
+  - 解析：It's warm. 意思是“天气温暖。”。考点：春天 warm（温暖），冬天 cold（冷）。　来源：Unit 4 · 情景交际
+- g4t1-sc-102：今天是朋友的生日，你对他说：（图：生日蛋糕、礼物） 选项：Happy birthday! / Happy New Year! / Good job! 答案：**Happy birthday!**
+  - 解析：Happy birthday! 意思是“生日快乐！”。考点：祝生日快乐用 Happy birthday!　来源：Unit 4 · 情景交际
+- g4t1-sc-103：你想说“我的生日在冬天”，你说：（图：生日蛋糕、雪人） 选项：My birthday is on winter. / My birthday is in winter. / My birthday is at winter. 答案：**My birthday is in winter.**
+  - 解析：My birthday is in winter. 意思是“我的生日在冬天。”。考点：在某个季节用 in：in winter、in spring。　来源：Unit 4 · 情景交际
+- g4t1-sc-104：夏天来到海边，你约朋友：（图：沙滩、大海） 选项：Let's play on the beach. / Let's play in the snow. / Let's play in the library. 答案：**Let's play on the beach.**
+  - 解析：Let's play on the beach. 意思是“我们在沙滩上玩吧。”。考点：beach 海滩，on the beach 在沙滩上。　来源：Unit 4 · 情景交际
+- g4t1-sc-105：看到秋天美丽的景色，你赞叹道：（图：枫叶、赞叹） 选项：It's dirty! / I'm tired! / It's wonderful! 答案：**It's wonderful!**
+  - 解析：It's wonderful! 意思是“太美妙了！”。考点：wonderful 令人惊叹的，奇妙的。　来源：Unit 4 · 情景交际
+- g4t1-sc-106：有的地方一年四季都很热，你说：（图：椰子树、太阳） 选项：It's hot all year round. / It's cold all year round. / It's windy all year round. 答案：**It's hot all year round.**
+  - 解析：It's hot all year round. 意思是“那里全年都很热。”。考点：all year round 全年。　来源：Unit 4 · 情景交际
+- g4t1-sc-107：下面哪个单词表示“季节”？ 选项：sea / seven / season 答案：**season**
+  - 解析：season 意思是“季节”。考点：season 季节，sea 大海，seven 七。　来源：Unit 4 · 情景交际
+- g4t1-sc-108：下面哪个单词表示“秋天”？ 选项：autumn / summer / winter 答案：**autumn**
+  - 解析：autumn 意思是“秋天”。考点：spring 春天，summer 夏天，autumn 秋天，winter 冬天。　来源：Unit 4 · 情景交际
+- g4t1-sc-109：一年有几个季节？How many seasons are there in a year?（图：春、夏、秋、冬） 选项：Four. / Three. / Twelve. 答案：**Four.**
+  - 解析：Four. 意思是“四个。”。考点：一年有四个季节：spring、summer、autumn、winter。　来源：Unit 4 · 情景交际
+- g4t1-sc-110：你想问朋友“你冬天能做什么？”，你说： 选项：What's the weather like in winter? / Do you like winter? / What can you do in winter? 答案：**What can you do in winter?**
+  - 解析：What can you do in winter? 意思是“你在冬天能做什么？”。考点：What can you do …? 问能做什么。　来源：Unit 4 · 情景交际
+- g4t1-sc-111：问句选答语：Do you like winter?（图：雪人） 选项：Yes, I can. / No, it isn't. / Yes, I do. It's fun. 答案：**Yes, I do. It's fun.**
+  - 解析：Yes, I do. It's fun. 意思是“是的，我喜欢，很好玩。”。考点：Do you …? 用 Yes, I do. / No, I don't. 回答。　来源：Unit 4 · 情景交际
+- g4t1-sc-112：看图，选出正确的句子：（图：春天的花、小鸟） 选项：Spring is here. The birds are back. / Winter is here. The birds are back. / Autumn is here. The birds are back. 答案：**Spring is here. The birds are back.**
+  - 解析：Spring is here. The birds are back. 意思是“春天来了，鸟儿回来了。”。考点：spring 春天。　来源：Unit 4 · 情景交际
+- g4t1-sc-113：夏天很热，你想去海边，你说：（图：夏日太阳、大海） 选项：Let's go to the sea. / Let's go to the snow. / Let's go to school. 答案：**Let's go to the sea.**
+  - 解析：Let's go to the sea. 意思是“我们去海边吧。”。考点：sea 大海。　来源：Unit 4 · 情景交际
+- g4t1-sc-114：你想邀请同学加入你们的游戏，你说：（图：两个小朋友、足球） 选项：Wait for me! / Never give up! / Join us! 答案：**Join us!**
+  - 解析：Join us! 意思是“加入我们吧！”。考点：join 参加，加入。　来源：Unit 4 · 情景交际
+- g4t1-sc-115：朋友走得太快，你喊他等等你：（图：跑在前面的人、站着的人） 选项：Join us! / Turn left! / Wait for me! 答案：**Wait for me!**
+  - 解析：Wait for me! 意思是“等等我！”。考点：wait for 等候：Wait for me!　来源：Unit 4 · 情景交际
+- g4t1-sc-116：看图，选出正确的句子：（图：枫叶、苹果） 选项：In spring, the apples are red. / In winter, the apples are red. / In autumn, the apples are red. 答案：**In autumn, the apples are red.**
+  - 解析：In autumn, the apples are red. 意思是“秋天，苹果红了。”。考点：autumn 秋天。　来源：Unit 4 · 情景交际
+- g4t1-sc-117：你想说“冬天很冷”，你说：（图：雪人） 选项：Summer is cold. / Winter is hot. / Winter is cold. 答案：**Winter is cold.**
+  - 解析：Winter is cold. 意思是“冬天很冷。”。考点：winter 冬天，cold 冷的。　来源：Unit 4 · 情景交际
+- g4t1-sc-118：问句选答语：Why do you like summer?（图：夏日太阳、游泳） 选项：Yes, I like summer. / Because I can swim. / It's summer. 答案：**Because I can swim.**
+  - 解析：Because I can swim. 意思是“因为我可以游泳。”。考点：Why …? 问原因，用 Because … 回答。　来源：Unit 4 · 情景交际
+- g4t1-sc-119：你想说“所有季节都很美妙”，你说：（图：春、夏、秋、冬） 选项：All the seasons are wonderful. / All the seasons are cold. / All the sports are wonderful. 答案：**All the seasons are wonderful.**
+  - 解析：All the seasons are wonderful. 意思是“所有季节都很美妙。”。考点：season 季节，wonderful 美妙的。　来源：Unit 4 · 情景交际
+- g4t1-sc-120：下面句子书写正确的是： 选项：My favourite season are summer. / My favourite season is summer. / My favourite seasons is summer. 答案：**My favourite season is summer.**
+  - 解析：My favourite season is summer. 意思是“我最喜欢的季节是夏天。”。考点：My favourite season 是单数，后面用 is。　来源：Unit 4 · 情景交际
+- g4t1-sc-121：周末要去公园，你问爸爸怎么去：（图：爸爸、男孩、公园） 选项：How do we get there? / Where are we? / What's the weather like? 答案：**How do we get there?**
+  - 解析：How do we get there? 意思是“我们怎么去那里？”。考点：询问怎样去某地用 How do we get there?　来源：Unit 5 · 情景交际
+- g4t1-sc-122：爸爸问 How do we get there? 你想坐公共汽车，你说：（图：公共汽车） 选项：Let's go by car. / Let's go by bus. / Let's go to the bus. 答案：**Let's go by bus.**
+  - 解析：Let's go by bus. 意思是“我们坐公共汽车去吧。”。考点：by + 交通工具，表示乘坐……：by bus。　来源：Unit 5 · 情景交际
+- g4t1-sc-123：看图回答 How do you go to school?（图：自行车、学校） 选项：I go to school by bus. / I go to school on foot. / I go to school by bike. 答案：**I go to school by bike.**
+  - 解析：I go to school by bike. 意思是“我骑自行车上学。”。考点：by bike 骑自行车。　来源：Unit 5 · 情景交际
+- g4t1-sc-124：看图回答 How do you go to school?（图：小汽车、学校） 选项：I go to school by bike. / I go to school by bus. / I go to school by car. 答案：**I go to school by car.**
+  - 解析：I go to school by car. 意思是“我坐小汽车上学。”。考点：by car 坐小汽车。　来源：Unit 5 · 情景交际
+- g4t1-sc-125：看图回答 How do you go to school?（图：走路的人、学校） 选项：I go to school by bike. / I go to school on foot. / I go to school by bus. 答案：**I go to school on foot.**
+  - 解析：I go to school on foot. 意思是“我走路上学。”。考点：步行用 on foot，不说 by foot。　来源：Unit 5 · 情景交际
+- g4t1-sc-126：看图，他们怎么去北京？（图：火车） 选项：They go by train. / They go by plane. / They go by ship. 答案：**They go by train.**
+  - 解析：They go by train. 意思是“他们坐火车去。”。考点：by train 坐火车。　来源：Unit 5 · 情景交际
+- g4t1-sc-127：看图，选出正确的句子：（图：飞机、云） 选项：We can go by ship. / We can go by train. / We can go by plane. 答案：**We can go by plane.**
+  - 解析：We can go by plane. 意思是“我们可以坐飞机去。”。考点：by plane 坐飞机。　来源：Unit 5 · 情景交际
+- g4t1-sc-128：看图，选出正确的句子：（图：大船、大海） 选项：Let's go by bus. / Let's go by bike. / Let's go by ship. 答案：**Let's go by ship.**
+  - 解析：Let's go by ship. 意思是“我们坐船去吧。”。考点：by ship 坐船。　来源：Unit 5 · 情景交际
+- g4t1-sc-129：看图，选出正确的句子：（图：地铁） 选项：Let's go by subway. / Let's go by bus. / Let's go by car. 答案：**Let's go by subway.**
+  - 解析：Let's go by subway. 意思是“我们坐地铁去吧。”。考点：subway 地铁。　来源：Unit 5 · 情景交际
+- g4t1-sc-130：看图，这是什么车？（图：卡车） 选项：It's a truck. / It's a bus. / It's a car. 答案：**It's a truck.**
+  - 解析：It's a truck. 意思是“这是一辆卡车。”。考点：truck 卡车，bus 公共汽车，car 小汽车。　来源：Unit 5 · 情景交际
+- g4t1-sc-131：你家离学校很近，你说：（图：房子、学校） 选项：I live far from the school. / I live near the school. / I live in the school. 答案：**I live near the school.**
+  - 解析：I live near the school. 意思是“我住在学校附近。”。考点：near 近的，在……附近。　来源：Unit 5 · 情景交际
+- g4t1-sc-132：朋友家离学校很远，他说：（图：房子、远处的学校） 选项：My home is near. / My home is far away. / My home is big. 答案：**My home is far away.**
+  - 解析：My home is far away. 意思是“我家离得很远。”。考点：far away 遥远的。　来源：Unit 5 · 情景交际
+- g4t1-sc-133：从家坐公共汽车到学校要十分钟，你说：（图：公共汽车、钟表） 选项：It's ten minutes by bus. / It's ten minutes by bike. / It's ten minutes on foot. 答案：**It's ten minutes by bus.**
+  - 解析：It's ten minutes by bus. 意思是“坐公共汽车要十分钟。”。考点：minute 分钟；by bus 坐公共汽车。　来源：Unit 5 · 情景交际
+- g4t1-sc-134：周末天气很好，你提议去野餐：（图：野餐篮、太阳） 选项：Let's go to bed. / Let's go by picnic. / Let's go for a picnic. 答案：**Let's go for a picnic.**
+  - 解析：Let's go for a picnic. 意思是“我们去野餐吧。”。考点：go for a picnic 去野餐。　来源：Unit 5 · 情景交际
+- g4t1-sc-135：公共汽车来了，你对朋友说：（图：公共汽车、看） 选项：Look! The bike is here. / Look! The bus is here. / Look! The train is here. 答案：**Look! The bus is here.**
+  - 解析：Look! The bus is here. 意思是“看！公共汽车来了。”。考点：bus 公共汽车。　来源：Unit 5 · 情景交际
+- g4t1-sc-136：你想问同学“你住在哪里？”，你说： 选项：Where do you live? / What do you like? / How do you go? 答案：**Where do you live?**
+  - 解析：Where do you live? 意思是“你住在哪里？”。考点：询问住处用 Where do you live?　来源：Unit 5 · 情景交际
+- g4t1-sc-137：问句选答语：Where do you live? 选项：I live in Beijing. / I go by bus. / I like Beijing. 答案：**I live in Beijing.**
+  - 解析：I live in Beijing. 意思是“我住在北京。”。考点：Where do you live? 用 I live in + 地点 回答。　来源：Unit 5 · 情景交际
+- g4t1-sc-138：问句选答语：How do you go to school? 选项：At seven. / In the city. / By bus. 答案：**By bus.**
+  - 解析：By bus. 意思是“坐公共汽车。”。考点：How 问方式，回答交通方式：By bus. / On foot.　来源：Unit 5 · 情景交际
+- g4t1-sc-139：问句选答语：Is your home near the school? 选项：Yes, I do. / Yes, it is. / Yes, I can. 答案：**Yes, it is.**
+  - 解析：Yes, it is. 意思是“是的，很近。”。考点：Is …? 用 Yes, it is. / No, it isn't. 回答。　来源：Unit 5 · 情景交际
+- g4t1-sc-140：你想告诉朋友你喜欢坐火车旅行，你说：（图：火车、爱心） 选项：I like travelling by plane. / I like trucks. / I like travelling by train. 答案：**I like travelling by train.**
+  - 解析：I like travelling by train. 意思是“我喜欢坐火车旅行。”。考点：travel 旅行；by train 坐火车。　来源：Unit 5 · 情景交际
+- g4t1-sc-141：下面哪个单词表示“地铁”？ 选项：subway / bus / train 答案：**subway**
+  - 解析：subway 意思是“地铁”。考点：subway 地铁，bus 公共汽车，train 火车。　来源：Unit 5 · 情景交际
+- g4t1-sc-142：下面哪个是交通工具？ 选项：ship / sheep / shop 答案：**ship**
+  - 解析：ship 意思是“大船”。考点：ship 大船；sheep 绵羊，shop 商店。　来源：Unit 5 · 情景交际
+- g4t1-sc-143：你住在一个小镇上，你说：（图：小镇） 选项：I live in a small town. / I live in a big city. / I live in a bus. 答案：**I live in a small town.**
+  - 解析：I live in a small town. 意思是“我住在一个小镇上。”。考点：town 城镇，city 城市。　来源：Unit 5 · 情景交际
+- g4t1-sc-144：你想说“我们坐有轨电车吧”，你说： 选项：Let's go by train. / Let's go by tram. / Let's go by truck. 答案：**Let's go by tram.**
+  - 解析：Let's go by tram. 意思是“我们坐有轨电车吧。”。考点：tram 有轨电车，train 火车，truck 卡车。　来源：Unit 5 · 情景交际
+- g4t1-sc-145：看图，选出正确的句子：（图：飞机、云） 选项：The ship is in the sky. / The plane is in the sky. / The plane is on the sea. 答案：**The plane is in the sky.**
+  - 解析：The plane is in the sky. 意思是“飞机在天上。”。考点：in the sky 在天空中。　来源：Unit 5 · 情景交际
+- g4t1-sc-146：你在熊猫基地看到熊猫在吃竹子，你说：（图：熊猫、竹子） 选项：Look! The panda likes apples. / Look! The panda likes fish. / Look! The panda likes bamboo. 答案：**Look! The panda likes bamboo.**
+  - 解析：Look! The panda likes bamboo. 意思是“看！熊猫喜欢竹子。”。考点：bamboo 竹子。　来源：Unit 5 · 情景交际
+- g4t1-sc-147：你想问朋友“我们能坐火车去吗？”，你说：（图：火车、问号） 选项：Can we go to the train? / Can we go by train? / We can go by train. 答案：**Can we go by train?**
+  - 解析：Can we go by train? 意思是“我们能坐火车去吗？”。考点：一般疑问句 Can 放在句首；by train 坐火车。　来源：Unit 5 · 情景交际
+- g4t1-sc-148：问句选答语：Can we go by plane?（图：飞机） 选项：Yes, it is. / Yes, we can. / Yes, I do. 答案：**Yes, we can.**
+  - 解析：Yes, we can. 意思是“是的，我们可以。”。考点：Can we …? 用 Yes, we can. / No, we can't. 回答。　来源：Unit 5 · 情景交际
+- g4t1-sc-149：出门前天很冷，妈妈提醒你穿外套：（图：妈妈、外套） 选项：Wash your coat. / Wait for your coat. / Wear your coat. 答案：**Wear your coat.**
+  - 解析：Wear your coat. 意思是“穿上你的外套。”。考点：wear 穿，戴。　来源：Unit 5 · 情景交际
+- g4t1-sc-150：下面句子书写正确的是： 选项：I go to school by a bus. / I go to school by the bus. / I go to school by bus. 答案：**I go to school by bus.**
+  - 解析：I go to school by bus. 意思是“我坐公共汽车上学。”。考点：by + 交通工具，中间不加 a 或 the。　来源：Unit 5 · 情景交际
+- g4t1-sc-151：你迷路了，想问图书馆在哪里，你说：（图：小孩、问号、图书馆） 选项：Excuse me, what's this? / Excuse me, where's the library? / Where's my book? 答案：**Excuse me, where's the library?**
+  - 解析：Excuse me, where's the library? 意思是“打扰一下，图书馆在哪里？”。考点：问路先说 Excuse me，再问 Where's …?　来源：Unit 6 · 情景交际
+- g4t1-sc-152：看图指路：（图：向左箭头） 选项：Turn right. / Go straight. / Turn left. 答案：**Turn left.**
+  - 解析：Turn left. 意思是“向左转。”。考点：turn left 向左转。　来源：Unit 6 · 情景交际
+- g4t1-sc-153：看图指路：（图：向右箭头） 选项：Turn right. / Turn left. / Go straight. 答案：**Turn right.**
+  - 解析：Turn right. 意思是“向右转。”。考点：turn right 向右转。　来源：Unit 6 · 情景交际
+- g4t1-sc-154：看图指路：（图：向上箭头） 选项：Turn left. / Turn right. / Go straight. 答案：**Go straight.**
+  - 解析：Go straight. 意思是“直走。”。考点：go straight 直走。　来源：Unit 6 · 情景交际
+- g4t1-sc-155：看图，这是什么地方？（图：医院） 选项：It's a hospital. / It's a cinema. / It's a museum. 答案：**It's a hospital.**
+  - 解析：It's a hospital. 意思是“这是一家医院。”。考点：hospital 医院。　来源：Unit 6 · 情景交际
+- g4t1-sc-156：看图，这是什么地方？（图：购物车） 选项：It's a library. / It's a hospital. / It's a supermarket. 答案：**It's a supermarket.**
+  - 解析：It's a supermarket. 意思是“这是一家超市。”。考点：supermarket 超市。　来源：Unit 6 · 情景交际
+- g4t1-sc-157：看图，这是什么地方？（图：博物馆） 选项：It's a cinema. / It's a supermarket. / It's a museum. 答案：**It's a museum.**
+  - 解析：It's a museum. 意思是“这是一座博物馆。”。考点：museum 博物馆。　来源：Unit 6 · 情景交际
+- g4t1-sc-158：看图，这是什么地方？（图：电影场记板、爆米花） 选项：It's a library. / It's a cinema. / It's a hospital. 答案：**It's a cinema.**
+  - 解析：It's a cinema. 意思是“这是一家电影院。”。考点：cinema 电影院。　来源：Unit 6 · 情景交际
+- g4t1-sc-159：问句选答语：Where's the cinema? 选项：Go straight and turn left. / It's a cinema. / Yes, it is. 答案：**Go straight and turn left.**
+  - 解析：Go straight and turn left. 意思是“直走，然后向左转。”。考点：Where's …? 问地点，用指路的话或 It's next to … 回答。　来源：Unit 6 · 情景交际
+- g4t1-sc-160：你告诉别人超市在电影院旁边，你说：（图：超市、电影院） 选项：It's on the cinema. / It's next to the cinema. / It's in the cinema. 答案：**It's next to the cinema.**
+  - 解析：It's next to the cinema. 意思是“它在电影院旁边。”。考点：next to 在……旁边。　来源：Unit 6 · 情景交际
+- g4t1-sc-161：看图，医院在你的左边，你说：（图：左箭头、医院） 选项：It's on your right. / It's next to you. / It's on your left. 答案：**It's on your left.**
+  - 解析：It's on your left. 意思是“它在你的左边。”。考点：on your left 在你的左边，on your right 在你的右边。　来源：Unit 6 · 情景交际
+- g4t1-sc-162：过马路时，你提醒同学：（图：小汽车、过马路） 选项：Be careful! / Be quiet! / Good job! 答案：**Be careful!**
+  - 解析：Be careful! 意思是“小心！”。考点：Be careful! 小心！　来源：Unit 6 · 情景交际
+- g4t1-sc-163：你想约朋友明天去博物馆，你说：（图：博物馆） 选项：Let's go to the museum tomorrow. / Let's go to the hospital tomorrow. / Let's go to the cinema tomorrow. 答案：**Let's go to the museum tomorrow.**
+  - 解析：Let's go to the museum tomorrow. 意思是“我们明天去博物馆吧。”。考点：museum 博物馆，tomorrow 明天。　来源：Unit 6 · 情景交际
+- g4t1-sc-164：你想买东西，问超市在哪里，你说： 选项：Where's the supermarket? / Where's the library? / Where's the hospital? 答案：**Where's the supermarket?**
+  - 解析：Where's the supermarket? 意思是“超市在哪里？”。考点：supermarket 超市。　来源：Unit 6 · 情景交际
+- g4t1-sc-165：你想去借书，你说：（图：书） 选项：I want to go to the hospital. / I want to go to the library. / I want to go to the cinema. 答案：**I want to go to the library.**
+  - 解析：I want to go to the library. 意思是“我想去图书馆。”。考点：library 图书馆。　来源：Unit 6 · 情景交际
+- g4t1-sc-166：你想看电影，你说：（图：爆米花） 选项：Let's go to the library. / Let's go to the cinema. / Let's go to the museum. 答案：**Let's go to the cinema.**
+  - 解析：Let's go to the cinema. 意思是“我们去电影院吧。”。考点：cinema 电影院。　来源：Unit 6 · 情景交际
+- g4t1-sc-167：朋友生病了，你说：（图：生病发烧） 选项：Let's go to the hospital. / Let's go to the supermarket. / Let's go to the cinema. 答案：**Let's go to the hospital.**
+  - 解析：Let's go to the hospital. 意思是“我们去医院吧。”。考点：hospital 医院。　来源：Unit 6 · 情景交际
+- g4t1-sc-168：别人向你问路，你也不知道，你说： 选项：Yes, I do. / Sorry, I don't know. / Thank you. 答案：**Sorry, I don't know.**
+  - 解析：Sorry, I don't know. 意思是“对不起，我不知道。”。考点：不知道时礼貌地说 Sorry, I don't know.　来源：Unit 6 · 情景交际
+- g4t1-sc-169：别人给你指了路，你说： 选项：You're welcome. / Thank you very much. / Excuse me. 答案：**Thank you very much.**
+  - 解析：Thank you very much. 意思是“非常感谢你。”。考点：别人帮了你，说 Thank you (very much).　来源：Unit 6 · 情景交际
+- g4t1-sc-170：别人对你说 Thank you. 你回答： 选项：You're welcome. / Thank you. / Excuse me. 答案：**You're welcome.**
+  - 解析：You're welcome. 意思是“不客气。”。考点：回答感谢用 You're welcome.　来源：Unit 6 · 情景交际
+- g4t1-sc-171：问句选答语：Is the library far from here? 选项：Yes, I can. / No, I don't. / No, it isn't. It's near. 答案：**No, it isn't. It's near.**
+  - 解析：No, it isn't. It's near. 意思是“不远，很近。”。考点：Is …? 用 Yes, it is. / No, it isn't. 回答。　来源：Unit 6 · 情景交际
+- g4t1-sc-172：学校很近，你想说“我们走路去吧”：（图：走路的人、学校） 选项：Let's go by bus. / Let's walk there. / Let's turn left. 答案：**Let's walk there.**
+  - 解析：Let's walk there. 意思是“我们走路去吧。”。考点：walk 走，步行。　来源：Unit 6 · 情景交际
+- g4t1-sc-173：下面哪个单词表示“图书馆”？ 选项：museum / library / cinema 答案：**library**
+  - 解析：library 意思是“图书馆”。考点：library 图书馆，museum 博物馆，cinema 电影院。　来源：Unit 6 · 情景交际
+- g4t1-sc-174：下面哪个单词表示“医院”？ 选项：house / hospital / horse 答案：**hospital**
+  - 解析：hospital 意思是“医院”。考点：hospital 医院，house 房子，horse 马。　来源：Unit 6 · 情景交际
+- g4t1-sc-175：你要过马路，你对妈妈说：（图：过马路） 选项：Let's cross the road. / Let's turn left. / Let's go to the road. 答案：**Let's cross the road.**
+  - 解析：Let's cross the road. 意思是“我们过马路吧。”。考点：cross 横穿：cross the road 过马路。　来源：Unit 6 · 情景交际
+- g4t1-sc-176：地铁在地下运行，你说：（图：地铁、向下箭头） 选项：The subway is in the sky. / The subway is on the sea. / The subway is underground. 答案：**The subway is underground.**
+  - 解析：The subway is underground. 意思是“地铁在地下。”。考点：underground 在地下。　来源：Unit 6 · 情景交际
+- g4t1-sc-177：你向同学介绍你的姑姑，你说： 选项：This is my sister. / This is my mum. / This is my aunt. 答案：**This is my aunt.**
+  - 解析：This is my aunt. 意思是“这是我的姑姑。”。考点：aunt 姑母，姨母。　来源：Unit 6 · 情景交际
+- g4t1-sc-178：问句选答语：How can I get to the museum? 选项：Go straight and turn right. / It's a museum. / I like the museum. 答案：**Go straight and turn right.**
+  - 解析：Go straight and turn right. 意思是“直走，然后向右转。”。考点：How can I get to …? 问怎么去某地，用指路的话回答。　来源：Unit 6 · 情景交际
+- g4t1-sc-179：你想说“图书馆在学校旁边”，你说：（图：图书馆、学校） 选项：The library is on the school. / The school is in the library. / The library is next to the school. 答案：**The library is next to the school.**
+  - 解析：The library is next to the school. 意思是“图书馆在学校旁边。”。考点：next to 在……旁边。　来源：Unit 6 · 情景交际
+- g4t1-sc-180：下面句子书写正确的是： 选项：Where the library? / Where's library is? / Where's the library? 答案：**Where's the library?**
+  - 解析：Where's the library? 意思是“图书馆在哪里？”。考点：Where's = Where is；问地点 Where's the …?　来源：Unit 6 · 情景交际

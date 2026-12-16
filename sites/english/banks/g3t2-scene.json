@@ -1,0 +1,3694 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据三年级下册各单元核心单词和句型自编，非教材原题。", "情景交际、答语选择是单元卷和期末卷的重点题型；正确选项在 A、B、C 中轮换。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "看图读情景，选出最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 Animal friends · 动物朋友",
+   "U2": "Unit 2 Know your body · 身体部位",
+   "U3": "Unit 3 Yummy food · 美味的食物",
+   "U4": "Unit 4 What's your hobby? · 爱好",
+   "U5": "Unit 5 What time is it? · 时间",
+   "U6": "Unit 6 A great week · 一周七天"
+  }
+ },
+ "questions": [
+  {
+   "id": "g3t2-sc-001",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "在动物园看到大熊猫，你想让朋友快看，你说：",
+   "options": ["Look at the tiger!", "Look at the panda!", "Look at the giraffe!"],
+   "answer": "Look at the panda!",
+   "explanation": "Look at the panda! 意思是“看那只大熊猫！”。考点：Look at … 意思是“看……”。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Look at … 意思是“看……”。"
+   },
+   "figure": "pic",
+   "pic": ["🐼"],
+   "picText": "图：大熊猫"
+  },
+  {
+   "id": "g3t2-sc-002",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友指着几头大象问 What are they? 你回答：",
+   "options": ["They're monkeys.", "It's an elephant.", "They're elephants."],
+   "answer": "They're elephants.",
+   "explanation": "They're elephants. 意思是“它们是大象”。考点：问几个东西是什么用 What are they? 回答 They're …，名词用复数。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 问几个东西是什么用 What are they? 回答 They're …，名词用复数。"
+   },
+   "figure": "pic",
+   "pic": ["🐘", "🐘"],
+   "picText": "图：两头大象"
+  },
+  {
+   "id": "g3t2-sc-003",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友问 Are they monkeys? 图上是两只猴子，你回答：",
+   "options": ["No, they aren't.", "Yes, they are.", "Yes, it is."],
+   "answer": "Yes, they are.",
+   "explanation": "Yes, they are. 意思是“是的，它们是”。考点：Are they …? 肯定回答 Yes, they are.，否定回答 No, they aren't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Are they …? 肯定回答 Yes, they are.，否定回答 No, they aren't."
+   },
+   "figure": "pic",
+   "pic": ["🐒", "🐒"],
+   "picText": "图：两只猴子"
+  },
+  {
+   "id": "g3t2-sc-004",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友问 Are they tigers? 图上是两只狮子，你回答：",
+   "options": ["Yes, they are.", "No, it isn't. It's a tiger.", "No, they aren't. They're lions."],
+   "answer": "No, they aren't. They're lions.",
+   "explanation": "No, they aren't. They're lions. 意思是“不，它们不是。它们是狮子”。考点：Are they …? 否定回答 No, they aren't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Are they …? 否定回答 No, they aren't."
+   },
+   "figure": "pic",
+   "pic": ["🦁", "🦁"],
+   "picText": "图：两只狮子"
+  },
+  {
+   "id": "g3t2-sc-005",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“长颈鹿很高”：",
+   "options": ["The giraffe is tall.", "The giraffe is short.", "The giraffe is small."],
+   "answer": "The giraffe is tall.",
+   "explanation": "The giraffe is tall. 意思是“长颈鹿很高”。考点：tall 高的，short 矮的，small 小的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · tall 高的，short 矮的，small 小的。"
+   },
+   "figure": "pic",
+   "pic": ["🦒"],
+   "picText": "图：长颈鹿"
+  },
+  {
+   "id": "g3t2-sc-006",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“老虎很强壮”：",
+   "options": ["The tiger is short.", "The tiger is small.", "The tiger is strong."],
+   "answer": "The tiger is strong.",
+   "explanation": "The tiger is strong. 意思是“老虎很强壮”。考点：strong 强壮的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · strong 强壮的。"
+   },
+   "figure": "pic",
+   "pic": ["🐯"],
+   "picText": "图：老虎"
+  },
+  {
+   "id": "g3t2-sc-007",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“鸵鸟跑得很快”：",
+   "options": ["The ostrich is fast.", "The ostrich is short.", "The ostrich is green."],
+   "answer": "The ostrich is fast.",
+   "explanation": "The ostrich is fast. 意思是“鸵鸟很快”。考点：fast 快的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · fast 快的。"
+   },
+   "figure": "pic",
+   "pic": ["ostrich"],
+   "picText": "图：鸵鸟"
+  },
+  {
+   "id": "g3t2-sc-008",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“小猴子很可爱”：",
+   "options": ["The monkey is a bear.", "The monkey is cute.", "The monkey is tall."],
+   "answer": "The monkey is cute.",
+   "explanation": "The monkey is cute. 意思是“猴子很可爱”。考点：cute 可爱的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · cute 可爱的。"
+   },
+   "figure": "pic",
+   "pic": ["🐒"],
+   "picText": "图：猴子"
+  },
+  {
+   "id": "g3t2-sc-009",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友问大熊猫是什么颜色的，你回答：",
+   "options": ["It's black and white.", "It's red and yellow.", "It's green and blue."],
+   "answer": "It's black and white.",
+   "explanation": "It's black and white. 意思是“它是黑白相间的”。考点：说两种颜色用 and 连接：black and white 黑白相间。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 说两种颜色用 and 连接：black and white 黑白相间。"
+   },
+   "figure": "pic",
+   "pic": ["🐼"],
+   "picText": "图：大熊猫"
+  },
+  {
+   "id": "g3t2-sc-010",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友问 Which animal do you like? 你回答：",
+   "options": ["I'm a panda.", "I like pandas.", "It's a zoo."],
+   "answer": "I like pandas.",
+   "explanation": "I like pandas. 意思是“我喜欢大熊猫”。考点：Which animal do you like? 问喜欢哪种动物，回答 I like …（动物名常用复数）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Which animal do you like? 问喜欢哪种动物，回答 I like …（动物名常用复数）。"
+   }
+  },
+  {
+   "id": "g3t2-sc-011",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想邀请朋友一起去动物园：",
+   "options": ["I'm a zoo.", "This is my zoo.", "Let's go to the zoo."],
+   "answer": "Let's go to the zoo.",
+   "explanation": "Let's go to the zoo. 意思是“我们去动物园吧”。考点：Let's … 意思是“我们……吧”，用来提建议。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Let's … 意思是“我们……吧”，用来提建议。"
+   }
+  },
+  {
+   "id": "g3t2-sc-012",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友说 Let's go to the zoo. 你同意，你说：",
+   "options": ["It's tall.", "OK, let's go!", "No, I'm Tom."],
+   "answer": "OK, let's go!",
+   "explanation": "OK, let's go! 意思是“好的，我们走吧！”。考点：同意别人的建议可以说 OK! 或 Great!",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 同意别人的建议可以说 OK! 或 Great!"
+   }
+  },
+  {
+   "id": "g3t2-sc-013",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“我喜欢它们”：",
+   "options": ["I like they.", "I like she.", "I like them."],
+   "answer": "I like them.",
+   "explanation": "I like them. 意思是“我喜欢它们”。考点：动词 like 后面用 them（他们/它们），不用 they。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 动词 like 后面用 them（他们/它们），不用 they。"
+   },
+   "figure": "pic",
+   "pic": ["🐼", "🐼"],
+   "picText": "图：两只大熊猫"
+  },
+  {
+   "id": "g3t2-sc-014",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你指着一只公狮子说“看他！他很强壮”：",
+   "options": ["Look at him! He's strong.", "Look at him! He's small.", "Look at he! He's strong."],
+   "answer": "Look at him! He's strong.",
+   "explanation": "Look at him! He's strong. 意思是“看他！他很强壮”。考点：look at 后面用 him，不用 he；strong 强壮的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · look at 后面用 him，不用 he；strong 强壮的。"
+   },
+   "figure": "pic",
+   "pic": ["🦁"],
+   "picText": "图：狮子"
+  },
+  {
+   "id": "g3t2-sc-015",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你指着两只斑马问朋友“它们是什么？”：",
+   "options": ["Who is he?", "What's this?", "What are they?"],
+   "answer": "What are they?",
+   "explanation": "What are they? 意思是“它们是什么？”。考点：问几个东西是什么用 What are they?",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 问几个东西是什么用 What are they?"
+   },
+   "figure": "pic",
+   "pic": ["🦓", "🦓"],
+   "picText": "图：两只斑马"
+  },
+  {
+   "id": "g3t2-sc-016",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友指着一只熊问 What's this? 你回答：",
+   "options": ["It's a bear.", "They're bears.", "It's a lion."],
+   "answer": "It's a bear.",
+   "explanation": "It's a bear. 意思是“它是一只熊”。考点：问一个东西用 What's this? 回答 It's a …",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 问一个东西用 What's this? 回答 It's a …"
+   },
+   "figure": "pic",
+   "pic": ["🐻"],
+   "picText": "图：熊"
+  },
+  {
+   "id": "g3t2-sc-017",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“变色龙很小”：",
+   "options": ["The chameleon is tall.", "The chameleon is small.", "The chameleon is strong."],
+   "answer": "The chameleon is small.",
+   "explanation": "The chameleon is small. 意思是“变色龙很小”。考点：small 小的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · small 小的。"
+   },
+   "figure": "pic",
+   "pic": ["🦎"],
+   "picText": "图：变色龙"
+  },
+  {
+   "id": "g3t2-sc-018",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想夸大象又大又强壮：",
+   "options": ["The elephant is big and strong.", "The elephant is short.", "The elephant is small and cute."],
+   "answer": "The elephant is big and strong.",
+   "explanation": "The elephant is big and strong. 意思是“大象又大又强壮”。考点：big 大的，strong 强壮的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · big 大的，strong 强壮的。"
+   },
+   "figure": "pic",
+   "pic": ["🐘"],
+   "picText": "图：大象"
+  },
+  {
+   "id": "g3t2-sc-019",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想和朋友一起画动物，你说：",
+   "options": ["Look at the animals.", "Let's draw animals.", "Let's go to the zoo."],
+   "answer": "Let's draw animals.",
+   "explanation": "Let's draw animals. 意思是“我们来画动物吧”。考点：draw 画画；Let's … 我们……吧。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · draw 画画；Let's … 我们……吧。"
+   },
+   "figure": "pic",
+   "pic": ["🖍️", "🐯"],
+   "picText": "图：蜡笔、老虎"
+  },
+  {
+   "id": "g3t2-sc-020",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "“动物”用英语怎么说？",
+   "options": ["apple", "family", "animal"],
+   "answer": "animal",
+   "explanation": "animal 意思是“动物”。考点：animal 动物。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · animal 动物。"
+   }
+  },
+  {
+   "id": "g3t2-sc-021",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "“老虎”用英语怎么说？",
+   "options": ["lion", "tiger", "bear"],
+   "answer": "tiger",
+   "explanation": "tiger 意思是“老虎”。考点：tiger 老虎，lion 狮子，bear 熊。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · tiger 老虎，lion 狮子，bear 熊。"
+   },
+   "figure": "pic",
+   "pic": ["🐯"],
+   "picText": "图：老虎"
+  },
+  {
+   "id": "g3t2-sc-022",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "“长颈鹿”用英语怎么说？",
+   "options": ["zebra", "monkey", "giraffe"],
+   "answer": "giraffe",
+   "explanation": "giraffe 意思是“长颈鹿”。考点：giraffe 长颈鹿，zebra 斑马，monkey 猴子。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · giraffe 长颈鹿，zebra 斑马，monkey 猴子。"
+   },
+   "figure": "pic",
+   "pic": ["🦒"],
+   "picText": "图：长颈鹿"
+  },
+  {
+   "id": "g3t2-sc-023",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "下面哪个词是动物？",
+   "options": ["zebra", "desk", "ruler"],
+   "answer": "zebra",
+   "explanation": "zebra 意思是“斑马”。考点：zebra 斑马是动物，ruler 尺子、desk 书桌不是。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · zebra 斑马是动物，ruler 尺子、desk 书桌不是。"
+   }
+  },
+  {
+   "id": "g3t2-sc-024",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说动物“跑得快”，用哪个词？",
+   "options": ["cute", "tall", "fast"],
+   "answer": "fast",
+   "explanation": "fast 意思是“快的”。考点：fast 快的，tall 高的，cute 可爱的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · fast 快的，tall 高的，cute 可爱的。"
+   }
+  },
+  {
+   "id": "g3t2-sc-025",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友指着一只老虎问 Is it a tiger? 你回答：",
+   "options": ["Yes, it is.", "Yes, they are.", "No, it isn't."],
+   "answer": "Yes, it is.",
+   "explanation": "Yes, it is. 意思是“是的，它是”。考点：Is it …? 肯定回答 Yes, it is.；Are they …? 才用 they 回答。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · Is it …? 肯定回答 Yes, it is.；Are they …? 才用 they 回答。"
+   },
+   "figure": "pic",
+   "pic": ["🐯"],
+   "picText": "图：老虎"
+  },
+  {
+   "id": "g3t2-sc-026",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“长颈鹿高，猴子矮”：",
+   "options": [
+    "The giraffe is small. The monkey is tall.",
+    "The giraffe is tall. The monkey is short.",
+    "The giraffe is short. The monkey is tall."
+   ],
+   "answer": "The giraffe is tall. The monkey is short.",
+   "explanation": "The giraffe is tall. The monkey is short. 意思是“长颈鹿高，猴子矮”。考点：tall 高的，short 矮的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · tall 高的，short 矮的。"
+   },
+   "figure": "pic",
+   "pic": ["🦒", "🐒"],
+   "picText": "图：长颈鹿、猴子"
+  },
+  {
+   "id": "g3t2-sc-027",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "朋友说 Look at the zebras! 你回答：",
+   "options": ["Wow! They're black and white.", "Wow! They're red.", "Wow! It's a bear."],
+   "answer": "Wow! They're black and white.",
+   "explanation": "Wow! They're black and white. 意思是“哇！它们是黑白相间的”。考点：斑马是黑白相间的：black and white。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 斑马是黑白相间的：black and white。"
+   },
+   "figure": "pic",
+   "pic": ["🦓", "🦓"],
+   "picText": "图：两只斑马"
+  },
+  {
+   "id": "g3t2-sc-028",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你想说“熊猫很可爱，我喜欢它们”：",
+   "options": ["Pandas is cute. I like them.", "Pandas are cute. I like them.", "Pandas are cute. I like him."],
+   "answer": "Pandas are cute. I like them.",
+   "explanation": "Pandas are cute. I like them. 意思是“熊猫很可爱，我喜欢它们”。考点：几只动物用 are，like 后面说“它们”用 them。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · 几只动物用 are，like 后面说“它们”用 them。"
+   },
+   "figure": "pic",
+   "pic": ["🐼"],
+   "picText": "图：大熊猫"
+  },
+  {
+   "id": "g3t2-sc-029",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["They're monkey.", "They is monkeys.", "They're monkeys."],
+   "answer": "They're monkeys.",
+   "explanation": "They're monkeys. 意思是“它们是猴子”。考点：They're = They are，后面的名词用复数 monkeys。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · They're = They are，后面的名词用复数 monkeys。"
+   }
+  },
+  {
+   "id": "g3t2-sc-030",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "你向朋友介绍你的动物朋友们，你说：",
+   "options": ["They're my family.", "They're my animal friends.", "It's my school bag."],
+   "answer": "They're my animal friends.",
+   "explanation": "They're my animal friends. 意思是“它们是我的动物朋友”。考点：animal friends 动物朋友。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 1 Animal friends",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 Animal friends · animal friends 动物朋友。"
+   },
+   "figure": "pic",
+   "pic": ["🐼", "🐒", "🐘"],
+   "picText": "图：大熊猫、猴子、大象"
+  },
+  {
+   "id": "g3t2-sc-031",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "老师让大家摸摸鼻子，老师说：",
+   "options": ["Touch your nose.", "Touch your ear.", "Touch your mouth."],
+   "answer": "Touch your nose.",
+   "explanation": "Touch your nose. 意思是“摸摸你的鼻子”。考点：Touch your … 意思是“摸摸你的……”。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · Touch your … 意思是“摸摸你的……”。"
+   },
+   "figure": "pic",
+   "pic": ["👃"],
+   "picText": "图：鼻子"
+  },
+  {
+   "id": "g3t2-sc-032",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我有两只眼睛”：",
+   "options": ["I've got two eye.", "I've got two eyes.", "I've got two ears."],
+   "answer": "I've got two eyes.",
+   "explanation": "I've got two eyes. 意思是“我有两只眼睛”。考点：I've got … 我有……；两个以上用复数 eyes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · I've got … 我有……；两个以上用复数 eyes。"
+   },
+   "figure": "pic",
+   "pic": ["👀"],
+   "picText": "图：眼睛"
+  },
+  {
+   "id": "g3t2-sc-033",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我是长头发”：",
+   "options": ["I've got long hair.", "I've got a long nose.", "I've got long legs."],
+   "answer": "I've got long hair.",
+   "explanation": "I've got long hair. 意思是“我有长头发”。考点：hair 头发；I've got … 我有……",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · hair 头发；I've got … 我有……"
+   },
+   "figure": "pic",
+   "pic": ["👧"],
+   "picText": "图：女孩"
+  },
+  {
+   "id": "g3t2-sc-034",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你指着大象说“它有一个长鼻子”：",
+   "options": ["It's got a small nose.", "It's got a long nose.", "It's got two noses."],
+   "answer": "It's got a long nose.",
+   "explanation": "It's got a long nose. 意思是“它有一个长鼻子”。考点：it 后面用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · it 后面用 has got（'s got）。"
+   },
+   "figure": "pic",
+   "pic": ["🐘"],
+   "picText": "图：大象"
+  },
+  {
+   "id": "g3t2-sc-035",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“他的耳朵很大”：",
+   "options": ["She's got big ears.", "He's got big eyes.", "He's got big ears."],
+   "answer": "He's got big ears.",
+   "explanation": "He's got big ears. 意思是“他有一双大耳朵”。考点：he 他，she 她；he 后面用 has got（'s got）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · he 他，she 她；he 后面用 has got（'s got）。"
+   },
+   "figure": "pic",
+   "pic": ["👦", "👂"],
+   "picText": "图：男孩、耳朵"
+  },
+  {
+   "id": "g3t2-sc-036",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我用鼻子闻”：",
+   "options": ["I eat with my nose.", "I smell with my nose.", "I hear with my nose."],
+   "answer": "I smell with my nose.",
+   "explanation": "I smell with my nose. 意思是“我用鼻子闻”。考点：smell 闻，hear 听，eat 吃；with my … 用我的……",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · smell 闻，hear 听，eat 吃；with my … 用我的……"
+   },
+   "figure": "pic",
+   "pic": ["👃"],
+   "picText": "图：鼻子"
+  },
+  {
+   "id": "g3t2-sc-037",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我用耳朵听”：",
+   "options": ["I talk with my ears.", "I hear with my eyes.", "I hear with my ears."],
+   "answer": "I hear with my ears.",
+   "explanation": "I hear with my ears. 意思是“我用耳朵听”。考点：hear 听见，用耳朵 ears。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · hear 听见，用耳朵 ears。"
+   },
+   "figure": "pic",
+   "pic": ["👂"],
+   "picText": "图：耳朵"
+  },
+  {
+   "id": "g3t2-sc-038",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我用嘴吃东西”：",
+   "options": ["I eat with my mouth.", "I smell with my mouth.", "I eat with my hands."],
+   "answer": "I eat with my mouth.",
+   "explanation": "I eat with my mouth. 意思是“我用嘴吃东西”。考点：eat 吃，mouth 嘴。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · eat 吃，mouth 嘴。"
+   },
+   "figure": "pic",
+   "pic": ["👄"],
+   "picText": "图：嘴"
+  },
+  {
+   "id": "g3t2-sc-039",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "“两只脚”用英语怎么说？",
+   "options": ["two foots", "two foot", "two feet"],
+   "answer": "two feet",
+   "explanation": "two feet 意思是“两只脚”。考点：foot 的复数是 feet，不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · foot 的复数是 feet，不加 s。"
+   },
+   "figure": "pic",
+   "pic": ["🦶", "🦶"],
+   "picText": "图：两只脚"
+  },
+  {
+   "id": "g3t2-sc-040",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "“孩子们”用英语怎么说？",
+   "options": ["children", "childs", "child"],
+   "answer": "children",
+   "explanation": "children 意思是“孩子们”。考点：child 的复数是 children。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · child 的复数是 children。"
+   },
+   "figure": "pic",
+   "pic": ["👦", "👧", "👦"],
+   "picText": "图：几个孩子"
+  },
+  {
+   "id": "g3t2-sc-041",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "做游戏时，你说“摸摸你的头”：",
+   "options": ["Touch your face.", "Touch your head.", "Touch your hand."],
+   "answer": "Touch your head.",
+   "explanation": "Touch your head. 意思是“摸摸你的头”。考点：head 头，hand 手，face 脸。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · head 头，hand 手，face 脸。"
+   }
+  },
+  {
+   "id": "g3t2-sc-042",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "下雪了，你想和朋友堆雪人，你说：",
+   "options": ["Let's make a snowman.", "Let's go to the zoo.", "Look at the panda."],
+   "answer": "Let's make a snowman.",
+   "explanation": "Let's make a snowman. 意思是“我们来堆雪人吧”。考点：Let's make a snowman. 我们来堆雪人吧。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · Let's make a snowman. 我们来堆雪人吧。"
+   },
+   "figure": "pic",
+   "pic": ["⛄"],
+   "picText": "图：雪人"
+  },
+  {
+   "id": "g3t2-sc-043",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "“身体”用英语怎么说？",
+   "options": ["hand", "body", "head"],
+   "answer": "body",
+   "explanation": "body 意思是“身体”。考点：body 身体，head 头，hand 手。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · body 身体，head 头，hand 手。"
+   },
+   "figure": "pic",
+   "pic": ["🧍"],
+   "picText": "图：人的身体"
+  },
+  {
+   "id": "g3t2-sc-044",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "“手臂”用英语怎么说？",
+   "options": ["hand", "leg", "arm"],
+   "answer": "arm",
+   "explanation": "arm 意思是“手臂”。考点：arm 手臂，leg 腿，hand 手。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · arm 手臂，leg 腿，hand 手。"
+   },
+   "figure": "pic",
+   "pic": ["💪"],
+   "picText": "图：手臂"
+  },
+  {
+   "id": "g3t2-sc-045",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "“腿”用英语怎么说？",
+   "options": ["foot", "leg", "arm"],
+   "answer": "leg",
+   "explanation": "leg 意思是“腿”。考点：leg 腿，arm 手臂，foot 脚。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · leg 腿，arm 手臂，foot 脚。"
+   },
+   "figure": "pic",
+   "pic": ["🦵"],
+   "picText": "图：腿"
+  },
+  {
+   "id": "g3t2-sc-046",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "“耳朵”用英语怎么说？",
+   "options": ["eye", "nose", "ear"],
+   "answer": "ear",
+   "explanation": "ear 意思是“耳朵”。考点：ear 耳朵，eye 眼睛，nose 鼻子。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · ear 耳朵，eye 眼睛，nose 鼻子。"
+   },
+   "figure": "pic",
+   "pic": ["👂"],
+   "picText": "图：耳朵"
+  },
+  {
+   "id": "g3t2-sc-047",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "“嘴”用英语怎么说？",
+   "options": ["mouth", "nose", "face"],
+   "answer": "mouth",
+   "explanation": "mouth 意思是“嘴”。考点：mouth 嘴，nose 鼻子，face 脸。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · mouth 嘴，nose 鼻子，face 脸。"
+   },
+   "figure": "pic",
+   "pic": ["👄"],
+   "picText": "图：嘴"
+  },
+  {
+   "id": "g3t2-sc-048",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你指着自己的脸说：",
+   "options": ["This is my hand.", "This is my foot.", "This is my face."],
+   "answer": "This is my face.",
+   "explanation": "This is my face. 意思是“这是我的脸”。考点：face 脸。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · face 脸。"
+   },
+   "figure": "pic",
+   "pic": ["🙂"],
+   "picText": "图：脸"
+  },
+  {
+   "id": "g3t2-sc-049",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "朋友问 Have you got long hair? 你是短头发，你回答：",
+   "options": ["No, I haven't.", "No, I'm not.", "Yes, I have."],
+   "answer": "No, I haven't.",
+   "explanation": "No, I haven't. 意思是“不，我没有”。考点：Have you got …? 回答 Yes, I have. / No, I haven't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · Have you got …? 回答 Yes, I have. / No, I haven't."
+   }
+  },
+  {
+   "id": "g3t2-sc-050",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "朋友问 Has your sister got long hair? 你妹妹是长头发，你回答：",
+   "options": ["Yes, he has.", "Yes, she has.", "No, she hasn't."],
+   "answer": "Yes, she has.",
+   "explanation": "Yes, she has. 意思是“是的，她是长头发”。考点：Has she got …? 回答 Yes, she has. / No, she hasn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · Has she got …? 回答 Yes, she has. / No, she hasn't."
+   },
+   "figure": "pic",
+   "pic": ["👧"],
+   "picText": "图：女孩"
+  },
+  {
+   "id": "g3t2-sc-051",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我有两只手”：",
+   "options": ["I've got two hands.", "I've got two hand.", "I've got two arms."],
+   "answer": "I've got two hands.",
+   "explanation": "I've got two hands. 意思是“我有两只手”。考点：两个以上用复数 hands。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · 两个以上用复数 hands。"
+   },
+   "figure": "pic",
+   "pic": ["✋", "🤚"],
+   "picText": "图：两只手"
+  },
+  {
+   "id": "g3t2-sc-052",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“猴子的胳膊很长”：",
+   "options": ["The monkey has got a long nose.", "The monkey has got long arms.", "The monkey has got long ears."],
+   "answer": "The monkey has got long arms.",
+   "explanation": "The monkey has got long arms. 意思是“猴子有长长的胳膊”。考点：arm 手臂；the monkey 后面用 has got。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · arm 手臂；the monkey 后面用 has got。"
+   },
+   "figure": "pic",
+   "pic": ["🐒"],
+   "picText": "图：猴子"
+  },
+  {
+   "id": "g3t2-sc-053",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“长颈鹿的腿很长”：",
+   "options": ["The giraffe has got long ears.", "The giraffe has got short legs.", "The giraffe has got long legs."],
+   "answer": "The giraffe has got long legs.",
+   "explanation": "The giraffe has got long legs. 意思是“长颈鹿有长长的腿”。考点：leg 腿，long 长的，short 短的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · leg 腿，long 长的，short 短的。"
+   },
+   "figure": "pic",
+   "pic": ["🦒"],
+   "picText": "图：长颈鹿"
+  },
+  {
+   "id": "g3t2-sc-054",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "下面哪个词不是身体部位？",
+   "options": ["toe", "zoo", "arm"],
+   "answer": "zoo",
+   "explanation": "zoo 意思是“动物园”。考点：zoo 是动物园；arm 手臂、toe 脚趾都是身体部位。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · zoo 是动物园；arm 手臂、toe 脚趾都是身体部位。"
+   }
+  },
+  {
+   "id": "g3t2-sc-055",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "做游戏时，你想让大家停下来，你说：",
+   "options": ["Look at me!", "Touch your toes!", "Stop!"],
+   "answer": "Stop!",
+   "explanation": "Stop! 意思是“停！”。考点：Stop! 停下！",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · Stop! 停下！"
+   },
+   "figure": "pic",
+   "pic": ["✋"],
+   "picText": "图：停止的手势"
+  },
+  {
+   "id": "g3t2-sc-056",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "比赛赢了，你高兴地说“我们是最棒的队！”：",
+   "options": ["We're the best team!", "We're the best snowman!", "We're the best food!"],
+   "answer": "We're the best team!",
+   "explanation": "We're the best team! 意思是“我们是最棒的队！”。考点：team 队，best 最好的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · team 队，best 最好的。"
+   },
+   "figure": "pic",
+   "pic": ["🏆"],
+   "picText": "图：奖杯"
+  },
+  {
+   "id": "g3t2-sc-057",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["My hands is small.", "My hand are small.", "My hands are small."],
+   "answer": "My hands are small.",
+   "explanation": "My hands are small. 意思是“我的手很小”。考点：hands 是复数，后面用 are。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · hands 是复数，后面用 are。"
+   }
+  },
+  {
+   "id": "g3t2-sc-058",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["She has got long hair.", "She has got long hairs.", "She have got long hair."],
+   "answer": "She has got long hair.",
+   "explanation": "She has got long hair. 意思是“她有长头发”。考点：she 后面用 has got；hair（头发）不加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · she 后面用 has got；hair（头发）不加 s。"
+   }
+  },
+  {
+   "id": "g3t2-sc-059",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "你想说“我有十个脚趾”：",
+   "options": ["I've got two toes.", "I've got ten toes.", "I've got ten fingers."],
+   "answer": "I've got ten toes.",
+   "explanation": "I've got ten toes. 意思是“我有十个脚趾”。考点：toe 脚趾，ten toes 十个脚趾。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · toe 脚趾，ten toes 十个脚趾。"
+   }
+  },
+  {
+   "id": "g3t2-sc-060",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "老师问你用什么看东西，你想说“我用眼睛看”：",
+   "options": ["I see with my eyes.", "I see with my ears.", "I see with my mouth."],
+   "answer": "I see with my eyes.",
+   "explanation": "I see with my eyes. 意思是“我用眼睛看”。考点：see 看，eyes 眼睛。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 2 Know your body",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Know your body · see 看，eyes 眼睛。"
+   },
+   "figure": "pic",
+   "pic": ["👀"],
+   "picText": "图：眼睛"
+  },
+  {
+   "id": "g3t2-sc-061",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你喜欢吃面条，你说：",
+   "options": ["I like rice.", "I don't like noodles.", "I like noodles."],
+   "answer": "I like noodles.",
+   "explanation": "I like noodles. 意思是“我喜欢面条”。考点：I like … 我喜欢……",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I like … 我喜欢……"
+   },
+   "figure": "pic",
+   "pic": ["🍜"],
+   "picText": "图：面条"
+  },
+  {
+   "id": "g3t2-sc-062",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你不喜欢吃胡萝卜，你说：",
+   "options": ["I don't like carrots.", "I like carrots.", "I don't like tomatoes."],
+   "answer": "I don't like carrots.",
+   "explanation": "I don't like carrots. 意思是“我不喜欢胡萝卜”。考点：I don't like … 我不喜欢……",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I don't like … 我不喜欢……"
+   },
+   "figure": "pic",
+   "pic": ["🥕"],
+   "picText": "图：胡萝卜"
+  },
+  {
+   "id": "g3t2-sc-063",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友问 Do you like fish? 你喜欢，你回答：",
+   "options": ["No, I don't.", "Yes, I am.", "Yes, I do."],
+   "answer": "Yes, I do.",
+   "explanation": "Yes, I do. 意思是“是的，我喜欢”。考点：Do you like …? 回答 Yes, I do. / No, I don't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you like …? 回答 Yes, I do. / No, I don't."
+   },
+   "figure": "pic",
+   "pic": ["🐟"],
+   "picText": "图：鱼"
+  },
+  {
+   "id": "g3t2-sc-064",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友问 Do you like tomatoes? 你不喜欢，你回答：",
+   "options": ["No, I don't.", "Yes, I do.", "No, I'm not."],
+   "answer": "No, I don't.",
+   "explanation": "No, I don't. 意思是“不，我不喜欢”。考点：Do you like …? 否定回答 No, I don't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you like …? 否定回答 No, I don't."
+   },
+   "figure": "pic",
+   "pic": ["🍅"],
+   "picText": "图：西红柿"
+  },
+  {
+   "id": "g3t2-sc-065",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想问朋友“你喜欢香蕉吗？”：",
+   "options": ["Do you like bears?", "Do you like bananas?", "Are you bananas?"],
+   "answer": "Do you like bananas?",
+   "explanation": "Do you like bananas? 意思是“你喜欢香蕉吗？”。考点：问别人喜不喜欢用 Do you like …?",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 问别人喜不喜欢用 Do you like …?"
+   },
+   "figure": "pic",
+   "pic": ["🍌"],
+   "picText": "图：香蕉"
+  },
+  {
+   "id": "g3t2-sc-066",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我哥哥喜欢鸡肉”：",
+   "options": ["My brother likes chicken.", "My brother like chicken.", "My brother likes fish."],
+   "answer": "My brother likes chicken.",
+   "explanation": "My brother likes chicken. 意思是“我哥哥喜欢鸡肉”。考点：说单个的别人喜欢时 like 加 s：likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 说单个的别人喜欢时 like 加 s：likes。"
+   },
+   "figure": "pic",
+   "pic": ["👦", "🍗"],
+   "picText": "图：男孩、鸡腿"
+  },
+  {
+   "id": "g3t2-sc-067",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我妈妈不喜欢肉”：",
+   "options": ["My mum don't like meat.", "My mum doesn't like meat.", "My mum likes meat."],
+   "answer": "My mum doesn't like meat.",
+   "explanation": "My mum doesn't like meat. 意思是“我妈妈不喜欢肉”。考点：he、she、my mum 等后面用 doesn't like。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · he、she、my mum 等后面用 doesn't like。"
+   },
+   "figure": "pic",
+   "pic": ["👩", "🥩"],
+   "picText": "图：妈妈、肉"
+  },
+  {
+   "id": "g3t2-sc-068",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你尝了一口草莓，觉得很好吃，你说：",
+   "options": ["It's fast!", "It's tall!", "It's yummy!"],
+   "answer": "It's yummy!",
+   "explanation": "It's yummy! 意思是“真好吃！”。考点：yummy 美味的，很好吃的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · yummy 美味的，很好吃的。"
+   },
+   "figure": "pic",
+   "pic": ["🍓"],
+   "picText": "图：草莓"
+  },
+  {
+   "id": "g3t2-sc-069",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你告诉朋友早餐有牛奶和香蕉：",
+   "options": [
+    "I don't like milk and bananas.",
+    "We've got milk and bananas for breakfast.",
+    "We've got milk and bananas for lunch."
+   ],
+   "answer": "We've got milk and bananas for breakfast.",
+   "explanation": "We've got milk and bananas for breakfast. 意思是“我们早餐有牛奶和香蕉”。考点：for breakfast 早餐吃，for lunch 午餐吃。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · for breakfast 早餐吃，for lunch 午餐吃。"
+   },
+   "figure": "pic",
+   "pic": ["🥛", "🍌"],
+   "picText": "图：牛奶、香蕉"
+  },
+  {
+   "id": "g3t2-sc-070",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "中午，妈妈把午饭做好了，她说：",
+   "options": ["Lunch is yummy!", "Breakfast is ready!", "Lunch is ready!"],
+   "answer": "Lunch is ready!",
+   "explanation": "Lunch is ready! 意思是“午饭准备好了！”。考点：lunch 午餐，ready 准备好的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · lunch 午餐，ready 准备好的。"
+   },
+   "figure": "pic",
+   "pic": ["🍚", "🐟"],
+   "picText": "图：米饭、鱼"
+  },
+  {
+   "id": "g3t2-sc-071",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "下午，你想和奶奶一起喝下午茶，你说：",
+   "options": ["Let's have afternoon tea.", "Let's go to the zoo.", "Let's have breakfast."],
+   "answer": "Let's have afternoon tea.",
+   "explanation": "Let's have afternoon tea. 意思是“我们来喝下午茶吧”。考点：afternoon tea 下午茶。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · afternoon tea 下午茶。"
+   },
+   "figure": "pic",
+   "pic": ["🍵", "🍰"],
+   "picText": "图：茶、蛋糕"
+  },
+  {
+   "id": "g3t2-sc-072",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我喜欢水果”：",
+   "options": ["I like vegetables.", "I like fish.", "I like fruit."],
+   "answer": "I like fruit.",
+   "explanation": "I like fruit. 意思是“我喜欢水果”。考点：fruit 水果，vegetable 蔬菜。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · fruit 水果，vegetable 蔬菜。"
+   },
+   "figure": "pic",
+   "pic": ["🍎", "🍌", "🍇"],
+   "picText": "图：苹果、香蕉、葡萄"
+  },
+  {
+   "id": "g3t2-sc-073",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“我喜欢沙拉”：",
+   "options": ["I like salad.", "I like sushi.", "I like sandwiches."],
+   "answer": "I like salad.",
+   "explanation": "I like salad. 意思是“我喜欢沙拉”。考点：salad 沙拉，sandwich 三明治，sushi 寿司。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · salad 沙拉，sandwich 三明治，sushi 寿司。"
+   },
+   "figure": "pic",
+   "pic": ["🥗"],
+   "picText": "图：沙拉"
+  },
+  {
+   "id": "g3t2-sc-074",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "“早餐”用英语怎么说？",
+   "options": ["lunch", "breakfast", "afternoon tea"],
+   "answer": "breakfast",
+   "explanation": "breakfast 意思是“早餐”。考点：breakfast 早餐，lunch 午餐。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · breakfast 早餐，lunch 午餐。"
+   }
+  },
+  {
+   "id": "g3t2-sc-075",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "“午餐”用英语怎么说？",
+   "options": ["lunch", "breakfast", "juice"],
+   "answer": "lunch",
+   "explanation": "lunch 意思是“午餐”。考点：lunch 午餐，breakfast 早餐，juice 果汁。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · lunch 午餐，breakfast 早餐，juice 果汁。"
+   }
+  },
+  {
+   "id": "g3t2-sc-076",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "“葡萄”用英语怎么说？",
+   "options": ["strawberry", "grape", "orange"],
+   "answer": "grape",
+   "explanation": "grape 意思是“葡萄”。考点：grape 葡萄，strawberry 草莓。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · grape 葡萄，strawberry 草莓。"
+   },
+   "figure": "pic",
+   "pic": ["🍇"],
+   "picText": "图：葡萄"
+  },
+  {
+   "id": "g3t2-sc-077",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "下面哪个是蔬菜？",
+   "options": ["banana", "chicken", "carrot"],
+   "answer": "carrot",
+   "explanation": "carrot 意思是“胡萝卜”。考点：carrot 胡萝卜是蔬菜；banana 香蕉是水果，chicken 鸡肉是肉。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · carrot 胡萝卜是蔬菜；banana 香蕉是水果，chicken 鸡肉是肉。"
+   }
+  },
+  {
+   "id": "g3t2-sc-078",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "下面哪个是水果？",
+   "options": ["rice", "strawberry", "cucumber"],
+   "answer": "strawberry",
+   "explanation": "strawberry 意思是“草莓”。考点：strawberry 草莓是水果；cucumber 黄瓜是蔬菜，rice 是米饭。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · strawberry 草莓是水果；cucumber 黄瓜是蔬菜，rice 是米饭。"
+   }
+  },
+  {
+   "id": "g3t2-sc-079",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "下面哪个是喝的？",
+   "options": ["noodles", "rice", "juice"],
+   "answer": "juice",
+   "explanation": "juice 意思是“果汁”。考点：juice 果汁可以喝；rice 米饭、noodles 面条是吃的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · juice 果汁可以喝；rice 米饭、noodles 面条是吃的。"
+   }
+  },
+  {
+   "id": "g3t2-sc-080",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你把三明治递给朋友，你说：",
+   "options": ["Here you are.", "Thank you.", "Goodbye!"],
+   "answer": "Here you are.",
+   "explanation": "Here you are. 意思是“给你”。考点：递东西给别人说 Here you are.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 递东西给别人说 Here you are."
+   },
+   "figure": "pic",
+   "pic": ["🥪"],
+   "picText": "图：三明治"
+  },
+  {
+   "id": "g3t2-sc-081",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友请你吃蛋糕，你说：",
+   "options": ["Here you are.", "Goodbye!", "Thank you!"],
+   "answer": "Thank you!",
+   "explanation": "Thank you! 意思是“谢谢你！”。考点：接受别人的东西要说 Thank you!",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · 接受别人的东西要说 Thank you!"
+   },
+   "figure": "pic",
+   "pic": ["🍰"],
+   "picText": "图：蛋糕"
+  },
+  {
+   "id": "g3t2-sc-082",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想问朋友“你喜欢饺子吗？”：",
+   "options": ["Do you like dumplings?", "Is it a dumpling?", "Do you like sushi?"],
+   "answer": "Do you like dumplings?",
+   "explanation": "Do you like dumplings? 意思是“你喜欢饺子吗？”。考点：Do you like …? 你喜欢……吗？",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Do you like …? 你喜欢……吗？"
+   },
+   "figure": "pic",
+   "pic": ["🥟"],
+   "picText": "图：饺子"
+  },
+  {
+   "id": "g3t2-sc-083",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“汤姆喜欢寿司”：",
+   "options": ["Tom likes salad.", "Tom likes sushi.", "Tom like sushi."],
+   "answer": "Tom likes sushi.",
+   "explanation": "Tom likes sushi. 意思是“汤姆喜欢寿司”。考点：Tom 是单个的别人，like 要加 s。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Tom 是单个的别人，like 要加 s。"
+   },
+   "figure": "pic",
+   "pic": ["👦", "🍣"],
+   "picText": "图：男孩、寿司"
+  },
+  {
+   "id": "g3t2-sc-084",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "朋友问 Does she like grapes? 她喜欢，你回答：",
+   "options": ["Yes, she does.", "Yes, she is.", "No, she doesn't."],
+   "answer": "Yes, she does.",
+   "explanation": "Yes, she does. 意思是“是的，她喜欢”。考点：Does she like …? 回答 Yes, she does. / No, she doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · Does she like …? 回答 Yes, she does. / No, she doesn't."
+   },
+   "figure": "pic",
+   "pic": ["👧", "🍇"],
+   "picText": "图：女孩、葡萄"
+  },
+  {
+   "id": "g3t2-sc-085",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“饺子真好吃”：",
+   "options": ["Dumplings are strong.", "Dumplings are yummy.", "Dumplings are cute."],
+   "answer": "Dumplings are yummy.",
+   "explanation": "Dumplings are yummy. 意思是“饺子很好吃”。考点：yummy 好吃的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · yummy 好吃的。"
+   },
+   "figure": "pic",
+   "pic": ["🥟"],
+   "picText": "图：饺子"
+  },
+  {
+   "id": "g3t2-sc-086",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "“玉米”用英语怎么说？",
+   "options": ["cake", "carrot", "corn"],
+   "answer": "corn",
+   "explanation": "corn 意思是“玉米”。考点：corn 玉米，carrot 胡萝卜，cake 蛋糕。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · corn 玉米，carrot 胡萝卜，cake 蛋糕。"
+   },
+   "figure": "pic",
+   "pic": ["🌽"],
+   "picText": "图：玉米"
+  },
+  {
+   "id": "g3t2-sc-087",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["She like noodles.", "She likes noodles.", "She likes noodle."],
+   "answer": "She likes noodles.",
+   "explanation": "She likes noodles. 意思是“她喜欢面条”。考点：she 后面 like 加 s；面条用 noodles。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · she 后面 like 加 s；面条用 noodles。"
+   }
+  },
+  {
+   "id": "g3t2-sc-088",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["I not like fish.", "I doesn't like fish.", "I don't like fish."],
+   "answer": "I don't like fish.",
+   "explanation": "I don't like fish. 意思是“我不喜欢鱼”。考点：I 后面用 don't like。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · I 后面用 don't like。"
+   }
+  },
+  {
+   "id": "g3t2-sc-089",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "“黄瓜”用英语怎么说？",
+   "options": ["cucumber", "corn", "carrot"],
+   "answer": "cucumber",
+   "explanation": "cucumber 意思是“黄瓜”。考点：cucumber 黄瓜。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · cucumber 黄瓜。"
+   },
+   "figure": "pic",
+   "pic": ["🥒"],
+   "picText": "图：黄瓜"
+  },
+  {
+   "id": "g3t2-sc-090",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "你想说“米饭和鱼很好吃”：",
+   "options": ["Rice and fish are tall.", "Rice and fish are fast.", "Rice and fish are yummy."],
+   "answer": "Rice and fish are yummy.",
+   "explanation": "Rice and fish are yummy. 意思是“米饭和鱼很好吃”。考点：yummy 好吃的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 3 Yummy food",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 Yummy food · yummy 好吃的。"
+   },
+   "figure": "pic",
+   "pic": ["🍚", "🐟"],
+   "picText": "图：米饭、鱼"
+  },
+  {
+   "id": "g3t2-sc-091",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想问新朋友的爱好是什么：",
+   "options": ["What colour is it?", "What's your hobby?", "What's your name?"],
+   "answer": "What's your hobby?",
+   "explanation": "What's your hobby? 意思是“你的爱好是什么？”。考点：问爱好用 What's your hobby?",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 问爱好用 What's your hobby?"
+   }
+  },
+  {
+   "id": "g3t2-sc-092",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友问 What's your hobby? 你喜欢游泳，你回答：",
+   "options": ["I like singing.", "I like swim.", "I like swimming."],
+   "answer": "I like swimming.",
+   "explanation": "I like swimming. 意思是“我喜欢游泳”。考点：like 后面接动词加 ing：swimming。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · like 后面接动词加 ing：swimming。"
+   },
+   "figure": "pic",
+   "pic": ["🏊"],
+   "picText": "图：游泳"
+  },
+  {
+   "id": "g3t2-sc-093",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友问你的爱好，你喜欢阅读，你回答：",
+   "options": ["I like dancing.", "I like reading.", "I like skating."],
+   "answer": "I like reading.",
+   "explanation": "I like reading. 意思是“我喜欢阅读”。考点：reading 阅读，dancing 跳舞，skating 滑冰。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · reading 阅读，dancing 跳舞，skating 滑冰。"
+   },
+   "figure": "pic",
+   "pic": ["📖"],
+   "picText": "图：书"
+  },
+  {
+   "id": "g3t2-sc-094",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我哥哥喜欢画画”：",
+   "options": ["My brother like drawing.", "My brother likes singing.", "My brother likes drawing."],
+   "answer": "My brother likes drawing.",
+   "explanation": "My brother likes drawing. 意思是“我哥哥喜欢画画”。考点：my brother 后面 like 加 s；drawing 画画。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · my brother 后面 like 加 s；drawing 画画。"
+   },
+   "figure": "pic",
+   "pic": ["👦", "🖍️"],
+   "picText": "图：男孩、蜡笔"
+  },
+  {
+   "id": "g3t2-sc-095",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我妹妹喜欢跳舞”：",
+   "options": ["My sister likes dancing.", "My sister likes skiing.", "My sister likes dance."],
+   "answer": "My sister likes dancing.",
+   "explanation": "My sister likes dancing. 意思是“我妹妹喜欢跳舞”。考点：likes 后面接 dancing（dance 去 e 加 ing）。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · likes 后面接 dancing（dance 去 e 加 ing）。"
+   },
+   "figure": "pic",
+   "pic": ["💃"],
+   "picText": "图：跳舞"
+  },
+  {
+   "id": "g3t2-sc-096",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友问 What do you like doing in your free time? 你喜欢放风筝：",
+   "options": ["I like skating.", "I like kites flying.", "I like flying kites."],
+   "answer": "I like flying kites.",
+   "explanation": "I like flying kites. 意思是“我喜欢放风筝”。考点：fly kites 放风筝，like 后面用 flying kites。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · fly kites 放风筝，like 后面用 flying kites。"
+   },
+   "figure": "pic",
+   "pic": ["🪁"],
+   "picText": "图：风筝"
+  },
+  {
+   "id": "g3t2-sc-097",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "冬天到了，你想约朋友去滑冰：",
+   "options": ["Let's go skating!", "Let's go to the zoo!", "Let's go swimming!"],
+   "answer": "Let's go skating!",
+   "explanation": "Let's go skating! 意思是“我们去滑冰吧！”。考点：go skating 去滑冰。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · go skating 去滑冰。"
+   },
+   "figure": "pic",
+   "pic": ["⛸️"],
+   "picText": "图：冰鞋"
+  },
+  {
+   "id": "g3t2-sc-098",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你的爱好是滑雪，你说：",
+   "options": ["I like singing.", "I like skiing.", "I like skating."],
+   "answer": "I like skiing.",
+   "explanation": "I like skiing. 意思是“我喜欢滑雪”。考点：ski 滑雪 → skiing，skate 滑冰 → skating。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · ski 滑雪 → skiing，skate 滑冰 → skating。"
+   },
+   "figure": "pic",
+   "pic": ["⛷️"],
+   "picText": "图：滑雪"
+  },
+  {
+   "id": "g3t2-sc-099",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你喜欢观察昆虫，你说：",
+   "options": ["I like watching insects.", "I like eating insects.", "I like drawing robots."],
+   "answer": "I like watching insects.",
+   "explanation": "I like watching insects. 意思是“我喜欢观察昆虫”。考点：watch insects 观察昆虫。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · watch insects 观察昆虫。"
+   },
+   "figure": "pic",
+   "pic": ["🐞"],
+   "picText": "图：瓢虫"
+  },
+  {
+   "id": "g3t2-sc-100",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我爷爷喜欢园艺”：",
+   "options": ["My grandpa likes swimming.", "My grandpa likes gardening.", "My grandpa likes skiing."],
+   "answer": "My grandpa likes gardening.",
+   "explanation": "My grandpa likes gardening. 意思是“我爷爷喜欢园艺”。考点：garden 做园艺 → gardening。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · garden 做园艺 → gardening。"
+   },
+   "figure": "pic",
+   "pic": ["👴", "🌻"],
+   "picText": "图：爷爷、花"
+  },
+  {
+   "id": "g3t2-sc-101",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你觉得观察昆虫很有趣，你说：",
+   "options": ["It's small!", "It's yummy!", "It's interesting!"],
+   "answer": "It's interesting!",
+   "explanation": "It's interesting! 意思是“真有趣！”。考点：interesting 有趣的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · interesting 有趣的。"
+   },
+   "figure": "pic",
+   "pic": ["🐞"],
+   "picText": "图：瓢虫"
+  },
+  {
+   "id": "g3t2-sc-102",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友问 Do you like singing? 你喜欢，你回答：",
+   "options": ["Yes, I am.", "Yes, I do.", "No, I don't."],
+   "answer": "Yes, I do.",
+   "explanation": "Yes, I do. 意思是“是的，我喜欢”。考点：Do you like …? 回答 Yes, I do.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · Do you like …? 回答 Yes, I do."
+   },
+   "figure": "pic",
+   "pic": ["🎤"],
+   "picText": "图：麦克风"
+  },
+  {
+   "id": "g3t2-sc-103",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友问 Does he like swimming? 他不喜欢，你回答：",
+   "options": ["Yes, he does.", "No, he isn't.", "No, he doesn't."],
+   "answer": "No, he doesn't.",
+   "explanation": "No, he doesn't. 意思是“不，他不喜欢”。考点：Does he like …? 否定回答 No, he doesn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · Does he like …? 否定回答 No, he doesn't."
+   },
+   "figure": "pic",
+   "pic": ["👦"],
+   "picText": "图：男孩"
+  },
+  {
+   "id": "g3t2-sc-104",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我空闲时喜欢画画”：",
+   "options": ["I like drawing in my free time.", "I like dancing in my free time.", "I like drawing at the zoo."],
+   "answer": "I like drawing in my free time.",
+   "explanation": "I like drawing in my free time. 意思是“我空闲时喜欢画画”。考点：in my free time 在我空闲的时候。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · in my free time 在我空闲的时候。"
+   },
+   "figure": "pic",
+   "pic": ["🖍️"],
+   "picText": "图：蜡笔"
+  },
+  {
+   "id": "g3t2-sc-105",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "“爱好”用英语怎么说？",
+   "options": ["home", "hello", "hobby"],
+   "answer": "hobby",
+   "explanation": "hobby 意思是“爱好”。考点：hobby 爱好。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · hobby 爱好。"
+   }
+  },
+  {
+   "id": "g3t2-sc-106",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "“游泳”用英语怎么说？",
+   "options": ["swim", "sing", "ski"],
+   "answer": "swim",
+   "explanation": "swim 意思是“游泳”。考点：swim 游泳，sing 唱歌，ski 滑雪。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · swim 游泳，sing 唱歌，ski 滑雪。"
+   },
+   "figure": "pic",
+   "pic": ["🏊"],
+   "picText": "图：游泳"
+  },
+  {
+   "id": "g3t2-sc-107",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "“滑冰”用英语怎么说？",
+   "options": ["ski", "skate", "swim"],
+   "answer": "skate",
+   "explanation": "skate 意思是“滑冰”。考点：skate 滑冰，ski 滑雪。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · skate 滑冰，ski 滑雪。"
+   },
+   "figure": "pic",
+   "pic": ["⛸️"],
+   "picText": "图：冰鞋"
+  },
+  {
+   "id": "g3t2-sc-108",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "“风筝”用英语怎么说？",
+   "options": ["kite", "white", "cake"],
+   "answer": "kite",
+   "explanation": "kite 意思是“风筝”。考点：kite 风筝。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · kite 风筝。"
+   },
+   "figure": "pic",
+   "pic": ["🪁"],
+   "picText": "图：风筝"
+  },
+  {
+   "id": "g3t2-sc-109",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "“机器人”用英语怎么说？",
+   "options": ["ruler", "robot", "rice"],
+   "answer": "robot",
+   "explanation": "robot 意思是“机器人”。考点：robot 机器人。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · robot 机器人。"
+   },
+   "figure": "pic",
+   "pic": ["🤖"],
+   "picText": "图：机器人"
+  },
+  {
+   "id": "g3t2-sc-110",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "“昆虫”用英语怎么说？",
+   "options": ["plant", "animal", "insect"],
+   "answer": "insect",
+   "explanation": "insect 意思是“昆虫”。考点：insect 昆虫，animal 动物，plant 植物。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · insect 昆虫，animal 动物，plant 植物。"
+   },
+   "figure": "pic",
+   "pic": ["🐞"],
+   "picText": "图：瓢虫"
+  },
+  {
+   "id": "g3t2-sc-111",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“他放学后喜欢游泳”：",
+   "options": ["He likes singing after school.", "He likes swimming after school.", "He like swimming after school."],
+   "answer": "He likes swimming after school.",
+   "explanation": "He likes swimming after school. 意思是“他放学后喜欢游泳”。考点：after school 放学后；he 后面用 likes。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · after school 放学后；he 后面用 likes。"
+   },
+   "figure": "pic",
+   "pic": ["👦", "🏊"],
+   "picText": "图：男孩、游泳"
+  },
+  {
+   "id": "g3t2-sc-112",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我喜欢种植物”：",
+   "options": ["I like eating plants.", "I like watching robots.", "I like growing plants."],
+   "answer": "I like growing plants.",
+   "explanation": "I like growing plants. 意思是“我喜欢种植物”。考点：grow plants 种植物。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · grow plants 种植物。"
+   },
+   "figure": "pic",
+   "pic": ["🌱"],
+   "picText": "图：幼苗"
+  },
+  {
+   "id": "g3t2-sc-113",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友问 What's her hobby? 图上的女孩在跳舞，你回答：",
+   "options": ["She likes dancing.", "She likes swimming.", "He likes dancing."],
+   "answer": "She likes dancing.",
+   "explanation": "She likes dancing. 意思是“她喜欢跳舞”。考点：her 她的；回答用 She likes …",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · her 她的；回答用 She likes …"
+   },
+   "figure": "pic",
+   "pic": ["💃"],
+   "picText": "图：跳舞的女孩"
+  },
+  {
+   "id": "g3t2-sc-114",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友问 What's his hobby? 图上的男孩在画画，你回答：",
+   "options": ["He likes skating.", "She likes drawing.", "He likes drawing."],
+   "answer": "He likes drawing.",
+   "explanation": "He likes drawing. 意思是“他喜欢画画”。考点：his 他的；回答用 He likes …",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · his 他的；回答用 He likes …"
+   },
+   "figure": "pic",
+   "pic": ["👦", "🖍️"],
+   "picText": "图：男孩、蜡笔"
+  },
+  {
+   "id": "g3t2-sc-115",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想邀请朋友一起唱歌，你说：",
+   "options": ["Let's sing!", "Let's ski!", "Let's swim!"],
+   "answer": "Let's sing!",
+   "explanation": "Let's sing! 意思是“我们来唱歌吧！”。考点：sing 唱歌，swim 游泳，ski 滑雪。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · sing 唱歌，swim 游泳，ski 滑雪。"
+   },
+   "figure": "pic",
+   "pic": ["🎤"],
+   "picText": "图：麦克风"
+  },
+  {
+   "id": "g3t2-sc-116",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["I likes swimming.", "I like swimming.", "I like swiming."],
+   "answer": "I like swimming.",
+   "explanation": "I like swimming. 意思是“我喜欢游泳”。考点：swim 要双写 m 再加 ing：swimming；I 后面用 like。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · swim 要双写 m 再加 ing：swimming；I 后面用 like。"
+   }
+  },
+  {
+   "id": "g3t2-sc-117",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["She likes reading.", "She likes reads.", "She like reading."],
+   "answer": "She likes reading.",
+   "explanation": "She likes reading. 意思是“她喜欢阅读”。考点：she 后面用 likes，likes 后面接 reading。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · she 后面用 likes，likes 后面接 reading。"
+   }
+  },
+  {
+   "id": "g3t2-sc-118",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想问朋友“你空闲时喜欢做什么？”：",
+   "options": ["What colour do you like?", "What do you like doing in your free time?", "What's your name?"],
+   "answer": "What do you like doing in your free time?",
+   "explanation": "What do you like doing in your free time? 意思是“你空闲时喜欢做什么？”。考点：问喜欢做什么用 What do you like doing?",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 问喜欢做什么用 What do you like doing?"
+   }
+  },
+  {
+   "id": "g3t2-sc-119",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "朋友说 I like watching insects. 你也喜欢，你说：",
+   "options": ["Thank you!", "Goodbye!", "Me too!"],
+   "answer": "Me too!",
+   "explanation": "Me too! 意思是“我也是！”。考点：表示“我也一样”说 Me too!",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · 表示“我也一样”说 Me too!"
+   },
+   "figure": "pic",
+   "pic": ["🐞"],
+   "picText": "图：瓢虫"
+  },
+  {
+   "id": "g3t2-sc-120",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "你想说“我有很多风筝”：",
+   "options": ["I've got a kite.", "I've got a lot of kites.", "I like a lot of robots."],
+   "answer": "I've got a lot of kites.",
+   "explanation": "I've got a lot of kites. 意思是“我有很多风筝”。考点：a lot of 许多。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 4 What's your hobby?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 What's your hobby? · a lot of 许多。"
+   },
+   "figure": "pic",
+   "pic": ["🪁", "🪁", "🪁"],
+   "picText": "图：很多风筝"
+  },
+  {
+   "id": "g3t2-sc-121",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想问现在几点了：",
+   "options": ["What time is it?", "What's this?", "What day is it?"],
+   "answer": "What time is it?",
+   "explanation": "What time is it? 意思是“现在几点了？”。考点：问时间用 What time is it?",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 问时间用 What time is it?"
+   },
+   "figure": "pic",
+   "pic": ["🕰️"],
+   "picText": "图：钟"
+  },
+  {
+   "id": "g3t2-sc-122",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "看图，朋友问 What time is it? 你回答：",
+   "options": ["It's half past seven.", "It's seven o'clock.", "It's eight o'clock."],
+   "answer": "It's seven o'clock.",
+   "explanation": "It's seven o'clock. 意思是“现在七点整”。考点：整点用 It's … o'clock.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点用 It's … o'clock."
+   },
+   "figure": "pic",
+   "pic": ["seven o'clock"],
+   "picText": "图：钟面七点整"
+  },
+  {
+   "id": "g3t2-sc-123",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "看图，朋友问 What time is it? 你回答：",
+   "options": ["It's half past eight.", "It's eight o'clock.", "It's half past nine."],
+   "answer": "It's half past eight.",
+   "explanation": "It's half past eight. 意思是“现在八点半”。考点：几点半用 It's half past …",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 几点半用 It's half past …"
+   },
+   "figure": "pic",
+   "pic": ["half past eight"],
+   "picText": "图：钟面八点半"
+  },
+  {
+   "id": "g3t2-sc-124",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "看图，朋友问 What time is it? 你回答：",
+   "options": ["It's six fifteen.", "It's six thirty.", "It's seven thirty."],
+   "answer": "It's six thirty.",
+   "explanation": "It's six thirty. 意思是“现在六点三十分”。考点：six thirty = half past six，六点半。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · six thirty = half past six，六点半。"
+   },
+   "figure": "pic",
+   "pic": ["half past six"],
+   "picText": "图：钟面六点半"
+  },
+  {
+   "id": "g3t2-sc-125",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "看图，朋友问 What time is it? 你回答：",
+   "options": ["It's nine thirty.", "It's five fifteen.", "It's nine fifteen."],
+   "answer": "It's nine fifteen.",
+   "explanation": "It's nine fifteen. 意思是“现在九点十五分”。考点：先说几点，再说几分：nine fifteen 九点十五分。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 先说几点，再说几分：nine fifteen 九点十五分。"
+   },
+   "figure": "pic",
+   "pic": ["nine fifteen"],
+   "picText": "图：钟面九点十五分"
+  },
+  {
+   "id": "g3t2-sc-126",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "六点了，妈妈叫你吃晚饭，她说：",
+   "options": ["It's time for school.", "It's time for dinner.", "It's time for breakfast."],
+   "answer": "It's time for dinner.",
+   "explanation": "It's time for dinner. 意思是“该吃晚饭了”。考点：It's time for + 名词：该……了。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for + 名词：该……了。"
+   },
+   "figure": "pic",
+   "pic": ["six o'clock", "🍽️"],
+   "picText": "图：钟面六点整、餐具"
+  },
+  {
+   "id": "g3t2-sc-127",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "晚上七点，你该写作业了，你说：",
+   "options": ["It's time for lunch.", "It's time to go to the zoo.", "It's time to do my homework."],
+   "answer": "It's time to do my homework.",
+   "explanation": "It's time to do my homework. 意思是“我该做作业了”。考点：It's time to + 动词：该做……了。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time to + 动词：该做……了。"
+   },
+   "figure": "pic",
+   "pic": ["seven o'clock", "📝"],
+   "picText": "图：钟面七点整、作业本"
+  },
+  {
+   "id": "g3t2-sc-128",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "早上七点半，你要去上学，你说：",
+   "options": [
+    "It's half past seven. It's time to go to school.",
+    "It's seven o'clock. It's time to go to school.",
+    "It's half past seven. It's time for dinner."
+   ],
+   "answer": "It's half past seven. It's time to go to school.",
+   "explanation": "It's half past seven. It's time to go to school. 意思是“七点半了，该去上学了”。考点：half past seven 七点半；go to school 去上学。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · half past seven 七点半；go to school 去上学。"
+   },
+   "figure": "pic",
+   "pic": ["half past seven", "🏫"],
+   "picText": "图：钟面七点半、学校"
+  },
+  {
+   "id": "g3t2-sc-129",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "朋友问 Is it eight o'clock? 钟表正是八点，你回答：",
+   "options": ["Yes, I do.", "No, it isn't.", "Yes, it is."],
+   "answer": "Yes, it is.",
+   "explanation": "Yes, it is. 意思是“是的，是八点”。考点：Is it …? 回答 Yes, it is. / No, it isn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · Is it …? 回答 Yes, it is. / No, it isn't."
+   },
+   "figure": "pic",
+   "pic": ["eight o'clock"],
+   "picText": "图：钟面八点整"
+  },
+  {
+   "id": "g3t2-sc-130",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "朋友问 Is it ten o'clock? 钟表是九点，你回答：",
+   "options": ["No, it isn't. It's nine o'clock.", "No, it isn't. It's ten o'clock.", "Yes, it is."],
+   "answer": "No, it isn't. It's nine o'clock.",
+   "explanation": "No, it isn't. It's nine o'clock. 意思是“不，不是。现在九点”。考点：Is it …? 否定回答 No, it isn't.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · Is it …? 否定回答 No, it isn't."
+   },
+   "figure": "pic",
+   "pic": ["nine o'clock"],
+   "picText": "图：钟面九点整"
+  },
+  {
+   "id": "g3t2-sc-131",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你的钟坏了，你想说“我需要一个钟”：",
+   "options": ["I've got a clock.", "I need a clock.", "I need a cake."],
+   "answer": "I need a clock.",
+   "explanation": "I need a clock. 意思是“我需要一个钟”。考点：need 需要，clock 钟。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · need 需要，clock 钟。"
+   },
+   "figure": "pic",
+   "pic": ["🕰️"],
+   "picText": "图：钟"
+  },
+  {
+   "id": "g3t2-sc-132",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "你想和妈妈一起给奶奶打电话，你说：",
+   "options": ["Let's call Grandma.", "Let's visit the zoo.", "Let's draw Grandma."],
+   "answer": "Let's call Grandma.",
+   "explanation": "Let's call Grandma. 意思是“我们给奶奶打电话吧”。考点：call 打电话。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · call 打电话。"
+   },
+   "figure": "pic",
+   "pic": ["📞", "👵"],
+   "picText": "图：电话、奶奶"
+  },
+  {
+   "id": "g3t2-sc-133",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "“晚饭”用英语怎么说？",
+   "options": ["breakfast", "dinner", "lunch"],
+   "answer": "dinner",
+   "explanation": "dinner 意思是“晚饭”。考点：dinner 晚饭，lunch 午饭，breakfast 早饭。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · dinner 晚饭，lunch 午饭，breakfast 早饭。"
+   },
+   "figure": "pic",
+   "pic": ["🍽️"],
+   "picText": "图：餐具"
+  },
+  {
+   "id": "g3t2-sc-134",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "“家庭作业”用英语怎么说？",
+   "options": ["home", "hobby", "homework"],
+   "answer": "homework",
+   "explanation": "homework 意思是“家庭作业”。考点：homework 家庭作业，home 家，hobby 爱好。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · homework 家庭作业，home 家，hobby 爱好。"
+   },
+   "figure": "pic",
+   "pic": ["📝"],
+   "picText": "图：作业本"
+  },
+  {
+   "id": "g3t2-sc-135",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "“钟”用英语怎么说？",
+   "options": ["class", "clock", "cake"],
+   "answer": "clock",
+   "explanation": "clock 意思是“钟”。考点：clock 钟，cake 蛋糕，class 课。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · clock 钟，cake 蛋糕，class 课。"
+   },
+   "figure": "pic",
+   "pic": ["🕰️"],
+   "picText": "图：钟"
+  },
+  {
+   "id": "g3t2-sc-136",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "“晚上”用英语怎么说？",
+   "options": ["breakfast", "afternoon", "evening"],
+   "answer": "evening",
+   "explanation": "evening 意思是“晚上”。考点：evening 晚上，afternoon 下午。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · evening 晚上，afternoon 下午。"
+   },
+   "figure": "pic",
+   "pic": ["🌙"],
+   "picText": "图：月亮"
+  },
+  {
+   "id": "g3t2-sc-137",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "“十五”用英语怎么说？",
+   "options": ["fifteen", "thirty", "five"],
+   "answer": "fifteen",
+   "explanation": "fifteen 意思是“十五”。考点：fifteen 十五，five 五，thirty 三十。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · fifteen 十五，five 五，thirty 三十。"
+   }
+  },
+  {
+   "id": "g3t2-sc-138",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "“三十”用英语怎么说？",
+   "options": ["fifteen", "three", "thirty"],
+   "answer": "thirty",
+   "explanation": "thirty 意思是“三十”。考点：thirty 三十，three 三，fifteen 十五。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · thirty 三十，three 三，fifteen 十五。"
+   }
+  },
+  {
+   "id": "g3t2-sc-139",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "上课铃响了，你说：",
+   "options": ["It's time for class.", "It's time for bed.", "It's time for dinner."],
+   "answer": "It's time for class.",
+   "explanation": "It's time for class. 意思是“该上课了”。考点：class 课；It's time for class. 该上课了。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · class 课；It's time for class. 该上课了。"
+   },
+   "figure": "pic",
+   "pic": ["🔔"],
+   "picText": "图：铃铛"
+  },
+  {
+   "id": "g3t2-sc-140",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "晚上九点了，该睡觉了，你说：",
+   "options": [
+    "It's half past nine. It's time for school.",
+    "It's nine o'clock. It's time for bed.",
+    "It's nine o'clock. It's time for breakfast."
+   ],
+   "answer": "It's nine o'clock. It's time for bed.",
+   "explanation": "It's nine o'clock. It's time for bed. 意思是“九点了，该睡觉了”。考点：It's time for bed. 该睡觉了。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · It's time for bed. 该睡觉了。"
+   },
+   "figure": "pic",
+   "pic": ["nine o'clock", "🛏️"],
+   "picText": "图：钟面九点整、床"
+  },
+  {
+   "id": "g3t2-sc-141",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "妈妈问你准备好了吗，你回答“我准备好了”：",
+   "options": ["I'm ready!", "I'm fifteen!", "I'm a clock!"],
+   "answer": "I'm ready!",
+   "explanation": "I'm ready! 意思是“我准备好了！”。考点：ready 准备好的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · ready 准备好的。"
+   }
+  },
+  {
+   "id": "g3t2-sc-142",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "看图，爸爸问 What time is it? 你回答：",
+   "options": ["It's three thirty.", "It's three o'clock.", "It's a clock."],
+   "answer": "It's three o'clock.",
+   "explanation": "It's three o'clock. 意思是“现在三点整”。考点：整点用 It's … o'clock.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点用 It's … o'clock."
+   },
+   "figure": "pic",
+   "pic": ["three o'clock"],
+   "picText": "图：钟面三点整"
+  },
+  {
+   "id": "g3t2-sc-143",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "看图，朋友问 What time is it? 你回答：",
+   "options": ["It's half past five.", "It's four fifteen.", "It's four thirty."],
+   "answer": "It's four thirty.",
+   "explanation": "It's four thirty. 意思是“现在四点三十分”。考点：four thirty = half past four，四点半。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · four thirty = half past four，四点半。"
+   },
+   "figure": "pic",
+   "pic": ["half past four"],
+   "picText": "图：钟面四点半"
+  },
+  {
+   "id": "g3t2-sc-144",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "看图，朋友问 What time is it? 你回答：",
+   "options": ["It's half past ten.", "It's ten o'clock.", "It's two o'clock."],
+   "answer": "It's ten o'clock.",
+   "explanation": "It's ten o'clock. 意思是“现在十点整”。考点：整点用 It's … o'clock.",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 整点用 It's … o'clock."
+   },
+   "figure": "pic",
+   "pic": ["ten o'clock"],
+   "picText": "图：钟面十点整"
+  },
+  {
+   "id": "g3t2-sc-145",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "晚上见到邻居，你问好：",
+   "options": ["Good afternoon!", "Thank you!", "Good evening!"],
+   "answer": "Good evening!",
+   "explanation": "Good evening! 意思是“晚上好！”。考点：晚上见面说 Good evening!",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 晚上见面说 Good evening!"
+   },
+   "figure": "pic",
+   "pic": ["🌙"],
+   "picText": "图：月亮"
+  },
+  {
+   "id": "g3t2-sc-146",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "下午见到老师，你问好：",
+   "options": ["Good afternoon!", "Goodbye!", "Good evening!"],
+   "answer": "Good afternoon!",
+   "explanation": "Good afternoon! 意思是“下午好！”。考点：下午见面说 Good afternoon!",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 下午见面说 Good afternoon!"
+   },
+   "figure": "pic",
+   "pic": ["☀️"],
+   "picText": "图：太阳"
+  },
+  {
+   "id": "g3t2-sc-147",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["It's past half seven.", "It's seven half past.", "It's half past seven."],
+   "answer": "It's half past seven.",
+   "explanation": "It's half past seven. 意思是“现在七点半”。考点：几点半：half past + 钟点。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · 几点半：half past + 钟点。"
+   }
+  },
+  {
+   "id": "g3t2-sc-148",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["What time is it?", "What is time it?", "What time it is?"],
+   "answer": "What time is it?",
+   "explanation": "What time is it? 意思是“现在几点了？”。考点：What time is it? 是固定的问法。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · What time is it? 是固定的问法。"
+   }
+  },
+  {
+   "id": "g3t2-sc-149",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "朋友说 It's half past five. 你要回家了，你说：",
+   "options": ["Nice to meet you!", "I need to go home. Bye!", "Here you are."],
+   "answer": "I need to go home. Bye!",
+   "explanation": "I need to go home. Bye! 意思是“我得回家了。再见！”。考点：need to … 需要做某事。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · need to … 需要做某事。"
+   },
+   "figure": "pic",
+   "pic": ["half past five", "🏠"],
+   "picText": "图：钟面五点半、家"
+  },
+  {
+   "id": "g3t2-sc-150",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "“活动”用英语怎么说？",
+   "options": ["activity", "animal", "afternoon"],
+   "answer": "activity",
+   "explanation": "activity 意思是“活动”。考点：activity 活动。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 5 What time is it?",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 What time is it? · activity 活动。"
+   }
+  },
+  {
+   "id": "g3t2-sc-151",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想问今天星期几：",
+   "options": ["What time is it?", "What's your hobby?", "What day is it today?"],
+   "answer": "What day is it today?",
+   "explanation": "What day is it today? 意思是“今天星期几？”。考点：问星期几用 What day is it today?",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 问星期几用 What day is it today?"
+   },
+   "figure": "pic",
+   "pic": ["📅"],
+   "picText": "图：日历"
+  },
+  {
+   "id": "g3t2-sc-152",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "朋友问 What day is it today? 今天是星期一，你回答：",
+   "options": ["It's Monday.", "It's Sunday.", "It's one o'clock."],
+   "answer": "It's Monday.",
+   "explanation": "It's Monday. 意思是“今天星期一”。考点：Monday 星期一，Sunday 星期日。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Monday 星期一，Sunday 星期日。"
+   },
+   "figure": "pic",
+   "pic": ["📅"],
+   "picText": "图：日历"
+  },
+  {
+   "id": "g3t2-sc-153",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "朋友问 What day is it today? 今天是星期五，你回答：",
+   "options": ["It's Saturday.", "It's Thursday.", "It's Friday."],
+   "answer": "It's Friday.",
+   "explanation": "It's Friday. 意思是“今天星期五”。考点：Friday 星期五，Saturday 星期六，Thursday 星期四。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Friday 星期五，Saturday 星期六，Thursday 星期四。"
+   },
+   "figure": "pic",
+   "pic": ["📅"],
+   "picText": "图：日历"
+  },
+  {
+   "id": "g3t2-sc-154",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“我星期天去看望奶奶”：",
+   "options": ["I visit my grandma on Sunday.", "I visit my grandma on Monday.", "I play football on Sunday."],
+   "answer": "I visit my grandma on Sunday.",
+   "explanation": "I visit my grandma on Sunday. 意思是“我星期天去看望奶奶”。考点：visit 看望；在星期几用 on。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · visit 看望；在星期几用 on。"
+   },
+   "figure": "pic",
+   "pic": ["👵"],
+   "picText": "图：奶奶"
+  },
+  {
+   "id": "g3t2-sc-155",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“我们星期六踢足球”：",
+   "options": ["We play football on Tuesday.", "We play football on Saturday.", "We play basketball on Saturday."],
+   "answer": "We play football on Saturday.",
+   "explanation": "We play football on Saturday. 意思是“我们星期六踢足球”。考点：play football 踢足球；on Saturday 在星期六。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · play football 踢足球；on Saturday 在星期六。"
+   },
+   "figure": "pic",
+   "pic": ["⚽"],
+   "picText": "图：足球"
+  },
+  {
+   "id": "g3t2-sc-156",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“我星期二有美术课”：",
+   "options": ["I have art on Tuesday.", "I have music on Tuesday.", "I have art on Thursday."],
+   "answer": "I have art on Tuesday.",
+   "explanation": "I have art on Tuesday. 意思是“我星期二有美术课”。考点：art 美术，music 音乐。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · art 美术，music 音乐。"
+   },
+   "figure": "pic",
+   "pic": ["🎨"],
+   "picText": "图：调色盘"
+  },
+  {
+   "id": "g3t2-sc-157",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想说“我星期三有科学课”：",
+   "options": ["I have maths on Wednesday.", "I have science on Wednesday.", "I have science on Friday."],
+   "answer": "I have science on Wednesday.",
+   "explanation": "I have science on Wednesday. 意思是“我星期三有科学课”。考点：science 科学，maths 数学。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · science 科学，maths 数学。"
+   },
+   "figure": "pic",
+   "pic": ["🔬"],
+   "picText": "图：显微镜"
+  },
+  {
+   "id": "g3t2-sc-158",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想问朋友星期四有什么课：",
+   "options": ["What time is it?", "What day is it today?", "What do you have on Thursday?"],
+   "answer": "What do you have on Thursday?",
+   "explanation": "What do you have on Thursday? 意思是“你星期四有什么课？”。考点：What do you have on …? 问某天有什么课。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · What do you have on …? 问某天有什么课。"
+   }
+  },
+  {
+   "id": "g3t2-sc-159",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "朋友问 What do you have on Monday? 你星期一有英语和数学，你回答：",
+   "options": ["I have music and art.", "I have English and maths.", "It's Monday."],
+   "answer": "I have English and maths.",
+   "explanation": "I have English and maths. 意思是“我有英语和数学”。考点：English 英语，maths 数学。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · English 英语，maths 数学。"
+   }
+  },
+  {
+   "id": "g3t2-sc-160",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你这周每天都有很多活动，你说“我这周很忙”：",
+   "options": ["It's a busy clock.", "I'm eight this week.", "I'm busy this week."],
+   "answer": "I'm busy this week.",
+   "explanation": "I'm busy this week. 意思是“我这周很忙”。考点：busy 忙的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · busy 忙的。"
+   }
+  },
+  {
+   "id": "g3t2-sc-161",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "一周过得很开心，你说：",
+   "options": ["It's a great week!", "It's half past seven!", "It's a great zoo!"],
+   "answer": "It's a great week!",
+   "explanation": "It's a great week! 意思是“这是很棒的一周！”。考点：great 很棒的，week 星期；周。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · great 很棒的，week 星期；周。"
+   }
+  },
+  {
+   "id": "g3t2-sc-162",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你想约朋友星期天去公园：",
+   "options": ["Let's go to the park on Monday.", "Let's go to the zoo on Sunday.", "Let's go to the park on Sunday."],
+   "answer": "Let's go to the park on Sunday.",
+   "explanation": "Let's go to the park on Sunday. 意思是“我们星期天去公园吧”。考点：park 公园；on Sunday 在星期天。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · park 公园；on Sunday 在星期天。"
+   },
+   "figure": "pic",
+   "pic": ["🏞️"],
+   "picText": "图：公园"
+  },
+  {
+   "id": "g3t2-sc-163",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你给好朋友做了一张卡片，你说：",
+   "options": ["This card is for you.", "This bookmark is for you.", "This card is for me."],
+   "answer": "This card is for you.",
+   "explanation": "This card is for you. 意思是“这张卡片是给你的”。考点：… is for you. ……是给你的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · … is for you. ……是给你的。"
+   },
+   "figure": "pic",
+   "pic": ["💌"],
+   "picText": "图：卡片"
+  },
+  {
+   "id": "g3t2-sc-164",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "朋友送你一个书签，你说：",
+   "options": ["Goodbye!", "Thank you!", "Here you are."],
+   "answer": "Thank you!",
+   "explanation": "Thank you! 意思是“谢谢你！”。考点：收到礼物要说 Thank you!",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 收到礼物要说 Thank you!"
+   },
+   "figure": "pic",
+   "pic": ["🔖"],
+   "picText": "图：书签"
+  },
+  {
+   "id": "g3t2-sc-165",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "朋友说了一个好主意，你说：",
+   "options": ["Good idea!", "Good evening!", "Good afternoon!"],
+   "answer": "Good idea!",
+   "explanation": "Good idea! 意思是“好主意！”。考点：idea 主意；Good idea! 好主意！",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · idea 主意；Good idea! 好主意！"
+   },
+   "figure": "pic",
+   "pic": ["💡"],
+   "picText": "图：灯泡"
+  },
+  {
+   "id": "g3t2-sc-166",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "朋友说 Let's play basketball. 你同意，你说：",
+   "options": ["It's Monday.", "Sure!", "It's a card."],
+   "answer": "Sure!",
+   "explanation": "Sure! 意思是“当然好！”。考点：sure 当然，好的。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · sure 当然，好的。"
+   },
+   "figure": "pic",
+   "pic": ["🏀"],
+   "picText": "图：篮球"
+  },
+  {
+   "id": "g3t2-sc-167",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“星期三”用英语怎么说？",
+   "options": ["Thursday", "Tuesday", "Wednesday"],
+   "answer": "Wednesday",
+   "explanation": "Wednesday 意思是“星期三”。考点：Wednesday 星期三，Tuesday 星期二，Thursday 星期四。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Wednesday 星期三，Tuesday 星期二，Thursday 星期四。"
+   }
+  },
+  {
+   "id": "g3t2-sc-168",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“星期二”用英语怎么说？",
+   "options": ["Wednesday", "Tuesday", "Thursday"],
+   "answer": "Tuesday",
+   "explanation": "Tuesday 意思是“星期二”。考点：Tuesday 星期二，Thursday 星期四。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Tuesday 星期二，Thursday 星期四。"
+   }
+  },
+  {
+   "id": "g3t2-sc-169",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“星期四”用英语怎么说？",
+   "options": ["Saturday", "Tuesday", "Thursday"],
+   "answer": "Thursday",
+   "explanation": "Thursday 意思是“星期四”。考点：Thursday 星期四，Tuesday 星期二。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Thursday 星期四，Tuesday 星期二。"
+   }
+  },
+  {
+   "id": "g3t2-sc-170",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“星期六”用英语怎么说？",
+   "options": ["Saturday", "Sunday", "Friday"],
+   "answer": "Saturday",
+   "explanation": "Saturday 意思是“星期六”。考点：Saturday 星期六，Sunday 星期日。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Saturday 星期六，Sunday 星期日。"
+   }
+  },
+  {
+   "id": "g3t2-sc-171",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“音乐”用英语怎么说？",
+   "options": ["Monday", "maths", "music"],
+   "answer": "music",
+   "explanation": "music 意思是“音乐”。考点：music 音乐，maths 数学。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · music 音乐，maths 数学。"
+   },
+   "figure": "pic",
+   "pic": ["🎵"],
+   "picText": "图：音符"
+  },
+  {
+   "id": "g3t2-sc-172",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“数学”用英语怎么说？",
+   "options": ["maths", "music", "Monday"],
+   "answer": "maths",
+   "explanation": "maths 意思是“数学”。考点：maths 数学，music 音乐。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · maths 数学，music 音乐。"
+   }
+  },
+  {
+   "id": "g3t2-sc-173",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“科学”用英语怎么说？",
+   "options": ["subject", "science", "Sunday"],
+   "answer": "science",
+   "explanation": "science 意思是“科学”。考点：science 科学，subject 学科。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · science 科学，subject 学科。"
+   },
+   "figure": "pic",
+   "pic": ["🔬"],
+   "picText": "图：显微镜"
+  },
+  {
+   "id": "g3t2-sc-174",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "下面哪个词是学科？",
+   "options": ["maths", "park", "card"],
+   "answer": "maths",
+   "explanation": "maths 意思是“数学”。考点：maths 数学是学科；park 公园、card 卡片不是。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · maths 数学是学科；park 公园、card 卡片不是。"
+   }
+  },
+  {
+   "id": "g3t2-sc-175",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "你星期五参加钢琴俱乐部，你说：",
+   "options": ["I have basketball club on Friday.", "I have piano club on Friday.", "I have piano club on Monday."],
+   "answer": "I have piano club on Friday.",
+   "explanation": "I have piano club on Friday. 意思是“我星期五参加钢琴俱乐部”。考点：piano 钢琴，club 俱乐部。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · piano 钢琴，club 俱乐部。"
+   },
+   "figure": "pic",
+   "pic": ["🎹"],
+   "picText": "图：钢琴"
+  },
+  {
+   "id": "g3t2-sc-176",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "朋友问 What day is it today? 今天是星期四，你回答：",
+   "options": ["It's Tuesday.", "It's three o'clock.", "It's Thursday."],
+   "answer": "It's Thursday.",
+   "explanation": "It's Thursday. 意思是“今天星期四”。考点：Thursday 星期四。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Thursday 星期四。"
+   },
+   "figure": "pic",
+   "pic": ["📅"],
+   "picText": "图：日历"
+  },
+  {
+   "id": "g3t2-sc-177",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["It's Monday Today.", "It's Monday today.", "It's monday today."],
+   "answer": "It's Monday today.",
+   "explanation": "It's Monday today. 意思是“今天星期一”。考点：星期名称的首字母要大写：Monday。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 星期名称的首字母要大写：Monday。"
+   }
+  },
+  {
+   "id": "g3t2-sc-178",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "下面句子书写正确的是：",
+   "options": ["I have music on friday.", "I have music in Friday.", "I have music on Friday."],
+   "answer": "I have music on Friday.",
+   "explanation": "I have music on Friday. 意思是“我星期五有音乐课”。考点：在星期几用 on，星期名称首字母大写。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · 在星期几用 on，星期名称首字母大写。"
+   }
+  },
+  {
+   "id": "g3t2-sc-179",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "“电脑”用英语怎么说？",
+   "options": ["computer", "card", "piano"],
+   "answer": "computer",
+   "explanation": "computer 意思是“电脑”。考点：computer 电脑，piano 钢琴。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · computer 电脑，piano 钢琴。"
+   },
+   "figure": "pic",
+   "pic": ["💻"],
+   "picText": "图：电脑"
+  },
+  {
+   "id": "g3t2-sc-180",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "下面哪个词表示一周中的一天？",
+   "options": ["football", "flower", "Friday"],
+   "answer": "Friday",
+   "explanation": "Friday 意思是“星期五”。考点：Friday 星期五；flower 花，football 足球。",
+   "source": {
+    "book": "三年级下册英语（单元知识点）",
+    "unit": "Unit 6 A great week",
+    "point": "情景交际",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 情景交际",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 A great week · Friday 星期五；flower 花，football 足球。"
+   }
+  }
+ ]
+}

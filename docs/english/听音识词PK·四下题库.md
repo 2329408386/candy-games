@@ -1,0 +1,380 @@
+# 听音识词PK·四下题库复核清单
+
+> 本文件由 `python tools/banks.py --fix` 根据 `sites/english/banks/g4t2-listen-word.json` 生成，请修改题库后重新生成，不要直接编辑。
+
+共 180 题。每人默认20题（设置里可改5—30题，按比例抽），按分类抽取，双方不重复：U1×4、U2×4、U3×3、U4×3、U5×3、U6×3；或 U1×3、U2×3、U3×4、U4×4、U5×3、U6×3；或 U1×3、U2×3、U3×3、U4×3、U5×4、U6×4；或 U1×4、U2×3、U3×3、U4×4、U5×3、U6×3；或 U1×3、U2×4、U3×3、U4×3、U5×4、U6×3；或 U1×3、U2×3、U3×4、U4×3、U5×3、U6×4。
+
+- 题目依据四年级下册各单元核心单词和句型自编，非教材原题。
+- 每题都有录音：单人练习和联网PK出题时自动播放一次，双人同屏PK时点“再听一遍”播放。
+
+| 分类 | 题数 |
+|---|---:|
+| U1 | 30 |
+| U2 | 30 |
+| U3 | 30 |
+| U4 | 30 |
+| U5 | 30 |
+| U6 | 30 |
+
+## 逐题清单
+
+- g4t2-lw-001：听录音，选出相应的图片。（录音：doctor） 图片：doctor / police officer / cook / writer 答案：**doctor**
+  - 解析：录音读的是 doctor，意思是“医生”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-002：听录音，选出相应的图片。（录音：nurse） 图片：police officer / nurse / scientist / cook 答案：**nurse**
+  - 解析：录音读的是 nurse，意思是“护士”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-003：听录音，选出相应的图片。（录音：fireman） 图片：painter / worker / fireman / doctor 答案：**fireman**
+  - 解析：录音读的是 fireman，意思是“消防员”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-004：听录音，选出相应的图片。（录音：farmer） 图片：taxi / bee / cook / farmer 答案：**farmer**
+  - 解析：录音读的是 farmer，意思是“农民”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-005：听录音，选出相应的图片。（录音：cook） 图片：cook / fireman / scientist / nurse 答案：**cook**
+  - 解析：录音读的是 cook，意思是“厨师”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-006：听录音，选出相应的图片。（录音：police officer） 图片：fireman / police officer / taxi / worker 答案：**police officer**
+  - 解析：录音读的是 police officer，意思是“警察”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-007：听录音，选出相应的图片。（录音：painter） 图片：worker / doctor / painter / writer 答案：**painter**
+  - 解析：录音读的是 painter，意思是“画家”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-008：听录音，选出相应的图片。（录音：scientist） 图片：worker / doctor / bee / scientist 答案：**scientist**
+  - 解析：录音读的是 scientist，意思是“科学家”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-009：听录音，选出相应的图片。（录音：worker） 图片：worker / taxi / fireman / bee 答案：**worker**
+  - 解析：录音读的是 worker，意思是“工人”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-010：听录音，选出相应的图片。（录音：writer） 图片：doctor / writer / painter / fireman 答案：**writer**
+  - 解析：录音读的是 writer，意思是“作家”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-011：听录音，选出相应的图片。（录音：taxi） 图片：worker / scientist / taxi / doctor 答案：**taxi**
+  - 解析：录音读的是 taxi，意思是“出租车”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-012：听录音，选出相应的图片。（录音：bee） 图片：worker / taxi / fireman / bee 答案：**bee**
+  - 解析：录音读的是 bee，意思是“蜜蜂”。　来源：Unit 1 · 单词听辨
+- g4t2-lw-013：听录音，选出你听到的单词。（录音：doctor） 选项：doctor / dog / driver / door 答案：**doctor**
+  - 解析：录音读的是 doctor，意思是“医生”。注意和 dog、driver、door 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-014：听录音，选出你听到的单词。（录音：nurse） 选项：horse / nurse / nose / nine 答案：**nurse**
+  - 解析：录音读的是 nurse，意思是“护士”。注意和 horse、nose、nine 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-015：听录音，选出你听到的单词。（录音：farmer） 选项：fireman / father / farmer / family 答案：**farmer**
+  - 解析：录音读的是 farmer，意思是“农民”。注意和 fireman、father、family 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-016：听录音，选出你听到的单词。（录音：fireman） 选项：fine / farmer / five / fireman 答案：**fireman**
+  - 解析：录音读的是 fireman，意思是“消防员”。注意和 fine、farmer、five 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-017：听录音，选出你听到的单词。（录音：cook） 选项：cook / book / cake / look 答案：**cook**
+  - 解析：录音读的是 cook，意思是“厨师”。注意和 book、cake、look 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-018：听录音，选出你听到的单词。（录音：driver） 选项：doctor / driver / river / dinner 答案：**driver**
+  - 解析：录音读的是 driver，意思是“司机”。注意和 doctor、river、dinner 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-019：听录音，选出你听到的单词。（录音：scientist） 选项：seven / sister / scientist / science 答案：**scientist**
+  - 解析：录音读的是 scientist，意思是“科学家”。注意和 seven、sister、science 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-020：听录音，选出你听到的单词。（录音：writer） 选项：water / winter / white / writer 答案：**writer**
+  - 解析：录音读的是 writer，意思是“作家”。注意和 water、winter、white 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-021：听录音，选出你听到的单词。（录音：postman） 选项：postman / police / fireman / pencil 答案：**postman**
+  - 解析：录音读的是 postman，意思是“邮递员”。注意和 police、fireman、pencil 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-022：听录音，选出你听到的单词。（录音：night） 选项：nice / night / nine / light 答案：**night**
+  - 解析：录音读的是 night，意思是“夜晚”。注意和 nice、nine、light 区分。　来源：Unit 1 · 单词听辨
+- g4t2-lw-023：听录音，选出你听到的句子。（录音：What does he do?） 选项：What does she do? / Where does he work? / What does he do? / What do you do? 答案：**What does he do?**
+  - 解析：录音读的是 What does he do? 意思是“他是做什么工作的？”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-024：听录音，选出你听到的句子。（录音：She's a nurse.） 选项：She's a cook. / She's a doctor. / He's a nurse. / She's a nurse. 答案：**She's a nurse.**
+  - 解析：录音读的是 She's a nurse. 意思是“她是一名护士。”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-025：听录音，选出你听到的句子。（录音：He's a fireman.） 选项：He's a fireman. / She's a fireman. / He's a painter. / He's a farmer. 答案：**He's a fireman.**
+  - 解析：录音读的是 He's a fireman. 意思是“他是一名消防员。”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-026：听录音，选出你听到的句子。（录音：He works in a hospital.） 选项：She works in a hospital. / He works in a hospital. / He works on a farm. / He works in a school. 答案：**He works in a hospital.**
+  - 解析：录音读的是 He works in a hospital. 意思是“他在医院工作。”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-027：听录音，选出你听到的句子。（录音：My aunt is a police officer.） 选项：My mum is a police officer. / My aunt is a doctor. / My aunt is a police officer. / My uncle is a police officer. 答案：**My aunt is a police officer.**
+  - 解析：录音读的是 My aunt is a police officer. 意思是“我的阿姨是一名警察。”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-028：听录音，选出你听到的句子。（录音：She often works at night.） 选项：He often works at night. / She often works on Sunday. / She often sleeps at night. / She often works at night. 答案：**She often works at night.**
+  - 解析：录音读的是 She often works at night. 意思是“她经常在夜里工作。”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-029：听录音，选出你听到的句子。（录音：The farmer works in the field.） 选项：The farmer works in the field. / The farmer works in the garden. / The farmer plays in the field. / The painter works in the field. 答案：**The farmer works in the field.**
+  - 解析：录音读的是 The farmer works in the field. 意思是“农民在田里工作。”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-030：听录音，选出你听到的句子。（录音：What does your dad do?） 选项：What do you do? / What does your dad do? / What does your mum do? / Where does your dad work? 答案：**What does your dad do?**
+  - 解析：录音读的是 What does your dad do? 意思是“你爸爸是做什么工作的？”。注意听清句子里的关键词。　来源：Unit 1 · 句子听辨
+- g4t2-lw-031：听录音，选出相应的图片。（录音：happy） 图片：tired / happy / gift / sad 答案：**happy**
+  - 解析：录音读的是 happy，意思是“开心的”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-032：听录音，选出相应的图片。（录音：sad） 图片：tired / laugh / sad / angry 答案：**sad**
+  - 解析：录音读的是 sad，意思是“难过的”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-033：听录音，选出相应的图片。（录音：scared） 图片：angry / opera / tired / scared 答案：**scared**
+  - 解析：录音读的是 scared，意思是“害怕的”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-034：听录音，选出相应的图片。（录音：angry） 图片：angry / cough / tired / happy 答案：**angry**
+  - 解析：录音读的是 angry，意思是“生气的”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-035：听录音，选出相应的图片。（录音：excited） 图片：angry / excited / cough / sad 答案：**excited**
+  - 解析：录音读的是 excited，意思是“兴奋的”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-036：听录音，选出相应的图片。（录音：tired） 图片：sad / scared / tired / opera 答案：**tired**
+  - 解析：录音读的是 tired，意思是“累的”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-037：听录音，选出相应的图片。（录音：laugh） 图片：cough / angry / sad / laugh 答案：**laugh**
+  - 解析：录音读的是 laugh，意思是“笑”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-038：听录音，选出相应的图片。（录音：cough） 图片：cough / sad / model plane / shout 答案：**cough**
+  - 解析：录音读的是 cough，意思是“咳嗽”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-039：听录音，选出相应的图片。（录音：gift） 图片：tired / gift / excited / opera 答案：**gift**
+  - 解析：录音读的是 gift，意思是“礼物”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-040：听录音，选出相应的图片。（录音：opera） 图片：model plane / sad / opera / cough 答案：**opera**
+  - 解析：录音读的是 opera，意思是“戏曲；歌剧”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-041：听录音，选出相应的图片。（录音：model plane） 图片：shout / sad / cough / model plane 答案：**model plane**
+  - 解析：录音读的是 model plane，意思是“飞机模型”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-042：听录音，选出相应的图片。（录音：shout） 图片：shout / opera / laugh / angry 答案：**shout**
+  - 解析：录音读的是 shout，意思是“大喊”。　来源：Unit 2 · 单词听辨
+- g4t2-lw-043：听录音，选出你听到的单词。（录音：happy） 选项：hungry / happy / hello / hat 答案：**happy**
+  - 解析：录音读的是 happy，意思是“开心的”。注意和 hungry、hello、hat 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-044：听录音，选出你听到的单词。（录音：sad） 选项：bad / sun / sad / dad 答案：**sad**
+  - 解析：录音读的是 sad，意思是“难过的”。注意和 bad、sun、dad 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-045：听录音，选出你听到的单词。（录音：angry） 选项：any / apple / hungry / angry 答案：**angry**
+  - 解析：录音读的是 angry，意思是“生气的”。注意和 any、apple、hungry 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-046：听录音，选出你听到的单词。（录音：scared） 选项：scared / school / scarf / skirt 答案：**scared**
+  - 解析：录音读的是 scared，意思是“害怕的”。注意和 school、scarf、skirt 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-047：听录音，选出你听到的单词。（录音：excited） 选项：eleven / excited / exercise / exciting 答案：**excited**
+  - 解析：录音读的是 excited，意思是“兴奋的”。注意和 eleven、exercise、exciting 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-048：听录音，选出你听到的单词。（录音：tired） 选项：tiger / tidy / tired / tree 答案：**tired**
+  - 解析：录音读的是 tired，意思是“累的”。注意和 tiger、tidy、tree 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-049：听录音，选出你听到的单词。（录音：worried） 选项：warm / windy / world / worried 答案：**worried**
+  - 解析：录音读的是 worried，意思是“担心的”。注意和 warm、windy、world 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-050：听录音，选出你听到的单词。（录音：laugh） 选项：laugh / left / late / leaf 答案：**laugh**
+  - 解析：录音读的是 laugh，意思是“笑”。注意和 left、late、leaf 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-051：听录音，选出你听到的单词。（录音：cough） 选项：coffee / cough / cat / cook 答案：**cough**
+  - 解析：录音读的是 cough，意思是“咳嗽”。注意和 coffee、cat、cook 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-052：听录音，选出你听到的单词。（录音：better） 选项：bed / letter / better / butter 答案：**better**
+  - 解析：录音读的是 better，意思是“（身体）好些的”。注意和 bed、letter、butter 区分。　来源：Unit 2 · 单词听辨
+- g4t2-lw-053：听录音，选出你听到的句子。（录音：How do you feel today?） 选项：How do you go to school? / How does he feel today? / How are you today? / How do you feel today? 答案：**How do you feel today?**
+  - 解析：录音读的是 How do you feel today? 意思是“你今天感觉怎么样？”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-054：听录音，选出你听到的句子。（录音：I feel happy.） 选项：I feel happy. / I'm happy. / I feel sad. / I feel hungry. 答案：**I feel happy.**
+  - 解析：录音读的是 I feel happy. 意思是“我感到很开心。”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-055：听录音，选出你听到的句子。（录音：He feels scared.） 选项：He feels sad. / He feels scared. / She feels scared. / He feels tired. 答案：**He feels scared.**
+  - 解析：录音读的是 He feels scared. 意思是“他感到害怕。”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-056：听录音，选出你听到的句子。（录音：Is she feeling tired?） 选项：Is he feeling tired? / Is she feeling sad? / Is she feeling tired? / Is she feeling excited? 答案：**Is she feeling tired?**
+  - 解析：录音读的是 Is she feeling tired? 意思是“她感到累吗？”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-057：听录音，选出你听到的句子。（录音：I've got a cough.） 选项：He's got a cough. / I've got a book. / I've got a cold. / I've got a cough. 答案：**I've got a cough.**
+  - 解析：录音读的是 I've got a cough. 意思是“我咳嗽了。”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-058：听录音，选出你听到的句子。（录音：You should drink some water.） 选项：You should drink some water. / You should eat some fruit. / We should drink some water. / You should drink some milk. 答案：**You should drink some water.**
+  - 解析：录音读的是 You should drink some water. 意思是“你应该喝点水。”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-059：听录音，选出你听到的句子。（录音：I feel better now.） 选项：I feel bad now. / I feel better now. / I feel tired now. / He feels better now. 答案：**I feel better now.**
+  - 解析：录音读的是 I feel better now. 意思是“我现在感觉好些了。”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-060：听录音，选出你听到的句子。（录音：What's wrong?） 选项：What's this? / What's the weather like? / What's wrong? / What's your name? 答案：**What's wrong?**
+  - 解析：录音读的是 What's wrong? 意思是“怎么了？”。注意听清句子里的关键词。　来源：Unit 2 · 句子听辨
+- g4t2-lw-061：听录音，选出相应的图片。（录音：dancer） 图片：play the piano / play chess / dancer / magic 答案：**dancer**
+  - 解析：录音读的是 dancer，意思是“舞蹈演员”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-062：听录音，选出相应的图片。（录音：magic） 图片：win / draw / swim / magic 答案：**magic**
+  - 解析：录音读的是 magic，意思是“魔术”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-063：听录音，选出相应的图片。（录音：puzzle） 图片：puzzle / win / act / sing 答案：**puzzle**
+  - 解析：录音读的是 puzzle，意思是“拼图”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-064：听录音，选出相应的图片。（录音：act） 图片：play the piano / act / sing / puzzle 答案：**act**
+  - 解析：录音读的是 act，意思是“表演”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-065：听录音，选出相应的图片。（录音：win） 图片：act / puzzle / win / play chess 答案：**win**
+  - 解析：录音读的是 win，意思是“赢”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-066：听录音，选出相应的图片。（录音：sing） 图片：play chess / win / swim / sing 答案：**sing**
+  - 解析：录音读的是 sing，意思是“唱歌”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-067：听录音，选出相应的图片。（录音：play the piano） 图片：play the piano / ride a bike / sing / swim 答案：**play the piano**
+  - 解析：录音读的是 play the piano，意思是“弹钢琴”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-068：听录音，选出相应的图片。（录音：play the violin） 图片：swim / play the violin / play chess / magic 答案：**play the violin**
+  - 解析：录音读的是 play the violin，意思是“拉小提琴”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-069：听录音，选出相应的图片。（录音：play chess） 图片：win / play the piano / play chess / act 答案：**play chess**
+  - 解析：录音读的是 play chess，意思是“下棋”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-070：听录音，选出相应的图片。（录音：draw） 图片：magic / win / swim / draw 答案：**draw**
+  - 解析：录音读的是 draw，意思是“画画”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-071：听录音，选出相应的图片。（录音：swim） 图片：swim / act / play the violin / sing 答案：**swim**
+  - 解析：录音读的是 swim，意思是“游泳”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-072：听录音，选出相应的图片。（录音：ride a bike） 图片：dancer / ride a bike / play the piano / play the violin 答案：**ride a bike**
+  - 解析：录音读的是 ride a bike，意思是“骑自行车”。　来源：Unit 3 · 单词听辨
+- g4t2-lw-073：听录音，选出你听到的单词。（录音：talent） 选项：tiger / tall / talent / table 答案：**talent**
+  - 解析：录音读的是 talent，意思是“才能，天赋”。注意和 tiger、tall、table 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-074：听录音，选出你听到的单词。（录音：magic） 选项：music / maths / match / magic 答案：**magic**
+  - 解析：录音读的是 magic，意思是“魔术”。注意和 music、maths、match 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-075：听录音，选出你听到的单词。（录音：puzzle） 选项：puzzle / people / purple / pencil 答案：**puzzle**
+  - 解析：录音读的是 puzzle，意思是“拼图”。注意和 people、purple、pencil 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-076：听录音，选出你听到的单词。（录音：dancer） 选项：danger / dancer / dance / dinner 答案：**dancer**
+  - 解析：录音读的是 dancer，意思是“舞蹈演员”。注意和 danger、dance、dinner 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-077：听录音，选出你听到的单词。（录音：act） 选项：art / ask / act / eight 答案：**act**
+  - 解析：录音读的是 act，意思是“表演”。注意和 art、ask、eight 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-078：听录音，选出你听到的单词。（录音：win） 选项：window / when / wind / win 答案：**win**
+  - 解析：录音读的是 win，意思是“赢”。注意和 window、when、wind 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-079：听录音，选出你听到的单词。（录音：shine） 选项：shine / sun / nine / she 答案：**shine**
+  - 解析：录音读的是 shine，意思是“闪耀；表现突出”。注意和 sun、nine、she 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-080：听录音，选出你听到的单词。（录音：slowly） 选项：sleepy / slowly / sorry / lovely 答案：**slowly**
+  - 解析：录音读的是 slowly，意思是“慢慢地”。注意和 sleepy、sorry、lovely 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-081：听录音，选出你听到的单词。（录音：boy） 选项：buy / bye / boy / toy 答案：**boy**
+  - 解析：录音读的是 boy，意思是“男孩”。注意和 buy、bye、toy 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-082：听录音，选出你听到的单词。（录音：just） 选项：jump / must / juice / just 答案：**just**
+  - 解析：录音读的是 just，意思是“只是；就”。注意和 jump、must、juice 区分。　来源：Unit 3 · 单词听辨
+- g4t2-lw-083：听录音，选出你听到的句子。（录音：What's your talent?） 选项：What's your talent? / Where's your teacher? / What's your name? / What's his talent? 答案：**What's your talent?**
+  - 解析：录音读的是 What's your talent? 意思是“你的才艺是什么？”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-084：听录音，选出你听到的句子。（录音：I can do magic.） 选项：I can do puzzles. / I can do magic. / I can't do magic. / He can do magic. 答案：**I can do magic.**
+  - 解析：录音读的是 I can do magic. 意思是“我会变魔术。”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-085：听录音，选出你听到的句子。（录音：She's good at dancing.） 选项：He's good at dancing. / She's good at singing. / She's good at dancing. / She's good at drawing. 答案：**She's good at dancing.**
+  - 解析：录音读的是 She's good at dancing. 意思是“她擅长跳舞。”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-086：听录音，选出你听到的句子。（录音：He can play the violin.） 选项：He can play the piano. / She can play the violin. / He can't play the violin. / He can play the violin. 答案：**He can play the violin.**
+  - 解析：录音读的是 He can play the violin. 意思是“他会拉小提琴。”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-087：听录音，选出你听到的句子。（录音：The duck can swim well.） 选项：The duck can swim well. / The duck can sing well. / The chick can swim well. / The dog can swim well. 答案：**The duck can swim well.**
+  - 解析：录音读的是 The duck can swim well. 意思是“鸭子游泳游得很好。”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-088：听录音，选出你听到的句子。（录音：Can you act? Yes, I can.） 选项：Can you dance? Yes, I can. / Can you act? Yes, I can. / Can he act? Yes, he can. / Can you act? No, I can't. 答案：**Can you act? Yes, I can.**
+  - 解析：录音读的是 Can you act? Yes, I can. 意思是“你会表演吗？是的，我会。”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-089：听录音，选出你听到的句子。（录音：The tortoise walks slowly.） 选项：The rabbit walks slowly. / The tortoise runs fast. / The tortoise walks slowly. / The tortoise swims slowly. 答案：**The tortoise walks slowly.**
+  - 解析：录音读的是 The tortoise walks slowly. 意思是“乌龟走得很慢。”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-090：听录音，选出你听到的句子。（录音：Everyone's got talent!） 选项：Everyone can dance! / Everyone's got a puzzle! / Everyone's got a gift! / Everyone's got talent! 答案：**Everyone's got talent!**
+  - 解析：录音读的是 Everyone's got talent! 意思是“每个人都有才能！”。注意听清句子里的关键词。　来源：Unit 3 · 句子听辨
+- g4t2-lw-091：听录音，选出相应的图片。（录音：seed） 图片：flower / water / sun / seed 答案：**seed**
+  - 解析：录音读的是 seed，意思是“种子”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-092：听录音，选出相应的图片。（录音：earth） 图片：earth / root / seed / sun 答案：**earth**
+  - 解析：录音读的是 earth，意思是“泥土”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-093：听录音，选出相应的图片。（录音：root） 图片：seed / root / tree / flower 答案：**root**
+  - 解析：录音读的是 root，意思是“根”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-094：听录音，选出相应的图片。（录音：stem） 图片：sun / water / stem / sleep 答案：**stem**
+  - 解析：录音读的是 stem，意思是“茎”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-095：听录音，选出相应的图片。（录音：leaf） 图片：seed / root / sunflower / leaf 答案：**leaf**
+  - 解析：录音读的是 leaf，意思是“叶子”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-096：听录音，选出相应的图片。（录音：sunflower） 图片：sunflower / seed / tree / water 答案：**sunflower**
+  - 解析：录音读的是 sunflower，意思是“向日葵”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-097：听录音，选出相应的图片。（录音：flower） 图片：paper / flower / earth / root 答案：**flower**
+  - 解析：录音读的是 flower，意思是“花”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-098：听录音，选出相应的图片。（录音：tree） 图片：sun / root / tree / seed 答案：**tree**
+  - 解析：录音读的是 tree，意思是“树”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-099：听录音，选出相应的图片。（录音：paper） 图片：sleep / sunflower / sun / paper 答案：**paper**
+  - 解析：录音读的是 paper，意思是“纸”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-100：听录音，选出相应的图片。（录音：sleep） 图片：sleep / stem / sun / earth 答案：**sleep**
+  - 解析：录音读的是 sleep，意思是“睡觉”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-101：听录音，选出相应的图片。（录音：water） 图片：sunflower / water / sleep / leaf 答案：**water**
+  - 解析：录音读的是 water，意思是“水”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-102：听录音，选出相应的图片。（录音：sun） 图片：paper / earth / sun / tree 答案：**sun**
+  - 解析：录音读的是 sun，意思是“太阳”。　来源：Unit 4 · 单词听辨
+- g4t2-lw-103：听录音，选出你听到的单词。（录音：seed） 选项：need / sea / sit / seed 答案：**seed**
+  - 解析：录音读的是 seed，意思是“种子”。注意和 need、sea、sit 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-104：听录音，选出你听到的单词。（录音：root） 选项：root / room / rain / roof 答案：**root**
+  - 解析：录音读的是 root，意思是“根”。注意和 room、rain、roof 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-105：听录音，选出你听到的单词。（录音：stem） 选项：step / stem / them / ten 答案：**stem**
+  - 解析：录音读的是 stem，意思是“茎”。注意和 step、them、ten 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-106：听录音，选出你听到的单词。（录音：leaf） 选项：left / life / leaf / laugh 答案：**leaf**
+  - 解析：录音读的是 leaf，意思是“叶子”。注意和 left、life、laugh 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-107：听录音，选出你听到的单词。（录音：earth） 选项：eight / bird / ear / earth 答案：**earth**
+  - 解析：录音读的是 earth，意思是“泥土”。注意和 eight、bird、ear 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-108：听录音，选出你听到的单词。（录音：thin） 选项：thin / fish / ten / think 答案：**thin**
+  - 解析：录音读的是 thin，意思是“细的；薄的”。注意和 fish、ten、think 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-109：听录音，选出你听到的单词。（录音：dig） 选项：big / dig / dog / duck 答案：**dig**
+  - 解析：录音读的是 dig，意思是“挖”。注意和 big、dog、duck 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-110：听录音，选出你听到的单词。（录音：sunflower） 选项：summer / sunny / sunflower / flower 答案：**sunflower**
+  - 解析：录音读的是 sunflower，意思是“向日葵”。注意和 summer、sunny、flower 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-111：听录音，选出你听到的单词。（录音：dream） 选项：drink / green / dress / dream 答案：**dream**
+  - 解析：录音读的是 dream，意思是“梦想”。注意和 drink、green、dress 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-112：听录音，选出你听到的单词。（录音：paper） 选项：paper / pepper / pencil / purple 答案：**paper**
+  - 解析：录音读的是 paper，意思是“纸”。注意和 pepper、pencil、purple 区分。　来源：Unit 4 · 单词听辨
+- g4t2-lw-113：听录音，选出你听到的句子。（录音：Plants need water and sun.） 选项：Plants need food and sun. / Plants need water and sun. / Animals need water and sun. / Plants need water and air. 答案：**Plants need water and sun.**
+  - 解析：录音读的是 Plants need water and sun. 意思是“植物需要水和阳光。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-114：听录音，选出你听到的句子。（录音：Dig a hole in the earth.） 选项：Dig a hole in the garden. / Put a seed in the earth. / Dig a hole in the earth. / Dig a hole in the sand. 答案：**Dig a hole in the earth.**
+  - 解析：录音读的是 Dig a hole in the earth. 意思是“在泥土里挖一个坑。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-115：听录音，选出你听到的句子。（录音：Put the seed in the earth.） 选项：Put the seed on the desk. / Put the seed in the box. / Put the leaf in the earth. / Put the seed in the earth. 答案：**Put the seed in the earth.**
+  - 解析：录音读的是 Put the seed in the earth. 意思是“把种子放进泥土里。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-116：听录音，选出你听到的句子。（录音：The seed will grow.） 选项：The seed will grow. / The seed will sleep. / The seed can grow. / The tree will grow. 答案：**The seed will grow.**
+  - 解析：录音读的是 The seed will grow. 意思是“种子会长大。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-117：听录音，选出你听到的句子。（录音：The stem is thin.） 选项：The stem is tall. / The stem is thin. / The root is thin. / The stem is green. 答案：**The stem is thin.**
+  - 解析：录音读的是 The stem is thin. 意思是“茎很细。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-118：听录音，选出你听到的句子。（录音：The leaves are green.） 选项：The leaves are big. / The leaves are yellow. / The leaves are green. / The trees are green. 答案：**The leaves are green.**
+  - 解析：录音读的是 The leaves are green. 意思是“叶子是绿色的。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-119：听录音，选出你听到的句子。（录音：It will grow into a sunflower.） 选项：It will grow into a flower. / It will grow into a tree. / It will grow into an apple tree. / It will grow into a sunflower. 答案：**It will grow into a sunflower.**
+  - 解析：录音读的是 It will grow into a sunflower. 意思是“它会长成一棵向日葵。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-120：听录音，选出你听到的句子。（录音：My dream will come true.） 选项：My dream will come true. / My dream will come soon. / His dream will come true. / Your dream will come true. 答案：**My dream will come true.**
+  - 解析：录音读的是 My dream will come true. 意思是“我的梦想会实现。”。注意听清句子里的关键词。　来源：Unit 4 · 句子听辨
+- g4t2-lw-121：听录音，选出相应的图片。（录音：drama） 图片：drama / book fair / school trip / raindrop 答案：**drama**
+  - 解析：录音读的是 drama，意思是“戏剧”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-122：听录音，选出相应的图片。（录音：school trip） 图片：drama / school trip / sports day / hometown 答案：**school trip**
+  - 解析：录音读的是 school trip，意思是“学校郊游”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-123：听录音，选出相应的图片。（录音：book fair） 图片：drama / raindrop / book fair / science fair 答案：**book fair**
+  - 解析：录音读的是 book fair，意思是“书市”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-124：听录音，选出相应的图片。（录音：sports day） 图片：art festival / book fair / raindrop / sports day 答案：**sports day**
+  - 解析：录音读的是 sports day，意思是“运动会”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-125：听录音，选出相应的图片。（录音：music festival） 图片：music festival / science fair / art festival / book fair 答案：**music festival**
+  - 解析：录音读的是 music festival，意思是“音乐节”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-126：听录音，选出相应的图片。（录音：science fair） 图片：vote / science fair / drama / school trip 答案：**science fair**
+  - 解析：录音读的是 science fair，意思是“科学展”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-127：听录音，选出相应的图片。（录音：art festival） 图片：student / raindrop / art festival / sports day 答案：**art festival**
+  - 解析：录音读的是 art festival，意思是“艺术节”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-128：听录音，选出相应的图片。（录音：raindrop） 图片：art festival / drama / school trip / raindrop 答案：**raindrop**
+  - 解析：录音读的是 raindrop，意思是“雨点”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-129：听录音，选出相应的图片。（录音：note） 图片：note / student / art festival / vote 答案：**note**
+  - 解析：录音读的是 note，意思是“笔记”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-130：听录音，选出相应的图片。（录音：vote） 图片：school trip / vote / raindrop / art festival 答案：**vote**
+  - 解析：录音读的是 vote，意思是“投票”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-131：听录音，选出相应的图片。（录音：student） 图片：music festival / note / student / art festival 答案：**student**
+  - 解析：录音读的是 student，意思是“学生”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-132：听录音，选出相应的图片。（录音：hometown） 图片：sports day / vote / science fair / hometown 答案：**hometown**
+  - 解析：录音读的是 hometown，意思是“家乡”。　来源：Unit 5 · 单词听辨
+- g4t2-lw-133：听录音，选出你听到的单词。（录音：drama） 选项：drama / dream / draw / drum 答案：**drama**
+  - 解析：录音读的是 drama，意思是“戏剧”。注意和 dream、draw、drum 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-134：听录音，选出你听到的单词。（录音：trip） 选项：tree / trip / ship / tip 答案：**trip**
+  - 解析：录音读的是 trip，意思是“旅行；出行”。注意和 tree、ship、tip 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-135：听录音，选出你听到的单词。（录音：fair） 选项：hair / fire / fair / four 答案：**fair**
+  - 解析：录音读的是 fair，意思是“集市；展会”。注意和 hair、fire、four 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-136：听录音，选出你听到的单词。（录音：festival） 选项：fast / forest / first / festival 答案：**festival**
+  - 解析：录音读的是 festival，意思是“节日；汇演”。注意和 fast、forest、first 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-137：听录音，选出你听到的单词。（录音：special） 选项：special / spell / speak / spider 答案：**special**
+  - 解析：录音读的是 special，意思是“特别的”。注意和 spell、speak、spider 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-138：听录音，选出你听到的单词。（录音：student） 选项：study / student / stand / station 答案：**student**
+  - 解析：录音读的是 student，意思是“学生”。注意和 study、stand、station 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-139：听录音，选出你听到的单词。（录音：hour） 选项：horse / how / hour / house 答案：**hour**
+  - 解析：录音读的是 hour，意思是“小时”。注意和 horse、how、house 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-140：听录音，选出你听到的单词。（录音：note） 选项：nut / nose / not / note 答案：**note**
+  - 解析：录音读的是 note，意思是“笔记”。注意和 nut、nose、not 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-141：听录音，选出你听到的单词。（录音：vote） 选项：vote / vest / boat / note 答案：**vote**
+  - 解析：录音读的是 vote，意思是“投票”。注意和 vest、boat、note 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-142：听录音，选出你听到的单词。（录音：hometown） 选项：homework / hometown / home / town 答案：**hometown**
+  - 解析：录音读的是 hometown，意思是“家乡”。注意和 homework、home、town 区分。　来源：Unit 5 · 单词听辨
+- g4t2-lw-143：听录音，选出你听到的句子。（录音：We have a school trip today.） 选项：We have a book fair today. / We have a school trip tomorrow. / We have a school trip today. / They have a school trip today. 答案：**We have a school trip today.**
+  - 解析：录音读的是 We have a school trip today. 意思是“我们今天学校郊游。”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-144：听录音，选出你听到的句子。（录音：Let's go to the book fair.） 选项：Let's go to the park. / Let's go to the science fair. / Let's go to the bookshop. / Let's go to the book fair. 答案：**Let's go to the book fair.**
+  - 解析：录音读的是 Let's go to the book fair. 意思是“我们去书市吧。”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-145：听录音，选出你听到的句子。（录音：What's your favourite school activity?） 选项：What's your favourite school activity? / What's your favourite colour? / What's his favourite school activity? / What's your favourite subject? 答案：**What's your favourite school activity?**
+  - 解析：录音读的是 What's your favourite school activity? 意思是“你最喜欢的学校活动是什么？”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-146：听录音，选出你听到的句子。（录音：I like the drama festival.） 选项：He likes the drama festival. / I like the drama festival. / I like the drama club. / I like the music festival. 答案：**I like the drama festival.**
+  - 解析：录音读的是 I like the drama festival. 意思是“我喜欢戏剧节。”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-147：听录音，选出你听到的句子。（录音：The sports day is on Friday.） 选项：The sports day is on Monday. / The art day is on Friday. / The sports day is on Friday. / The sports day is in May. 答案：**The sports day is on Friday.**
+  - 解析：录音读的是 The sports day is on Friday. 意思是“运动会在星期五。”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-148：听录音，选出你听到的句子。（录音：Let's vote for the best design.） 选项：Let's vote for the best song. / Let's vote for the best drawing. / Let's look at the best design. / Let's vote for the best design. 答案：**Let's vote for the best design.**
+  - 解析：录音读的是 Let's vote for the best design. 意思是“我们来投票选出最好的设计吧。”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-149：听录音，选出你听到的句子。（录音：Please take notes.） 选项：Please take notes. / Please take photos. / Please sit down. / Please take your bag. 答案：**Please take notes.**
+  - 解析：录音读的是 Please take notes. 意思是“请做笔记。”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-150：听录音，选出你听到的句子。（录音：The show is one hour long.） 选项：The show is two hours long. / The show is one hour long. / The trip is one hour long. / The class is one hour long. 答案：**The show is one hour long.**
+  - 解析：录音读的是 The show is one hour long. 意思是“演出有一个小时长。”。注意听清句子里的关键词。　来源：Unit 5 · 句子听辨
+- g4t2-lw-151：听录音，选出相应的图片。（录音：T-shirt） 图片：coat / T-shirt / trousers / dress 答案：**T-shirt**
+  - 解析：录音读的是 T-shirt，意思是“T恤衫”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-152：听录音，选出相应的图片。（录音：skirt） 图片：trousers / sweater / skirt / shirt 答案：**skirt**
+  - 解析：录音读的是 skirt，意思是“裙子”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-153：听录音，选出相应的图片。（录音：shorts） 图片：hat / shoes / dress / shorts 答案：**shorts**
+  - 解析：录音读的是 shorts，意思是“短裤”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-154：听录音，选出相应的图片。（录音：shirt） 图片：shirt / shoes / skirt / sweater 答案：**shirt**
+  - 解析：录音读的是 shirt，意思是“衬衫”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-155：听录音，选出相应的图片。（录音：trousers） 图片：skirt / trousers / sweater / T-shirt 答案：**trousers**
+  - 解析：录音读的是 trousers，意思是“裤子”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-156：听录音，选出相应的图片。（录音：scarf） 图片：whale / shoes / scarf / dress 答案：**scarf**
+  - 解析：录音读的是 scarf，意思是“围巾”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-157：听录音，选出相应的图片。（录音：sweater） 图片：shoes / scarf / skirt / sweater 答案：**sweater**
+  - 解析：录音读的是 sweater，意思是“毛衣”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-158：听录音，选出相应的图片。（录音：dress） 图片：dress / sweater / shoes / whale 答案：**dress**
+  - 解析：录音读的是 dress，意思是“连衣裙”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-159：听录音，选出相应的图片。（录音：coat） 图片：hat / coat / dress / trousers 答案：**coat**
+  - 解析：录音读的是 coat，意思是“外套”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-160：听录音，选出相应的图片。（录音：hat） 图片：shoes / trousers / hat / sweater 答案：**hat**
+  - 解析：录音读的是 hat，意思是“帽子”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-161：听录音，选出相应的图片。（录音：shoes） 图片：hat / T-shirt / shorts / shoes 答案：**shoes**
+  - 解析：录音读的是 shoes，意思是“鞋”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-162：听录音，选出相应的图片。（录音：whale） 图片：whale / scarf / dress / T-shirt 答案：**whale**
+  - 解析：录音读的是 whale，意思是“鲸”。　来源：Unit 6 · 单词听辨
+- g4t2-lw-163：听录音，选出你听到的单词。（录音：T-shirt） 选项：shirt / T-shirt / skirt / tea 答案：**T-shirt**
+  - 解析：录音读的是 T-shirt，意思是“T恤衫”。注意和 shirt、skirt、tea 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-164：听录音，选出你听到的单词。（录音：skirt） 选项：sky / shirt / skirt / skate 答案：**skirt**
+  - 解析：录音读的是 skirt，意思是“裙子”。注意和 sky、shirt、skate 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-165：听录音，选出你听到的单词。（录音：shorts） 选项：shoes / shirt / sports / shorts 答案：**shorts**
+  - 解析：录音读的是 shorts，意思是“短裤”。注意和 shoes、shirt、sports 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-166：听录音，选出你听到的单词。（录音：trousers） 选项：trousers / tomatoes / flowers / trees 答案：**trousers**
+  - 解析：录音读的是 trousers，意思是“裤子”。注意和 tomatoes、flowers、trees 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-167：听录音，选出你听到的单词。（录音：scarf） 选项：star / scarf / car / scared 答案：**scarf**
+  - 解析：录音读的是 scarf，意思是“围巾”。注意和 star、car、scared 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-168：听录音，选出你听到的单词。（录音：sweater） 选项：winter / water / sweater / sweet 答案：**sweater**
+  - 解析：录音读的是 sweater，意思是“毛衣”。注意和 winter、water、sweet 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-169：听录音，选出你听到的单词。（录音：dress） 选项：drama / dance / desk / dress 答案：**dress**
+  - 解析：录音读的是 dress，意思是“连衣裙”。注意和 drama、dance、desk 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-170：听录音，选出你听到的单词。（录音：wrong） 选项：wrong / ring / long / strong 答案：**wrong**
+  - 解析：录音读的是 wrong，意思是“错误的”。注意和 ring、long、strong 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-171：听录音，选出你听到的单词。（录音：clever） 选项：never / clever / clean / colour 答案：**clever**
+  - 解析：录音读的是 clever，意思是“聪明的”。注意和 never、clean、colour 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-172：听录音，选出你听到的单词。（录音：uniform） 选项：unit / uncle / uniform / umbrella 答案：**uniform**
+  - 解析：录音读的是 uniform，意思是“制服”。注意和 unit、uncle、umbrella 区分。　来源：Unit 6 · 单词听辨
+- g4t2-lw-173：听录音，选出你听到的句子。（录音：What are you wearing?） 选项：What are you doing? / What is he wearing? / What are you eating? / What are you wearing? 答案：**What are you wearing?**
+  - 解析：录音读的是 What are you wearing? 意思是“你穿着什么？”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨
+- g4t2-lw-174：听录音，选出你听到的句子。（录音：I'm wearing a red T-shirt.） 选项：I'm wearing a red T-shirt. / I'm wearing a blue T-shirt. / I'm wearing a red shirt. / He's wearing a red T-shirt. 答案：**I'm wearing a red T-shirt.**
+  - 解析：录音读的是 I'm wearing a red T-shirt. 意思是“我穿着一件红色T恤衫。”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨
+- g4t2-lw-175：听录音，选出你听到的句子。（录音：She's wearing a yellow skirt.） 选项：She's wearing a yellow dress. / She's wearing a yellow skirt. / He's wearing a yellow shirt. / She's wearing a green skirt. 答案：**She's wearing a yellow skirt.**
+  - 解析：录音读的是 She's wearing a yellow skirt. 意思是“她穿着一条黄色的裙子。”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨
+- g4t2-lw-176：听录音，选出你听到的句子。（录音：These shorts are cool.） 选项：These shoes are cool. / Those shorts are cool. / These shorts are cool. / These trousers are cool. 答案：**These shorts are cool.**
+  - 解析：录音读的是 These shorts are cool. 意思是“这条短裤很酷。”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨
+- g4t2-lw-177：听录音，选出你听到的句子。（录音：Put on your scarf.） 选项：Take off your scarf. / Put on your sweater. / Put on your hat. / Put on your scarf. 答案：**Put on your scarf.**
+  - 解析：录音读的是 Put on your scarf. 意思是“戴上你的围巾。”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨
+- g4t2-lw-178：听录音，选出你听到的句子。（录音：Whose sweater is this?） 选项：Whose sweater is this? / Whose scarf is this? / Whose sweater is that? / Where's my sweater? 答案：**Whose sweater is this?**
+  - 解析：录音读的是 Whose sweater is this? 意思是“这是谁的毛衣？”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨
+- g4t2-lw-179：听录音，选出你听到的句子。（录音：This is my school uniform.） 选项：This is your school uniform. / This is my school uniform. / That is my school uniform. / This is my school bag. 答案：**This is my school uniform.**
+  - 解析：录音读的是 This is my school uniform. 意思是“这是我的校服。”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨
+- g4t2-lw-180：听录音，选出你听到的句子。（录音：The trousers are too long.） 选项：The skirt is too long. / The trousers are too big. / The trousers are too long. / The trousers are too short. 答案：**The trousers are too long.**
+  - 解析：录音读的是 The trousers are too long. 意思是“这条裤子太长了。”。注意听清句子里的关键词。　来源：Unit 6 · 句子听辨

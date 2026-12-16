@@ -1,0 +1,3270 @@
+{
+ "type": "choice",
+ "meta": {"notes": ["题目依据四年级上册（外研版三起 2025 秋新教材）各单元核心单词和句型自编，非教材原题。", "每题考一个简单语法点，只有一个选项正确；正确选项在 A、B、C 中轮换。"]},
+ "draw": {
+  "by": ["unit"],
+  "alternatives": [
+   {"U1": 4, "U2": 4, "U3": 3, "U4": 3, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 3, "U4": 3, "U5": 4, "U6": 4},
+   {"U1": 4, "U2": 3, "U3": 3, "U4": 4, "U5": 3, "U6": 3},
+   {"U1": 3, "U2": 4, "U3": 3, "U4": 3, "U5": 4, "U6": 3},
+   {"U1": 3, "U2": 3, "U3": 4, "U4": 3, "U5": 3, "U6": 4}
+  ]
+ },
+ "ui": {
+  "instruction": "读句子，找出填进横线最合适的一项，再提交。",
+  "lettered": true,
+  "units": ["U1", "U2", "U3", "U4", "U5", "U6"],
+  "unitNames": {
+   "U1": "Unit 1 I love sports · 运动",
+   "U2": "Unit 2 Helping at home · 做家务",
+   "U3": "Unit 3 What's the weather like? · 天气",
+   "U4": "Unit 4 Wonderful seasons · 季节",
+   "U5": "Unit 5 Let's go! · 交通出行",
+   "U6": "Unit 6 Find your way · 问路指路"
+  }
+ },
+ "questions": [
+  {
+   "id": "g4t1-gr-001",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I can ___ fast.",
+   "options": ["runs", "running", "run"],
+   "answer": "run",
+   "explanation": "I can run fast. 意思是“我能跑得很快”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-002",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "She can ___ high.",
+   "options": ["jump", "jumps", "jumping"],
+   "answer": "jump",
+   "explanation": "She can jump high. 意思是“她能跳得很高”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-003",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ you swim? — Yes, I can.",
+   "options": ["Can", "Are", "Is"],
+   "answer": "Can",
+   "explanation": "Can you swim? — Yes, I can. 意思是“你会游泳吗？——是的，我会”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "Can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。"
+   }
+  },
+  {
+   "id": "g4t1-gr-004",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Can you play volleyball? — No, I ___.",
+   "options": ["can", "can't", "am not"],
+   "answer": "can't",
+   "explanation": "Can you play volleyball? — No, I can't. 意思是“你会打排球吗？——不，我不会”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "Can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。"
+   }
+  },
+  {
+   "id": "g4t1-gr-005",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Can he jump far? — Yes, ___ can.",
+   "options": ["she", "I", "he"],
+   "answer": "he",
+   "explanation": "Can he jump far? — Yes, he can. 意思是“他能跳得远吗？——是的，他能”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "Can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。"
+   }
+  },
+  {
+   "id": "g4t1-gr-006",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Can she play ping-pong? — Yes, she ___.",
+   "options": ["can", "is", "does"],
+   "answer": "can",
+   "explanation": "Can she play ping-pong? — Yes, she can. 意思是“她会打乒乓球吗？——是的，她会”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "Can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。"
+   }
+  },
+  {
+   "id": "g4t1-gr-007",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Let's play ___.（我们去踢足球吧。）",
+   "options": ["football", "the football", "a football"],
+   "answer": "football",
+   "explanation": "Let's play football. 意思是“我们去踢足球吧”。考点：play 后面接球类运动，球类前不加 a 或 the：play football、play ping-pong。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "play + 球类",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · play + 球类",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · play 后面接球类运动，球类前不加 a 或 the：play football、play ping-pong。"
+   }
+  },
+  {
+   "id": "g4t1-gr-008",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I love ___ basketball.",
+   "options": ["playing", "play", "plays"],
+   "answer": "playing",
+   "explanation": "I love playing basketball. 意思是“我喜欢打篮球”。考点：like / love 后面接名词或动词 -ing 形式：I love football. I like swimming.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "like / love 的用法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · like / love 的用法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · like / love 后面接名词或动词 -ing 形式：I love football. I like swimming."
+   }
+  },
+  {
+   "id": "g4t1-gr-009",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "What's your ___ sport?",
+   "options": ["like", "love", "favourite"],
+   "answer": "favourite",
+   "explanation": "What's your favourite sport? 意思是“你最喜欢的运动是什么？”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-010",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "My favourite sport ___ ping-pong.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "My favourite sport is ping-pong. 意思是“我最喜欢的运动是乒乓球”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t1-gr-011",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "He ___ run fast.（他跑不快。）",
+   "options": ["can", "is", "can't"],
+   "answer": "can't",
+   "explanation": "He can't run fast. 意思是“他跑不快”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-012",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I can jump ___.（我能跳得很高。）",
+   "options": ["far", "high", "fast"],
+   "answer": "high",
+   "explanation": "I can jump high. 意思是“我能跳得很高”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-013",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Tom can jump ___.（汤姆能跳得很远。）",
+   "options": ["high", "far", "fast"],
+   "answer": "far",
+   "explanation": "Tom can jump far. 意思是“汤姆能跳得很远”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-014",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Try ___ best!",
+   "options": ["you", "you're", "your"],
+   "answer": "your",
+   "explanation": "Try your best! 意思是“尽你最大的努力！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-015",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Never give ___!",
+   "options": ["up", "on", "in"],
+   "answer": "up",
+   "explanation": "Never give up! 意思是“永不放弃！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-016",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "We ___ play volleyball after school.",
+   "options": ["is", "can", "am"],
+   "answer": "can",
+   "explanation": "We can play volleyball after school. 意思是“放学后我们可以打排球”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-017",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Lily can't ___.（莉莉不会游泳。）",
+   "options": ["swim", "swims", "swimming"],
+   "answer": "swim",
+   "explanation": "Lily can't swim. 意思是“莉莉不会游泳”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-018",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Look at Sam. ___ can play basketball.（他会打篮球。）",
+   "options": ["He", "She", "I"],
+   "answer": "He",
+   "explanation": "Look at Sam. He can play basketball. 意思是“看萨姆。他会打篮球”。考点：说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。"
+   }
+  },
+  {
+   "id": "g4t1-gr-019",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Look at Amy. ___ can run fast.（她跑得很快。）",
+   "options": ["She", "He", "We"],
+   "answer": "She",
+   "explanation": "Look at Amy. She can run fast. 意思是“看埃米。她跑得很快”。考点：说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。"
+   }
+  },
+  {
+   "id": "g4t1-gr-020",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I like ___. It's my favourite sport.",
+   "options": ["swim", "swims", "swimming"],
+   "answer": "swimming",
+   "explanation": "I like swimming. It's my favourite sport. 意思是“我喜欢游泳，这是我最喜欢的运动”。考点：like / love 后面接名词或动词 -ing 形式：I love football. I like swimming.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "like / love 的用法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · like / love 的用法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · like / love 后面接名词或动词 -ing 形式：I love football. I like swimming."
+   }
+  },
+  {
+   "id": "g4t1-gr-021",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "He is a good ___.（他是一名好选手。）",
+   "options": ["play", "plays", "player"],
+   "answer": "player",
+   "explanation": "He is a good player. 意思是“他是一名好选手”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-022",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Can you ___ high?",
+   "options": ["jumps", "jump", "jumping"],
+   "answer": "jump",
+   "explanation": "Can you jump high? 意思是“你能跳得高吗？”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-023",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I ___ ping-pong very much.",
+   "options": ["love", "loves", "loving"],
+   "answer": "love",
+   "explanation": "I love ping-pong very much. 意思是“我非常喜欢乒乓球”。考点：like / love 后面接名词或动词 -ing 形式：I love football. I like swimming.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "like / love 的用法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · like / love 的用法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · like / love 后面接名词或动词 -ing 形式：I love football. I like swimming."
+   }
+  },
+  {
+   "id": "g4t1-gr-024",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "___ is your favourite sport? — Volleyball.",
+   "options": ["Who", "Where", "What"],
+   "answer": "What",
+   "explanation": "What is your favourite sport? — Volleyball. 意思是“你最喜欢的运动是什么？——排球”。考点：What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。"
+   }
+  },
+  {
+   "id": "g4t1-gr-025",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Can you jump far? — ___, I can.",
+   "options": ["No", "Not", "Yes"],
+   "answer": "Yes",
+   "explanation": "Can you jump far? — Yes, I can. 意思是“你能跳得远吗？——是的，我能”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "Can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。"
+   }
+  },
+  {
+   "id": "g4t1-gr-026",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Can he swim? — No, he ___.",
+   "options": ["can", "can't", "isn't"],
+   "answer": "can't",
+   "explanation": "Can he swim? — No, he can't. 意思是“他会游泳吗？——不，他不会”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "Can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。"
+   }
+  },
+  {
+   "id": "g4t1-gr-027",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "They ___ play football.（他们会踢足球。）",
+   "options": ["is", "am", "can"],
+   "answer": "can",
+   "explanation": "They can play football. 意思是“他们会踢足球”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-028",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Let's ___ ping-pong!",
+   "options": ["plays", "play", "playing"],
+   "answer": "play",
+   "explanation": "Let's play ping-pong! 意思是“我们打乒乓球吧！”。考点：Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus."
+   }
+  },
+  {
+   "id": "g4t1-gr-029",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "Sports ___ fun.",
+   "options": ["is", "are", "am"],
+   "answer": "are",
+   "explanation": "Sports are fun. 意思是“运动很有趣”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t1-gr-030",
+   "unit": "U1",
+   "category": "choice",
+   "prompt": "I can't swim, ___ I can run fast.",
+   "options": ["and", "but", "because"],
+   "answer": "but",
+   "explanation": "I can't swim, but I can run fast. 意思是“我不会游泳，但我能跑得很快”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 1 I love sports",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 1 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 1 I love sports · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  },
+  {
+   "id": "g4t1-gr-031",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "May I ___ you?",
+   "options": ["help", "helps", "helping"],
+   "answer": "help",
+   "explanation": "May I help you? 意思是“我可以帮你吗？”。考点：May I …? 用来请求许可或主动提出帮忙，后面跟动词原形；同意时答 Yes, you can. / Sure.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "May I …?",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · May I …?",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · May I …? 用来请求许可或主动提出帮忙，后面跟动词原形；同意时答 Yes, you can. / Sure."
+   }
+  },
+  {
+   "id": "g4t1-gr-032",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Can you help me ___ the floor?",
+   "options": ["sweep", "sweeps", "sweeping"],
+   "answer": "sweep",
+   "explanation": "Can you help me sweep the floor? 意思是“你能帮我扫地吗？”。考点：help sb + 动词原形：帮某人做某事，如 help me sweep the floor。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "help sb do",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · help sb do",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · help sb + 动词原形：帮某人做某事，如 help me sweep the floor。"
+   }
+  },
+  {
+   "id": "g4t1-gr-033",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I can ___ the dishes.",
+   "options": ["wash", "washes", "washing"],
+   "answer": "wash",
+   "explanation": "I can wash the dishes. 意思是“我会洗碗”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-034",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Let's ___ the dog.",
+   "options": ["feeds", "feeding", "feed"],
+   "answer": "feed",
+   "explanation": "Let's feed the dog. 意思是“我们去喂狗吧”。考点：Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus."
+   }
+  },
+  {
+   "id": "g4t1-gr-035",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ I help you water the flowers? — Yes, you can.",
+   "options": ["Am", "Do", "May"],
+   "answer": "May",
+   "explanation": "May I help you water the flowers? — Yes, you can. 意思是“我可以帮你浇花吗？——是的，你可以”。考点：May I …? 用来请求许可或主动提出帮忙，后面跟动词原形；同意时答 Yes, you can. / Sure.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "May I …?",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · May I …?",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · May I …? 用来请求许可或主动提出帮忙，后面跟动词原形；同意时答 Yes, you can. / Sure."
+   }
+  },
+  {
+   "id": "g4t1-gr-036",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "May I go outside? — Yes, you ___.",
+   "options": ["are", "can", "do"],
+   "answer": "can",
+   "explanation": "May I go outside? — Yes, you can. 意思是“我可以出去吗？——是的，你可以”。考点：May I …? 用来请求许可或主动提出帮忙，后面跟动词原形；同意时答 Yes, you can. / Sure.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "May I …?",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · May I …?",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · May I …? 用来请求许可或主动提出帮忙，后面跟动词原形；同意时答 Yes, you can. / Sure."
+   }
+  },
+  {
+   "id": "g4t1-gr-037",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I can take ___ the rubbish.",
+   "options": ["in", "out", "on"],
+   "answer": "out",
+   "explanation": "I can take out the rubbish. 意思是“我会倒垃圾”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-038",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Please wash the ___.（请洗盘子。）",
+   "options": ["dishes", "dish", "dishs"],
+   "answer": "dishes",
+   "explanation": "Please wash the dishes. 意思是“请洗盘子”。考点：名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。"
+   }
+  },
+  {
+   "id": "g4t1-gr-039",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Your room is very ___. Good job!（你的房间很整洁。）",
+   "options": ["dirty", "tired", "tidy"],
+   "answer": "tidy",
+   "explanation": "Your room is very tidy. Good job! 意思是“你的房间很整洁。干得好！”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-040",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "The floor is ___. Let's sweep it.（地板很脏。）",
+   "options": ["tidy", "dirty", "helpful"],
+   "answer": "dirty",
+   "explanation": "The floor is dirty. Let's sweep it. 意思是“地板很脏。我们来扫一扫吧”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-041",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I'm ___. I want to sit down.（我累了。）",
+   "options": ["tidy", "tired", "helpful"],
+   "answer": "tired",
+   "explanation": "I'm tired. I want to sit down. 意思是“我累了，我想坐下”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-042",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Good ___!（干得好！）",
+   "options": ["joy", "jump", "job"],
+   "answer": "job",
+   "explanation": "Good job! 意思是“干得好！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-043",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "You ___ wash your hands.（你应该洗手。）",
+   "options": ["are", "must", "is"],
+   "answer": "must",
+   "explanation": "You must wash your hands. 意思是“你应该洗手”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-044",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ I help Grandma at home.（有时我在家帮奶奶。）",
+   "options": ["Some", "Sometimes", "Time"],
+   "answer": "Sometimes",
+   "explanation": "Sometimes I help Grandma at home. 意思是“有时我在家帮奶奶”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-045",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I can sweep the floor. I can ___ take out the rubbish.（我还会倒垃圾。）",
+   "options": ["also", "too", "and"],
+   "answer": "also",
+   "explanation": "I can sweep the floor. I can also take out the rubbish. 意思是“我会扫地，我还会倒垃圾”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-046",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Tom ___ helpful.（汤姆乐于助人。）",
+   "options": ["is", "are", "am"],
+   "answer": "is",
+   "explanation": "Tom is helpful. 意思是“汤姆乐于助人”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t1-gr-047",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "We can help ___ mum.（我们能帮我们的妈妈。）",
+   "options": ["we", "us", "our"],
+   "answer": "our",
+   "explanation": "We can help our mum. 意思是“我们能帮我们的妈妈”。考点：说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。"
+   }
+  },
+  {
+   "id": "g4t1-gr-048",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Can you help ___?",
+   "options": ["me", "I", "my"],
+   "answer": "me",
+   "explanation": "Can you help me? 意思是“你能帮帮我吗？”。考点：说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。"
+   }
+  },
+  {
+   "id": "g4t1-gr-049",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Mum, can I help ___?",
+   "options": ["your", "you", "you're"],
+   "answer": "you",
+   "explanation": "Mum, can I help you? 意思是“妈妈，我能帮你吗？”。考点：说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。"
+   }
+  },
+  {
+   "id": "g4t1-gr-050",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Let's ___ the house.（我们来打扫房子吧。）",
+   "options": ["cleans", "cleaning", "clean"],
+   "answer": "clean",
+   "explanation": "Let's clean the house. 意思是“我们来打扫房子吧”。考点：Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus."
+   }
+  },
+  {
+   "id": "g4t1-gr-051",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I can see two ___ in the yard.（院子里有两头奶牛。）",
+   "options": ["cow", "cows", "a cow"],
+   "answer": "cows",
+   "explanation": "I can see two cows in the yard. 意思是“我能看到院子里有两头奶牛”。考点：名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。"
+   }
+  },
+  {
+   "id": "g4t1-gr-052",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "I can ___ apples on the farm.",
+   "options": ["picks", "pick", "picking"],
+   "answer": "pick",
+   "explanation": "I can pick apples on the farm. 意思是“我会在农场摘苹果”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-053",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Can you help me? — ___.",
+   "options": ["Good job", "Thank you", "Sure"],
+   "answer": "Sure",
+   "explanation": "Can you help me? — Sure. 意思是“你能帮我吗？——当然可以”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-054",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Thank you for your help. — You're ___.",
+   "options": ["tidy", "tired", "welcome"],
+   "answer": "welcome",
+   "explanation": "Thank you for your help. — You're welcome. 意思是“谢谢你的帮助。——不客气”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-055",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "She can ___ the flowers.（她会浇花。）",
+   "options": ["water", "waters", "watering"],
+   "answer": "water",
+   "explanation": "She can water the flowers. 意思是“她会浇花”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-056",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Dad can cut the ___.（爸爸会修剪草坪。）",
+   "options": ["glass", "grass", "class"],
+   "answer": "grass",
+   "explanation": "Dad can cut the grass. 意思是“爸爸会修剪草坪”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-057",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "___ you help at home? — Yes, I do.",
+   "options": ["Do", "Can", "Are"],
+   "answer": "Do",
+   "explanation": "Do you help at home? — Yes, I do. 意思是“你在家帮忙吗？——是的，我帮忙”。考点：Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "Do 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · Do 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't."
+   }
+  },
+  {
+   "id": "g4t1-gr-058",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Do you sweep the floor? — No, I ___.",
+   "options": ["can't", "am not", "don't"],
+   "answer": "don't",
+   "explanation": "Do you sweep the floor? — No, I don't. 意思是“你扫地吗？——不，我不扫”。考点：Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "Do 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · Do 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't."
+   }
+  },
+  {
+   "id": "g4t1-gr-059",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "It's ___. I can do it.（这很容易。）",
+   "options": ["easy", "tired", "dirty"],
+   "answer": "easy",
+   "explanation": "It's easy. I can do it. 意思是“这很容易，我能做到”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-060",
+   "unit": "U2",
+   "category": "choice",
+   "prompt": "Can you help me ___ the dishes?",
+   "options": ["washes", "washing", "wash"],
+   "answer": "wash",
+   "explanation": "Can you help me wash the dishes? 意思是“你能帮我洗碗吗？”。考点：help sb + 动词原形：帮某人做某事，如 help me sweep the floor。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 2 Helping at home",
+    "point": "help sb do",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 2 · help sb do",
+    "detailTitle": "查看考点",
+    "detail": "Unit 2 Helping at home · help sb + 动词原形：帮某人做某事，如 help me sweep the floor。"
+   }
+  },
+  {
+   "id": "g4t1-gr-061",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What's the weather ___ today?",
+   "options": ["likes", "love", "like"],
+   "answer": "like",
+   "explanation": "What's the weather like today? 意思是“今天天气怎么样？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-062",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ the weather like in Beijing?",
+   "options": ["How's", "What's", "Where's"],
+   "answer": "What's",
+   "explanation": "What's the weather like in Beijing? 意思是“北京的天气怎么样？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-063",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's ___ today.（今天天气晴朗。）",
+   "options": ["sun", "sunny", "suns"],
+   "answer": "sunny",
+   "explanation": "It's sunny today. 意思是“今天天气晴朗”。考点：名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "天气形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 天气形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。"
+   }
+  },
+  {
+   "id": "g4t1-gr-064",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's ___ today. Let's fly a kite.（今天刮风。）",
+   "options": ["wind", "window", "windy"],
+   "answer": "windy",
+   "explanation": "It's windy today. Let's fly a kite. 意思是“今天刮风，我们去放风筝吧”。考点：名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "天气形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 天气形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。"
+   }
+  },
+  {
+   "id": "g4t1-gr-065",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's ___ today. We can't play outside.（今天下雨。）",
+   "options": ["rain", "rains", "rainy"],
+   "answer": "rainy",
+   "explanation": "It's rainy today. We can't play outside. 意思是“今天下雨，我们不能在外面玩”。考点：名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "天气形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 天气形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。"
+   }
+  },
+  {
+   "id": "g4t1-gr-066",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's ___. I can't see the sun.（天阴了。）",
+   "options": ["cloud", "cloudy", "clouds"],
+   "answer": "cloudy",
+   "explanation": "It's cloudy. I can't see the sun. 意思是“多云，我看不见太阳”。考点：名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "天气形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 天气形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。"
+   }
+  },
+  {
+   "id": "g4t1-gr-067",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Is it cold today? — Yes, it ___.",
+   "options": ["isn't", "does", "is"],
+   "answer": "is",
+   "explanation": "Is it cold today? — Yes, it is. 意思是“今天冷吗？——是的，很冷”。考点：Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "Is it …? 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Is it …? 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't."
+   }
+  },
+  {
+   "id": "g4t1-gr-068",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Is it sunny today? — No, it ___.",
+   "options": ["isn't", "is", "can't"],
+   "answer": "isn't",
+   "explanation": "Is it sunny today? — No, it isn't. 意思是“今天晴天吗？——不是”。考点：Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "Is it …? 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Is it …? 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't."
+   }
+  },
+  {
+   "id": "g4t1-gr-069",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Is it sunny ___ cloudy? — It's sunny.",
+   "options": ["or", "and", "but"],
+   "answer": "or",
+   "explanation": "Is it sunny or cloudy? — It's sunny. 意思是“是晴天还是阴天？——是晴天”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  },
+  {
+   "id": "g4t1-gr-070",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's cold. Put ___ your coat.",
+   "options": ["on", "in", "at"],
+   "answer": "on",
+   "explanation": "It's cold. Put on your coat. 意思是“天冷了，穿上你的外套”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-071",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Let's turn ___ the TV.（我们打开电视吧。）",
+   "options": ["in", "on", "at"],
+   "answer": "on",
+   "explanation": "Let's turn on the TV. 意思是“我们打开电视吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-072",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The ice cream ___ good.",
+   "options": ["taste", "tastes", "tasting"],
+   "answer": "tastes",
+   "explanation": "The ice cream tastes good. 意思是“冰激凌很好吃”。考点：主语是 he、she、it 或单个的人（Lily、Mum）时，一般现在时的动词要加 s：Lily lives …，It tastes good.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 主语是 he、she、it 或单个的人（Lily、Mum）时，一般现在时的动词要加 s：Lily lives …，It tastes good."
+   }
+  },
+  {
+   "id": "g4t1-gr-073",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ is cold today.",
+   "options": ["It", "Its", "It's"],
+   "answer": "It",
+   "explanation": "It is cold today. 意思是“今天很冷”。考点：说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。"
+   }
+  },
+  {
+   "id": "g4t1-gr-074",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What's the weather like ___ Beijing?",
+   "options": ["in", "on", "at"],
+   "answer": "in",
+   "explanation": "What's the weather like in Beijing? 意思是“北京的天气怎么样？”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-075",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I like ___ days.（我喜欢晴天。）",
+   "options": ["sunny", "sun", "suns"],
+   "answer": "sunny",
+   "explanation": "I like sunny days. 意思是“我喜欢晴天”。考点：名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "天气形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 天气形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。"
+   }
+  },
+  {
+   "id": "g4t1-gr-076",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's windy and ___.（风很大，也很冷。）",
+   "options": ["coat", "cold", "cloud"],
+   "answer": "cold",
+   "explanation": "It's windy and cold. 意思是“风很大，也很冷”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-077",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Look ___ the sky! It's cloudy.",
+   "options": ["at", "on", "in"],
+   "answer": "at",
+   "explanation": "Look at the sky! It's cloudy. 意思是“看天空！多云了”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-078",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What's the weather like? — It's ___.",
+   "options": ["rainy", "rain", "a rain"],
+   "answer": "rainy",
+   "explanation": "What's the weather like? — It's rainy. 意思是“天气怎么样？——下雨了”。考点：名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "天气形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 天气形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。"
+   }
+  },
+  {
+   "id": "g4t1-gr-079",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I write in my ___ every day.（我每天写日记。）",
+   "options": ["dinner", "dirty", "diary"],
+   "answer": "diary",
+   "explanation": "I write in my diary every day. 意思是“我每天写日记”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-080",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "___ it rainy today? — Yes, it is.",
+   "options": ["Are", "Is", "Do"],
+   "answer": "Is",
+   "explanation": "Is it rainy today? — Yes, it is. 意思是“今天下雨吗？——是的”。考点：Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "Is it …? 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Is it …? 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't."
+   }
+  },
+  {
+   "id": "g4t1-gr-081",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "We can watch the weather report ___ TV.",
+   "options": ["on", "in", "at"],
+   "answer": "on",
+   "explanation": "We can watch the weather report on TV. 意思是“我们可以在电视上看天气预报”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-082",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's cold ___ December.",
+   "options": ["on", "in", "at"],
+   "answer": "in",
+   "explanation": "It's cold in December. 意思是“十二月很冷”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-083",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I like winter ___ I can play in the snow.",
+   "options": ["because", "or", "but"],
+   "answer": "because",
+   "explanation": "I like winter because I can play in the snow. 意思是“我喜欢冬天，因为我可以在雪里玩”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  },
+  {
+   "id": "g4t1-gr-084",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's sunny ___ warm. Let's go outside.",
+   "options": ["or", "and", "but"],
+   "answer": "and",
+   "explanation": "It's sunny and warm. Let's go outside. 意思是“天气晴朗又暖和，我们出去吧”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  },
+  {
+   "id": "g4t1-gr-085",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Mum, ___ I have an ice cream?",
+   "options": ["am", "do", "can"],
+   "answer": "can",
+   "explanation": "Mum, can I have an ice cream? 意思是“妈妈，我能吃个冰激凌吗？”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-086",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "I want ___ ice cream.（我想要一个冰激凌。）",
+   "options": ["a", "two", "an"],
+   "answer": "an",
+   "explanation": "I want an ice cream. 意思是“我想要一个冰激凌”。考点：元音音素开头的词前用 an：an ice cream；其他用 a：a snowman。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 元音音素开头的词前用 an：an ice cream；其他用 a：a snowman。"
+   }
+  },
+  {
+   "id": "g4t1-gr-087",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "It's cold. You need a ___.（你需要一件外套。）",
+   "options": ["cat", "coat", "cold"],
+   "answer": "coat",
+   "explanation": "It's cold. You need a coat. 意思是“天冷了，你需要一件外套”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-088",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "What's the weather like? — It's ___.（刮风。）",
+   "options": ["wind", "winds", "windy"],
+   "answer": "windy",
+   "explanation": "What's the weather like? — It's windy. 意思是“天气怎么样？——刮风了”。考点：名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "天气形容词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · 天气形容词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · 名词加 y 变成描述天气的形容词：sun → sunny（双写 n），cloud → cloudy，wind → windy，rain → rainy。"
+   }
+  },
+  {
+   "id": "g4t1-gr-089",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "The weather ___ nice today.",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "The weather is nice today. 意思是“今天天气很好”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t1-gr-090",
+   "unit": "U3",
+   "category": "choice",
+   "prompt": "Let's ___ on the TV.",
+   "options": ["turns", "turning", "turn"],
+   "answer": "turn",
+   "explanation": "Let's turn on the TV. 意思是“我们打开电视吧”。考点：Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 3 What's the weather like?",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 3 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 3 What's the weather like? · Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus."
+   }
+  },
+  {
+   "id": "g4t1-gr-091",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "What's your favourite ___? — Summer.",
+   "options": ["sport", "season", "weather"],
+   "answer": "season",
+   "explanation": "What's your favourite season? — Summer. 意思是“你最喜欢哪个季节？——夏天”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-092",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "My favourite season ___ autumn.",
+   "options": ["are", "is", "am"],
+   "answer": "is",
+   "explanation": "My favourite season is autumn. 意思是“我最喜欢的季节是秋天”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t1-gr-093",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I like spring ___ it's warm.",
+   "options": ["but", "because", "or"],
+   "answer": "because",
+   "explanation": "I like spring because it's warm. 意思是“我喜欢春天，因为天气暖和”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  },
+  {
+   "id": "g4t1-gr-094",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It's hot ___ summer.",
+   "options": ["on", "at", "in"],
+   "answer": "in",
+   "explanation": "It's hot in summer. 意思是“夏天很热”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-095",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "We can make a snowman ___ winter.",
+   "options": ["in", "on", "at"],
+   "answer": "in",
+   "explanation": "We can make a snowman in winter. 意思是“冬天我们可以堆雪人”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-096",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I like summer because I can ___ in the sea.",
+   "options": ["swims", "swimming", "swim"],
+   "answer": "swim",
+   "explanation": "I like summer because I can swim in the sea. 意思是“我喜欢夏天，因为我可以在海里游泳”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-097",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "We can ___ kites in spring.",
+   "options": ["flies", "flying", "fly"],
+   "answer": "fly",
+   "explanation": "We can fly kites in spring. 意思是“春天我们可以放风筝”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-098",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "What can you do in autumn? — I can ___ apples.",
+   "options": ["pick", "picks", "picking"],
+   "answer": "pick",
+   "explanation": "What can you do in autumn? — I can pick apples. 意思是“秋天你能做什么？——我能摘苹果”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-099",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Happy ___!（生日快乐！）",
+   "options": ["birthdays", "birthday", "season"],
+   "answer": "birthday",
+   "explanation": "Happy birthday! 意思是“生日快乐！”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-100",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "There are four ___ in a year.",
+   "options": ["seasons", "season", "a season"],
+   "answer": "seasons",
+   "explanation": "There are four seasons in a year. 意思是“一年有四个季节”。考点：名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。"
+   }
+  },
+  {
+   "id": "g4t1-gr-101",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ do you like winter? — Because I can play in the snow.",
+   "options": ["Why", "What", "Where"],
+   "answer": "Why",
+   "explanation": "Why do you like winter? — Because I can play in the snow. 意思是“你为什么喜欢冬天？——因为我可以在雪里玩”。考点：What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。"
+   }
+  },
+  {
+   "id": "g4t1-gr-102",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ can you do in spring? — I can fly a kite.",
+   "options": ["Where", "Who", "What"],
+   "answer": "What",
+   "explanation": "What can you do in spring? — I can fly a kite. 意思是“春天你能做什么？——我能放风筝”。考点：What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。"
+   }
+  },
+  {
+   "id": "g4t1-gr-103",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It's ___ in winter.（冬天很冷。）",
+   "options": ["hot", "warm", "cold"],
+   "answer": "cold",
+   "explanation": "It's cold in winter. 意思是“冬天很冷”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-104",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It's ___ in summer.（夏天很热。）",
+   "options": ["cold", "hot", "warm"],
+   "answer": "hot",
+   "explanation": "It's hot in summer. 意思是“夏天很热”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-105",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Do you like autumn? — Yes, I ___.",
+   "options": ["am", "can", "do"],
+   "answer": "do",
+   "explanation": "Do you like autumn? — Yes, I do. 意思是“你喜欢秋天吗？——是的，我喜欢”。考点：Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "Do 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · Do 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't."
+   }
+  },
+  {
+   "id": "g4t1-gr-106",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Let's swim ___ the sea.",
+   "options": ["in", "on", "of"],
+   "answer": "in",
+   "explanation": "Let's swim in the sea. 意思是“我们在海里游泳吧”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-107",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Spring is ___.（春天令人惊叹。）",
+   "options": ["wonderful", "wonder", "wonders"],
+   "answer": "wonderful",
+   "explanation": "Spring is wonderful. 意思是“春天令人惊叹”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-108",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "The birds come back ___ spring.",
+   "options": ["in", "on", "at"],
+   "answer": "in",
+   "explanation": "The birds come back in spring. 意思是“鸟儿在春天回来”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-109",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I want to ___ the game.（我想加入游戏。）",
+   "options": ["join", "joins", "joining"],
+   "answer": "join",
+   "explanation": "I want to join the game. 意思是“我想加入游戏”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-110",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Please wait ___ me.",
+   "options": ["for", "to", "at"],
+   "answer": "for",
+   "explanation": "Please wait for me. 意思是“请等等我”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-111",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Autumn ___ my favourite season.",
+   "options": ["are", "is", "be"],
+   "answer": "is",
+   "explanation": "Autumn is my favourite season. 意思是“秋天是我最喜欢的季节”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t1-gr-112",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Summer is hot, ___ winter is cold.",
+   "options": ["or", "because", "and"],
+   "answer": "and",
+   "explanation": "Summer is hot, and winter is cold. 意思是“夏天热，冬天冷”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  },
+  {
+   "id": "g4t1-gr-113",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I ___ swim in winter. It's too cold.",
+   "options": ["can", "am", "can't"],
+   "answer": "can't",
+   "explanation": "I can't swim in winter. It's too cold. 意思是“我冬天不能游泳，太冷了”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-114",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Let's make ___ snowman.",
+   "options": ["an", "a", "two"],
+   "answer": "a",
+   "explanation": "Let's make a snowman. 意思是“我们来堆个雪人吧”。考点：元音音素开头的词前用 an：an ice cream；其他用 a：a snowman。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "a / an",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · a / an",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 元音音素开头的词前用 an：an ice cream；其他用 a：a snowman。"
+   }
+  },
+  {
+   "id": "g4t1-gr-115",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "It's ___ birthday today.（今天是我的生日。）",
+   "options": ["my", "I", "me"],
+   "answer": "my",
+   "explanation": "It's my birthday today. 意思是“今天是我的生日”。考点：说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "代词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 代词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 说男孩、男性用 he，女孩、女性用 she；“我的”my，“你的”your，“我们的”our；动词后面用 me。"
+   }
+  },
+  {
+   "id": "g4t1-gr-116",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "In autumn, the apples are ___.（秋天苹果是红的。）",
+   "options": ["read", "ride", "red"],
+   "answer": "red",
+   "explanation": "In autumn, the apples are red. 意思是“秋天，苹果是红色的”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-117",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ is the first season of the year.（春天是一年的第一个季节。）",
+   "options": ["Summer", "Spring", "Winter"],
+   "answer": "Spring",
+   "explanation": "Spring is the first season of the year. 意思是“春天是一年的第一个季节”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-118",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "Can you swim in winter? — No, I ___.",
+   "options": ["don't", "isn't", "can't"],
+   "answer": "can't",
+   "explanation": "Can you swim in winter? — No, I can't. 意思是“你冬天能游泳吗？——不，我不能”。考点：Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "Can 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · Can 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · Can you …? 肯定回答 Yes, I can.，否定回答 No, I can't.；问句用 he / she，答语也用 he / she。"
+   }
+  },
+  {
+   "id": "g4t1-gr-119",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "I like ___ in the snow.（我喜欢在雪里玩。）",
+   "options": ["play", "playing", "plays"],
+   "answer": "playing",
+   "explanation": "I like playing in the snow. 意思是“我喜欢在雪里玩”。考点：like / love 后面接名词或动词 -ing 形式：I love football. I like swimming.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "like / love 的用法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · like / love 的用法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · like / love 后面接名词或动词 -ing 形式：I love football. I like swimming."
+   }
+  },
+  {
+   "id": "g4t1-gr-120",
+   "unit": "U4",
+   "category": "choice",
+   "prompt": "___ is your birthday? — It's in winter.",
+   "options": ["What", "When", "Who"],
+   "answer": "When",
+   "explanation": "When is your birthday? — It's in winter. 意思是“你的生日在什么时候？——在冬天”。考点：What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 4 Wonderful seasons",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 4 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 4 Wonderful seasons · What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。"
+   }
+  },
+  {
+   "id": "g4t1-gr-121",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Let's go ___ bus.",
+   "options": ["on", "by", "in"],
+   "answer": "by",
+   "explanation": "Let's go by bus. 意思是“我们坐公共汽车去吧”。考点：by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "交通方式",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 交通方式",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。"
+   }
+  },
+  {
+   "id": "g4t1-gr-122",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I go to school ___ foot.",
+   "options": ["on", "by", "in"],
+   "answer": "on",
+   "explanation": "I go to school on foot. 意思是“我走路上学”。考点：by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "交通方式",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 交通方式",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。"
+   }
+  },
+  {
+   "id": "g4t1-gr-123",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "How ___ we get there?",
+   "options": ["are", "is", "do"],
+   "answer": "do",
+   "explanation": "How do we get there? 意思是“我们怎么去那里？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-124",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "___ do you go to school? — By bike.",
+   "options": ["What", "Where", "How"],
+   "answer": "How",
+   "explanation": "How do you go to school? — By bike. 意思是“你怎么去上学？——骑自行车”。考点：What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。"
+   }
+  },
+  {
+   "id": "g4t1-gr-125",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Where do you ___? — I live in Shanghai.",
+   "options": ["live", "lives", "living"],
+   "answer": "live",
+   "explanation": "Where do you live? — I live in Shanghai. 意思是“你住在哪里？——我住在上海”。考点：Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "Do 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · Do 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't."
+   }
+  },
+  {
+   "id": "g4t1-gr-126",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I live ___ the school.（我住在学校附近。）",
+   "options": ["near", "far", "on"],
+   "answer": "near",
+   "explanation": "I live near the school. 意思是“我住在学校附近”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-127",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "My home is far ___.",
+   "options": ["away", "way", "a way"],
+   "answer": "away",
+   "explanation": "My home is far away. 意思是“我家离得很远”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-128",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's ten ___ by bus.",
+   "options": ["minute", "minutes", "a minute"],
+   "answer": "minutes",
+   "explanation": "It's ten minutes by bus. 意思是“坐公共汽车要十分钟”。考点：名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。"
+   }
+  },
+  {
+   "id": "g4t1-gr-129",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Let's go ___ a picnic.",
+   "options": ["for", "to", "by"],
+   "answer": "for",
+   "explanation": "Let's go for a picnic. 意思是“我们去野餐吧”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-130",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "They go to Beijing by ___.",
+   "options": ["trains", "a train", "train"],
+   "answer": "train",
+   "explanation": "They go to Beijing by train. 意思是“他们坐火车去北京”。考点：by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "交通方式",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 交通方式",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。"
+   }
+  },
+  {
+   "id": "g4t1-gr-131",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We can ___ by plane.",
+   "options": ["go", "goes", "going"],
+   "answer": "go",
+   "explanation": "We can go by plane. 意思是“我们可以坐飞机去”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-132",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "The plane is ___ the sky.",
+   "options": ["on", "at", "in"],
+   "answer": "in",
+   "explanation": "The plane is in the sky. 意思是“飞机在天上”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-133",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "The ___ is on the sea.（大船在海上。）",
+   "options": ["sheep", "ship", "shop"],
+   "answer": "ship",
+   "explanation": "The ship is on the sea. 意思是“大船在海上”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-134",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I live in a big ___.（我住在一座大城市里。）",
+   "options": ["city", "cities", "citys"],
+   "answer": "city",
+   "explanation": "I live in a big city. 意思是“我住在一座大城市里”。考点：名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。"
+   }
+  },
+  {
+   "id": "g4t1-gr-135",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Is your home near? — No, it ___.",
+   "options": ["is", "isn't", "can't"],
+   "answer": "isn't",
+   "explanation": "Is your home near? — No, it isn't. 意思是“你家近吗？——不近”。考点：Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "Is it …? 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · Is it …? 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't."
+   }
+  },
+  {
+   "id": "g4t1-gr-136",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Mum goes to work ___ car.",
+   "options": ["on", "with", "by"],
+   "answer": "by",
+   "explanation": "Mum goes to work by car. 意思是“妈妈开车去上班”。考点：by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "交通方式",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 交通方式",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。"
+   }
+  },
+  {
+   "id": "g4t1-gr-137",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Lily ___ in a small town.",
+   "options": ["live", "lives", "living"],
+   "answer": "lives",
+   "explanation": "Lily lives in a small town. 意思是“莉莉住在一个小镇上”。考点：主语是 he、she、it 或单个的人（Lily、Mum）时，一般现在时的动词要加 s：Lily lives …，It tastes good.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "动词加 s",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 动词加 s",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 主语是 he、she、it 或单个的人（Lily、Mum）时，一般现在时的动词要加 s：Lily lives …，It tastes good."
+   }
+  },
+  {
+   "id": "g4t1-gr-138",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "___ go by subway!",
+   "options": ["Let's", "Let", "Lets"],
+   "answer": "Let's",
+   "explanation": "Let's go by subway! 意思是“我们坐地铁去吧！”。考点：Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus."
+   }
+  },
+  {
+   "id": "g4t1-gr-139",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Can we ___ by tram? — Yes, we can.",
+   "options": ["go", "goes", "going"],
+   "answer": "go",
+   "explanation": "Can we go by tram? — Yes, we can. 意思是“我们能坐有轨电车去吗？——是的，可以”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-140",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "How do you go to the park? — ___ bike.",
+   "options": ["On", "By", "In"],
+   "answer": "By",
+   "explanation": "How do you go to the park? — By bike. 意思是“你怎么去公园？——骑自行车”。考点：by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "交通方式",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 交通方式",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · by + 交通工具表示乘坐，中间不加 a、the：by bus、by train；步行说 on foot。"
+   }
+  },
+  {
+   "id": "g4t1-gr-141",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Please ___ your hat. It's sunny.（请戴上帽子。）",
+   "options": ["wears", "wearing", "wear"],
+   "answer": "wear",
+   "explanation": "Please wear your hat. It's sunny. 意思是“请戴上帽子，今天阳光很强”。考点：祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!"
+   }
+  },
+  {
+   "id": "g4t1-gr-142",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I can see a ___ on the road.（我看到路上有一辆卡车。）",
+   "options": ["tree", "train", "truck"],
+   "answer": "truck",
+   "explanation": "I can see a truck on the road. 意思是“我看到路上有一辆卡车”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-143",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We go to the park ___ Sunday.",
+   "options": ["on", "in", "at"],
+   "answer": "on",
+   "explanation": "We go to the park on Sunday. 意思是“我们星期天去公园”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-144",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "How do we get ___?",
+   "options": ["their", "there", "they"],
+   "answer": "there",
+   "explanation": "How do we get there? 意思是“我们怎么去那里？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-145",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "It's a long ___.（路很远。）",
+   "options": ["wait", "why", "way"],
+   "answer": "way",
+   "explanation": "It's a long way. 意思是“路很远”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-146",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "I go to school by bus. ___ about you?",
+   "options": ["Who", "What", "Where"],
+   "answer": "What",
+   "explanation": "I go to school by bus. What about you? 意思是“我坐公共汽车上学。你呢？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-147",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Pandas like ___.（熊猫喜欢竹子。）",
+   "options": ["box", "bus", "bamboo"],
+   "answer": "bamboo",
+   "explanation": "Pandas like bamboo. 意思是“熊猫喜欢竹子”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-148",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Do you go to school by bus? — No, I ___. I go on foot.",
+   "options": ["can't", "don't", "isn't"],
+   "answer": "don't",
+   "explanation": "Do you go to school by bus? — No, I don't. I go on foot. 意思是“你坐公共汽车上学吗？——不，我走路去”。考点：Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "Do 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · Do 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · Do you …? 肯定回答 Yes, I do.，否定回答 No, I don't."
+   }
+  },
+  {
+   "id": "g4t1-gr-149",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "Let's ___ a picnic in the park.",
+   "options": ["has", "having", "have"],
+   "answer": "have",
+   "explanation": "Let's have a picnic in the park. 意思是“我们在公园里野餐吧”。考点：Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus."
+   }
+  },
+  {
+   "id": "g4t1-gr-150",
+   "unit": "U5",
+   "category": "choice",
+   "prompt": "We ___ travel by plane.（我们可以坐飞机旅行。）",
+   "options": ["are", "can", "is"],
+   "answer": "can",
+   "explanation": "We can travel by plane. 意思是“我们可以坐飞机旅行”。考点：can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 5 Let's go!",
+    "point": "can + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 5 · can + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 5 Let's go! · can（能，会）后面跟动词原形：I can swim. He can run fast. 不能写成 can swims、can swimming。"
+   }
+  },
+  {
+   "id": "g4t1-gr-151",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ me, where's the cinema?",
+   "options": ["Excuses", "Excuse", "Excusing"],
+   "answer": "Excuse",
+   "explanation": "Excuse me, where's the cinema? 意思是“打扰一下，电影院在哪里？”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-152",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ the library? — It's next to the school.",
+   "options": ["What's", "Where's", "Who's"],
+   "answer": "Where's",
+   "explanation": "Where's the library? — It's next to the school. 意思是“图书馆在哪里？——在学校旁边”。考点：What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。"
+   }
+  },
+  {
+   "id": "g4t1-gr-153",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Go straight and turn ___.（向左转）",
+   "options": ["leg", "let", "left"],
+   "answer": "left",
+   "explanation": "Go straight and turn left. 意思是“直走，然后向左转”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-154",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Turn left. It's ___ your right.",
+   "options": ["on", "in", "at"],
+   "answer": "on",
+   "explanation": "Turn left. It's on your right. 意思是“向左转，它在你的右边”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-155",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The cinema is next ___ the museum.",
+   "options": ["to", "of", "at"],
+   "answer": "to",
+   "explanation": "The cinema is next to the museum. 意思是“电影院在博物馆旁边”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-156",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Go ___ and turn right.（直走）",
+   "options": ["stay", "start", "straight"],
+   "answer": "straight",
+   "explanation": "Go straight and turn right. 意思是“直走，然后向右转”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-157",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Be ___! There are many cars.（小心）",
+   "options": ["care", "cares", "careful"],
+   "answer": "careful",
+   "explanation": "Be careful! There are many cars. 意思是“小心！这里有很多车”。考点：祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!"
+   }
+  },
+  {
+   "id": "g4t1-gr-158",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Let's go to the museum ___.（明天）",
+   "options": ["today", "tomorrow", "yesterday"],
+   "answer": "tomorrow",
+   "explanation": "Let's go to the museum tomorrow. 意思是“我们明天去博物馆吧”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-159",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "I can walk to school on my ___.",
+   "options": ["own", "one", "only"],
+   "answer": "own",
+   "explanation": "I can walk to school on my own. 意思是“我能自己走路去上学”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-160",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Don't ___ the road here.",
+   "options": ["crosses", "cross", "crossing"],
+   "answer": "cross",
+   "explanation": "Don't cross the road here. 意思是“不要在这里过马路”。考点：祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!"
+   }
+  },
+  {
+   "id": "g4t1-gr-161",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ three steps and turn left.（走三步）",
+   "options": ["Walks", "Walking", "Walk"],
+   "answer": "Walk",
+   "explanation": "Walk three steps and turn left. 意思是“走三步，然后向左转”。考点：祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "祈使句",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 祈使句",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 祈使句用动词原形开头，没有主语：Go straight. Turn left. Be careful!"
+   }
+  },
+  {
+   "id": "g4t1-gr-162",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Where ___ the supermarket?",
+   "options": ["are", "am", "is"],
+   "answer": "is",
+   "explanation": "Where is the supermarket? 意思是“超市在哪里？”。考点：I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "am / is / are",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · am / is / are",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · I 后面用 am；he、she、it 和单个的人或东西后面用 is；we、you、they 和复数后面用 are。"
+   }
+  },
+  {
+   "id": "g4t1-gr-163",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The hospital is ___ the left.",
+   "options": ["in", "on", "at"],
+   "answer": "on",
+   "explanation": "The hospital is on the left. 意思是“医院在左边”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-164",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "How can I get ___ the library?",
+   "options": ["to", "at", "in"],
+   "answer": "to",
+   "explanation": "How can I get to the library? 意思是“我怎么去图书馆？”。考点：in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "介词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 介词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · in + 季节、月份、城市（in winter、in December、in Beijing）；on + 星期几（on Sunday）；on TV 在电视上；next to 在……旁边。"
+   }
+  },
+  {
+   "id": "g4t1-gr-165",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Sorry, I don't ___.",
+   "options": ["no", "know", "now"],
+   "answer": "know",
+   "explanation": "Sorry, I don't know. 意思是“对不起，我不知道”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-166",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Thank you. — You're ___.",
+   "options": ["welcome", "well", "come"],
+   "answer": "welcome",
+   "explanation": "Thank you. — You're welcome. 意思是“谢谢你。——不客气”。考点：这是要记牢的固定说法，每个词都不能换。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "固定说法",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 固定说法",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 这是要记牢的固定说法，每个词都不能换。"
+   }
+  },
+  {
+   "id": "g4t1-gr-167",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "The subway is ___.（地铁在地下。）",
+   "options": ["under", "ground", "underground"],
+   "answer": "underground",
+   "explanation": "The subway is underground. 意思是“地铁在地下”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-168",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We can see a film at the ___.（电影院）",
+   "options": ["museum", "cinema", "hospital"],
+   "answer": "cinema",
+   "explanation": "We can see a film at the cinema. 意思是“我们可以在电影院看电影”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-169",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "We can buy food in the ___.（超市）",
+   "options": ["library", "supermarket", "museum"],
+   "answer": "supermarket",
+   "explanation": "We can buy food in the supermarket. 意思是“我们可以在超市买食物”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-170",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "This is my ___. She is my mum's sister.",
+   "options": ["uncle", "brother", "aunt"],
+   "answer": "aunt",
+   "explanation": "This is my aunt. She is my mum's sister. 意思是“这是我的姨妈，她是我妈妈的姐妹”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-171",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Go straight ___ turn left.",
+   "options": ["or", "but", "and"],
+   "answer": "and",
+   "explanation": "Go straight and turn left. 意思是“直走，然后向左转”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  },
+  {
+   "id": "g4t1-gr-172",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Make a ___!（许个愿吧！）",
+   "options": ["wash", "wish", "watch"],
+   "answer": "wish",
+   "explanation": "Make a wish! 意思是“许个愿吧！”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-173",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Let's ___ there. It's near.（走路去）",
+   "options": ["walk", "walks", "walking"],
+   "answer": "walk",
+   "explanation": "Let's walk there. It's near. 意思是“我们走路去吧，很近”。考点：Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "Let's + 动词原形",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · Let's + 动词原形",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · Let's = Let us，后面跟动词原形，用来提建议：Let's go by bus."
+   }
+  },
+  {
+   "id": "g4t1-gr-174",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "A car has four ___.（汽车有四个轮子。）",
+   "options": ["wheels", "wheel", "a wheel"],
+   "answer": "wheels",
+   "explanation": "A car has four wheels. 意思是“汽车有四个轮子”。考点：名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "名词复数",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 名词复数",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 名词复数一般加 s；以 s、x、sh、ch 结尾的加 es：dish → dishes；数量是二及以上时用复数。"
+   }
+  },
+  {
+   "id": "g4t1-gr-175",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "___ is the museum? — It's next to the park.",
+   "options": ["Where", "What", "Who"],
+   "answer": "Where",
+   "explanation": "Where is the museum? — It's next to the park. 意思是“博物馆在哪里？——在公园旁边”。考点：What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "特殊疑问词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 特殊疑问词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · What 问什么，Where 问哪里，How 问怎样（方式），Why 问为什么，When 问什么时候，Who 问谁。"
+   }
+  },
+  {
+   "id": "g4t1-gr-176",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Turn ___ at the cinema.（向右转）",
+   "options": ["write", "ride", "right"],
+   "answer": "right",
+   "explanation": "Turn right at the cinema. 意思是“在电影院那里向右转”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-177",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Is the hospital near here? — Yes, it ___.",
+   "options": ["is", "does", "can"],
+   "answer": "is",
+   "explanation": "Is the hospital near here? — Yes, it is. 意思是“医院在这附近吗？——是的”。考点：Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "Is it …? 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · Is it …? 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't."
+   }
+  },
+  {
+   "id": "g4t1-gr-178",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "She is a kind ___. She helps me find my way.（一位女士）",
+   "options": ["women", "man", "woman"],
+   "answer": "woman",
+   "explanation": "She is a kind woman. She helps me find my way. 意思是“她是一位好心的女士，她帮我找到了路”。考点：看清中文提示，分清意思相近或拼写相近的单词。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "词义辨析",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 词义辨析",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · 看清中文提示，分清意思相近或拼写相近的单词。"
+   }
+  },
+  {
+   "id": "g4t1-gr-179",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Is it far? — No, it ___. It's only five minutes on foot.",
+   "options": ["is", "isn't", "can't"],
+   "answer": "isn't",
+   "explanation": "Is it far? — No, it isn't. It's only five minutes on foot. 意思是“远吗？——不远，走路只要五分钟”。考点：Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't.",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "Is it …? 的问答",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · Is it …? 的问答",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · Is it …? 肯定回答 Yes, it is.，否定回答 No, it isn't."
+   }
+  },
+  {
+   "id": "g4t1-gr-180",
+   "unit": "U6",
+   "category": "choice",
+   "prompt": "Look left ___ right before you cross the road.",
+   "options": ["and", "or", "but"],
+   "answer": "and",
+   "explanation": "Look left and right before you cross the road. 意思是“过马路前先左右看”。考点：and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。",
+   "source": {
+    "book": "四年级上册英语（单元知识点）",
+    "unit": "Unit 6 Find your way",
+    "point": "连词",
+    "type": "依据教材单元知识点自编",
+    "label": "Unit 6 · 连词",
+    "detailTitle": "查看考点",
+    "detail": "Unit 6 Find your way · and 表示“和，并且”；or 表示“或者，还是”；but 表示“但是”；because 表示“因为”。"
+   }
+  }
+ ]
+}
