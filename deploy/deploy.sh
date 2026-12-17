@@ -36,6 +36,14 @@ fi
 SHA=$(git rev-parse --short HEAD)
 RELEASE=$(date +%Y%m%d-%H%M%S)-$SHA
 echo "上传 $RELEASE"
-# export-ignore in .gitattributes keeps docs and tests out of the archive.
-git archive --format=tar HEAD | ssh "$SERVER" "set -e; mkdir -p $APP/releases/$RELEASE; tar -x -C $APP/releases/$RELEASE; echo $SHA > $APP/releases/$RELEASE/REVISION"
+# The release is the committed tree (export-ignore in .gitattributes keeps docs and tests out), unpacked here and sent
+# with rsync: a file the running release already has with the same content is hard-linked from it on the server
+# (--link-dest, compared by checksum since git archive gives every file the commit's time), so only changed files
+# travel. Releases are never changed in place, so sharing their unchanged files is safe.
+STAGE=$(mktemp -d)
+trap 'rm -rf "$STAGE"' EXIT
+git archive --format=tar HEAD | tar -x -C "$STAGE"
+echo "$SHA" > "$STAGE/REVISION"
+ssh "$SERVER" "mkdir -p $APP/releases/$RELEASE"
+rsync -a --checksum --delete --stats --link-dest="$APP/current/" "$STAGE/" "$SERVER:$APP/releases/$RELEASE/" | grep -E "^(Number of regular files transferred|Total transferred file size)" || true
 ssh "$SERVER" "$APP/releases/$RELEASE/deploy/install.sh activate $RELEASE"

@@ -247,7 +247,7 @@ venv/bin/python -m pytest -q tests
 先提交并 `git push`，再在开发机上运行：
 
 ```bash
-deploy/deploy.sh            # 测试 → git archive 上传为新版本 → 发布前备份 → 原子切换 → 平滑重载 → 健康检查（失败自动回滚）
+deploy/deploy.sh            # 测试 → rsync 只上传改动的文件（未变的文件在服务器上硬链接自当前版本） → 发布前备份 → 原子切换 → 平滑重载 → 健康检查（失败自动回滚）
 deploy/deploy.sh status     # 当前运行的版本和保留的版本
 deploy/deploy.sh rollback   # 切回上一个版本
 ```
