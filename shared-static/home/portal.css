@@ -58,14 +58,6 @@
 .portal .paper-card.locked{opacity:.65}
 .portal .soon{padding:16px 20px;border:1px dashed var(--line);border-radius:18px}
 
-.grade-dialog{width:min(92vw,440px);border:0;border-radius:26px;padding:28px;box-shadow:0 30px 80px #0003}
-.grade-dialog::backdrop{background:#2a35304d}
-.grade-dialog h2{margin:0 0 6px}
-.grade-dialog p{color:var(--muted);margin:0 0 16px}
-.grade-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.grade-choices button{min-height:52px;border:1px solid var(--line);border-radius:16px;background:var(--white);color:var(--ink);font-size:17px;font-weight:700;cursor:pointer}
-.grade-choices button:hover{border-color:var(--green);background:var(--tint)}
-.grade-choices button.on{border-color:var(--green);background:var(--green);color:#fff}
 
 @media(max-width:950px){
 .portal .me-card{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"face main" "stats stats" "subjects subjects";padding:24px}
@@ -84,7 +76,7 @@
 .portal .paper-grid{grid-template-columns:1fr 1fr}
 }
 
-/* 小游戏 / 自测 tabs inside a subject */
+/* 小游戏 / 测试 / 作文 tabs inside a subject */
 .portal .part-tabs{display:inline-flex;gap:4px;margin:0 0 18px;padding:5px;border:1.5px solid #dfe5d6;border-radius:18px;background:var(--white)}
 .portal .part-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 26px;border:0;border-radius:13px;background:none;color:var(--muted);font-size:18px;font-weight:800;cursor:pointer;transition:background .15s,color .15s}
 .portal .part-tabs button:hover{color:var(--ink);background:var(--tint)}
@@ -117,3 +109,14 @@
 .portal .card-bottom .locked{font-size:12px}
 .portal .card-bottom .inline-link{font-size:12px}
 }
+
+/* 小游戏 / 测试 / 作文 */
+.part-tabs.three button{flex:1}
+.test-how{margin:0 0 14px}
+.paper-score.grading{color:#a17c1a;font-weight:700}
+.essay-steps{list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 0;padding:0}
+.essay-steps li{counter-increment:step;padding:14px 16px;border-radius:16px;background:var(--white);border:1px solid var(--line)}
+.essay-steps li::before{content:counter(step);display:inline-grid;place-items:center;width:26px;height:26px;margin-right:8px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-size:14px}
+.essay-steps strong{font-size:16px}
+.essay-steps span{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.7}
+@media(max-width:600px){.essay-steps{grid-template-columns:1fr}.portal .part-tabs.three{display:flex;width:100%}.portal .part-tabs.three button{gap:5px;padding:8px 4px;font-size:16px;white-space:nowrap}.portal .part-tabs.three .part-n{display:none}}

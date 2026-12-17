@@ -350,6 +350,12 @@ def overview(acct):
     return g.account_overview
 
 
+def grade_label(term, short=False):
+    """'g3-t1' -> 三年级上册, or 三上 (short, for the phone header)."""
+    name = GRADES.get(term, "")
+    return name[0] + name[-2] if short and name else name
+
+
 def register(app):
     """Account pages and APIs: on every game site the shared hooks; the pages live in the Chinese app (path /)."""
     app.after_request(after_request)
@@ -361,6 +367,7 @@ def register(app):
         account_held=lambda acct: store.held_terms(db(), acct["id"]),
         account_grade=grade_of,
         account_overview=overview,
+        grade_label=grade_label,
     )
     if app.site.key != "chinese":
         return

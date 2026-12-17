@@ -23,17 +23,20 @@
         <rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>
       </symbol>
       <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
       <symbol id="i-grid" viewBox="0 0 24 24">
         <rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>
       </symbol>
       {% block icons %}{% endblock %}
     </defs>
     </svg>
+    {% set on_portal = request.script_root == '' and request.path == '/' %}
     <header class="site-header">
-      <a class="brand" href="{{'/admin/stats' if is_admin else '/'}}"><span class="brand-icon"><svg><use href="#{% block brand_icon %}{% endblock %}"/></svg></span><span>{% block brand_title %}{{'语数英小游戏' if site.kind == 'games' else site.title}}{% endblock %}<small>{% if is_admin %}管理工作台{% else %}{% block tagline %}{% endblock %}{% endif %}</small></span></a>
+      {% if not is_admin and not on_portal %}<a class="header-back" href="{% block back_href %}/{% endblock %}" data-back title="返回上一步" aria-label="返回上一步"><svg aria-hidden="true"><use href="#i-back"/></svg><span class="label">返回</span></a>{% endif %}
+      <a class="brand" href="{{'/admin/stats' if is_admin else '/'}}"><span class="brand-icon"><svg><use href="#{% block brand_icon %}{% endblock %}"/></svg></span><span>{% block brand_title %}{{'敏而惠学' if site.kind == 'games' else site.title}}{% endblock %}<small>{% if is_admin %}管理工作台{% else %}{% block tagline %}{% endblock %}{% endif %}</small></span></a>
       {% if is_admin %}
         {% include 'admin_nav.html' %}
-      {% else %}{% set on_portal = request.script_root == '' and request.path == '/' %}{% set me = header_profile() %}<span class="header-actions">{% if me %}{% set on_rank = request.endpoint == 'ranking_page' %}{% if not on_portal %}<a class="header-link wide-only" href="{{url_for('mistakes')}}">错题本</a><a class="header-rank top wide-only{{' active' if on_rank and board == 'top'}}" href="{{url_for('ranking_page')}}" title="全国用户总排行榜"><span aria-hidden="true">🏆</span><span class="label">总榜</span></a>{% if me.in_class %}<a class="header-rank class wide-only{{' active' if on_rank and board == 'class'}}" href="{{url_for('ranking_page', board='class')}}" title="班级排行榜"><span aria-hidden="true">🏅</span><span class="label">班级榜</span></a>{% endif %}{% endif %}<a class="header-bell wide-only" href="/messages" title="消息">{% from 'line_icon.html' import line_icon %}{{line_icon('bell', 21)}}{% if me.messages_unread %}<span class="bell-count" aria-label="{{me.messages_unread}} 条未读">{{me.messages_unread}}</span>{% endif %}</a>{% include 'user_menu.html' %}{% else %}{% if not on_portal %}<a class="header-link wide-only" href="{{url_for('mistakes')}}">错题本</a>{% endif %}<button type="button" class="header-link header-contact" data-contact>获取授权码</button><span class="header-note"><span class="status-dot"></span> {% block note %}{% endblock %}</span>{% endif %}</span>{% endif %}
+      {% else %}{% set me = header_profile() %}<span class="header-actions">{% if me %}{% set on_rank = request.endpoint == 'ranking_page' %}{% if not on_portal %}<a class="header-link wide-only" href="{{url_for('mistakes')}}">错题本</a><a class="header-rank top wide-only{{' active' if on_rank and board == 'top'}}" href="{{url_for('ranking_page')}}" title="全国用户总榜"><span aria-hidden="true">🏆</span><span class="label">总榜</span></a>{% if me.in_class %}<a class="header-rank class wide-only{{' active' if on_rank and board == 'class'}}" href="{{url_for('ranking_page', board='class')}}" title="班级榜"><span aria-hidden="true">🏅</span><span class="label">班级榜</span></a>{% endif %}{% endif %}<a class="header-bell wide-only" href="/messages" title="消息">{% from 'line_icon.html' import line_icon %}{{line_icon('bell', 21)}}{% if me.messages_unread %}<span class="bell-count" aria-label="{{me.messages_unread}} 条未读">{{me.messages_unread}}</span>{% endif %}</a>{% include 'header_grade.html' %}{% include 'user_menu.html' %}{% else %}{% if not on_portal %}<a class="header-link wide-only" href="{{url_for('mistakes')}}">错题本</a>{% endif %}<button type="button" class="header-link header-contact" data-contact>获取授权码</button><span class="header-note"><span class="status-dot"></span> {% block note %}{% endblock %}</span>{% endif %}</span>{% endif %}
     </header>
     <main class="{{'admin-main' if is_admin else 'student-main'}}">
       {% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}
@@ -43,6 +46,14 @@
       {% endblock %}
     </main>
     <footer class="site-footer">© {{copyright_years()}} 敏而惠学</footer>
-    {% if not is_admin %}{% include 'contact.html' %}{% endif %}
+    {% if not is_admin %}{% include 'contact.html' %}{% include 'grade_dialog.html' %}{% if not on_portal %}
+    <script>
+    // 返回: back to the page the student came from on this site; opened directly (a shared link, a new tab), go to the fallback.
+    document.querySelector('[data-back]')?.addEventListener('click', e => {
+      let same = false;
+      try { same = !!document.referrer && new URL(document.referrer).origin === location.origin && document.referrer !== location.href; } catch {}
+      if (same && history.length > 1) { e.preventDefault(); history.back(); }
+    });
+    </script>{% endif %}{% endif %}
   </body>
 </html>

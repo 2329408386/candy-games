@@ -1,4 +1,4 @@
-"""自测试卷（单元卷、期中卷、期末卷）：检查与复核清单。
+"""测试卷（单元卷、期中卷、期末卷）：检查与复核清单。
 
   python tools/papers.py --check    检查 sites/<学科>/papers/ 下的全部试卷
   python tools/papers.py --fix      规范写回 JSON，并生成复核清单 docs/<学科>/试卷/<学期>[/<版本>]/<试卷>.md
@@ -9,7 +9,7 @@
             如 chinese-g3t1-u1、math-g3t1-bsd-mid、english-g4t1-u2、english-g5t2-m1-m2
   subject   chinese / math / english；term g1-t1 … g6-t2；edition 数学 bsd / rj，其他 null
   kind      unit / mid / final；unit 单元卷的单元号（语文、数学 1、2…，英语 U1… / M1…；英语五下、六下可写 "M1-M2"）
-  title     卷名（如「三年级上册 第一单元 自测卷」）；unitName 单元名；minutes 建议用时；total 100
+  title     卷名（如「三年级上册 第一单元 测试卷」）；unitName 单元名；minutes 建议用时；total 100
   sections  大题列表：{title, instruction?, passage?, items: [...]}；passage 是阅读材料（纯文本，段落用 \\n 分开）
   meta      {notes: [...], sources: [...]}
 
@@ -18,8 +18,8 @@
   judge    prompt, answer（true / false）
   fill     text（空格写 [0] [1] …）, answers（每个空一组可接受的写法），按空平分分数
   calc     prompt, answers（可接受的写法，如 ["36", "36.0"]）, unit?（如 "元"）
-  short    prompt, reference（参考答案）, points?（评分要点）—— 学生对照参考答案自评
-  writing  prompt, requirement, reference?（写作提示）—— 自评；语文作文可去「作文批改」
+  short    prompt, reference（参考答案）, points?（评分要点）—— 手写作答，老师（core/paper_grading.py）批改
+  writing  prompt, requirement, reference?（写作提示）—— 拍照上传；语文按作文批改，英语由老师看图批改
 任何小题都可以带 audio + audioText（英语听力，录音由 tools/english_audio.py 合成）和 figure（内联 SVG 配图）。
 """
 

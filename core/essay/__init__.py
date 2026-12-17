@@ -383,11 +383,11 @@ def view_path(iid):
     return path
 
 
-def read_photos():
+def read_photos(field="photos"):
     """The uploaded photos (form field "photos"), upright, at most PHOTO_SIDE px, as JPEG: [(bytes, w, h)]."""
     from PIL import Image, ImageOps, UnidentifiedImageError
 
-    files = [f for f in request.files.getlist("photos") if f and f.filename is not None]
+    files = [f for f in request.files.getlist(field) if f and f.filename is not None]
     if len(files) > MAX_PHOTOS:
         raise ValueError(f"最多传 {MAX_PHOTOS} 张照片")
     out = []

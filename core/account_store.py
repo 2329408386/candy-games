@@ -21,7 +21,7 @@ THANKS_BODY = """亲爱的家长、亲爱的同学：
 
 您好！感谢您在小游戏刚刚起步的时候，就选择了我们。那时游戏还不多，题目也还在一点点打磨，是您的信任，和孩子一局一局认真的练习，陪着我们走到了今天。
 
-为了这份难得的信任，我们给最早陪伴我们的家庭准备了一份心意：您当初的那一份选择，如今在孩子现在的年级里，变成了语文、数学、英语三科的陪伴。三科都已经为您开通好了，还是用原来的授权码，不需要做任何操作。每个学期还多了「自测」：作文批改，以及单元、期中、期末模拟卷，可以在线作答、自动判分，也可以打印出来练习。
+为了这份难得的信任，我们给最早陪伴我们的家庭准备了一份心意：您当初的那一份选择，如今在孩子现在的年级里，变成了语文、数学、英语三科的陪伴。三科都已经为您开通好了，还是用原来的授权码，不需要做任何操作。每个学期还多了「测试」和「作文」：单元、期中、期末测试卷每次随机出题，可以直接在屏幕上手写作答，老师用红笔批改、写批注，批改好的试卷还能导出打印；作文拍照上传，老师用红笔批在原稿上。
 
 这份心意，是专门留给一路陪我们走过来的您的。如果您之前为孩子买过不止一个授权码，可以在「我的」页面点「合并授权码」，把它们并到一起，成绩和段位都会保留。
 
@@ -31,7 +31,7 @@ THANKS_BODY = """亲爱的家长、亲爱的同学：
 
 敬礼！
 
-小游戏团队"""
+敏而惠学团队"""
 
 
 def now():
@@ -187,6 +187,7 @@ def merge(d, keep, other):
     d.execute("DELETE FROM account_devices WHERE account_id=?", (o,))
     d.execute("UPDATE messages SET account_id=? WHERE account_id=?", (k, o))
     d.execute("UPDATE paper_attempts SET account_id=? WHERE account_id=?", (k, o))
+    d.execute("UPDATE paper_draws SET account_id=? WHERE account_id=?", (k, o))
     devices = d.execute("SELECT count(*) FROM account_devices WHERE account_id=?", (k,)).fetchone()[0]
     limit = min(100, max(keep["device_limit"], other["device_limit"], devices))
     openid = keep["wx_openid"] or other["wx_openid"]

@@ -1,0 +1,112 @@
+{# A marked 测试 paper (core/papers.py attempt_page): the student's answers with the teacher's red pen — ✓ / ✗, the
+   right answer, points lost and a comment on each item, the score and 总评 at the top. While the handwriting is being
+   marked the page polls and reloads itself. ?print=1 is the same paper for printing / saving as PDF (导出试卷). #}
+{% extends 'base.html' %}
+{% block title %}{{paper.title}} · 批改结果{% endblock %}
+{% block brand_title %}敏而惠学{% endblock %}
+{% block back_href %}{{home}}{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="/static/shared/paper/paper.css?v={{shared_version('paper/paper.css')}}">
+<style>@font-face{font-family:RedPen;src:url({{workbench_asset('redpen-font.0924cd57.woff2')}}) format('woff2');font-display:swap}</style>
+{% endblock %}
+{% block content %}
+{% set busy = attempt.status in ('queued', 'grading') %}
+{% set LETTERS = 'ABCD' %}
+<div class="paper-page marked{{' printing' if printing}}">
+  <div class="paper-tools no-print">
+    <a class="button secondary" href="{{url_for('paper_page', pid=paper.id)}}?new=1">🔀 再做一套</a>
+    <span class="spacer"></span>
+    {% if not busy %}<a class="button" href="?print=1" target="_blank" rel="noopener">📄 导出试卷</a>{% endif %}
+  </div>
+  {% if busy %}
+  <div class="grading-note no-print" role="status"><span class="spin" aria-hidden="true"></span><div><strong>老师正在批改手写的部分</strong><p>选择、判断已经批好了。手写的答案批好后，这一页会自动刷新（一般一两分钟；有作文的要久一些）。可以先离开，稍后在首页「测试」里点这张卷子回来看。</p></div></div>
+  {% elif attempt.status == 'failed' %}
+  <div class="grading-note failed no-print" role="alert"><div><strong>这次没能批改完</strong><p>老师这会儿太忙了，没批完的题先不算分。</p></div><button type="button" id="retry">重新批改</button></div>
+  {% endif %}
+  <article class="sheet">
+    <header class="sheet-head">
+      <p class="paper-eyebrow">{{meta.subject}} · {{meta.term}}{% if meta.edition %} · {{meta.edition}}{% endif %}</p>
+      <h1>{{paper.title}}</h1>
+      <p class="paper-sub">满分 {{attempt.total|round|int}} 分 · {{attempt.created_at|essay_moment}} 交卷</p>
+      {% if not busy %}<div class="rp score-ring" aria-label="得分 {{attempt.score|round(1)}} 分"><span>{{(attempt.score|round(1))|string|replace('.0','')}}</span></div>{% endif %}
+      {% if summary %}<p class="rp summary">{{summary}}</p>{% endif %}
+    </header>
+    {% set ns = namespace(n=0) %}
+    {% for sec in body.sections %}
+    <section class="sheet-section">
+      <h2>{{sec.title}}</h2>
+      {% if sec.instruction %}<p class="instruction">{{sec.instruction}}</p>{% endif %}
+      {% if sec.passage %}<div class="passage">{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para}}</p>{% endfor %}</div>{% endif %}
+      <ol class="sheet-items" start="{{ns.n + 1}}">
+      {% for it in sec["items"] %}{% set ns.n = ns.n + 1 %}{% set m = marks.get(it.id, {}) %}
+        {% set lost = (it.score - (m.points or 0)) if not m.pending else 0 %}
+        <li class="sheet-item{{' is-wrong' if lost > 0.001 else ''}}{{' is-pending' if m.pending}}">
+          <span class="rp item-mark" aria-hidden="true">{% if m.pending %}{% elif m.right %}✓{% elif (m.points or 0) > 0 %}<b class="half">✓</b>{% else %}✗{% endif %}</span>
+          {% if lost > 0.001 %}<span class="rp lost">－{{(lost|round(1))|string|replace('.0','')}}</span>{% endif %}
+          <div class="q">{% if it.audio %}<span class="tag">听力</span> {% endif %}
+            {% if it.type == 'fill' %}{{ marked_blanks(it.text|replace('\n', ' '), it.id, m, it.answers, ink_url) }}{% else %}{{it.prompt}}{% endif %}
+            <span class="pts">（{{(it.score|round(1))|string|replace('.0','')}}分）</span></div>
+          {% if it.figure %}<div class="figure">{{it.figure|safe}}</div>{% endif %}
+          {% if it.type == 'choice' %}
+            <p class="options">{% for o in it.options %}<span class="{{'picked' if m.given == o}}{{' key' if o == it.answer and not m.right}}">{{LETTERS[loop.index0]}}. {{o}}</span>{% endfor %}</p>
+            {% if m.given is none %}<p class="rp note">没有选</p>{% endif %}
+          {% elif it.type == 'judge' %}
+            <p class="answer-line">你的判断：<span class="picked">{{'√' if m.given is sameas true else '×' if m.given is sameas false else '（没有判断）'}}</span>{% if not m.right %}<b class="rp fix">应该是 {{'√' if it.answer else '×'}}</b>{% endif %}</p>
+          {% elif it.type in ('calc', 'short') %}
+            <div class="answer-line">{% if it.type == 'calc' %}答：{% endif %}
+              {% if m.ink %}<img class="ink big" src="{{ink_url(m.ink)}}" alt="{{m.read or '手写答案'}}">{% elif m.read %}<span class="typed">{{m.read}}</span>{% else %}<span class="rp note">没有作答</span>{% endif %}
+              {% if it.type == 'calc' and it.unit %}<span class="unit">{{it.unit}}</span>{% endif %}
+              {% if it.type == 'calc' and not m.pending and not m.right %}<b class="rp fix">得数：{{it.answers[0]}}{{it.unit or ''}}</b>{% endif %}
+              {% if it.type == 'short' and not m.pending %}<b class="rp got">{{((m.points or 0)|round(1))|string|replace('.0','')}}/{{(it.score|round(1))|string|replace('.0','')}}</b>{% endif %}
+            </div>
+            {% if m.ink and m.read and not m.pending %}<p class="read-as">老师认出你写的是：{{m.read}}</p>{% endif %}
+          {% elif it.type == 'writing' %}
+            {% if it.requirement %}<p class="instruction">{{it.requirement}}</p>{% endif %}
+            <div class="answer-line">
+              {% if essays.get(it.id) %}<a class="button secondary no-print" href="{{essays[it.id]}}">✍️ 看作文的红笔批改</a>
+              {% elif m.photos %}<span class="photo-row">{% for k in range(m.photos) %}<img class="photo" src="{{photo_url(it.id, k)}}" alt="作文第{{k + 1}}张">{% endfor %}</span>{% endif %}
+              {% if not m.pending %}<b class="rp got">{{((m.points or 0)|round(1))|string|replace('.0','')}}/{{(it.score|round(1))|string|replace('.0','')}}</b>{% if m.level %}<span class="rp note">{{m.level}}</span>{% endif %}{% endif %}
+            </div>
+          {% endif %}
+          {% if m.pending %}<p class="waiting no-print">老师正在看…</p>{% endif %}
+          {% if m.comment %}<p class="rp comment">{{m.comment}}</p>{% endif %}
+          {% if it.explanation or it.reference %}
+          <details class="explain-box"{% if printing and lost > 0.001 %} open{% endif %}>
+            <summary>{{'参考答案和解析' if it.type in ('short', 'writing') else '解析'}}</summary>
+            {% if it.reference %}<p>参考答案：{{it.reference}}</p>{% endif %}
+            {% if it.explanation %}<p>{{it.explanation}}</p>{% endif %}
+          </details>
+          {% endif %}
+        </li>
+      {% endfor %}
+      </ol>
+    </section>
+    {% endfor %}
+  </article>
+</div>
+<script>
+(() => {
+  {% if printing %}window.addEventListener('load', () => setTimeout(() => window.print(), 400));{% endif %}
+  {% if busy %}
+  const poll = async () => {
+    try {
+      const r = await fetch({{url_for('attempt_state', aid=attempt.id)|tojson}}, {cache: 'no-store', credentials: 'same-origin'});
+      const s = await r.json();
+      if (s.status === 'done' || s.status === 'failed') return location.reload();
+    } catch {}
+    setTimeout(poll, 4000);
+  };
+  setTimeout(poll, 4000);
+  {% endif %}
+  document.getElementById('retry')?.addEventListener('click', async e => {
+    e.target.disabled = true;
+    try {
+      const t = await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json();
+      const r = await fetch({{url_for('attempt_retry', aid=attempt.id)|tojson}}, {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', 'X-CSRF-Token': t.csrf}, body: '{}'});
+      if (!r.ok) throw Error((await r.json().catch(() => ({}))).error || '请稍后再试');
+      location.reload();
+    } catch (err) { alert(err.message); e.target.disabled = false; }
+  });
+})();
+</script>
+{% endblock %}

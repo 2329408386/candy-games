@@ -421,6 +421,12 @@ def work(d, stop=None, once=False):
                     d.rollback()
         job = claim(d)
         if not job:
+            # 测试 papers to mark (core/paper_grading.py) when no essay is waiting
+            from core import paper_grading
+
+            budget = daily_budget(d)
+            if paper_grading.run_next(d, lambda d: bool(budget) and spent_today(d) >= budget):
+                continue
             if once:
                 return
             time.sleep(IDLE_SECONDS)
@@ -443,6 +449,7 @@ def resume_interrupted(d):
     for job in rows:
         d.execute("UPDATE ess_jobs SET status='queued',run_after=? WHERE id=?", (int(time.time()), job["id"]))
         d.execute("UPDATE ess_submissions SET status='queued' WHERE id=? AND status='grading'", (job["submission_id"],))
+    d.execute("UPDATE paper_attempts SET status='queued',run_after=? WHERE status='grading'", (int(time.time()),))
     d.commit()
     if rows:
         log.info("resumed %d interrupted job(s): submissions %s", len(rows), ", ".join(str(r["submission_id"]) for r in rows))

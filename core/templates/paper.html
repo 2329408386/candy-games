@@ -1,29 +1,33 @@
+{# 测试 paper, answering (core/papers.py, shared-static/paper/paper.js). #}
 {% extends 'base.html' %}
-{% block title %}{{paper.title}} · 自测{% endblock %}
-{% block brand_title %}语数英小游戏{% endblock %}
+{% block title %}{{paper.title}} · 测试{% endblock %}
+{% block brand_title %}敏而惠学{% endblock %}
+{% block back_href %}{{home}}{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/shared/paper/paper.css?v={{shared_version('paper/paper.css')}}">{% endblock %}
 {% block content %}
   <div class="paper-page">
     <div class="paper-tools no-print">
-      <a class="button secondary" href="/?s={{paper.subject}}&grade={{paper.term}}{% if paper.edition %}&edition={{paper.edition}}{% endif %}&p=test">🏠 返回首页</a>
+      <button type="button" class="secondary" id="paper-mode">⌨️ 改用键盘</button>
+      <a class="button secondary" id="paper-new" href="?new=1" title="从题库里重新抽一套题">🔀 换一套题</a>
       <span class="spacer"></span>
-      <a class="button secondary" href="?print=paper" target="_blank" rel="noopener">🖨 打印试卷</a>
+      <a class="button secondary" href="?print=paper" target="_blank" rel="noopener">🖨 打印这套题</a>
       <a class="button secondary" href="?print=answers" target="_blank" rel="noopener">🖨 打印答案</a>
     </div>
     <header class="paper-head">
       <p class="paper-eyebrow">{{meta.subject}} · {{meta.term}}{% if meta.edition %} · {{meta.edition}}{% endif %}</p>
       <h1>{{paper.title}}</h1>
-      <p class="paper-sub">满分 {{paper.total}} 分 · 建议用时 {{paper.minutes}} 分钟{% if last %} · 上次得分 {{last.score|round(1)}} 分{% endif %}</p>
+      <p class="paper-sub">满分 {{paper.total}} 分 · 建议用时 {{paper.minutes}} 分钟 · 每次都从题库里随机出题
+        {% if last %}· <a href="{{url_for('attempt_page', aid=last.id)}}">{% if last.status == 'done' %}上次得分 {{last.score|round(1)}} 分{% else %}上次的卷子{{'正在批改' if last.status in ('queued', 'grading') else '没批改完'}}{% endif %}</a>{% endif %}</p>
       <p class="paper-timer no-print" aria-live="off">已用时 <strong id="paper-clock">0:00</strong></p>
+      <p class="paper-how no-print">选择题、判断题点一下就行；要写字的地方点 ✎ 用手指或笔写在框里，交卷后老师用红笔批改。</p>
     </header>
     <form id="paper-form" novalidate>
       <div id="paper-body"></div>
       <div class="paper-submit no-print">
-        {% if can_submit %}<button id="paper-submit" type="submit">交卷，看看得分</button>{% else %}<p class="hint">管理员预览：交卷需要用学生的授权码登录。</p>{% endif %}
+        {% if can_submit %}<button id="paper-submit" type="submit">交卷，请老师批改</button>{% else %}<p class="hint">管理员预览：交卷需要用学生的授权码登录。</p>{% endif %}
       </div>
     </form>
-    <section id="paper-result" class="paper-result" hidden aria-live="polite"></section>
   </div>
-  <script>window.PAPER = {{ data|tojson }}; window.PAPER_CFG = {{ {"submit": "/api/papers/" ~ paper.id ~ "/submit", "self": "/api/papers/attempts/", "audio": audio_root, "subject": paper.subject, "essay": "/solo" if paper.subject == "chinese" else ""}|tojson }};</script>
+  <script>window.PAPER = {{ data|tojson }}; window.PAPER_CFG = {{ {"submit": "/api/papers/" ~ paper.id ~ "/submit", "draw": draw_id, "audio": audio_root, "subject": paper.subject}|tojson }};</script>
   <script src="/static/shared/paper/paper.js?v={{shared_version('paper/paper.js')}}" defer></script>
 {% endblock %}

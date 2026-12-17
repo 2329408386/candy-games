@@ -1,0 +1,29 @@
+{# 选择年级: opened by the header's grade button (header_grade.html), the 学习首页's 切换年级 and, when the account
+   has several terms and none chosen yet, by the 学习首页 itself (pick_grade). #}
+{% set acct = current_account() %}{% if acct %}{% set held = account_held(acct) %}{% if held|length > 1 %}{% set gr = account_grade(acct) %}
+<dialog class="grade-dialog" id="grade-dialog" aria-labelledby="grade-title">
+  <form method="dialog"><button class="contact-close" aria-label="关闭">×</button></form>
+  <h2 id="grade-title">选择年级</h2>
+  <p>首页的小游戏、测试和作文只显示你选的这一册，以后随时可以点右上角的年级切换。</p>
+  <div class="grade-choices">{% for t in held %}<button type="button" data-grade="{{t}}" class="{{'on' if t == gr}}">{{grade_label(t)}}</button>{% endfor %}</div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('grade-dialog');
+  document.addEventListener('click', e => { if (e.target.closest('[data-grade-open]')) { e.preventDefault(); document.querySelectorAll('details.user-menu[open]').forEach(m => { m.open = false; }); dialog.showModal(); } });
+  dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+  dialog.querySelectorAll('[data-grade]').forEach(b => b.addEventListener('click', async () => {
+    try {
+      const t = await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json();
+      const r = await fetch('/api/account/grade', {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', 'X-CSRF-Token': t.csrf}, body: JSON.stringify({grade: b.dataset.grade})});
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(data.error || '切换失败，请稍后重试');
+      // the 学习首页 shows the chosen term; elsewhere stay on this page
+      const u = new URL(location.href);
+      if (u.pathname === '/') { u.searchParams.delete('grade'); location.replace(u); } else location.reload();
+    } catch (e) { alert(e.message); }
+  }));
+  {% if pick_grade %}dialog.showModal();{% endif %}
+})();
+</script>
+{% endif %}{% endif %}

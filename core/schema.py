@@ -15,7 +15,7 @@ DB_NAME = "games.sqlite3"
 # accounts: one code for every subject (core/accounts.py). account_terms says which subject × term it may use;
 # account_licenses links it to its row in each game site's licenses (created when first needed), which keeps scores,
 # classes, rooms and profiles working per site; account_devices are its browsers; messages its 消息;
-# paper_attempts its 自测 papers. Game-site permissions no longer use license_groups (kept for older releases).
+# paper_attempts and paper_draws its 测试 papers. Game-site permissions no longer use license_groups (kept for older releases).
 # trials records the one free round each browser (session device token) may play per game.
 # profiles/classes/scores/rounds: see core/social.py (one license = one user, in at most one class); pk_rooms/pk_seats: core/rooms.py (rooms/room_players are the unused, license-keyed predecessors).
 SCHEMA = """
@@ -91,6 +91,8 @@ CREATE TABLE IF NOT EXISTS messages(id INTEGER PRIMARY KEY,account_id INTEGER NO
 CREATE INDEX IF NOT EXISTS messages_account ON messages(account_id,read_at);
 CREATE TABLE IF NOT EXISTS paper_attempts(id INTEGER PRIMARY KEY,account_id INTEGER NOT NULL REFERENCES accounts(id),paper_id TEXT NOT NULL,score REAL NOT NULL,total REAL NOT NULL,auto_score REAL NOT NULL DEFAULT 0,answers TEXT NOT NULL,created_at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS paper_attempts_account ON paper_attempts(account_id,paper_id);
+CREATE TABLE IF NOT EXISTS paper_draws(id INTEGER PRIMARY KEY,account_id INTEGER NOT NULL,paper_id TEXT NOT NULL,body TEXT NOT NULL,created_at INTEGER NOT NULL,attempt_id INTEGER);
+CREATE INDEX IF NOT EXISTS paper_draws_account ON paper_draws(account_id,paper_id);
 """
 
 
@@ -143,6 +145,21 @@ def initialize(path):
             # Why a failed submission failed (core/essay FAILS): a photo problem (印刷/模糊/不是作文/太短, not counted
             # as an attempt) or 系统; '' for not failed or failed before this was kept.
             d.execute("ALTER TABLE ess_submissions ADD COLUMN fail TEXT NOT NULL DEFAULT ''")
+        if "status" not in {r[1] for r in d.execute("PRAGMA table_info(paper_attempts)")}:
+            # 测试 papers drawn afresh (paper_draws) and marked by the teacher (core/paper_grading.py): the draw answered,
+            # where marking is (queued / grading / done / failed), the marks (JSON, papers.finish) and the queue fields.
+            for column in (
+                "draw_id INTEGER",
+                "status TEXT NOT NULL DEFAULT 'done'",
+                "result TEXT NOT NULL DEFAULT ''",
+                "run_after INTEGER NOT NULL DEFAULT 0",
+                "tries INTEGER NOT NULL DEFAULT 0",
+                "locked_at INTEGER",
+                "error TEXT NOT NULL DEFAULT ''",
+                "graded_at INTEGER",
+            ):
+                d.execute("ALTER TABLE paper_attempts ADD COLUMN " + column)
+            d.execute("CREATE INDEX IF NOT EXISTS paper_attempts_queue ON paper_attempts(status,run_after)")
         migrate(d)
     path.chmod(0o600)
 
@@ -309,6 +326,12 @@ def migrate(d):
 
         d.execute("UPDATE messages SET title=?,body=? WHERE kind='thanks'", (THANKS_TITLE, THANKS_BODY))
         d.execute("INSERT INTO migrations VALUES('thanks_letter_v2',?)", (int(time.time()),))
+    if "thanks_letter_v3" not in done:
+        # signed 敏而惠学团队 and 自测 split into 测试 and 作文; letters already sent get the new wording too
+        from .account_store import THANKS_BODY, THANKS_TITLE
+
+        d.execute("UPDATE messages SET title=?,body=? WHERE kind='thanks'", (THANKS_TITLE, THANKS_BODY))
+        d.execute("INSERT INTO migrations VALUES('thanks_letter_v3',?)", (int(time.time()),))
     if "solo_scope_terms" not in done:
         # The workbench's free essay first recorded only the grade ("3"); it now has a grade and term like 语文小游戏.
         d.execute("UPDATE ess_solo SET scope='g'||scope||'-t1' WHERE scope NOT LIKE 'g%'")

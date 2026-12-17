@@ -1,5 +1,5 @@
-"""学习首页 at "/": the student card, the games of the student's term for 语文 / 数学 / 英语, and 自测 (作文批改 and
-the mock papers). Rendered by the Chinese app; /math/ and /english/ send visitors here (?s=math / ?s=english).
+"""学习首页 at "/": the student card, the games of the student's term for 语文 / 数学 / 英语, 测试 (the papers) and,
+for 语文, 作文 (作文批改). Rendered by the Chinese app; /math/ and /english/ send visitors here (?s=math / ?s=english).
 
 Signed in, the page shows only the account's chosen term (accounts.grade, switchable among the terms it holds);
 signed out, any term can be picked and every game offers its free trial round.
@@ -108,7 +108,7 @@ def student(acct):
 
 
 def essay_entry(acct, grade):
-    """作文批改 in 自测: this term's allowance and how much of it is used (语文 licenses)."""
+    """作文批改 in 作文: this term's allowance and how much of it is used (语文 licenses)."""
     from .essay import solo
 
     if not acct or grade not in accounts.terms(acct, "chinese"):
@@ -152,7 +152,7 @@ def render():
         "portal.html",
         acct=acct,
         stu=student(acct) if acct else None,
-        part="test" if request.args.get("p") == "test" else "games",
+        part=request.args.get("p") if request.args.get("p") in ("test", "essay") else "games",
         held_terms=held,
         grade=grade,
         year=int(grade[1]),

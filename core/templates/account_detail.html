@@ -37,7 +37,7 @@
   <section class="panel">
     <h2>各学科资料与班级</h2>
     <ul class="plain">{% for s, lid in links %}<li><a href="{{s.url}}admin/licenses/{{lid}}">{{s.title}} · 资料、班级 →</a></li>{% else %}<li class="hint">还没有进入过任何学科。</li>{% endfor %}</ul>
-    <h3>自测记录</h3>
+    <h3>测试记录</h3>
     <ul class="plain">{% for p in papers %}<li>{{p.paper_id}} · {{p.score|round(1)}} / {{p.total|int}} · <small>{{p.created_at|datetime}}</small></li>{% else %}<li class="hint">暂无</li>{% endfor %}</ul>
   </section>
   <section class="panel">

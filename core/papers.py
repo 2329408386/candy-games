@@ -1,24 +1,37 @@
-"""自测 mock papers: sites/<subject>/papers/<term>[/<edition>]/<id>.json (format and checks: tools/papers.py).
+"""测试 papers: sites/<subject>/papers/<term>[/<edition>]/<id>.json (format and checks: tools/papers.py).
 
-/papers/<id> (Chinese app) shows a paper to accounts holding its subject and term: answered online (the page gets
-the items without answers; /api/papers/<id>/submit grades them on the server, keeps the attempt in paper_attempts
-and returns every answer and explanation) or printed (?print=paper, ?print=answers for the key). 简答 and 作文 are
-scored by the student against the reference answer (/api/papers/attempts/<id>/self).
+/papers/<id> (Chinese app) gives an account holding the paper's subject and term a fresh draw of it every time
+(core/paper_bank.py: each section filled from a small bank), kept in paper_draws so a reload shows the same items. The
+page gets the items without answers. Choice and judge are clicked; 填空, 计算 and 简答 are written by hand on the screen
+(or typed, if the student switches to the keyboard); 写作 is written on paper and photographed.
+
+/api/papers/<id>/submit takes the answers (multipart: JSON "answers", a PNG per handwritten answer "ink:<item>" or
+"ink:<item>:<blank>", photos "photo:<item>") and makes a paper_attempts row. Clicked and typed 填空 / 计算 answers are
+graded at once; when nothing else is left the attempt is done. Otherwise it is 'queued' and the essay worker
+(core/paper_grading.py) reads the handwriting, grades 简答 and English writing with a model, waits for a Chinese 写作
+graded as an essay (core/essay/solo.py, scope "paper"), and writes the red-pen marks. /papers/attempts/<id> shows the
+marked paper (polling while it is graded); ?print=1 is the same for printing or saving as PDF (导出试卷).
+?print=paper / ?print=answers print the draw blank or with its key. Pages speak of 老师 marking, never "AI".
 """
 
-import json, re, time, unicodedata
+import io, json, random, re, shutil, time, unicodedata
 from fractions import Fraction
 from pathlib import Path
-from flask import abort, jsonify, redirect, render_template, request, url_for
-from . import account_store as store, accounts
-from .app import GRADES, admin_signed_in, db, json_body, json_fail as fail, limited
+from flask import abort, jsonify, redirect, render_template, request, send_file, url_for
+from . import accounts, paper_bank
+from .app import GRADES, admin_signed_in, data_dir, db, json_fail as fail, limited
 
 ROOT = Path(__file__).resolve().parent.parent
 SUBJECTS = {"chinese": "语文", "math": "数学", "english": "英语"}
 EDITIONS = {"bsd": "北师大版", "rj": "人教版"}
 KIND_ORDER = {"unit": 0, "mid": 1, "final": 2}
 KIND_NAMES = {"unit": "单元卷", "mid": "期中卷", "final": "期末卷"}
-AUTO = ("choice", "judge", "fill", "calc")
+CLICK = ("choice", "judge")
+INK = ("fill", "calc", "short")
+INK_BYTES = 400 * 1024
+INK_FILES = 160
+UPLOAD_BYTES = 40 * 1024 * 1024
+DRAW_HOURS = 24  # an unfinished draw is shown again (same items) for this long
 # Off: only a signed-in admin sees the papers (portal cards and pages), to review them in place before they go online.
 LIVE = True
 _cache = {"stamp": None, "papers": {}}
@@ -53,6 +66,11 @@ def label(paper):
     return KIND_NAMES[paper["kind"]].replace("卷", "")
 
 
+def title_of(paper):
+    """The paper's title as pages show it: 自测卷 is now 测试卷."""
+    return paper["title"].replace("自测", "测试")
+
+
 def visible():
     return LIVE or admin_signed_in()
 
@@ -64,11 +82,13 @@ def for_term(grade, acct, edition):
         return out
     best = {}
     if acct:
-        for pid, score, total, at in db().execute(
-            "SELECT paper_id,score,total,created_at FROM paper_attempts WHERE account_id=? ORDER BY id", (acct["id"],)
+        for pid, score, total, status in db().execute(
+            "SELECT paper_id,score,total,status FROM paper_attempts WHERE account_id=? ORDER BY id", (acct["id"],)
         ):
-            b = best.setdefault(pid, {"best": score, "last": score, "total": total, "count": 0})
-            b.update(best=max(b["best"], score), last=score, count=b["count"] + 1)
+            b = best.setdefault(pid, {"best": None, "last": None, "total": total, "count": 0, "grading": False})
+            if status == "done":
+                b.update(best=score if b["best"] is None else max(b["best"], score), last=score, count=b["count"] + 1)
+            b["grading"] = status in ("queued", "grading")
     for p in all_papers().values():
         if p["term"] != grade or (p["subject"] == "math" and p.get("edition") != edition):
             continue
@@ -78,7 +98,7 @@ def for_term(grade, acct, edition):
                 "kind": p["kind"],
                 "kind_name": KIND_NAMES[p["kind"]],
                 "label": label(p),
-                "title": p["title"],
+                "title": title_of(p),
                 "minutes": p["minutes"],
                 "score": best.get(p["id"]),
             }
@@ -103,12 +123,12 @@ def public_item(it):
     return out
 
 
-def public_paper(paper):
+def public_paper(pid, body):
     return {
-        "id": paper["id"],
+        "id": pid,
         "sections": [
             {k: sec[k] for k in ("title", "instruction", "passage") if sec.get(k)} | {"items": [public_item(i) for i in sec["items"]]}
-            for sec in paper["sections"]
+            for sec in body["sections"]
         ],
     }
 
@@ -121,7 +141,8 @@ def norm(text):
     text = unicodedata.normalize("NFKC", str(text)).translate(HALF).strip()
     text = re.sub(r"^(-?\d+)\s+(\d+/\d+)$", r"\1又\2", text)  # a mixed number typed with a space: 1 1/2
     text = re.sub(r"\s+", "", text).lower()
-    return text.rstrip("。.!！?？;；,，")
+    stripped = text.rstrip("。.!！?？;；,，")
+    return stripped or text  # a punctuation answer (标点) is the mark itself
 
 
 def number(text):
@@ -154,57 +175,201 @@ def same(given, accepted):
     return False
 
 
-def grade_item(it, answer):
-    """(points, right) for one auto-graded item; fill items earn their share per right blank."""
-    t = it["type"]
-    if t == "choice":
-        ok = answer == it["answer"]
-        return (it["score"] if ok else 0), ok
-    if t == "judge":
-        ok = answer is it["answer"]
-        return (it["score"] if ok else 0), ok
-    if t == "fill":
-        given = answer if isinstance(answer, list) else []
-        right = [i < len(given) and isinstance(given[i], str) and same(given[i], acc) for i, acc in enumerate(it["answers"])]
-        share = it["score"] / len(it["answers"])
-        return round(share * sum(right), 2), all(right)
-    if t == "calc":
-        ok = isinstance(answer, str) and same(answer.replace(it.get("unit") or "\0", ""), it["answers"])
-        return (it["score"] if ok else 0), ok
-    return 0, None
+def items(body):
+    return [it for sec in body["sections"] for it in sec["items"]]
 
 
-def items(paper):
-    return [it for sec in paper["sections"] for it in sec["items"]]
+def strip_unit(text, unit):
+    return text.replace(unit, "") if unit else text
 
 
-def result_payload(paper, answers, selfs=None):
-    """Per item: the answer given, right or not, points, the key and explanation; plus the totals."""
-    selfs = selfs or {}
-    out, auto, total = [], 0, 0
-    for it in items(paper):
-        given = answers.get(it["id"])
-        if it["type"] in AUTO:
-            pts, ok = grade_item(it, given)
-            auto += pts
-        else:
-            raw = selfs.get(it["id"])
-            pts = max(0, min(it["score"], raw)) if isinstance(raw, (int, float)) else 0
-            ok = None
-        total += pts
-        out.append(
-            {
-                "id": it["id"],
-                "points": pts,
-                "right": ok,
-                "answer": it.get("answer"),
-                "answers": it.get("answers"),
-                "reference": it.get("reference"),
-                "points_hint": it.get("points"),
-                "explanation": it.get("explanation", ""),
-            }
-        )
-    return {"items": out, "auto": round(auto, 2), "score": round(total, 2), "total": paper["total"]}
+# ---- draws ----
+def new_draw(acct, paper):
+    body = paper_bank.draw(paper, all_papers(), random.Random())
+    cur = db().execute(
+        "INSERT INTO paper_draws(account_id,paper_id,body,created_at) VALUES(?,?,?,?)",
+        (acct["id"] if acct else 0, paper["id"], json.dumps(body, ensure_ascii=False), int(time.time())),
+    )
+    db().commit()
+    return cur.lastrowid, body
+
+
+def current_draw(acct, paper, fresh=False):
+    """(draw id, body): the account's unfinished draw of this paper from the last DRAW_HOURS, or a new one."""
+    if acct and not fresh:
+        row = db().execute(
+            "SELECT id,body FROM paper_draws WHERE account_id=? AND paper_id=? AND attempt_id IS NULL AND created_at>? ORDER BY id DESC LIMIT 1",
+            (acct["id"], paper["id"], int(time.time()) - DRAW_HOURS * 3600),
+        ).fetchone()
+        if row:
+            return row["id"], json.loads(row["body"])
+    return new_draw(acct, paper)
+
+
+# ---- grading what needs no model ----
+def ink_dir(aid):
+    path = data_dir() / "paper-ink" / str(aid)
+    path.mkdir(mode=0o700, parents=True, exist_ok=True)
+    return path
+
+
+def mark_click(it, answer):
+    if it["type"] == "choice":
+        ok = isinstance(answer, str) and answer == it["answer"]
+    else:
+        ok = isinstance(answer, bool) and answer is it["answer"]
+    return {"right": ok, "points": it["score"] if ok else 0, "given": answer, "how": "click"}
+
+
+def first_marks(body, answers, inks, photos):
+    """Per item, what can be marked now; items still waiting for the teacher (the worker) have "pending": True.
+    inks: set of "item" / "item:k" names with a handwriting image; photos: {item: count}."""
+    out = {}
+    for it in items(body):
+        iid, t = it["id"], it["type"]
+        given = answers.get(iid)
+        if t in CLICK:
+            out[iid] = mark_click(it, given) if given is not None else {"right": False, "points": 0, "given": None, "how": "empty"}
+        elif t == "fill":
+            typed = given if isinstance(given, list) else []
+            blanks = []
+            for k, acc in enumerate(it["answers"]):
+                if f"{iid}:{k}" in inks:
+                    blanks.append({"ink": f"{iid}:{k}", "pending": True})
+                elif k < len(typed) and isinstance(typed[k], str) and typed[k].strip():
+                    blanks.append({"read": typed[k].strip()[:60], "right": same(typed[k], acc), "how": "typed"})
+                else:
+                    blanks.append({"read": "", "right": False, "how": "empty"})
+            out[iid] = {"blanks": blanks, "pending": any(b.get("pending") for b in blanks)}
+        elif t == "calc":
+            if iid in inks:
+                out[iid] = {"ink": iid, "pending": True}
+            elif isinstance(given, str) and given.strip():
+                ok = same(strip_unit(given, it.get("unit")), it["answers"])
+                out[iid] = {"read": given.strip()[:80], "right": ok, "points": it["score"] if ok else 0, "how": "typed"}
+            else:
+                out[iid] = {"read": "", "right": False, "points": 0, "how": "empty"}
+        elif t == "short":
+            if iid in inks:
+                out[iid] = {"ink": iid, "pending": True}
+            elif isinstance(given, str) and given.strip():
+                out[iid] = {"read": given.strip()[:600], "pending": True, "how": "typed"}
+            else:
+                out[iid] = {"read": "", "right": False, "points": 0, "how": "empty", "comment": "没有作答"}
+        elif t == "writing":
+            if photos.get(iid):
+                out[iid] = {"photos": photos[iid], "pending": True}
+            else:
+                out[iid] = {"right": False, "points": 0, "how": "empty", "comment": "没有上传作文照片"}
+        if t == "fill" and not out[iid]["pending"]:
+            settle_fill(it, out[iid])
+    return out
+
+
+def settle_fill(it, mark):
+    """A fill item's points once every blank is marked: its share per right blank."""
+    share = it["score"] / len(it["answers"])
+    mark["points"] = round(share * sum(1 for b in mark["blanks"] if b.get("right")), 2)
+    mark["right"] = all(b.get("right") for b in mark["blanks"])
+    mark["pending"] = False
+
+
+def pending(marks):
+    return [iid for iid, m in marks.items() if m.get("pending")]
+
+
+def totals(body, marks):
+    score = sum(m.get("points") or 0 for m in marks.values())
+    return round(score, 2)
+
+
+def summary(body, marks):
+    """老师的总评: what went well and what to go over, from the marks (no model needed)."""
+    lost = []
+    right_sections = []
+    for sec in body["sections"]:
+        full = sum(it["score"] for it in sec["items"])
+        got = sum(marks.get(it["id"], {}).get("points") or 0 for it in sec["items"])
+        name = paper_bank.bare_title(sec["title"])
+        if got >= full - 1e-6:
+            right_sections.append(name)
+        elif full:
+            lost.append((full - got, name, sum(1 for it in sec["items"] if not marks.get(it["id"], {}).get("right"))))
+    score = totals(body, marks)
+    total = sum(it["score"] for it in items(body))
+    rate = score / total if total else 0
+    head = "真棒！" if rate >= 0.95 else "很不错！" if rate >= 0.85 else "有进步的空间，加油！" if rate >= 0.6 else "别灰心，把错题弄懂就是进步！"
+    parts = [head]
+    if right_sections:
+        parts.append("「" + "」「".join(right_sections[:3]) + "」全对" + ("等" if len(right_sections) > 3 else "") + "。")
+    lost.sort(reverse=True)
+    if lost:
+        parts.append("重点复习「" + "」「".join(name for _, name, _ in lost[:2]) + "」，先看红笔批注和解析，再把错题重做一遍。")
+    return "".join(parts)
+
+
+def finish(d, aid, body, marks, status="done"):
+    score = totals(body, marks)
+    result = {"items": marks, "summary": summary(body, marks) if status == "done" else ""}
+    auto = round(sum(m.get("points") or 0 for m in marks.values() if m.get("how") in ("click", "typed")), 2)
+    d.execute(
+        "UPDATE paper_attempts SET score=?,auto_score=?,result=?,status=?,graded_at=? WHERE id=?",
+        (score, auto, json.dumps(result, ensure_ascii=False), status, int(time.time()) if status == "done" else None, aid),
+    )
+
+
+# ---- requests ----
+def read_inks(names):
+    """The handwriting images uploaded: {name: PNG bytes}, checked to be small PNGs."""
+    from PIL import Image, UnidentifiedImageError
+
+    out = {}
+    files = [(k, f) for k, f in request.files.items(multi=True) if k.startswith("ink:")]
+    if len(files) > INK_FILES:
+        raise ValueError("手写的答案太多了")
+    for key, f in files:
+        name = key[4:]
+        if name not in names:
+            continue
+        data = f.read(INK_BYTES + 1)
+        if len(data) > INK_BYTES:
+            raise ValueError("有一处手写答案的图片太大了")
+        try:
+            img = Image.open(io.BytesIO(data))
+            if img.format != "PNG" or img.width * img.height > 4_000_000:
+                raise ValueError
+        except (UnidentifiedImageError, OSError, ValueError):
+            raise ValueError("手写答案的图片格式不对，请刷新后再试") from None
+        out[name] = data
+    return out
+
+
+def read_item_photos(iid):
+    from .essay import read_photos
+
+    return read_photos(field=f"photo:{iid}")
+
+
+def create_essay(acct, paper, it, photos, aid):
+    """A Chinese 写作 item graded like an essay (core/essay/solo.py), outside the student's essay allowance."""
+    from .essay import solo
+
+    lid = accounts.site_license(acct)["id"]
+    year, term = int(paper["term"][1]), int(paper["term"][-1])
+    topic = {
+        "title": re.sub(r"\s+", " ", it.get("prompt") or "我的作文")[:40],
+        "genre": "",
+        "intro": (it.get("prompt") or "")[:400],
+        "requirement": (it.get("requirement") or "")[:400],
+    }
+    return solo.create_solo(year, topic, "", photos, license_id=lid, scope=f"paper:{aid}", trial=False)
+
+
+def attempt_of(aid, acct):
+    row = acct and db().execute("SELECT * FROM paper_attempts WHERE id=? AND account_id=?", (aid, acct["id"])).fetchone()
+    if not row and admin_signed_in():
+        row = db().execute("SELECT * FROM paper_attempts WHERE id=?", (aid,)).fetchone()
+    return row
 
 
 def blanks(text, answers=None):
@@ -220,8 +385,43 @@ def blanks(text, answers=None):
     return Markup(re.sub(r"\[(\d+)\]", one, str(escape(text))))
 
 
+def marked_blanks(text, iid, mark, answers, ink_url):
+    """A fill item's text on the marked paper: each [n] shows what was written (the handwriting or the typed text), a
+    red ✓ or ✗ and, when wrong, the right answer in red."""
+    from markupsafe import Markup, escape
+
+    blanks_ = (mark or {}).get("blanks") or []
+
+    def one(m):
+        k = int(m.group(1))
+        b = blanks_[k] if k < len(blanks_) else {}
+        if b.get("ink"):
+            shown = f'<img class="ink" src="{escape(ink_url(b["ink"]))}" alt="{escape(b.get("read") or "手写答案")}">'
+        else:
+            shown = escape(b.get("read") or "") or "&nbsp;&nbsp;&nbsp;&nbsp;"
+        if b.get("pending"):
+            return f'<span class="mb">{shown}</span>'
+        tick = '<i class="rp ok">✓</i>' if b.get("right") else '<i class="rp no">✗</i>'
+        fix = "" if b.get("right") or k >= len(answers) else f'<b class="rp fix">{escape(answers[k][0])}</b>'
+        return f'<span class="mb{" wrong" if not b.get("right") else ""}">{shown}{tick}</span>{fix}'
+
+    return Markup(re.sub(r"\[(\d+)\]", one, str(escape(text))))
+
+
 def register(app):
     app.jinja_env.filters["blanks"] = blanks
+    app.jinja_env.globals["marked_blanks"] = marked_blanks
+
+    def meta_of(paper):
+        return {
+            "subject": SUBJECTS[paper["subject"]],
+            "term": GRADES[paper["term"]],
+            "edition": EDITIONS.get(paper.get("edition")),
+        }
+
+    def home_of(paper):
+        return f"/?s={paper['subject']}&grade={paper['term']}" + (f"&edition={paper['edition']}" if paper.get("edition") else "") + "&p=test"
+
     @app.get("/papers/<pid>")
     def paper_page(pid):
         paper = all_papers().get(pid)
@@ -230,60 +430,158 @@ def register(app):
         acct = accounts.current_account()
         if not allowed(paper, acct):
             return render_template("denied.html"), 403
+        fresh = request.args.get("new") == "1"
+        draw_id, body = current_draw(acct, paper, fresh=fresh)
+        if fresh:
+            return redirect(url_for("paper_page", pid=pid))
         mode = request.args.get("print")
-        meta = {
-            "subject": SUBJECTS[paper["subject"]],
-            "term": GRADES[paper["term"]],
-            "edition": EDITIONS.get(paper.get("edition")),
-        }
+        shown = dict(paper, title=title_of(paper), sections=body["sections"])
         if mode in ("paper", "answers"):
-            return render_template("paper_print.html", paper=paper, meta=meta, answers=mode == "answers")
+            return render_template("paper_print.html", paper=shown, meta=meta_of(paper), answers=mode == "answers")
         last = acct and db().execute(
-            "SELECT * FROM paper_attempts WHERE account_id=? AND paper_id=? ORDER BY id DESC LIMIT 1", (acct["id"], pid)
+            "SELECT id,score,total,status FROM paper_attempts WHERE account_id=? AND paper_id=? ORDER BY id DESC LIMIT 1", (acct["id"], pid)
         ).fetchone()
         return render_template(
             "paper.html",
-            paper=paper,
-            meta=meta,
-            data=public_paper(paper),
+            paper=shown,
+            meta=meta_of(paper),
+            data=public_paper(pid, body),
+            draw_id=draw_id,
             audio_root="/english/static/audio/",
             can_submit=bool(acct),
-            last=last and {"id": last["id"], "score": last["score"], "total": last["total"]},
+            home=home_of(paper),
+            last=last and dict(last),
         )
 
     @app.post("/api/papers/<pid>/submit")
     def paper_submit(pid):
+        request.max_content_length = UPLOAD_BYTES
         paper = all_papers().get(pid)
         acct = accounts.current_account()
         if not paper or not acct or not allowed(paper, acct):
             return fail("没有这张试卷的权限", 403)
-        if limited("paper_submit", 60, 600):
+        if limited("paper_submit", 30, 600):
             return fail("交卷太频繁了，请稍后再试", 429)
-        answers = json_body().get("answers")
+        try:
+            answers = json.loads(request.form.get("answers") or "{}")
+            draw_id = int(request.form.get("draw") or 0)
+        except ValueError:
+            return fail("答案格式不正确")
         if not isinstance(answers, dict):
             return fail("答案格式不正确")
-        ids = {it["id"] for it in items(paper)}
-        answers = {k: v for k, v in answers.items() if k in ids and isinstance(v, (str, bool, list)) and len(json.dumps(v)) < 2000}
-        result = result_payload(paper, answers)
-        cur = db().execute(
-            "INSERT INTO paper_attempts(account_id,paper_id,score,total,auto_score,answers,created_at) VALUES(?,?,?,?,?,?,?)",
-            (acct["id"], pid, result["score"], paper["total"], result["auto"], json.dumps(answers, ensure_ascii=False), int(time.time())),
-        )
-        db().commit()
-        return jsonify(**result, attempt=cur.lastrowid)
+        d = db()
+        draw = d.execute(
+            "SELECT * FROM paper_draws WHERE id=? AND account_id=? AND paper_id=?", (draw_id, acct["id"], pid)
+        ).fetchone()
+        if not draw:
+            return fail("这套题已经过期了，请刷新页面重新做", 409)
+        if draw["attempt_id"]:
+            return jsonify(ok=True, attempt=draw["attempt_id"], url=url_for("attempt_page", aid=draw["attempt_id"]))
+        body = json.loads(draw["body"])
+        by_id = {it["id"]: it for it in items(body)}
+        answers = {k: v for k, v in answers.items() if k in by_id and isinstance(v, (str, bool, list)) and len(json.dumps(v)) < 2000}
+        names = set()
+        for it in by_id.values():
+            if it["type"] == "fill":
+                names |= {f"{it['id']}:{k}" for k in range(len(it["answers"]))}
+            elif it["type"] in ("calc", "short"):
+                names.add(it["id"])
+        try:
+            inks = read_inks(names)
+            photos = {}
+            for it in by_id.values():
+                if it["type"] == "writing":
+                    got = read_item_photos(it["id"])
+                    if got:
+                        photos[it["id"]] = got
+        except ValueError as e:
+            return fail(str(e))
+        marks = first_marks(body, answers, set(inks), {k: len(v) for k, v in photos.items()})
+        now = int(time.time())
+        d.execute("BEGIN IMMEDIATE")
+        try:
+            if d.execute("SELECT attempt_id FROM paper_draws WHERE id=?", (draw_id,)).fetchone()[0]:
+                raise ValueError("这套题已经交过了")
+            aid = d.execute(
+                "INSERT INTO paper_attempts(account_id,paper_id,score,total,auto_score,answers,created_at,draw_id,status,run_after)"
+                " VALUES(?,?,0,?,0,?,?,?,'queued',?)",
+                (acct["id"], pid, paper["total"], json.dumps(answers, ensure_ascii=False), now, draw_id, now),
+            ).lastrowid
+            folder = ink_dir(aid)
+            for name, data in inks.items():
+                (folder / f"{name.replace(':', '-')}.png").write_bytes(data)
+            for iid, got in photos.items():
+                if paper["subject"] == "chinese":
+                    marks[iid]["essay"] = create_essay(acct, paper, by_id[iid], got, aid)
+                else:
+                    for n, (data, w, h) in enumerate(got):
+                        (folder / f"{iid}-photo{n}.jpg").write_bytes(data)
+            d.execute("UPDATE paper_draws SET attempt_id=? WHERE id=?", (aid, draw_id))
+            finish(d, aid, body, marks, status="queued" if pending(marks) else "done")
+        except ValueError as e:
+            d.rollback()
+            shutil.rmtree(data_dir() / "paper-ink" / str(locals().get("aid", "x")), ignore_errors=True)
+            return fail(str(e))
+        d.commit()
+        return jsonify(ok=True, attempt=aid, url=url_for("attempt_page", aid=aid))
 
-    @app.post("/api/papers/attempts/<int:aid>/self")
-    def paper_self(aid):
+    @app.get("/papers/attempts/<int:aid>")
+    def attempt_page(aid):
         acct = accounts.current_account()
-        row = acct and db().execute("SELECT * FROM paper_attempts WHERE id=? AND account_id=?", (aid, acct["id"])).fetchone()
+        row = attempt_of(aid, acct)
         paper = row and all_papers().get(row["paper_id"])
         if not paper:
+            abort(404)
+        draw = db().execute("SELECT body FROM paper_draws WHERE id=?", (row["draw_id"],)).fetchone() if row["draw_id"] else None
+        if not draw:  # an attempt from before draws: the paper as it was
+            body = {"sections": paper["sections"]}
+        else:
+            body = json.loads(draw["body"])
+        result = json.loads(row["result"]) if row["result"] else {"items": {}, "summary": ""}
+        essays = {}
+        for iid, m in result["items"].items():
+            if m.get("essay"):
+                essays[iid] = url_for("solo_result", sid=m["essay"])
+        return render_template(
+            "paper_result.html",
+            paper=dict(paper, title=title_of(paper)),
+            body=body,
+            meta=meta_of(paper),
+            attempt=dict(row),
+            marks=result["items"],
+            summary=result.get("summary", ""),
+            essays=essays,
+            ink_url=lambda name: url_for("attempt_ink", aid=aid, name=name.replace(":", "-")),
+            photo_url=lambda iid, n: url_for("attempt_ink", aid=aid, name=f"{iid}-photo{n}"),
+            printing=request.args.get("print") == "1",
+            home=home_of(paper),
+        )
+
+    @app.get("/api/papers/attempts/<int:aid>/state")
+    def attempt_state(aid):
+        row = attempt_of(aid, accounts.current_account())
+        if not row:
             return fail("找不到这次作答", 404)
-        scores = json_body().get("scores")
-        if not isinstance(scores, dict):
-            return fail("分数格式不正确")
-        selfs = {k: float(v) for k, v in scores.items() if isinstance(v, (int, float)) and not isinstance(v, bool)}
-        result = result_payload(paper, json.loads(row["answers"]), selfs)
-        db().execute("UPDATE paper_attempts SET score=? WHERE id=?", (result["score"], aid))
+        return jsonify(status=row["status"], score=row["score"])
+
+    @app.post("/api/papers/attempts/<int:aid>/retry")
+    def attempt_retry(aid):
+        acct = accounts.current_account()
+        row = attempt_of(aid, acct)
+        if not row or row["account_id"] != (acct and acct["id"]):
+            return fail("找不到这次作答", 404)
+        if row["status"] != "failed":
+            return fail("这张卷子不需要重新批改")
+        db().execute("UPDATE paper_attempts SET status='queued',tries=0,run_after=?,error='' WHERE id=?", (int(time.time()), aid))
         db().commit()
-        return jsonify(**result, attempt=aid)
+        return jsonify(ok=True)
+
+    @app.get("/papers/attempts/<int:aid>/ink/<name>")
+    def attempt_ink(aid, name):
+        if not re.fullmatch(r"[\w.-]+", name) or not attempt_of(aid, accounts.current_account()):
+            abort(404)
+        for ext, mime in (("png", "image/png"), ("jpg", "image/jpeg")):
+            path = data_dir() / "paper-ink" / str(aid) / f"{name}.{ext}"
+            if path.exists():
+                return send_file(path, mimetype=mime, max_age=86400)
+        abort(404)

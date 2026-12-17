@@ -88,7 +88,7 @@ def prune(d, assign=(), extra_devices=2):
 
     counts["licenses"] = d.execute("DELETE FROM licenses AS x WHERE id IN (SELECT lid FROM prune_licenses WHERE site=x.site)").rowcount
     accts = "(SELECT id FROM prune_accounts)"
-    for table in ("messages", "paper_attempts", "account_terms", "account_devices", "account_licenses"):
+    for table in ("messages", "paper_attempts", "paper_draws", "account_terms", "account_devices", "account_licenses"):
         counts[table] = d.execute(f"DELETE FROM {table} WHERE account_id IN {accts}").rowcount
     counts["accounts_deleted"] = d.execute(f"DELETE FROM accounts WHERE id IN {accts}").rowcount
 

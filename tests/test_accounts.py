@@ -1,5 +1,5 @@
 """One code for every subject (core/accounts.py, core/account_store.py), the 学习首页, messages, merging codes,
-WeChat sign-in in the mini program and the 自测 papers (core/papers.py)."""
+WeChat sign-in in the mini program (the 测试 papers: test_papers.py)."""
 
 import json, sqlite3, tempfile
 from pathlib import Path
@@ -165,71 +165,6 @@ def live(monkeypatch):
 
 def first_paper(papers, subject, term="g3-t1"):
     return next(p for p in sorted(papers.all_papers().values(), key=lambda p: p["id"]) if p["subject"] == subject and p["term"] == term)
-
-
-def test_papers_wait_for_launch(db, monkeypatch):
-    from core import papers
-
-    monkeypatch.setattr(papers, "LIVE", False)
-    pid = first_paper(papers, "chinese")["id"]
-    c = SiteClient("chinese")
-    c.activate()
-    assert c.get("/papers/" + pid).status_code == 404 and "/papers/" not in c.get("/").get_data(as_text=True)
-    admin = SiteClient("chinese")
-    admin.login()
-    assert admin.get("/papers/" + pid).status_code == 200 and admin.get(f"/papers/{pid}?print=answers").status_code == 200
-
-
-def test_paper_grading_and_permission(db, live):
-    paper = first_paper(live, "math")
-    pid = paper["id"]
-    assert SiteClient("chinese").get("/papers/" + pid).status_code == 403
-    c = SiteClient("chinese")
-    c.activate(KEYS["math"])
-    page = c.get("/papers/" + pid).get_data(as_text=True)
-    data = json.loads(page.split("window.PAPER = ")[1].split(";")[0])
-    sent = json.dumps(data, ensure_ascii=False)
-    for it in live.items(paper):
-        assert '"explanation"' not in sent and (it["type"] not in ("choice", "judge") or f'"answer"' not in sent)
-    right = {}
-    for it in live.items(paper):
-        if it["type"] in ("choice", "judge"):
-            right[it["id"]] = it["answer"]
-        elif it["type"] == "fill":
-            right[it["id"]] = [a[0] for a in it["answers"]]
-        elif it["type"] == "calc":
-            right[it["id"]] = it["answers"][0] + (it.get("unit") or "")
-    r = c.post(f"/api/papers/{pid}/submit", json={"answers": right})
-    body = r.get_json()
-    auto = sum(it["score"] for it in live.items(paper) if it["type"] in live.AUTO)
-    assert r.status_code == 200 and abs(body["auto"] - auto) < 0.01 and body["total"] == 100
-    wrong = c.post(f"/api/papers/{pid}/submit", json={"answers": {}}).get_json()
-    assert wrong["score"] == 0 and all(x["right"] in (False, None) for x in wrong["items"])
-    assert "最好" in c.get(f"/?s=math&grade=g3-t1&edition={paper['edition']}").get_data(as_text=True)
-    other = SiteClient("chinese")
-    other.activate()
-    assert other.post(f"/api/papers/attempts/{body['attempt']}/self", json={"scores": {}}).status_code == 404
-
-
-def test_self_scored_items(db, live):
-    paper = next(p for p in live.all_papers().values() if p["term"] == "g3-t1" and any(i["type"] == "short" for i in live.items(p)))
-    short = next(i for i in live.items(paper) if i["type"] == "short")
-    c = SiteClient("chinese")
-    c.activate()
-    attempt = c.post(f"/api/papers/{paper['id']}/submit", json={"answers": {}}).get_json()["attempt"]
-    r = c.post(f"/api/papers/attempts/{attempt}/self", json={"scores": {short["id"]: 999}})
-    assert r.get_json()["score"] == short["score"], "a self score is capped at the item's points"
-
-
-def test_answer_forms():
-    from core.papers import grade_item, same
-
-    assert same("１．５", ["3/2"]) and same("1 1/2", ["3/2"]) and same("1又1/2", ["3/2"]) and not same("11/2", ["3/2"])
-    assert same(" 正方形。", ["正方形"]) and not same("", ["0"])
-    assert grade_item({"type": "calc", "score": 4, "answers": ["36"], "unit": "元"}, "36元") == (4, True)
-    assert grade_item({"type": "fill", "score": 4, "answers": [["a"], ["b"]]}, ["a", "x"]) == (2, False)
-    assert grade_item({"type": "judge", "score": 2, "answer": False}, False) == (2, True)
-    assert grade_item({"type": "judge", "score": 2, "answer": False}, 0) == (0, False)
 
 
 def test_prune_keeps_assigned_codes_and_raises_their_devices():

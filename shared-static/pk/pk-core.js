@@ -458,7 +458,17 @@
     a.href = HOME;
     return a;
   };
-  top.append(homeLink(), tools);
+  // ‹ 返回 goes back one step: from a round or the results to the start screen, from the start screen to the page before
+  const backButton = () => {
+    const b = button('', () => goBack(), 'pk-home pk-back');
+    b.append(el('span', 'pk-back-arrow', '‹'), el('span', 'pk-back-label', '返回'));
+    b.title = '返回上一步';
+    b.setAttribute('aria-label', '返回上一步');
+    return b;
+  };
+  const nav = el('div', 'pk-nav');
+  nav.append(backButton(), homeLink());
+  top.append(nav, tools);
   const card = el('main', 'pk-card');
   const emblem = el('div', 'pk-emblem', cfg.emblem);
   emblem.setAttribute('aria-hidden', 'true');
@@ -558,7 +568,7 @@
   const timeValue = el('strong', '', String(duration));
   timer.append(timeValue, document.createTextNode(' 秒'));
   timer.setAttribute('aria-label', '剩余时间');
-  header.append(el('h1', '', cfg.title), homeLink(), timer);
+  header.append(backButton(), el('h1', '', cfg.title), homeLink(), timer);
   const arena = el('main', 'pk-arena');
   const onlineBar = el('div', 'pk-online-bar');
   onlineBar.hidden = true;
@@ -1020,7 +1030,7 @@
     resultScreen.append(summary);
     if (round.mode === 'online') resultScreen.append(online.resultsBox());
     if (round.report) {
-      const line = el('p', 'pk-help pk-rank-note', '正在计入排行…');
+      const line = el('p', 'pk-help pk-rank-note', '正在计入榜单…');
       line.setAttribute('role', 'status');
       resultScreen.append(line);
       round.report.then(d => {
@@ -1028,7 +1038,7 @@
         else if (!d.recorded) line.textContent = d.reason;
         else {
           const how = d.mode === 'mistakes' ? `（改对 ${d.points} 道错题，每道 +1 分）` : `（本局 ${players[0].score} 分的十分之一）`;
-          let text = `已计入排行 +${d.points} 分${how}`;
+          let text = `已计入榜单 +${d.points} 分${how}`;
           if (d.promoted) text += `　🎉 晋级 ${d.promoted}！`;
           else if (d.stars > 0) text += `　⭐ +${d.stars} 星`;
           if (d.rank) text += `　段位：${d.rank.name}${d.rank.slots ? ' ' + '★'.repeat(d.rank.stars) + '☆'.repeat(d.rank.slots - d.rank.stars) : ' ★×' + d.rank.stars}，再得 ${d.rank.toNext} 分加一星`;
@@ -1074,20 +1084,40 @@
     actions.append(button('再来一局', () => {
       if (round.mode === 'mistakes' && !mistakes.ids().length) selectMode('solo');
       startRound();
-    }, 'primary'), button('返回开始页', () => {
-      gameScreen.hidden = true;
-      resultScreen.hidden = true;
-      startScreen.hidden = false;
-      top.append(tools);
-      selectMode(round.mode === 'mistakes' && !mistakes.ids().length ? 'solo' : round.mode);
-      window.scrollTo(0, 0);
-    }, 'secondary'));
+    }, 'primary'), button('返回开始页', () => showStart(), 'secondary'));
     const home = el('a', 'secondary pk-home-button', '🏠 返回首页');
     home.href = HOME;
     actions.append(home);
     resultScreen.append(actions);
     resultScreen.hidden = false;
     resultScreen.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function showStart() {
+    gameScreen.hidden = true;
+    resultScreen.hidden = true;
+    startScreen.hidden = false;
+    top.append(tools);
+    selectMode(round.mode === 'mistakes' && !mistakes.ids().length ? 'solo' : round.mode);
+    window.scrollTo(0, 0);
+  }
+  function goBack() {
+    if (!lobbyScreen.hidden) return online.leave();
+    if (round.running) {
+      if (!confirm('这一局还没结束，返回的话这局不算成绩。确定返回吗？')) return;
+      if (round.mode === 'online') return online.leave();
+      round.players.forEach(s => clearTimeout(s.advance));
+      round.running = false;
+      clearInterval(round.timer);
+      audio.stop();
+      document.body.classList.remove('pk-playing');
+      return showStart();
+    }
+    if (!resultScreen.hidden || !gameScreen.hidden) return round.mode === 'online' ? online.leave() : showStart();
+    let same = false;
+    try { same = !!document.referrer && new URL(document.referrer).origin === location.origin && document.referrer !== location.href; } catch {}
+    if (same && history.length > 1) history.back();
+    else location.href = HOME;
   }
 
   // ---------- online PK rooms: everybody on their own device, same questions, live scores (core/rooms.py) ----------
@@ -1195,7 +1225,7 @@
       // One account on several devices: still playable, but nudge towards a classmate.
       if (st.practice && st.status === 'lobby') {
         box.append(el('p', 'pk-practice-note', st.players.length > 1
-          ? '现在都是你自己的设备，这局是自家练习赛，不计入班级排行。把房间码发给同学，一起比才能为排行加分 🏆'
+          ? '现在都是你自己的设备，这局是自家练习赛，不计入班级榜单。把房间码发给同学，一起比才能为榜单加分 🏆'
           : '把房间码发给同学，等同学加入就能开始PK；用同一个授权码的另一台设备加入，可以先来一局自家练习赛（不计分）。'));
       }
       const status = el('p', 'pk-lobby-status');
@@ -1262,7 +1292,7 @@
         if (p.tier) name.append(el('span', 'tier t-' + p.tier.key, p.tier.name));
         who.append(name, el('small', '', `答对 ${p.correct} 题 · 已答 ${p.answered} 题`));
         const pts = el('span', 'pk-online-points', `${p.score} 分`);
-        if (ended && p.points) pts.append(el('small', '', `排行 +${p.points - p.bonus}` + (p.bonus ? ` +${p.bonus} 名次奖励` : '')));
+        if (ended && p.points) pts.append(el('small', '', `榜单 +${p.points - p.bonus}` + (p.bonus ? ` +${p.bonus} 名次奖励` : '')));
         else if (ended && p.bonus) pts.append(el('small', '', ` +${p.bonus} 名次奖励`));
         li.append(el('span', 'pk-online-rankno', ended ? String(p.rank) : '·'), avatar(p), who, pts);
         list.append(li);
@@ -1278,9 +1308,9 @@
         }
         resultsHolder.append(note);
       } else if (mine && !mine.counted) {
-        resultsHolder.append(el('p', 'pk-help', '同一个账号在这局有好几台设备，只按得分最高的一台计入班级排行。'));
+        resultsHolder.append(el('p', 'pk-help', '同一个账号在这局有好几台设备，只按得分最高的一台计入班级榜单。'));
       } else {
-        resultsHolder.append(el('p', 'pk-help', '本局得分的十分之一加名次奖励已计入排行和段位：两人局第一名 +10，三人以上前三名 +20/+10/+5，其他同学不加也不扣（每人每天最多30局联网PK计分）。'));
+        resultsHolder.append(el('p', 'pk-help', '本局得分的十分之一加名次奖励已计入榜单和段位：两人局第一名 +10，三人以上前三名 +20/+10/+5，其他同学不加也不扣（每人每天最多30局联网PK计分）。'));
         if (mine && mine.tier && mine.points) {
           const t = mine.tier;
           resultsHolder.append(el('p', 'pk-rank-note', `我的段位：${t.name} ` + (t.slots ? '★'.repeat(t.stars) + '☆'.repeat(t.slots - t.stars) : '★×' + t.stars)));

@@ -771,7 +771,7 @@ def create_app(site_config):
         from .essay import solo  # 作文批改 on 语文小游戏: the pages of the workbench's free trial
 
         solo.register(app)
-        from . import papers  # 自测 mock papers of every subject
+        from . import papers  # 测试 papers of every subject
 
         papers.register(app)
     if site_config.key == "english":

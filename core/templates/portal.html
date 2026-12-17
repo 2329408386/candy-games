@@ -1,7 +1,7 @@
-{# 学习首页 (core/portal.py): student card, 小游戏 of the chosen term for each subject, 自测. #}
+{# 学习首页 (core/portal.py): student card; for each subject 小游戏 and 测试 of the chosen term, and (语文) 作文. #}
 {% extends 'base.html' %}
-{% block title %}语数英小游戏 · {{grades[grade]}}{% endblock %}
-{% block brand_title %}语数英小游戏{% endblock %}
+{% block title %}敏而惠学 · {{grades[grade]}}{% endblock %}
+{% block brand_title %}敏而惠学{% endblock %}
 {% block head %}
 <link rel="stylesheet" href="/static/shared/home/home.css?v={{shared_version('home/home.css')}}">
 <link rel="stylesheet" href="/static/shared/home/portal.css?v={{shared_version('home/portal.css')}}">
@@ -40,7 +40,7 @@
       <h1 class="me-name">{{stu.name}}</h1>
       <div class="me-grade">
         <span class="grade-chip">{{grades[grade]}}</span>
-        {% if held_terms|length > 1 %}<button type="button" class="text-button" data-open="grade-dialog">切换年级</button>{% endif %}
+        {% if held_terms|length > 1 %}<button type="button" class="text-button" data-grade-open>切换年级</button>{% endif %}
         {% if stu.wechat %}<span class="wx-chip" title="已绑定微信，在小程序里自动登录">✓ 微信已绑定</span>{% endif %}
       </div>
     </div>
@@ -55,7 +55,7 @@
         <span class="sub-name"><span aria-hidden="true">{{s.emoji}}</span>{{s.name}}</span>
         <span class="tier t-{{s.tier.key}}">{{s.tier.name}}</span>
         {% if s.klass %}<span class="sub-class" title="班级">🏫 {{s.klass}}</span>{% endif %}
-        <span class="sub-links"><a href="{{s.url}}ranking">排行榜</a><a href="{{s.url}}mistakes">错题本<span class="mcount" data-mistakes="{{s.key}}"></span></a></span>
+        <span class="sub-links"><a href="{{s.url}}ranking">榜单</a><a href="{{s.url}}mistakes">错题本<span class="mcount" data-mistakes="{{s.key}}"></span></a></span>
       </li>
       {% endfor %}
     </ul>
@@ -66,7 +66,7 @@
     <div class="hero-copy">
       <span class="eyebrow">语文 · 数学 · 英语</span>
       <h1>和小伙伴一起，<br><em>玩着学，学着玩。</em></h1>
-      <p class="intro">一个授权码，三门学科一起解锁：识字古诗、口算图形、听说读写，还有单元、期中、期末自测，陪你把这一册学扎实。</p>
+      <p class="intro">一个授权码，三门学科一起解锁：识字古诗、口算图形、听说读写，还有单元、期中、期末测试和作文批改，老师用红笔批改，陪你把这一册学扎实。</p>
       <section class="activate-panel" aria-label="激活授权码">
         <form id="activate">
           <label for="key">🔑 已有授权码？在这里激活</label>
@@ -105,12 +105,15 @@
     {% endif %}
 
     {% set list = papers[p.key] %}
-    <div class="part-tabs" role="tablist" aria-label="{{p.name}}：小游戏或自测">
-      <button type="button" role="tab" id="pt-games-{{p.key}}" data-part="games" aria-controls="games-{{p.key}}" aria-selected="{{'false' if part == 'test' else 'true'}}"><span aria-hidden="true">🎮</span>小游戏<span class="part-n">{{p.count}}</span></button>
-      <button type="button" role="tab" id="pt-test-{{p.key}}" data-part="test" aria-controls="test-{{p.key}}" aria-selected="{{'true' if part == 'test' else 'false'}}"><span aria-hidden="true">📝</span>自测<span class="part-n">{{list|length + (1 if p.key == 'chinese' else 0)}}</span></button>
+    {% set has_essay = p.key == 'chinese' %}
+    {% set shown = part if (part != 'essay' or has_essay) else 'games' %}
+    <div class="part-tabs{{' three' if has_essay}}" role="tablist" aria-label="{{p.name}}：小游戏、测试{{'或作文' if has_essay}}">
+      <button type="button" role="tab" id="pt-games-{{p.key}}" data-part="games" aria-controls="games-{{p.key}}" aria-selected="{{'true' if shown == 'games' else 'false'}}"><span aria-hidden="true">🎮</span>小游戏<span class="part-n">{{p.count}}</span></button>
+      <button type="button" role="tab" id="pt-test-{{p.key}}" data-part="test" aria-controls="test-{{p.key}}" aria-selected="{{'true' if shown == 'test' else 'false'}}"><span aria-hidden="true">📝</span>测试<span class="part-n">{{list|length}}</span></button>
+      {% if has_essay %}<button type="button" role="tab" id="pt-essay-{{p.key}}" data-part="essay" aria-controls="essay-{{p.key}}" aria-selected="{{'true' if shown == 'essay' else 'false'}}"><span aria-hidden="true">✍️</span>作文</button>{% endif %}
     </div>
 
-    <section class="part" id="games-{{p.key}}" role="tabpanel" aria-labelledby="pt-games-{{p.key}}" data-part-panel="games"{% if part == 'test' %} hidden{% endif %}>
+    <section class="part" id="games-{{p.key}}" role="tabpanel" aria-labelledby="pt-games-{{p.key}}" data-part-panel="games"{% if shown != 'games' %} hidden{% endif %}>
       <div class="part-head">
         <span class="count-label">{% if p.edition %}{{p.editions[p.edition]}} · {% endif %}{{grades[grade]}} · {{p.count}} 个游戏</span>
       </div>
@@ -124,17 +127,11 @@
       {% endif %}
     </section>
 
-    <section class="part selftest" id="test-{{p.key}}" role="tabpanel" aria-labelledby="pt-test-{{p.key}}" data-part-panel="test"{% if part != 'test' %} hidden{% endif %}>
+    <section class="part selftest" id="test-{{p.key}}" role="tabpanel" aria-labelledby="pt-test-{{p.key}}" data-part-panel="test"{% if shown != 'test' %} hidden{% endif %}>
       <div class="part-head">
         <span class="count-label">{{grades[grade]}}{{p.name}}{% if p.edition %} · {{p.editions[p.edition]}}{% endif %}</span>
       </div>
-      {% if p.key == 'chinese' %}
-      <a class="essay-entry" href="{{url_for('solo_page', year=year, term=term)}}">
-        <span class="game-icon" aria-hidden="true"><svg><use href="#i-pen"/></svg></span>
-        <div><h3>作文批改 · {{grades[grade]}}</h3><p>选本册的习作题目或自己出题，拍下作文，老师用红笔批在原稿上。{% if essay.total %}本学期可批改 {{essay.total}} 篇，已用 {{essay.used}} 篇。{% else %}没有授权码可以免费试批 1 篇。{% endif %}</p></div>
-        <span class="game-link">去批改<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
-      {% endif %}
+      <p class="hint test-how">每次都从题库里随机出题；要写字的地方直接在屏幕上手写，交卷后老师用红笔批改、写批注，批好的试卷可以导出打印。</p>
       {% if list %}
         <div class="paper-grid">
         {% for x in list %}
@@ -143,7 +140,7 @@
             <span class="paper-kind">{{x.kind_name}}</span>
             <strong>{{x.label}}</strong>
             <span class="paper-meta">{{x.minutes}} 分钟 · 100 分</span>
-            {% if x.score %}<span class="paper-score">最好 {{x.score.best|round|int}} 分 · 做过 {{x.score.count}} 次</span>{% else %}<span class="paper-score todo">还没做过</span>{% endif %}
+            {% if x.score and x.score.grading %}<span class="paper-score grading">老师正在批改…</span>{% elif x.score and x.score.count %}<span class="paper-score">最好 {{x.score.best|round|int}} 分 · 做过 {{x.score.count}} 次</span>{% else %}<span class="paper-score todo">还没做过</span>{% endif %}
           </a>
           {% else %}
           <div class="paper-card k-{{x.kind}} locked"><span class="paper-kind">{{x.kind_name}}</span><strong>{{x.label}}</strong><span class="paper-meta">🔒 开通后可做</span></div>
@@ -151,21 +148,28 @@
         {% endfor %}
         </div>
       {% else %}
-        <p class="hint soon">单元卷、期中卷、期末卷即将上线：在线作答、自动判分，也可以打印出来做。</p>
+        <p class="hint soon">单元卷、期中卷、期末卷即将上线：在线手写作答、老师红笔批改，也可以打印出来做。</p>
       {% endif %}
     </section>
+    {% if has_essay %}
+    <section class="part essay-part" id="essay-{{p.key}}" role="tabpanel" aria-labelledby="pt-essay-{{p.key}}" data-part-panel="essay"{% if shown != 'essay' %} hidden{% endif %}>
+      <div class="part-head"><span class="count-label">{{grades[grade]}} · 作文</span></div>
+      <a class="essay-entry" href="{{url_for('solo_page', year=year, term=term)}}">
+        <span class="game-icon" aria-hidden="true"><svg><use href="#i-pen"/></svg></span>
+        <div><h3>作文批改 · {{grades[grade]}}</h3><p>选本册的习作题目或自己出题，拍下作文，老师用红笔批在原稿上。{% if essay.total %}本学期可批改 {{essay.total}} 篇，已用 {{essay.used}} 篇。{% else %}没有授权码可以免费试批 1 篇。{% endif %}</p></div>
+        <span class="game-link">去批改<svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <ol class="essay-steps">
+        <li><strong>选题目</strong><span>本册每个习作单元的题目都在，也可以自己出题。</span></li>
+        <li><strong>拍照上传</strong><span>写在稿纸上，拍清楚，最多 3 张。</span></li>
+        <li><strong>看红笔批改</strong><span>老师在原稿上圈错字、划好句，给分数和修改建议。</span></li>
+      </ol>
+    </section>
+    {% endif %}
   </div>
   {% endfor %}
 </div>
 
-{% if acct %}
-<dialog class="grade-dialog" id="grade-dialog" aria-labelledby="grade-title">
-  <form method="dialog"><button class="contact-close" aria-label="关闭">×</button></form>
-  <h2 id="grade-title">选择年级</h2>
-  <p>首页和小游戏只显示你选的这一册，以后随时可以在这里切换。</p>
-  <div class="grade-choices">{% for t in held_terms %}<button type="button" data-grade="{{t}}" class="{{'on' if t == grade}}">{{grades[t]}}</button>{% endfor %}</div>
-</dialog>
-{% endif %}
 
 <script>
 (() => {
@@ -192,13 +196,17 @@
     }
   }
   for (const t of tabs) t.addEventListener('click', () => show(t.dataset.tab));
-  // 小游戏 / 自测 inside every subject (the choice holds for all subjects and is kept in the address as ?p=test)
+  // 小游戏 / 测试 / 作文 inside every subject (the choice holds for all subjects and is kept in the address as ?p=test
+  // or ?p=essay; a subject without 作文 shows its 小游戏 then)
   const parts = [...document.querySelectorAll('[data-part]')];
   function showPart(which) {
-    for (const b of parts) b.setAttribute('aria-selected', String(b.dataset.part === which));
-    for (const sec of document.querySelectorAll('[data-part-panel]')) sec.hidden = sec.dataset.partPanel !== which;
+    for (const panel of document.querySelectorAll('.subject-panel')) {
+      const has = !!panel.querySelector(`[data-part="${which}"]`), shown = has ? which : 'games';
+      for (const b of panel.querySelectorAll('[data-part]')) b.setAttribute('aria-selected', String(b.dataset.part === shown));
+      for (const sec of panel.querySelectorAll('[data-part-panel]')) sec.hidden = sec.dataset.partPanel !== shown;
+    }
     const u = new URL(location.href);
-    if (which === 'test') u.searchParams.set('p', 'test'); else u.searchParams.delete('p');
+    if (which !== 'games') u.searchParams.set('p', which); else u.searchParams.delete('p');
     history.replaceState(null, '', u);
   }
   for (const b of parts) b.addEventListener('click', () => showPart(b.dataset.part));
@@ -212,15 +220,6 @@
   }
   const sum = document.querySelector('.home [data-mistakes-total]');
   if (sum) sum.textContent = total;
-  // grade picker
-  const dialog = document.getElementById('grade-dialog');
-  if (dialog) {
-    document.querySelectorAll('[data-open="grade-dialog"]').forEach(b => b.addEventListener('click', () => dialog.showModal()));
-    dialog.querySelectorAll('[data-grade]').forEach(b => b.addEventListener('click', async () => {
-      try { await post('/api/account/grade', {grade: b.dataset.grade}); location.reload(); } catch (e) { alert(e.message); }
-    }));
-    {% if pick_grade %}dialog.showModal();{% endif %}
-  }
   // activation (signed out)
   const form = document.getElementById('activate');
   if (form) form.addEventListener('submit', async e => {

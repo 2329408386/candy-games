@@ -541,7 +541,7 @@ def register_social(app):
         if today >= SOLO_PER_DAY:
             d.commit()
             return jsonify(
-                recorded=False, points=points, in_class=in_class, reason=f"今天已有{SOLO_PER_DAY}局{'错题重练' if mode == 'mistakes' else ''}计入排行，明天再来吧"
+                recorded=False, points=points, in_class=in_class, reason=f"今天已有{SOLO_PER_DAY}局{'错题重练' if mode == 'mistakes' else ''}计入榜单，明天再来吧"
             )
         d.execute(
             "INSERT INTO scores(site,license_id,game,mode,points,created_at) VALUES(?,?,?,?,?,?)",

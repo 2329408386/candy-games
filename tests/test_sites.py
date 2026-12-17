@@ -434,11 +434,11 @@ def test_footer_is_only_the_copyright(client, site):
 
 
 def test_header_menu_holds_the_overview(client, site):
-    """Signed in, the avatar opens the overview; the old 🏠 首页 button is gone and the brand is 语数英小游戏."""
+    """Signed in, the avatar opens the overview; the old 🏠 首页 button is gone and the brand is 敏而惠学."""
     assert client.activate().status_code == 200
     html = client.get("/mistakes").get_data(as_text=True)
     assert 'class="user-menu"' in html and 'class="menu-stats"' in html and "header-home" not in html
-    assert ">语数英小游戏<small>" in html
+    assert ">敏而惠学<small>" in html
     for key in ("chinese", "math", "english"):
         assert f'href="{SITES[key].url}ranking"' in html and f'href="{SITES[key].url}mistakes"' in html
 

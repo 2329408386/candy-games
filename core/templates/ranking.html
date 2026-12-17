@@ -2,7 +2,7 @@
 {% block title %}{{'班级榜' if board == 'class' else '总榜'}} · {{site.title}}{% endblock %}
 {% block content %}
   <div class="board-page">
-    <nav class="board-switch" aria-label="选择排行榜">
+    <nav class="board-switch" aria-label="选择榜单">
       <a class="home" href="{{url_for('home')}}"><span aria-hidden="true">🏠</span>回首页</a>
       <a class="top" href="{{url_for('ranking_page')}}"{% if board == 'top' %} aria-current="page"{% endif %}><span aria-hidden="true">🏆</span>总榜</a>
       {% if klass %}<a class="class" href="{{url_for('ranking_page', board='class')}}"{% if board == 'class' %} aria-current="page"{% endif %}><span aria-hidden="true">🏅</span>班级榜</a>
@@ -12,7 +12,7 @@
       <h1 class="board-title">{{ (klass ~ ' · 班级榜') if board == 'class' else '全国用户 · 总榜' }}</h1>
       <p class="board-sub">{{'班里前 10 名' if board == 'class' else '全国用户一起比，前 20 名上榜'}}</p>
       <div class="class-head" style="margin-top:12px">
-        <div class="rank-tabs" id="board-tabs" role="group" aria-label="排行周期">
+        <div class="rank-tabs" id="board-tabs" role="group" aria-label="榜单周期">
           <button type="button" data-period="week" aria-pressed="true">本周</button><button type="button" data-period="all" aria-pressed="false">累计</button>
         </div>
       </div>
@@ -20,7 +20,7 @@
       <ol class="rank-list top-list" id="board-list"></ol>
       <p class="top-mine" id="board-mine" hidden></p>
     </section>
-    <p class="board-rules">单人练习和联网PK按游戏得分的十分之一计入排行（230 分记 23 分），联网PK另有名次奖励（三人以上前三名 +20/+10/+5，两人局第一名 +10）；错题重练每改对一道 +1 分。本周榜每周一 0 点清零。名字旁边是段位，在「我的」里查看段位规则。</p>
+    <p class="board-rules">单人练习和联网PK按游戏得分的十分之一计入榜单（230 分记 23 分），联网PK另有名次奖励（三人以上前三名 +20/+10/+5，两人局第一名 +10）；错题重练每改对一道 +1 分。本周榜每周一 0 点清零。名字旁边是段位，在「我的」里查看段位规则。</p>
   </div>
   <script id="board-config" type="application/json">{{ {
     "board": board,

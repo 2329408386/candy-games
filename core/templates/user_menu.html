@@ -5,12 +5,12 @@
 {% set acct = current_account() %}
 {% set ov = account_overview(acct) if acct else none %}
 <details class="user-menu">
-  <summary class="header-avatar" title="我的">{% include 'avatar.html' %}<span class="name">{{me.name}}</span>{% if me.messages_unread or me.feedback_unread %}<span class="fb-dot" role="img" aria-label="有新消息"></span>{% endif %}</summary>
+  <summary class="header-avatar" title="我的：学习情况、消息、榜单、错题本" aria-label="打开我的菜单">{% include 'avatar.html' %}<span class="name">{{me.name}}</span><span class="menu-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></span>{% if me.messages_unread or me.feedback_unread %}<span class="fb-dot" role="img" aria-label="有新消息"></span>{% endif %}</summary>
   <div class="menu-panel">
     <div class="menu-head">
       <span class="av c{{me.color}}" aria-hidden="true" style="--av:52px">{% if me.avatar %}<img src="{{me.avatar}}" alt="">{% else %}{{me.initial}}{% endif %}</span>
       <div><span class="menu-hello">你好，</span><strong>{{me.name}}</strong>
-        {% if ov %}<span class="menu-grade"><span class="grade-chip">{{ov.grade_name}}</span>{% if ov.terms > 1 %}<a href="/me#account-card">切换年级</a>{% endif %}</span>{% endif %}</div>
+        {% if ov %}<span class="menu-grade"><span class="grade-chip">{{ov.grade_name}}</span>{% if ov.terms > 1 %}<a href="/me#account-card" data-grade-open>切换年级</a>{% endif %}</span>{% endif %}</div>
     </div>
     {% if ov %}
     <ul class="menu-stats">
@@ -23,7 +23,7 @@
       <li>
         <span class="sub-name"><span aria-hidden="true">{{s.emoji}}</span>{{s.name}}</span><span class="tier t-{{s.tier.key}}">{{s.tier.name}}</span>
         {% if s.klass %}<span class="sub-class">🏫 {{s.klass}}</span>{% endif %}
-        <span class="sub-links"><a href="{{s.url}}ranking">排行</a><a href="{{s.url}}mistakes">错题本<span class="mcount" data-mistakes="{{s.key}}"></span></a></span>
+        <span class="sub-links"><a href="{{s.url}}ranking">榜单</a><a href="{{s.url}}mistakes">错题本<span class="mcount" data-mistakes="{{s.key}}"></span></a></span>
       </li>
       {% endfor %}
     </ul>

@@ -1,0 +1,5 @@
+{# The term the signed-in student is learning, in the header (core/templates/game_base.html). With more than one term
+   it opens the grade picker (grade_dialog.html), so on a phone switching grade does not hide inside the avatar menu. #}
+{% set acct = current_account() %}{% if acct %}{% set held = account_held(acct) %}{% set gr = account_grade(acct) %}{% if gr %}
+<button type="button" class="header-grade"{% if held|length > 1 %} data-grade-open title="切换年级"{% else %} disabled title="当前年级"{% endif %}><span class="full">{{grade_label(gr)}}</span><span class="short">{{grade_label(gr, True)}}</span>{% if held|length > 1 %}<svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>{% endif %}</button>
+{% endif %}{% endif %}

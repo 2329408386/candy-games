@@ -10,7 +10,7 @@
       <h1>《{{name}}》</h1>
       {% if final %}<p>{{final.total}} 分 · {{final.level}}</p>{% endif %}
     </div>
-    <a class="button secondary" href="{{back}}">返回作文批改</a>
+    <a class="button secondary" href="{{back}}">{{back_label or "返回作文批改"}}</a>
   </div>
   {% if final %}
     <div class="redpen" id="redpen"></div>

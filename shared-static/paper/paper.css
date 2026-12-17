@@ -1,4 +1,4 @@
-/* 自测 paper: online answering (paper.html) and A4 print (paper_print.html). */
+/* 测试 paper: online answering (paper.html), the marked paper (paper_result.html) and A4 print (paper_print.html). */
 .paper-page { max-width: 860px; margin: 0 auto; }
 .paper-tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 4px 0 16px; }
 .paper-tools .spacer { flex: 1; }
@@ -64,4 +64,104 @@ textarea.long { width: 100%; margin-top: 6px; font: inherit; }
 @media print {
   .no-print, .site-header, .site-footer { display: none !important; }
   .print-page { padding: 0; }
+}
+
+/* ---- handwriting (paper.js): the places to write and the pad ---- */
+.paper-how { margin: 8px auto 0; max-width: 560px; font-size: 14px; color: var(--muted, #6b7280); }
+.ink-spot { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; margin: 2px 4px; padding: 2px 6px; min-height: 40px; border: 0; border-bottom: 2px solid #94a3b8; border-radius: 6px 6px 0 0; background: #f5f8f2; color: var(--green, #52735c); cursor: pointer; font: inherit; box-shadow: none; }
+.ink-spot:hover { background: #e9f1e4; color: var(--green-dark, #3f6049); }
+.ink-blank { min-width: 4.5em; }
+.ink-area { display: flex; width: 100%; min-height: 84px; margin: 6px 0 0; border: 2px dashed #c7d5bf; border-radius: 14px; background: #fafcf8; }
+.ink-tall { min-height: 120px; }
+.ink-spot.has-ink { background: #fff; border-color: #b7c7ad; }
+.ink-thumb { display: block; max-height: 2.2em; max-width: 9em; }
+.ink-area .ink-thumb { max-height: 96px; max-width: 100%; }
+.ink-empty { font-size: 15px; font-weight: 700; }
+.calc-row .ink-area { flex: 1; }
+.calc-row { flex-wrap: wrap; }
+.calc-row .unit { color: var(--muted, #6b7280); font-size: 14px; }
+.ink-pad { width: min(96vw, 960px); max-width: none; border: 0; border-radius: 22px; padding: 16px 18px 18px; box-shadow: 0 30px 80px #0004; }
+.ink-pad::backdrop { background: #1f2a24a0; }
+.ink-head { display: flex; align-items: center; justify-content: space-between; }
+.ink-title { font-size: 18px; }
+.ink-close { background: transparent; color: var(--muted, #6b7280); border: 0; font-size: 28px; min-height: 0; padding: 0 6px; }
+.ink-close:hover { background: transparent; color: var(--ink, #2f4438); }
+.ink-hint { margin: 2px 0 10px; color: var(--muted, #6b7280); font-size: 14px; }
+.ink-box { width: 100%; border: 2px solid #cfdcc6; border-radius: 16px; background: #fffef9; overflow: hidden; touch-action: none; }
+.ink-box canvas { display: block; touch-action: none; cursor: crosshair; }
+.ink-actions { display: flex; gap: 10px; margin-top: 12px; align-items: center; }
+.ink-actions .spacer { flex: 1; }
+.ink-done { min-width: 8em; font-size: 17px; }
+.paper-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 99; background: #2f4438; color: #fff; padding: 10px 18px; border-radius: 12px; font-size: 14px; }
+.photo-pick .hint { margin: 4px 0 8px; }
+.photo-list { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+.photo-cell { position: relative; }
+.photo-cell img { width: 96px; height: 120px; object-fit: cover; border-radius: 10px; border: 1px solid var(--line, #e5e7eb); }
+.photo-x { position: absolute; top: -8px; right: -8px; width: 26px; height: 26px; min-height: 0; padding: 0; border-radius: 50%; background: #b91c1c; font-size: 16px; }
+@media (max-width: 600px) {
+  .paper-section { padding: 14px 14px; }
+  .paper-items { padding-left: 1.3em; }
+  .ink-pad { width: 100vw; max-height: 100dvh; border-radius: 18px 18px 0 0; margin: auto auto 0; padding: 12px; }
+}
+
+/* ---- the marked paper (paper_result.html): the student's answers in dark ink, the teacher's in red pen ---- */
+.rp { font-family: RedPen, 'Kaiti SC', STKaiti, KaiTi, cursive; color: #d2342a; font-style: normal; font-weight: 400; }
+.grading-note { display: flex; gap: 14px; align-items: center; padding: 14px 18px; margin-bottom: 16px; border-radius: 16px; background: #fff8e6; border: 1px solid #f1dfae; }
+.grading-note p { margin: 2px 0 0; font-size: 14px; color: #6b5a2a; }
+.grading-note.failed { background: #fdf0ed; border-color: #f0d6cf; }
+.grading-note.failed div { flex: 1; }
+.spin { flex: none; width: 26px; height: 26px; border: 3px solid #e8d9a8; border-top-color: #c79a1e; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.sheet { position: relative; background: #fff; border: 1px solid #e7e3d6; border-radius: 6px; box-shadow: 0 10px 30px #3a3a2a14; padding: 28px 34px 30px 46px; margin-bottom: 30px; font-family: "Songti SC", "SimSun", "Noto Serif CJK SC", serif; }
+.sheet-head { text-align: center; position: relative; padding-bottom: 10px; border-bottom: 1px solid #222; margin-bottom: 8px; }
+.sheet-head h1 { margin: 6px 0; font-size: clamp(20px, 3.6vw, 28px); }
+.score-ring { position: absolute; right: -6px; top: -8px; width: 92px; height: 92px; display: grid; place-items: center; transform: rotate(-8deg); }
+.score-ring::before { content: ''; position: absolute; inset: 0; border: 3px solid #d2342a; border-radius: 50% 46% 52% 48%; opacity: .85; }
+.score-ring span { font-size: 44px; line-height: 1; }
+.summary { margin: 10px 100px 0; font-size: 20px; line-height: 1.6; text-align: left; }
+.sheet-section h2 { font-size: 18px; margin: 16px 0 4px; }
+.sheet-items { padding-left: 1.8em; margin: 0; }
+.sheet-item { position: relative; margin: 0 0 14px; line-height: 2; break-inside: avoid; }
+.sheet-item .item-mark { position: absolute; left: -3.1em; top: -.15em; font-size: 30px; line-height: 1; }
+.sheet-item .item-mark .half { position: relative; font-weight: 400; }
+.sheet-item .item-mark .half::after { content: '\\'; position: absolute; left: .32em; top: -.05em; font-size: .7em; }
+.sheet-item .lost { position: absolute; right: 0; top: 0; font-size: 22px; }
+.sheet-item .q { padding-right: 3em; }
+.sheet-item .pts { font-size: 13px; color: #666; }
+.mb { display: inline-flex; align-items: flex-end; gap: 2px; margin: 0 3px; padding: 0 4px; border-bottom: 1.5px solid #333; min-width: 3em; justify-content: center; }
+.mb .rp { font-size: 22px; line-height: 1; }
+.rp.fix { margin-left: 4px; font-size: 20px; }
+img.ink { height: 1.9em; vertical-align: bottom; }
+img.ink.big { height: auto; max-height: 96px; max-width: min(100%, 380px); vertical-align: middle; border-bottom: 1.5px solid #333; }
+.answer-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 4px 0; }
+.answer-line .typed { font-family: 'Kaiti SC', STKaiti, KaiTi, serif; font-size: 18px; border-bottom: 1.5px solid #333; padding: 0 6px; }
+.rp.got { font-size: 24px; }
+.rp.note { font-size: 18px; }
+.rp.comment { margin: 2px 0 4px; font-size: 20px; line-height: 1.5; }
+.read-as { margin: 0; font-size: 13px; color: #777; font-family: sans-serif; }
+.waiting { margin: 0; font-size: 13px; color: #a17c1a; font-family: sans-serif; }
+.sheet .options span { display: inline-block; margin-right: 1.6em; padding: 0 .3em; }
+.sheet .options .picked { border: 1.5px solid #333; border-radius: 40%; }
+.sheet .options .key { color: #d2342a; text-decoration: underline wavy #d2342a; text-underline-offset: 5px; }
+.answer-line .picked { font-weight: 700; }
+.photo-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.photo-row .photo { max-height: 220px; max-width: 46%; border: 1px solid #ddd; }
+.explain-box { margin: 2px 0 0; font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 14px; color: #4b5563; }
+.explain-box summary { cursor: pointer; color: var(--green, #52735c); font-weight: 650; width: fit-content; }
+.explain-box p { margin: 2px 0; line-height: 1.7; }
+@media (max-width: 600px) {
+  .sheet { padding: 20px 14px 20px 34px; }
+  .summary { margin: 8px 0 0; font-size: 18px; }
+  .sheet-head { padding-top: 70px; }
+  .score-ring { right: 0; top: 0; width: 76px; height: 76px; }
+  .score-ring span { font-size: 36px; }
+  .sheet-item .item-mark { left: -2.3em; font-size: 26px; }
+  .sheet-items { padding-left: 1.4em; }
+}
+@media print {
+  .sheet { border: 0; box-shadow: none; padding: 0 0 0 10mm; margin: 0; }
+  .marked .explain-box summary { display: none; }
+  .marked .explain-box:not([open]) { display: none; }
+  .student-main { padding: 0 !important; max-width: none !important; }
+  .rp { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }

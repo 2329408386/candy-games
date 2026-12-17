@@ -87,7 +87,7 @@
         <summary>段位怎么升？</summary>
         <ul>
           <li>段位从低到高：青铜 → 白银 → 黄金 → 铂金 → 钻石 → 星耀 → 王者，王者 50 星成为<strong>荣耀王者</strong>。每个段位分几个小段（如 黄金 IV → 黄金 I），攒满星星就升一小段。</li>
-          <li><strong>得分攒星</strong>：每次计入排行的分数都会攒进进度条，攒够就加一颗星。段位越高，一颗星要的分越多：青铜 30 分、白银 45、黄金 150、铂金 360、钻石 720、星耀 1200、王者 1800。</li>
+          <li><strong>得分攒星</strong>：每次计入榜单的分数都会攒进进度条，攒够就加一颗星。段位越高，一颗星要的分越多：青铜 30 分、白银 45、黄金 150、铂金 360、钻石 720、星耀 1200、王者 1800。</li>
           <li><strong>联网PK</strong>：得分的十分之一加名次奖励（两人局第一名 +10；三人以上前三名 +20/+10/+5）一起攒星。PK输了不扣分也不扣星，星星只会越来越多。</li>
         </ul>
         <div class="tier-ladder">
@@ -102,7 +102,7 @@
         <a class="header-rank class" href="{{url_for('ranking_page', board='class')}}"><span aria-hidden="true">🏅</span><span class="label">查看班级榜</span></a>
       </div>
       <ol class="rank-list" id="rank-list"></ol>
-      <p class="hint">单人练习和联网PK按游戏得分的十分之一计入排行（230 分记 23 分），联网PK前三名另有名次奖励；错题重练每改对一道 +1 分。本周榜每周一 0 点清零。</p>
+      <p class="hint">单人练习和联网PK按游戏得分的十分之一计入榜单（230 分记 23 分），联网PK前三名另有名次奖励；错题重练每改对一道 +1 分。本周榜每周一 0 点清零。</p>
     </section>
     <p class="me-feedback"><a href="{{url_for('feedback_page')}}">有什么想法，告诉我们{% if header_profile().feedback_unread %} <span class="fb-dot" role="img" aria-label="有新回复"></span>{% endif %}</a></p>
   </div>

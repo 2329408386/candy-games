@@ -1,188 +1,304 @@
-// 自测 paper page: renders window.PAPER (items without answers), keeps the answers in this browser while the student
-// works, submits them for grading (core/papers.py) and shows the score, every answer and explanation. 简答 and 作文 are
-// scored by the student against the reference answer.
+// 测试 paper page (core/papers.py): renders window.PAPER (one draw, items without answers). Choice and judge are
+// clicked; 填空, 计算 and 简答 are written by hand on a pad (or typed, after 改用键盘); 写作 is photographed. The answers
+// are kept in this browser (strokes, not pictures) until 交卷 sends them, with each handwritten answer as a PNG and
+// the photos, to the server; the page then goes to the marked paper (/papers/attempts/<id>).
 (() => {
   const P = window.PAPER, CFG = window.PAPER_CFG;
   const body = document.getElementById('paper-body'), form = document.getElementById('paper-form');
-  const resultBox = document.getElementById('paper-result');
-  const KEY = 'paper-draft:' + P.id;
+  const KEY = 'paper-draft:' + CFG.draw;
   let draft = {};
   try { draft = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch { draft = {}; }
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(draft)); } catch {} };
+  draft.answers ||= {}; draft.ink ||= {}; draft.mode ||= 'ink';
+  const photos = {}; // item -> [File] (not kept across reloads)
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(draft)); } catch { toast('这台设备的存储空间满了，交卷前请不要刷新页面'); } };
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const toast = text => { const t = el('div', 'paper-toast', text); document.body.append(t); setTimeout(() => t.remove(), 2600); };
   const LETTERS = 'ABCD';
   const nodes = {};
-  let n = 0;
+  const SIZES = { fill: [600, 200], calc: [900, 420], short: [900, 520] };
+  const HINTS = { fill: '把答案写在框里，写大一点', calc: '可以写算式，最后写清楚得数', short: '把答案写在框里，写不下可以写小一点' };
 
-  for (const sec of P.sections) {
-    const s = el('section', 'paper-section');
-    s.append(el('h2', '', sec.title));
-    if (sec.instruction) s.append(el('p', 'instruction', sec.instruction));
-    if (sec.passage) {
-      const box = el('div', 'passage');
-      sec.passage.split('\n').filter(x => x.trim()).forEach(p => box.append(el('p', '', p)));
-      s.append(box);
+  // ---------- strokes -> picture ----------
+  // A stroke is [[x, y], …] in the pad's own units (SIZES); pictures are drawn from strokes whenever needed.
+  function draw(ctx, strokes, scale, color = '#1f2937') {
+    ctx.strokeStyle = color; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = 7 * scale;
+    for (const s of strokes) {
+      ctx.beginPath();
+      s.forEach(([x, y], i) => (i ? ctx.lineTo(x * scale, y * scale) : ctx.moveTo(x * scale, y * scale)));
+      if (s.length === 1) ctx.lineTo(s[0][0] * scale + 0.1, s[0][1] * scale);
+      ctx.stroke();
     }
-    const list = el('ol', 'paper-items');
-    for (const it of sec.items) {
-      n += 1;
-      const li = el('li', 'paper-item t-' + it.type);
-      li.dataset.id = it.id;
-      const q = el('div', 'q');
-      if (it.audio) {
-        const a = el('audio');
-        a.controls = true; a.preload = 'none'; a.src = CFG.audio + it.audio;
-        li.append(a);
+  }
+  function bounds(strokes) {
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const s of strokes) for (const [x, y] of s) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }
+    return [x0, y0, x1, y1];
+  }
+  // The written part only, on white, with a margin: what the teacher (and the marked paper) sees.
+  function picture(strokes, maxW = 900) {
+    const [x0, y0, x1, y1] = bounds(strokes), pad = 16;
+    const w = x1 - x0 + 2 * pad, h = y1 - y0 + 2 * pad, scale = Math.min(1, maxW / w);
+    const c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(w * scale)); c.height = Math.max(1, Math.round(h * scale));
+    const ctx = c.getContext('2d');
+    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+    ctx.translate((pad - x0) * scale, (pad - y0) * scale);
+    draw(ctx, strokes, scale);
+    return c;
+  }
+  const thumb = strokes => { const img = el('img', 'ink-thumb'); img.alt = '手写答案'; img.src = picture(strokes, 360).toDataURL('image/png'); return img; };
+
+  // ---------- the pad ----------
+  const pad = el('dialog', 'ink-pad');
+  pad.innerHTML = '<div class="ink-head"><strong class="ink-title"></strong><button type="button" class="ink-close" aria-label="关闭">×</button></div>' +
+    '<p class="ink-hint"></p><div class="ink-box"><canvas></canvas></div>' +
+    '<div class="ink-actions"><button type="button" class="secondary ink-undo">↶ 撤销</button><button type="button" class="secondary ink-clear">清空</button><span class="spacer"></span><button type="button" class="ink-done" autofocus>写好了</button></div>';
+  document.body.append(pad);
+  const canvas = pad.querySelector('canvas'), box = pad.querySelector('.ink-box');
+  let editing = null; // {name, kind, strokes, onDone}
+  function fit() {
+    const [W, H] = SIZES[editing.kind];
+    const w = Math.min(box.clientWidth || 600, 900), h = w * H / W, dpr = window.devicePixelRatio || 1;
+    canvas.style.width = w + 'px'; canvas.style.height = h + 'px';
+    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+    editing.scale = w / W;
+    redraw();
+  }
+  function redraw() {
+    const ctx = canvas.getContext('2d'), dpr = window.devicePixelRatio || 1, s = editing.scale * dpr;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    const [W, H] = SIZES[editing.kind];
+    ctx.strokeStyle = '#dbe4d3'; ctx.lineWidth = 1 * dpr; ctx.setLineDash([6 * dpr, 6 * dpr]);
+    const lines = editing.kind === 'fill' ? [H * 0.78] : Array.from({ length: Math.floor(H / 100) }, (_, r) => (r + 1) * 100 - 12);
+    for (const y of lines) { ctx.beginPath(); ctx.moveTo(0, y * s); ctx.lineTo(W * s, y * s); ctx.stroke(); }
+    ctx.setLineDash([]);
+    draw(ctx, editing.strokes, s);
+  }
+  let live = null;
+  const at = e => { const r = canvas.getBoundingClientRect(); return [Math.round((e.clientX - r.left) / editing.scale), Math.round((e.clientY - r.top) / editing.scale)]; };
+  canvas.addEventListener('pointerdown', e => {
+    e.preventDefault(); canvas.setPointerCapture(e.pointerId);
+    live = [at(e)]; editing.strokes.push(live); redraw();
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!live) return;
+    const p = at(e), q = live[live.length - 1];
+    if (Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]) >= 2) { live.push(p); redraw(); }
+  });
+  const end = () => { live = null; };
+  canvas.addEventListener('pointerup', end); canvas.addEventListener('pointercancel', end); canvas.addEventListener('pointerleave', end);
+  pad.querySelector('.ink-undo').addEventListener('click', () => { editing.strokes.pop(); redraw(); });
+  pad.querySelector('.ink-clear').addEventListener('click', () => { editing.strokes = []; redraw(); });
+  pad.querySelector('.ink-close').addEventListener('click', () => pad.close());
+  pad.querySelector('.ink-done').addEventListener('click', () => {
+    if (editing.strokes.length) draft.ink[editing.name] = editing.strokes; else delete draft.ink[editing.name];
+    save(); pad.close(); editing.onDone();
+  });
+  window.addEventListener('resize', () => { if (pad.open) fit(); });
+  function openPad(name, kind, title, onDone) {
+    editing = { name, kind, strokes: (draft.ink[name] || []).map(s => s.slice()), onDone };
+    pad.querySelector('.ink-title').textContent = title;
+    pad.querySelector('.ink-hint').textContent = HINTS[kind];
+    pad.className = 'ink-pad k-' + kind;
+    pad.showModal();
+    requestAnimationFrame(fit);
+  }
+  // A place to write: shows the handwriting (or 点这里手写) and opens the pad.
+  function inkSpot(name, kind, title, cls) {
+    const b = el('button', 'ink-spot ' + cls);
+    b.type = 'button';
+    const show = () => {
+      b.replaceChildren();
+      if (draft.ink[name]?.length) { b.append(thumb(draft.ink[name])); b.classList.add('has-ink'); }
+      else { b.append(el('span', 'ink-empty', kind === 'fill' ? '✎' : '✎ 点这里手写')); b.classList.remove('has-ink'); }
+    };
+    b.addEventListener('click', () => openPad(name, kind, title, show));
+    b.setAttribute('aria-label', title + '：手写作答');
+    show();
+    return b;
+  }
+
+  // ---------- the paper ----------
+  const typing = () => draft.mode === 'type';
+  let n = 0;
+  function render() {
+    body.replaceChildren();
+    n = 0;
+    for (const sec of P.sections) {
+      const s = el('section', 'paper-section');
+      s.append(el('h2', '', sec.title));
+      if (sec.instruction) s.append(el('p', 'instruction', sec.instruction));
+      if (sec.passage) {
+        const box = el('div', 'passage');
+        sec.passage.split('\n').filter(x => x.trim()).forEach(p => box.append(el('p', '', p)));
+        s.append(box);
       }
-      if (it.type === 'fill') {
-        // the text with an input at each [n]
-        let i = 0;
-        for (const part of it.text.split(/(\[\d+\])/)) {
-          const m = part.match(/^\[(\d+)\]$/);
-          if (!m) { q.append(document.createTextNode(part)); continue; }
-          const k = +m[1];
+      const list = el('ol', 'paper-items');
+      list.start = 1;
+      for (const it of sec.items) list.append(item(it));
+      s.append(list);
+      body.append(s);
+    }
+  }
+  function item(it) {
+    n += 1;
+    const no = n, A = draft.answers;
+    const li = el('li', 'paper-item t-' + it.type);
+    li.dataset.id = it.id;
+    const q = el('div', 'q');
+    if (it.audio) { const a = el('audio'); a.controls = true; a.preload = 'none'; a.src = CFG.audio + it.audio; li.append(a); }
+    if (it.type === 'fill') {
+      for (const part of it.text.split(/(\[\d+\])/)) {
+        const m = part.match(/^\[(\d+)\]$/);
+        if (!m) { q.append(document.createTextNode(part)); continue; }
+        const k = +m[1];
+        if (typing()) {
           const input = el('input', 'blank');
-          input.type = 'text'; input.autocomplete = 'off'; input.setAttribute('aria-label', `第${n}题 第${k + 1}空`);
-          const got = Array.isArray(draft[it.id]) ? draft[it.id] : [];
-          input.value = got[k] || '';
-          input.addEventListener('input', () => {
-            const arr = Array.isArray(draft[it.id]) ? draft[it.id] : Array(it.blanks).fill('');
-            arr[k] = input.value; draft[it.id] = arr; save();
-          });
-          q.append(input); i += 1;
-        }
-      } else q.append(it.prompt || '');
-      q.append(el('span', 'pts', `（${+it.score.toFixed(1)}分）`));
-      li.append(q);
-      if (it.figure) { const f = el('div', 'figure'); f.innerHTML = it.figure; li.append(f); }  // checked inline SVG (tools/papers.py)
-      if (it.type === 'choice' || it.type === 'judge') {
-        const opts = el('div', 'options');
-        const values = it.type === 'judge' ? [[true, '√ 对'], [false, '× 错']] : it.options.map((o, i) => [o, `${LETTERS[i]}. ${o}`]);
-        values.forEach(([value, text], i) => {
-          const lab = el('label', 'option');
-          const r = el('input');
-          r.type = 'radio'; r.name = 'q-' + it.id; r.value = String(i);
-          r.checked = draft[it.id] === value;
-          r.addEventListener('change', () => { draft[it.id] = value; save(); });
-          lab.append(r, el('span', '', text));
-          opts.append(lab);
-        });
-        li.append(opts);
+          input.type = 'text'; input.autocomplete = 'off'; input.setAttribute('aria-label', `第${no}题 第${k + 1}空`);
+          input.value = (Array.isArray(A[it.id]) ? A[it.id] : [])[k] || '';
+          input.addEventListener('input', () => { const arr = Array.isArray(A[it.id]) ? A[it.id] : Array(it.blanks).fill(''); arr[k] = input.value; A[it.id] = arr; save(); });
+          q.append(input);
+        } else q.append(inkSpot(`${it.id}:${k}`, 'fill', `第${no}题 第${k + 1}空`, 'ink-blank'));
       }
-      if (it.type === 'calc') {
-        const row = el('div', 'calc-row');
+    } else q.append(it.prompt || '');
+    q.append(el('span', 'pts', `（${+it.score.toFixed(1)}分）`));
+    li.append(q);
+    if (it.figure) { const f = el('div', 'figure'); f.innerHTML = it.figure; li.append(f); } // checked inline SVG (tools/papers.py)
+    if (it.type === 'choice' || it.type === 'judge') {
+      const opts = el('div', 'options');
+      const values = it.type === 'judge' ? [[true, '√ 对'], [false, '× 错']] : it.options.map((o, i) => [o, `${LETTERS[i]}. ${o}`]);
+      values.forEach(([value, text], i) => {
+        const lab = el('label', 'option'), r = el('input');
+        r.type = 'radio'; r.name = 'q-' + it.id; r.value = String(i); r.checked = A[it.id] === value;
+        r.addEventListener('change', () => { A[it.id] = value; save(); });
+        lab.append(r, el('span', '', text));
+        opts.append(lab);
+      });
+      li.append(opts);
+    }
+    if (it.type === 'calc') {
+      const row = el('div', 'calc-row');
+      if (typing()) {
         const input = el('input', 'calc');
-        input.type = 'text'; input.autocomplete = 'off'; input.inputMode = 'decimal'; input.setAttribute('aria-label', `第${n}题 答案`);
-        input.value = typeof draft[it.id] === 'string' ? draft[it.id] : '';
-        input.addEventListener('input', () => { draft[it.id] = input.value; save(); });
+        input.type = 'text'; input.autocomplete = 'off'; input.inputMode = 'decimal'; input.setAttribute('aria-label', `第${no}题 答案`);
+        input.value = typeof A[it.id] === 'string' ? A[it.id] : '';
+        input.addEventListener('input', () => { A[it.id] = input.value; save(); });
         row.append(el('span', '', '答：'), input);
         if (it.unit) row.append(el('span', 'unit', it.unit));
-        li.append(row);
+      } else {
+        row.append(inkSpot(it.id, 'calc', `第${no}题`, 'ink-area'));
+        if (it.unit) row.append(el('span', 'unit', '单位：' + it.unit + '（已写好，不用再写）'));
       }
-      if (it.type === 'short' || it.type === 'writing') {
-        if (it.requirement) li.append(el('p', 'instruction', it.requirement));
-        const t = el('textarea', 'long');
-        t.rows = it.type === 'writing' ? 10 : 3;
-        t.placeholder = it.type === 'writing' ? '可以写在纸上，交卷后对照提示给自己打分。' : '写下你的答案，交卷后对照参考答案自评。';
-        t.value = typeof draft[it.id] === 'string' ? draft[it.id] : '';
-        t.addEventListener('input', () => { draft[it.id] = t.value; save(); });
-        li.append(t);
-      }
-      nodes[it.id] = { li, it };
-      list.append(li);
+      li.append(row);
     }
-    s.append(list);
-    body.append(s);
+    if (it.type === 'short') {
+      if (it.requirement) li.append(el('p', 'instruction', it.requirement));
+      if (typing()) {
+        const t = el('textarea', 'long');
+        t.rows = 3; t.placeholder = '写下你的答案';
+        t.value = typeof A[it.id] === 'string' ? A[it.id] : '';
+        t.addEventListener('input', () => { A[it.id] = t.value; save(); });
+        li.append(t);
+      } else li.append(inkSpot(it.id, 'short', `第${no}题`, 'ink-area ink-tall'));
+    }
+    if (it.type === 'writing') {
+      if (it.requirement) li.append(el('p', 'instruction', it.requirement));
+      li.append(photoPicker(it));
+    }
+    nodes[it.id] = { li, it };
+    return li;
   }
+  function photoPicker(it) {
+    const wrap = el('div', 'photo-pick');
+    wrap.append(el('p', 'hint', CFG.subject === 'chinese' ? '在稿纸上写好，拍照上传（最多 3 张，按顺序）。老师会像批改作文一样用红笔批在原稿上。' : '在纸上写好，拍照上传（最多 3 张）。'));
+    const list = el('div', 'photo-list');
+    const input = el('input');
+    input.type = 'file'; input.accept = 'image/*'; input.multiple = true; input.hidden = true;
+    const add = el('button', 'secondary', '📷 拍照或选照片');
+    add.type = 'button';
+    add.addEventListener('click', () => input.click());
+    const show = () => {
+      list.replaceChildren();
+      (photos[it.id] || []).forEach((f, i) => {
+        const cell = el('div', 'photo-cell'), img = el('img');
+        img.src = URL.createObjectURL(f); img.alt = `第${i + 1}张`;
+        const x = el('button', 'photo-x', '×'); x.type = 'button'; x.setAttribute('aria-label', '删掉这张');
+        x.addEventListener('click', () => { photos[it.id].splice(i, 1); show(); });
+        cell.append(img, x); list.append(cell);
+      });
+      add.hidden = (photos[it.id] || []).length >= 3;
+    };
+    input.addEventListener('change', () => {
+      photos[it.id] = [...(photos[it.id] || []), ...input.files].slice(0, 3);
+      input.value = ''; show();
+    });
+    wrap.append(list, add, input);
+    show();
+    return wrap;
+  }
+
+  // ---------- tools ----------
+  const modeBtn = document.getElementById('paper-mode');
+  const syncMode = () => { if (modeBtn) modeBtn.textContent = typing() ? '✍️ 改回手写' : '⌨️ 改用键盘'; };
+  modeBtn?.addEventListener('click', () => { draft.mode = typing() ? 'ink' : 'type'; save(); syncMode(); render(); });
+  syncMode();
+  document.getElementById('paper-new')?.addEventListener('click', e => {
+    const started = Object.keys(draft.answers).length || Object.keys(draft.ink).length;
+    if (started && !confirm('换一套题的话，这套题写的答案会清空。确定换吗？')) e.preventDefault();
+    else try { localStorage.removeItem(KEY); } catch {}
+  });
+  render();
 
   // elapsed time (a hint, not a limit)
-  const clock = document.getElementById('paper-clock'), started = Date.now();
-  const tick = () => { const s = Math.floor((Date.now() - started) / 1000); clock.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
-  const timer = setInterval(tick, 1000);
+  const clock = document.getElementById('paper-clock'), started = Date.now() - (draft.elapsed || 0) * 1000;
+  setInterval(() => {
+    const s = Math.floor((Date.now() - started) / 1000);
+    clock.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    if (s % 15 === 0) { draft.elapsed = s; save(); }
+  }, 1000);
 
-  const post = async (url, data) => {
-    const t = await (await fetch('/api/csrf', { cache: 'no-store', credentials: 'same-origin' })).json();
-    const r = await fetch(url, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': t.csrf }, body: JSON.stringify(data) });
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok) throw Error(j.error || '网络不太好，请再试一次');
-    return j;
-  };
-  const show = v => (v === true ? '√' : v === false ? '×' : Array.isArray(v) ? v.map(x => (Array.isArray(x) ? x[0] : x)).join('；') : v == null ? '' : String(v));
-
-  let attempt = null;
-  function render(res) {
-    clearInterval(timer);
-    form.classList.add('graded');
-    form.querySelectorAll('input,textarea').forEach(x => { x.disabled = true; });
-    for (const r of res.items) {
-      const node = nodes[r.id];
-      if (!node) continue;
-      node.li.querySelector('.feedback')?.remove();
-      const fb = el('div', 'feedback');
-      node.li.classList.remove('right', 'wrong', 'self');
-      if (r.right === null) {
-        node.li.classList.add('self');
-        if (r.reference) fb.append(el('p', 'ref', (node.it.type === 'writing' ? '写作提示：' : '参考答案：') + r.reference));
-        if (r.points_hint) fb.append(el('p', 'ref', '评分要点：' + show(r.points_hint)));
-        const lab = el('label', 'self-score', '我给自己打 ');
-        const inp = el('input');
-        inp.type = 'number'; inp.min = '0'; inp.max = String(node.it.score); inp.step = '0.5'; inp.value = r.points || '';
-        inp.dataset.self = r.id;
-        lab.append(inp, document.createTextNode(` 分（满分 ${node.it.score}）`));
-        fb.append(lab);
-        if (node.it.type === 'writing' && CFG.subject === 'chinese' && CFG.essay) {
-          const a = el('a', 'text-button', '✍️ 去「作文批改」请老师帮我看看');
-          a.href = CFG.essay; fb.append(a);
-        }
-      } else {
-        node.li.classList.add(r.right ? 'right' : 'wrong');
-        fb.append(el('p', 'mark', r.right ? `✓ 答对了，得 ${+r.points.toFixed(1)} 分` : `✗ 得 ${+r.points.toFixed(1)} 分　正确答案：${show(r.answers || r.answer)}${node.it.unit && !r.right ? ' ' + node.it.unit : ''}`));
-      }
-      if (r.explanation) fb.append(el('p', 'explain', '解析：' + r.explanation));
-      node.li.append(fb);
-    }
-    const hasSelf = res.items.some(r => r.right === null);
-    resultBox.replaceChildren(
-      el('p', 'score', `${+res.score.toFixed(1)} 分`),
-      el('p', '', `满分 ${res.total} 分，其中自动判分 ${+res.auto.toFixed(1)} 分。${hasSelf ? '简答和作文请对照参考答案给自己打分，再点「保存自评」。' : ''}`),
-    );
-    const actions = el('div', 'actions');
-    if (hasSelf) {
-      const b = el('button', '', '保存自评');
-      b.type = 'button';
-      b.addEventListener('click', async () => {
-        const scores = {};
-        document.querySelectorAll('[data-self]').forEach(i => { if (i.value !== '') scores[i.dataset.self] = Math.max(0, Math.min(+i.max, +i.value)); });
-        b.disabled = true;
-        try { render(await post(CFG.self + attempt + '/self', { scores })); } catch (e) { alert(e.message); b.disabled = false; }
-      });
-      actions.append(b);
-    }
-    const again = el('button', 'secondary', '再做一次');
-    again.type = 'button';
-    again.addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch {} location.reload(); });
-    actions.append(again);
-    resultBox.append(actions);
-    resultBox.hidden = false;
-    document.getElementById('paper-submit')?.setAttribute('hidden', '');
-    resultBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // ---------- 交卷 ----------
+  const blob = c => new Promise(res => c.toBlob(res, 'image/png'));
+  function answered(it) {
+    const a = draft.answers[it.id];
+    if (it.type === 'choice' || it.type === 'judge') return a != null;
+    if (it.type === 'writing') return (photos[it.id] || []).length > 0;
+    if (typing()) return Array.isArray(a) ? a.some(x => x && x.trim()) : typeof a === 'string' && a.trim() !== '';
+    if (it.type === 'fill') return [...Array(it.blanks).keys()].some(k => draft.ink[`${it.id}:${k}`]?.length);
+    return !!draft.ink[it.id]?.length;
   }
-
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = document.getElementById('paper-submit');
     if (!btn) return;
-    const empty = Object.values(nodes).filter(({ it }) => ['choice', 'judge', 'fill', 'calc'].includes(it.type) && (draft[it.id] == null || draft[it.id] === '' || (Array.isArray(draft[it.id]) && !draft[it.id].some(Boolean)))).length;
+    const empty = Object.values(nodes).filter(({ it }) => !answered(it)).length;
     if (empty && !confirm(`还有 ${empty} 道题没有作答，确定交卷吗？`)) return;
-    btn.disabled = true; btn.textContent = '正在批改…';
+    btn.disabled = true; btn.textContent = '正在交卷…';
     try {
-      const res = await post(CFG.submit, { answers: draft });
-      attempt = res.attempt;
+      const fd = new FormData();
+      const answers = {};
+      for (const { it } of Object.values(nodes)) {
+        const a = draft.answers[it.id];
+        if (it.type === 'choice' || it.type === 'judge') { if (a != null) answers[it.id] = a; }
+        else if (typing() && it.type !== 'writing' && a != null) answers[it.id] = a;
+        if (!typing()) {
+          const names = it.type === 'fill' ? [...Array(it.blanks).keys()].map(k => `${it.id}:${k}`) : ['calc', 'short'].includes(it.type) ? [it.id] : [];
+          for (const name of names) if (draft.ink[name]?.length) fd.append('ink:' + name, await blob(picture(draft.ink[name])), name + '.png');
+        }
+        if (it.type === 'writing') for (const f of photos[it.id] || []) fd.append('photo:' + it.id, f, f.name || 'photo.jpg');
+      }
+      fd.append('answers', JSON.stringify(answers));
+      fd.append('draw', String(CFG.draw));
+      const t = await (await fetch('/api/csrf', { cache: 'no-store', credentials: 'same-origin' })).json();
+      const r = await fetch(CFG.submit, { method: 'POST', credentials: 'same-origin', headers: { 'X-CSRF-Token': t.csrf }, body: fd });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw Error(j.error || (r.status === 413 ? '照片太大了，请少传几张或重新拍' : '网络不太好，请再试一次'));
       try { localStorage.removeItem(KEY); } catch {}
-      render(res);
+      location.href = j.url;
     } catch (err) {
       alert(err.message);
-      btn.disabled = false; btn.textContent = '交卷，看看得分';
+      btn.disabled = false; btn.textContent = '交卷，请老师批改';
     }
   });
 })();

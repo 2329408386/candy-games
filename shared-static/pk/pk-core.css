@@ -353,3 +353,14 @@ button.pk-home { border: 0; background: transparent; padding: 0; }
 .pk-unit:first-child { flex-basis: 6rem; }
 .pk-unit[aria-pressed="true"] { background: var(--card); color: var(--ink); font-weight: 700; box-shadow: 0 2px 6px #30442a1a; }
 .pk-unit-note { font-size: 0.875rem; color: var(--green); margin: 0 0 1rem; }
+
+/* ‹ 返回 (start screen and game header) */
+.pk-nav { display: flex; gap: 0.5rem; align-items: center; }
+button.pk-back { border: 1px solid var(--line, #e5e7eb); background: var(--panel, #fff); padding: 0 1rem 0 0.75rem; color: var(--green); cursor: pointer; }
+.pk-back-arrow { font-size: 1.6rem; line-height: 1; margin-top: -0.15rem; }
+.pk-header .pk-back { flex: none; }
+@media (max-width: 640px) {
+  button.pk-back { padding: 0 0.75rem; }
+  .pk-header .pk-back-label { display: none; }
+}
+.pk-present .pk-header .pk-back { display: none; }

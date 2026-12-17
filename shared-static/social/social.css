@@ -259,3 +259,39 @@
 .header-bell:hover{color:var(--green-dark)}
 .menu-links .line-icon{width:20px;height:20px;color:var(--green-dark)}
 .menu-links button .line-icon{color:var(--muted)}
+
+/* 返回 at the left of the header on every page but the 学习首页 (core/templates/game_base.html) */
+.site-header{position:relative}
+.header-back{display:inline-flex;align-items:center;gap:2px;flex:none;min-height:40px;padding:6px 14px 6px 8px;margin-right:-8px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--green-dark);font-size:15px;font-weight:750;white-space:nowrap}
+.header-back svg{width:20px;height:20px;stroke-width:2.4}
+.header-back:hover{border-color:#cfdac6;background:#f1f5ee}
+.site-header>.brand{margin-right:auto}
+@media(max-width:600px){.header-back{min-height:38px;padding:6px 8px;margin-right:-4px}.header-back .label{display:none}}
+
+/* the term being learned, right of the header; it opens 选择年级 (core/templates/header_grade.html) */
+.header-grade{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:6px 12px 6px 14px;border:1px solid #cfe0c6;border-radius:999px;background:#eef5e9;color:var(--green-dark);font-size:14px;font-weight:800;white-space:nowrap;cursor:pointer;box-shadow:none}
+.header-grade:hover{background:#e2eedb;color:var(--green-dark)}
+.header-grade:disabled{cursor:default;opacity:1;padding-right:14px}
+.header-grade .caret{width:16px;height:16px;stroke-width:2.6}
+.header-grade .short{display:none}
+@media(max-width:600px){.header-grade{min-height:38px;padding:5px 8px 5px 11px;font-size:15px}.header-grade .full{display:none}.header-grade .short{display:inline}}
+
+/* the avatar says it opens a menu: three lines in a green badge at its corner (on a phone the name is hidden) */
+.header-avatar{position:relative}
+.menu-cue{display:none}
+@media(max-width:600px){
+.header-avatar{padding:2px 2px 2px 2px}
+.menu-cue{display:grid;place-items:center;position:absolute;right:-5px;bottom:-4px;width:19px;height:19px;border-radius:50%;background:var(--green);color:#fff;box-shadow:0 0 0 2px var(--paper,#faf7ef)}
+.menu-cue svg{width:12px;height:12px;stroke-width:3}
+}
+
+/* 选择年级 (core/templates/grade_dialog.html) */
+.grade-dialog{width:min(92vw,440px);border:0;border-radius:26px;padding:28px;box-shadow:0 30px 80px #0003}
+.grade-dialog::backdrop{background:#2a35304d}
+.grade-dialog h2{margin:0 0 6px}
+.grade-dialog p{color:var(--muted);margin:0 0 16px}
+.grade-dialog form{position:absolute;top:14px;right:14px;margin:0}
+.grade-choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grade-choices button{min-height:52px;border:1px solid var(--line);border-radius:16px;background:var(--white);color:var(--ink);font-size:17px;font-weight:700;cursor:pointer}
+.grade-choices button:hover{border-color:var(--green);background:var(--tint,#eef3e8);color:var(--ink)}
+.grade-choices button.on{border-color:var(--green);background:var(--green);color:#fff}

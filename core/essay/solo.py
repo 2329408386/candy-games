@@ -173,7 +173,7 @@ def register(app):
             "SELECT s.id,s.status,s.fail,s.title,s.created_at,a.title assignment_title,o.scope,o.trial,"
             "(SELECT coalesce(r.final,r.ai) FROM ess_reviews r WHERE r.submission_id=s.id) review"
             " FROM ess_solo o JOIN ess_submissions s ON s.id=o.submission_id JOIN ess_assignments a ON a.id=s.assignment_id"
-            " WHERE " + where + " ORDER BY s.id DESC LIMIT 50",
+            " WHERE " + where + " AND o.scope NOT LIKE 'paper:%' ORDER BY s.id DESC LIMIT 50",
             values,
         ).fetchall()
         return render_template(
@@ -247,7 +247,10 @@ def register(app):
             if final
             else None,
             label=fail[2] if fail else STUDENT_STATUS.get(sub["status"], ""),
-            back=url_for("solo_page", year=sub["grade"], term=int(sub["solo_scope"][-1])),
+            back=url_for("attempt_page", aid=int(sub["solo_scope"][6:]))
+            if sub["solo_scope"].startswith("paper:")
+            else url_for("solo_page", year=sub["grade"], term=int(sub["solo_scope"][-1])),
+            back_label="返回试卷" if sub["solo_scope"].startswith("paper:") else "返回作文批改",
         )
 
     @app.get("/api/essay/<int:sid>/state")
