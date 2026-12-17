@@ -1,0 +1,510 @@
+{
+ "id": "math-g6t1-rj-mid2",
+ "subject": "math",
+ "term": "g6-t1",
+ "edition": "rj",
+ "kind": "mid",
+ "set": 2,
+ "title": "六年级上册 期中测试卷（二）",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "在方格图上，点P(5,2)先向上平移3格，再向左平移4格，到达的位置是[0]。",
+     "answers": [
+      [
+       "(1,5)",
+       "1,5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "向上平移行数加3：2+3=5；向左平移列数减4：5-4=1。"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "7/10的倒数是[0]；[1]的倒数是1.5。",
+     "answers": [
+      [
+       "10/7",
+       "1又3/7"
+      ],
+      [
+       "2/3"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1.5=3/2，3/2的倒数是2/3，所以2/3的倒数是1.5。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "36的7/9是[0]；[1]的5/8是40。",
+     "answers": [
+      [
+       "28"
+      ],
+      [
+       "64"
+      ]
+     ],
+     "score": 2,
+     "explanation": "36×7/9=28；40÷5/8=64。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "2/5小时=[0]分；3/4平方米=[1]平方分米。",
+     "answers": [
+      [
+       "24"
+      ],
+      [
+       "75"
+      ]
+     ],
+     "score": 2,
+     "explanation": "60×2/5=24；100×3/4=75。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "在括号里填“>”“<”或“=”：5/7×9/10[0]5/7；5/7÷9/10[1]5/7。",
+     "answers": [
+      [
+       "<"
+      ],
+      [
+       ">"
+      ]
+     ],
+     "score": 2,
+     "explanation": "乘小于1的数积变小；除以小于1的数商变大。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "一批货物，大货车单独运10次运完，小货车单独运15次运完。两车各运一次，能运走这批货物的[0]。",
+     "answers": [
+      [
+       "1/6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1/10+1/15=3/30+2/30=1/6。"
+    },
+    {
+     "id": "1-7",
+     "type": "fill",
+     "text": "电视塔在体育馆北偏西25°方向3千米处，那么体育馆在电视塔[0]偏[1]25°方向3千米处。",
+     "answers": [
+      [
+       "南"
+      ],
+      [
+       "东"
+      ]
+     ],
+     "score": 2,
+     "explanation": "观测点交换，北变南，西变东，角度和距离不变。"
+    },
+    {
+     "id": "1-8",
+     "type": "fill",
+     "text": "一个数的5/6是10/9，这个数的3/4是[0]。",
+     "answers": [
+      [
+       "1"
+      ]
+     ],
+     "score": 2,
+     "explanation": "这个数：10/9÷5/6=4/3，4/3×3/4=1。"
+    },
+    {
+     "id": "1-9",
+     "type": "fill",
+     "text": "长方形ABCD的三个顶点是A(2,1)、B(7,1)、D(2,4)，顶点C的位置是[0]。",
+     "answers": [
+      [
+       "(7,4)",
+       "7,4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "C和B在同一列（第7列），和D在同一行（第4行）。"
+    },
+    {
+     "id": "1-10",
+     "type": "fill",
+     "text": "一桶油重15千克。如果用去2/3千克，还剩[0]千克；如果用去它的2/3，还剩[1]千克。",
+     "answers": [
+      [
+       "43/3",
+       "14又1/3"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "用去2/3千克：15-2/3=14又1/3（千克）；用去它的2/3：15×(1-2/3)=5（千克）。"
+    },
+    {
+     "id": "1-11",
+     "type": "fill",
+     "text": "a×4/3=b÷4/3（a、b都大于0），a[0]b（填“>”“<”或“=”）。",
+     "answers": [
+      [
+       "<"
+      ]
+     ],
+     "score": 2,
+     "explanation": "a×4/3比a大，b÷4/3=b×3/4比b小，它们相等，说明a<b。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "数对(3,6)和(6,3)表示的位置在同一行。",
+     "answer": false,
+     "score": 2,
+     "explanation": "第二个数表示行，一个在第6行，一个在第3行，不在同一行。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "一个数（0除外）乘真分数，积一定比这个数小。",
+     "answer": true,
+     "score": 2,
+     "explanation": "真分数小于1，一个数（0除外）乘小于1的数，积比这个数小。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "男生比女生少1/5，那么女生比男生多1/5。",
+     "answer": false,
+     "score": 2,
+     "explanation": "女生5份，男生4份，女生比男生多1份，是男生的1/4。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "5千克的1/5和1千克的1/5一样重。",
+     "answer": false,
+     "score": 2,
+     "explanation": "5千克的1/5是1千克，1千克的1/5是1/5千克，不一样重。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "0的倒数是0。",
+     "answer": false,
+     "score": 2,
+     "explanation": "0乘任何数都得0，不会得1，所以0没有倒数。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "从电影院看，商场在它的南偏西55°方向。从商场看，电影院在（　）方向。",
+     "options": [
+      "北偏东55°",
+      "北偏西55°",
+      "南偏东55°",
+      "北偏东35°"
+     ],
+     "answer": "北偏东55°",
+     "score": 2,
+     "explanation": "方向相反：南↔北，西↔东，角度不变。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "苹果树的棵数是梨树的7/8，梨树的棵数是苹果树的（　）。",
+     "options": [
+      "7/8",
+      "8/7",
+      "1/8",
+      "15/8"
+     ],
+     "answer": "8/7",
+     "score": 2,
+     "explanation": "梨树8份，苹果树7份，梨树是苹果树的8/7。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "一根钢管长1米，第一次截去1/3，第二次截去1/3米。两次截去的长度相比，（　）。",
+     "options": [
+      "第一次多",
+      "第二次多",
+      "一样多"
+     ],
+     "answer": "一样多",
+     "score": 2,
+     "explanation": "第一次截去1×1/3=1/3（米），第二次也是1/3米，一样多。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "下面各算式中，得数小于5/6的是（　）。",
+     "options": [
+      "5/6×7/6",
+      "5/6÷2/3",
+      "5/6×1",
+      "5/6×4/5"
+     ],
+     "answer": "5/6×4/5",
+     "score": 2,
+     "explanation": "乘小于1的数4/5，积比5/6小；其余的都不比5/6小。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "一本书120页，第一天读了全书的1/4，第二天读了剩下的1/3。第二天读了（　）页。",
+     "options": [
+      "30",
+      "40",
+      "10",
+      "50"
+     ],
+     "answer": "30",
+     "score": 2,
+     "explanation": "剩下：120×(1-1/4)=90（页），第二天读90×1/3=30（页）。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "口算每题1分，后4题每题4分；得数写成最简分数或整数。",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "5/12×8=",
+     "answers": [
+      "10/3",
+      "3又1/3"
+     ],
+     "score": 1,
+     "explanation": "8和12约分，得10/3。"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "8/9÷4=",
+     "answers": [
+      "2/9"
+     ],
+     "score": 1,
+     "explanation": "8/9×1/4=2/9。"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "15/16×4/25=",
+     "answers": [
+      "3/20"
+     ],
+     "score": 1,
+     "explanation": "约分后得3/20。"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "2÷6/7=",
+     "answers": [
+      "7/3",
+      "2又1/3"
+     ],
+     "score": 1,
+     "explanation": "2×7/6=7/3。"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "0.75×8/15=",
+     "answers": [
+      "2/5",
+      "0.4"
+     ],
+     "score": 1,
+     "explanation": "0.75=3/4，3/4×8/15=2/5。"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "14/15÷7/10=",
+     "answers": [
+      "4/3",
+      "1又1/3"
+     ],
+     "score": 1,
+     "explanation": "14/15×10/7=4/3。"
+    },
+    {
+     "id": "4-7",
+     "type": "calc",
+     "prompt": "(3/4+5/6)×12（用简便方法，写出最后得数）",
+     "answers": [
+      "19"
+     ],
+     "score": 4,
+     "explanation": "用乘法分配律：3/4×12+5/6×12=9+10=19。"
+    },
+    {
+     "id": "4-8",
+     "type": "calc",
+     "prompt": "5/8÷(1/2+1/4)（写出最后得数）",
+     "answers": [
+      "5/6"
+     ],
+     "score": 4,
+     "explanation": "先算括号：1/2+1/4=3/4，5/8÷3/4=5/6。"
+    },
+    {
+     "id": "4-9",
+     "type": "calc",
+     "prompt": "解方程：x-1/3x=18，x=",
+     "answers": [
+      "27"
+     ],
+     "score": 4,
+     "explanation": "2/3x=18，x=18÷2/3=27。"
+    },
+    {
+     "id": "4-10",
+     "type": "calc",
+     "prompt": "解方程：x÷3/7=14/9，x=",
+     "answers": [
+      "2/3"
+     ],
+     "score": 4,
+     "explanation": "x=14/9×3/7=2/3。"
+    }
+   ]
+  },
+  {
+   "title": "五、操作",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "text": "看图填空：邮局在学校[0]偏[1][2]°方向[3]米处；体育馆在学校[4]偏[5][6]°方向[7]米处。",
+     "answers": [
+      [
+       "北"
+      ],
+      [
+       "东"
+      ],
+      [
+       "30"
+      ],
+      [
+       "400"
+      ],
+      [
+       "南"
+      ],
+      [
+       "西"
+      ],
+      [
+       "50"
+      ],
+      [
+       "300"
+      ]
+     ],
+     "score": 8,
+     "explanation": "从北（南）方向线量起看偏向哪边多少度；数段数，每段100米：邮局4段，体育馆3段。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 324\" width=\"300\" height=\"324\"><line x1=\"150\" y1=\"18\" x2=\"150\" y2=\"282\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"18\" y1=\"150\" x2=\"282\" y2=\"150\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polygon points=\"150,8 144,22 156,22\" fill=\"#333\"/><text x=\"166\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">北</text><line x1=\"150\" y1=\"150\" x2=\"210.0\" y2=\"46.1\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"169.3\" y1=\"126.5\" x2=\"160.7\" y2=\"121.5\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"184.3\" y1=\"100.5\" x2=\"175.7\" y2=\"95.5\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"199.3\" y1=\"74.6\" x2=\"190.7\" y2=\"69.6\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"210.0\" cy=\"46.1\" r=\"5\" fill=\"#d9480f\"/><text x=\"220\" y=\"33.8\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">邮局</text><path d=\"M150,120 A30,30 0 0 1 165.0,124.0\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"161.9\" y=\"110.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">30°</text><line x1=\"150\" y1=\"150\" x2=\"81.1\" y2=\"207.9\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"123.8\" y1=\"165.5\" x2=\"130.2\" y2=\"173.1\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><line x1=\"100.8\" y1=\"184.7\" x2=\"107.3\" y2=\"192.4\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><circle cx=\"81.1\" cy=\"207.9\" r=\"5\" fill=\"#d9480f\"/><text x=\"65.7\" y=\"225.7\" font-size=\"15\" text-anchor=\"middle\" fill=\"#d9480f\" font-weight=\"bold\" font-family=\"sans-serif\">体育馆</text><path d=\"M150,180 A30,30 0 0 1 127.0,169.3\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"130.6\" y=\"196.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">50°</text><circle cx=\"150\" cy=\"150\" r=\"4\" fill=\"#222\"/><text x=\"158\" y=\"170\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-weight=\"bold\" font-family=\"sans-serif\">学校</text><line x1=\"20\" y1=\"308\" x2=\"50\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"304\" x2=\"20\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"308\" x2=\"80\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"50\" y1=\"304\" x2=\"50\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"308\" x2=\"110\" y2=\"308\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"80\" y1=\"304\" x2=\"80\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"304\" x2=\"110\" y2=\"312\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"118\" y=\"313\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\" font-weight=\"normal\" font-family=\"sans-serif\">每段表示 100米</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "一辆汽车每小时行驶60千米，5/6小时行驶多少千米？",
+     "answers": [
+      "50"
+     ],
+     "score": 5,
+     "explanation": "60×5/6=50（千米）。",
+     "unit": "千米"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "小林的体重是36千克，正好是爸爸体重的9/20。爸爸的体重是多少千克？",
+     "answers": [
+      "80"
+     ],
+     "score": 5,
+     "explanation": "爸爸的体重是单位“1”：36÷9/20=80（千克）。",
+     "unit": "千克"
+    },
+    {
+     "id": "6-3",
+     "type": "calc",
+     "prompt": "一批大米，第一天卖出了2/7，第二天卖出了3/7，还剩60千克。这批大米原有多少千克？",
+     "answers": [
+      "210"
+     ],
+     "score": 6,
+     "explanation": "还剩的占1-2/7-3/7=2/7：60÷2/7=210（千克）。",
+     "unit": "千克"
+    },
+    {
+     "id": "6-4",
+     "type": "calc",
+     "prompt": "一项工程，甲队单独做15天完成。甲队先做了5天，剩下的由乙队做了8天正好完成。乙队单独做这项工程要多少天？",
+     "answers": [
+      "12"
+     ],
+     "score": 6,
+     "explanation": "甲队5天做了5/15=1/3，剩下2/3由乙队8天做完，乙队每天做2/3÷8=1/12，单独做要1÷1/12=12（天）。",
+     "unit": "天"
+    },
+    {
+     "id": "6-5",
+     "type": "calc",
+     "prompt": "一艘小船从码头出发，向南偏东20°方向航行，每小时行15千米，航行4/5小时后离码头多少千米？",
+     "answers": [
+      "12"
+     ],
+     "score": 4,
+     "explanation": "15×4/5=12（千米）。",
+     "unit": "千米"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目按人教版数学六年级上册知识点自编，非教材或练习册原题；情境、人物、数据都是虚构的。",
+   "期中卷考第一单元确定位置、第二单元分数乘法、第三单元分数除法。"
+  ],
+  "sources": [
+   "NAS 原始物料/数学/六年级上册/26秋六年级上册数学重点知识必备课课贴《人教版》.pdf（新教材各单元知识点）",
+   "仓库 sites/math/units.json（rj g6-t1 单元顺序）与对应游戏题库 sites/math/banks/*.json"
+  ]
+ }
+}

@@ -1,0 +1,471 @@
+{
+ "id": "math-g4t1-bsd-final2",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "bsd",
+ "kind": "final",
+ "set": 2,
+ "title": "四年级上册 期末测试卷（二）",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "600708000 读作[0]。",
+     "answers": [
+      [
+       "六亿零七十万八千"
+      ]
+     ],
+     "score": 2,
+     "explanation": "分级 6 | 0070 | 8000：六亿，万级开头有 0 读“零七十万”，个级读八千。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "一个数由 4 个亿和 9 个万组成，这个数写作[0]。",
+     "answers": [
+      [
+       "400090000"
+      ]
+     ],
+     "score": 2,
+     "explanation": "亿位写 4，万位写 9，其他数位写 0：400090000。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "把一个周角平均分成 3 份，每份是[0]°。",
+     "answers": [
+      [
+       "120"
+      ]
+     ],
+     "score": 2,
+     "explanation": "周角 360°，360°÷3＝120°。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "135×40 的积是[0]，积的末尾有[1]个 0。",
+     "answers": [
+      [
+       "5400"
+      ],
+      [
+       "2",
+       "两",
+       "二"
+      ]
+     ],
+     "score": 2,
+     "explanation": "135×4＝540，再添 1 个 0：5400，末尾有 2 个 0。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "45×98＝45×100－45×[0]",
+     "answers": [
+      [
+       "2"
+      ]
+     ],
+     "score": 2,
+     "explanation": "98＝100－2，所以 45×98＝45×100－45×2。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "在教室里，小华坐在第 3 列第 6 行，用数对表示是 ([0],[1])。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "数对先写列，再写行：(3,6)。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "640÷□0，要使商是两位数，□ 里最大填[0]。",
+     "answers": [
+      [
+       "6",
+       "六"
+      ]
+     ],
+     "score": 2,
+     "explanation": "640÷60＝10……40，商是两位数；640÷70＝9……10，商是一位数。所以 □ 里最大填 6。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "答对一题得 5 分，记作 ＋5 分；答错一题扣 3 分，记作[0]分。",
+     "answers": [
+      [
+       "−3",
+       "-3"
+      ]
+     ],
+     "score": 2,
+     "explanation": "得分用正数表示，扣分用负数表示：−3 分。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "一个骰子的六个面上分别写着 1、1、1、2、2、3，掷一次，掷出[0]的可能性最大。",
+     "answers": [
+      [
+       "1",
+       "一"
+      ]
+     ],
+     "score": 2,
+     "explanation": "写 1 的面有 3 个，最多，所以掷出 1 的可能性最大。",
+     "id": "1-9"
+    },
+    {
+     "type": "fill",
+     "text": "□÷36＝18……△，△ 最大是[0]，这时 □ 是[1]。",
+     "answers": [
+      [
+       "35"
+      ],
+      [
+       "683"
+      ]
+     ],
+     "score": 2,
+     "explanation": "余数比除数小，最大是 35；□＝18×36＋35＝683。",
+     "id": "1-10"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "1000 个一百万是十亿。",
+     "answer": true,
+     "score": 2,
+     "explanation": "一百万×1000＝1000000000，就是十亿。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "角的两条边越长，角就越大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "角的大小看两条边张开的大小，和边的长短无关。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "从学校向南走 300 米到书店，那么从书店向北走 300 米就回到学校。",
+     "answer": true,
+     "score": 2,
+     "explanation": "方向相反，距离相同：南的相反方向是北。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "0℃ 表示没有温度。",
+     "answer": false,
+     "score": 2,
+     "explanation": "0℃ 是一个确定的温度，是零上和零下的分界，不是没有温度。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "被除数和除数同时乘 10，商也乘 10。",
+     "answer": false,
+     "score": 2,
+     "explanation": "被除数和除数同时乘相同的数（0 除外），商不变。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "在 5 的后面添上（　）个 0，就是五亿。",
+     "options": [
+      "6",
+      "8",
+      "9"
+     ],
+     "answer": "8",
+     "score": 2,
+     "explanation": "五亿写作 500000000，5 后面有 8 个 0。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的角中，是钝角的是（　）。",
+     "options": [
+      "89°",
+      "90°",
+      "145°",
+      "180°"
+     ],
+     "answer": "145°",
+     "score": 2,
+     "explanation": "钝角大于 90° 小于 180°：89° 是锐角，90° 是直角，180° 是平角，145° 是钝角。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "28×□05 的积大约是 9000，□ 里应填（　）。",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "score": 2,
+     "explanation": "28 看作 30，30×300＝9000，所以 □05 应接近 300，填 3（28×305＝8540）。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面算式中，与 36×98 结果相等的是（　）。",
+     "options": [
+      "36×100－36×2",
+      "36×100－2",
+      "36×100＋36×2"
+     ],
+     "answer": "36×100－36×2",
+     "score": 2,
+     "explanation": "98＝100－2，100 和 2 都要乘 36：36×100－36×2。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面各数中，在数轴上离 0 最近的是（　）。",
+     "options": [
+      "−1",
+      "3",
+      "−4",
+      "2"
+     ],
+     "answer": "−1",
+     "score": 2,
+     "explanation": "−1 离 0 有 1 个单位长度，3 有 3 个，−4 有 4 个，2 有 2 个，−1 最近。",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个转盘平均分成 8 份，5 份涂红色，2 份涂蓝色，1 份涂黄色。转动转盘，指针停在（　）区域的可能性最小。",
+     "options": [
+      "红色",
+      "蓝色",
+      "黄色"
+     ],
+     "answer": "黄色",
+     "score": 2,
+     "explanation": "黄色只占 1 份，最少，所以停在黄色区域的可能性最小。",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数：720÷90＝[0]　35×20＝[1]　960÷30＝[2]　150×40＝[3]",
+     "answers": [
+      [
+       "8"
+      ],
+      [
+       "700"
+      ],
+      [
+       "32"
+      ],
+      [
+       "6000"
+      ]
+     ],
+     "score": 4,
+     "explanation": "720÷90 想 72÷9＝8；960÷30 想 96÷3＝32；35×2＝70 添 1 个 0；15×4＝60 添 2 个 0。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：418×26＝",
+     "answers": [
+      "10868"
+     ],
+     "score": 3,
+     "explanation": "418×6＝2508，418×20＝8360，2508＋8360＝10868。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：607×34＝",
+     "answers": [
+      "20638"
+     ],
+     "score": 3,
+     "explanation": "607×4＝2428，607×30＝18210，2428＋18210＝20638。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：702÷27＝",
+     "answers": [
+      "26"
+     ],
+     "score": 3,
+     "explanation": "27 看作 30 试商：70 里面有 2 个 27，余 16；162 里面有 6 个 27。商 26。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：589÷26＝",
+     "answers": [
+      "22……17",
+      "22...17",
+      "22余17"
+     ],
+     "score": 3,
+     "explanation": "58 里面有 2 个 26，余 6；69 里面有 2 个 26（52），余 17。商 22 余 17。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：125×56＝",
+     "answers": [
+      "7000"
+     ],
+     "score": 4,
+     "explanation": "56＝8×7：125×8×7＝1000×7＝7000。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：201×15＝",
+     "answers": [
+      "3015"
+     ],
+     "score": 4,
+     "explanation": "(200＋1)×15＝3000＋15＝3015。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、看图解答",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "温度计显示的温度是（　）。",
+     "options": [
+      "−8℃",
+      "8℃",
+      "−12℃"
+     ],
+     "answer": "−8℃",
+     "score": 4,
+     "explanation": "液柱顶端在 0 下面，从 −5 再往下数 3 小格，是零下 8℃：−8℃。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 330\" width=\"160\" height=\"330\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"72\" y=\"12\" width=\"16\" height=\"276\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"302\" r=\"16\" fill=\"#e74c3c\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"76\" y=\"254\" width=\"8\" height=\"34\" fill=\"#e74c3c\" stroke=\"none\"/><line x1=\"88\" y1=\"280\" x2=\"102\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"285\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">−10</text><line x1=\"88\" y1=\"267\" x2=\"95\" y2=\"267\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"254\" x2=\"95\" y2=\"254\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"241\" x2=\"95\" y2=\"241\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"228\" x2=\"95\" y2=\"228\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"215\" x2=\"102\" y2=\"215\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"220\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">−5</text><line x1=\"88\" y1=\"202\" x2=\"95\" y2=\"202\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"189\" x2=\"95\" y2=\"189\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"176\" x2=\"95\" y2=\"176\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"163\" x2=\"95\" y2=\"163\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"150\" x2=\"102\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"155\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">0</text><line x1=\"88\" y1=\"137\" x2=\"95\" y2=\"137\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"124\" x2=\"95\" y2=\"124\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"111\" x2=\"95\" y2=\"111\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"98\" x2=\"95\" y2=\"98\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"85\" x2=\"102\" y2=\"85\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">5</text><line x1=\"88\" y1=\"72\" x2=\"95\" y2=\"72\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"59\" x2=\"95\" y2=\"59\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"46\" x2=\"95\" y2=\"46\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"33\" x2=\"95\" y2=\"33\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"20\" x2=\"102\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"25\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">10</text><text x=\"110\" y=\"10\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">℃</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "如图，两条直线相交，∠1＝65°，∠2 是多少度？",
+     "answers": [
+      "115"
+     ],
+     "score": 4,
+     "explanation": "∠1 和 ∠2 合成一个平角：180°－65°＝115°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"160\" y1=\"100\" x2=\"300\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"160\" y1=\"100\" x2=\"20\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"160\" y1=\"100\" x2=\"202.3\" y2=\"9.4\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"160\" y1=\"100\" x2=\"117.7\" y2=\"190.6\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M186,100 A26,26 0 0,0 171,76.4\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"202.2\" y=\"78.1\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠1</text><path d=\"M173.5,71 A32,32 0 0,0 128,100\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"131\" y=\"59.5\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠2</text><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"#333\"/></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "果园收了 936 千克葡萄，每 26 千克装一箱，可以装多少箱？",
+     "answers": [
+      "36"
+     ],
+     "score": 5,
+     "explanation": "936÷26＝36（箱）。",
+     "unit": "箱",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一架飞机的速度是 820 千米/时，飞行 12 小时，一共飞行多少千米？",
+     "answers": [
+      "9840"
+     ],
+     "score": 5,
+     "explanation": "路程＝速度×时间：820×12＝9840（千米）。",
+     "unit": "千米",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "南极某天的最低气温是 −35℃，最高气温是 −18℃。这天的最高气温比最低气温高多少摄氏度？",
+     "answers": [
+      "17"
+     ],
+     "score": 5,
+     "explanation": "在数轴上从 −35 数到 −18，相差 35－18＝17 个单位长度：高 17℃。",
+     "unit": "℃",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "425 名同学去春游，每辆客车有 52 个座位。至少要租多少辆客车？",
+     "answers": [
+      "9"
+     ],
+     "score": 5,
+     "explanation": "425÷52＝8（辆）……9（人），剩下的 9 人还要 1 辆车：8＋1＝9（辆）。",
+     "unit": "辆",
+     "id": "6-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "学校买 12 个足球和 12 个排球，足球每个 85 元，排球每个 65 元。一共要付多少元？",
+     "answers": [
+      "1800"
+     ],
+     "score": 6,
+     "explanation": "(85＋65)×12＝150×12＝1800（元）。",
+     "unit": "元",
+     "id": "6-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册八个单元：认识更大的数、线与角、乘法、运算律、方向与位置、除法、生活中的负数、可能性。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ }
+}

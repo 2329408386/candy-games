@@ -1,8 +1,9 @@
 """测试 papers: sites/<subject>/papers/<term>[/<edition>]/<id>.json (format and checks: tools/papers.py).
 
-/papers/<id> (Chinese app) gives an account holding the paper's subject and term a fresh draw of it every time
-(core/paper_bank.py: each section filled from a small bank), kept in paper_draws so a reload shows the same items. The
-page gets the items without answers. Choice and judge are clicked; 填空, 计算 and 简答 are written by hand on the screen
+Papers are fixed: every term has one paper per unit, three 期中 papers and five 期末 papers (`set` 1-3 / 1-5), each with
+its own questions. /papers/<id> (Chinese app) shows an account holding the paper's subject and term a copy of it kept in
+paper_draws (core/paper_bank.py), so an attempt is marked against exactly what was shown. The page gets the items
+without answers. Choice and judge are clicked; 填空, 计算 and 简答 are written by hand on the screen
 (or typed, if the student switches to the keyboard); 写作 is written on paper and photographed.
 
 /api/papers/<id>/submit takes the answers (multipart: JSON "answers", a PNG per handwritten answer "ink:<item>" or
@@ -11,10 +12,10 @@ graded at once; when nothing else is left the attempt is done. Otherwise it is '
 (core/paper_grading.py) reads the handwriting, grades 简答 and English writing with a model, waits for a Chinese 写作
 graded as an essay (core/essay/solo.py, scope "paper"), and writes the red-pen marks. /papers/attempts/<id> shows the
 marked paper (polling while it is graded); ?print=1 is the same for printing or saving as PDF (导出试卷).
-?print=paper / ?print=answers print the draw blank or with its key. Pages speak of 老师 marking, never "AI".
+?print=paper / ?print=answers print the paper blank or with its key. Pages speak of 老师 marking, never "AI".
 """
 
-import io, json, random, re, shutil, time, unicodedata
+import io, json, re, shutil, time, unicodedata
 from fractions import Fraction
 from pathlib import Path
 from flask import abort, jsonify, redirect, render_template, request, send_file, url_for
@@ -63,7 +64,7 @@ def unit_key(unit):
 def label(paper):
     if paper["kind"] == "unit":
         return paper.get("unitName") or f"第{paper['unit']}单元"
-    return KIND_NAMES[paper["kind"]].replace("卷", "")
+    return KIND_NAMES[paper["kind"]].replace("卷", "") + f"（{'一二三四五'[paper.get('set', 1) - 1]}）"
 
 
 def title_of(paper):
@@ -104,7 +105,7 @@ def for_term(grade, acct, edition):
             }
         )
     for papers in out.values():
-        papers.sort(key=lambda x: (KIND_ORDER[x["kind"]], unit_key(all_papers()[x["id"]].get("unit"))))
+        papers.sort(key=lambda x: (KIND_ORDER[x["kind"]], unit_key(all_papers()[x["id"]].get("unit")), all_papers()[x["id"]].get("set", 1)))
     return out
 
 
@@ -185,7 +186,7 @@ def strip_unit(text, unit):
 
 # ---- draws ----
 def new_draw(acct, paper):
-    body = paper_bank.draw(paper, all_papers(), random.Random())
+    body = paper_bank.draw(paper)
     cur = db().execute(
         "INSERT INTO paper_draws(account_id,paper_id,body,created_at) VALUES(?,?,?,?)",
         (acct["id"] if acct else 0, paper["id"], json.dumps(body, ensure_ascii=False), int(time.time())),
@@ -430,10 +431,7 @@ def register(app):
         acct = accounts.current_account()
         if not allowed(paper, acct):
             return render_template("denied.html"), 403
-        fresh = request.args.get("new") == "1"
-        draw_id, body = current_draw(acct, paper, fresh=fresh)
-        if fresh:
-            return redirect(url_for("paper_page", pid=pid))
+        draw_id, body = current_draw(acct, paper)
         mode = request.args.get("print")
         shown = dict(paper, title=title_of(paper), sections=body["sections"])
         if mode in ("paper", "answers"):

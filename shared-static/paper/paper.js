@@ -243,11 +243,6 @@
   const syncMode = () => { if (modeBtn) modeBtn.textContent = typing() ? '✍️ 改回手写' : '⌨️ 改用键盘'; };
   modeBtn?.addEventListener('click', () => { draft.mode = typing() ? 'ink' : 'type'; save(); syncMode(); render(); });
   syncMode();
-  document.getElementById('paper-new')?.addEventListener('click', e => {
-    const started = Object.keys(draft.answers).length || Object.keys(draft.ink).length;
-    if (started && !confirm('换一套题的话，这套题写的答案会清空。确定换吗？')) e.preventDefault();
-    else try { localStorage.removeItem(KEY); } catch {}
-  });
   render();
 
   // elapsed time (a hint, not a limit)

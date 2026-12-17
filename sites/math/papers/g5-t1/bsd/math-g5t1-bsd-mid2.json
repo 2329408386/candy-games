@@ -1,0 +1,509 @@
+{
+ "id": "math-g5t1-bsd-mid2",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "bsd",
+ "kind": "mid",
+ "set": 2,
+ "unit": null,
+ "title": "五年级上册 期中测试卷（二）",
+ "unitName": null,
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1.1",
+     "type": "fill",
+     "text": "计算 9.12÷0.24 时，要把被除数和除数同时扩大到原来的[0]倍，商是[1]。",
+     "answers": [
+      [
+       "100"
+      ],
+      [
+       "38"
+      ]
+     ],
+     "explanation": "除数 0.24 是两位小数，被除数和除数同时乘 100，变成 912÷24＝38。",
+     "score": 2
+    },
+    {
+     "id": "1.2",
+     "type": "fill",
+     "text": "5÷12 的商是 0.41666…，它的循环节是[0]，保留两位小数约是[1]。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "0.42"
+      ]
+     ],
+     "explanation": "从千分位起 6 一直重复，循环节是 6；看千分位 6，向百分位进 1，约是 0.42。",
+     "score": 2
+    },
+    {
+     "id": "1.3",
+     "type": "fill",
+     "text": "一个数的最小倍数是 28，这个数的因数共有[0]个。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "explanation": "这个数就是 28，因数有 1、2、4、7、14、28，共 6 个。",
+     "score": 2
+    },
+    {
+     "id": "1.4",
+     "type": "fill",
+     "text": "既是 3 的倍数又是 5 的倍数的最大两位数是[0]。",
+     "answers": [
+      [
+       "90"
+      ]
+     ],
+     "explanation": "个位是 0 或 5，并且各位数字之和是 3 的倍数：99、98…往下找，最大是 90。",
+     "score": 2
+    },
+    {
+     "id": "1.5",
+     "type": "fill",
+     "text": "两个质数的积是 34，这两个质数是[0]和[1]（先填较小的）。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "17"
+      ]
+     ],
+     "explanation": "34＝2×17，2 和 17 都是质数。",
+     "score": 2
+    },
+    {
+     "id": "1.6",
+     "type": "fill",
+     "text": "等边三角形有[0]条对称轴；一个图形向右平移 6 格后，它的形状和大小[1]（填“变”或“不变”）。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "不变"
+      ]
+     ],
+     "explanation": "等边三角形沿每条边上的高对折都能重合，有 3 条对称轴；平移只改变位置，形状和大小不变。",
+     "score": 2
+    },
+    {
+     "id": "1.7",
+     "type": "fill",
+     "text": "a÷0.125＝a×[0]（a 不为 0）。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "explanation": "1÷0.125＝8，所以除以 0.125 相当于乘 8。",
+     "score": 2
+    },
+    {
+     "id": "1.8",
+     "type": "fill",
+     "text": "一个三位小数四舍五入到百分位是 2.40，这个三位小数最大是[0]，最小是[1]。",
+     "answers": [
+      [
+       "2.404"
+      ],
+      [
+       "2.395"
+      ]
+     ],
+     "explanation": "四舍：2.400～2.404 都约是 2.40；五入：2.395～2.399 也约是 2.40。最大 2.404，最小 2.395。",
+     "score": 2
+    },
+    {
+     "id": "1.9",
+     "type": "fill",
+     "text": "一台织布机 1.5 小时织布 31.5 米，平均每小时织布[0]米。",
+     "answers": [
+      [
+       "21"
+      ]
+     ],
+     "explanation": "31.5÷1.5＝21（米）。",
+     "score": 2
+    },
+    {
+     "id": "1.10",
+     "type": "fill",
+     "text": "30 以内的质数一共有[0]个。",
+     "answers": [
+      [
+       "10"
+      ]
+     ],
+     "explanation": "30 以内的质数有 2、3、5、7、11、13、17、19、23、29，共 10 个。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2.1",
+     "type": "judge",
+     "prompt": "0.6÷0.06 的商是 10。",
+     "answer": true,
+     "explanation": "被除数和除数同时乘 100，变成 60÷6＝10。",
+     "score": 2
+    },
+    {
+     "id": "2.2",
+     "type": "judge",
+     "prompt": "无限小数一定是循环小数。",
+     "answer": false,
+     "explanation": "有的无限小数不循环，比如 0.1010010001…，数字没有依次重复出现。",
+     "score": 2
+    },
+    {
+     "id": "2.3",
+     "type": "judge",
+     "prompt": "一个非零自然数的因数中，最小的是 1，最大的是它本身。",
+     "answer": true,
+     "explanation": "1 是每个非零自然数的因数，一个数最大的因数就是它本身。",
+     "score": 2
+    },
+    {
+     "id": "2.4",
+     "type": "judge",
+     "prompt": "两个合数的和一定是合数。",
+     "answer": false,
+     "explanation": "4 和 9 都是合数，4＋9＝13，13 是质数。",
+     "score": 2
+    },
+    {
+     "id": "2.5",
+     "type": "judge",
+     "prompt": "电风扇叶片的转动是平移现象。",
+     "answer": false,
+     "explanation": "叶片绕着中心转动，是旋转，不是平移。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3.1",
+     "type": "choice",
+     "prompt": "下列算式中，商小于被除数的是（　）。",
+     "options": [
+      "4.2÷0.7",
+      "4.2÷1.4",
+      "4.2÷0.6",
+      "4.2÷0.35"
+     ],
+     "answer": "4.2÷1.4",
+     "explanation": "被除数不是 0 时，除数大于 1，商小于被除数；只有 1.4 大于 1，4.2÷1.4＝3。",
+     "score": 2
+    },
+    {
+     "id": "3.2",
+     "type": "choice",
+     "prompt": "两位数 5□ 既是 2 的倍数又是 3 的倍数，□里可以填的数有（　）个。",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+     ],
+     "answer": "1",
+     "explanation": "个位要是偶数，5＋□ 要是 3 的倍数：□ 可以是 1、4、7，其中只有 4 是偶数，只有 54 一个。",
+     "score": 2
+    },
+    {
+     "id": "3.3",
+     "type": "choice",
+     "prompt": "下面图形中，对称轴最少的是（　）。",
+     "options": [
+      "长方形",
+      "等腰梯形",
+      "正方形",
+      "等边三角形"
+     ],
+     "answer": "等腰梯形",
+     "explanation": "长方形 2 条，等腰梯形 1 条，正方形 4 条，等边三角形 3 条。",
+     "score": 2
+    },
+    {
+     "id": "3.4",
+     "type": "choice",
+     "prompt": "做一套衣服用布 2.3 米，36 米布最多能做（　）套。",
+     "options": [
+      "15",
+      "16",
+      "15.6",
+      "14"
+     ],
+     "answer": "15",
+     "explanation": "36÷2.3≈15.65，剩下的布不够做 1 套，用去尾法，最多 15 套。",
+     "score": 2
+    },
+    {
+     "id": "3.5",
+     "type": "choice",
+     "prompt": "一个奇数和一个偶数的和一定是（　）。",
+     "options": [
+      "奇数",
+      "偶数",
+      "质数",
+      "合数"
+     ],
+     "answer": "奇数",
+     "explanation": "奇数＋偶数＝奇数，比如 3＋4＝7，5＋4＝9；和可能是质数也可能是合数。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "四、直接写出得数",
+   "items": [
+    {
+     "id": "4.1",
+     "type": "calc",
+     "prompt": "2.4÷8",
+     "answers": [
+      "0.3"
+     ],
+     "explanation": "24÷8＝3，2.4÷8＝0.3。",
+     "score": 1
+    },
+    {
+     "id": "4.2",
+     "type": "calc",
+     "prompt": "7.2÷0.8",
+     "answers": [
+      "9"
+     ],
+     "explanation": "72÷8＝9。",
+     "score": 1
+    },
+    {
+     "id": "4.3",
+     "type": "calc",
+     "prompt": "0.36÷0.12",
+     "answers": [
+      "3"
+     ],
+     "explanation": "36÷12＝3。",
+     "score": 1
+    },
+    {
+     "id": "4.4",
+     "type": "calc",
+     "prompt": "6÷1.5",
+     "answers": [
+      "4"
+     ],
+     "explanation": "60÷15＝4。",
+     "score": 1
+    },
+    {
+     "id": "4.5",
+     "type": "calc",
+     "prompt": "5.6÷0.07",
+     "answers": [
+      "80"
+     ],
+     "explanation": "560÷7＝80。",
+     "score": 1
+    },
+    {
+     "id": "4.6",
+     "type": "calc",
+     "prompt": "0.25÷5",
+     "answers": [
+      "0.05"
+     ],
+     "explanation": "25÷5＝5，0.25÷5＝0.05。",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "title": "五、列竖式计算",
+   "items": [
+    {
+     "id": "5.1",
+     "type": "calc",
+     "prompt": "52.8÷24",
+     "answers": [
+      "2.2"
+     ],
+     "explanation": "商的小数点和被除数的小数点对齐：52.8÷24＝2.2。",
+     "score": 3
+    },
+    {
+     "id": "5.2",
+     "type": "calc",
+     "prompt": "1.38÷0.023",
+     "answers": [
+      "60"
+     ],
+     "explanation": "除数和被除数同时扩大到原来的 1000 倍：1380÷23＝60。",
+     "score": 3
+    },
+    {
+     "id": "5.3",
+     "type": "calc",
+     "prompt": "8.3÷0.7≈（得数保留一位小数）",
+     "answers": [
+      "11.9"
+     ],
+     "explanation": "83÷7＝11.85…，除到百分位，四舍五入约是 11.9。",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "六、脱式计算",
+   "items": [
+    {
+     "id": "6.1",
+     "type": "calc",
+     "prompt": "9.6÷1.2+2.7",
+     "answers": [
+      "10.7"
+     ],
+     "explanation": "先算除法 9.6÷1.2＝8，再算 8＋2.7＝10.7。",
+     "score": 3
+    },
+    {
+     "id": "6.2",
+     "type": "calc",
+     "prompt": "(5.2-1.6)÷0.45",
+     "answers": [
+      "8"
+     ],
+     "explanation": "先算括号里 5.2－1.6＝3.6，再算 3.6÷0.45＝8。",
+     "score": 3
+    },
+    {
+     "id": "6.3",
+     "type": "calc",
+     "prompt": "6.3÷0.9÷0.5",
+     "answers": [
+      "14"
+     ],
+     "explanation": "从左往右：6.3÷0.9＝7，7÷0.5＝14。",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "七、看图操作",
+   "items": [
+    {
+     "id": "7.1",
+     "type": "fill",
+     "text": "图形 A 先向上平移[0]格，再向[1]平移[2]格，得到图形 B。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "右"
+      ],
+      [
+       "7"
+      ]
+     ],
+     "explanation": "看同一个顶点：A 左上角的顶点向上数 2 格、再向右数 7 格，就到了 B 左上角的顶点。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 188\" width=\"332\" height=\"188\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250\" y1=\"10\" x2=\"250\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274\" y1=\"10\" x2=\"274\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"298\" y1=\"10\" x2=\"298\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322\" y1=\"10\" x2=\"322\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"322\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"322\" y2=\"34\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"322\" y2=\"82\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"322\" y2=\"106\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"322\" y2=\"130\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"322\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"178\" x2=\"322\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"34,82 58,82 58,130 106,130 106,154 34,154\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"202,34 226,34 226,82 274,82 274,106 202,106\" fill=\"#ffe2b8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"46\" y=\"74.8\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">A</text><text x=\"214\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">B</text></svg>",
+     "score": 5
+    },
+    {
+     "id": "7.2",
+     "type": "fill",
+     "text": "红色虚线是对称轴，左边是一个轴对称图形的一半。补全后，整个图形占[0]个小方格；点 C 和它的对应点相距[1]格。",
+     "answers": [
+      [
+       "24"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "explanation": "左边一半是 4×2＋2×1＋2×1＝12 个小方格，补全后是 24 个；点 C 离对称轴 4 格，对应点在另一边也离 4 格，相距 8 格。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 164\" width=\"260\" height=\"164\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250\" y1=\"10\" x2=\"250\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"250\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"250\" y2=\"34\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"250\" y2=\"58\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"250\" y2=\"82\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"250\" y2=\"106\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"250\" y2=\"130\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"250\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"130,34 82,34 82,58 34,58 34,106 82,106 82,130 130,130\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"130\" y1=\"4\" x2=\"130\" y2=\"160\" stroke=\"#d33\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"24.4\" y=\"53.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">C</text></svg>",
+     "score": 5
+    }
+   ]
+  },
+  {
+   "title": "八、解决问题",
+   "items": [
+    {
+     "id": "8.1",
+     "type": "calc",
+     "prompt": "小林骑自行车 0.4 小时骑了 6 千米。照这样的速度，骑 21 千米需要多少小时？",
+     "answers": [
+      "1.4"
+     ],
+     "explanation": "先求速度 6÷0.4＝15（千米/时），再求时间 21÷15＝1.4（小时）。",
+     "unit": "小时",
+     "score": 6
+    },
+    {
+     "id": "8.2",
+     "type": "calc",
+     "prompt": "一桶油有 4.5 升，倒出 1.2 升后，剩下的油装进容量是 0.3 升的小瓶里，正好装满。需要多少个小瓶？",
+     "answers": [
+      "11"
+     ],
+     "explanation": "剩下 4.5－1.2＝3.3（升），3.3÷0.3＝11（个）。",
+     "unit": "个",
+     "score": 6
+    },
+    {
+     "id": "8.3",
+     "type": "calc",
+     "prompt": "把 42 本练习本平均分给几个小组，正好分完，至少分给 2 个小组，每组至少 2 本。一共有几种分法？",
+     "answers": [
+      "6"
+     ],
+     "explanation": "小组数是 42 的因数：42 的因数有 1、2、3、6、7、14、21、42，去掉 1 组和每组 1 本（42 组），可以分给 2、3、6、7、14、21 个小组，共 6 种。",
+     "unit": "种",
+     "score": 7
+    },
+    {
+     "id": "8.4",
+     "type": "calc",
+     "prompt": "铺一间房的地板需要 18.6 平方米的木地板，每箱木地板能铺 2.4 平方米。至少要买几箱？",
+     "answers": [
+      "8"
+     ],
+     "explanation": "18.6÷2.4＝7.75，买 7 箱不够，用进一法，至少买 8 箱。",
+     "unit": "箱",
+     "score": 7
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷考第一至第三单元：小数除法、轴对称和平移、倍数与因数。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书 数学》五年级上册、下册目录（单元与课题），以 sites/math/units.json 的北师大版单元为准",
+   "本站数学题库（sites/math/banks/ 与 docs/math/*题库.md）中对应知识点",
+   "题目、情境和数据均为自编，答案由生成脚本用 Python 分数精确计算核对"
+  ]
+ }
+}

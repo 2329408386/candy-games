@@ -1,0 +1,488 @@
+{
+ "id": "math-g2t1-rj-mid3",
+ "subject": "math",
+ "term": "g2-t1",
+ "edition": "rj",
+ "kind": "mid",
+ "set": 3,
+ "title": "二年级上册 期中测试卷（三）",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "id": "1-1",
+     "type": "fill",
+     "text": "看图，先按形状分，再数一数：圆形一共有[0]个，其中红色的圆形有[1]个；不是圆形的图形有[2]个。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "3"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "score": 6,
+     "explanation": "先把圆形找出来，一共 6 个，其中红色的 3 个；图形一共 12 个，12－6＝6（个）不是圆形。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 346 122\" width=\"346\" height=\"122\" font-family=\"sans-serif\"><circle cx=\"33\" cy=\"33\" r=\"20\" fill=\"#e53935\" stroke=\"#333\"/><polygon points=\"89,12 111,50 67,50\" fill=\"#1e88e5\" stroke=\"#333\"/><rect x=\"127\" y=\"15\" width=\"36\" height=\"36\" fill=\"#f9a825\" stroke=\"#333\"/><circle cx=\"201\" cy=\"33\" r=\"20\" fill=\"#1e88e5\" stroke=\"#333\"/><circle cx=\"257\" cy=\"33\" r=\"20\" fill=\"#e53935\" stroke=\"#333\"/><rect x=\"295\" y=\"15\" width=\"36\" height=\"36\" fill=\"#e53935\" stroke=\"#333\"/><polygon points=\"33,68 55,106 11,106\" fill=\"#f9a825\" stroke=\"#333\"/><circle cx=\"89\" cy=\"89\" r=\"20\" fill=\"#f9a825\" stroke=\"#333\"/><polygon points=\"145,68 167,106 123,106\" fill=\"#e53935\" stroke=\"#333\"/><circle cx=\"201\" cy=\"89\" r=\"20\" fill=\"#e53935\" stroke=\"#333\"/><rect x=\"239\" y=\"71\" width=\"36\" height=\"36\" fill=\"#1e88e5\" stroke=\"#333\"/><circle cx=\"313\" cy=\"89\" r=\"20\" fill=\"#1e88e5\" stroke=\"#333\"/></svg>"
+    },
+    {
+     "id": "1-2",
+     "type": "fill",
+     "text": "2 个 6 是[0]；比 2 个 6 多 1 个 6 是[1]。",
+     "answers": [
+      [
+       "12"
+      ],
+      [
+       "18"
+      ]
+     ],
+     "score": 4,
+     "explanation": "2 个 6 是 6×2＝12；多 1 个 6 就是 3 个 6：6×3＝18。"
+    },
+    {
+     "id": "1-3",
+     "type": "fill",
+     "text": "把口诀补完整：一五[0]，二[1]得六，四四[2]。",
+     "answers": [
+      [
+       "得五"
+      ],
+      [
+       "三"
+      ],
+      [
+       "十六"
+      ]
+     ],
+     "score": 6,
+     "explanation": "一五得五（1×5＝5），二三得六（2×3＝6），四四十六（4×4＝16）。"
+    },
+    {
+     "id": "1-4",
+     "type": "fill",
+     "text": "根据口诀“三五十五”写出两道除法算式：15÷3＝[0]，15÷5＝[1]。",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 4,
+     "explanation": "三五十五：3×5＝15，所以 15÷3＝5，15÷5＝3。"
+    },
+    {
+     "id": "1-5",
+     "type": "fill",
+     "text": "有 12 个面包，平均放在 2 个盘里，每盘[0]个；如果每盘放 4 个，需要[1]个盘。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 4,
+     "explanation": "平均分成 2 份：12÷2＝6（个）；12 里面有几个 4：12÷4＝3（个）。"
+    },
+    {
+     "id": "1-6",
+     "type": "fill",
+     "text": "比一比，填“＞”“＜”或“＝”：4＋4＋4[0]4×3，20÷4[1]6，3×3[2]12÷2。",
+     "answers": [
+      [
+       "＝",
+       "="
+      ],
+      [
+       "＜",
+       "<"
+      ],
+      [
+       "＞",
+       ">"
+      ]
+     ],
+     "score": 6,
+     "explanation": "4＋4＋4 是 3 个 4，等于 4×3＝12；20÷4＝5，5＜6；3×3＝9，12÷2＝6，9＞6。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2-1",
+     "type": "judge",
+     "prompt": "一堆图形按形状分和按颜色分，分出的类数一定一样多。",
+     "answer": false,
+     "score": 2,
+     "explanation": "标准不同，分出的类数可能不同。比如可能有 3 种形状、2 种颜色。"
+    },
+    {
+     "id": "2-2",
+     "type": "judge",
+     "prompt": "1×6 和 1＋6 的得数相同。",
+     "answer": false,
+     "score": 2,
+     "explanation": "1×6＝6，1＋6＝7，得数不同。"
+    },
+    {
+     "id": "2-3",
+     "type": "judge",
+     "prompt": "把 15 个橘子平均分给 5 个人，每人分 3 个。",
+     "answer": true,
+     "score": 2,
+     "explanation": "15÷5＝3（个）。"
+    },
+    {
+     "id": "2-4",
+     "type": "judge",
+     "prompt": "乘法算式中，交换两个乘数的位置，积不变。",
+     "answer": true,
+     "score": 2,
+     "explanation": "比如 2×6＝12，6×2＝12。"
+    },
+    {
+     "id": "2-5",
+     "type": "judge",
+     "prompt": "除法算式中，商一定比被除数小。",
+     "answer": false,
+     "score": 2,
+     "explanation": "6÷1＝6，商和被除数一样大，所以“一定”是错的。"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "id": "3-1",
+     "type": "choice",
+     "prompt": "小林有苹果、葡萄、白菜、黄瓜、香蕉，把它们分成水果和蔬菜两类，水果有几种？",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "3",
+     "score": 2,
+     "explanation": "苹果、葡萄、香蕉是水果，一共 3 种；白菜、黄瓜是蔬菜。"
+    },
+    {
+     "id": "3-2",
+     "type": "choice",
+     "prompt": "求 4 个 3 相加是多少，下面哪个算式不对？",
+     "options": [
+      "3×4",
+      "4×3",
+      "3＋3＋3＋3",
+      "4＋3"
+     ],
+     "answer": "4＋3",
+     "score": 2,
+     "explanation": "4 个 3 相加可以写成 3＋3＋3＋3，也可以写成 3×4 或 4×3；4＋3 是 4 和 3 相加，不对。"
+    },
+    {
+     "id": "3-3",
+     "type": "choice",
+     "prompt": "下面哪道算式的商是 3？",
+     "options": [
+      "18÷6",
+      "12÷3",
+      "10÷2",
+      "24÷6"
+     ],
+     "answer": "18÷6",
+     "score": 2,
+     "explanation": "18÷6＝3，12÷3＝4，10÷2＝5，24÷6＝4。"
+    },
+    {
+     "id": "3-4",
+     "type": "choice",
+     "prompt": "求“24 里面有几个 6”，应该用哪种方法计算？",
+     "options": [
+      "加法",
+      "减法",
+      "乘法",
+      "除法"
+     ],
+     "answer": "除法",
+     "score": 2,
+     "explanation": "求一个数里面有几个几，用除法：24÷6＝4。"
+    },
+    {
+     "id": "3-5",
+     "type": "choice",
+     "prompt": "把 6 根香蕉平均分给几个小朋友，正好分完。下面哪种人数不可能？",
+     "options": [
+      "2 人",
+      "3 人",
+      "4 人",
+      "6 人"
+     ],
+     "answer": "4 人",
+     "score": 2,
+     "explanation": "6÷2＝3，6÷3＝2，6÷6＝1，都能正好分完；平均分给 4 人，每人 1 根还剩 2 根，分不完。"
+    }
+   ]
+  },
+  {
+   "title": "四、算一算",
+   "instruction": "口算，再算乘加、乘减（先算乘法，再算加减）。",
+   "items": [
+    {
+     "id": "4-1",
+     "type": "calc",
+     "prompt": "3×3＝",
+     "answers": [
+      "9"
+     ],
+     "score": 1,
+     "explanation": "口诀“三三得九”，3×3＝9。"
+    },
+    {
+     "id": "4-2",
+     "type": "calc",
+     "prompt": "6×2＝",
+     "answers": [
+      "12"
+     ],
+     "score": 1,
+     "explanation": "口诀“二六十二”，6×2＝12。"
+    },
+    {
+     "id": "4-3",
+     "type": "calc",
+     "prompt": "2×4＝",
+     "answers": [
+      "8"
+     ],
+     "score": 1,
+     "explanation": "口诀“二四得八”，2×4＝8。"
+    },
+    {
+     "id": "4-4",
+     "type": "calc",
+     "prompt": "5×1＝",
+     "answers": [
+      "5"
+     ],
+     "score": 1,
+     "explanation": "口诀“一五得五”，5×1＝5。"
+    },
+    {
+     "id": "4-5",
+     "type": "calc",
+     "prompt": "20÷5＝",
+     "answers": [
+      "4"
+     ],
+     "score": 1,
+     "explanation": "想：5×（4）＝20，口诀“四五二十”，所以 20÷5＝4。"
+    },
+    {
+     "id": "4-6",
+     "type": "calc",
+     "prompt": "18÷6＝",
+     "answers": [
+      "3"
+     ],
+     "score": 1,
+     "explanation": "想：6×（3）＝18，口诀“三六十八”，所以 18÷6＝3。"
+    },
+    {
+     "id": "4-7",
+     "type": "calc",
+     "prompt": "10÷5＝",
+     "answers": [
+      "2"
+     ],
+     "score": 1,
+     "explanation": "想：5×（2）＝10，口诀“二五一十”，所以 10÷5＝2。"
+    },
+    {
+     "id": "4-8",
+     "type": "calc",
+     "prompt": "8÷2＝",
+     "answers": [
+      "4"
+     ],
+     "score": 1,
+     "explanation": "想：2×（4）＝8，口诀“二四得八”，所以 8÷2＝4。"
+    },
+    {
+     "id": "4-9",
+     "type": "calc",
+     "prompt": "36÷6＝",
+     "answers": [
+      "6"
+     ],
+     "score": 1,
+     "explanation": "想：6×（6）＝36，口诀“六六三十六”，所以 36÷6＝6。"
+    },
+    {
+     "id": "4-10",
+     "type": "calc",
+     "prompt": "3×6＝",
+     "answers": [
+      "18"
+     ],
+     "score": 1,
+     "explanation": "口诀“三六十八”，3×6＝18。"
+    },
+    {
+     "id": "4-11",
+     "type": "calc",
+     "prompt": "6×4－5＝",
+     "answers": [
+      "19"
+     ],
+     "score": 2,
+     "explanation": "先算6×4＝24，再算24－5＝19。"
+    },
+    {
+     "id": "4-12",
+     "type": "calc",
+     "prompt": "2×6＋8＝",
+     "answers": [
+      "20"
+     ],
+     "score": 2,
+     "explanation": "先算2×6＝12，再算12＋8＝20。"
+    },
+    {
+     "id": "4-13",
+     "type": "calc",
+     "prompt": "5×5－7＝",
+     "answers": [
+      "18"
+     ],
+     "score": 2,
+     "explanation": "先算5×5＝25，再算25－7＝18。"
+    }
+   ]
+  },
+  {
+   "title": "五、看图填一填",
+   "items": [
+    {
+     "id": "5-1",
+     "type": "fill",
+     "text": "看统计表：喜欢[0]的人最多；喜欢小猫的比喜欢金鱼的多[1]人；喜欢小狗和小兔的一共有[2]人。",
+     "answers": [
+      [
+       "小狗"
+      ],
+      [
+       "3"
+      ],
+      [
+       "13"
+      ]
+     ],
+     "score": 6,
+     "explanation": "8 最大，是小狗；6－3＝3（人）；8＋5＝13（人）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 104\" width=\"358\" height=\"104\" font-family=\"sans-serif\"><text x=\"179.0\" y=\"20\" font-size=\"16\" text-anchor=\"middle\">二（4）班同学最喜欢的小动物</text><rect x=\"4\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"39.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">动物</text><rect x=\"74\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"109.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">小猫</text><rect x=\"144\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"179.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">小狗</text><rect x=\"214\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"249.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">小兔</text><rect x=\"284\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"319.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">金鱼</text><rect x=\"4\" y=\"64\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"39.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">人数</text><rect x=\"74\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"109.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">6</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"179.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">8</text><rect x=\"214\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"249.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">5</text><rect x=\"284\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"319.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">3</text></svg>"
+    },
+    {
+     "id": "5-2",
+     "type": "fill",
+     "text": "图中的圆点有[0]行，每行 6 个，一共有[1]个。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "18"
+      ]
+     ],
+     "score": 4,
+     "explanation": "有 3 行，每行 6 个，就是 3 个 6：6×3＝18（个）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 100\" width=\"190\" height=\"100\" font-family=\"sans-serif\"><circle cx=\"20.0\" cy=\"20.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"50.0\" cy=\"20.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"80.0\" cy=\"20.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"110.0\" cy=\"20.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"140.0\" cy=\"20.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"170.0\" cy=\"20.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"20.0\" cy=\"50.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"80.0\" cy=\"50.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"110.0\" cy=\"50.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"140.0\" cy=\"50.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"170.0\" cy=\"50.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"20.0\" cy=\"80.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"50.0\" cy=\"80.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"80.0\" cy=\"80.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"110.0\" cy=\"80.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"140.0\" cy=\"80.0\" r=\"10\" fill=\"#ef6c00\"/><circle cx=\"170.0\" cy=\"80.0\" r=\"10\" fill=\"#ef6c00\"/></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "6-1",
+     "type": "calc",
+     "prompt": "每个小组有 6 人，4 个小组一共有多少人？",
+     "answers": [
+      "24"
+     ],
+     "unit": "人",
+     "score": 4,
+     "explanation": "求 4 个 6 是多少：6×4＝24（人）。"
+    },
+    {
+     "id": "6-2",
+     "type": "calc",
+     "prompt": "一根绳子长 12 米，平均剪成 3 段，每段长多少米？",
+     "answers": [
+      "4"
+     ],
+     "unit": "米",
+     "score": 4,
+     "explanation": "平均分成 3 份求每份：12÷3＝4（米）。"
+    },
+    {
+     "id": "6-3",
+     "type": "calc",
+     "prompt": "看统计表，喜欢小狗的同学每 4 人合画一幅画，一共可以画几幅？",
+     "answers": [
+      "2"
+     ],
+     "unit": "幅",
+     "score": 4,
+     "explanation": "喜欢小狗的有 8 人，求 8 里面有几个 4：8÷4＝2（幅）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 104\" width=\"358\" height=\"104\" font-family=\"sans-serif\"><text x=\"179.0\" y=\"20\" font-size=\"16\" text-anchor=\"middle\">二（4）班同学最喜欢的小动物</text><rect x=\"4\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"39.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">动物</text><rect x=\"74\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"109.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">小猫</text><rect x=\"144\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"179.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">小狗</text><rect x=\"214\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"249.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">小兔</text><rect x=\"284\" y=\"30\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"319.0\" y=\"53\" font-size=\"16\" text-anchor=\"middle\">金鱼</text><rect x=\"4\" y=\"64\" width=\"70\" height=\"34\" fill=\"#eef3fb\" stroke=\"#333\"/><text x=\"39.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">人数</text><rect x=\"74\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"109.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">6</text><rect x=\"144\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"179.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">8</text><rect x=\"214\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"249.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">5</text><rect x=\"284\" y=\"64\" width=\"70\" height=\"34\" fill=\"#fff\" stroke=\"#333\"/><text x=\"319.0\" y=\"87\" font-size=\"16\" text-anchor=\"middle\">3</text></svg>"
+    },
+    {
+     "id": "6-4",
+     "type": "calc",
+     "prompt": "一盒彩笔 5 元，王老师买了 6 盒，又买了一个 3 元的文具袋，一共花了多少元？",
+     "answers": [
+      "33"
+     ],
+     "unit": "元",
+     "score": 6,
+     "explanation": "先算 6 盒彩笔 5×6＝30（元），再加 3 元：30＋3＝33（元）。"
+    },
+    {
+     "id": "6-5",
+     "type": "calc",
+     "prompt": "有 20 个苹果，每 4 个装一袋，装好后送走 2 袋，还剩几袋？",
+     "answers": [
+      "3"
+     ],
+     "unit": "袋",
+     "score": 6,
+     "explanation": "先算能装 20÷4＝5（袋），再算 5－2＝3（袋）。"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中范围：第一单元 分类与整理、第二单元 1～6 的表内乘法、第三单元 1～6 的表内除法。"
+  ],
+  "sources": [
+   "人教版（2024）二年级上册数学目录：仓库 sites/math/units.json（rj / g2-t1）",
+   "知识点：NAS 数学/二年级上册《26秋二年级上册重点知识必备课课贴》，经仓库题库 sites/math/banks 与 docs/math/*题库.md 整理",
+   "题目全部自编，情境虚构"
+  ]
+ }
+}

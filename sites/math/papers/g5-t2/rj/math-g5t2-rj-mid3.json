@@ -1,0 +1,474 @@
+{
+ "id": "math-g5t2-rj-mid3",
+ "subject": "math",
+ "term": "g5-t2",
+ "edition": "rj",
+ "kind": "mid",
+ "set": 3,
+ "title": "五年级下册 期中测试卷（三）",
+ "unitName": "第一单元—第四单元",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "60 的因数一共有[0]个，其中最大的奇数因数是[1]。",
+     "answers": [
+      [
+       "12"
+      ],
+      [
+       "15"
+      ]
+     ],
+     "score": 2,
+     "explanation": "60 的因数：1、2、3、4、5、6、10、12、15、20、30、60，共 12 个；其中奇数有 1、3、5、15，最大的是 15。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "一个数既是 15 的因数，又是 15 的倍数，这个数是[0]。",
+     "answers": [
+      [
+       "15"
+      ]
+     ],
+     "score": 2,
+     "explanation": "15 最大的因数是 15，最小的倍数也是 15。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "3/8 化成小数是[0]；1.25 化成最简的假分数，分子是[1]，分母是[2]。",
+     "answers": [
+      [
+       "0.375",
+       ".375"
+      ],
+      [
+       "5"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 3,
+     "explanation": "3÷8＝0.375；1.25＝125/100，分子、分母同时除以 25，得 5/4。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "5 立方米 40 立方分米＝[0]立方米　　0.08 升＝[1]毫升",
+     "answers": [
+      [
+       "5.04"
+      ],
+      [
+       "80"
+      ]
+     ],
+     "score": 2,
+     "explanation": "40 立方分米＝0.04 立方米，5＋0.04＝5.04；0.08×1000＝80（毫升）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方体的底面是边长 4 分米的正方形，高 7 分米，它的表面积是[0]平方分米，体积是[1]立方分米。",
+     "answers": [
+      [
+       "144"
+      ],
+      [
+       "112"
+      ]
+     ],
+     "score": 3,
+     "explanation": "上下两个面：4×4×2＝32，四个侧面：4×7×4＝112，表面积 32＋112＝144（平方分米）；体积 4×4×7＝112（立方分米）。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "已知 A＝2×3×5，B＝2×5×7，A 和 B 的最大公因数是[0]，最小公倍数是[1]。",
+     "answers": [
+      [
+       "10"
+      ],
+      [
+       "210"
+      ]
+     ],
+     "score": 2,
+     "explanation": "公有的质因数是 2 和 5：最大公因数 2×5＝10；最小公倍数 2×5×3×7＝210。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "在 1/3、4/4、7/5、5/12、9/9、8/3 中，真分数有[0]个，假分数有[1]个，其中等于 1 的有[2]个。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "4"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 3,
+     "explanation": "真分数（分子比分母小）：1/3、5/12；假分数（分子大于或等于分母）：4/4、7/5、9/9、8/3；4/4 和 9/9 都等于 1。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "用 0、3、5 组成没有重复数字的三位数，其中 5 的倍数有[0]个，2 的倍数有[1]个，3 的倍数有[2]个。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "0"
+      ]
+     ],
+     "score": 3,
+     "explanation": "能组成 305、350、503、530。个位是 0 或 5 的有 305、350、530；个位是 0 的有 350、530；各位数字和都是 8，不是 3 的倍数。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断。（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "两个质数的积一定是合数。",
+     "answer": true,
+     "score": 2,
+     "explanation": "两个质数的积至少有 1、这两个质数和积本身这几个因数，所以一定是合数。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "把一个长方体切成两个小长方体，表面积和体积都不变。",
+     "answer": false,
+     "score": 2,
+     "explanation": "体积不变，但切开后多出两个切面，表面积变大了。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "分子相同的两个分数，分母大的那个分数反而小。",
+     "answer": true,
+     "score": 2,
+     "explanation": "分子相同时，分母越大，每份越小，同样多的份数就越小，如 3/5＞3/7。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个非零自然数，不是质数就是合数。",
+     "answer": false,
+     "score": 2,
+     "explanation": "1 既不是质数，也不是合数。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "用 5 个同样的小正方体搭成的组合体，从上面看到的一定是 5 个正方形。",
+     "answer": false,
+     "score": 2,
+     "explanation": "如果有小正方体叠在上面，从上面看就少于 5 个正方形。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "一个合数至少有（　）个因数。",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "score": 2,
+     "explanation": "合数除了 1 和它本身还有别的因数，至少 3 个，如 4 有 1、2、4。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的分数中，与 2/3 相等的是（　）。",
+     "options": [
+      "4/9",
+      "6/9",
+      "6/8",
+      "3/2"
+     ],
+     "answer": "6/9",
+     "score": 2,
+     "explanation": "2/3 的分子、分母同时乘 3 得 6/9。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个长方体长 5 厘米、宽 4 厘米、高 3 厘米，如果高增加 2 厘米，体积增加（　）立方厘米。",
+     "options": [
+      "20",
+      "30",
+      "40",
+      "60"
+     ],
+     "answer": "40",
+     "score": 2,
+     "explanation": "增加的部分是长 5、宽 4、高 2 的长方体：5×4×2＝40（立方厘米）。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "把一根 1 米长的铁丝平均剪成 9 段，每段长（　）。",
+     "options": [
+      "1/9 米",
+      "1/8 米",
+      "9 米",
+      "1/10 米"
+     ],
+     "answer": "1/9 米",
+     "score": 2,
+     "explanation": "1÷9＝1/9（米）。剪成 9 段要把 1 米平均分成 9 份。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个组合体从上面看是一行 3 个正方形，这个组合体至少由（　）个小正方体搭成。",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "score": 2,
+     "explanation": "从上面看有 3 个正方形，每个位置至少放 1 个，至少 3 个。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "约分：35/42＝[0]/[1]　　54/72＝[2]/[3]",
+     "answers": [
+      [
+       "5"
+      ],
+      [
+       "6"
+      ],
+      [
+       "3"
+      ],
+      [
+       "4"
+      ]
+     ],
+     "score": 4,
+     "explanation": "35、42 同时除以 7；54、72 同时除以 18。",
+     "id": "4-1"
+    },
+    {
+     "type": "fill",
+     "text": "把 7/10 和 4/15 通分：7/10＝[0]/[1]，4/15＝[2]/[3]。",
+     "answers": [
+      [
+       "21"
+      ],
+      [
+       "30"
+      ],
+      [
+       "8"
+      ],
+      [
+       "30"
+      ]
+     ],
+     "score": 4,
+     "explanation": "10 和 15 的最小公倍数是 30：7/10＝21/30，4/15＝8/30。",
+     "id": "4-2"
+    },
+    {
+     "type": "fill",
+     "text": "在○里填“＞”“＜”或“＝”：3/10 ○ 2/7，填[0]；9/4 ○ 2.25，填[1]。",
+     "answers": [
+      [
+       "＞",
+       ">"
+      ],
+      [
+       "＝",
+       "="
+      ]
+     ],
+     "score": 2,
+     "explanation": "3/10＝21/70，2/7＝20/70，所以 3/10＞2/7；9÷4＝2.25。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算下面长方体的表面积。",
+     "answers": [
+      "228"
+     ],
+     "score": 4,
+     "explanation": "（9×4＋9×6＋4×6）×2＝228（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 254 164\" width=\"254\" height=\"164\"><polygon points=\"20,132 160,132 160,39 20,39\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.8\"/><polygon points=\"20,39 160,39 185,20 45,20\" fill=\"#eee\" stroke=\"#333\" stroke-width=\"1.8\"/><polygon points=\"160,132 185,113 185,20 160,39\" fill=\"#ccc\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"132\" x2=\"45\" y2=\"113\" stroke=\"#333\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"45\" y1=\"113\" x2=\"185\" y2=\"113\" stroke=\"#333\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"45\" y1=\"113\" x2=\"45\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"90\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">9 cm</text><text x=\"180\" y=\"135\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">4 cm</text><text x=\"193\" y=\"72\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">6 cm</text></svg>",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "再算一算：长 9 cm、宽 4 cm、高 6 cm 的这个长方体，体积是多少？",
+     "answers": [
+      "216"
+     ],
+     "score": 4,
+     "explanation": "9×4×6＝216（立方厘米）。",
+     "unit": "立方厘米",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个长方体的底面积是 2.5 平方分米，高 0.8 分米，求它的体积。",
+     "answers": [
+      "2",
+      "2.0"
+     ],
+     "score": 4,
+     "explanation": "体积＝底面积×高：2.5×0.8＝2（立方分米）。",
+     "unit": "立方分米",
+     "id": "4-6"
+    }
+   ]
+  },
+  {
+   "title": "五、看图选一选。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "从上面看一个组合体，格里的数表示这个位置的小正方体个数。从前面看到的图形是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "④",
+     "score": 4,
+     "explanation": "从前面看有 3 列，每列取这一列前后各格中最大的数：从左到右依次是 3、2、1 层。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 204\" width=\"390\" height=\"204\"><g transform=\"translate(0,0)\"><rect x=\"10\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"25\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"55\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">2</text><text x=\"25\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">3</text><text x=\"55\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"85\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"55\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">（前）</text></g><g transform=\"translate(0,106)\"><rect x=\"15\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"35\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"35\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"45\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><rect x=\"115\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"115\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"115\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"135\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"145\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><rect x=\"215\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"215\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"235\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><rect x=\"315\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"315\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"315\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"335\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"335\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"355\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"345\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></g></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的展开图中，能折成正方体的是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "④",
+     "score": 4,
+     "explanation": "④ 是“二二二”阶梯型，能折成正方体。① 两边的面都折到上面会重叠；② 含有“田”字形的一部分（2×2 的正方形）；③ 也会有两个面重叠，都不能折成正方体。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 435 102\" width=\"435\" height=\"102\"><rect x=\"15\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"15\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"35\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"75\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"55\" y=\"92\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><rect x=\"125\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"125\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"145\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"165\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"185\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"165\" y=\"92\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><rect x=\"235\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"275\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"255\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"275\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"255\" y=\"50\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"265\" y=\"92\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><rect x=\"325\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"345\" y=\"10\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"345\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"365\" y=\"30\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"365\" y=\"50\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"385\" y=\"50\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"365\" y=\"92\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一个长方体水池长 15 米、宽 8 米、深 2 米。在池底和四壁抹上水泥，抹水泥的面积是多少平方米？",
+     "answers": [
+      "212"
+     ],
+     "score": 6,
+     "explanation": "池底 15×8＝120，四壁（15×2＋8×2）×2＝92，120＋92＝212（平方米）。",
+     "unit": "平方米",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "把一个棱长 6 厘米的正方体铁块熔铸成一个长 12 厘米、宽 4.5 厘米的长方体，这个长方体的高是多少厘米？",
+     "answers": [
+      "4"
+     ],
+     "score": 6,
+     "explanation": "熔铸前后体积不变：6×6×6＝216（立方厘米），216÷（12×4.5）＝4（厘米）。",
+     "unit": "厘米",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一批练习本，4 本一捆或 6 本一捆都正好捆完。这批练习本在 30 到 40 本之间，一共有多少本？",
+     "answers": [
+      "36"
+     ],
+     "score": 6,
+     "explanation": "本数是 4 和 6 的公倍数：12、24、36、48……在 30 到 40 之间的是 36。",
+     "unit": "本",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "有 56 个苹果和 42 个梨，平均分给几个小朋友，都正好分完。最多能分给几个小朋友？",
+     "answers": [
+      "14"
+     ],
+     "score": 6,
+     "explanation": "小朋友人数是 56 和 42 的公因数，最多是最大公因数 14。",
+     "unit": "个",
+     "id": "6-4"
+    },
+    {
+     "type": "fill",
+     "text": "小明做作业用了 45 分钟，其中做数学用了 18 分钟。做数学的时间占总时间的几分之几？（写成最简分数）分子是[0]，分母是[1]。",
+     "answers": [
+      [
+       "2"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 6,
+     "explanation": "18/45，分子、分母同时除以 9，得 2/5。",
+     "id": "6-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷范围：第一单元 观察物体（三）、第二单元 因数和倍数、第三单元 长方体和正方体、第四单元 分数的意义和性质。",
+   "题目均为自编，与期中卷（一）及其他各套不重复；要求最简分数的题把分子、分母分成两个空；视图、展开图和全部得数由 gen 脚本用 Python 核对。"
+  ],
+  "sources": [
+   "NAS：五年级下册数学期末复习必备（人教）",
+   "sites/math/banks/views.json、factors.json、cuboid.json、volume.json、fracmean.json、gcdlcm.json"
+  ]
+ }
+}

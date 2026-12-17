@@ -1,4 +1,4 @@
-"""测试 papers (core/papers.py): a fresh draw from the bank each time (core/paper_bank.py), clicked and typed answers
+"""测试 papers (core/papers.py): fixed papers (core/paper_bank.py keeps the copy shown), clicked and typed answers
 marked at once, handwriting marked by the teacher in the essay worker (core/paper_grading.py), the marked paper."""
 
 import io, json, random, re
@@ -86,10 +86,9 @@ def test_draw_kept_until_answered_and_answers_hidden(db, live):
     sent = json.dumps(data, ensure_ascii=False)
     assert '"explanation"' not in sent and '"answers"' not in sent and '"answer"' not in sent and '"src"' not in sent
     assert "测试卷" in page and "自测" not in page and "data-back" in page
-    assert page_data(c, pid)[1]["draw"] == cfg["draw"], "a reload shows the same draw"
-    r = c.get(f"/papers/{pid}?new=1")
-    assert r.status_code == 302 and page_data(c, pid)[1]["draw"] != cfg["draw"]
-    body = draw_body(db, page_data(c, pid)[1]["draw"])
+    assert page_data(c, pid)[1]["draw"] == cfg["draw"], "a reload shows the same copy"
+    assert "换一套题" not in page and "?new=1" not in page
+    body = draw_body(db, cfg["draw"])
     printed = c.get(f"/papers/{pid}?print=answers").get_data(as_text=True)
     assert all(it["explanation"] in printed for it in items(body) if it.get("explanation") and "<" not in it["explanation"] and "&" not in it["explanation"])
 
@@ -205,26 +204,20 @@ def test_answer_forms():
     assert not judged("", ["3/8"], True) and not judged("白日依山近", ["白日依山尽"], False)
 
 
-def test_draws_keep_the_paper_shape():
+def test_papers_are_fixed_and_sets_differ():
     from core import paper_bank, papers
 
     every = papers.all_papers()
-    for pid in ("math-g5t1-bsd-u1", "math-g5t1-bsd-final", "chinese-g3t1-mid", "english-g4t1-u2"):
-        paper = every[pid]
-        seen = set()
-        for seed in range(6):
-            body = paper_bank.draw(paper, every, random.Random(seed))
-            assert [len(s["items"]) for s in body["sections"]] == [len(s["items"]) for s in paper["sections"]]
-            assert abs(sum(it["score"] for it in items(body)) - paper["total"]) < 0.01
-            for it in items(body):
-                if it["type"] == "choice":
-                    assert it["answer"] in it["options"] and len(set(it["options"])) == len(it["options"])
-            seen.add(tuple(it["src"] for it in items(body)))
-        assert len(seen) > 1, f"{pid} always draws the same items"
-    # a 语文 bank question that blanks a character does not show it
-    q = {"id": "x", "prompt": "我是中国人（rén）。", "focus": [4, 1], "blank": True, "options": ["人", "入"], "answer": "人", "explanation": "解析"}
-    assert paper_bank.as_choice(q)["prompt"] == "我是中国（　　）（rén）。"
-    assert paper_bank.as_choice({**q, "blank": False}) is None
+    paper = every["math-g5t1-bsd-final"]
+    body = paper_bank.draw(paper)
+    assert [(it["id"], it.get("prompt") or it.get("text"), it.get("options")) for it in items(body)] == [
+        (it["id"], it.get("prompt") or it.get("text"), it.get("options")) for it in items(paper)
+    ], "same questions, order and options every time"
+    # one paper per unit, three 期中 and five 期末 per term (math: per edition), labelled by set
+    term = [p for p in every.values() if p["subject"] == "math" and p["term"] == "g5-t1" and p["edition"] == "bsd"]
+    assert sorted(p["set"] for p in term if p["kind"] == "mid") == [1, 2, 3]
+    assert sorted(p["set"] for p in term if p["kind"] == "final") == [1, 2, 3, 4, 5]
+    assert papers.label(every["math-g5t1-bsd-mid2"]) == "期中（二）" and every["math-g5t1-bsd-final5"]["title"].endswith("（五）")
 
 
 def test_home_tabs_header_and_back(db, live):

@@ -1,0 +1,422 @@
+{
+ "id": "math-g3t2-bsd-final3",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "bsd",
+ "kind": "final",
+ "set": 3,
+ "title": "三年级下册 期末测试卷（三）",
+ "minutes": 80,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "125×7＝[0]　　693÷3＝[1]",
+     "answers": [
+      [
+       "875"
+      ],
+      [
+       "231"
+      ]
+     ],
+     "score": 3,
+     "explanation": "125×7＝875；693÷3：6÷3 商 2，9÷3 商 3，3÷3 商 1，得 231。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "83÷9＝[0]……[1]",
+     "answers": [
+      [
+       "9"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 3,
+     "explanation": "9×9＝81，83－81＝2。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "在有余数的除法里，除数是 6，余数最大是[0]。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "余数一定比除数小，比 6 小的数里最大是 5。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形长 20 分米、宽 13 分米，周长是[0]分米。",
+     "answers": [
+      [
+       "66"
+      ]
+     ],
+     "score": 2,
+     "explanation": "(20＋13)×2＝66（分米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个正方体纸盒放在桌上，从一个方向看，最多能同时看到[0]个面。",
+     "answers": [
+      [
+       "3",
+       "三"
+      ]
+     ],
+     "score": 2,
+     "explanation": "最多能看到上面、前面和侧面，共 3 个面。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "73－28＝75－[0]",
+     "answers": [
+      [
+       "30"
+      ]
+     ],
+     "score": 3,
+     "explanation": "被减数多了 2，减数也要多 2，差才不变：28＋2＝30。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "按“○△△□”的顺序重复画图形，第 30 个图形是[0]。",
+     "answers": [
+      [
+       "△",
+       "三角形"
+      ]
+     ],
+     "score": 3,
+     "explanation": "4 个一组，30÷4＝7（组）……2（个），第 30 个是一组中的第 2 个，是△。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "要使 □72÷3 的商是三位数，□里最小能填[0]。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "score": 3,
+     "explanation": "百位上的数不比 3 小，商才是三位数，最小填 3（372÷3＝124）。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "三（2）班同学最喜欢的季节：春天 11 人，夏天 9 人，秋天 13 人，冬天 7 人。喜欢[0]的人最多，全班一共有[1]人。",
+     "answers": [
+      [
+       "秋天",
+       "秋"
+      ],
+      [
+       "40"
+      ]
+     ],
+     "score": 3,
+     "explanation": "13 最大，喜欢秋天的最多；11＋9＋13＋7＝40（人）。",
+     "id": "1-9"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "被除数的中间有 0，商的中间也一定有 0。",
+     "answer": false,
+     "score": 2,
+     "explanation": "比如 104÷4＝26，商的中间没有 0。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "轴对称图形沿对称轴对折后，两边能完全重合。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这正是轴对称图形的特点。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个长方形的长增加 2 厘米，宽减少 2 厘米，它的周长不变。",
+     "answer": true,
+     "score": 2,
+     "explanation": "长＋宽的和没有变，所以周长＝(长＋宽)×2 也不变。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "骰子相对两个面上的点数和是 7，所以 4 点的对面是 3 点。",
+     "answer": true,
+     "score": 2,
+     "explanation": "7－4＝3。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "按“红、绿、红、绿……”的顺序挂灯笼，第 15 个是绿灯笼。",
+     "answer": false,
+     "score": 2,
+     "explanation": "2 个一组，15÷2＝7（组）……1（个），第 15 个是一组中的第 1 个，是红灯笼。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "用画“正”字的方法记录数据，一个完整的“正”字表示 5。",
+     "answer": true,
+     "score": 2,
+     "explanation": "“正”字有 5 笔，一笔表示 1，一个“正”字表示 5。",
+     "id": "2-6"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "把这个展开图折成正方体，与 3 相对的面是几？",
+     "options": [
+      "5",
+      "1",
+      "6"
+     ],
+     "answer": "5",
+     "score": 2,
+     "explanation": "中间一行 2、3、4、5 围成一圈，隔一个面的两个面相对，3 和 5 相对（2 和 4 相对，1 和 6 相对）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 156 122\" width=\"156\" height=\"122\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"156\" height=\"122\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"27\" y=\"33\" font-size=\"17\" text-anchor=\"middle\" fill=\"#222\">1</text><rect x=\"10\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"27\" y=\"67\" font-size=\"17\" text-anchor=\"middle\" fill=\"#222\">2</text><rect x=\"44\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"61\" y=\"67\" font-size=\"17\" text-anchor=\"middle\" fill=\"#222\">3</text><rect x=\"78\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"95\" y=\"67\" font-size=\"17\" text-anchor=\"middle\" fill=\"#222\">4</text><rect x=\"112\" y=\"44\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"129\" y=\"67\" font-size=\"17\" text-anchor=\"middle\" fill=\"#222\">5</text><rect x=\"112\" y=\"78\" width=\"34\" height=\"34\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"129\" y=\"101\" font-size=\"17\" text-anchor=\"middle\" fill=\"#222\">6</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个算式的积最接近 1600？",
+     "options": [
+      "398×4",
+      "412×4",
+      "390×4"
+     ],
+     "answer": "398×4",
+     "score": 2,
+     "explanation": "398×4＝1592，只比 1600 少 8；412×4＝1648，390×4＝1560，都相差更多。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "在 □÷7＝12……□ 中，余数最大时，被除数是多少？",
+     "options": [
+      "90",
+      "84",
+      "91"
+     ],
+     "answer": "90",
+     "score": 2,
+     "explanation": "余数最大是 6，被除数＝12×7＋6＝90。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个长方形的周长是 26 厘米，长是 8 厘米，宽是多少？",
+     "options": [
+      "5 厘米",
+      "18 厘米",
+      "10 厘米"
+     ],
+     "answer": "5 厘米",
+     "score": 2,
+     "explanation": "长＋宽＝26÷2＝13（厘米），宽＝13－8＝5（厘米）。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪两个算式的得数相等？",
+     "options": [
+      "47＋36 和 50＋33",
+      "47＋36 和 50＋36",
+      "47＋36 和 44＋36"
+     ],
+     "answer": "47＋36 和 50＋33",
+     "score": 2,
+     "explanation": "一个加数多 3，另一个加数少 3，和不变：47＋36＝83，50＋33＝83。",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个数字（按平常的写法）是轴对称图形？",
+     "options": [
+      "8",
+      "4",
+      "7"
+     ],
+     "answer": "8",
+     "score": 2,
+     "explanation": "8 上下对折、左右对折都能重合；4 和 7 不能。",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、用竖式计算",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "39×6＝",
+     "answers": [
+      "234"
+     ],
+     "score": 2.5,
+     "explanation": "39×6＝234。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "520×7＝",
+     "answers": [
+      "3640"
+     ],
+     "score": 2.5,
+     "explanation": "520×7＝3640。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "85÷5＝",
+     "answers": [
+      "17"
+     ],
+     "score": 2.5,
+     "explanation": "85÷5＝17。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "576÷4＝",
+     "answers": [
+      "144"
+     ],
+     "score": 2.5,
+     "explanation": "576÷4＝144。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "707÷7＝",
+     "answers": [
+      "101"
+     ],
+     "score": 2.5,
+     "explanation": "707÷7＝101。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "465÷5＝",
+     "answers": [
+      "93"
+     ],
+     "score": 2.5,
+     "explanation": "465÷5＝93。",
+     "id": "4-6"
+    }
+   ],
+   "instruction": "列竖式计算，只填得数。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一辆货车每次运 165 箱货物，运 4 次一共运多少箱？",
+     "answers": [
+      "660"
+     ],
+     "score": 6,
+     "explanation": "165×4＝660（箱）。",
+     "unit": "箱",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "图书馆把 408 本新书平均放在 6 个书架上，每个书架放多少本？",
+     "answers": [
+      "68"
+     ],
+     "score": 6,
+     "explanation": "408÷6＝68（本）。",
+     "unit": "本",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一块长方形草坪长 32 米、宽 19 米，在它的四周围上栏杆，栏杆长多少米？",
+     "answers": [
+      "102"
+     ],
+     "score": 6,
+     "explanation": "(32＋19)×2＝102（米）。",
+     "unit": "米",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "有 75 名同学去划船，每条船最多坐 4 人，至少需要多少条船？",
+     "answers": [
+      "19"
+     ],
+     "score": 6,
+     "explanation": "75÷4＝18（条）……3（人），剩下的 3 人还要 1 条船，18＋1＝19（条）。",
+     "unit": "条",
+     "id": "5-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "喜欢足球的人数：三（1）班男生 14 人、女生 6 人；三（2）班男生 12 人、女生 9 人。两个班喜欢足球的一共有多少人？",
+     "answers": [
+      "41"
+     ],
+     "score": 6,
+     "explanation": "14＋6＋12＋9＝41（人）。",
+     "unit": "人",
+     "id": "5-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "一根铁丝正好围成一个边长 9 厘米的正方形。如果用这根铁丝围成一个长 12 厘米的长方形，宽是多少厘米？",
+     "answers": [
+      "6"
+     ],
+     "score": 7,
+     "explanation": "铁丝长 9×4＝36（厘米），长＋宽＝36÷2＝18（厘米），宽＝18－12＝6（厘米）。",
+     "unit": "厘米",
+     "id": "5-6"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末范围：全册七个单元（整数乘法（一）、图形的运动（二）、周长、整数除法（一）、动手做、关系与规律、数据的整理与表示）。"
+  ],
+  "sources": [
+   "北师大版（2024）数学三年级下册：单元与课时目录（网上教学设计目录：武术表演…怎样买最省钱、轴对称…小小设计师、什么是周长…相等的周长、分松果…讲故事、折盒子/叠盒子、不计算城堡/相等城堡/欢庆节日、小小护旗手/抓得住吗）及北师大版新教材三下内容结构解读文章",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构，与第一套及其他各套不重复"
+  ]
+ }
+}

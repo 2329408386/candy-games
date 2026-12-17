@@ -1,0 +1,505 @@
+{
+ "id": "math-g4t2-rj-final5",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "rj",
+ "kind": "final",
+ "set": 5,
+ "title": "四年级下册 期末测试卷（五）",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "在算式 18＋42÷6 中，要先算[0]法，得数是[1]。",
+     "answers": [
+      [
+       "除"
+      ],
+      [
+       "25"
+      ]
+     ],
+     "explanation": "先算 42÷6＝7，再算 18＋7＝25。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 2,
+     "text": "32×15＝15×[0]，这里运用了乘法交换律。",
+     "answers": [
+      [
+       "32"
+      ]
+     ],
+     "explanation": "交换两个因数的位置，积不变。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "4 千米 50 米＝[0]千米。",
+     "answers": [
+      [
+       "4.05"
+      ]
+     ],
+     "explanation": "50 米＝0.05 千米，4 千米 50 米＝4.05 千米。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 2,
+     "text": "0.105 中的“1”在十分位上，表示 1 个[0]。",
+     "answers": [
+      [
+       "0.1",
+       "十分之一"
+      ]
+     ],
+     "explanation": "十分位的计数单位是 0.1。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "把 0.090 化简后是[0]。",
+     "answers": [
+      [
+       "0.09"
+      ]
+     ],
+     "explanation": "去掉小数末尾的 0，大小不变：0.09。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "一个三角形中，∠1＝30°，∠2＝50°，∠3＝[0]°，它是[1]三角形。",
+     "answers": [
+      [
+       "100"
+      ],
+      [
+       "钝角"
+      ]
+     ],
+     "explanation": "∠3＝180°－30°－50°＝100°，有一个钝角，是钝角三角形。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "一个等腰三角形腰长 7 厘米，底边长 5 厘米，它的周长是[0]厘米。",
+     "answers": [
+      [
+       "19"
+      ]
+     ],
+     "explanation": "7＋7＋5＝19（厘米）。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "score": 2,
+     "text": "把一个图形向下平移 3 格，图形上的每个点都向下移动了[0]格。",
+     "answers": [
+      [
+       "3",
+       "三"
+      ]
+     ],
+     "explanation": "平移时图形上每个点移动的格数都一样。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "score": 2,
+     "text": "小红前三次测验的平均分是 86 分，要使四次的平均分是 88 分，第四次要考[0]分。",
+     "answers": [
+      [
+       "94"
+      ]
+     ],
+     "explanation": "四次总分：88×4＝352（分），前三次：86×3＝258（分），352－258＝94（分）。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "score": 2,
+     "text": "9.04＋0.96＝[0]。",
+     "answers": [
+      [
+       "10"
+      ]
+     ],
+     "explanation": "小数点对齐：9.04＋0.96＝10.00＝10。"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "score": 2,
+     "text": "乌龟和仙鹤共 10 只，有 26 条腿，仙鹤有[0]只。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "explanation": "乌龟 4 条腿，仙鹤 2 条腿。假设全是仙鹤：2×10＝20（条），乌龟：（26－20）÷2＝3（只），仙鹤：10－3＝7（只）。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "两个数相除，商一定比被除数小。",
+     "answer": false,
+     "explanation": "例如 5÷1＝5，商和被除数一样大。"
+    },
+    {
+     "id": "q13",
+     "type": "judge",
+     "score": 2,
+     "prompt": "任何一个三角形中至少有两个锐角。",
+     "answer": true,
+     "explanation": "三角形最多有一个直角或一个钝角，其余两个一定是锐角。"
+    },
+    {
+     "id": "q14",
+     "type": "judge",
+     "score": 2,
+     "prompt": "4.03 读作四点三。",
+     "answer": false,
+     "explanation": "4.03 读作四点零三，小数部分的 0 要读出来。"
+    },
+    {
+     "id": "q15",
+     "type": "judge",
+     "score": 2,
+     "prompt": "5 个数的平均数是 10，这 5 个数的和是 50。",
+     "answer": true,
+     "explanation": "和＝平均数×个数：10×5＝50。"
+    },
+    {
+     "id": "q16",
+     "type": "judge",
+     "score": 2,
+     "prompt": "所有的三角形都是轴对称图形。",
+     "answer": false,
+     "explanation": "只有等腰三角形（含等边三角形）是轴对称图形。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "240÷（20－□）＝20，□里应填（　）。",
+     "options": [
+      "8",
+      "12",
+      "4"
+     ],
+     "answer": "8",
+     "explanation": "20－□＝240÷20＝12，□＝20－12＝8。"
+    },
+    {
+     "id": "q18",
+     "type": "choice",
+     "score": 2,
+     "prompt": "一个直角三角形的一个锐角是 40°，另一个锐角是（　）。",
+     "options": [
+      "40°",
+      "50°",
+      "140°"
+     ],
+     "answer": "50°",
+     "explanation": "两个锐角的和是 90°：90°－40°＝50°。"
+    },
+    {
+     "id": "q19",
+     "type": "choice",
+     "score": 2,
+     "prompt": "把长方形沿它的对称轴对折，折痕两边的图形（　）。",
+     "options": [
+      "完全重合",
+      "大小不同",
+      "形状不同"
+     ],
+     "answer": "完全重合",
+     "explanation": "轴对称图形沿对称轴对折，两边完全重合。"
+    },
+    {
+     "id": "q20",
+     "type": "choice",
+     "score": 2,
+     "prompt": "下面各数中，最大的是（　）。",
+     "options": [
+      "0.909",
+      "0.99",
+      "0.9"
+     ],
+     "answer": "0.99",
+     "explanation": "十分位都是 9，比百分位：0.99 的百分位是 9，最大。"
+    },
+    {
+     "id": "q21",
+     "type": "choice",
+     "score": 2,
+     "prompt": "某班男生平均身高 142 厘米，女生平均身高 138 厘米，全班平均身高可能是（　）厘米。",
+     "options": [
+      "136",
+      "140",
+      "144"
+     ],
+     "answer": "140",
+     "explanation": "全班的平均身高在 138 厘米和 142 厘米之间，只能是 140。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "口算每题 1 分，竖式每题 3 分，简便计算每题 4 分。",
+   "items": [
+    {
+     "id": "q22",
+     "type": "calc",
+     "score": 1,
+     "prompt": "0.8＋0.12＝",
+     "answers": [
+      "0.92"
+     ],
+     "explanation": "0.80＋0.12＝0.92。"
+    },
+    {
+     "id": "q23",
+     "type": "calc",
+     "score": 1,
+     "prompt": "3－0.6＝",
+     "answers": [
+      "2.4"
+     ],
+     "explanation": "3－0.6＝2.4。"
+    },
+    {
+     "id": "q24",
+     "type": "calc",
+     "score": 1,
+     "prompt": "0.035×100＝",
+     "answers": [
+      "3.5"
+     ],
+     "explanation": "小数点向右移两位：3.5。"
+    },
+    {
+     "id": "q25",
+     "type": "calc",
+     "score": 1,
+     "prompt": "72÷100＝",
+     "answers": [
+      "0.72"
+     ],
+     "explanation": "小数点向左移两位：0.72。"
+    },
+    {
+     "id": "q26",
+     "type": "calc",
+     "score": 1,
+     "prompt": "125×4＝",
+     "answers": [
+      "500"
+     ],
+     "explanation": "125×4＝500。"
+    },
+    {
+     "id": "q27",
+     "type": "calc",
+     "score": 1,
+     "prompt": "5.5＋4.5＝",
+     "answers": [
+      "10"
+     ],
+     "explanation": "5.5＋4.5＝10。"
+    },
+    {
+     "id": "q28",
+     "type": "calc",
+     "score": 3,
+     "prompt": "100－36.48＝",
+     "answers": [
+      "63.52"
+     ],
+     "explanation": "100 看成 100.00，小数点对齐：100.00－36.48＝63.52。"
+    },
+    {
+     "id": "q29",
+     "type": "calc",
+     "score": 3,
+     "prompt": "18.07＋6.9＝",
+     "answers": [
+      "24.97"
+     ],
+     "explanation": "小数点对齐，6.9 看成 6.90：18.07＋6.90＝24.97。"
+    },
+    {
+     "id": "q30",
+     "type": "calc",
+     "score": 4,
+     "prompt": "9.63－2.6－1.4＝",
+     "answers": [
+      "5.63"
+     ],
+     "explanation": "9.63－2.6－1.4＝9.63－（2.6＋1.4）＝9.63－4＝5.63"
+    },
+    {
+     "id": "q31",
+     "type": "calc",
+     "score": 4,
+     "prompt": "29×101＝",
+     "answers": [
+      "2929"
+     ],
+     "explanation": "29×101＝29×100＋29＝2900＋29＝2929"
+    },
+    {
+     "id": "q32",
+     "type": "calc",
+     "score": 4,
+     "prompt": "125×（80＋4）＝",
+     "answers": [
+      "10500"
+     ],
+     "explanation": "125×（80＋4）＝125×80＋125×4＝10000＋500＝10500"
+    }
+   ]
+  },
+  {
+   "title": "五、操作",
+   "items": [
+    {
+     "id": "q33",
+     "type": "calc",
+     "score": 4,
+     "prompt": "图中∠C＝（　）°",
+     "answers": [
+      "70"
+     ],
+     "explanation": "三角形的内角和是 180°：180°－40°－70°＝70°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"10 -144.7 260 344.7\" width=\"260.0\" height=\"344.7\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"140.0,-114.7 40.0,160.0 240.0,160.0\" stroke=\"#222\" fill=\"#eaf3ff\" stroke-width=\"2\"/><text x=\"140.0\" y=\"-125.7\" font-size=\"15\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">A</text><text x=\"140.0\" y=\"-79.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d22\">40°</text><text x=\"28.2\" y=\"175.8\" font-size=\"15\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">B</text><text x=\"65.1\" y=\"142.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d22\">70°</text><text x=\"251.8\" y=\"175.8\" font-size=\"15\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">C</text><text x=\"214.9\" y=\"142.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#d22\">?</text></svg>"
+    },
+    {
+     "id": "q34",
+     "type": "choice",
+     "score": 4,
+     "prompt": "虚线是对称轴，点 T 的对称点是（　）。",
+     "options": [
+      "M",
+      "N",
+      "K"
+     ],
+     "answer": "K",
+     "explanation": "T 在对称轴左边 3 格，对称点在右边 3 格、同一横线上，是 K。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252.0 168.0\" width=\"252.0\" height=\"168.0\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"14.0\" y1=\"14.0\" x2=\"14.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"42.0\" y1=\"14.0\" x2=\"42.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"70.0\" y1=\"14.0\" x2=\"70.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"14.0\" x2=\"98.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154.0\" y1=\"14.0\" x2=\"154.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"14.0\" x2=\"182.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"210.0\" y1=\"14.0\" x2=\"210.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"238.0\" y1=\"14.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"14.0\" x2=\"238.0\" y2=\"14.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"42.0\" x2=\"238.0\" y2=\"42.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"70.0\" x2=\"238.0\" y2=\"70.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"98.0\" x2=\"238.0\" y2=\"98.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"126.0\" x2=\"238.0\" y2=\"126.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"14.0\" y1=\"154.0\" x2=\"238.0\" y2=\"154.0\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"126.0\" y1=\"14.0\" x2=\"126.0\" y2=\"154.0\" stroke=\"#d22\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><circle cx=\"42.0\" cy=\"98.0\" r=\"4\" fill=\"#222\"/><text x=\"51.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">T</text><circle cx=\"182.0\" cy=\"98.0\" r=\"4\" fill=\"#222\"/><text x=\"191.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">M</text><circle cx=\"210.0\" cy=\"70.0\" r=\"4\" fill=\"#222\"/><text x=\"219.0\" y=\"64.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">N</text><circle cx=\"210.0\" cy=\"98.0\" r=\"4\" fill=\"#222\"/><text x=\"219.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#124\" font-weight=\"bold\">K</text></svg>"
+    },
+    {
+     "id": "q35",
+     "type": "choice",
+     "score": 4,
+     "prompt": "从正面看，这个物体的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "A",
+     "explanation": "从正面看，左边一列 2 层，中间 1 层，右边（后排）一列 2 层，是 A。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 424.0 120.8\" width=\"424.0\" height=\"120.8\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"48.0,76.4 72.0,76.4 72.0,52.4 48.0,52.4\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"48.0,52.4 72.0,52.4 84.0,38.0 60.0,38.0\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"72.0,76.4 84.0,62.0 84.0,38.0 72.0,52.4\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"72.0,76.4 96.0,76.4 96.0,52.4 72.0,52.4\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"72.0,52.4 96.0,52.4 108.0,38.0 84.0,38.0\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"96.0,76.4 108.0,62.0 108.0,38.0 96.0,52.4\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"72.0,52.4 96.0,52.4 96.0,28.4 72.0,28.4\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"72.0,28.4 96.0,28.4 108.0,14.0 84.0,14.0\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"96.0,52.4 108.0,38.0 108.0,14.0 96.0,28.4\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"12.0,90.8 36.0,90.8 36.0,66.8 12.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"12.0,66.8 36.0,66.8 48.0,52.4 24.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"36.0,90.8 48.0,76.4 48.0,52.4 36.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"36.0,90.8 60.0,90.8 60.0,66.8 36.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"36.0,66.8 60.0,66.8 72.0,52.4 48.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"60.0,90.8 72.0,76.4 72.0,52.4 60.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"12.0,66.8 36.0,66.8 36.0,42.8 12.0,42.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"12.0,42.8 36.0,42.8 48.0,28.4 24.0,28.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"36.0,66.8 48.0,52.4 48.0,28.4 36.0,42.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><text x=\"60.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">物体</text><rect x=\"150.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"150.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"168.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"186.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"186.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">A</text><rect x=\"248.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"248.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"266.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"284.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"275.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">B</text><rect x=\"346.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"346.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"364.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"364.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"382.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"373.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">C</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "q36",
+     "type": "calc",
+     "score": 4,
+     "prompt": "全班 40 人去划船，一共租了 9 条船，每条船都正好坐满。大船每条坐 6 人，小船每条坐 4 人。大船租了几条？",
+     "answers": [
+      "2"
+     ],
+     "explanation": "假设全是小船：4×9＝36（人），大船：（40－36）÷（6－4）＝2（条）。",
+     "unit": "条"
+    },
+    {
+     "id": "q37",
+     "type": "calc",
+     "score": 4,
+     "prompt": "4 名同学的平均体重是 32 千克，加上李老师后，5 人的平均体重是 38 千克。李老师的体重是多少千克？",
+     "answers": [
+      "62"
+     ],
+     "explanation": "5 人共重 38×5＝190（千克），4 名同学共重 32×4＝128（千克），190－128＝62（千克）。",
+     "unit": "千克"
+    },
+    {
+     "id": "q38",
+     "type": "calc",
+     "score": 5,
+     "prompt": "从家到学校 1.25 千米，从学校到少年宫 0.8 千米，从家直接到少年宫 1.6 千米。从家经过学校去少年宫，比直接去多走多少千米？",
+     "answers": [
+      "0.45"
+     ],
+     "explanation": "经过学校：1.25＋0.8＝2.05（千米），2.05－1.6＝0.45（千米）。",
+     "unit": "千米"
+    },
+    {
+     "id": "q39",
+     "type": "calc",
+     "score": 4,
+     "prompt": "一块三角形玻璃打碎了，剩下的两个角是 65° 和 48°。打碎的那个角是多少度？",
+     "answers": [
+      "67"
+     ],
+     "explanation": "180°－65°－48°＝67°。",
+     "unit": "度"
+    },
+    {
+     "id": "q40",
+     "type": "calc",
+     "score": 5,
+     "prompt": "商店运来 32 箱苹果，每箱重 25 千克。一共重多少千克？",
+     "answers": [
+      "800"
+     ],
+     "explanation": "25×32＝25×4×8＝100×8＝800（千克）。",
+     "unit": "千克"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册第一至九单元；题目全部自编。"
+  ],
+  "sources": [
+   "人教版四年级下册数学 第一至九单元（知识点汇总，NAS 原始物料/数学/四年级下册）",
+   "仓库题库 sites/math/banks/order4.json、viewmove.json、laws.json、decsense.json、triangle.json、decadd.json、average.json、chicken.json"
+  ]
+ }
+}

@@ -5,11 +5,14 @@
 
 试卷文件 sites/<学科>/papers/<学期>[/<版本>]/<id>.json（数学多一层版本 bsd / rj）：
 
-  id        <学科>-<学期去掉横线>[-<版本>]-<单元|mid|final>：数字单元写 u1、u2…，英语写单元小写（u1、m1-m2），
-            如 chinese-g3t1-u1、math-g3t1-bsd-mid、english-g4t1-u2、english-g5t2-m1-m2
+  id        <学科>-<学期去掉横线>[-<版本>]-<单元|mid|final>[套号]：数字单元写 u1、u2…，英语写单元小写（u1、m1-m2）；
+            期中、期末第一套不写套号，第二套起写 2、3…，如 chinese-g3t1-u1、math-g3t1-bsd-mid、math-g3t1-bsd-mid2、
+            english-g4t1-final5、english-g5t2-m1-m2
   subject   chinese / math / english；term g1-t1 … g6-t2；edition 数学 bsd / rj，其他 null
   kind      unit / mid / final；unit 单元卷的单元号（语文、数学 1、2…，英语 U1… / M1…；英语五下、六下可写 "M1-M2"）
-  title     卷名（如「三年级上册 第一单元 测试卷」）；unitName 单元名；minutes 建议用时；total 100
+  set       期中卷 1—3、期末卷 1—5（第几套）；单元卷不写。每学期（数学每个版本）每个单元 1 张，期中 3 张，期末 5 张，
+            试卷固定不随机；同一学期的期中、期末各套之间不能有相同的小题或阅读材料
+  title     卷名（如「三年级上册 第一单元 测试卷」「三年级上册 期中测试卷（二）」）；unitName 单元名；minutes 建议用时；total 100
   sections  大题列表：{title, instruction?, passage?, items: [...]}；passage 是阅读材料（纯文本，段落用 \\n 分开）
   meta      {notes: [...], sources: [...]}
 
@@ -31,6 +34,8 @@ SUBJECTS = ("chinese", "math", "english")
 TERMS = [f"g{y}-t{t}" for y in range(1, 7) for t in (1, 2)]
 TYPES = {"choice", "judge", "fill", "calc", "short", "writing"}
 KINDS = ("unit", "mid", "final")
+SETS = {"mid": 3, "final": 5}  # papers per term (math: per edition)
+CN = "一二三四五"
 BLANK = re.compile(r"\[(\d+)\]")
 TERM_NAMES = {f"g{y}-t{t}": f"{'一二三四五六'[y - 1]}年级{'上' if t == 1 else '下'}册" for y in range(1, 7) for t in (1, 2)}
 EDITIONS = {"bsd": "北师大版", "rj": "人教版"}
@@ -44,7 +49,8 @@ def paper_files():
 def expected_id(p):
     s, term = p["subject"], p["term"].replace("-", "")
     unit = p.get("unit")
-    tail = (f"u{unit}" if isinstance(unit, int) else str(unit).lower()) if p["kind"] == "unit" else p["kind"]
+    n = p.get("set", 1)
+    tail = (f"u{unit}" if isinstance(unit, int) else str(unit).lower()) if p["kind"] == "unit" else p["kind"] + (str(n) if n > 1 else "")
     return "-".join([s, term] + ([p["edition"]] if p.get("edition") else []) + [tail])
 
 
@@ -117,6 +123,14 @@ def check_paper(path, p):
         errors.append(f"{rel}：单元卷要写 unit")
     if p["kind"] != "unit" and p.get("unit"):
         errors.append(f"{rel}：期中、期末卷不写 unit")
+    if p["kind"] == "unit" and "set" in p:
+        errors.append(f"{rel}：单元卷不写 set")
+    if p["kind"] in SETS:
+        n = p.get("set")
+        if not (isinstance(n, int) and 1 <= n <= SETS[p["kind"]]):
+            errors.append(f"{rel}：set 应为 1—{SETS[p['kind']]}")
+        elif not p.get("title", "").endswith(f"（{CN[n - 1]}）"):
+            errors.append(f"{rel}：卷名应以「（{CN[n - 1]}）」结尾")
     if p.get("id") != expected_id(p) or path.stem != p.get("id"):
         errors.append(f"{rel}：id 应为 {expected_id(p)}，文件名同 id")
     for key in ("title", "minutes", "sections"):
@@ -138,6 +152,45 @@ def check_paper(path, p):
             total += it.get("score") or 0
     if abs(total - 100) > 1e-9:
         errors.append(f"{rel}：小题分数合计 {total}，应为 100")
+    return errors
+
+
+def fingerprint(text):
+    """A question's text without spaces, punctuation and blank marks, for spotting the same question twice."""
+    return re.sub(r"[\W_]+", "", BLANK.sub("", str(text or ""))).lower()
+
+
+def check_term(papers):
+    """Per term (math: per edition): the 期中 and 期末 sets are all there and share no question or passage."""
+    errors, groups = [], {}
+    for _, p in papers:
+        groups.setdefault((p["subject"], p["term"], p.get("edition")), []).append(p)
+    for (subject, term, edition), ps in sorted(groups.items(), key=lambda kv: tuple(map(str, kv[0]))):
+        name = f"{SUBJECT_NAMES[subject]} {TERM_NAMES[term]}" + (f" {EDITIONS[edition]}" if edition else "")
+        for kind, n in SETS.items():
+            have = sorted(p.get("set", 0) for p in ps if p["kind"] == kind)
+            if have != list(range(1, n + 1)):
+                errors.append(f"{name}：{'期中' if kind == 'mid' else '期末'}卷应有第 1—{n} 套，现在是 {have}")
+        seen = {}
+        for p in ps:
+            if p["kind"] == "unit":
+                continue
+            for sec in p["sections"]:
+                keys = [("材料", sec["passage"])] if sec.get("passage") else []
+                for it in sec["items"]:
+                    if it["type"] == "fill" and len(BLANK.findall(it["text"])) == len(fingerprint(it["text"])):
+                        continue
+                    body = (it.get("prompt") or it.get("text") or "") + " " + (it.get("audioText") or "") + (it.get("figure") or "")
+                    if it["type"] == "choice":
+                        body += " " + " ".join(map(str, it["options"]))
+                    keys.append((it["id"], body))
+                for where, text in keys:
+                    fp = fingerprint(text)
+                    if len(fp) < 4:
+                        continue
+                    other = seen.setdefault(fp, (p["id"], where))
+                    if other[0] != p["id"]:
+                        errors.append(f"{name}：{p['id']} {where} 与 {other[0]} {other[1]} 重复")
     return errors
 
 
@@ -201,6 +254,8 @@ def main():
             continue
         errors += check_paper(f, p)
         papers.append((f, p))
+    if not a.paths and not errors:
+        errors += check_term(papers)
     if a.fix and not errors:
         for f, p in papers:
             text = json.dumps(p, ensure_ascii=False, indent=1) + "\n"

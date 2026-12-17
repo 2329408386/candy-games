@@ -14,7 +14,7 @@
 {% set LETTERS = 'ABCD' %}
 <div class="paper-page marked{{' printing' if printing}}">
   <div class="paper-tools no-print">
-    <a class="button secondary" href="{{url_for('paper_page', pid=paper.id)}}?new=1">🔀 再做一套</a>
+    <a class="button secondary" href="{{url_for('paper_page', pid=paper.id)}}">🔁 再做一遍</a>
     <span class="spacer"></span>
     {% if not busy %}<a class="button" href="?print=1" target="_blank" rel="noopener">📄 导出试卷</a>{% endif %}
   </div>

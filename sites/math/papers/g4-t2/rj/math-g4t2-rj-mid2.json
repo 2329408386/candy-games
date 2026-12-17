@@ -1,0 +1,421 @@
+{
+ "id": "math-g4t2-rj-mid2",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "rj",
+ "kind": "mid",
+ "set": 2,
+ "title": "四年级下册 期中测试卷（二）",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "把答案填在横线上。",
+   "items": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "score": 2,
+     "text": "计算 72÷8＋64 时，先算[0]法，结果是[1]。",
+     "answers": [
+      [
+       "除"
+      ],
+      [
+       "73"
+      ]
+     ],
+     "explanation": "先算除法：72÷8＝9，再算 9＋64＝73。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "score": 2,
+     "text": "把 15×6＝90，90－48＝42 合并成一个综合算式是[0]。",
+     "answers": [
+      [
+       "15×6－48",
+       "15×6-48",
+       "6×15－48",
+       "6×15-48",
+       "15*6-48",
+       "15x6-48"
+      ]
+     ],
+     "explanation": "第二步里的 90 就是 15×6 的积，把它换进去：15×6－48，先乘后减，不用加括号。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "score": 2,
+     "text": "加法结合律：（a＋b）＋c＝a＋（[0]）。",
+     "answers": [
+      [
+       "b＋c",
+       "b+c"
+      ]
+     ],
+     "explanation": "先把后两个数相加，和不变。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "score": 2,
+     "text": "125×24＝125×8×[0]。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "explanation": "把 24 拆成 8×3，先算 125×8＝1000。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "score": 2,
+     "text": "0.8 里面有[0]个 0.1。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "explanation": "0.8 是十分之八，就是 8 个 0.1。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "score": 2,
+     "text": "十二点零三写作[0]。",
+     "answers": [
+      [
+       "12.03"
+      ]
+     ],
+     "explanation": "整数部分写 12，小数部分依次写 0 和 3：12.03。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "score": 2,
+     "text": "3 米 6 厘米＝[0]米。",
+     "answers": [
+      [
+       "3.06"
+      ]
+     ],
+     "explanation": "6 厘米＝0.06 米，3 米 6 厘米＝3.06 米。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "score": 2,
+     "text": "把 47 缩小到原来的 1/100 是[0]。",
+     "answers": [
+      [
+       "0.47"
+      ]
+     ],
+     "explanation": "小数点向左移两位：0.47。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "score": 2,
+     "text": "9.968 保留一位小数约是[0]。",
+     "answers": [
+      [
+       "10.0"
+      ]
+     ],
+     "explanation": "看百分位 6，向十分位进一，9.9 进一变成 10.0；末尾的 0 表示精确到十分位，不能去掉。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "score": 2,
+     "text": "用 4 个同样大的小正方体摆成一排，从上面看到[0]个正方形。",
+     "answers": [
+      [
+       "4",
+       "四"
+      ]
+     ],
+     "explanation": "4 个小正方体排成一排，从上面看每个都能看到，是 4 个正方形连成一行。"
+    }
+   ]
+  },
+  {
+   "title": "二、判断",
+   "instruction": "对的选“对”，错的选“错”。",
+   "items": [
+    {
+     "id": "q11",
+     "type": "judge",
+     "score": 2,
+     "prompt": "36÷4×9 和 36÷（4×9）的结果相等。",
+     "answer": false,
+     "explanation": "36÷4×9＝9×9＝81，36÷（4×9）＝36÷36＝1，不相等。"
+    },
+    {
+     "id": "q12",
+     "type": "judge",
+     "score": 2,
+     "prompt": "0.05 和 0.050 的计数单位相同。",
+     "answer": false,
+     "explanation": "0.05 的计数单位是 0.01，0.050 的计数单位是 0.001。"
+    },
+    {
+     "id": "q13",
+     "type": "judge",
+     "score": 2,
+     "prompt": "根据乘法结合律，a×b×c＝a×（b×c）。",
+     "answer": true,
+     "explanation": "三个数相乘，先乘后两个数，积不变，这就是乘法结合律。"
+    },
+    {
+     "id": "q14",
+     "type": "judge",
+     "score": 2,
+     "prompt": "小数一定比整数小。",
+     "answer": false,
+     "explanation": "例如 3.5 比 2 大，小数不一定比整数小。"
+    },
+    {
+     "id": "q15",
+     "type": "judge",
+     "score": 2,
+     "prompt": "一个物体从正面看是 3 个并排的正方形，搭这个物体至少要用 3 个小正方体。",
+     "answer": true,
+     "explanation": "从正面看有 3 个位置，每个位置至少有 1 个小正方体，所以至少用 3 个。"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "选出正确答案。",
+   "items": [
+    {
+     "id": "q16",
+     "type": "choice",
+     "score": 2,
+     "prompt": "下面算式中，与 48×25 结果相等的是（　）。",
+     "options": [
+      "12×4×25",
+      "48×20＋5",
+      "40×25＋8"
+     ],
+     "answer": "12×4×25",
+     "explanation": "48＝12×4，所以 48×25＝12×4×25＝12×100＝1200；另两个分别是 965 和 1008。"
+    },
+    {
+     "id": "q17",
+     "type": "choice",
+     "score": 2,
+     "prompt": "下面各数中，最接近 5 的是（　）。",
+     "options": [
+      "4.98",
+      "5.03",
+      "5.1"
+     ],
+     "answer": "4.98",
+     "explanation": "4.98 和 5 相差 0.02，5.03 相差 0.03，5.1 相差 0.1，4.98 最接近。"
+    },
+    {
+     "id": "q18",
+     "type": "choice",
+     "score": 2,
+     "prompt": "0÷7＋7 的结果是（　）。",
+     "options": [
+      "0",
+      "7",
+      "14"
+     ],
+     "answer": "7",
+     "explanation": "0÷7＝0，0＋7＝7。"
+    },
+    {
+     "id": "q19",
+     "type": "choice",
+     "score": 2,
+     "prompt": "把 3.06 的小数点先向右移动两位，再向左移动一位，得到的数是（　）。",
+     "options": [
+      "30.6",
+      "0.306",
+      "306"
+     ],
+     "answer": "30.6",
+     "explanation": "向右移两位得 306，再向左移一位得 30.6，相当于向右移了一位。"
+    },
+    {
+     "id": "q20",
+     "type": "choice",
+     "score": 2,
+     "prompt": "□÷8＋30＝50，□里应填（　）。",
+     "options": [
+      "160",
+      "20",
+      "2.5"
+     ],
+     "answer": "160",
+     "explanation": "□÷8＝50－30＝20，□＝20×8＝160。"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "instruction": "脱式计算，能简便的要简便计算，每题 4 分。",
+   "items": [
+    {
+     "id": "q21",
+     "type": "calc",
+     "score": 4,
+     "prompt": "640÷（56－48）×5＝",
+     "answers": [
+      "400"
+     ],
+     "explanation": "640÷（56－48）×5＝640÷8×5＝80×5＝400"
+    },
+    {
+     "id": "q22",
+     "type": "calc",
+     "score": 4,
+     "prompt": "75×（480÷12）＝",
+     "answers": [
+      "3000"
+     ],
+     "explanation": "75×（480÷12）＝75×40＝3000"
+    },
+    {
+     "id": "q23",
+     "type": "calc",
+     "score": 4,
+     "prompt": "48×102＝",
+     "answers": [
+      "4896"
+     ],
+     "explanation": "48×102＝48×100＋48×2＝4800＋96＝4896"
+    },
+    {
+     "id": "q24",
+     "type": "calc",
+     "score": 4,
+     "prompt": "125×56＝",
+     "answers": [
+      "7000"
+     ],
+     "explanation": "125×56＝125×8×7＝1000×7＝7000"
+    },
+    {
+     "id": "q25",
+     "type": "calc",
+     "score": 4,
+     "prompt": "763－（163＋280）＝",
+     "answers": [
+      "320"
+     ],
+     "explanation": "763－（163＋280）＝763－163－280＝600－280＝320"
+    },
+    {
+     "id": "q26",
+     "type": "calc",
+     "score": 4,
+     "prompt": "36×58＋36×42＝",
+     "answers": [
+      "3600"
+     ],
+     "explanation": "36×58＋36×42＝36×（58＋42）＝36×100＝3600"
+    }
+   ]
+  },
+  {
+   "title": "五、操作",
+   "items": [
+    {
+     "id": "q27",
+     "type": "choice",
+     "score": 6,
+     "prompt": "从左面看，这个物体的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "explanation": "从左面看只看到前后两列：后面一列有 2 层，前面一列有 1 层。站在左边看，前面那列在右边，所以是 B。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388.0 120.8\" width=\"388.0\" height=\"120.8\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"72.0,76.4 96.0,76.4 96.0,52.4 72.0,52.4\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"72.0,52.4 96.0,52.4 108.0,38.0 84.0,38.0\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"96.0,76.4 108.0,62.0 108.0,38.0 96.0,52.4\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"72.0,52.4 96.0,52.4 96.0,28.4 72.0,28.4\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"72.0,28.4 96.0,28.4 108.0,14.0 84.0,14.0\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"96.0,52.4 108.0,38.0 108.0,14.0 96.0,28.4\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"12.0,90.8 36.0,90.8 36.0,66.8 12.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"12.0,66.8 36.0,66.8 48.0,52.4 24.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"36.0,90.8 48.0,76.4 48.0,52.4 36.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"36.0,90.8 60.0,90.8 60.0,66.8 36.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"36.0,66.8 60.0,66.8 72.0,52.4 48.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"60.0,90.8 72.0,76.4 72.0,52.4 60.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><polygon points=\"60.0,90.8 84.0,90.8 84.0,66.8 60.0,66.8\" stroke=\"#333\" fill=\"#ffd98a\" stroke-width=\"1.5\"/><polygon points=\"60.0,66.8 84.0,66.8 96.0,52.4 72.0,52.4\" stroke=\"#333\" fill=\"#fff1c9\" stroke-width=\"1.5\"/><polygon points=\"84.0,90.8 96.0,76.4 96.0,52.4 84.0,66.8\" stroke=\"#333\" fill=\"#f0c060\" stroke-width=\"1.5\"/><text x=\"60.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">物体</text><rect x=\"150.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"168.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"186.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">A</text><rect x=\"248.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"248.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"266.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"266.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">B</text><rect x=\"328.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"328.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"346.0\" y=\"72.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"346.0\" y=\"54.8\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"346.0\" y=\"112.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">C</text></svg>"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "id": "q28",
+     "type": "calc",
+     "score": 6,
+     "prompt": "一个车间 15 天生产零件 3600 个。照这样的速度，再生产 20 天，前后一共生产零件多少个？",
+     "answers": [
+      "8400"
+     ],
+     "explanation": "每天生产 3600÷15＝240（个），一共 15＋20＝35（天），240×35＝8400（个）。",
+     "unit": "个"
+    },
+    {
+     "id": "q29",
+     "type": "calc",
+     "score": 6,
+     "prompt": "4 名老师带 26 名学生去公园。成人票每张 20 元，学生票每张 10 元；10 人及 10 人以上可以买团体票，每人 12 元。最少要花多少元？",
+     "answers": [
+      "320"
+     ],
+     "explanation": "团体票每人 12 元，比成人票便宜，比学生票贵。让 4 名老师和 6 名学生凑成 10 人买团体票：12×10＝120（元）；其余 20 名学生买学生票：10×20＝200（元）；一共 120＋200＝320（元）。全买普通票要 340 元，全买团体票要 360 元，都更贵。",
+     "unit": "元"
+    },
+    {
+     "id": "q30",
+     "type": "calc",
+     "score": 6,
+     "prompt": "操场跑道一圈长 400 米，小明跑了 3 圈又 50 米，合多少千米？",
+     "answers": [
+      "1.25"
+     ],
+     "explanation": "400×3＋50＝1250（米），1250 米＝1.25 千米。",
+     "unit": "千米"
+    },
+    {
+     "id": "q31",
+     "type": "calc",
+     "score": 6,
+     "prompt": "工程队要修一条长 960 米的路，前 5 天每天修 120 米，剩下的要 3 天修完。后 3 天平均每天修多少米？",
+     "answers": [
+      "120"
+     ],
+     "explanation": "已修 120×5＝600（米），剩下 960－600＝360（米），360÷3＝120（米）。",
+     "unit": "米"
+    },
+    {
+     "id": "q32",
+     "type": "calc",
+     "score": 6,
+     "prompt": "用同样大的小正方体搭一个物体，从正面和从上面看到的形状如下图。这个物体一共用了几个小正方体？",
+     "answers": [
+      "5"
+     ],
+     "explanation": "从上面看只有一排 3 个位置；从正面看，左边一列 2 层，中间 1 层，右边 2 层，所以是 2＋1＋2＝5（个）。",
+     "unit": "个",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170.0 76.0\" width=\"170.0\" height=\"76.0\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"12.0\" y=\"28.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"12.0\" y=\"10.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"28.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"48.0\" y=\"28.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"48.0\" y=\"10.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"39.0\" y=\"68.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">从正面看</text><rect x=\"98.0\" y=\"28.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"116.0\" y=\"28.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"134.0\" y=\"28.0\" width=\"18\" height=\"18\" fill=\"#cfe3ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"125.0\" y=\"68.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#124\" font-weight=\"bold\">从上面看</text></svg>"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷考第一单元 四则运算、第二单元 观察物体（二）、第三单元 运算定律、第四单元 小数的意义和性质；题目全部自编。"
+  ],
+  "sources": [
+   "人教版四年级下册数学 第一至四单元（知识点汇总，NAS 原始物料/数学/四年级下册）",
+   "仓库题库 sites/math/banks/order4.json、viewmove.json、laws.json、decsense.json"
+  ]
+ }
+}

@@ -1,0 +1,451 @@
+{
+ "id": "math-g4t1-bsd-mid3",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "bsd",
+ "kind": "mid",
+ "set": 3,
+ "title": "四年级上册 期中测试卷（三）",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "一个数的亿位上是 2，百万位上是 5，千位上是 4，其余各位都是 0。这个数写作[0]，读作[1]。",
+     "answers": [
+      [
+       "205004000"
+      ],
+      [
+       "二亿零五百万四千"
+      ]
+     ],
+     "score": 4,
+     "explanation": "按数位写：205004000。分级 2 | 0500 | 4000，读作二亿零五百万四千。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "495600000 省略亿位后面的尾数约是[0]亿。",
+     "answers": [
+      [
+       "5",
+       "五"
+      ]
+     ],
+     "score": 2,
+     "explanation": "看千万位是 9，向亿位进 1：4 亿进 1 是 5 亿。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "30060000 改写成用“万”作单位的数是[0]万。",
+     "answers": [
+      [
+       "3006"
+      ]
+     ],
+     "score": 2,
+     "explanation": "去掉末尾 4 个 0，加上“万”字：3006 万。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个角是 35°，它是[0]角；比它大 55° 的角是[1]角。",
+     "answers": [
+      [
+       "锐"
+      ],
+      [
+       "直"
+      ]
+     ],
+     "score": 2,
+     "explanation": "35° 比 90° 小，是锐角；35°＋55°＝90°，是直角。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "钟面上 5 时整，时针和分针所成的较小的角是[0]°。",
+     "answers": [
+      [
+       "150"
+      ]
+     ],
+     "score": 2,
+     "explanation": "两针相差 5 大格：5×30°＝150°。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "72×25＝18×([0]×25)",
+     "answers": [
+      [
+       "4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "72＝18×4，所以 72×25＝18×4×25＝18×(4×25)，用的是乘法结合律。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "□07×38 的积是五位数，□ 里最小填[0]。",
+     "answers": [
+      [
+       "3",
+       "三"
+      ]
+     ],
+     "score": 2,
+     "explanation": "207×38＝7866 是四位数，307×38＝11666 是五位数，所以最小填 3。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "a×b＝480。如果 a 乘 10，b 不变，积是[0]；如果 a 乘 2，b 除以 2，积是[1]。",
+     "answers": [
+      [
+       "4800"
+      ],
+      [
+       "480"
+      ]
+     ],
+     "score": 4,
+     "explanation": "一个因数乘 10，积也乘 10：4800。一个因数乘 2，另一个因数除以 2，积不变：480。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "两条直线相交，组成[0]个角；如果其中一个角是直角，那么其余三个角都是[1]角。",
+     "answers": [
+      [
+       "4",
+       "四"
+      ],
+      [
+       "直"
+      ]
+     ],
+     "score": 2,
+     "explanation": "两条直线相交组成 4 个角；一个是直角，旁边的角是 180°－90°＝90°，所以 4 个角都是直角。",
+     "id": "1-9"
+    },
+    {
+     "type": "fill",
+     "text": "1 亿里面有[0]个一万；1 万里面有[1]个十。",
+     "answers": [
+      [
+       "10000",
+       "一万",
+       "1万"
+      ],
+      [
+       "1000",
+       "一千",
+       "1千"
+      ]
+     ],
+     "score": 4,
+     "explanation": "100000000÷10000＝10000，1 亿里有 10000 个一万；10000÷10＝1000，1 万里有 1000 个十。",
+     "id": "1-10"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "4500000 读作四百五十万，一个“零”也不读。",
+     "answer": true,
+     "score": 2,
+     "explanation": "分级 450 | 0000，读作四百五十万，每级末尾的 0 都不读。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "钝角一定比直角大。",
+     "answer": true,
+     "score": 2,
+     "explanation": "钝角大于 90°，直角等于 90°，所以钝角一定比直角大。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "因数的中间有 0，积的中间也一定有 0。",
+     "answer": false,
+     "score": 2,
+     "explanation": "如 102×5＝510，积的中间没有 0。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "36×(10＋2)＝36×10＋2",
+     "answer": false,
+     "score": 2,
+     "explanation": "10 和 2 都要乘 36：36×(10＋2)＝36×10＋36×2＝432，而 36×10＋2＝362。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "一条射线长 5 厘米。",
+     "answer": false,
+     "score": 2,
+     "explanation": "射线可以向一端无限延伸，不能量出长度。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面各数中，只读一个“零”的是（　）。",
+     "options": [
+      "50070000",
+      "50070070",
+      "57000000"
+     ],
+     "answer": "50070000",
+     "score": 2,
+     "explanation": "50070000 读作五千零七万，只读一个零；50070070 读作五千零七万零七十，读两个零；57000000 读作五千七百万，不读零。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "把一个平角分成两个角，其中一个是锐角，另一个一定是（　）。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角"
+     ],
+     "answer": "钝角",
+     "score": 2,
+     "explanation": "两个角合起来是 180°，一个比 90° 小，另一个就比 90° 大、比 180° 小，是钝角。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "56×101 的简便算法是（　）。",
+     "options": [
+      "56×100＋56",
+      "56×100＋1",
+      "56×100×1"
+     ],
+     "answer": "56×100＋56",
+     "score": 2,
+     "explanation": "101＝100＋1：56×(100＋1)＝56×100＋56×1＝56×100＋56。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "两个因数的积是 600，一个因数乘 3，另一个因数乘 2，积是（　）。",
+     "options": [
+      "1200",
+      "1800",
+      "3600"
+     ],
+     "answer": "3600",
+     "score": 2,
+     "explanation": "积要乘 3×2＝6：600×6＝3600。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "线段可以量出长度，直线和射线（　）。",
+     "options": [
+      "也能量出长度",
+      "不能量出长度",
+      "只有射线能量出长度"
+     ],
+     "answer": "不能量出长度",
+     "score": 2,
+     "explanation": "直线和射线都可以无限延伸，不能量出长度。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数：40×250＝[0]　18×50＝[1]　300×70＝[2]　125×16＝[3]",
+     "answers": [
+      [
+       "10000"
+      ],
+      [
+       "900"
+      ],
+      [
+       "21000"
+      ],
+      [
+       "2000"
+      ]
+     ],
+     "score": 8,
+     "explanation": "4×25＝100 添 2 个 0；18×5＝90 添 1 个 0；3×7＝21 添 3 个 0；125×16＝125×8×2＝2000。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：263×34＝",
+     "answers": [
+      "8942"
+     ],
+     "score": 3,
+     "explanation": "263×4＝1052，263×30＝7890，1052＋7890＝8942。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：609×47＝",
+     "answers": [
+      "28623"
+     ],
+     "score": 3,
+     "explanation": "609×7＝4263，609×40＝24360，4263＋24360＝28623。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：520×45＝",
+     "answers": [
+      "23400"
+     ],
+     "score": 3,
+     "explanation": "先算 52×45＝2340，再在末尾添 1 个 0：23400。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：4×73×25＝",
+     "answers": [
+      "7300"
+     ],
+     "score": 3,
+     "explanation": "先算 4×25＝100，再乘 73：7300。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：563－87－13＝",
+     "answers": [
+      "463"
+     ],
+     "score": 3,
+     "explanation": "连续减去两个数，等于减去它们的和：563－(87＋13)＝563－100＝463。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：28×45＋72×45＝",
+     "answers": [
+      "4500"
+     ],
+     "score": 3,
+     "explanation": "(28＋72)×45＝100×45＝4500。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、操作与计算",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "看图，∠AOB 是（　）。",
+     "options": [
+      "40°",
+      "140°",
+      "50°"
+     ],
+     "answer": "40°",
+     "score": 4,
+     "explanation": "OA 对着右边的 0°，从 0 往上数，OB 在 30 后面 1 小格，是锐角：40°。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" font-family=\"sans-serif\" font-size=\"16\"><path d=\"M45,175 A135,135 0 0,1 315,175 Z\" fill=\"#fffbe6\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"315\" y1=\"175\" x2=\"301\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"285\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"312.9\" y1=\"151.6\" x2=\"305.1\" y2=\"152.9\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"306.9\" y1=\"128.8\" x2=\"299.3\" y2=\"131.6\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"296.9\" y1=\"107.5\" x2=\"284.8\" y2=\"114.5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"270.9\" y=\"127.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">30</text><line x1=\"283.4\" y1=\"88.2\" x2=\"277.3\" y2=\"93.4\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"266.8\" y1=\"71.6\" x2=\"261.6\" y2=\"77.7\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"247.5\" y1=\"58.1\" x2=\"240.5\" y2=\"70.2\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"232.5\" y=\"89.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">60</text><line x1=\"226.2\" y1=\"48.1\" x2=\"223.4\" y2=\"55.7\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"203.4\" y1=\"42.1\" x2=\"202.1\" y2=\"49.9\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"54\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"180\" y=\"75\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">90</text><line x1=\"156.6\" y1=\"42.1\" x2=\"157.9\" y2=\"49.9\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"48.1\" x2=\"136.6\" y2=\"55.7\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"112.5\" y1=\"58.1\" x2=\"119.5\" y2=\"70.2\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"127.5\" y=\"89.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">120</text><line x1=\"93.2\" y1=\"71.6\" x2=\"98.4\" y2=\"77.7\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"76.6\" y1=\"88.2\" x2=\"82.7\" y2=\"93.4\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"63.1\" y1=\"107.5\" x2=\"75.2\" y2=\"114.5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"89.1\" y=\"127.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">150</text><line x1=\"53.1\" y1=\"128.8\" x2=\"60.7\" y2=\"131.6\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"47.1\" y1=\"151.6\" x2=\"54.9\" y2=\"152.9\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"45\" y1=\"175\" x2=\"59\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"75\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">180</text><line x1=\"180\" y1=\"175\" x2=\"350\" y2=\"175\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"175\" x2=\"310.2\" y2=\"65.7\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><circle cx=\"180\" cy=\"175\" r=\"3\" fill=\"#c0392b\"/><text x=\"178\" y=\"197\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">O</text><text x=\"346\" y=\"197\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">A</text><text x=\"321\" y=\"61.7\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">B</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "如图，A、O、B 在一条直线上，∠1＝35°，∠2 是直角，∠3 是多少度？",
+     "answers": [
+      "55"
+     ],
+     "score": 4,
+     "explanation": "∠1、∠2、∠3 合成一个平角：180°－35°－90°＝55°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"340\" height=\"170\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"170\" y1=\"140\" x2=\"320\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"170\" y1=\"140\" x2=\"20\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"170\" y1=\"140\" x2=\"268.3\" y2=\"71.2\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"170\" y1=\"140\" x2=\"101.2\" y2=\"41.7\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M200,140 A30,30 0 0,0 194.6,122.8\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"219.6\" y=\"129.4\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠1</text><path d=\"M152.8,115.4 A30,30 0 0,0 140,140\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"123.9\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠3</text><polyline points=\"179.8,133.1 172.9,123.3 163.1,130.2\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177.3\" y=\"103.6\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">∠2</text><text x=\"170\" y=\"165\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">O</text><text x=\"319.2\" y=\"160.7\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">B</text><text x=\"20.8\" y=\"160.7\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">A</text><circle cx=\"170\" cy=\"140\" r=\"3\" fill=\"#333\"/></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "学校图书室买来 24 套科普书，每套 165 元。一共要付多少元？",
+     "answers": [
+      "3960"
+     ],
+     "score": 5,
+     "explanation": "165×24：165×4＝660，165×20＝3300，660＋3300＝3960（元）。",
+     "unit": "元",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "某省一年的粮食产量约是 39950000 吨，省略万位后面的尾数约是多少万吨？",
+     "answers": [
+      "3995"
+     ],
+     "score": 5,
+     "explanation": "看千位是 0，舍去：39950000≈3995 万。",
+     "unit": "万吨",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一箱有 48 包纸巾，每包 25 元。买 4 箱一共要多少元？",
+     "answers": [
+      "4800"
+     ],
+     "score": 5,
+     "explanation": "48×25×4＝48×(25×4)＝48×100＝4800（元）。",
+     "unit": "元",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一辆货车的速度是 115 千米/时，从甲地开往乙地用了 16 小时。甲、乙两地相距多少千米？",
+     "answers": [
+      "1840"
+     ],
+     "score": 5,
+     "explanation": "路程＝速度×时间：115×16＝1840（千米）。",
+     "unit": "千米",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷考第一至第四单元：认识更大的数、线与角、乘法、运算律。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ }
+}

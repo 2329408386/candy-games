@@ -1,0 +1,486 @@
+{
+ "id": "math-g5t1-rj-final3",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "rj",
+ "kind": "final",
+ "set": 3,
+ "title": "五年级上册 期末测试卷（三）",
+ "unitName": "全册（第一单元—第八单元）",
+ "minutes": 80,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "1.25×0.8 的积是[0]；4.2÷0.035 的商是[1]。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "120"
+      ]
+     ],
+     "score": 2,
+     "explanation": "125×8＝1000，1.25×0.8＝1.000＝1；4.2÷0.035＝4200÷35＝120。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "当 m＝4 时，2.5m－3＝[0]，m×m＋m＝[1]。",
+     "answers": [
+      [
+       "7"
+      ],
+      [
+       "20"
+      ]
+     ],
+     "score": 2,
+     "explanation": "代入 m＝4：2.5×4－3＝7；4×4＋4＝20。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "8.4517 保留两位小数约是[0]，保留整数约是[1]。",
+     "answers": [
+      [
+       "8.45"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "保留两位小数看千分位 1，舍去：8.45；保留整数看十分位 4，舍去：8。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "0.6 平方千米＝[0]公顷　　2.4 千克＝[1]克",
+     "answers": [
+      [
+       "60"
+      ],
+      [
+       "2400"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1 平方千米＝100 公顷，1 千克＝1000 克：0.6×100＝60，2.4×1000＝2400。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个梯形的上底是 4.5 分米，下底是 7.5 分米，高是 6 分米，面积是[0]平方分米；和它面积相等、高也是 6 分米的三角形，底是[1]分米。",
+     "answers": [
+      [
+       "36"
+      ],
+      [
+       "12"
+      ]
+     ],
+     "score": 3,
+     "explanation": "梯形面积：（4.5＋7.5）×6÷2＝36；三角形的底＝面积×2÷高：36×2÷6＝12。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "在一个正方形花坛的四周摆花，每边摆 8 盆，四个角上都摆，一共摆[0]盆。",
+     "answers": [
+      [
+       "28"
+      ]
+     ],
+     "score": 2,
+     "explanation": "4 条边每边 8 盆，四个角上的花各被算了两次：8×4－4＝28（盆）。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "一个转盘平均分成 8 份，5 份涂红色，2 份涂黄色，1 份涂绿色。转动转盘，指针停在[0]色区域的可能性最大；停在蓝色区域是[1]的。（第二空填“一定”“可能”或“不可能”）",
+     "answers": [
+      [
+       "红",
+       "红色"
+      ],
+      [
+       "不可能"
+      ]
+     ],
+     "score": 3,
+     "explanation": "红色占的份数最多，可能性最大；转盘上没有蓝色，不可能停在蓝色区域。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形的长是 a 米，宽是 6 米，它的面积是[0]平方米，周长是[1]米。",
+     "answers": [
+      [
+       "6a",
+       "a×6",
+       "6×a"
+      ],
+      [
+       "2a+12",
+       "12+2a",
+       "2(a+6)",
+       "(a+6)×2",
+       "2×(a+6)",
+       "(a+6)2",
+       "2×a+12",
+       "a×2+12"
+      ]
+     ],
+     "score": 4,
+     "explanation": "长方形面积＝长×宽，是 6a；周长＝（长＋宽）×2，是 2（a＋6），也可以写成 2a＋12。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断。（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "1.5÷0.03 的商是 5。",
+     "answer": false,
+     "score": 2,
+     "explanation": "1.5÷0.03＝150÷3＝50，不是 5。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "等底等高的两个三角形，面积一定相等。",
+     "answer": true,
+     "score": 2,
+     "explanation": "三角形的面积＝底×高÷2，底和高都相等，面积就相等。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "当 a＝2 时，a×a 和 2a 的值相等。",
+     "answer": true,
+     "score": 2,
+     "explanation": "a＝2 时，a×a＝2×2＝4，2a＝2×2＝4，值相等（但它们表示的意义不同）。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "在一条路的两旁植树，两旁一共种的棵数是一旁棵数的 2 倍。",
+     "answer": true,
+     "score": 2,
+     "explanation": "路的两旁种法一样，一共的棵数＝一旁的棵数×2。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "袋子里有 1 个红球和 99 个白球，任意摸一个，不可能摸到红球。",
+     "answer": false,
+     "score": 2,
+     "explanation": "袋子里有红球，虽然可能性很小，但也可能摸到。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "计算 4.05÷0.15 时，可以把它变成（　）来计算。",
+     "options": [
+      "405÷15",
+      "40.5÷15",
+      "4050÷15",
+      "405÷1.5"
+     ],
+     "answer": "405÷15",
+     "score": 2,
+     "explanation": "除数 0.15 是两位小数，被除数和除数的小数点都向右移两位：405÷15＝27。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个平行四边形的底是 6 厘米、高是 4 厘米。一个三角形和它面积相等，底也是 6 厘米，三角形的高是（　）厘米。",
+     "options": [
+      "2",
+      "4",
+      "8",
+      "12"
+     ],
+     "answer": "8",
+     "score": 2,
+     "explanation": "平行四边形面积 6×4＝24（平方厘米），三角形的高：24×2÷6＝8（厘米）。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "钟面上的分针走了 20 分钟，按顺时针方向旋转了（　）。",
+     "options": [
+      "20°",
+      "60°",
+      "120°",
+      "200°"
+     ],
+     "answer": "120°",
+     "score": 2,
+     "explanation": "分针走 5 分钟是 1 个大格，转 30°；20 分钟是 4 个大格：20÷5×30＝120（度）。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "当 x＝3 时，下面式子的值等于 12 的是（　）。",
+     "options": [
+      "4x",
+      "x＋4",
+      "3x＋4",
+      "x×x"
+     ],
+     "answer": "4x",
+     "score": 2,
+     "explanation": "代入 x＝3：4×3＝12，3＋4＝7，3×3＋4＝13，3×3＝9。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "盒子里有 4 个红球和 4 个黄球，任意摸一个，下面说法正确的是（　）。",
+     "options": [
+      "一定是红球",
+      "不可能是红球",
+      "可能是红球",
+      "一定是黄球"
+     ],
+     "answer": "可能是红球",
+     "score": 2,
+     "explanation": "盒子里红球、黄球都有，摸到的可能是红球，也可能是黄球。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "0.3×0.8＝[0]　3.6÷0.6＝[1]　1.5×0.4＝[2]　0.42÷0.7＝[3]　0.08×5＝[4]　1.2÷0.03＝[5]",
+     "answers": [
+      [
+       "0.24"
+      ],
+      [
+       "6"
+      ],
+      [
+       "0.6"
+      ],
+      [
+       "0.6"
+      ],
+      [
+       "0.4"
+      ],
+      [
+       "40"
+      ]
+     ],
+     "score": 6,
+     "explanation": "看清运算符号和小数位数，口算后再检查一遍。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：1.45×2.8",
+     "answers": [
+      "4.06"
+     ],
+     "score": 3,
+     "explanation": "145×28＝4060，积有三位小数是 4.060，化简得 4.06。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：19.38÷0.57",
+     "answers": [
+      "34"
+     ],
+     "score": 3,
+     "explanation": "小数点都向右移两位，变成 1938÷57＝34。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：0.64×0.75",
+     "answers": [
+      "0.48"
+     ],
+     "score": 3,
+     "explanation": "64×75＝4800，积有四位小数是 0.4800，化简得 0.48。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：0.25×3.6×40",
+     "answers": [
+      "36"
+     ],
+     "score": 3,
+     "explanation": "交换位置：0.25×40×3.6＝10×3.6＝36。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：0.86×99＋0.86",
+     "answers": [
+      "86"
+     ],
+     "score": 3,
+     "explanation": "0.86 看成 0.86×1：0.86×（99＋1）＝0.86×100＝86。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：3.2×1.25",
+     "answers": [
+      "4"
+     ],
+     "score": 3,
+     "explanation": "把 3.2 看成 0.4×8：0.4×（8×1.25）＝0.4×10＝4。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、图形与操作。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "求下面三角形的面积。（单位：厘米）",
+     "answers": [
+      "24.3"
+     ],
+     "score": 4,
+     "explanation": "三角形的面积＝底×高÷2，6 是另一条边不是高：9×5.4÷2＝24.3（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 194 136.4\" width=\"194\" height=\"136.4\"><polygon points=\"20,106.4 164,106.4 61.8,20\" fill=\"#fee\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"61.8\" y1=\"20\" x2=\"61.8\" y2=\"106.4\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"61.8,98.4 69.8,98.4 69.8,106.4\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"92\" y=\"126.4\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">9</text><text x=\"67.8\" y=\"73.2\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">5.4</text><text x=\"34.9\" y=\"63.2\" font-size=\"15\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">6</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "下图梯形的上底是 6 厘米，下底是 10 厘米，高（虚线）是 5 厘米。白色三角形的一个顶点在梯形的上底上，求阴影部分的面积。",
+     "answers": [
+      "15"
+     ],
+     "score": 4,
+     "explanation": "梯形面积：（6＋10）×5÷2＝40（平方厘米）；白色三角形的底是 10 厘米，高就是梯形的高 5 厘米，面积 10×5÷2＝25（平方厘米）；阴影：40－25＝15（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 130\" width=\"210\" height=\"130\"><polygon points=\"20,100 180,100 148,20 52,20\" fill=\"#bbb\" stroke=\"#333\" stroke-width=\"1.8\"/><polygon points=\"20,100 180,100 108,20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.8\"/><text x=\"100\" y=\"14\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">6 cm</text><text x=\"100\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">10 cm</text><line x1=\"52\" y1=\"20\" x2=\"52\" y2=\"100\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"52,92 60,92 60,100\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.2\"/></svg>",
+     "id": "5-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的组合体，从前面看到的图形是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "②",
+     "score": 3,
+     "explanation": "从前面看有左、中、右 3 列：左列最高 2 层，中列 1 层，右列最高 2 层（在后排），是 ②。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 98.4\" width=\"490\" height=\"98.4\"><polygon points=\"24,49.2 38,38 66,38 52,49.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"52,77.2 66,66 66,38 52,49.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"24,77.2 52,77.2 52,49.2 24,49.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"24,21.2 38,10 66,10 52,21.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"52,49.2 66,38 66,10 52,21.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"24,49.2 52,49.2 52,21.2 24,21.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"52,49.2 66,38 94,38 80,49.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"80,77.2 94,66 94,38 80,49.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"52,77.2 80,77.2 80,49.2 52,49.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"80,49.2 94,38 122,38 108,49.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"108,77.2 122,66 122,38 108,49.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"80,77.2 108,77.2 108,49.2 80,49.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"80,21.2 94,10 122,10 108,21.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"108,49.2 122,38 122,10 108,21.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"80,49.2 108,49.2 108,21.2 80,21.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"10,60.4 24,49.2 52,49.2 38,60.4\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"38,88.4 52,77.2 52,49.2 38,60.4\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"10,88.4 38,88.4 38,60.4 10,60.4\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"38,60.4 52,49.2 80,49.2 66,60.4\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"66,88.4 80,77.2 80,49.2 66,60.4\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"38,88.4 66,88.4 66,60.4 38,60.4\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><rect x=\"152\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"152\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"188\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"179\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><rect x=\"246\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"246\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"264\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"282\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"282\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"273\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><rect x=\"340\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"340\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"358\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"358\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><rect x=\"416\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"434\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"434\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"452\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"443\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></svg>",
+     "id": "5-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的图形中，绕它的中心旋转 90° 后能和原来的图形完全重合的是（　）。",
+     "options": [
+      "长方形",
+      "正方形",
+      "等边三角形",
+      "平行四边形"
+     ],
+     "answer": "正方形",
+     "score": 3,
+     "explanation": "正方形的四条边一样长、四个角都是直角，绕中心转 90° 后正好和原来重合；长方形要转 180° 才能重合。",
+     "id": "5-4"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一块三角形空地，底是 240 米，高是 150 米。它的面积是多少公顷？",
+     "answers": [
+      "1.8"
+     ],
+     "score": 5,
+     "explanation": "面积：240×150÷2＝18000（平方米），18000 平方米＝1.8 公顷。",
+     "unit": "公顷",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一卷彩带长 20 米，每扎一朵花要用 0.7 米。这卷彩带最多能扎多少朵花？",
+     "answers": [
+      "28"
+     ],
+     "score": 4,
+     "explanation": "20÷0.7≈28.6，剩下的彩带不够再扎一朵，用去尾法：28 朵。",
+     "unit": "朵",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一辆汽车每小时行 v 千米，行了 3.5 小时后离终点还有 40 千米，全程是（3.5v＋40）千米。当 v＝64 时，全程是多少千米？",
+     "answers": [
+      "264"
+     ],
+     "score": 4,
+     "explanation": "代入 v＝64：3.5×64＋40＝224＋40＝264（千米）。",
+     "unit": "千米",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一座大桥长 720 米，在桥的两边每隔 8 米装一盏灯，两端都装。一共要装多少盏灯？",
+     "answers": [
+      "182"
+     ],
+     "score": 4,
+     "explanation": "一边：720÷8＝90（个间隔），90＋1＝91（盏）；两边：91×2＝182（盏）。",
+     "unit": "盏",
+     "id": "6-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "袋子里有红球和黄球共 15 个，摸到红球的可能性比黄球小。红球最多有几个？",
+     "answers": [
+      "7"
+     ],
+     "score": 5,
+     "explanation": "红球要比黄球少。红球 7 个时黄球 8 个，红球少；红球 8 个时黄球只有 7 个，红球多了。所以红球最多 7 个。",
+     "unit": "个",
+     "id": "6-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷范围：全册第一至第八单元。",
+   "题目均为自编；全部得数用 Python 计算核对，视图由 gen 脚本计算核对，图形标注的数据与画法一致。"
+  ],
+  "sources": [
+   "NAS：26秋五年级上册数学《单元重点知识必备课课贴》人教（全册八个单元）",
+   "sites/math/banks/ 中本学期游戏题库：views、decimul、decidiv、motion、letters、area、chance、trees"
+  ]
+ }
+}

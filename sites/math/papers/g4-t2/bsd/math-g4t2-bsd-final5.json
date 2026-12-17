@@ -1,0 +1,486 @@
+{
+ "id": "math-g4t2-bsd-final5",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "bsd",
+ "kind": "final",
+ "set": 5,
+ "title": "四年级下册 期末测试卷（五）",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "一个小数，个位上是 9，十分位上是 0，百分位上是 3，这个小数是[0]，读作[1]。",
+     "answers": [
+      [
+       "9.03"
+      ],
+      [
+       "九点零三"
+      ]
+     ],
+     "score": 2,
+     "explanation": "按数位写出 9.03，读作九点零三。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "把 0.38 的小数点向右移动一位是[0]。",
+     "answers": [
+      [
+       "3.8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "0.38×10＝3.8。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "比 1 小 0.01 的数是[0]。",
+     "answers": [
+      [
+       "0.99"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1－0.01＝0.99。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "1.5×0.6＝[0]",
+     "answers": [
+      [
+       "0.9"
+      ]
+     ],
+     "score": 2,
+     "explanation": "15×6＝90，两位小数：0.90＝0.9。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个三角形的两个角分别是 55° 和 45°，第三个角是[0]°，按角分它是[1]三角形。",
+     "answers": [
+      [
+       "80"
+      ],
+      [
+       "锐角"
+      ]
+     ],
+     "score": 2,
+     "explanation": "180°－55°－45°＝80°，三个角都是锐角，是锐角三角形。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "梯形中互相平行的一组对边叫作梯形的[0]，不平行的一组对边叫作梯形的[1]。",
+     "answers": [
+      [
+       "底",
+       "上底和下底",
+       "上底、下底"
+      ],
+      [
+       "腰"
+      ]
+     ],
+     "score": 2,
+     "explanation": "梯形平行的一组对边是上底和下底，不平行的一组对边是腰。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "一辆汽车每小时行 v 千米，行 5 小时，一共行[0]千米。",
+     "answers": [
+      [
+       "5v",
+       "5×v",
+       "v×5"
+      ]
+     ],
+     "score": 2,
+     "explanation": "速度×时间：v×5＝5v。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "如果 x＋4.6＝10，那么 x＝[0]。",
+     "answers": [
+      [
+       "5.4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "x＝10－4.6＝5.4。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "3 个 m 相加可以写成[0]；当 m＝8 时，它的值是[1]。",
+     "answers": [
+      [
+       "3m",
+       "3×m",
+       "m×3"
+      ],
+      [
+       "24"
+      ]
+     ],
+     "score": 2,
+     "explanation": "m＋m＋m＝3m，3×8＝24。",
+     "id": "1-9"
+    },
+    {
+     "type": "fill",
+     "text": "一个立体图形从正面、左面、上面看都是 1 个正方形，这个立体图形可能是一个[0]。",
+     "answers": [
+      [
+       "正方体",
+       "小正方体"
+      ]
+     ],
+     "score": 2,
+     "explanation": "从三个方向看都是一个正方形，可以是一个正方体。",
+     "id": "1-10"
+    },
+    {
+     "type": "fill",
+     "text": "4 名同学的平均身高是 1.4 米，他们的身高一共是[0]米。",
+     "answers": [
+      [
+       "5.6"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1.4×4＝5.6（米）。",
+     "id": "1-11"
+    },
+    {
+     "type": "fill",
+     "text": "一个条形统计图中，纵轴每格表示 10 千克，一个直条高 4 格半，表示[0]千克。",
+     "answers": [
+      [
+       "45"
+      ]
+     ],
+     "score": 2,
+     "explanation": "10×4.5＝45（千克）。",
+     "id": "1-12"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "3.05 和 3.050 的大小相等。",
+     "answer": true,
+     "score": 2,
+     "explanation": "在小数末尾添上 0，大小不变。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个三角形中最大的角是 60°，它一定是等边三角形。",
+     "answer": true,
+     "score": 2,
+     "explanation": "三个角的和是 180°，最大的角是 60°，三个角只能都是 60°，是等边三角形。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "3x＋4＝19 的解是 x＝5。",
+     "answer": true,
+     "score": 2,
+     "explanation": "把 x＝5 代入：3×5＋4＝19，左右相等。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "0.25×0.4 的积是 1。",
+     "answer": false,
+     "score": 2,
+     "explanation": "25×4＝100，三位小数：0.100＝0.1。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "从正面看和从左面看都是一排 2 个正方形的立体图形，一定只用了 2 个小正方体。",
+     "answer": false,
+     "score": 2,
+     "explanation": "还可能用 3 个或 4 个小正方体，比如前后两排各摆 2 个也是这样。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "在 0.□5 的□里填一个数字，使它比 0.45 大，能填的数字有（　）个。",
+     "options": [
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "5",
+     "score": 2,
+     "explanation": "□里填 5、6、7、8、9 都比 0.45 大，填 4 正好等于 0.45，所以有 5 个。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个三角形中，有一个角是 65°，另一个角是 25°，这个三角形是（　）。",
+     "options": [
+      "锐角三角形",
+      "直角三角形",
+      "钝角三角形"
+     ],
+     "answer": "直角三角形",
+     "score": 2,
+     "explanation": "180°－65°－25°＝90°，是直角三角形。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "当 a＝5 时，a×a 等于（　）。",
+     "options": [
+      "10",
+      "25",
+      "55"
+     ],
+     "answer": "25",
+     "score": 2,
+     "explanation": "a×a＝5×5＝25。注意不是 5＋5。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "左边的立体图形用 7 个小正方体搭成：前排左边、中间各 1 个；后排左边叠放 2 个、中间 1 个、右边叠放 2 个。从正面看到的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 2,
+     "explanation": "从正面看有 3 列：左边一列有 2 层，中间一列 1 层，右边一列 2 层。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 534.2 161\" width=\"534.2\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,69.6 130.2,48 166.2,48 144.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,105.6 144.6,69.6 166.2,48 166.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"36.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,33.6 58.2,12 94.2,12 72.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,69.6 72.6,33.6 94.2,12 94.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"33.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,33.6 130.2,12 166.2,12 144.6,33.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,69.6 144.6,33.6 166.2,12 166.2,48\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,91.2 72.6,69.6 108.6,69.6 87,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,127.2 87,91.2 108.6,69.6 108.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"206.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"230.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"254.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"230.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"242.2\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"322.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"322.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"346.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"370.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"370.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"358.2\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"438.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"462.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"486.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"438.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"462.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"474.2\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面算式中，积是两位小数的是（　）。",
+     "options": [
+      "0.4×0.5",
+      "1.3×0.7",
+      "2.5×0.04"
+     ],
+     "answer": "1.3×0.7",
+     "score": 2,
+     "explanation": "0.4×0.5＝0.2，1.3×0.7＝0.91，2.5×0.04＝0.1，只有 0.91 是两位小数。",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "三个连续自然数的平均数是 15，这三个数中最大的是（　）。",
+     "options": [
+      "15",
+      "16",
+      "17"
+     ],
+     "answer": "16",
+     "score": 2,
+     "explanation": "三个连续自然数的平均数就是中间的数，三个数是 14、15、16，最大的是 16。",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数：0.9＋0.6＝[0]　5.3－1.3＝[1]　0.7×0.01＝[2]　0.125×8＝[3]",
+     "answers": [
+      [
+       "1.5"
+      ],
+      [
+       "4"
+      ],
+      [
+       "0.007"
+      ],
+      [
+       "1"
+      ]
+     ],
+     "score": 4,
+     "explanation": "0.9＋0.6＝1.5；5.3－1.3＝4；7×1＝7，三位小数：0.7×0.01＝0.007；0.125×8＝1。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：18.36＋4.7＝",
+     "answers": [
+      "23.06"
+     ],
+     "score": 4,
+     "explanation": "小数点对齐：18.36＋4.70＝23.06。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：1.08×75＝",
+     "answers": [
+      "81"
+     ],
+     "score": 4,
+     "explanation": "108×75＝8100，两位小数：81.00＝81。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：40－25.08＝",
+     "answers": [
+      "14.92"
+     ],
+     "score": 4,
+     "explanation": "40 看作 40.00：40.00－25.08＝14.92。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：x＋2.75＝9.4，x＝？",
+     "answers": [
+      "6.65",
+      "x=6.65"
+     ],
+     "score": 4,
+     "explanation": "两边同时减 2.75：x＝9.4－2.75＝6.65。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：3x－9＝42，x＝？",
+     "answers": [
+      "17",
+      "x=17"
+     ],
+     "score": 4,
+     "explanation": "两边同时加 9：3x＝51；两边同时除以 3：x＝51÷3＝17。",
+     "id": "4-6"
+    }
+   ]
+  },
+  {
+   "title": "五、看图解答",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "如图，求 ∠1 的度数。",
+     "answers": [
+      "117"
+     ],
+     "score": 5,
+     "explanation": "180°－24°－39°＝117°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"89.9082,170 260,170 40,72.0497\" fill=\"#eef5fc\" stroke=\"#333\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"103.493\" y=\"152.831\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">∠1</text><text x=\"198.84\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">24°</text><text x=\"68.2495\" y=\"103.857\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">39°</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "看统计图：[0]月销量最多；从[1]月到[2]月销量增加得最多。",
+     "answers": [
+      [
+       "4",
+       "四"
+      ],
+      [
+       "3",
+       "三"
+      ],
+      [
+       "4",
+       "四"
+      ]
+     ],
+     "score": 5,
+     "explanation": "4 月的点最高，是 60 台；每月的增加：45－30＝15，60－40＝20，从 3 月到 4 月增加 20 台，最多。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 285\" width=\"370\" height=\"285\" font-family=\"sans-serif\" font-size=\"16\"><text x=\"200\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">某商店 1—5 月电视机销量</text><text x=\"20\" y=\"38\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\">单位：台</text><line x1=\"60\" y1=\"262\" x2=\"350\" y2=\"262\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"266\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"60\" y1=\"228.667\" x2=\"350\" y2=\"228.667\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"232.667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">10</text><line x1=\"60\" y1=\"195.333\" x2=\"350\" y2=\"195.333\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"199.333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"60\" y1=\"162\" x2=\"350\" y2=\"162\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"166\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">30</text><line x1=\"60\" y1=\"128.667\" x2=\"350\" y2=\"128.667\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"132.667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">40</text><line x1=\"60\" y1=\"95.3333\" x2=\"350\" y2=\"95.3333\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"99.3333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">50</text><line x1=\"60\" y1=\"62\" x2=\"350\" y2=\"62\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"66\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">60</text><line x1=\"60\" y1=\"262\" x2=\"60\" y2=\"57\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"262\" x2=\"350\" y2=\"262\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"93.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">1月</text><text x=\"149.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">2月</text><text x=\"205.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">3月</text><text x=\"261.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">4月</text><text x=\"317.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">5月</text><polyline points=\"93.6,162 149.6,112 205.6,128.667 261.6,62 317.6,78.6667\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"93.6\" cy=\"162\" r=\"4\" fill=\"#c0392b\"/><text x=\"93.6\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">30</text><circle cx=\"149.6\" cy=\"112\" r=\"4\" fill=\"#c0392b\"/><text x=\"149.6\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">45</text><circle cx=\"205.6\" cy=\"128.667\" r=\"4\" fill=\"#c0392b\"/><text x=\"205.6\" y=\"119.667\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">40</text><circle cx=\"261.6\" cy=\"62\" r=\"4\" fill=\"#c0392b\"/><text x=\"261.6\" y=\"53\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">60</text><circle cx=\"317.6\" cy=\"78.6667\" r=\"4\" fill=\"#c0392b\"/><text x=\"317.6\" y=\"69.6667\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">55</text></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一桶纯净水 18.9 升，用了 7.65 升，还剩多少升？",
+     "answers": [
+      "11.25"
+     ],
+     "score": 5,
+     "explanation": "18.9－7.65＝11.25（升）。",
+     "unit": "升",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "每块地砖 0.36 平方米，铺一间客厅正好用了 125 块。这间客厅的面积是多少平方米？",
+     "answers": [
+      "45"
+     ],
+     "score": 5,
+     "explanation": "0.36×125＝45（平方米）。",
+     "unit": "平方米",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "爸爸今年 38 岁，比小林年龄的 3 倍还多 5 岁。小林今年多少岁？（可以列方程解）",
+     "answers": [
+      "11"
+     ],
+     "score": 5,
+     "explanation": "设小林 x 岁：3x＋5＝38，3x＝33，x＝33÷3＝11。",
+     "unit": "岁",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "某小组 6 名同学收集废电池，分别收集了 12、15、9、14、10、12 节。平均每人收集多少节？",
+     "answers": [
+      "12"
+     ],
+     "score": 5,
+     "explanation": "(12＋15＋9＋14＋10＋12)÷6＝72÷6＝12（节）。",
+     "unit": "节",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册六个单元：小数的意义和加减法、认识三角形和四边形、小数乘法、观察物体、认识方程、数据的表示和分析。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ }
+}

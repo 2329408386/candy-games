@@ -1,0 +1,586 @@
+{
+ "id": "english-g4t2-final5",
+ "subject": "english",
+ "term": "g4-t2",
+ "edition": null,
+ "kind": "final",
+ "set": 5,
+ "title": "四年级下册 期末测试卷（五）",
+ "minutes": 70,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、听录音，选出相应的图片",
+   "instruction": "听录音，选出与录音内容相符的图片。录音可以重复播放。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "cough",
+     "options": [
+      "😂 大笑",
+      "🤧 咳嗽",
+      "😴 睡觉"
+     ],
+     "answer": "🤧 咳嗽",
+     "explanation": "录音读的是 cough，意思是“咳嗽”。",
+     "id": "1-1",
+     "score": 2,
+     "audio": "en-cough.422ee506.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "swim",
+     "options": [
+      "🏊 游泳",
+      "🚲 骑自行车",
+      "♟️ 下棋"
+     ],
+     "answer": "🏊 游泳",
+     "explanation": "录音读的是 swim，意思是“游泳”。",
+     "id": "1-2",
+     "score": 2,
+     "audio": "en-swim.d0b1dd1d.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "flower",
+     "options": [
+      "🌳 树",
+      "🌰 种子",
+      "🌸 花"
+     ],
+     "answer": "🌸 花",
+     "explanation": "录音读的是 flower，意思是“花”。",
+     "id": "1-3",
+     "score": 2,
+     "audio": "en-flower.d72b2885.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "science fair",
+     "options": [
+      "🎨 艺术节",
+      "🔬 科技展",
+      "🎵 音乐节"
+     ],
+     "answer": "🔬 科技展",
+     "explanation": "录音读的是 science fair，意思是“科技展”。",
+     "id": "1-4",
+     "score": 2,
+     "audio": "en-science-fair.8b562189.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出相应的图片。",
+     "audioText": "trousers",
+     "options": [
+      "👖 长裤",
+      "🩳 短裤",
+      "👗 连衣裙"
+     ],
+     "answer": "👖 长裤",
+     "explanation": "录音读的是 trousers，意思是“长裤”。",
+     "id": "1-5",
+     "score": 2,
+     "audio": "en-trousers.40208b87.mp3"
+    }
+   ]
+  },
+  {
+   "title": "二、听录音，选出你听到的句子",
+   "instruction": "听录音，选出你听到的句子。录音可以重复播放。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "Mrs Brown is a painter.",
+     "options": [
+      "Mr Brown is a painter.",
+      "Mrs Brown is a painter.",
+      "Mrs Brown is a farmer."
+     ],
+     "answer": "Mrs Brown is a painter.",
+     "explanation": "录音读的是“Mrs Brown is a painter.”。注意 Mrs（夫人）和 Mr（先生），painter 是“画家”。",
+     "id": "2-1",
+     "score": 2,
+     "audio": "en-mrs-brown-is-a-painter.8ce0e9db.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "He feels better now.",
+     "options": [
+      "He feels better now.",
+      "He feels tired now.",
+      "She feels better now."
+     ],
+     "answer": "He feels better now.",
+     "explanation": "录音读的是“He feels better now.”。feel better 是“感觉好些了”。",
+     "id": "2-2",
+     "score": 2,
+     "audio": "en-he-feels-better-now.7f5b0350.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "The leaves are green.",
+     "options": [
+      "The leaves are yellow.",
+      "The trees are green.",
+      "The leaves are green."
+     ],
+     "answer": "The leaves are green.",
+     "explanation": "录音读的是“The leaves are green.”。leaves 是“叶子”（复数）。",
+     "id": "2-3",
+     "score": 2,
+     "audio": "en-the-leaves-are-green.54ca3923.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "Let's vote for the best design.",
+     "options": [
+      "Let's vote for the best song.",
+      "Let's vote for the best design.",
+      "Let's look at the best design."
+     ],
+     "answer": "Let's vote for the best design.",
+     "explanation": "录音读的是“Let's vote for the best design.”。vote for 是“投票选”。",
+     "id": "2-4",
+     "score": 2,
+     "audio": "en-let-s-vote-for-the-best-design.3ff60266.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出你听到的句子。",
+     "audioText": "Put on your scarf.",
+     "options": [
+      "Put on your scarf.",
+      "Put on your hat.",
+      "Take off your scarf."
+     ],
+     "answer": "Put on your scarf.",
+     "explanation": "录音读的是“Put on your scarf.”。put on 是“穿上、戴上”，scarf 是“围巾”。",
+     "id": "2-5",
+     "score": 2,
+     "audio": "en-put-on-your-scarf.255b83bb.mp3"
+    }
+   ]
+  },
+  {
+   "title": "三、听录音，选出合适的答语",
+   "instruction": "听问句或句子，选出最合适的答语。录音可以重复播放。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "Who is the man in the white coat?",
+     "options": [
+      "He's tall.",
+      "He's a doctor.",
+      "He's fine."
+     ],
+     "answer": "He's a doctor.",
+     "explanation": "录音问的是“Who is the man in the white coat?”。问那个穿白大褂的人是谁，回答他的身份：医生。",
+     "id": "3-1",
+     "score": 2,
+     "audio": "en-who-is-the-man-in-the-white-coat.8f70262d.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "What colour is your skirt?",
+     "options": [
+      "It's short.",
+      "It's my skirt.",
+      "It's pink."
+     ],
+     "answer": "It's pink.",
+     "explanation": "录音问的是“What colour is your skirt?”。What colour 问颜色，回答颜色。",
+     "id": "3-2",
+     "score": 2,
+     "audio": "en-what-colour-is-your-skirt.c228bbe8.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "Who can play the piano in your class?",
+     "options": [
+      "Lily can.",
+      "Lily is.",
+      "Lily does."
+     ],
+     "answer": "Lily can.",
+     "explanation": "录音问的是“Who can play the piano in your class?”。问句用 can，回答 Lily can.。",
+     "id": "3-3",
+     "score": 2,
+     "audio": "en-who-can-play-the-piano-in-your-class.af3a3a1e.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "When will the flowers come out?",
+     "options": [
+      "In the garden.",
+      "In spring.",
+      "They're red."
+     ],
+     "answer": "In spring.",
+     "explanation": "录音问的是“When will the flowers come out?”。When 问时间，回答 In spring.（在春天）。",
+     "id": "3-4",
+     "score": 2,
+     "audio": "en-when-will-the-flowers-come-out.f5bf413e.mp3"
+    },
+    {
+     "type": "choice",
+     "prompt": "听录音，选出合适的答语。",
+     "audioText": "How long is the show?",
+     "options": [
+      "It's on Monday.",
+      "It's in the hall.",
+      "It's one hour long."
+     ],
+     "answer": "It's one hour long.",
+     "explanation": "录音问的是“How long is the show?”。How long 问多长时间，回答 It's one hour long.。",
+     "id": "3-5",
+     "score": 2,
+     "audio": "en-how-long-is-the-show.91222c6d.mp3"
+    }
+   ]
+  },
+  {
+   "title": "四、单项选择",
+   "instruction": "选出最合适的一项填空。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "My uncle and aunt ___ on a farm.",
+     "options": [
+      "works",
+      "work",
+      "working"
+     ],
+     "answer": "work",
+     "explanation": "主语 my uncle and aunt 是两个人，动词用原形 work。",
+     "id": "4-1",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "What's wrong ___ you?",
+     "options": [
+      "for",
+      "at",
+      "with"
+     ],
+     "answer": "with",
+     "explanation": "What's wrong with you? 你怎么了？",
+     "id": "4-2",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "Mary ___ the piano very well.",
+     "options": [
+      "plays",
+      "play",
+      "playing"
+     ],
+     "answer": "plays",
+     "explanation": "Mary 是第三人称单数，用 plays。",
+     "id": "4-3",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "A sunflower ___ a lot of sun.",
+     "options": [
+      "need",
+      "needs",
+      "needing"
+     ],
+     "answer": "needs",
+     "explanation": "a sunflower 是单数，用 needs。",
+     "id": "4-4",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "The tree has many ___.",
+     "options": [
+      "root",
+      "a root",
+      "roots"
+     ],
+     "answer": "roots",
+     "explanation": "many 后面用复数 roots。",
+     "id": "4-5",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "What do you do ___ sports day?",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": "on",
+     "explanation": "在具体的某一天用 on：on sports day。",
+     "id": "4-6",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "Please ___ notes in class.",
+     "options": [
+      "takes",
+      "take",
+      "taking"
+     ],
+     "answer": "take",
+     "explanation": "Please 后面用动词原形 take。",
+     "id": "4-7",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "This ___ is too big.",
+     "options": [
+      "shoes",
+      "trousers",
+      "sweater"
+     ],
+     "answer": "sweater",
+     "explanation": "this 和 is 说明是单数，shoes、trousers 都是复数，只能选 sweater。",
+     "id": "4-8",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "___ you wearing a coat? — Yes, I am.",
+     "options": [
+      "Are",
+      "Do",
+      "Is"
+     ],
+     "answer": "Are",
+     "explanation": "答语用 I am，问句用 Are you …?",
+     "id": "4-9",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "These socks are ___.",
+     "options": [
+      "Lily",
+      "Lily's",
+      "Lilys"
+     ],
+     "answer": "Lily's",
+     "explanation": "表示“莉莉的”用 Lily's。",
+     "id": "4-10",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "五、情景交际",
+   "instruction": "根据情景，选出最合适的一项。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "你想礼貌地问一位叔叔是做什么工作的，你说：",
+     "options": [
+      "How old are you?",
+      "What do you do?",
+      "What's your name?"
+     ],
+     "answer": "What do you do?",
+     "explanation": "问职业用 What do you do?",
+     "id": "5-1",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "同学比赛输了很难过，你安慰他：",
+     "options": [
+      "Don't be sad.",
+      "Don't be late.",
+      "Don't shout."
+     ],
+     "answer": "Don't be sad.",
+     "explanation": "Don't be sad. 别难过。",
+     "id": "5-2",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "你想问同学会不会表演（演戏），你说：",
+     "options": [
+      "Do you like acting?",
+      "Can you act?",
+      "Where do you act?"
+     ],
+     "answer": "Can you act?",
+     "explanation": "问会不会用 Can you …?，act 表演。",
+     "id": "5-3",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "你想告诉大家你的向日葵现在长高了，你说：",
+     "options": [
+      "The sunflower is thin.",
+      "I have a sunflower seed.",
+      "The sunflower is tall now."
+     ],
+     "answer": "The sunflower is tall now.",
+     "explanation": "tall 高的，now 现在。",
+     "id": "5-4",
+     "score": 2
+    },
+    {
+     "type": "choice",
+     "prompt": "你想问书展在哪里，你说：",
+     "options": [
+      "When is the book fair?",
+      "Where is the book fair?",
+      "What is the book fair?"
+     ],
+     "answer": "Where is the book fair?",
+     "explanation": "问地点用 Where。",
+     "id": "5-5",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "六、补全对话",
+   "instruction": "从方框里选词补全对话，每个词只用一次，注意句首字母大写。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "选词填空（When, sing, wear, worried, well）：\nA: [0] is the music festival?\nB: It's on Saturday. We will [1] an English song.\nA: What will you [2]?\nB: A white shirt and a blue skirt.\nA: How do you feel?\nB: A little [3]. But my friends say I can sing [4].",
+     "answers": [
+      [
+       "When",
+       "when"
+      ],
+      [
+       "sing",
+       "Sing"
+      ],
+      [
+       "wear",
+       "Wear"
+      ],
+      [
+       "worried",
+       "Worried"
+      ],
+      [
+       "well",
+       "Well"
+      ]
+     ],
+     "explanation": "答语 on Saturday 是时间，用 When；will 后面用原形 sing、wear；a little worried 有点担心；sing well 唱得好。",
+     "id": "6-1",
+     "score": 10
+    }
+   ]
+  },
+  {
+   "title": "七、阅读理解",
+   "instruction": "读短文，判断句子是否正确，或选出正确答案。",
+   "passage": "It's Monday morning. Bob gets up late. He can't find his school uniform. He feels worried.\n\"Mum, where's my uniform?\" he shouts.\n\"It's on your bed,\" says Mum. \"And put on your sweater. It's cold today.\"\nBob puts on his uniform and his green sweater. But the trousers are too long! They are his brother's trousers.\nBob laughs. He changes the trousers and runs to school. Today is the art festival. He doesn't want to be late.",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "How does Bob feel when he can't find his uniform?",
+     "options": [
+      "Happy.",
+      "Worried.",
+      "Excited."
+     ],
+     "answer": "Worried.",
+     "explanation": "短文说 He can't find his school uniform. He feels worried.",
+     "id": "7-1",
+     "score": 3
+    },
+    {
+     "type": "judge",
+     "prompt": "Bob's uniform is on his bed.",
+     "answer": true,
+     "explanation": "妈妈说 It's on your bed.",
+     "id": "7-2",
+     "score": 3
+    },
+    {
+     "type": "choice",
+     "prompt": "What colour is Bob's sweater?",
+     "options": [
+      "Red.",
+      "Blue.",
+      "Green."
+     ],
+     "answer": "Green.",
+     "explanation": "短文说 his green sweater。",
+     "id": "7-3",
+     "score": 3
+    },
+    {
+     "type": "judge",
+     "prompt": "The long trousers are Bob's.",
+     "answer": false,
+     "explanation": "短文说 They are his brother's trousers. 是哥哥的裤子。",
+     "id": "7-4",
+     "score": 3
+    },
+    {
+     "type": "choice",
+     "prompt": "What is at Bob's school today?",
+     "options": [
+      "An art festival.",
+      "A book fair.",
+      "A sports day."
+     ],
+     "answer": "An art festival.",
+     "explanation": "短文说 Today is the art festival.",
+     "id": "7-5",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "八、书面表达",
+   "instruction": "根据提示写一段话。",
+   "items": [
+    {
+     "type": "writing",
+     "prompt": "以“Everyone's got talent”为题，写一写你和你的家人或同学都有什么才艺、擅长什么。",
+     "requirement": "不少于 5 句话；用上 can / be good at …；句子通顺，单词拼写正确，句首字母大写，句末有标点。",
+     "reference": "Everyone's got talent\nI'm good at drawing. I can draw animals very well. My brother can play the violin. My mum is good at dancing. My friend Tom can do magic. Everyone's got talent!",
+     "id": "8-1",
+     "score": 15
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册 Unit 1–Unit 6，书面表达考 Unit 3 才艺话题。",
+   "听力 30 分（选图、选句、选答语），书面表达 15 分自评，其余自动判分。",
+   "阅读短文为自编（Bob 找校服）。"
+  ],
+  "sources": [
+   "外研版（三年级起点）四年级下册（2026 春新教材）目录与单元词表：dzkbw.com sq4x_2026 目录、suyang123 外研版三起四下单词表",
+   "本站四年级下册英语题库 sites/english/banks/g4t2-*.json（各单元词汇与句型）",
+   "题目与短文均为自编"
+  ]
+ }
+}

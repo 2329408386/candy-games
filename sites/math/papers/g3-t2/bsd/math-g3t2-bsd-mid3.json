@@ -1,0 +1,389 @@
+{
+ "id": "math-g3t2-bsd-mid3",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "bsd",
+ "kind": "mid",
+ "set": 3,
+ "title": "三年级下册 期中测试卷（三）",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "0×36＝[0]　　400×5＝[1]",
+     "answers": [
+      [
+       "0"
+      ],
+      [
+       "2000"
+      ]
+     ],
+     "score": 3,
+     "explanation": "0 乘任何数都得 0；4×5＝20，400×5 就在 20 后面添两个 0，得 2000。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "估算 702×5 时，把 702 看成 700，积大约是[0]。",
+     "answers": [
+      [
+       "3500"
+      ]
+     ],
+     "score": 2,
+     "explanation": "700×5＝3500。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "150×6＝[0]，积的末尾有[1]个 0。",
+     "answers": [
+      [
+       "900"
+      ],
+      [
+       "2",
+       "两"
+      ]
+     ],
+     "score": 3,
+     "explanation": "15×6＝90，再添一个 0 得 900，末尾有 2 个 0。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个正方形的边长是 15 分米，它的周长是[0]分米。",
+     "answers": [
+      [
+       "60"
+      ]
+     ],
+     "score": 3,
+     "explanation": "15×4＝60（分米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形的周长是 30 厘米，宽是 6 厘米，长是[0]厘米。",
+     "answers": [
+      [
+       "9"
+      ]
+     ],
+     "score": 3,
+     "explanation": "长＋宽＝30÷2＝15（厘米），长＝15－6＝9（厘米）。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "一个长 6 厘米、宽 4 厘米的长方形有[0]条对称轴。",
+     "answers": [
+      [
+       "2",
+       "两"
+      ]
+     ],
+     "score": 3,
+     "explanation": "长方形上下对折、左右对折都能完全重合，有 2 条对称轴。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "钟面上的分针从 12 走到 3，是[0]现象（填“平移”或“旋转”），走了[1]分钟。",
+     "answers": [
+      [
+       "旋转"
+      ],
+      [
+       "15"
+      ]
+     ],
+     "score": 4,
+     "explanation": "分针绕着钟面中心转动，是旋转；从 12 到 3 走了 3 个大格，3×5＝15（分钟）。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "用 4 根同样长的小棒正好围成一个周长是 32 厘米的正方形，每根小棒长[0]厘米。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "score": 3,
+     "explanation": "每根小棒就是正方形的一条边：32÷4＝8（厘米）。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "两位数乘一位数，积可能是三位数。",
+     "answer": true,
+     "score": 2,
+     "explanation": "比如 25×4＝100，积是三位数。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "直升机螺旋桨的转动是平移。",
+     "answer": false,
+     "score": 2,
+     "explanation": "螺旋桨绕着中心转动，是旋转。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "正方形只有 2 条对称轴。",
+     "answer": false,
+     "score": 2,
+     "explanation": "正方形横着、竖着、沿两条对角线对折都能重合，有 4 条对称轴。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "正方形的周长是它边长的 4 倍。",
+     "answer": true,
+     "score": 2,
+     "explanation": "正方形有 4 条一样长的边，周长＝边长×4。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "两个周长都是 12 厘米的正方形拼成一个长方形，这个长方形的周长是 24 厘米。",
+     "answer": false,
+     "score": 2,
+     "explanation": "每个正方形边长 12÷4＝3（厘米），拼成长 6 厘米、宽 3 厘米的长方形，周长是 (6＋3)×2＝18（厘米），中间拼在一起的两条边不算。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "403×6 的积是几位数？",
+     "options": [
+      "三位数",
+      "四位数",
+      "五位数"
+     ],
+     "answer": "四位数",
+     "score": 2,
+     "explanation": "403×6＝2418，是四位数。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个汉字是轴对称图形？",
+     "options": [
+      "中",
+      "我",
+      "你"
+     ],
+     "answer": "中",
+     "score": 2,
+     "explanation": "“中”左右对折能完全重合。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪种运动是平移？",
+     "options": [
+      "拧螺丝",
+      "缆车沿着缆绳直直地前进",
+      "钟摆摆动"
+     ],
+     "answer": "缆车沿着缆绳直直地前进",
+     "score": 2,
+     "explanation": "缆车沿直线移动，是平移；拧螺丝和钟摆摆动都是旋转。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个长方形长 10 厘米、宽 6 厘米，一个正方形的周长和它相等，这个正方形的边长是多少？",
+     "options": [
+      "8 厘米",
+      "16 厘米",
+      "32 厘米"
+     ],
+     "answer": "8 厘米",
+     "score": 2,
+     "explanation": "长方形周长 (10＋6)×2＝32（厘米），正方形边长 32÷4＝8（厘米）。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "□×4 的积是三位数，□里是两位数，□里最小填多少？",
+     "options": [
+      "24",
+      "25",
+      "30"
+     ],
+     "answer": "25",
+     "score": 2,
+     "explanation": "24×4＝96 是两位数，25×4＝100 是三位数，所以最小填 25。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "64×3＝",
+     "answers": [
+      "192"
+     ],
+     "score": 3,
+     "explanation": "64×3＝192。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "95×8＝",
+     "answers": [
+      "760"
+     ],
+     "score": 3,
+     "explanation": "95×8＝760。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "507×4＝",
+     "answers": [
+      "2028"
+     ],
+     "score": 3,
+     "explanation": "507×4＝2028。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "380×5＝",
+     "answers": [
+      "1900"
+     ],
+     "score": 3,
+     "explanation": "380×5＝1900。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "146×6＝",
+     "answers": [
+      "876"
+     ],
+     "score": 3,
+     "explanation": "146×6＝876。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "329×3＝",
+     "answers": [
+      "987"
+     ],
+     "score": 3,
+     "explanation": "329×3＝987。",
+     "id": "4-6"
+    },
+    {
+     "type": "fill",
+     "text": "每个小方格的边长是 1 厘米，这个图形的周长是[0]厘米。",
+     "answers": [
+      [
+       "22"
+      ]
+     ],
+     "score": 6,
+     "explanation": "把上面凸出部分的横边向上移、竖边向两边移，正好围成长 7 厘米、宽 4 厘米的长方形：(7＋4)×2＝22（厘米）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 254 176\" width=\"254\" height=\"176\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"254\" height=\"176\" fill=\"#fff\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"36\" y1=\"10\" x2=\"36\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"62\" y1=\"10\" x2=\"62\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"88\" y1=\"10\" x2=\"88\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"114\" y1=\"10\" x2=\"114\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"140\" y1=\"10\" x2=\"140\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"166\" y1=\"10\" x2=\"166\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"192\" y1=\"10\" x2=\"192\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"218\" y1=\"10\" x2=\"218\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"244\" y1=\"10\" x2=\"244\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"244\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"36\" x2=\"244\" y2=\"36\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"62\" x2=\"244\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"88\" x2=\"244\" y2=\"88\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"114\" x2=\"244\" y2=\"114\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"140\" x2=\"244\" y2=\"140\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"166\" x2=\"244\" y2=\"166\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"88,36 166,36 166,88 218,88 218,140 36,140 36,88 88,88\" fill=\"#bcd8f0\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+     "id": "4-7"
+    }
+   ],
+   "instruction": "第 1～6 题列竖式计算，只填得数；第 7 题看图填空。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一辆大客车能坐 45 人，学校租了 6 辆，最多能坐多少人？",
+     "answers": [
+      "270"
+     ],
+     "score": 6,
+     "explanation": "45×6＝270（人）。",
+     "unit": "人",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个正方形鱼塘的边长是 34 米，沿着鱼塘边走一圈是多少米？",
+     "answers": [
+      "136"
+     ],
+     "score": 6,
+     "explanation": "求正方形的周长：34×4＝136（米）。",
+     "unit": "米",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个书架有 4 层，每层放 126 本书，书架上一共有多少本书？",
+     "answers": [
+      "504"
+     ],
+     "score": 6,
+     "explanation": "126×4＝504（本）。",
+     "unit": "本",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个长方形相框长 30 厘米、宽 20 厘米，在它的四周镶一圈木条，木条长多少厘米？",
+     "answers": [
+      "100"
+     ],
+     "score": 7,
+     "explanation": "求长方形的周长：(30＋20)×2＝100（厘米）。",
+     "unit": "厘米",
+     "id": "5-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "商店有 800 个鸡蛋，每盒装 6 个，卖出 125 盒后，还剩多少个鸡蛋？",
+     "answers": [
+      "50"
+     ],
+     "score": 7,
+     "explanation": "卖出 125×6＝750（个），800－750＝50（个）。",
+     "unit": "个",
+     "id": "5-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中范围：第一单元 整数乘法（一）、第二单元 图形的运动（二）、第三单元 周长。"
+  ],
+  "sources": [
+   "北师大版（2024）数学三年级下册：单元与课时目录（网上教学设计目录：武术表演…怎样买最省钱、轴对称…小小设计师、什么是周长…相等的周长、分松果…讲故事、折盒子/叠盒子、不计算城堡/相等城堡/欢庆节日、小小护旗手/抓得住吗）及北师大版新教材三下内容结构解读文章",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构，与第一套及其他各套不重复"
+  ]
+ }
+}

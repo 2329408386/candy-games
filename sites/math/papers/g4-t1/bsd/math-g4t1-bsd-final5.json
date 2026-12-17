@@ -1,0 +1,471 @@
+{
+ "id": "math-g4t1-bsd-final5",
+ "subject": "math",
+ "term": "g4-t1",
+ "edition": "bsd",
+ "kind": "final",
+ "set": 5,
+ "title": "四年级上册 期末测试卷（五）",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "800080000 读作[0]。",
+     "answers": [
+      [
+       "八亿零八万"
+      ]
+     ],
+     "score": 2,
+     "explanation": "分级 8 | 0008 | 0000：八亿，万级开头有 0 读“零八万”，个级全是 0 不读。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "980000 改写成用“万”作单位的数是[0]万。",
+     "answers": [
+      [
+       "98"
+      ]
+     ],
+     "score": 2,
+     "explanation": "去掉末尾 4 个 0，加上“万”字：98 万。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "钟面上 1 时整，时针和分针所成的角是[0]°，是[1]角。",
+     "answers": [
+      [
+       "30"
+      ],
+      [
+       "锐"
+      ]
+     ],
+     "score": 2,
+     "explanation": "相差 1 大格是 30°，比 90° 小，是锐角。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "最大的三位数乘最大的两位数，积是[0]。",
+     "answers": [
+      [
+       "98901"
+      ]
+     ],
+     "score": 2,
+     "explanation": "999×99＝999×100－999＝99900－999＝98901。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "a×c＋b×c＝([0]＋[1])×c",
+     "answers": [
+      [
+       "a"
+      ],
+      [
+       "b"
+      ]
+     ],
+     "score": 2,
+     "explanation": "乘法分配律反过来用：a×c＋b×c＝(a＋b)×c。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "从学校向东北方向走 200 米到书店，那么从书店向[0]方向走[1]米回到学校。",
+     "answers": [
+      [
+       "西南"
+      ],
+      [
+       "200"
+      ]
+     ],
+     "score": 2,
+     "explanation": "回来时方向相反，东北的相反方向是西南，距离不变还是 200 米。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "□56÷64，如果商是两位数，□ 里最小填[0]。",
+     "answers": [
+      [
+       "6",
+       "六"
+      ]
+     ],
+     "score": 2,
+     "explanation": "商是两位数，□56 要大于或等于 640：556＜640，656＞640，所以最小填 6。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "气温从 2℃ 下降 5℃ 后是[0]℃。",
+     "answers": [
+      [
+       "−3",
+       "-3"
+      ]
+     ],
+     "score": 2,
+     "explanation": "从 2℃ 降 2℃ 到 0℃，还要再降 5－2＝3（℃），是 −3℃。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "掷一个普通骰子（1～6 点），掷出的点数大于 6 是[0]的，小于 7 是[1]的。",
+     "answers": [
+      [
+       "不可能"
+      ],
+      [
+       "一定"
+      ]
+     ],
+     "score": 2,
+     "explanation": "骰子最大是 6 点，不可能大于 6；每个点数都小于 7，所以一定小于 7。",
+     "id": "1-9"
+    },
+    {
+     "type": "fill",
+     "text": "480÷16＝30，那么 4800÷160＝[0]，240÷8＝[1]。",
+     "answers": [
+      [
+       "30"
+      ],
+      [
+       "30"
+      ]
+     ],
+     "score": 2,
+     "explanation": "被除数和除数同时乘 10，或同时除以 2，商都不变，还是 30。",
+     "id": "1-10"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "最大的九位数是 999999999。",
+     "answer": true,
+     "score": 2,
+     "explanation": "九位数每一位都是 9 时最大：999999999。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个周角就是一条射线。",
+     "answer": false,
+     "score": 2,
+     "explanation": "周角是角，有顶点和两条重合的边，不能说周角是射线。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "38＋62×5＝(38＋62)×5",
+     "answer": false,
+     "score": 2,
+     "explanation": "左边先算乘法：38＋310＝348；右边先算加法：100×5＝500。不相等。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "两位数除三位数，商可能是一位数，也可能是两位数。",
+     "answer": true,
+     "score": 2,
+     "explanation": "如 180÷20＝9 是一位数，360÷20＝18 是两位数。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "在一个只装有白球的袋子里，摸出黄球是不可能的。",
+     "answer": true,
+     "score": 2,
+     "explanation": "袋子里没有黄球，不可能摸出黄球。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面各数中，省略万位后面的尾数约是 60 万的是（　）。",
+     "options": [
+      "594999",
+      "605000",
+      "600499"
+     ],
+     "answer": "600499",
+     "score": 2,
+     "explanation": "594999 千位是 4，约是 59 万；605000 千位是 5，约是 61 万；600499 千位是 0，约是 60 万。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "量得一个角是 75°，这个角是（　）。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角"
+     ],
+     "answer": "锐角",
+     "score": 2,
+     "explanation": "75° 比 90° 小，是锐角。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "两个数相乘，一个因数乘 5，另一个因数乘 4，积就（　）。",
+     "options": [
+      "乘 9",
+      "乘 20",
+      "不变"
+     ],
+     "answer": "乘 20",
+     "score": 2,
+     "explanation": "积要乘 5×4＝20。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "数对 (4,7) 和 (4,3) 表示的位置在同一（　）。",
+     "options": [
+      "行",
+      "列"
+     ],
+     "answer": "列",
+     "score": 2,
+     "explanation": "两个数对的第一个数都是 4，第一个数表示列，所以在同一列。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面算式中，商最大的是（　）。",
+     "options": [
+      "560÷70",
+      "5600÷700",
+      "560÷7"
+     ],
+     "answer": "560÷7",
+     "score": 2,
+     "explanation": "560÷70＝8，5600÷700＝8，560÷7＝80，商最大的是 560÷7。",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "如果 −3 层表示地下三层，那么 ＋5 层表示（　）。",
+     "options": [
+      "地上五层",
+      "地下五层",
+      "地上二层"
+     ],
+     "answer": "地上五层",
+     "score": 2,
+     "explanation": "负数表示地下，正数就表示地上：＋5 层是地上五层。",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数：900÷30＝[0]　24×50＝[1]　480÷40＝[2]　300×60＝[3]",
+     "answers": [
+      [
+       "30"
+      ],
+      [
+       "1200"
+      ],
+      [
+       "12"
+      ],
+      [
+       "18000"
+      ]
+     ],
+     "score": 4,
+     "explanation": "900÷30 想 90÷3＝30；480÷40 想 48÷4＝12；24×5＝120 添 1 个 0；3×6＝18 添 3 个 0。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：319×42＝",
+     "answers": [
+      "13398"
+     ],
+     "score": 3,
+     "explanation": "319×2＝638，319×40＝12760，638＋12760＝13398。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：806×25＝",
+     "answers": [
+      "20150"
+     ],
+     "score": 3,
+     "explanation": "806×5＝4030，806×20＝16120，4030＋16120＝20150。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：976÷61＝",
+     "answers": [
+      "16"
+     ],
+     "score": 3,
+     "explanation": "61 看作 60 试商：97 里面有 1 个 61，余 36；366 里面有 6 个 61。商 16。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：700÷23＝",
+     "answers": [
+      "30……10",
+      "30...10",
+      "30余10"
+     ],
+     "score": 3,
+     "explanation": "70 里面有 3 个 23（69），余 1；10 不够 23，商 0，余 10。商 30 余 10。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：125×64＝",
+     "answers": [
+      "8000"
+     ],
+     "score": 4,
+     "explanation": "64＝8×8：125×8×8＝1000×8＝8000。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：97×15＝",
+     "answers": [
+      "1455"
+     ],
+     "score": 4,
+     "explanation": "(100－3)×15＝1500－45＝1455。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、看图解答",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "温度计显示的温度是（　）。",
+     "options": [
+      "−2℃",
+      "2℃",
+      "−8℃"
+     ],
+     "answer": "−2℃",
+     "score": 4,
+     "explanation": "液柱顶端在 0 下面第 2 小格，是零下 2℃：−2℃。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 330\" width=\"160\" height=\"330\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"72\" y=\"12\" width=\"16\" height=\"276\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"302\" r=\"16\" fill=\"#e74c3c\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"76\" y=\"176\" width=\"8\" height=\"112\" fill=\"#e74c3c\" stroke=\"none\"/><line x1=\"88\" y1=\"280\" x2=\"102\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"285\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">−10</text><line x1=\"88\" y1=\"267\" x2=\"95\" y2=\"267\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"254\" x2=\"95\" y2=\"254\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"241\" x2=\"95\" y2=\"241\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"228\" x2=\"95\" y2=\"228\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"215\" x2=\"102\" y2=\"215\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"220\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">−5</text><line x1=\"88\" y1=\"202\" x2=\"95\" y2=\"202\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"189\" x2=\"95\" y2=\"189\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"176\" x2=\"95\" y2=\"176\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"163\" x2=\"95\" y2=\"163\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"150\" x2=\"102\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"155\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">0</text><line x1=\"88\" y1=\"137\" x2=\"95\" y2=\"137\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"124\" x2=\"95\" y2=\"124\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"111\" x2=\"95\" y2=\"111\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"98\" x2=\"95\" y2=\"98\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"85\" x2=\"102\" y2=\"85\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"90\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">5</text><line x1=\"88\" y1=\"72\" x2=\"95\" y2=\"72\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"59\" x2=\"95\" y2=\"59\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"46\" x2=\"95\" y2=\"46\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"33\" x2=\"95\" y2=\"33\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"88\" y1=\"20\" x2=\"102\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"108\" y=\"25\" font-size=\"13\" text-anchor=\"start\" fill=\"#222\">10</text><text x=\"110\" y=\"10\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\">℃</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "如图，∠1、∠2、∠3 合成一个平角，∠1＝∠2，∠3＝70°。∠1 是多少度？",
+     "answers": [
+      "55"
+     ],
+     "score": 4,
+     "explanation": "∠1＋∠2＝180°－70°＝110°，∠1 和 ∠2 一样大：110°÷2＝55°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 170\" width=\"340\" height=\"170\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"170\" y1=\"140\" x2=\"320\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"170\" y1=\"140\" x2=\"20\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"170\" y1=\"140\" x2=\"241.7\" y2=\"37.6\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"170\" y1=\"140\" x2=\"127.2\" y2=\"22.5\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M196,140 A26,26 0 0,0 184.9,118.7\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"216.1\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠1</text><path d=\"M188.4,113.8 A32,32 0 0,0 159.1,109.9\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"177.3\" y=\"89.5\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠2</text><path d=\"M161.1,115.6 A26,26 0 0,0 144,140\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"127.4\" y=\"115.2\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\">∠3</text><circle cx=\"170\" cy=\"140\" r=\"3\" fill=\"#333\"/></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "工厂要加工 1080 个零件，每天加工 45 个，几天能加工完？",
+     "answers": [
+      "24"
+     ],
+     "score": 5,
+     "explanation": "1080÷45＝24（天）。",
+     "unit": "天",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个小区有 18 栋楼，每栋楼住 126 户。这个小区一共住多少户？",
+     "answers": [
+      "2268"
+     ],
+     "score": 5,
+     "explanation": "126×18：126×8＝1008，126×10＝1260，1008＋1260＝2268（户）。",
+     "unit": "户",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "存入记作正数，取出记作负数。小红的存钱罐先记 ＋800 元，又记 −350 元，再记 ＋200 元。现在存钱罐里比原来多多少元？",
+     "answers": [
+      "650"
+     ],
+     "score": 5,
+     "explanation": "存入 800 元，取出 350 元，再存入 200 元：800－350＋200＝650（元）。",
+     "unit": "元",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "500 名同学参加考试，每间教室坐 40 人。至少需要多少间教室？",
+     "answers": [
+      "13"
+     ],
+     "score": 5,
+     "explanation": "500÷40＝12（间）……20（人），剩下 20 人还要 1 间：12＋1＝13（间）。",
+     "unit": "间",
+     "id": "6-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "一件衬衫 98 元，一条裤子 102 元。买 12 件衬衫和 12 条裤子，一共要付多少元？",
+     "answers": [
+      "2400"
+     ],
+     "score": 6,
+     "explanation": "(98＋102)×12＝200×12＝2400（元）。",
+     "unit": "元",
+     "id": "6-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册八个单元：认识更大的数、线与角、乘法、运算律、方向与位置、除法、生活中的负数、可能性。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ }
+}

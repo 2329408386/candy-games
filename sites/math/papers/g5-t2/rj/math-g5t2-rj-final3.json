@@ -1,0 +1,511 @@
+{
+ "id": "math-g5t2-rj-final3",
+ "subject": "math",
+ "term": "g5-t2",
+ "edition": "rj",
+ "kind": "final",
+ "set": 3,
+ "title": "五年级下册 期末测试卷（三）",
+ "unitName": "全册（第一单元—第八单元）",
+ "minutes": 80,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "一个数的最大因数是 42，这个数的最小倍数是[0]，它一共有[1]个因数。",
+     "answers": [
+      [
+       "42"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "最大因数和最小倍数都是它本身 42；42 的因数：1、2、3、6、7、14、21、42，共 8 个。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "2又3/5 的分数单位是[0]，它含有[1]个这样的分数单位。",
+     "answers": [
+      [
+       "1/5"
+      ],
+      [
+       "13"
+      ]
+     ],
+     "score": 2,
+     "explanation": "2又3/5＝13/5，分数单位是 1/5，有 13 个。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "4/5＝[0]/40＝[1]（填小数）",
+     "answers": [
+      [
+       "32"
+      ],
+      [
+       "0.8",
+       ".8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "分母 5 乘 8 得 40，分子 4 也乘 8 得 32；4÷5＝0.8。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "0.75 立方米＝[0]立方分米　　5 升＝[1]立方厘米",
+     "answers": [
+      [
+       "750"
+      ],
+      [
+       "5000"
+      ]
+     ],
+     "score": 2,
+     "explanation": "0.75×1000＝750；1 升＝1000 立方厘米，5 升＝5000 立方厘米。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "把两个棱长 3 厘米的正方体拼成一个长方体，这个长方体的表面积是[0]平方厘米，体积是[1]立方厘米。",
+     "answers": [
+      [
+       "90"
+      ],
+      [
+       "54"
+      ]
+     ],
+     "score": 3,
+     "explanation": "拼成长 6、宽 3、高 3 的长方体：（6×3＋6×3＋3×3）×2＝90（平方厘米）；6×3×3＝54（立方厘米）。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "从 6 时到 6 时 20 分，分针绕中心顺时针旋转了[0]°。",
+     "answers": [
+      [
+       "120"
+      ]
+     ],
+     "score": 2,
+     "explanation": "分针每分钟转 6°，20 分钟转 20×6°＝120°（4 个大格）。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "15 瓶钙片中有 1 瓶少了 2 片，用天平至少称[0]次能保证找出这瓶。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "score": 2,
+     "explanation": "9＜15≤27，至少称 3 次。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "5/6－3/8＝[0]；1/4＋3/5＋3/4＝[1]。",
+     "answers": [
+      [
+       "11/24"
+      ],
+      [
+       "8/5",
+       "1又3/5"
+      ]
+     ],
+     "score": 3,
+     "explanation": "20/24－9/24＝11/24；1/4＋3/4＝1，1＋3/5＝8/5＝1又3/5。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "20 和 30 的最大公因数是[0]，最小公倍数是[1]。",
+     "answers": [
+      [
+       "10"
+      ],
+      [
+       "60"
+      ]
+     ],
+     "score": 2,
+     "explanation": "20＝10×2，30＝10×3：最大公因数 10，最小公倍数 10×2×3＝60。",
+     "id": "1-9"
+    }
+   ]
+  },
+  {
+   "title": "二、判断。（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "所有的偶数都是合数。",
+     "answer": false,
+     "score": 2,
+     "explanation": "2 是偶数，但它是质数。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "分数的分子和分母同时乘或除以相同的数（0 除外），分数的大小不变。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这是分数的基本性质。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "棱长是 a 的正方体，体积是 3a。",
+     "answer": false,
+     "score": 2,
+     "explanation": "正方体体积＝棱长×棱长×棱长＝a³。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "复式折线统计图便于比较两组数据的变化情况。",
+     "answer": true,
+     "score": 2,
+     "explanation": "复式折线统计图有两条折线，能比较两组数据的增减变化。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "把一个图形绕一个点旋转 360°，它会回到原来的位置。",
+     "answer": true,
+     "score": 2,
+     "explanation": "360° 是一整圈，转完回到原位。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "18 的因数中，是质数的有（　）个。",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "2",
+     "score": 2,
+     "explanation": "18 的因数：1、2、3、6、9、18，其中质数是 2 和 3。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个长方体长 6 厘米、宽 4 厘米、高 3 厘米，它的棱长总和是（　）厘米。",
+     "options": [
+      "13",
+      "26",
+      "52",
+      "72"
+     ],
+     "answer": "52",
+     "score": 2,
+     "explanation": "长方体有长、宽、高各 4 条：（6＋4＋3）×4＝52（厘米）。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "a/8 是真分数（a 是非零自然数），a 有（　）种可能。",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": "7",
+     "score": 2,
+     "explanation": "真分数分子比分母小，a 可以是 1～7，共 7 种。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "在折线统计图中，一段线段越陡，表示这段时间数量变化（　）。",
+     "options": [
+      "越小",
+      "越大",
+      "不变"
+     ],
+     "answer": "越大",
+     "score": 2,
+     "explanation": "线段越陡，上升或下降得越多，变化越大。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "5/6－1/4 的结果是（　）。",
+     "options": [
+      "7/12",
+      "1/3",
+      "4/24",
+      "13/12"
+     ],
+     "answer": "7/12",
+     "score": 2,
+     "explanation": "通分：10/12－3/12＝7/12。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "3/7＋2/7＝[0]　7/10－3/10＝[1]　1/4＋1/6＝[2]　5/6－1/3＝[3]　1－3/10＝[4]　3/5＋1/3＝[5]",
+     "answers": [
+      [
+       "5/7"
+      ],
+      [
+       "2/5"
+      ],
+      [
+       "5/12"
+      ],
+      [
+       "1/2"
+      ],
+      [
+       "7/10"
+      ],
+      [
+       "14/15"
+      ]
+     ],
+     "score": 6,
+     "explanation": "先通分再计算，结果化成最简分数。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：7/12＋2/5＋5/12",
+     "answers": [
+      "7/5",
+      "1又2/5"
+     ],
+     "score": 3,
+     "explanation": "7/12＋5/12＝1，1＋2/5＝7/5＝1又2/5。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：9/10－（2/5＋1/10）",
+     "answers": [
+      "2/5"
+     ],
+     "score": 3,
+     "explanation": "9/10－1/10－2/5＝4/5－2/5＝2/5。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：2/3－（1/6＋1/4）",
+     "answers": [
+      "1/4"
+     ],
+     "score": 3,
+     "explanation": "先算括号里：2/12＋3/12＝5/12，8/12－5/12＝3/12＝1/4。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：5/9＋3/10＋4/9＋7/10",
+     "answers": [
+      "2"
+     ],
+     "score": 3,
+     "explanation": "（5/9＋4/9）＋（3/10＋7/10）＝1＋1＝2。",
+     "id": "4-5"
+    },
+    {
+     "type": "fill",
+     "text": "约分：21/28＝[0]/[1]　　40/64＝[2]/[3]",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "4"
+      ],
+      [
+       "5"
+      ],
+      [
+       "8"
+      ]
+     ],
+     "score": 4,
+     "explanation": "21、28 同时除以 7；40、64 同时除以 8。",
+     "id": "4-6"
+    },
+    {
+     "type": "fill",
+     "text": "在○里填“＞”“＜”或“＝”：4/9 ○ 0.4，填[0]；5/8 ○ 10/16，填[1]。",
+     "answers": [
+      [
+       "＞",
+       ">"
+      ],
+      [
+       "＝",
+       "="
+      ]
+     ],
+     "score": 2,
+     "explanation": "4/9≈0.444，比 0.4 大；10/16 约分后是 5/8。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、看图解答。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "从上面看一个组合体，格里的数表示这个位置的小正方体个数。从左面看到的图形是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "③",
+     "score": 3,
+     "explanation": "从左面看有 2 列，最后一排画在最左边、最前一排画在最右边，每列取这一排中最大的数：从左到右依次是 3、2 层。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 204\" width=\"370\" height=\"204\"><g transform=\"translate(0,0)\"><rect x=\"10\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"10\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"10\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"40\" width=\"30\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"25\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">3</text><text x=\"55\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"85\" y=\"31\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"25\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">1</text><text x=\"55\" y=\"61\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">2</text><text x=\"55\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">（前）</text></g><g transform=\"translate(0,106)\"><rect x=\"15\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"15\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"35\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"35\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"35\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"35\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><rect x=\"115\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"115\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"115\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"135\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"135\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"155\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"145\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><rect x=\"215\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"215\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"215\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"235\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"235\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><rect x=\"315\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"315\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"315\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"335\" y=\"48\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"335\" y=\"28\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"335\" y=\"8\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"335\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></g></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "这一天[0]时气温最高；从 8 时到 14 时，气温上升了[1]℃。",
+     "answers": [
+      [
+       "14"
+      ],
+      [
+       "12"
+      ]
+     ],
+     "score": 4,
+     "explanation": "最高点在 14 时（28℃）；28－16＝12（℃）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"420\" height=\"280\"><text x=\"210\" y=\"18\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">某地一天气温变化统计图</text><text x=\"44\" y=\"32\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">℃</text><line x1=\"50\" y1=\"230.0\" x2=\"400\" y2=\"230.0\" stroke=\"#bbb\" stroke-width=\"0.7\"/><text x=\"44\" y=\"235.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">0</text><line x1=\"50\" y1=\"198.3\" x2=\"400\" y2=\"198.3\" stroke=\"#bbb\" stroke-width=\"0.7\"/><text x=\"44\" y=\"203.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">5</text><line x1=\"50\" y1=\"166.7\" x2=\"400\" y2=\"166.7\" stroke=\"#bbb\" stroke-width=\"0.7\"/><text x=\"44\" y=\"171.7\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">10</text><line x1=\"50\" y1=\"135.0\" x2=\"400\" y2=\"135.0\" stroke=\"#bbb\" stroke-width=\"0.7\"/><text x=\"44\" y=\"140.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">15</text><line x1=\"50\" y1=\"103.3\" x2=\"400\" y2=\"103.3\" stroke=\"#bbb\" stroke-width=\"0.7\"/><text x=\"44\" y=\"108.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">20</text><line x1=\"50\" y1=\"71.7\" x2=\"400\" y2=\"71.7\" stroke=\"#bbb\" stroke-width=\"0.7\"/><text x=\"44\" y=\"76.7\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">25</text><line x1=\"50\" y1=\"40.0\" x2=\"400\" y2=\"40.0\" stroke=\"#bbb\" stroke-width=\"0.7\"/><text x=\"44\" y=\"45.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">30</text><line x1=\"50\" y1=\"230\" x2=\"400\" y2=\"230\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"50\" y1=\"230\" x2=\"50\" y2=\"35\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"79.2\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">8时</text><text x=\"137.5\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">10时</text><text x=\"195.8\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">12时</text><text x=\"254.2\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">14时</text><text x=\"312.5\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">16时</text><text x=\"370.8\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">18时</text><polyline points=\"79.2,128.7 137.5,103.3 195.8,71.7 254.2,52.7 312.5,78.0 370.8,109.7\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"79.2\" cy=\"128.7\" r=\"3.5\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"79.2\" y=\"119.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">16</text><circle cx=\"137.5\" cy=\"103.3\" r=\"3.5\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"137.5\" y=\"94.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">20</text><circle cx=\"195.8\" cy=\"71.7\" r=\"3.5\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"195.8\" y=\"62.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">25</text><circle cx=\"254.2\" cy=\"52.7\" r=\"3.5\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"254.2\" y=\"43.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">28</text><circle cx=\"312.5\" cy=\"78.0\" r=\"3.5\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"312.5\" y=\"69.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">24</text><circle cx=\"370.8\" cy=\"109.7\" r=\"3.5\" fill=\"#222\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"370.8\" y=\"100.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">19</text></svg>",
+     "id": "5-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "点 A 绕点 O 旋转 180° 后到达的点是（　）。",
+     "options": [
+      "B",
+      "C",
+      "D"
+     ],
+     "answer": "B",
+     "score": 2,
+     "explanation": "OA 是向左 2 格、向上 3 格；旋转 180° 后方向相反，变成向右 2 格、向下 3 格，到达点 B。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\" width=\"240\" height=\"240\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"10\" x2=\"32\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"54\" y1=\"10\" x2=\"54\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"98\" y1=\"10\" x2=\"98\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"142\" y1=\"10\" x2=\"142\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"164\" y1=\"10\" x2=\"164\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"186\" y1=\"10\" x2=\"186\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"186\" x2=\"230\" y2=\"186\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"208\" y1=\"10\" x2=\"208\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"208\" x2=\"230\" y2=\"208\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"230\" x2=\"230\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"120\" y1=\"120\" x2=\"76\" y2=\"54\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"120\" r=\"3.5\" fill=\"#000\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"129\" y=\"114\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">O</text><circle cx=\"76\" cy=\"54\" r=\"3.5\" fill=\"#000\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"85\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">A</text><circle cx=\"164\" cy=\"186\" r=\"3.5\" fill=\"#000\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"173\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">B</text><circle cx=\"186\" cy=\"76\" r=\"3.5\" fill=\"#000\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"195\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">C</text><circle cx=\"54\" cy=\"164\" r=\"3.5\" fill=\"#000\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"63\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">D</text></svg>",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "求下面正方体的表面积。",
+     "answers": [
+      "294"
+     ],
+     "score": 3,
+     "explanation": "7×7×6＝294（平方厘米）。",
+     "unit": "平方厘米",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 192\" width=\"240\" height=\"192\"><polygon points=\"20,160 128,160 128,52 20,52\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.8\"/><polygon points=\"20,52 128,52 171,20 63,20\" fill=\"#eee\" stroke=\"#333\" stroke-width=\"1.8\"/><polygon points=\"128,160 171,128 171,20 128,52\" fill=\"#ccc\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"160\" x2=\"63\" y2=\"128\" stroke=\"#333\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"63\" y1=\"128\" x2=\"171\" y2=\"128\" stroke=\"#333\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><line x1=\"63\" y1=\"128\" x2=\"63\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"74\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">7 cm</text><text x=\"157\" y=\"156\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">7 cm</text><text x=\"179\" y=\"79\" font-size=\"15\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">7 cm</text></svg>",
+     "id": "5-4"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "做一个无盖的长方体铁皮水桶，长 5 分米、宽 4 分米、高 6 分米，至少需要铁皮多少平方分米？",
+     "answers": [
+      "128"
+     ],
+     "score": 5,
+     "explanation": "无盖少一个上面：5×4＋（5×6＋4×6）×2＝20＋108＝128（平方分米）。",
+     "unit": "平方分米",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个长方体油箱，从里面量长 50 厘米、宽 40 厘米、高 30 厘米，这个油箱最多能装油多少升？",
+     "answers": [
+      "60"
+     ],
+     "score": 5,
+     "explanation": "50×40×30＝60000（立方厘米）＝60 升。",
+     "unit": "升",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "小红读一本书，第一天读了全书的 1/6，第二天比第一天多读了全书的 1/12。两天一共读了全书的几分之几？",
+     "answers": [
+      "5/12"
+     ],
+     "score": 5,
+     "explanation": "第二天读了 1/6＋1/12＝1/4，两天共 1/6＋1/4＝2/12＋3/12＝5/12。",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一筐鸡蛋，3 个 3 个地数或 5 个 5 个地数，都正好数完。这筐鸡蛋多于 40 个、少于 50 个，一共有多少个？",
+     "answers": [
+      "45"
+     ],
+     "score": 5,
+     "explanation": "个数是 3 和 5 的公倍数，也就是 15 的倍数：15、30、45……在 40 和 50 之间的是 45。",
+     "unit": "个",
+     "id": "6-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "用天平找次品（次品比正品轻），至少称 3 次能保证找出次品，那么零件最多有多少个？",
+     "answers": [
+      "27"
+     ],
+     "score": 4,
+     "explanation": "称 1 次最多 3 个，称 2 次最多 9 个，称 3 次最多 3×3×3＝27 个。",
+     "unit": "个",
+     "id": "6-5"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷范围：全册第一至第八单元。",
+   "题目均为自编，与期末卷（一）及其他各套不重复；分数写成 3/4，带分数写成 1又1/4；要求最简分数的约分题分子、分母分开填。全部得数、视图和图上的位置由 gen 脚本用 Python 计算核对。"
+  ],
+  "sources": [
+   "NAS：五年级下册数学期末复习必备（人教）（全册必背公式和知识点）",
+   "sites/math/banks/ 中本学期游戏题库：views、factors、cuboid、volume、fracmean、gcdlcm、motion、fracadd、linechart、oddcoin"
+  ]
+ }
+}

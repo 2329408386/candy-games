@@ -1,0 +1,509 @@
+{
+ "id": "math-g5t1-bsd-mid3",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "bsd",
+ "kind": "mid",
+ "set": 3,
+ "unit": null,
+ "title": "五年级上册 期中测试卷（三）",
+ "unitName": null,
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "id": "1.1",
+     "type": "fill",
+     "text": "21.6÷0.08 的商的最高位在[0]位上，商是[1]。",
+     "answers": [
+      [
+       "百"
+      ],
+      [
+       "270"
+      ]
+     ],
+     "explanation": "转化成 2160÷8：2 不够除以 8，看前两位 21，商的最高位在百位，2160÷8＝270。",
+     "score": 2
+    },
+    {
+     "id": "1.2",
+     "type": "fill",
+     "text": "3.1÷9 的商是循环小数，循环节是[0]，保留一位小数约是[1]。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "0.3"
+      ]
+     ],
+     "explanation": "3.1÷9＝0.3444…，4 一直重复；看百分位 4，舍去，约是 0.3。",
+     "score": 2
+    },
+    {
+     "id": "1.3",
+     "type": "fill",
+     "text": "50 以内 8 的倍数一共有[0]个。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "explanation": "8、16、24、32、40、48，共 6 个。",
+     "score": 2
+    },
+    {
+     "id": "1.4",
+     "type": "fill",
+     "text": "在 15、21、29、39、51 中，质数是[0]。",
+     "answers": [
+      [
+       "29"
+      ]
+     ],
+     "explanation": "15＝3×5，21＝3×7，39＝3×13，51＝3×17，它们都是合数，只有 29 是质数。",
+     "score": 2
+    },
+    {
+     "id": "1.5",
+     "type": "fill",
+     "text": "一个两位数，十位上是最小的质数，个位上是最小的奇质数，这个两位数是[0]，它是[1]数（填“质”或“合”）。",
+     "answers": [
+      [
+       "23"
+      ],
+      [
+       "质"
+      ]
+     ],
+     "explanation": "最小的质数是 2，最小的奇质数是 3，这个数是 23；23 只有 1 和它本身两个因数，是质数。",
+     "score": 2
+    },
+    {
+     "id": "1.6",
+     "type": "fill",
+     "text": "钟面上的分针从 12 走到 3，是[0]现象；电梯从 1 楼升到 5 楼，是[1]现象（填“平移”或“旋转”）。",
+     "answers": [
+      [
+       "旋转"
+      ],
+      [
+       "平移"
+      ]
+     ],
+     "explanation": "分针绕中心转动，是旋转；电梯沿直线上下移动，方向不变，是平移。",
+     "score": 2
+    },
+    {
+     "id": "1.7",
+     "type": "fill",
+     "text": "一个数除以 0.01，相当于把这个数扩大到原来的[0]倍。",
+     "answers": [
+      [
+       "100"
+      ]
+     ],
+     "explanation": "1÷0.01＝100，除以 0.01 相当于乘 100。",
+     "score": 2
+    },
+    {
+     "id": "1.8",
+     "type": "fill",
+     "text": "8.7÷0.6 的商保留整数约是[0]，保留一位小数是[1]。",
+     "answers": [
+      [
+       "15"
+      ],
+      [
+       "14.5"
+      ]
+     ],
+     "explanation": "8.7÷0.6＝14.5；保留整数看十分位 5，向个位进 1，约是 15。",
+     "score": 2
+    },
+    {
+     "id": "1.9",
+     "type": "fill",
+     "text": "一种钢管每米重 4.5 千克，81 千克这种钢管长[0]米。",
+     "answers": [
+      [
+       "18"
+      ]
+     ],
+     "explanation": "81÷4.5＝18（米）。",
+     "score": 2
+    },
+    {
+     "id": "1.10",
+     "type": "fill",
+     "text": "最小的质数与最小的合数的积是[0]。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "explanation": "最小的质数是 2，最小的合数是 4，2×4＝8。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "id": "2.1",
+     "type": "judge",
+     "prompt": "4.8÷0.12 的商是 4。",
+     "answer": false,
+     "explanation": "转化成 480÷12＝40，商是 40，不是 4。",
+     "score": 2
+    },
+    {
+     "id": "2.2",
+     "type": "judge",
+     "prompt": "1.2323 是循环小数。",
+     "answer": false,
+     "explanation": "1.2323 的小数位数是有限的，是有限小数；循环小数要写成 1.2323… 这样无限重复。",
+     "score": 2
+    },
+    {
+     "id": "2.3",
+     "type": "judge",
+     "prompt": "一个数的因数一定比这个数小。",
+     "answer": false,
+     "explanation": "一个数最大的因数是它本身，和它相等，不比它小。",
+     "score": 2
+    },
+    {
+     "id": "2.4",
+     "type": "judge",
+     "prompt": "一个非零自然数不是质数就是合数。",
+     "answer": false,
+     "explanation": "1 既不是质数也不是合数。",
+     "score": 2
+    },
+    {
+     "id": "2.5",
+     "type": "judge",
+     "prompt": "平移和轴对称都不改变图形的形状和大小。",
+     "answer": true,
+     "explanation": "平移只改变位置；轴对称的两边能完全重合，形状和大小也都一样。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "三、选择（选出正确答案）",
+   "items": [
+    {
+     "id": "3.1",
+     "type": "choice",
+     "prompt": "下面算式中，商最小的是（　）。",
+     "options": [
+      "5.4÷0.9",
+      "5.4÷1.8",
+      "5.4÷0.6",
+      "5.4÷2.7"
+     ],
+     "answer": "5.4÷2.7",
+     "explanation": "被除数相同，除数越大商越小；2.7 最大，5.4÷2.7＝2。",
+     "score": 2
+    },
+    {
+     "id": "3.2",
+     "type": "choice",
+     "prompt": "下面各数中，是 3 的倍数的是（　）。",
+     "options": [
+      "124",
+      "205",
+      "231",
+      "410"
+     ],
+     "answer": "231",
+     "explanation": "各位数字之和：1＋2＋4＝7，2＋0＋5＝7，2＋3＋1＝6，4＋1＋0＝5，只有 231 的和 6 是 3 的倍数。",
+     "score": 2
+    },
+    {
+     "id": "3.3",
+     "type": "choice",
+     "prompt": "下面的大写字母中，不是轴对称图形的是（　）。",
+     "options": [
+      "A",
+      "M",
+      "N",
+      "T"
+     ],
+     "answer": "N",
+     "explanation": "A、M、T 沿竖直的线对折能完全重合；N 找不到这样的对称轴。",
+     "score": 2
+    },
+    {
+     "id": "3.4",
+     "type": "choice",
+     "prompt": "一个非零自然数只有 2 个因数，这个数一定是（　）。",
+     "options": [
+      "质数",
+      "合数",
+      "偶数",
+      "奇数"
+     ],
+     "answer": "质数",
+     "explanation": "只有 1 和它本身两个因数的数是质数，比如 2、3、5。",
+     "score": 2
+    },
+    {
+     "id": "3.5",
+     "type": "choice",
+     "prompt": "41.6÷1.3 的商是（　）。",
+     "options": [
+      "32",
+      "3.2",
+      "320",
+      "0.32"
+     ],
+     "answer": "32",
+     "explanation": "转化成 416÷13＝32。",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "title": "四、直接写出得数",
+   "items": [
+    {
+     "id": "4.1",
+     "type": "calc",
+     "prompt": "0.63÷0.9",
+     "answers": [
+      "0.7"
+     ],
+     "explanation": "6.3÷9＝0.7。",
+     "score": 1
+    },
+    {
+     "id": "4.2",
+     "type": "calc",
+     "prompt": "12÷0.4",
+     "answers": [
+      "30"
+     ],
+     "explanation": "120÷4＝30。",
+     "score": 1
+    },
+    {
+     "id": "4.3",
+     "type": "calc",
+     "prompt": "0.81÷0.27",
+     "answers": [
+      "3"
+     ],
+     "explanation": "81÷27＝3。",
+     "score": 1
+    },
+    {
+     "id": "4.4",
+     "type": "calc",
+     "prompt": "2.7÷0.03",
+     "answers": [
+      "90"
+     ],
+     "explanation": "270÷3＝90。",
+     "score": 1
+    },
+    {
+     "id": "4.5",
+     "type": "calc",
+     "prompt": "7.7÷11",
+     "answers": [
+      "0.7"
+     ],
+     "explanation": "77÷11＝7，7.7÷11＝0.7。",
+     "score": 1
+    },
+    {
+     "id": "4.6",
+     "type": "calc",
+     "prompt": "0.4÷8",
+     "answers": [
+      "0.05"
+     ],
+     "explanation": "40÷8＝5，0.4÷8＝0.05。",
+     "score": 1
+    }
+   ]
+  },
+  {
+   "title": "五、列竖式计算",
+   "items": [
+    {
+     "id": "5.1",
+     "type": "calc",
+     "prompt": "61.2÷18",
+     "answers": [
+      "3.4"
+     ],
+     "explanation": "商的小数点和被除数的小数点对齐：61.2÷18＝3.4。",
+     "score": 3
+    },
+    {
+     "id": "5.2",
+     "type": "calc",
+     "prompt": "2.73÷0.39",
+     "answers": [
+      "7"
+     ],
+     "explanation": "除数和被除数同时扩大到原来的 100 倍：273÷39＝7。",
+     "score": 3
+    },
+    {
+     "id": "5.3",
+     "type": "calc",
+     "prompt": "10.4÷0.3≈（得数保留两位小数）",
+     "answers": [
+      "34.67"
+     ],
+     "explanation": "104÷3＝34.666…，除到千分位，四舍五入约是 34.67。",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "六、脱式计算",
+   "items": [
+    {
+     "id": "6.1",
+     "type": "calc",
+     "prompt": "4.2+10.5÷0.35",
+     "answers": [
+      "34.2"
+     ],
+     "explanation": "先算除法 10.5÷0.35＝30，再算 4.2＋30＝34.2。",
+     "score": 3
+    },
+    {
+     "id": "6.2",
+     "type": "calc",
+     "prompt": "(8.1-3.6)÷1.5×0.2",
+     "answers": [
+      "0.6"
+     ],
+     "explanation": "先算括号里 8.1－3.6＝4.5，再从左往右 4.5÷1.5＝3，3×0.2＝0.6。",
+     "score": 3
+    },
+    {
+     "id": "6.3",
+     "type": "calc",
+     "prompt": "12.6÷(2.5+1.7)",
+     "answers": [
+      "3"
+     ],
+     "explanation": "先算括号里 2.5＋1.7＝4.2，再算 12.6÷4.2＝3。",
+     "score": 3
+    }
+   ]
+  },
+  {
+   "title": "七、看图操作",
+   "items": [
+    {
+     "id": "7.1",
+     "type": "fill",
+     "text": "图形 A 先向下平移[0]格，再向[1]平移[2]格，得到图形 B。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "左"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "explanation": "看同一个顶点：A 左上角的顶点向下数 3 格、再向左数 6 格，就到了 B 左上角的顶点。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 188\" width=\"332\" height=\"188\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"226\" y1=\"10\" x2=\"226\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"250\" y1=\"10\" x2=\"250\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"274\" y1=\"10\" x2=\"274\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"298\" y1=\"10\" x2=\"298\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"322\" y1=\"10\" x2=\"322\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"322\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"322\" y2=\"34\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"322\" y2=\"58\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"322\" y2=\"82\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"322\" y2=\"106\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"322\" y2=\"130\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"322\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"178\" x2=\"322\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"226,34 274,34 298,82 226,82\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"82,106 130,106 154,154 82,154\" fill=\"#ffe2b8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"257.2\" y=\"72.4\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">A</text><text x=\"113.2\" y=\"144.4\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">B</text></svg>",
+     "score": 5
+    },
+    {
+     "id": "7.2",
+     "type": "fill",
+     "text": "红色虚线是对称轴，上面是一个轴对称图形的一半。补全后，整个图形占[0]个小方格；点 D 和它的对应点相距[1]格。",
+     "answers": [
+      [
+       "28"
+      ],
+      [
+       "6"
+      ]
+     ],
+     "explanation": "上面一半是 6×2＋2×1＝14 个小方格，补全后是 28 个；点 D 离对称轴 3 格，对应点在下面也离 3 格，相距 6 格。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 212 212\" width=\"212\" height=\"212\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"178\" y1=\"10\" x2=\"178\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"202\" y1=\"10\" x2=\"202\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"202\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"202\" y2=\"34\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"58\" x2=\"202\" y2=\"58\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"82\" x2=\"202\" y2=\"82\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"106\" x2=\"202\" y2=\"106\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"130\" x2=\"202\" y2=\"130\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"154\" x2=\"202\" y2=\"154\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"178\" x2=\"202\" y2=\"178\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"10\" y1=\"202\" x2=\"202\" y2=\"202\" stroke=\"#bbb\" stroke-width=\"1\"/><polygon points=\"34,106 34,58 82,58 82,34 130,34 130,58 178,58 178,106\" fill=\"#cde4ff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"4\" y1=\"106\" x2=\"208\" y2=\"106\" stroke=\"#d33\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"74.8\" y=\"29.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\">D</text></svg>",
+     "score": 5
+    }
+   ]
+  },
+  {
+   "title": "八、解决问题",
+   "items": [
+    {
+     "id": "8.1",
+     "type": "calc",
+     "prompt": "一台抽水机 2.5 小时抽水 90 吨。照这样计算，抽 162 吨水需要多少小时？",
+     "answers": [
+      "4.5"
+     ],
+     "explanation": "先求每小时抽水 90÷2.5＝36（吨），再求时间 162÷36＝4.5（小时）。",
+     "unit": "小时",
+     "score": 6
+    },
+    {
+     "id": "8.2",
+     "type": "calc",
+     "prompt": "李叔叔买了 3.2 千克香蕉和 2 千克苹果，一共花了 35.2 元。苹果每千克 8 元，香蕉每千克多少元？",
+     "answers": [
+      "6"
+     ],
+     "explanation": "苹果花了 8×2＝16（元），香蕉花了 35.2－16＝19.2（元），19.2÷3.2＝6（元）。",
+     "unit": "元",
+     "score": 6
+    },
+    {
+     "id": "8.3",
+     "type": "calc",
+     "prompt": "把 60 个乒乓球装进盒子，每盒装的个数相同，正好装完，每盒装 8～16 个（包括 8 个和 16 个）。一共有几种装法？",
+     "answers": [
+      "3"
+     ],
+     "explanation": "每盒的个数是 60 的因数，60 的因数在 8～16 之间的有 10、12、15，共 3 种。",
+     "unit": "种",
+     "score": 7
+    },
+    {
+     "id": "8.4",
+     "type": "calc",
+     "prompt": "公园门票每张 3.5 元，老师带了 100 元，最多能买几张门票？",
+     "answers": [
+      "28"
+     ],
+     "explanation": "100÷3.5≈28.57，剩下的钱不够再买 1 张，用去尾法，最多买 28 张。",
+     "unit": "张",
+     "score": 7
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷考第一至第三单元：小数除法、轴对称和平移、倍数与因数。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书 数学》五年级上册、下册目录（单元与课题），以 sites/math/units.json 的北师大版单元为准",
+   "本站数学题库（sites/math/banks/ 与 docs/math/*题库.md）中对应知识点",
+   "题目、情境和数据均为自编，答案由生成脚本用 Python 分数精确计算核对"
+  ]
+ }
+}

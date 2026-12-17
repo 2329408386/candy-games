@@ -1,0 +1,473 @@
+{
+ "id": "math-g4t2-bsd-final3",
+ "subject": "math",
+ "term": "g4-t2",
+ "edition": "bsd",
+ "kind": "final",
+ "set": 3,
+ "title": "四年级下册 期末测试卷（三）",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "一个数的整数部分是 0，十分位上是 6，千分位上是 4，其他数位上都是 0，这个数是[0]。",
+     "answers": [
+      [
+       "0.604"
+      ]
+     ],
+     "score": 2,
+     "explanation": "按数位写：0.604，百分位上写 0。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "2.7 是由[0]个 0.1 组成的。",
+     "answers": [
+      [
+       "27"
+      ]
+     ],
+     "score": 2,
+     "explanation": "2.7 里面有 27 个 0.1。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "6 角 5 分＝[0]元；1.08 米＝[1]厘米。",
+     "answers": [
+      [
+       "0.65"
+      ],
+      [
+       "108"
+      ]
+     ],
+     "score": 2,
+     "explanation": "6 角 5 分是 65 分，65÷100＝0.65（元）；1.08×100＝108（厘米）。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "0.42×0.3＝[0]",
+     "answers": [
+      [
+       "0.126"
+      ]
+     ],
+     "score": 2,
+     "explanation": "42×3＝126，三位小数：0.126。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "一个直角三角形的一个锐角是 27°，另一个锐角是[0]°。",
+     "answers": [
+      [
+       "63"
+      ]
+     ],
+     "score": 2,
+     "explanation": "直角三角形两个锐角的和是 90°：90°－27°＝63°。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "用三根小棒围三角形，已知两根长 6 厘米和 9 厘米，第三根的长度要大于[0]厘米且小于[1]厘米。",
+     "answers": [
+      [
+       "3"
+      ],
+      [
+       "15"
+      ]
+     ],
+     "score": 2,
+     "explanation": "第三边大于两边之差 9－6＝3（厘米），小于两边之和 9＋6＝15（厘米）。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "小红今年 a 岁，妈妈的年龄是她的 4 倍，妈妈今年[0]岁。",
+     "answers": [
+      [
+       "4a",
+       "4×a",
+       "a×4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "a 的 4 倍：a×4＝4a。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "如果 2x＝18，那么 x＋7＝[0]。",
+     "answers": [
+      [
+       "16"
+      ]
+     ],
+     "score": 2,
+     "explanation": "x＝18÷2＝9，x＋7＝9＋7＝16。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "方程 x－12.5＝7.5 的解是 x＝[0]。",
+     "answers": [
+      [
+       "20"
+      ]
+     ],
+     "score": 2,
+     "explanation": "两边同时加 12.5：x＝7.5＋12.5＝20。",
+     "id": "1-9"
+    },
+    {
+     "type": "fill",
+     "text": "4 个同样大的小正方体从左到右摆成一排，从正面看有[0]个正方形，从左面看有[1]个正方形。",
+     "answers": [
+      [
+       "4"
+      ],
+      [
+       "1"
+      ]
+     ],
+     "score": 2,
+     "explanation": "从正面看能看到 4 个；从左面看，4 个小正方体前后挡住，只看到 1 个正方形。",
+     "id": "1-10"
+    },
+    {
+     "type": "fill",
+     "text": "三个数的平均数是 20，这三个数的和是[0]。",
+     "answers": [
+      [
+       "60"
+      ]
+     ],
+     "score": 2,
+     "explanation": "和＝平均数×个数：20×3＝60。",
+     "id": "1-11"
+    },
+    {
+     "type": "fill",
+     "text": "条形统计图中，用一格表示 5 人，表示 35 人要画[0]格。",
+     "answers": [
+      [
+       "7"
+      ]
+     ],
+     "score": 2,
+     "explanation": "35÷5＝7（格）。",
+     "id": "1-12"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "小数部分最大的计数单位是 0.1。",
+     "answer": true,
+     "score": 2,
+     "explanation": "小数部分的计数单位有 0.1、0.01、0.001……最大的是 0.1。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "所有的等腰三角形都是等边三角形。",
+     "answer": false,
+     "score": 2,
+     "explanation": "等边三角形是特殊的等腰三角形，但等腰三角形的底不一定和腰相等。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "a×a 可以写成 2a。",
+     "answer": false,
+     "score": 2,
+     "explanation": "a×a 表示两个 a 相乘，2a 表示 a＋a。如 a 是 3 时，3×3＝9，3＋3＝6，不相等。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "0.8×0.8 的积比 0.8 小。",
+     "answer": true,
+     "score": 2,
+     "explanation": "0.8 比 1 小，0.8×0.8＝0.64，比 0.8 小。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个立体图形从上面看到的形状，和从正面看到的形状一定不同。",
+     "answer": false,
+     "score": 2,
+     "explanation": "如一个正方体，从上面看和从正面看都是一个正方形。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面各数中，最接近 4 的是（　）。",
+     "options": [
+      "3.98",
+      "4.1",
+      "4.03"
+     ],
+     "answer": "3.98",
+     "score": 2,
+     "explanation": "4－3.98＝0.02，4.1－4＝0.1，4.03－4＝0.03，0.02 最小。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个三角形中，∠1＝∠2＝∠3，这个三角形是（　）三角形。",
+     "options": [
+      "直角",
+      "钝角",
+      "等边"
+     ],
+     "answer": "等边",
+     "score": 2,
+     "explanation": "三个角都相等，每个角是 180°÷3＝60°，是等边三角形。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "“x 的 5 倍比 30 少 4”，列方程正确的是（　）。",
+     "options": [
+      "5x－4＝30",
+      "5x＋4＝30",
+      "x＋5＝30－4"
+     ],
+     "answer": "5x＋4＝30",
+     "score": 2,
+     "explanation": "x 的 5 倍再加 4 才等于 30，所以 5x＋4＝30。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "左边的立体图形用 6 个小正方体搭成：前排左边叠放 2 个、中间 1 个；后排从左到右各 1 个。从左面看到的形状是（　）。",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 2,
+     "explanation": "从左面看有前、后两列：前排有 2 层，在右边一列；后排只有 1 层，在左边一列。A 是从正面看到的形状。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 486.2 161\" width=\"486.2\" height=\"161\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"36.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"36.6,69.6 58.2,48 94.2,48 72.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"72.6,105.6 72.6,69.6 94.2,48 94.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"72.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"72.6,69.6 94.2,48 130.2,48 108.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"108.6,105.6 108.6,69.6 130.2,48 130.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"108.6\" y=\"69.6\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"108.6,69.6 130.2,48 166.2,48 144.6,69.6\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"144.6,105.6 144.6,69.6 166.2,48 166.2,84\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,91.2 36.6,69.6 72.6,69.6 51,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,127.2 51,91.2 72.6,69.6 72.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"51\" y=\"91.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"51,91.2 72.6,69.6 108.6,69.6 87,91.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"87,127.2 87,91.2 108.6,69.6 108.6,105.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"15\" y=\"55.2\" width=\"36\" height=\"36\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><polygon points=\"15,55.2 36.6,33.6 72.6,33.6 51,55.2\" fill=\"#e8f1fb\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"51,91.2 51,55.2 72.6,33.6 72.6,69.6\" fill=\"#a9c8ea\" stroke=\"#333\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"206.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"230.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"254.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"206.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"242.2\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"322.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"346.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"346.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"346.2\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"414.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"438.2\" y=\"103.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"414.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"438.2\" y=\"79.2\" width=\"24\" height=\"24\" fill=\"#cfe3f7\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"438.2\" y=\"151.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "6.4×0.25 的积是（　）。",
+     "options": [
+      "1.6",
+      "16",
+      "0.16"
+     ],
+     "answer": "1.6",
+     "score": 2,
+     "explanation": "64×25＝1600，三位小数：1.600＝1.6。",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "一组数据 7、9、9、11，再加入一个数 9 后，平均数（　）。",
+     "options": [
+      "变大",
+      "变小",
+      "不变"
+     ],
+     "answer": "不变",
+     "score": 2,
+     "explanation": "原来平均数是 (7＋9＋9＋11)÷4＝9，加入的数正好等于平均数，平均数不变。",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数：0.56＋0.44＝[0]　7.2－3.5＝[1]　0.3×0.3＝[2]　2.4×5＝[3]",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "3.7"
+      ],
+      [
+       "0.09"
+      ],
+      [
+       "12"
+      ]
+     ],
+     "score": 4,
+     "explanation": "0.56＋0.44＝1；7.2－3.5＝3.7；3×3＝9，两位小数：0.3×0.3＝0.09；2.4×5＝12。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：9.25＋0.875＝",
+     "answers": [
+      "10.125"
+     ],
+     "score": 4,
+     "explanation": "小数点对齐：9.250＋0.875＝10.125。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：16.4×2.5＝",
+     "answers": [
+      "41"
+     ],
+     "score": 4,
+     "explanation": "164×25＝4100，两位小数：41.00＝41。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "简便计算：0.48×7.5＋0.52×7.5＝",
+     "answers": [
+      "7.5"
+     ],
+     "score": 4,
+     "explanation": "用乘法分配律：(0.48＋0.52)×7.5＝1×7.5＝7.5。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：x÷0.5＝16，x＝？",
+     "answers": [
+      "8",
+      "x=8"
+     ],
+     "score": 4,
+     "explanation": "两边同时乘 0.5：x＝16×0.5＝8。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "解方程：2x－1.5＝12.5，x＝？",
+     "answers": [
+      "7",
+      "x=7"
+     ],
+     "score": 4,
+     "explanation": "两边同时加 1.5：2x＝14；两边同时除以 2：x＝14÷2＝7。",
+     "id": "4-6"
+    }
+   ]
+  },
+  {
+   "title": "五、看图解答",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "如图，这是一个直角三角形，求 ∠1 的度数。",
+     "answers": [
+      "56"
+     ],
+     "score": 5,
+     "explanation": "180°－90°－34°＝56°。",
+     "unit": "°",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 287.559 190\" width=\"287.559\" height=\"190\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"40,170 247.559,170 40,30\" fill=\"#eef5fc\" stroke=\"#333\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"58.3848\" y=\"156.615\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">90°</text><text x=\"205.037\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">34°</text><text x=\"53\" y=\"59.4494\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">∠1</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "看统计图：[0]的最高气温最高；周三比周二下降了[1]℃。",
+     "answers": [
+      [
+       "周四",
+       "星期四"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 5,
+     "explanation": "周四的点最高，是 20℃；周二 18℃，周三 13℃：18－13＝5（℃）。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 285\" width=\"370\" height=\"285\" font-family=\"sans-serif\" font-size=\"16\"><text x=\"200\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">某城市一周前五天的最高气温</text><text x=\"20\" y=\"38\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\">单位：℃</text><line x1=\"60\" y1=\"262\" x2=\"350\" y2=\"262\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"266\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">0</text><line x1=\"60\" y1=\"228.667\" x2=\"350\" y2=\"228.667\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"232.667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"60\" y1=\"195.333\" x2=\"350\" y2=\"195.333\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"199.333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">8</text><line x1=\"60\" y1=\"162\" x2=\"350\" y2=\"162\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"166\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">12</text><line x1=\"60\" y1=\"128.667\" x2=\"350\" y2=\"128.667\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"132.667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">16</text><line x1=\"60\" y1=\"95.3333\" x2=\"350\" y2=\"95.3333\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"99.3333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">20</text><line x1=\"60\" y1=\"62\" x2=\"350\" y2=\"62\" stroke=\"#ccc\" stroke-width=\"1\"/><text x=\"54\" y=\"66\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\">24</text><line x1=\"60\" y1=\"262\" x2=\"60\" y2=\"57\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"262\" x2=\"350\" y2=\"262\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"93.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">周一</text><text x=\"149.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">周二</text><text x=\"205.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">周三</text><text x=\"261.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">周四</text><text x=\"317.6\" y=\"280\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">周五</text><polyline points=\"93.6,137 149.6,112 205.6,153.667 261.6,95.3333 317.6,120.333\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"93.6\" cy=\"137\" r=\"4\" fill=\"#c0392b\"/><text x=\"93.6\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">15</text><circle cx=\"149.6\" cy=\"112\" r=\"4\" fill=\"#c0392b\"/><text x=\"149.6\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">18</text><circle cx=\"205.6\" cy=\"153.667\" r=\"4\" fill=\"#c0392b\"/><text x=\"205.6\" y=\"144.667\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">13</text><circle cx=\"261.6\" cy=\"95.3333\" r=\"4\" fill=\"#c0392b\"/><text x=\"261.6\" y=\"86.3333\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">20</text><circle cx=\"317.6\" cy=\"120.333\" r=\"4\" fill=\"#c0392b\"/><text x=\"317.6\" y=\"111.333\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">17</text></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一个篮球 78.5 元，比一个足球贵 12.8 元。一个足球多少元？",
+     "answers": [
+      "65.7"
+     ],
+     "score": 5,
+     "explanation": "78.5－12.8＝65.7（元）。",
+     "unit": "元",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "图书室有故事书若干本，借出 85 本后还剩 230 本。原来有故事书多少本？（可以列方程解）",
+     "answers": [
+      "315"
+     ],
+     "score": 5,
+     "explanation": "设原来有 x 本：x－85＝230，x＝230＋85＝315。",
+     "unit": "本",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一辆汽车每小时行 65.5 千米，2.4 小时行多少千米？",
+     "answers": [
+      "157.2"
+     ],
+     "score": 5,
+     "explanation": "65.5×2.4＝157.2（千米）。",
+     "unit": "千米",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "第一小组 5 名同学的体重分别是 32、35、30、38、35 千克，他们的平均体重是多少千克？",
+     "answers": [
+      "34"
+     ],
+     "score": 5,
+     "explanation": "(32＋35＋30＋38＋35)÷5＝170÷5＝34（千克）。",
+     "unit": "千克",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末卷考全册六个单元：小数的意义和加减法、认识三角形和四边形、小数乘法、观察物体、认识方程、数据的表示和分析。"
+  ],
+  "sources": [
+   "北京师范大学出版社《义务教育教科书·数学》四年级上册、下册单元目录（按 sites/math/units.json 的北师大版单元）",
+   "本站数学题库 sites/math/banks/*.json（对应各单元的游戏题库，知识点与题型范围）",
+   "题目、情境和数据均为自编，非教材或练习册原题；所有得数在生成脚本中用 Python 重新计算核对"
+  ]
+ }
+}

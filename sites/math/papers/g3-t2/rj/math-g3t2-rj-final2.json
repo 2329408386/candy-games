@@ -1,0 +1,436 @@
+{
+ "id": "math-g3t2-rj-final2",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "rj",
+ "kind": "final",
+ "set": 2,
+ "title": "三年级下册 期末测试卷（二）",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "长方形有[0]条对称轴。",
+     "answers": [
+      [
+       "2",
+       "两",
+       "二"
+      ]
+     ],
+     "score": 2,
+     "explanation": "沿长边的中线、宽边的中线对折都能重合，共 2 条。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "810÷9＝[0]。",
+     "answers": [
+      [
+       "90"
+      ]
+     ],
+     "score": 2,
+     "explanation": "81÷9＝9，再添 0 得 90。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "136÷□＝34，□里填[0]。",
+     "answers": [
+      [
+       "4"
+      ]
+     ],
+     "score": 2,
+     "explanation": "除数＝被除数÷商：136÷34＝4，验算 34×4＝136。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个长方形的面积是 48 平方厘米，长是 8 厘米，宽是[0]厘米，周长是[1]厘米。",
+     "answers": [
+      [
+       "6"
+      ],
+      [
+       "28"
+      ]
+     ],
+     "score": 4,
+     "explanation": "宽＝48÷8＝6（厘米）；周长（8＋6）×2＝28（厘米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "6 平方分米＝[0]平方厘米；3000 平方分米＝[1]平方米。",
+     "answers": [
+      [
+       "600"
+      ],
+      [
+       "30"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1 平方分米＝100 平方厘米，6×100＝600；1 平方米＝100 平方分米，3000÷100＝30。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "8 角＝[0]元；1 米 2 分米＝[1]米。",
+     "answers": [
+      [
+       "0.8",
+       ".8"
+      ],
+      [
+       "1.2"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1 角是 0.1 元，8 角是 0.8 元；2 分米是 0.2 米，1 米 2 分米是 1.2 米。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "比大小（填 >、< 或 =）：0.9[0]1.1。",
+     "answers": [
+      [
+       "<",
+       "＜"
+      ]
+     ],
+     "score": 2,
+     "explanation": "0.9 的整数部分是 0，1.1 的整数部分是 1，所以 0.9＜1.1。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "用画“正”字的方法记录，4 个完整的“正”字再加 2 笔，表示[0]。",
+     "answers": [
+      [
+       "22"
+      ]
+     ],
+     "score": 2,
+     "explanation": "一个“正”字表示 5，4 个是 20，再加 2，是 22。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "0.7 里面有[0]个 0.1。",
+     "answers": [
+      [
+       "7",
+       "七"
+      ]
+     ],
+     "score": 2,
+     "explanation": "0.7 就是 7 个 0.1。",
+     "id": "1-9"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "轴对称图形沿对称轴对折后，两边能完全重合。",
+     "answer": true,
+     "score": 2,
+     "explanation": "这正是轴对称图形的特点。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个三位数除以一位数，余数可能比除数大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "余数一定比除数小。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "面积是 1 平方分米的正方形，边长是 1 分米。",
+     "answer": true,
+     "score": 2,
+     "explanation": "边长 1 分米的正方形面积是 1×1＝1（平方分米）。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "1.9 比 2.1 大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "1.9 的整数部分是 1，2.1 的整数部分是 2，所以 1.9＜2.1。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "用 4 个边长 1 厘米的小正方形排成一排拼成长方形，它的周长是 10 厘米。",
+     "answer": true,
+     "score": 2,
+     "explanation": "拼成长 4 厘米、宽 1 厘米的长方形，（4＋1）×2＝10（厘米）。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的字母中，不是轴对称图形的是（　）。",
+     "options": [
+      "M",
+      "T",
+      "R"
+     ],
+     "answer": "R",
+     "score": 2,
+     "explanation": "M、T 左右对折能重合，R 怎么折都不能重合。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "教室里一块黑板的面积大约是 4（　）。",
+     "options": [
+      "平方米",
+      "平方分米",
+      "平方厘米"
+     ],
+     "answer": "平方米",
+     "score": 2,
+     "explanation": "黑板长约 4 米、宽约 1 米，面积大约 4 平方米。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的算式中，商是三位数的是（　）。",
+     "options": [
+      "312÷4",
+      "528÷4",
+      "256÷8"
+     ],
+     "answer": "528÷4",
+     "score": 2,
+     "explanation": "528 的百位 5 比 4 大，商是三位数（132）；312÷4＝78，256÷8＝32。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的数中，比 0.5 小的是（　）。",
+     "options": [
+      "0.6",
+      "0.3",
+      "1.2"
+     ],
+     "answer": "0.3",
+     "score": 2,
+     "explanation": "0.3 是 3 个 0.1，0.5 是 5 个 0.1，0.3＜0.5。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "三(1)班有 40 人，喜欢苹果的有 12 人，喜欢香蕉的有 9 人，其余的喜欢橙子。喜欢橙子的有（　）人。",
+     "options": [
+      "19",
+      "21",
+      "28"
+     ],
+     "answer": "19",
+     "score": 2,
+     "explanation": "40－12－9＝19（人）。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数（每空 2 分）：630÷3＝[0]；0.9＋0.6＝[1]；2.4－1.6＝[2]；4800÷8＝[3]。",
+     "answers": [
+      [
+       "210",
+       "210.0"
+      ],
+      [
+       "1.5"
+      ],
+      [
+       "0.8"
+      ],
+      [
+       "600",
+       "600.0"
+      ]
+     ],
+     "score": 8,
+     "explanation": "6÷3＝2，3÷3＝1，再添 0 得 210；0.9＋0.6＝1.5；2.4－1.6＝0.8；48÷8＝6→600。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：432÷4",
+     "answers": [
+      "108"
+     ],
+     "score": 3,
+     "explanation": "4÷4 商 1；3 不够除，商 0；32÷4 商 8，商是 108。验算：108×4＝432。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：587÷5",
+     "answers": [
+      "117……2",
+      "117…2",
+      "117...2",
+      "117余2"
+     ],
+     "score": 3,
+     "explanation": "5÷5 商 1；8÷5 商 1 余 3；37÷5 商 7 余 2，得 117……2。验算：117×5＋2＝587。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：291÷3",
+     "answers": [
+      "97"
+     ],
+     "score": 3,
+     "explanation": "2 不够除 3，看前两位；29÷3 商 9 余 2；21÷3 商 7，商是 97。验算：97×3＝291。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：5.7＋2.6",
+     "answers": [
+      "8.3"
+     ],
+     "score": 3,
+     "explanation": "小数点对齐，相同数位相加，满十进一：5.7＋2.6＝8.3。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：9－3.4",
+     "answers": [
+      "5.6"
+     ],
+     "score": 3,
+     "explanation": "把 9 看成 9.0，小数点对齐再减：9.0－3.4＝5.6。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "计算：6.3－2.8",
+     "answers": [
+      "3.5"
+     ],
+     "score": 3,
+     "explanation": "小数点对齐，相同数位相减，不够减就向前一位退 1：6.3－2.8＝3.5。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、看图填空",
+   "items": [
+    {
+     "type": "fill",
+     "text": "每个小方格的边长是 1 厘米。这个图形的周长是[0]厘米，面积是[1]平方厘米。",
+     "answers": [
+      [
+       "14"
+      ],
+      [
+       "10"
+      ]
+     ],
+     "score": 8,
+     "explanation": "周长：上面缺了两个角，把缺口的边移一移，正好补成长 4 厘米、宽 3 厘米的长方形，（4＋3）×2＝14（厘米）；面积：数小方格，有 10 个，10 平方厘米。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 152 130\" width=\"152\" height=\"130\" font-family=\"sans-serif\"><rect width=\"152\" height=\"130\" fill=\"#fff\"/><rect x=\"32\" y=\"54\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"32\" y=\"76\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"54\" y=\"32\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"54\" y=\"54\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"54\" y=\"76\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"76\" y=\"32\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"76\" y=\"54\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"76\" y=\"76\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"98\" y=\"54\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><rect x=\"98\" y=\"76\" width=\"22\" height=\"22\" fill=\"#ffe0b2\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"32\" y1=\"10\" x2=\"32\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"54\" y1=\"10\" x2=\"54\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"98\" y1=\"10\" x2=\"98\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"142\" y1=\"10\" x2=\"142\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"10\" x2=\"142\" y2=\"10\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"32\" x2=\"142\" y2=\"32\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"54\" x2=\"142\" y2=\"54\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"76\" x2=\"142\" y2=\"76\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"98\" x2=\"142\" y2=\"98\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"10\" y1=\"120\" x2=\"142\" y2=\"120\" stroke=\"#ccc\" stroke-width=\"1\"/><line x1=\"32\" y1=\"54\" x2=\"54\" y2=\"54\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"32\" y1=\"54\" x2=\"32\" y2=\"76\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"32\" x2=\"76\" y2=\"32\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"32\" x2=\"54\" y2=\"54\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"98\" x2=\"120\" y2=\"98\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"76\" x2=\"120\" y2=\"98\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"32\" x2=\"98\" y2=\"32\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"32\" x2=\"98\" y2=\"54\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"54\" x2=\"120\" y2=\"54\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"54\" x2=\"120\" y2=\"76\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"98\" x2=\"76\" y2=\"98\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"76\" y1=\"98\" x2=\"98\" y2=\"98\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"32\" y1=\"98\" x2=\"54\" y2=\"98\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"32\" y1=\"76\" x2=\"32\" y2=\"98\" stroke=\"#333\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+     "id": "5-1"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "instruction": "只填得数。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一张长方形桌布长 12 分米、宽 8 分米，它的面积是多少平方分米？",
+     "answers": [
+      "96",
+      "96.0"
+     ],
+     "score": 5,
+     "explanation": "12×8＝96（平方分米）。",
+     "unit": "平方分米",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "4 辆卡车一共运了 368 箱货物，平均每辆车运了多少箱？",
+     "answers": [
+      "92",
+      "92.0"
+     ],
+     "score": 5,
+     "explanation": "368÷4＝92（箱）。",
+     "unit": "箱",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "妈妈买蔬菜用了 15.6 元，买水果用了 23.4 元，一共用了多少元？",
+     "answers": [
+      "39",
+      "39.0"
+     ],
+     "score": 6,
+     "explanation": "15.6＋23.4＝39（元）。",
+     "unit": "元",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一张长方形纸长 24 厘米、宽 15 厘米，把它剪成边长 3 厘米的正方形卡片，最多能剪多少张？",
+     "answers": [
+      "40",
+      "40.0"
+     ],
+     "score": 6,
+     "explanation": "长边能剪 24÷3＝8（张），宽边能剪 15÷3＝5（排），一共 8×5＝40（张）。",
+     "unit": "张",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题，也不与其他各套期中、期末卷及单元卷重复；人物和情境是虚构的。",
+   "期末卷范围：全册六个单元（生活中的运动现象、除数是一位数的除法、长方形和正方形、图形的面积、数据的收集与整理、小数的初步认识）。",
+   "综合与实践“年、月、日的秘密”不是编号单元，本卷不出。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "NAS 原始物料/数学/三年级下册：三年级数学下册预习知识点",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3、symmove、div1、perim、cover、tally、decimal3、decimals）"
+  ]
+ }
+}

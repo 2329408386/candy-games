@@ -1,0 +1,416 @@
+{
+ "id": "math-g3t2-bsd-final4",
+ "subject": "math",
+ "term": "g3-t2",
+ "edition": "bsd",
+ "kind": "final",
+ "set": 4,
+ "title": "三年级下册 期末测试卷（四）",
+ "minutes": 80,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填一填",
+   "items": [
+    {
+     "type": "fill",
+     "text": "407×5＝[0]　　588÷7＝[1]",
+     "answers": [
+      [
+       "2035"
+      ],
+      [
+       "84"
+      ]
+     ],
+     "score": 3,
+     "explanation": "407×5＝2035；588÷7：5 不够除，58÷7 商 8 余 2，28÷7 商 4，得 84。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "100÷7＝[0]……[1]",
+     "answers": [
+      [
+       "14"
+      ],
+      [
+       "2"
+      ]
+     ],
+     "score": 3,
+     "explanation": "7×14＝98，100－98＝2。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "□÷5＝8……4，□里是[0]。",
+     "answers": [
+      [
+       "44"
+      ]
+     ],
+     "score": 2,
+     "explanation": "被除数＝商×除数＋余数：8×5＋4＝44。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "一个正方形的周长是 64 米，边长是[0]米。",
+     "answers": [
+      [
+       "16"
+      ]
+     ],
+     "score": 2,
+     "explanation": "64÷4＝16（米）。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "把一个正方体纸盒沿着棱剪开，展开图由[0]个正方形组成。",
+     "answers": [
+      [
+       "6",
+       "六"
+      ]
+     ],
+     "score": 2,
+     "explanation": "正方体有 6 个面，展开后是 6 个正方形。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "62＋35＝65＋[0]",
+     "answers": [
+      [
+       "32"
+      ]
+     ],
+     "score": 3,
+     "explanation": "65 比 62 多 3，另一个加数要比 35 少 3，是 32。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "按规律填数：80，72，64，56，[0]",
+     "answers": [
+      [
+       "48"
+      ]
+     ],
+     "score": 3,
+     "explanation": "每次少 8，56－8＝48。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "要使 □25×4 的积是四位数，□里最小能填[0]。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "score": 3,
+     "explanation": "225×4＝900 是三位数，325×4＝1300 是四位数，所以最小填 3。",
+     "id": "1-8"
+    },
+    {
+     "type": "fill",
+     "text": "选班长时，小华的得票用画“正”字的方法记录，是“正 正 正 正 正”，小华得了[0]票。",
+     "answers": [
+      [
+       "25"
+      ]
+     ],
+     "score": 3,
+     "explanation": "5 个“正”字，5×5＝25（票）。",
+     "id": "1-9"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "在有余数的除法里，余数可以比除数大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "余数比除数大，说明还能再分，余数一定要比除数小。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "所有的三角形都是轴对称图形。",
+     "answer": false,
+     "score": 2,
+     "explanation": "有的三角形三条边都不一样长，怎么对折都不能完全重合。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "两个完全一样的长方形拼成一个大长方形，大长方形的周长比原来两个长方形的周长和短。",
+     "answer": true,
+     "score": 2,
+     "explanation": "拼在一起的两条边到了图形里面，不再算周长，所以变短了。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个无盖正方体纸盒的展开图由 5 个正方形组成。",
+     "answer": true,
+     "score": 2,
+     "explanation": "正方体有 6 个面，少了盖子，就是 5 个面。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "38＋47 和 47＋38 的得数相等。",
+     "answer": true,
+     "score": 2,
+     "explanation": "交换两个加数的位置，和不变。",
+     "id": "2-5"
+    },
+    {
+     "type": "judge",
+     "prompt": "复式统计表里只能记录一个班的数据。",
+     "answer": false,
+     "score": 2,
+     "explanation": "复式统计表可以把几个班（几组）的数据合在一起，方便比较。",
+     "id": "2-6"
+    }
+   ]
+  },
+  {
+   "title": "三、选一选",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面哪个图形能折成正方体？",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ],
+     "answer": "B",
+     "score": 2,
+     "explanation": "B 是两行各 3 个、错开排的展开图，能折成正方体；A 中有“田”字的部分，C 中有两个正方形会折到同一个面上，都不能折成正方体。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 364 111\" width=\"364\" height=\"111\" font-family=\"sans-serif\"><rect x=\"0\" y=\"0\" width=\"364\" height=\"111\" fill=\"#fff\"/><rect x=\"32\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"10\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"32\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"54\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"76\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"54\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><rect x=\"138\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"160\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"182\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"182\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"204\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"226\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"193\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><rect x=\"288\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"288\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"310\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"332\" y=\"32\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"332\" y=\"10\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><rect x=\"310\" y=\"54\" width=\"22\" height=\"22\" fill=\"#fde7b0\" stroke=\"#8a5a12\" stroke-width=\"1.6\"/><text x=\"321\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text></svg>",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面哪个算式的商中间有 0？",
+     "options": [
+      "618÷6",
+      "672÷6",
+      "690÷6"
+     ],
+     "answer": "618÷6",
+     "score": 2,
+     "explanation": "618÷6＝103，商中间有 0；672÷6＝112，690÷6＝115。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个加数减少 6，另一个加数不变，和会怎样？",
+     "options": [
+      "增加 6",
+      "减少 6",
+      "不变"
+     ],
+     "answer": "减少 6",
+     "score": 2,
+     "explanation": "另一个加数不变，一个加数少了 6，和也少 6。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "钟面上的时针从 3 走到 6，是什么运动？",
+     "options": [
+      "平移",
+      "旋转"
+     ],
+     "answer": "旋转",
+     "score": 2,
+     "explanation": "时针绕着钟面中心转动，是旋转。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个长方形的长是宽的 2 倍，宽是 5 厘米，它的周长是多少？",
+     "options": [
+      "30 厘米",
+      "15 厘米",
+      "20 厘米"
+     ],
+     "answer": "30 厘米",
+     "score": 2,
+     "explanation": "长是 5×2＝10（厘米），周长 (10＋5)×2＝30（厘米）。",
+     "id": "3-5"
+    },
+    {
+     "type": "choice",
+     "prompt": "三（1）班有男生 22 人、女生 20 人；三（2）班有男生 21 人、女生 23 人。哪个班人数多？",
+     "options": [
+      "三（1）班",
+      "三（2）班",
+      "一样多"
+     ],
+     "answer": "三（2）班",
+     "score": 2,
+     "explanation": "三（1）班 22＋20＝42（人），三（2）班 21＋23＝44（人），三（2）班多。",
+     "id": "3-6"
+    }
+   ]
+  },
+  {
+   "title": "四、用竖式计算",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "69×4＝",
+     "answers": [
+      "276"
+     ],
+     "score": 2.5,
+     "explanation": "69×4＝276。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "216×8＝",
+     "answers": [
+      "1728"
+     ],
+     "score": 2.5,
+     "explanation": "216×8＝1728。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "92÷4＝",
+     "answers": [
+      "23"
+     ],
+     "score": 2.5,
+     "explanation": "92÷4＝23。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "828÷9＝",
+     "answers": [
+      "92"
+     ],
+     "score": 2.5,
+     "explanation": "828÷9＝92。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "505÷5＝",
+     "answers": [
+      "101"
+     ],
+     "score": 2.5,
+     "explanation": "505÷5＝101。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "630÷9＝",
+     "answers": [
+      "70"
+     ],
+     "score": 2.5,
+     "explanation": "630÷9＝70。",
+     "id": "4-6"
+    }
+   ],
+   "instruction": "列竖式计算，只填得数。"
+  },
+  {
+   "title": "五、解决问题",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "每个足球 78 元，学校买了 9 个，一共要多少元？",
+     "answers": [
+      "702"
+     ],
+     "score": 6,
+     "explanation": "78×9＝702（元）。",
+     "unit": "元",
+     "id": "5-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "3 辆同样的卡车一次运了 459 箱饮料，平均每辆运多少箱？",
+     "answers": [
+      "153"
+     ],
+     "score": 6,
+     "explanation": "459÷3＝153（箱）。",
+     "unit": "箱",
+     "id": "5-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一个长方形花园长 36 米，宽比长短 12 米，这个花园的周长是多少米？",
+     "answers": [
+      "120"
+     ],
+     "score": 6,
+     "explanation": "宽是 36－12＝24（米），周长 (36＋24)×2＝120（米）。",
+     "unit": "米",
+     "id": "5-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "有 230 个月饼，每盒装 8 个，最多能装满多少盒？",
+     "answers": [
+      "28"
+     ],
+     "score": 6,
+     "explanation": "230÷8＝28（盒）……6（个），最多装满 28 盒。",
+     "unit": "盒",
+     "id": "5-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "小明一周看书的页数：周一 12 页，周二 15 页，周三 9 页，周四 14 页，周五 10 页。看得最多的一天比最少的一天多看多少页？",
+     "answers": [
+      "6"
+     ],
+     "score": 6,
+     "explanation": "最多 15 页（周二），最少 9 页（周三），15－9＝6（页）。",
+     "unit": "页",
+     "id": "5-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "甲店：每支笔 4 元；乙店：3 支一盒，每盒 10 元。买 12 支笔，在乙店买比在甲店买省多少元？",
+     "answers": [
+      "8"
+     ],
+     "score": 7,
+     "explanation": "甲店：4×12＝48（元）；乙店：12÷3＝4（盒），10×4＝40（元）；48－40＝8（元）。",
+     "unit": "元",
+     "id": "5-6"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期末范围：全册七个单元（整数乘法（一）、图形的运动（二）、周长、整数除法（一）、动手做、关系与规律、数据的整理与表示）。"
+  ],
+  "sources": [
+   "北师大版（2024）数学三年级下册：单元与课时目录（网上教学设计目录：武术表演…怎样买最省钱、轴对称…小小设计师、什么是周长…相等的周长、分松果…讲故事、折盒子/叠盒子、不计算城堡/相等城堡/欢庆节日、小小护旗手/抓得住吗）及北师大版新教材三下内容结构解读文章",
+   "仓库 sites/math/units.json（bsd 各学期单元）、sites/math/banks 对应题库",
+   "题目全部自编，情境和数据虚构，与第一套及其他各套不重复"
+  ]
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "id": "math-g5t1-rj-mid3",
+ "subject": "math",
+ "term": "g5-t1",
+ "edition": "rj",
+ "kind": "mid",
+ "set": 3,
+ "title": "五年级上册 期中测试卷（三）",
+ "unitName": "第一单元—第四单元",
+ "minutes": 60,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "根据 125×28＝3500，直接写出得数：1.25×2.8＝[0]，0.125×0.28＝[1]，3.5÷0.28＝[2]。",
+     "answers": [
+      [
+       "3.5"
+      ],
+      [
+       "0.035"
+      ],
+      [
+       "12.5"
+      ]
+     ],
+     "score": 3,
+     "explanation": "1.25×2.8 的积有三位小数是 3.500，即 3.5；0.125×0.28 的积有五位小数是 0.03500，即 0.035；由 12.5×0.28＝3.5 可知 3.5÷0.28＝12.5。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "0.54÷0.018＝[0]÷18＝[1]。",
+     "answers": [
+      [
+       "540"
+      ],
+      [
+       "30"
+      ]
+     ],
+     "score": 2,
+     "explanation": "除数 0.018 是三位小数，被除数和除数的小数点都向右移三位，0.54 变成 540（要添一个 0），540÷18＝30。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "在○里填“＞”“＜”或“＝”：0.98×7.6 ○ 7.6，填[0]；7.6÷0.98 ○ 7.6，填[1]；1.8×0.25 ○ 1.8÷4，填[2]。",
+     "answers": [
+      [
+       "＜",
+       "<"
+      ],
+      [
+       "＞",
+       ">"
+      ],
+      [
+       "＝",
+       "="
+      ]
+     ],
+     "score": 3,
+     "explanation": "乘小于 1 的数，积变小；除以小于 1 的数，商变大；乘 0.25 和除以 4 结果一样，都等于 0.45。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "7.2648 保留两位小数约是[0]，保留一位小数约是[1]。",
+     "answers": [
+      [
+       "7.26"
+      ],
+      [
+       "7.3"
+      ]
+     ],
+     "score": 2,
+     "explanation": "保留两位小数看千分位 4，舍去：7.26；保留一位小数看百分位 6，进一：7.3。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "0.45 时＝[0]分　1.08 吨＝[1]千克　75 厘米＝[2]米",
+     "answers": [
+      [
+       "27"
+      ],
+      [
+       "1080"
+      ],
+      [
+       "0.75"
+      ]
+     ],
+     "score": 3,
+     "explanation": "1 时＝60 分，1 吨＝1000 千克，1 米＝100 厘米：0.45×60＝27，1.08×1000＝1080，75÷100＝0.75。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "等腰三角形有[0]条对称轴；钟面上的时针从 9 走到 12，顺时针旋转了[1]°。",
+     "answers": [
+      [
+       "1"
+      ],
+      [
+       "90"
+      ]
+     ],
+     "score": 2,
+     "explanation": "等腰三角形沿底边上的高对折能重合，有 1 条对称轴；从 9 到 12 是 3 个大格，3×30＝90（度）。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "从[0]面看组合体，看到的图形能反映组合体前后有几排、左右有几列，也就是它占了地面上的哪些位置。（填“前”“上”或“左”）",
+     "answers": [
+      [
+       "上",
+       "上面"
+      ]
+     ],
+     "score": 2,
+     "explanation": "从上面看，看到的是组合体在地面上占的位置。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "两个数的积是 3.6，其中一个因数是 0.45，另一个因数是[0]。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "score": 3,
+     "explanation": "已知积和一个因数，求另一个因数用除法：3.6÷0.45＝8。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断。（对的选“对”，错的选“错”）",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "两个小数相乘，积一定是小数。",
+     "answer": false,
+     "score": 2,
+     "explanation": "不一定，如 2.5×0.4＝1，积是整数。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "9.6÷0.3 和 96÷3 的商相等。",
+     "answer": true,
+     "score": 2,
+     "explanation": "9.6÷0.3 的被除数和除数同时乘 10，就是 96÷3，商不变，都是 32。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "3.25 保留一位小数约是 3.3。",
+     "answer": true,
+     "score": 2,
+     "explanation": "看百分位上的 5，五入，3.25≈3.3。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "把一个图形向右平移 5 格，图形上的每一个点都向右移动了 5 格。",
+     "answer": true,
+     "score": 2,
+     "explanation": "平移时，图形上所有的点都向同一方向移动相同的距离。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "一个组合体从左面看到的图形和从前面看到的图形一定不同。",
+     "answer": false,
+     "score": 2,
+     "explanation": "可能相同，比如一个正方体从前面和左面看都是一个正方形。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "被除数乘 10，除数除以 10，商（　）。",
+     "options": [
+      "不变",
+      "乘 10",
+      "乘 100",
+      "除以 100"
+     ],
+     "answer": "乘 100",
+     "score": 2,
+     "explanation": "被除数乘 10，商乘 10；除数除以 10，商又乘 10，一共乘 100。如 6÷2＝3，60÷0.2＝300。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面各式中，商最小的是（　）。",
+     "options": [
+      "6.4÷0.8",
+      "6.4÷1.6",
+      "6.4÷3.2",
+      "0.64÷0.08"
+     ],
+     "answer": "6.4÷3.2",
+     "score": 2,
+     "explanation": "算一算：6.4÷0.8＝8，6.4÷1.6＝4，6.4÷3.2＝2，0.64÷0.08＝8，最小的是 6.4÷3.2。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "下面的大写字母中，不是轴对称图形的是（　）。",
+     "options": [
+      "A",
+      "H",
+      "M",
+      "S"
+     ],
+     "answer": "S",
+     "score": 2,
+     "explanation": "A、H、M 都能找到一条直线，对折后两边完全重合；S 找不到这样的直线。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "把一个图形绕点 O 顺时针旋转 90°，再绕点 O 顺时针旋转 90°，相当于绕点 O 顺时针旋转了（　）。",
+     "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+     ],
+     "answer": "180°",
+     "score": 2,
+     "explanation": "两次都是顺时针，90°＋90°＝180°。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "19.8×3.1 的积大约是（　）。",
+     "options": [
+      "50",
+      "60",
+      "70",
+      "80"
+     ],
+     "answer": "60",
+     "score": 2,
+     "explanation": "19.8 约是 20，3.1 约是 3，20×3＝60。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "0.9×0.6＝[0]　1.25×4＝[1]　6.3÷0.9＝[2]　0.48÷0.6＝[3]　0.7×0.03＝[4]　4.2÷6＝[5]　0.5×0.5＝[6]　2÷0.04＝[7]",
+     "answers": [
+      [
+       "0.54"
+      ],
+      [
+       "5"
+      ],
+      [
+       "7"
+      ],
+      [
+       "0.8"
+      ],
+      [
+       "0.021"
+      ],
+      [
+       "0.7"
+      ],
+      [
+       "0.25"
+      ],
+      [
+       "50"
+      ]
+     ],
+     "score": 8,
+     "explanation": "看清运算符号和小数位数，口算后再检查一遍。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：5.04×2.5",
+     "answers": [
+      "12.6"
+     ],
+     "score": 3,
+     "explanation": "504×25＝12600，积有三位小数是 12.600，化简得 12.6。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：0.78×0.15",
+     "answers": [
+      "0.117"
+     ],
+     "score": 3,
+     "explanation": "78×15＝1170，积有四位小数是 0.1170，化简得 0.117。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：30.6÷0.85",
+     "answers": [
+      "36"
+     ],
+     "score": 3,
+     "explanation": "小数点都向右移两位，30.6 要添一个 0，变成 3060÷85＝36。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "列竖式计算：7.84÷28",
+     "answers": [
+      "0.28"
+     ],
+     "score": 3,
+     "explanation": "商的小数点要和被除数的小数点对齐：7.84÷28＝0.28。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：0.4×1.25×2.5×8",
+     "answers": [
+      "10"
+     ],
+     "score": 3,
+     "explanation": "交换位置凑整：（0.4×2.5）×（1.25×8）＝1×10＝10。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "用简便方法计算：7.2×1.01",
+     "answers": [
+      "7.272"
+     ],
+     "score": 3,
+     "explanation": "1.01＝1＋0.01：7.2×1＋7.2×0.01＝7.2＋0.072＝7.272。",
+     "id": "4-7"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：6.5－2.4÷0.8",
+     "answers": [
+      "3.5"
+     ],
+     "score": 3,
+     "explanation": "先算除法：2.4÷0.8＝3，再算减法：6.5－3＝3.5。",
+     "id": "4-8"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：1.8×（6.4－2.65）",
+     "answers": [
+      "6.75"
+     ],
+     "score": 3,
+     "explanation": "先算括号里：6.4－2.65＝3.75，再算 1.8×3.75＝6.75。",
+     "id": "4-9"
+    }
+   ]
+  },
+  {
+   "title": "五、看图选一选。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "下面的组合体，从上面看到的图形是（　）。",
+     "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": "③",
+     "score": 4,
+     "explanation": "从上面看：后排在左边两个位置（画在上面一行），前排在右边两个位置（画在下面一行），中间一列前后都有，所以是 ③。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 98.4\" width=\"508\" height=\"98.4\"><polygon points=\"24,49.2 38,38 66,38 52,49.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"52,77.2 66,66 66,38 52,49.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"24,77.2 52,77.2 52,49.2 24,49.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"52,49.2 66,38 94,38 80,49.2\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"80,77.2 94,66 94,38 80,49.2\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"52,77.2 80,77.2 80,49.2 52,49.2\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"38,60.4 52,49.2 80,49.2 66,60.4\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"66,88.4 80,77.2 80,49.2 66,60.4\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"38,88.4 66,88.4 66,60.4 38,60.4\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"66,60.4 80,49.2 108,49.2 94,60.4\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"94,88.4 108,77.2 108,49.2 94,60.4\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"66,88.4 94,88.4 94,60.4 66,60.4\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"66,32.4 80,21.2 108,21.2 94,32.4\" fill=\"#ddd\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"94,60.4 108,49.2 108,21.2 94,32.4\" fill=\"#aaa\" stroke=\"#333\" stroke-width=\"1.3\"/><polygon points=\"66,60.4 94,60.4 94,32.4 66,32.4\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.3\"/><rect x=\"152\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"188\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"179\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">①</text><rect x=\"246\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"264\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"282\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"282\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"273\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">②</text><rect x=\"340\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"358\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"358\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"376\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"367\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">③</text><rect x=\"434\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"434\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"452\" y=\"10\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"452\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"470\" y=\"28\" width=\"18\" height=\"18\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"461\" y=\"68\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">④</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "图形甲绕点 O 旋转 180° 后，得到的是图形（　）。",
+     "options": [
+      "①",
+      "②",
+      "③"
+     ],
+     "answer": "②",
+     "score": 4,
+     "explanation": "旋转 180°，图形转到点 O 的正对面：甲在点 O 的右上方，转 180° 后到了左下方，而且上下、左右都颠倒，是图形 ②。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\" width=\"240\" height=\"240\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"10\" x2=\"230\" y2=\"10\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"32\" y1=\"10\" x2=\"32\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"32\" x2=\"230\" y2=\"32\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"54\" y1=\"10\" x2=\"54\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"54\" x2=\"230\" y2=\"54\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"76\" y1=\"10\" x2=\"76\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"76\" x2=\"230\" y2=\"76\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"98\" y1=\"10\" x2=\"98\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"98\" x2=\"230\" y2=\"98\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"142\" y1=\"10\" x2=\"142\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"142\" x2=\"230\" y2=\"142\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"164\" y1=\"10\" x2=\"164\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"164\" x2=\"230\" y2=\"164\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"186\" y1=\"10\" x2=\"186\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"186\" x2=\"230\" y2=\"186\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"208\" y1=\"10\" x2=\"208\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"208\" x2=\"230\" y2=\"208\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"230\" y1=\"10\" x2=\"230\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"230\" x2=\"230\" y2=\"230\" stroke=\"#bbb\" stroke-width=\"0.8\"/><polygon points=\"120,120 120,76 142,54 164,54 164,120\" fill=\"#cde\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"120,120 164,120 186,142 186,164 120,164\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"120,120 120,164 98,186 76,186 76,120\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"120,120 76,120 54,98 54,76 120,76\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"120\" r=\"3.5\" fill=\"#000\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"143.3\" y=\"94.3\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">甲</text><text x=\"150.7\" y=\"148.3\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">①</text><text x=\"96.7\" y=\"155.7\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">②</text><text x=\"89.3\" y=\"101.7\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">③</text><text x=\"110\" y=\"114\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\" font-weight=\"bold\">O</text></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "一种荔枝每千克 15.8 元，买 2.5 千克要多少元？",
+     "answers": [
+      "39.5"
+     ],
+     "score": 5,
+     "explanation": "15.8×2.5＝39.5（元）。",
+     "unit": "元",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "学校买 5 个同样的足球和 1 个打气筒，一共付了 250 元。打气筒 16 元，每个足球多少元？",
+     "answers": [
+      "46.8"
+     ],
+     "score": 5,
+     "explanation": "先算 5 个足球用了 250－16＝234（元），再算每个：234÷5＝46.8（元）。",
+     "unit": "元",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "一种香蕉每千克 3.8 元，10 元钱大约能买多少千克？（得数保留一位小数）",
+     "answers": [
+      "2.6"
+     ],
+     "score": 5,
+     "explanation": "10÷3.8≈2.63，保留一位小数约是 2.6 千克。",
+     "unit": "千克",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "一辆汽车从甲地开往乙地，前 2.5 小时行了 180 千米。照这样的速度，剩下的 252 千米还要行多少小时？",
+     "answers": [
+      "3.5"
+     ],
+     "score": 5,
+     "explanation": "先求速度：180÷2.5＝72（千米/时），再求时间：252÷72＝3.5（小时）。",
+     "unit": "小时",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "期中卷范围：第一单元 观察简单组合体、第二单元 小数乘法、第三单元 小数除法、第四单元 图形的运动。",
+   "题目均为自编；全部得数用 Python 计算核对，视图和旋转位置由 gen 脚本计算核对；不出循环小数。"
+  ],
+  "sources": [
+   "NAS：26秋五年级上册数学《单元重点知识必备课课贴》人教（第一至四单元）",
+   "sites/math/banks/views.json、decimul.json、decidiv.json、motion.json"
+  ]
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "id": "math-g3t1-rj-final3",
+ "subject": "math",
+ "term": "g3-t1",
+ "edition": "rj",
+ "kind": "final",
+ "set": 3,
+ "title": "三年级上册 期末测试卷（三）",
+ "minutes": 90,
+ "total": 100,
+ "sections": [
+  {
+   "title": "一、填空",
+   "instruction": "每空 2 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "4 米＝[0]分米；50 毫米＝[1]厘米。",
+     "answers": [
+      [
+       "40"
+      ],
+      [
+       "5"
+      ]
+     ],
+     "score": 4,
+     "explanation": "1 米＝10 分米，4×10＝40；10 毫米＝1 厘米，50÷10＝5。",
+     "id": "1-1"
+    },
+    {
+     "type": "fill",
+     "text": "填上合适的单位：一张身份证厚约 1[0]；长江全长约 6300[1]。",
+     "answers": [
+      [
+       "毫米",
+       "mm"
+      ],
+      [
+       "千米",
+       "公里",
+       "km"
+      ]
+     ],
+     "score": 4,
+     "explanation": "身份证很薄，约 1 毫米；长江很长，用千米。",
+     "id": "1-2"
+    },
+    {
+     "type": "fill",
+     "text": "306×3 的积是[0]。",
+     "answers": [
+      [
+       "918"
+      ]
+     ],
+     "score": 2,
+     "explanation": "3×6＝18 写 8 进 1；3×0＝0 加 1 得 1；3×3＝9，积是 918。",
+     "id": "1-3"
+    },
+    {
+     "type": "fill",
+     "text": "最大的三位数乘 4，积是[0]。",
+     "answers": [
+      [
+       "3996"
+      ]
+     ],
+     "score": 2,
+     "explanation": "最大的三位数是 999，999×4＝3996。",
+     "id": "1-4"
+    },
+    {
+     "type": "fill",
+     "text": "计算 72÷（4＋5）时，先算[0]法，再算[1]法。",
+     "answers": [
+      [
+       "加"
+      ],
+      [
+       "除"
+      ]
+     ],
+     "score": 4,
+     "explanation": "有小括号先算括号里的加法：4＋5＝9，再算除法 72÷9＝8。",
+     "id": "1-5"
+    },
+    {
+     "type": "fill",
+     "text": "1 里面有[0]个 1/8。",
+     "answers": [
+      [
+       "8"
+      ]
+     ],
+     "score": 2,
+     "explanation": "1＝8/8，8/8 里有 8 个 1/8。",
+     "id": "1-6"
+    },
+    {
+     "type": "fill",
+     "text": "比大小（填 >、< 或 =）：2/9[0]5/9；1/2[1]1/10。",
+     "answers": [
+      [
+       "<",
+       "＜"
+      ],
+      [
+       ">",
+       "＞"
+      ]
+     ],
+     "score": 4,
+     "explanation": "分母相同，分子小的分数小，2/9＜5/9；分子都是 1，分母小的反而大，1/2＞1/10。",
+     "id": "1-7"
+    },
+    {
+     "type": "fill",
+     "text": "比直角大的角叫作[0]角。",
+     "answers": [
+      [
+       "钝",
+       "钝角"
+      ]
+     ],
+     "score": 2,
+     "explanation": "比直角小的是锐角，比直角大的是钝角。",
+     "id": "1-8"
+    }
+   ]
+  },
+  {
+   "title": "二、判断（对的选“对”，错的选“错”）",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "judge",
+     "prompt": "从左面和从右面观察同一个物体，看到的形状一定完全一样。",
+     "answer": false,
+     "score": 2,
+     "explanation": "左面和右面看到的形状可能左右相反，也可能不一样，不是一定一样。",
+     "id": "2-1"
+    },
+    {
+     "type": "judge",
+     "prompt": "三位数乘一位数，积一定是四位数。",
+     "answer": false,
+     "score": 2,
+     "explanation": "比如 102×3＝306，积是三位数。",
+     "id": "2-2"
+    },
+    {
+     "type": "judge",
+     "prompt": "一条射线长 5 厘米。",
+     "answer": false,
+     "score": 2,
+     "explanation": "射线可以向一端无限延长，不能量出长度。",
+     "id": "2-3"
+    },
+    {
+     "type": "judge",
+     "prompt": "分子相同的两个分数，分母大的那个分数大。",
+     "answer": false,
+     "score": 2,
+     "explanation": "分子相同时，分母越大，每份越小，分数反而越小，比如 1/5＜1/3。",
+     "id": "2-4"
+    },
+    {
+     "type": "judge",
+     "prompt": "计算 （32＋48）÷8 时，先算加法，结果是 10。",
+     "answer": true,
+     "score": 2,
+     "explanation": "先算括号里：32＋48＝80，80÷8＝10。",
+     "id": "2-5"
+    }
+   ]
+  },
+  {
+   "title": "三、选择",
+   "instruction": "每题 2 分。",
+   "items": [
+    {
+     "type": "choice",
+     "prompt": "一个易拉罐竖着放在桌上，从正前方看到的形状是（　）。",
+     "options": [
+      "圆",
+      "长方形",
+      "三角形"
+     ],
+     "answer": "长方形",
+     "score": 2,
+     "explanation": "易拉罐像竖放的圆柱，从前面看是长方形，从上面看才是圆。",
+     "id": "3-1"
+    },
+    {
+     "type": "choice",
+     "prompt": "29×4 的积大约是（　）。",
+     "options": [
+      "80",
+      "120",
+      "160"
+     ],
+     "answer": "120",
+     "score": 2,
+     "explanation": "把 29 看作 30，30×4＝120。",
+     "id": "3-2"
+    },
+    {
+     "type": "choice",
+     "prompt": "钟面上从 12 时走到 12 时 15 分，分针转过了一个（　）。",
+     "options": [
+      "锐角",
+      "直角",
+      "钝角"
+     ],
+     "answer": "直角",
+     "score": 2,
+     "explanation": "分针从 12 走到 3，正好转过一个直角。",
+     "id": "3-3"
+    },
+    {
+     "type": "choice",
+     "prompt": "1 千米 200 米＝（　）米。",
+     "options": [
+      "1200",
+      "1020",
+      "3200"
+     ],
+     "answer": "1200",
+     "score": 2,
+     "explanation": "1 千米＝1000 米，1000＋200＝1200（米）。",
+     "id": "3-4"
+    },
+    {
+     "type": "choice",
+     "prompt": "一个蛋糕平均切成 8 块，小红吃了 3 块，还剩这个蛋糕的（　）。",
+     "options": [
+      "5/8",
+      "3/8",
+      "5/3"
+     ],
+     "answer": "5/8",
+     "score": 2,
+     "explanation": "平均分成 8 份，吃了 3 份，还剩 8－3＝5 份，是 5/8。",
+     "id": "3-5"
+    }
+   ]
+  },
+  {
+   "title": "四、计算",
+   "items": [
+    {
+     "type": "fill",
+     "text": "直接写得数（每空 2 分）：300×7＝[0]；4/7＋2/7＝[1]；5/8－2/8＝[2]；（9＋6）÷5＝[3]。",
+     "answers": [
+      [
+       "2100"
+      ],
+      [
+       "6/7",
+       "七分之六"
+      ],
+      [
+       "3/8",
+       "八分之三"
+      ],
+      [
+       "3"
+      ]
+     ],
+     "score": 8,
+     "explanation": "3×7＝21，末尾添 2 个 0 得 2100；4/7＋2/7＝6/7；5/8－2/8＝3/8；先算括号里 9＋6＝15，15÷5＝3。",
+     "id": "4-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：147×5",
+     "answers": [
+      "735"
+     ],
+     "score": 3,
+     "explanation": "5×7＝35 写 5 进 3；5×4＝20 加 3 得 23 写 3 进 2；5×1＝5 加 2 得 7，积是 735。",
+     "id": "4-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：809×4",
+     "answers": [
+      "3236"
+     ],
+     "score": 3,
+     "explanation": "4×9＝36 写 6 进 3；4×0＝0 加 3 得 3；4×8＝32，积是 3236。",
+     "id": "4-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "用竖式计算：450×8",
+     "answers": [
+      "3600"
+     ],
+     "score": 3,
+     "explanation": "先算 45×8＝360，再在末尾添 1 个 0，积是 3600。",
+     "id": "4-4"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：35÷7×9",
+     "answers": [
+      "45"
+     ],
+     "score": 3,
+     "explanation": "从左往右：35÷7＝5，5×9＝45。",
+     "id": "4-5"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：260－（87＋73）",
+     "answers": [
+      "100"
+     ],
+     "score": 3,
+     "explanation": "先算括号里：87＋73＝160，260－160＝100。",
+     "id": "4-6"
+    },
+    {
+     "type": "calc",
+     "prompt": "脱式计算：6×（45－38）",
+     "answers": [
+      "42"
+     ],
+     "score": 3,
+     "explanation": "先算括号里：45－38＝7，6×7＝42。",
+     "id": "4-7"
+    }
+   ]
+  },
+  {
+   "title": "五、看图填空",
+   "instruction": "每题 4 分。",
+   "items": [
+    {
+     "type": "fill",
+     "text": "图中一共有[0]条线段。",
+     "answers": [
+      [
+       "6"
+      ]
+     ],
+     "score": 4,
+     "explanation": "AB 这条线上有 A、D、B 三个点，有 AD、DB、AB 3 条线段；再加上 AC、BC、CD 3 条，一共 6 条。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 160\" width=\"210\" height=\"160\" font-family=\"sans-serif\"><rect width=\"210\" height=\"160\" fill=\"#fff\"/><line x1=\"20\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"130\" x2=\"75\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"130\" x2=\"75\" y2=\"22\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"75\" y1=\"22\" x2=\"125\" y2=\"130\" stroke=\"#333\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"130\" r=\"3\" fill=\"#333\"/><text x=\"20\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\">A</text><circle cx=\"190\" cy=\"130\" r=\"3\" fill=\"#333\"/><text x=\"190\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\">B</text><circle cx=\"75\" cy=\"22\" r=\"3\" fill=\"#333\"/><text x=\"75\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\">C</text><circle cx=\"125\" cy=\"130\" r=\"3\" fill=\"#333\"/><text x=\"125\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#333\">D</text></svg>",
+     "id": "5-1"
+    },
+    {
+     "type": "fill",
+     "text": "涂色部分是这个正方形的[0]。",
+     "answers": [
+      [
+       "3/4",
+       "四分之三"
+      ]
+     ],
+     "score": 4,
+     "explanation": "正方形平均分成 4 份，涂了 3 份，是 3/4。",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" font-family=\"sans-serif\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"50\" y=\"10\" width=\"40\" height=\"40\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"10\" y=\"50\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"50\" y=\"50\" width=\"40\" height=\"40\" fill=\"#ffb74d\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+     "id": "5-2"
+    }
+   ]
+  },
+  {
+   "title": "六、解决问题",
+   "instruction": "只填得数。",
+   "items": [
+    {
+     "type": "calc",
+     "prompt": "每辆大巴车可以坐 45 人，学校租了 7 辆。最多可以坐多少人？",
+     "answers": [
+      "315"
+     ],
+     "score": 5,
+     "explanation": "45×7＝315（人）。",
+     "unit": "人",
+     "id": "6-1"
+    },
+    {
+     "type": "calc",
+     "prompt": "一根彩带长 32 分米，用去了它的 1/4。用去了多少分米？",
+     "answers": [
+      "8"
+     ],
+     "score": 5,
+     "explanation": "求 32 的 1/4：32÷4＝8（分米）。",
+     "unit": "分米",
+     "id": "6-2"
+    },
+    {
+     "type": "calc",
+     "prompt": "超市运来 6 箱饮料，每箱 24 瓶，卖出了 90 瓶。还剩多少瓶？",
+     "answers": [
+      "54"
+     ],
+     "score": 6,
+     "explanation": "先算一共多少瓶：24×6＝144（瓶），再算 144－90＝54（瓶）。",
+     "unit": "瓶",
+     "id": "6-3"
+    },
+    {
+     "type": "calc",
+     "prompt": "妈妈每天晨跑 1 千米 200 米，一星期（7 天）一共跑多少米？",
+     "answers": [
+      "8400"
+     ],
+     "score": 6,
+     "explanation": "1 千米 200 米＝1200 米，1200×7＝8400（米）。",
+     "unit": "米",
+     "id": "6-4"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "notes": [
+   "题目依据人教版（新教材）知识点自编，非教材或现成试卷原题；人物和情境是虚构的。",
+   "期末卷范围：全册六个单元（观察物体、混合运算、毫米分米和千米、多位数乘一位数、线和角、分数的初步认识）。"
+  ],
+  "sources": [
+   "units.json 人教版单元表（sites/math/units.json）",
+   "NAS 原始物料/数学/三年级上册：新人教版三年级上册数学重点知识梳理（课课贴）",
+   "仓库题库 sites/math/banks（lookaround、mixed、measure、conversion、units、shop、angles、frac3）"
+  ]
+ }
+}
