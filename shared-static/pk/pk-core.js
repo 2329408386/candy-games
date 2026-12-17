@@ -6,14 +6,20 @@
 // Renderers register with PK.register(type, renderer); see the contract above `register` below.
 // The server injects window.PK_PAGE = {grade, trial, score}: trial is null for licensed browsers, or {start, csrf} URLs when
 // this browser may play one free round of the game (starting the round uses it up). score ({start, finish, csrf} URLs,
-// licensed browsers only) reports each solo round's right/wrong sequence for the class rankings. room (licensed only)
-// holds the online PK room URLs (CODE stands for the room code); see "online PK rooms" below and core/rooms.py.
+// licensed browsers only) reports each solo round's right/wrong sequence for the class rankings. room holds the online
+// PK room URLs (CODE stands for the room code); see "online PK rooms" below and core/rooms.py. guest is true for
+// browsers without a license (they play rooms but never score); guestRoom is the room code when the page was opened
+// from a shared room link after the free trial: then the page plays only online PK and its bank has no questions.
 (() => {
   'use strict';
   const cfg = JSON.parse(document.getElementById('game-config').textContent);
   const PAGE = window.PK_PAGE || {};
   const TRIAL = PAGE.trial || null;
   const ROOM = PAGE.room || null;
+  const GUEST = !!PAGE.guest;
+  const ROOM_ONLY = PAGE.guestRoom || '';
+  // The WeChat mini program's web-view (miniprogram/): sharing goes through its menu, see online.shareInMiniProgram.
+  const IN_MP = /miniProgram/i.test(navigator.userAgent);
   const QR = 'static/shared/contact/wechat-qr.0736f95e.jpeg';
   const SUBJECT = { chinese: '语文', math: '数学', english: '英语' }[cfg.site];
   // Questions per player in a round: 20 by default, 5—30 in 设置 (the server accepts at most 30 per round).
@@ -491,8 +497,9 @@
   modes.setAttribute('aria-label', '游戏模式');
   const modeButtons = {};
   // Listening games (cfg.noPk) have no 双人PK: two players share one speaker, so each would hear the other's recording.
-  const modeList = (ROOM ? ['pk', 'solo', 'mistakes', 'online'] : ['pk', 'solo', 'mistakes']).filter(m => !(cfg.noPk && m === 'pk'));
-  modes.classList.add({ 2: 'two', 3: 'three', 4: 'four' }[modeList.length]);
+  const modeList = (ROOM_ONLY ? ['online'] : ROOM ? ['pk', 'solo', 'mistakes', 'online'] : ['pk', 'solo', 'mistakes'])
+    .filter(m => !(cfg.noPk && m === 'pk'));
+  modes.classList.add({ 1: 'one', 2: 'two', 3: 'three', 4: 'four' }[modeList.length]);
   for (const mode of modeList) {
     const b = button(modeLabel[mode], () => selectMode(mode), 'pk-mode');
     b.setAttribute('role', 'radio');
@@ -545,14 +552,18 @@
     round.mode = mode;
     for (const [m, b] of Object.entries(modeButtons)) b.setAttribute('aria-checked', String(m === mode));
     const count = mistakes.ids().length;
-    modeButtons.mistakes.textContent = count ? `错题重练（${count}）` : '错题重练';
-    modeButtons.mistakes.disabled = !count;
+    if (modeButtons.mistakes) {
+      modeButtons.mistakes.textContent = count ? `错题重练（${count}）` : '错题重练';
+      modeButtons.mistakes.disabled = !count;
+    }
     modeNote.textContent = {
       pk: '两位玩家同时作答，各自抽到不同的题目，得分高者获胜。',
       solo: `一个人练习${perPlayer(1)}题，答错的题会记入本机错题本。` +
         (cfg.noPk ? (cfg.noPkReason || '听力题要听录音，两人共用一个喇叭会互相干扰，') + (ROOM ? '所以没有双人PK；想和同学比赛，请用「联网PK」。' : '所以没有双人PK。') : ''),
       mistakes: `从本机错题本中抽题练习（最多${questionCount}题），答对后自动移出错题本，每改对一道 +1 分。`,
-      online: `和同学各用自己的设备，同时答同一套题（题数由开房间的同学在设置里定），实时比分；2到10人一起玩，前三名有名次奖励（第一名 +20，第二名 +10，第三名 +5；只有两人时第一名 +10）。`,
+      online: GUEST
+        ? '和同学各用自己的设备，同时答同一套题，实时比分；2到10人一起玩。游客也能玩，只是不计入榜单。' + (ROOM_ONLY ? '同学发来的房间正在为你加入…' : '')
+        : `和同学各用自己的设备，同时答同一套题（题数由开房间的同学在设置里定），实时比分；2到10人一起玩，前三名有名次奖励（第一名 +20，第二名 +10，第三名 +5；只有两人时第一名 +10）。`,
     }[mode];
     go.hidden = mode === 'online';
     onlinePanel.hidden = mode !== 'online';
@@ -750,7 +761,7 @@
   // ---------- class rankings: a ticket when a solo round starts, the right/wrong sequence when it ends ----------
   const SCORE = PAGE.score || null;
   let scoreToken = null, csrfValue = '';
-  const csrfToken = () => (scoreToken ||= fetch(SCORE.csrf, { cache: 'no-store', credentials: 'same-origin' }).then(r => r.json())
+  const csrfToken = () => (scoreToken ||= fetch((SCORE || ROOM).csrf, { cache: 'no-store', credentials: 'same-origin' }).then(r => r.json())
     .then(d => (csrfValue = d.csrf)).catch(e => { scoreToken = null; throw e; }));
   // POSTs JSON (GET when body is undefined). Errors carry .status (0 = network) and the server's message.
   async function scorePost(path, body) {
@@ -1000,7 +1011,7 @@
     round.players.forEach(s => clearTimeout(s.advance));
     round.running = false;
     round.ended = true;
-    if (TRIAL) trial.done = true;
+    if (TRIAL && round.mode !== 'online') trial.done = true; // an online round does not use up the free trial
     if (round.ticket) {
       const marks = round.players[0].marks;
       round.report = round.ticket.then(ticket => ticket && scorePost(SCORE.finish, { round: ticket, answers: marks })).catch(() => null);
@@ -1064,7 +1075,7 @@
     const note = el('p', 'pk-help', '答错的题已记入本机错题本，可在开始页选择“错题重练”，或在游戏首页查看错题本。');
     if (players.some(s => s.wrong.length)) resultScreen.append(note);
     const actions = el('div', 'pk-result-actions');
-    if (TRIAL) {
+    if (TRIAL && round.mode !== 'online') {
       const back = el('a', 'secondary pk-home-button', '🏠 返回首页');
       back.href = HOME;
       actions.append(button('获取授权码', () => showContact(), 'primary'), back);
@@ -1168,7 +1179,8 @@
       join(code);
     };
     const classBox = el('div', 'pk-online-class');
-    onlinePanel.append(createButton, el('p', 'pk-online-or', '或者加入同学的房间'), joinForm, classBox, panelError);
+    if (ROOM_ONLY) onlinePanel.append(el('p', 'pk-online-or', '输入同学发来的房间码加入'), joinForm, panelError);
+    else onlinePanel.append(createButton, el('p', 'pk-online-or', '或者加入同学的房间'), joinForm, classBox, panelError);
     async function loadClassRooms() {
       let data;
       try {
@@ -1213,8 +1225,13 @@
           toast(`已复制房间码 ${st.code}，发给同学吧`);
           invite.textContent = '已复制 ✓';
         } else toast('复制失败，请长按房间码手动复制', false);
-      }, st.practice ? 'pk-invite-main' : 'secondary');
-      box.append(invite, el('p', 'pk-help', '同学在这个游戏里选「联网PK」，输入房间码就能加入；同班同学还能直接在列表里点「加入」。'));
+      }, st.practice && !IN_MP ? 'pk-invite-main' : 'secondary');
+      if (IN_MP) {
+        const wx = button('邀请微信好友', () => shareHint(), st.practice ? 'pk-invite-main' : 'primary');
+        box.append(wx, invite, el('p', 'pk-help', '点「邀请微信好友」后，按右上角「···」选「转发给朋友」，好友点开就直接进房间；没有授权码的好友也能加入（不计分）。'));
+      } else {
+        box.append(invite, el('p', 'pk-help', '同学在这个游戏里选「联网PK」，输入房间码就能加入；同班同学还能直接在列表里点「加入」。打开带房间号的链接也能直接进房间，没有授权码也能加入（不计分）。'));
+      }
       const grid = el('ul', 'pk-lobby-players');
       for (const p of st.players) {
         const li = el('li', p.seat === st.me ? 'me' : '');
@@ -1223,8 +1240,12 @@
       }
       box.append(el('h2', 'pk-lobby-count', `已加入 ${st.players.length}/${st.max} 人`), grid);
       // One account on several devices: still playable, but nudge towards a classmate.
-      if (st.practice && st.status === 'lobby') {
-        box.append(el('p', 'pk-practice-note', st.players.length > 1
+      if (st.guest && st.status === 'lobby') {
+        box.append(el('p', 'pk-practice-note', '你是游客，可以一起PK，成绩不计入榜单。有授权码的同学比赛才会计分。'));
+      } else if (st.practice && st.status === 'lobby') {
+        box.append(el('p', 'pk-practice-note', st.guests
+          ? '游客的成绩不计入榜单；至少两位有授权码的同学一起比，才能为榜单加分 🏆'
+          : st.players.length > 1
           ? '现在都是你自己的设备，这局是自家练习赛，不计入班级榜单。把房间码发给同学，一起比才能为榜单加分 🏆'
           : '把房间码发给同学，等同学加入就能开始PK；用同一个授权码的另一台设备加入，可以先来一局自家练习赛（不计分）。'));
       }
@@ -1299,7 +1320,13 @@
       }
       resultsHolder.append(list);
       if (!ended) return void resultsHolder.append(el('p', 'pk-help', '等其他同学答完或时间到，就公布最终名次…'));
-      if (st.practice) {
+      if (st.guest) {
+        const note = el('p', 'pk-practice-note', '你是游客，这局不计入榜单。有了授权码，联网PK的得分和名次奖励都能计入班级榜单和段位。');
+        note.append(' ', button('获取授权码', () => showContact(''), 'text-button'));
+        resultsHolder.append(note);
+      } else if (st.practice && st.guests) {
+        resultsHolder.append(el('p', 'pk-practice-note', '这局只有一位有授权码的同学（游客不计分），所以不计入榜单。'));
+      } else if (st.practice) {
         const note = el('p', 'pk-practice-note', '这是自家设备之间的练习赛，不计分。下次邀请同学来PK，前三名都有名次奖励（第一名最多 +20）！');
         if (!st.inClass) {
           const link = el('a', '', '去加入班级');
@@ -1354,23 +1381,28 @@
         }
       }
     }
+    // This page may lack some of the room's questions (a guest holds only the trial questions, or none; or the bank
+    // changed since the page loaded): they come from the room, once per round.
+    async function fetchQuestions(st) {
+      if (o.fetching === st.code) return;
+      o.fetching = st.code;
+      try {
+        const data = await scorePost(roomUrl('questions'));
+        const known = new Set(bank.questions.map(q => String(q.id)));
+        bank.questions.push(...data.questions.filter(q => !known.has(String(q.id))));
+        index = null;
+      } catch {
+        o.notice = '题目没能加载，请检查网络后重新打开房间链接。';
+      }
+      if (o.state && o.state.code === st.code && !o.begun) apply(o.state, false);
+    }
     function play(st) {
       const questions = st.questions.map(question);
-      const retry = 'pk-room-reload-' + st.code;
       if (questions.some(q => !q)) {
-        // This page's bank is older than the room's questions: reload once (same seat, ?room= rejoins) to fetch it.
-        let reloaded = false;
-        try {
-          reloaded = sessionStorage.getItem(retry) === '1';
-          if (!reloaded) sessionStorage.setItem(retry, '1');
-        } catch {}
-        if (!reloaded) return void location.reload();
-        o.notice = '题目没能加载，请返回首页重新进入这个游戏。';
-        return void showLobby();
+        if (o.fetching !== st.code) fetchQuestions(st);
+        else if (o.notice) showLobby();
+        return;
       }
-      try {
-        sessionStorage.removeItem(retry);
-      } catch {}
       o.begun = true;
       round.mode = 'online';
       startRound({ draws: [questions], deadline: st.deadline * 1000 - o.offset });
@@ -1432,9 +1464,11 @@
         o.code = st.code;
         o.state = null;
         o.begun = false;
+        o.fetching = '';
         o.notice = '';
         o.queue = Promise.resolve();
         setUrl(st.code);
+        shareInMiniProgram(st);
         hidePanel();
         apply(st);
         schedule();
@@ -1495,6 +1529,30 @@
         renderBar();
       }
     }
+    // ---- sharing in the WeChat mini program: the page tells it the room link and a title for the share card ----
+    // (miniprogram/pages/web/web.js turns them into the card; a friend who taps it lands in this room). The JS-SDK
+    // is loaded only inside the mini program.
+    let sdk = null;
+    function shareInMiniProgram(st) {
+      if (!IN_MP) return;
+      sdk ||= new Promise((resolve, reject) => {
+        const s = document.createElement('script');
+        s.src = 'https://res.wx.qq.com/open/js/jweixin-1.6.0.js';
+        s.onload = resolve;
+        s.onerror = reject;
+        document.head.append(s);
+      }).catch(() => (sdk = null));
+      const link = new URL(st.link, location.href).href;
+      sdk.then(() => window.wx?.miniProgram?.postMessage({ data: { url: link, title: `来和我联网PK「${cfg.title}」，房间号 ${st.code}` } }));
+    }
+    function shareHint() {
+      const shade = el('div', 'pk-share-hint');
+      shade.setAttribute('role', 'dialog');
+      shade.append(el('span', 'pk-share-arrow', '↗'), el('p', '', '点右上角「···」'), el('p', '', '选「转发给朋友」，好友点开就进房间'),
+        el('p', 'pk-share-close', '点任意处关闭'));
+      shade.onclick = () => shade.remove();
+      document.body.append(shade);
+    }
     function backToStart(message) {
       stop();
       setUrl('');
@@ -1549,7 +1607,7 @@
   async function boot() {
     renderer = renderers[cfg.type];
     try {
-      const response = await fetch(url(`games/${cfg.id}/bank.json`), { cache: 'no-store' });
+      const response = await fetch(url(`games/${cfg.id}/bank.json`) + (ROOM_ONLY ? '?room=' + ROOM_ONLY : ''), { cache: 'no-store' });
       if (response.status === 403) throw Error(TRIAL ? '本游戏的试玩已经结束，扫码添加管理员微信获取授权码。' : '授权已失效，请返回首页重新激活。');
       if (!response.ok) throw Error('题目加载失败，请刷新页面重试。');
       bank = await response.json();
@@ -1562,14 +1620,14 @@
     statBank.textContent = bank.total ?? bank.questions.length;
     showUnits();
     go.disabled = false;
-    const invited = new URLSearchParams(location.search).get('room');
+    const invited = ROOM_ONLY || new URLSearchParams(location.search).get('room');
     if (ROOM && /^\d{6}$/.test(invited || '')) {
       selectMode('online');
       online.join(invited);
     } else selectMode(location.hash === '#mistakes' && mistakes.ids().length ? 'mistakes' : 'pk');
   }
   updateSettingsLabels();
-  selectMode('pk');
+  selectMode(ROOM_ONLY ? 'online' : 'pk');
   window.PK = {
     register(type, r) {
       renderers[type] = r;

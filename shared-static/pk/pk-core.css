@@ -362,5 +362,13 @@ button.pk-back { border: 1px solid var(--line, #e5e7eb); background: var(--panel
 @media (max-width: 640px) {
   button.pk-back { padding: 0 0.75rem; }
   .pk-header .pk-back-label { display: none; }
+  .pk-header .pk-back .pk-back-arrow { display: inline; } /* the phone rule above hides header spans (🏠 首页 → 🏠) */
 }
 .pk-present .pk-header .pk-back { display: none; }
+
+/* Online PK in the WeChat mini program: pointing at the menu that shares the room (pk-core.js shareHint). */
+.pk-share-hint { position: fixed; inset: 0; z-index: 60; background: rgba(20, 28, 22, .78); color: #fff; text-align: right; padding: 0.5rem 1.25rem; }
+.pk-share-hint .pk-share-arrow { display: block; font-size: 3.5rem; line-height: 1; margin-right: 0.5rem; }
+.pk-share-hint p { margin: 0.5rem 0; font-size: 1.25rem; font-weight: 700; }
+.pk-share-hint .pk-share-close { margin-top: 2rem; font-size: 0.9375rem; font-weight: 400; opacity: .8; text-align: center; }
+.pk-modes.one { grid-template-columns: 1fr; }

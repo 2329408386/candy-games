@@ -26,9 +26,27 @@ Page({
       fail: () => this.setData({ url: target }),
     });
   },
-  // Sharing passes the page the user is on (e.g. an online PK room ?room=123456), so a classmate lands right in it.
+  // An online PK room tells us its link and a title (shared-static/pk/pk-core.js shareInMiniProgram). WeChat hands
+  // such messages over only when the page is shared (or left), so a share may have to wait a moment for it.
+  onMessage(e) {
+    const list = (e.detail && e.detail.data) || [];
+    const last = list[list.length - 1];
+    if (last && typeof last.url === 'string') {
+      this.room = { url: safe(last.url), title: String(last.title || '来和我联网PK') };
+      if (this.waiting) this.waiting(this.card(this.room.url, this.room.title));
+    }
+  },
+  card(url, title) {
+    return { title, path: '/pages/web/web?url=' + encodeURIComponent(url) };
+  },
+  // Sharing passes the page the user is on (e.g. an online PK room ?room=123456), so a friend lands right in it.
   onShareAppMessage({ webViewUrl }) {
-    return { title: '来和我一起练习吧', path: '/pages/web/web?url=' + encodeURIComponent(safe(webViewUrl || this.target)) };
+    const url = safe(webViewUrl || this.target);
+    const code = /[?&]room=(\d{6})/.exec(url);
+    if (this.room && (!code || this.room.url.includes('room=' + code[1]))) return this.card(this.room.url, this.room.title);
+    const fallback = this.card(url, code ? `来和我联网PK，房间号 ${code[1]}` : '来和我一起练习吧');
+    // The room's message may arrive just after this call: then it fills in the card (WeChat waits up to 3 s).
+    return Object.assign(fallback, { promise: new Promise(resolve => (this.waiting = resolve)) });
   },
   onShareTimeline() {
     return { title: '语文 · 数学 · 英语 一起来练习', query: 'url=' + encodeURIComponent(this.target || origin + '/') };

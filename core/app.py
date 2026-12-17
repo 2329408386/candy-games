@@ -313,6 +313,15 @@ def trial_open(game):
     return game not in trials_used()
 
 
+def invited_room(game):
+    """True when ?room= names a room of this game that is still waiting or running (guests may play it)."""
+    from .rooms import room_row
+
+    code = request.args.get("room", "")
+    room = room_row(code) if len(code) == 6 and code.isdigit() else None
+    return bool(room and room["game"] == game and room["status"] in ("lobby", "running"))
+
+
 def trial_bank(game):
     """Just enough questions for one two-player round, so an unlicensed browser never receives the whole bank."""
     bank = json.loads(bank_json(game))
@@ -829,6 +838,20 @@ def register_public(app):
         if game not in site().games:
             abort(404)
         page = {"grade": grade_label(game), "term": game_term(game), "home": portal_url(game), "trial": None}
+        # Online PK rooms (core/rooms.py); CODE is replaced by the room code in the browser. Guests (no license) get
+        # them too: they may join rooms, and open one while their free trial is unused.
+        rooms = {
+            "create": url_for("room_create", game=game),
+            "join": url_for("room_join", code="CODE"),
+            "leave": url_for("room_leave", code="CODE"),
+            "state": url_for("room_state", code="CODE"),
+            "start": url_for("room_start", code="CODE"),
+            "answer": url_for("room_answer", code="CODE"),
+            "questions": url_for("room_questions", code="CODE"),
+            "lobby": url_for("class_rooms", game=game),
+            "me": url_for("me_page"),
+            "csrf": url_for("csrf_token"),
+        }
         if current(game):
             extra = GUARD.replace("SESSION_URL", url_for("status", game=game)).replace("HOME_URL", url_for("home"))
             # Solo rounds report their score for the class rankings (core/social.py).
@@ -837,20 +860,15 @@ def register_public(app):
                 "finish": url_for("round_finish", game=game),
                 "csrf": url_for("csrf_token"),
             }
-            # Online PK rooms (core/rooms.py); CODE is replaced by the room code in the browser.
-            page["room"] = {
-                "create": url_for("room_create", game=game),
-                "join": url_for("room_join", code="CODE"),
-                "leave": url_for("room_leave", code="CODE"),
-                "state": url_for("room_state", code="CODE"),
-                "start": url_for("room_start", code="CODE"),
-                "answer": url_for("room_answer", code="CODE"),
-                "lobby": url_for("class_rooms", game=game),
-                "me": url_for("me_page"),
-            }
+            page["room"] = rooms
         elif trial_open(game):
             # No session guard here: /api/session refuses unlicensed browsers and would send them home mid-round.
             page["trial"] = {"start": url_for("trial_start", game=game), "csrf": url_for("csrf_token")}
+            page["room"], page["guest"] = rooms, True
+            extra = ""
+        elif invited_room(game):
+            # A shared room link (…?room=<code>) after the free trial: this page can only play that room, as a guest.
+            page["room"], page["guest"], page["guestRoom"] = rooms, True, request.args["room"]
             extra = ""
         else:
             return render_template("denied.html"), 403
@@ -870,6 +888,10 @@ def register_public(app):
             return Response(bank_json(game), mimetype="application/json")
         if trial_open(game):
             return jsonify(trial_bank(game))
+        if invited_room(game):  # a guest of a room: the room's questions come later (/api/rooms/<code>/questions)
+            bank = json.loads(bank_json(game))
+            bank.update(questions=[], total=len(bank["questions"]))
+            return jsonify(bank)
         return jsonify(error="试玩已结束，扫码添加管理员微信获取授权码"), 403
 
     if app.site.legacy_html_routes:

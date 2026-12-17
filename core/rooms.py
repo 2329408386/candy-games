@@ -12,12 +12,18 @@ the server keeps the score with the game's rules. When the deadline (+ grace) pa
 every question, the room ends and points go into `scores` (mode 'online'): a tenth of the game score (rank_points)
 plus a placing bonus (PLACE_BONUS). Those points also buy 段位 stars (core/ranks.py); a PK itself adds or takes no stars.
 (Tables pk_rooms/pk_seats replaced rooms/room_players, which keyed players by license; those are no longer used.)
+
+Guests: a browser without a license may open a room while its free trial of the game is unused, and may join any room
+by its code or its link (a shared WeChat card opens …?room=<code>). A guest seat has license_id 0 (GUEST) and is known
+by its device; it plays like everybody else but never scores, and does not count towards the two licenses a room
+needs to score. Guests only hold the trial questions (or none), so a seated player fetches the room's questions from
+/api/rooms/<code>/questions once the round starts.
 """
 
 import json, secrets, time
 from flask import abort, jsonify, request, url_for
 from . import ranks
-from .app import bank_json, current, db, device_hash, json_body, json_fail as fail, limited, site
+from .app import bank_json, current, db, device_hash, json_body, json_fail as fail, limited, site, trial_open
 from .social import SOLO_PER_DAY, _top_cache, display, ensure_profile, period_start, profile_row, rank_points
 
 MAX_PLAYERS = 10
@@ -31,6 +37,7 @@ MIN_ANSWER_GAP = 1  # seconds between two answers of one player
 ROOM_TTL = 2 * 3600
 LOBBY_TTL = 30 * 60  # rooms waiting longer than this disappear from the class list
 IDLE = 45  # a player not seen for this long has left the lobby
+GUEST = 0  # pk_seats.license_id of a guest (no license)
 
 
 def begin():
@@ -75,9 +82,11 @@ def bank_ids(game):
 
 
 def best_seats(rows):
-    """license_id -> its best seat (score, then correct answers, then earliest joined)."""
+    """license_id -> its best seat (score, then correct answers, then earliest joined). Guests never score."""
     best = {}
     for r in rows:
+        if r["license_id"] == GUEST:
+            continue
         b = best.get(r["license_id"])
         if not b or (r["score"], r["correct"]) > (b["score"], b["correct"]):
             best[r["license_id"]] = r
@@ -146,17 +155,28 @@ def settle(code, now):
     return room
 
 
+def guest_display(seat):
+    """A guest's name and letter avatar, steady for the seat."""
+    n = int(seat, 16) % 900 + 100
+    return {"id": 0, "name": f"游客{n}", "initial": "客", "color": n % 6, "avatar": None}
+
+
 def state(room, me, now):
     """The room as one player (seat `me`, or None) sees it."""
     rows = seats(room["code"])
     running = room["status"] in ("running", "ended")
     devices = {}
+    guests = 0
     out = []
     for r in rows:
-        n = devices[r["license_id"]] = devices.get(r["license_id"], 0) + 1
-        p = display(r["license_id"], r["nickname"] or "", r["avatar_ver"] or 0)
-        if n > 1:
-            p["name"] += f" · 设备{n}"
+        if r["license_id"] == GUEST:
+            guests += 1
+            p = guest_display(r["seat"])
+        else:
+            n = devices[r["license_id"]] = devices.get(r["license_id"], 0) + 1
+            p = display(r["license_id"], r["nickname"] or "", r["avatar_ver"] or 0)
+            if n > 1:
+                p["name"] += f" · 设备{n}"
         out.append(
             dict(
                 p,
@@ -168,8 +188,9 @@ def state(room, me, now):
                 counted=bool(r["counted"]),
                 # Ranking points this seat earned (0 when the room did not score it).
                 points=rank_points(r["score"]) + r["bonus"] if r["pk_outcome"] else 0,
-                tier=ranks.badge(r["rank_stars"] or 0),
+                tier=ranks.badge(r["rank_stars"] or 0) if r["license_id"] != GUEST else None,
                 host=r["seat"] == room["host_seat"],
+                guest=r["license_id"] == GUEST,
             )
         )
     if running:
@@ -190,7 +211,9 @@ def state(room, me, now):
         "joined": any(r["seat"] == me for r in rows),
         "players": out,
         "accounts": len(devices),
-        "practice": len(devices) < 2,  # only one license so far: its own devices, no points
+        "practice": len(devices) < 2,  # fewer than two licenses (guests aside): no points
+        "guests": guests,
+        "guest": any(r["seat"] == me and r["license_id"] == GUEST for r in rows),
         "inClass": in_class(),
         "max": MAX_PLAYERS,
         "startsAt": room["started_at"],
@@ -219,29 +242,27 @@ def new_seat(code, lid, now):
 
 def register_rooms(app):
     def player(code):
-        """(license row, room) for a licensed user of the room's game, or aborts with 403/404."""
+        """(license row or None for a guest, room), or aborts with 404."""
         room = room_row(code) if code.isdigit() else None
         if not room:
             abort(404)
-        row = current(room["game"])
-        if not row:
-            abort(403)
-        return row, room
+        return current(room["game"]), room
 
     @app.post("/api/rooms/<game>/create")
     def room_create(game):
         if game not in site().games:
             abort(404)
         row = current(game)
-        if not row:
+        if not row and not trial_open(game):  # guests may open a room while their free trial of the game is unused
             abort(403)
         if limited("room_create", 30, 600):
             return fail("开房间太频繁了，请过几分钟再试", 429)
         seconds = json_body().get("seconds")
         if not isinstance(seconds, int) or not 30 <= seconds <= 1800:
             return fail("本局时长需要在30到1800秒之间")
-        lid, s, now = row["id"], site().key, int(time.time())
-        ensure_profile(lid)
+        lid, s, now = row["id"] if row else GUEST, site().key, int(time.time())
+        if row:
+            ensure_profile(lid)
         device = device_hash()
         d = begin()
         old = [r[0] for r in d.execute("SELECT code FROM pk_rooms WHERE site=? AND created_at<?", (s, now - ROOM_TTL))]
@@ -260,7 +281,7 @@ def register_rooms(app):
         d.execute(
             "INSERT INTO pk_rooms(site,code,game,host,host_seat,host_device,class_id,status,seconds,question_ids,version,created_at,started_at,deadline)"
             " VALUES(?,?,?,?,'',?,?,'lobby',?,'[]',1,?,0,0)",
-            (s, code, game, lid, device, profile_row(lid)["class_id"], seconds, now),
+            (s, code, game, lid, device, profile_row(lid)["class_id"] if row else None, seconds, now),
         )
         seat = new_seat(code, lid, now)
         d.execute("UPDATE pk_rooms SET host_seat=? WHERE site=? AND code=?", (seat, s, code))
@@ -272,8 +293,9 @@ def register_rooms(app):
         if limited("room_join", 60, 600):
             return fail("尝试次数太多，请过几分钟再试", 429)
         row, room = player(code)
-        lid, s, now = row["id"], site().key, int(time.time())
-        ensure_profile(lid)
+        lid, s, now = row["id"] if row else GUEST, site().key, int(time.time())
+        if row:
+            ensure_profile(lid)
         device_hash()  # may write the session; do it before taking the lock
         d = begin()
         room = room_row(code)
@@ -344,7 +366,7 @@ def register_rooms(app):
         )
         d.execute(  # 统计: one online round for every license in the room
             "INSERT INTO plays(site,game,mode,license_id,created_at)"
-            " SELECT DISTINCT site,?,'online',license_id,? FROM pk_seats WHERE site=? AND code=?",
+            " SELECT DISTINCT site,?,'online',license_id,? FROM pk_seats WHERE site=? AND code=? AND license_id!=0",
             (room["game"], now, s, code),
         )
         d.commit()
@@ -382,12 +404,21 @@ def register_rooms(app):
         settle(code, int(now))
         return jsonify(score=score, answered=index + 1)
 
+    @app.get("/api/rooms/<code>/questions")
+    def room_questions(code):
+        """The questions of a started room, for its players: guests hold only the trial questions, if any."""
+        _, room = player(code)
+        if not my_seat(code) or room["status"] not in ("running", "ended"):
+            abort(403)
+        wanted = set(map(str, json.loads(room["question_ids"])))
+        return jsonify(questions=[q for q in json.loads(bank_json(room["game"]))["questions"] if str(q["id"]) in wanted])
+
     @app.get("/api/class/rooms")
     def class_rooms():
         """Waiting rooms of classmates, plus rooms this license opened on another device."""
         row = current()
         if not row:
-            abort(403)
+            return jsonify(rooms=[])  # guests have no class
         p = profile_row(row["id"])
         now, device = int(time.time()), device_hash()
         rows = (

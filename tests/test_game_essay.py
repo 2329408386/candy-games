@@ -1,5 +1,5 @@
-"""语文小游戏's 作文批改 (core/essay/solo.py): units per grade and term, ten essays per licensed group, one free essay
-per browser, and only one's own essays and photos can be seen."""
+"""语文小游戏's 作文批改 (core/essay/solo.py): units per grade and term, ten essays per term the account holds, one
+free essay per browser, and only one's own essays and photos can be seen."""
 
 import secrets
 import pytest
@@ -50,10 +50,10 @@ def test_page_shows_the_units_of_the_term_picked():
     assert "/essay?year=4&amp;term=2" in c.get("/?year=4&term=2").get_data(as_text=True)
 
 
-def test_ten_essays_per_group_of_the_term(licensed, db, monkeypatch):
+def test_ten_essays_per_term_of_the_account(licensed, db, monkeypatch):
     c, lid = licensed
-    assert "共 20 篇" in c.get("/essay?year=3&term=1").get_data(as_text=True)
-    monkeypatch.setattr(solo, "ESSAYS_PER_GROUP", 1)
+    assert "共 10 篇" in c.get("/essay?year=3&term=1").get_data(as_text=True), "per term, however many groups"
+    monkeypatch.setattr(solo, "ESSAYS_PER_GROUP", 2)
     r = submit(c, unit="0")
     assert r.status_code == 200, r.get_json()
     sid = r.get_json()["id"]
@@ -74,10 +74,17 @@ def test_ten_essays_per_group_of_the_term(licensed, db, monkeypatch):
     assert db.execute("SELECT trial,license_id FROM ess_solo WHERE submission_id=?", (fourth,)).fetchone()[:] == (1, None)
     r = submit(c)
     assert r.status_code == 403 and "用完" in r.get_json()["error"]
-    # 三年级下册 has no group of this license: only the free essay, already used.
+    # 三年级下册 is not a term of this account: only the free essay, already used.
     page = c.get("/essay?year=3&term=2").get_data(as_text=True)
     assert "免费试批已经用过了" in page and 'id="essay-form"' not in page
     assert submit(c, term=2).status_code == 403
+    # Terms come from the account (account_terms), not from the license's old groups: codes made since have none.
+    aid = db.execute("SELECT account_id FROM account_licenses WHERE site='chinese' AND license_id=?", (lid,)).fetchone()[0]
+    db.execute("INSERT INTO account_terms(account_id,subject,term,created_at) VALUES(?,'chinese','g3-t2',1)", (aid,))
+    db.commit()
+    page = c.get("/essay?year=3&term=2").get_data(as_text=True)
+    assert "不包含" not in page and 'id="essay-form"' in page and "共 2 篇" in page
+    assert submit(c, term=2).status_code == 200
     mine = c.get("/essay?year=3&term=1").get_data(as_text=True)
     assert mine.count("/essay/") >= 4 and "猜猜他是谁" in mine
 

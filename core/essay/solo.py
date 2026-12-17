@@ -7,8 +7,8 @@ like any other; ess_solo records whose it is: the site, the license (None for a 
 scope (语文小游戏: the grade and term, e.g. g3-t1).
 
 The page shows the 习作 units of the grade and term picked (units.json) or takes a topic of one's own. A 语文小游戏
-license may have ESSAYS_PER_GROUP essays graded for every group it holds in that grade and term, for good (not per
-month); one that failed on a photo problem (FAILS) is not counted. A browser with nothing left for that term (on the
+license may have ESSAYS_PER_GROUP essays graded for each grade and term its account holds for 语文 (account_terms,
+core/accounts.py), for good (not per month); one that failed on a photo problem (FAILS) is not counted. A browser with nothing left for that term (on the
 workbench: every browser, teacher licenses hold no groups) may have one essay graded free (trials, game "essay"); a
 teacher who has 作文批改 is sent to their own pages. Pages speak as the workbench's student pages do: the teacher
 marks the work, never "AI". The red pen's scripts and styles come from the workbench's static folder.
@@ -16,7 +16,7 @@ marks the work, never "AI". The red pen's scripts and styles come from the workb
 
 import json, time
 from flask import abort, jsonify, redirect, render_template, request, url_for
-from core.app import GRADES, csrf, current, db, device_hash, file_version, group_map, license_group_ids, limited, picked_term, site
+from core.app import GRADES, csrf, current, db, device_hash, file_version, limited, picked_term, site
 from sites import TEACHER
 from . import (
     BEIJING,
@@ -112,9 +112,12 @@ def solo_used(lid, scope):
 
 
 def allowance(lid, scope):
-    """Essays a license may have graded for a grade and term: ESSAYS_PER_GROUP for each of its groups there."""
-    catalog = group_map()
-    return ESSAYS_PER_GROUP * sum(1 for gid in license_group_ids(lid) if catalog[gid]["grade"] == scope)
+    """Essays a license may have graded for a grade and term: ESSAYS_PER_GROUP when its account holds that term for
+    this subject. (Accounts hold terms; the old per-site license groups are empty for codes made since.)"""
+    from core import accounts
+
+    acct = accounts.account_of_license(lid)
+    return ESSAYS_PER_GROUP if acct and scope in accounts.terms(acct, site().key) else 0
 
 
 def mine_sql():

@@ -41,18 +41,58 @@ def answer(client, code, index, correct, db, site):
     return client.post(f"/api/rooms/{code}/answer", json={"index": index, "correct": correct})
 
 
-def test_rooms_need_a_license(client, alice, site):
+def test_rooms_need_a_license_or_an_unused_trial(client, alice, site):
     game = game_of(site)
-    assert client.post(f"/api/rooms/{game}/create", json={"seconds": 120}).status_code == 403
     assert alice.post(f"/api/rooms/{game}/create", json={"seconds": 10}).status_code == 400
     assert alice.post("/api/rooms/unknown/create", json={"seconds": 120}).status_code == 404
     code = alice.post(f"/api/rooms/{game}/create", json={"seconds": 120}).get_json()["code"]
-    assert client.post(f"/api/rooms/{code}/join", json={}).status_code == 403
-    assert client.get(f"/api/rooms/{code}").status_code == 403
     assert alice.get("/api/rooms/999999").status_code == 404
     page = alice.get("/games/" + game).get_data(as_text=True)
-    assert '"room": {"create": "' in page and "/api/rooms/CODE/answer" in page
-    assert '"room"' not in client.get("/games/" + game).get_data(as_text=True)
+    assert '"room": {"create": "' in page and "/api/rooms/CODE/answer" in page and '"guest"' not in page
+    # A visitor whose free trial is unused plays rooms as a guest, and may open one.
+    page = client.get("/games/" + game).get_data(as_text=True)
+    assert '"room": {"create": "' in page and '"guest": true' in page
+    assert client.post(f"/api/rooms/{game}/create", json={"seconds": 120}).status_code == 200
+    assert client.get("/api/class/rooms").get_json() == {"rooms": []}
+    # Trial used: no new rooms, no page of its own; a room link still opens a page that plays only that room.
+    assert client.post(f"/api/trial/{game}/start", json={}).status_code == 200
+    assert client.post(f"/api/rooms/{game}/create", json={"seconds": 120}).status_code == 403
+    assert client.get("/games/" + game).status_code == 403
+    page = client.get(f"/games/{game}?room={code}")
+    assert page.status_code == 200 and f'"guestRoom": "{code}"' in page.get_data(as_text=True)
+    bank = client.get(f"/games/{game}/bank.json?room={code}").get_json()
+    assert bank["questions"] == [] and bank["total"] > 0
+    assert client.get(f"/games/{game}/bank.json?room=999999").status_code == 403
+    assert client.get(f"/games/{game}?room=999999").status_code == 403
+    assert client.post(f"/api/rooms/{code}/join", json={}).status_code == 200
+
+
+def test_guests_play_but_never_score(client, alice, bob, site, db):
+    game = game_of(site)
+    st = alice.post(f"/api/rooms/{game}/create", json={"seconds": 120}).get_json()
+    code = st["code"]
+    joined = client.post(f"/api/rooms/{code}/join", json={}).get_json()
+    guest = next(p for p in joined["players"] if p["seat"] == joined["me"])
+    assert joined["guest"] and joined["guests"] == 1 and joined["practice"] and joined["accounts"] == 1
+    assert guest["name"].startswith("游客") and guest["guest"] and guest["avatar"] is None
+    assert client.get(f"/api/rooms/{code}/questions").status_code == 403, "not started yet"
+    assert bob.post(f"/api/rooms/{code}/join", json={}).get_json()["practice"] is False
+    assert alice.post(f"/api/rooms/{code}/start", json={"questions": ids(alice, site, 2)}).status_code == 200
+    db.execute("UPDATE pk_rooms SET started_at=started_at-5 WHERE site=? AND code=?", (site, code))
+    db.commit()
+    got = client.get(f"/api/rooms/{code}/questions").get_json()["questions"]
+    assert sorted(str(q["id"]) for q in got) == sorted(map(str, ids(alice, site, 2)))
+    assert SiteClient(site).get(f"/api/rooms/{code}/questions").status_code == 403, "only the room's players"
+    for c in (alice, bob, client):
+        answer(c, code, 0, True, db, site)
+        answer(c, code, 1, c is not bob, db, site)
+    st = alice.get(f"/api/rooms/{code}").get_json()
+    assert st["status"] == "ended"
+    by_name = {p["guest"]: p for p in st["players"]}
+    assert by_name[True]["points"] == 0 and not by_name[True]["counted"] and by_name[True]["rank"] == 1
+    scored = db.execute("SELECT license_id FROM scores WHERE site=? AND mode='online'", (site,)).fetchall()
+    assert len(scored) == 2 and 0 not in [r[0] for r in scored], "alice and bob score, the guest does not"
+    assert db.execute("SELECT count(*) FROM plays WHERE site=? AND mode='online' AND license_id=0", (site,)).fetchone()[0] == 0
 
 
 def test_lobby_join_leave_and_versions(alice, bob, site, db):
