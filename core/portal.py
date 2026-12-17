@@ -114,7 +114,7 @@ def essay_entry(acct, grade):
     if not acct or grade not in accounts.terms(acct, "chinese"):
         return {"total": 0, "used": 0}
     lid = accounts.site_license(acct)["id"]  # this is the Chinese app
-    return {"total": solo.ESSAYS_PER_GROUP, "used": solo.solo_used(lid, grade)}
+    return {"total": solo.ESSAYS_PER_TERM, "used": solo.solo_used(lid, grade)}
 
 
 def render():

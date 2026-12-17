@@ -7,7 +7,7 @@ like any other; ess_solo records whose it is: the site, the license (None for a 
 scope (语文小游戏: the grade and term, e.g. g3-t1).
 
 The page shows the 习作 units of the grade and term picked (units.json) or takes a topic of one's own. A 语文小游戏
-license may have ESSAYS_PER_GROUP essays graded for each grade and term its account holds for 语文 (account_terms,
+license may have ESSAYS_PER_TERM essays graded for each grade and term its account holds for 语文 (account_terms,
 core/accounts.py), for good (not per month); one that failed on a photo problem (FAILS) is not counted. A browser with nothing left for that term (on the
 workbench: every browser, teacher licenses hold no groups) may have one essay graded free (trials, game "essay"); a
 teacher who has 作文批改 is sent to their own pages. Pages speak as the workbench's student pages do: the teacher
@@ -45,7 +45,7 @@ from . import (
     trial_used,
 )
 
-ESSAYS_PER_GROUP = 10
+ESSAYS_PER_TERM = 20  # essays a 语文 account may have graded in each term (册) it holds
 UPLOAD_BYTES = 30 * 1024 * 1024  # as the workbench (nginx allows 30m on /api/essay/)
 TERMS = {1: "上册", 2: "下册"}
 PAGES = {"chinese": "/essay", "teacher": "/teacher/trial/essay"}  # the site's page; results at <page>/<id>
@@ -112,12 +112,12 @@ def solo_used(lid, scope):
 
 
 def allowance(lid, scope):
-    """Essays a license may have graded for a grade and term: ESSAYS_PER_GROUP when its account holds that term for
+    """Essays a license may have graded for a grade and term: ESSAYS_PER_TERM when its account holds that term for
     this subject. (Accounts hold terms; the old per-site license groups are empty for codes made since.)"""
     from core import accounts
 
     acct = accounts.account_of_license(lid)
-    return ESSAYS_PER_GROUP if acct and scope in accounts.terms(acct, site().key) else 0
+    return ESSAYS_PER_TERM if acct and scope in accounts.terms(acct, site().key) else 0
 
 
 def mine_sql():
@@ -189,7 +189,7 @@ def register(app):
             total=total,
             used=used,
             trial_open=trial_open,
-            per_group=ESSAYS_PER_GROUP,
+            per_term=ESSAYS_PER_TERM,
             max_photos=MAX_PHOTOS,
             mine=[dict(r, name=title_of(r), review=json.loads(r["review"]) if r["review"] else None) for r in mine],
             genres=grading.CHOICES,

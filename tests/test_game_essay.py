@@ -1,4 +1,4 @@
-"""语文小游戏's 作文批改 (core/essay/solo.py): units per grade and term, ten essays per term the account holds, one
+"""语文小游戏's 作文批改 (core/essay/solo.py): units per grade and term, twenty essays per term (册) the account holds, one
 free essay per browser, and only one's own essays and photos can be seen."""
 
 import secrets
@@ -50,10 +50,10 @@ def test_page_shows_the_units_of_the_term_picked():
     assert "/essay?year=4&amp;term=2" in c.get("/?year=4&term=2").get_data(as_text=True)
 
 
-def test_ten_essays_per_term_of_the_account(licensed, db, monkeypatch):
+def test_twenty_essays_per_term_of_the_account(licensed, db, monkeypatch):
     c, lid = licensed
-    assert "共 10 篇" in c.get("/essay?year=3&term=1").get_data(as_text=True), "per term, however many groups"
-    monkeypatch.setattr(solo, "ESSAYS_PER_GROUP", 2)
+    assert "本册共 20 篇" in c.get("/essay?year=3&term=1").get_data(as_text=True), "per term, however many groups"
+    monkeypatch.setattr(solo, "ESSAYS_PER_TERM", 2)
     r = submit(c, unit="0")
     assert r.status_code == 200, r.get_json()
     sid = r.get_json()["id"]
@@ -83,7 +83,7 @@ def test_ten_essays_per_term_of_the_account(licensed, db, monkeypatch):
     db.execute("INSERT INTO account_terms(account_id,subject,term,created_at) VALUES(?,'chinese','g3-t2',1)", (aid,))
     db.commit()
     page = c.get("/essay?year=3&term=2").get_data(as_text=True)
-    assert "不包含" not in page and 'id="essay-form"' in page and "共 2 篇" in page
+    assert "不包含" not in page and 'id="essay-form"' in page and "本册共 2 篇" in page
     assert submit(c, term=2).status_code == 200
     mine = c.get("/essay?year=3&term=1").get_data(as_text=True)
     assert mine.count("/essay/") >= 4 and "猜猜他是谁" in mine

@@ -35,14 +35,14 @@
   {% set left = total - used %}
   <div class="notice essay-standing{{' error' if left <= 0 and not trial_open}}" role="status">
     {% if left > 0 %}
-      {{grades[scope]}}：还可以批改 <strong>{{left}}</strong> 篇（共 {{total}} 篇，每买一组 {{per_group}} 篇）
+      {{grades[scope]}}：还可以批改 <strong>{{left}}</strong> 篇（本册共 {{total}} 篇）
     {% elif trial_open %}
       {% if total %}{{grades[scope]}}的 {{total}} 篇已经用完。{% elif license and not workbench %}你的授权码不包含{{grades[scope]}}。{% endif %}这台设备可以<strong>免费试批 1 篇</strong>。
       {% if not workbench %}{{get_license()}}{% endif %}
     {% elif workbench %}
       这台设备已经免费试批过一篇了。输入授权码就能继续使用。{{get_license()}}
     {% else %}
-      {% if total %}{{grades[scope]}}的 {{total}} 篇作文批改已经用完。{% else %}免费试批已经用过了。{% endif %}买了{{grades[scope]}}的授权码，每买一组可以批改 {{per_group}} 篇。
+      {% if total %}{{grades[scope]}}的 {{total}} 篇作文批改已经用完。{% else %}免费试批已经用过了。{% endif %}开通{{grades[scope]}}语文，本册可以批改 {{per_term}} 篇。
       {{get_license()}}
     {% endif %}
   </div>
