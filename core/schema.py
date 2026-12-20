@@ -87,6 +87,9 @@ CREATE TABLE IF NOT EXISTS accounts(id INTEGER PRIMARY KEY,key_hash TEXT NOT NUL
 CREATE TABLE IF NOT EXISTS account_terms(account_id INTEGER NOT NULL REFERENCES accounts(id),subject TEXT NOT NULL,term TEXT NOT NULL,created_at INTEGER NOT NULL,PRIMARY KEY(account_id,subject,term));
 CREATE TABLE IF NOT EXISTS account_devices(account_id INTEGER NOT NULL REFERENCES accounts(id),token_hash TEXT NOT NULL,label TEXT NOT NULL DEFAULT '',created_at INTEGER NOT NULL,last_seen INTEGER NOT NULL,PRIMARY KEY(account_id,token_hash));
 CREATE TABLE IF NOT EXISTS account_licenses(account_id INTEGER NOT NULL REFERENCES accounts(id),site TEXT NOT NULL,license_id INTEGER NOT NULL,PRIMARY KEY(account_id,site),UNIQUE(site,license_id));
+CREATE TABLE IF NOT EXISTS pay_orders(id TEXT PRIMARY KEY,account_id INTEGER NOT NULL REFERENCES accounts(id),items TEXT NOT NULL,amount INTEGER NOT NULL,channel TEXT NOT NULL,status TEXT NOT NULL,transaction_id TEXT NOT NULL DEFAULT '',payer TEXT NOT NULL DEFAULT '',error TEXT NOT NULL DEFAULT '',created_at INTEGER NOT NULL,checked_at INTEGER,paid_at INTEGER);
+CREATE INDEX IF NOT EXISTS pay_orders_account ON pay_orders(account_id,created_at);
+CREATE TABLE IF NOT EXISTS wx_logins(token TEXT PRIMARY KEY,creator TEXT NOT NULL,computer INTEGER,account INTEGER,status TEXT NOT NULL,error TEXT NOT NULL DEFAULT '',qr BLOB,created_at INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS messages(id INTEGER PRIMARY KEY,account_id INTEGER NOT NULL REFERENCES accounts(id),kind TEXT NOT NULL DEFAULT '',title TEXT NOT NULL,body TEXT NOT NULL,created_at INTEGER NOT NULL,read_at INTEGER);
 CREATE INDEX IF NOT EXISTS messages_account ON messages(account_id,read_at);
 CREATE TABLE IF NOT EXISTS paper_attempts(id INTEGER PRIMARY KEY,account_id INTEGER NOT NULL REFERENCES accounts(id),paper_id TEXT NOT NULL,score REAL NOT NULL,total REAL NOT NULL,auto_score REAL NOT NULL DEFAULT 0,answers TEXT NOT NULL,created_at INTEGER NOT NULL);

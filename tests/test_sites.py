@@ -509,10 +509,10 @@ MINIPROGRAM_UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) MicroMe
 def test_miniprogram_shows_wechat_id_instead_of_qr(client):
     """In the WeChat mini program's web-view a personal QR code cannot be long-pressed to add a friend."""
     plain = client.get("/", follow_redirects=True).get_data(as_text=True)
-    assert "wechat-qr." in plain and "data-copy-wechat" not in plain and "扫码获取授权码" in plain
+    assert "wechat-qr." in plain and "data-copy-wechat" not in plain and 'href="/wxlogin"' in plain
     html = client.get("/", headers={"User-Agent": MINIPROGRAM_UA}, follow_redirects=True).get_data(as_text=True)
     assert "wechat-qr." not in html and 'data-copy-wechat="candy-saygoodbye"' in html
-    assert "扫码获取授权码" not in html
+    assert 'href="/wxlogin"' not in html, "no scan login inside the mini program"
     assert "/workspace/chinese/" not in html, "the teachers' workbench is not part of the mini program"
 
 

@@ -1,0 +1,211 @@
+{% extends 'base.html' %}
+{% block title %}在线购买 · 敏而惠学{% endblock %}
+{% block brand_title %}敏而惠学{% endblock %}
+{% block content %}
+  <div class="buy-page">
+    <div class="section-heading" style="margin:4px 0 14px">
+      <div>
+        <h2>🛒 在线购买</h2>
+        <p>按年级和学科买，<strong>一学期一科 {{'%.1f' % (price / 100)}} 元</strong>。开通后这一册的小游戏、单元/期中/期末测试全部解锁，语文还包括作文批改 20 篇。</p>
+      </div>
+      <a class="button secondary" href="/">🏠 返回首页</a>
+    </div>
+
+    <section class="buy-card" aria-label="选择学期">
+      <h3>1. 选择年级和学期</h3>
+      <div class="buy-terms" id="buy-terms">
+        {% for t in terms %}<button type="button" class="buy-term{{' on' if t == grade}}" data-term="{{t}}">{{grades[t]}}</button>{% endfor %}
+      </div>
+    </section>
+
+    <section class="buy-card" aria-label="选择学科">
+      <h3>2. 选择学科 <span class="hint" id="buy-term-name"></span></h3>
+      <div class="buy-subjects" id="buy-subjects"></div>
+      <button type="button" class="text-button" id="buy-all">本学期三科全选</button>
+    </section>
+
+    <section class="buy-card buy-summary" aria-label="订单">
+      <h3>3. 确认订单</h3>
+      <ul id="buy-list" class="buy-list"></ul>
+      <p class="buy-total">合计 <strong id="buy-total">¥0.00</strong></p>
+      {% if not ready %}
+        <p class="buy-note">在线支付正在开通中，暂时请点右上角「获取授权码」联系管理员购买。</p>
+      {% elif kind == 'mp_ios' %}
+        <div class="buy-note">
+          <p><strong>iOS 版微信小程序暂时不支持购买。</strong>可以用下面任意一种方式：</p>
+          <ol>
+            <li>用<strong>安卓手机</strong>打开「敏而惠学」小程序购买；</li>
+            <li>在<strong>电脑浏览器</strong>打开下面的网址，用微信扫码登录后付款。</li>
+          </ol>
+          <p>买好后，在这台 iPhone 的小程序里就能直接用，不用再输入授权码。</p>
+          <div class="buy-copy"><input id="buy-url" value="{{buy_url}}" readonly aria-label="购买网址"><button type="button" id="buy-copy">复制网址</button></div>
+        </div>
+      {% elif kind == 'phone' %}
+        <div class="buy-note">
+          <p>请在微信里打开「敏而惠学」小程序购买，或在电脑浏览器打开 <strong>{{buy_url}}</strong>，用微信扫码登录后付款。</p>
+        </div>
+      {% elif kind == 'pc' and not acct %}
+        <div class="buy-note">
+          <p>付款前请先<strong>用微信扫码登录</strong>。登录后，手机上的「敏而惠学」小程序和这台电脑是同一个账号，买好后手机上也能直接用。</p>
+          <a class="button" id="buy-login" href="{{url_for('wxlogin_page', next='/buy')}}">微信扫码登录</a>
+          <p class="hint">已有授权码？可以先到<a href="/">首页</a>激活，再来购买。</p>
+        </div>
+      {% else %}
+        <button type="button" class="button buy-pay" id="buy-pay" disabled>微信支付</button>
+        {% if kind == 'pc' and not acct.wx_openid %}<p class="hint">当前账号还没绑定微信。<a href="{{url_for('wxlogin_page', next='/buy')}}">扫码绑定</a>后，手机小程序里会自动登录这个账号。</p>{% endif %}
+      {% endif %}
+      <p class="me-msg" id="buy-msg" role="status"></p>
+    </section>
+  </div>
+
+  <dialog class="buy-dialog" id="buy-dialog" aria-labelledby="buy-dialog-title">
+    <form method="dialog"><button class="contact-close" aria-label="关闭">×</button></form>
+    <h2 id="buy-dialog-title">微信扫码支付</h2>
+    <p class="buy-dialog-amount" id="buy-dialog-amount"></p>
+    <img id="buy-qr" alt="微信支付二维码" width="240" height="240">
+    <p class="hint" id="buy-dialog-state">请用手机微信「扫一扫」付款，付完这里会自动刷新。</p>
+  </dialog>
+
+  <style>
+    .buy-page{max-width:820px;margin:0 auto}
+    .buy-page .section-heading .button{white-space:nowrap;flex-shrink:0}
+    .buy-page a:not(.button){color:var(--green-dark);text-decoration:underline}
+    .buy-card{margin:0 0 16px;padding:20px 22px;border:1px solid var(--line);border-radius:20px;background:var(--white);box-shadow:var(--shadow)}
+    .buy-card h3{margin:0 0 12px;font-size:17px}
+    .buy-terms{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+    .buy-term{position:relative;min-height:40px;padding:4px 6px;border:1px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink);font-weight:650;white-space:nowrap}
+    .buy-term.on{background:var(--green);border-color:var(--green);color:#fff}
+    .buy-term.has::after{content:"";position:absolute;top:5px;right:6px;width:7px;height:7px;border-radius:50%;background:#f0a020}
+    .buy-subjects{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:8px}
+    .buy-subject{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:14px;border:2px solid var(--line);border-radius:16px;cursor:pointer}
+    .buy-subject input{position:absolute;opacity:0}
+    .buy-subject strong{font-size:18px}
+    .buy-subject.on{border-color:var(--green);background:#f1faf3}
+    .buy-subject.held{opacity:.6;cursor:default}
+    .buy-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+    .buy-list li{display:flex;justify-content:space-between;gap:8px}
+    .buy-list button{border:0;background:none;color:var(--muted);min-height:0;padding:0 4px}
+    .buy-total{text-align:right;font-size:18px;margin:12px 0}
+    .buy-total strong{color:#e0533f;font-size:24px}
+    .buy-pay{width:100%;min-height:50px;font-size:18px;background:#07c160;border-color:#07c160}
+    .buy-note{padding:14px 16px;border-radius:14px;background:#fff8e6;line-height:1.8}
+    .buy-note p{margin:0 0 6px}.buy-note ol{margin:0 0 6px;padding-left:1.4em}
+    .buy-copy{display:flex;gap:8px}.buy-copy input{flex:1;min-width:0}
+    .buy-dialog{border:0;border-radius:20px;padding:26px 30px;text-align:center;max-width:340px}
+    .buy-dialog::backdrop{background:rgba(0,0,0,.45)}
+    .buy-dialog-amount{font-size:22px;font-weight:700;color:#e0533f;margin:4px 0 10px}
+    .buy-dialog img{display:block;margin:0 auto;width:240px;height:240px}
+    @media(max-width:600px){.buy-terms{grid-template-columns:repeat(3,1fr)}.buy-term{font-size:14px;padding:4px 2px}.buy-page .section-heading .button{padding:8px 12px}.buy-subjects{grid-template-columns:1fr}.buy-card{padding:16px}}
+  </style>
+  {% if kind in ('mp', 'mp_ios') %}<script src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js"></script>{% endif %}
+  <script>
+  (() => {
+    const HELD = {{held|tojson}}, PRICE = {{price}}, KIND = {{kind|tojson}};
+    const SUBJECTS = {{subjects|tojson}}, NAMES = {{grades|tojson}};
+    const TERMS = {{terms|tojson}};
+    let term = {{grade|tojson}};
+    const picked = new Set({{([subject ~ '|' ~ grade] if subject and grade not in held[subject] else [])|tojson}});
+    const msg = document.getElementById('buy-msg');
+    const yuan = fen => '¥' + (fen / 100).toFixed(2);
+    const say = (text, bad) => { msg.className = 'me-msg' + (bad ? ' error' : ''); msg.textContent = text; };
+
+    function render() {
+      document.querySelectorAll('.buy-term').forEach(b => {
+        b.classList.toggle('on', b.dataset.term === term);
+        b.classList.toggle('has', [...picked].some(k => k.endsWith('|' + b.dataset.term)));
+      });
+      document.getElementById('buy-term-name').textContent = NAMES[term];
+      document.getElementById('buy-subjects').innerHTML = SUBJECTS.map(([s, name]) => {
+        const held = HELD[s].includes(term), on = picked.has(s + '|' + term);
+        return `<label class="buy-subject${on ? ' on' : ''}${held ? ' held' : ''}"><input type="checkbox" data-s="${s}"${on ? ' checked' : ''}${held ? ' disabled' : ''}><strong>${name}</strong><span class="hint">${held ? '已开通' : yuan(PRICE) + ' / 学期'}</span></label>`;
+      }).join('');
+      const items = [...picked].map(k => k.split('|')).sort((a, b) => TERMS.indexOf(a[1]) - TERMS.indexOf(b[1]));
+      document.getElementById('buy-list').innerHTML = items.length
+        ? items.map(([s, t]) => `<li><span>${SUBJECTS.find(x => x[0] === s)[1]} · ${NAMES[t]}</span><span>${yuan(PRICE)} <button type="button" data-drop="${s}|${t}" aria-label="移除">×</button></span></li>`).join('')
+        : '<li class="hint">还没有选择</li>';
+      document.getElementById('buy-total').textContent = yuan(PRICE * items.length);
+      const pay = document.getElementById('buy-pay');
+      if (pay) { pay.disabled = !items.length; pay.textContent = items.length ? `微信支付 ${yuan(PRICE * items.length)}` : '微信支付'; }
+      return items;
+    }
+    document.getElementById('buy-terms').addEventListener('click', e => { const b = e.target.closest('[data-term]'); if (b) { term = b.dataset.term; render(); } });
+    document.getElementById('buy-subjects').addEventListener('change', e => { const k = e.target.dataset.s + '|' + term; e.target.checked ? picked.add(k) : picked.delete(k); render(); });
+    document.getElementById('buy-list').addEventListener('click', e => { const b = e.target.closest('[data-drop]'); if (b) { picked.delete(b.dataset.drop); render(); } });
+    document.getElementById('buy-all').addEventListener('click', () => { SUBJECTS.forEach(([s]) => { if (!HELD[s].includes(term)) picked.add(s + '|' + term); }); render(); });
+    render();
+
+    const copy = document.getElementById('buy-copy');
+    if (copy) copy.addEventListener('click', () => {
+      const input = document.getElementById('buy-url');
+      input.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch {}
+      // the mini program's own clipboard is the reliable one in a web-view
+      if (window.wx && wx.miniProgram) wx.miniProgram.navigateTo({url: '/pages/pay/pay?copy=' + encodeURIComponent(input.value)});
+      else if (!ok) { say('请长按网址手动复制'); return; }
+      say('网址已复制，请在电脑浏览器里打开');
+    });
+
+    async function post(url, body) {
+      const t = await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json();
+      const r = await fetch(url, {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', 'X-CSRF-Token': t.csrf}, body: JSON.stringify(body)});
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok) throw Object.assign(new Error(data.error || '下单失败，请稍后重试'), {code: data.code});
+      return data;
+    }
+
+    let order = null, timer = 0;
+    async function poll() {
+      if (!order) return;
+      try {
+        const r = await fetch('/api/pay/status?order=' + encodeURIComponent(order), {cache: 'no-store', credentials: 'same-origin'});
+        const data = await r.json();
+        if (data.status === 'paid') return done();
+        if (data.status !== 'pending') { stop(); say('订单' + data.name + '，如已付款请联系管理员', true); return; }
+      } catch {}
+    }
+    function stop() { clearInterval(timer); order = null; }
+    function done() {
+      stop();
+      const state = document.getElementById('buy-dialog-state');
+      if (state) state.textContent = '✅ 支付成功，已经开通！';
+      say('✅ 支付成功，已经开通！正在返回首页…');
+      setTimeout(() => location.href = '/', 1800);
+    }
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) poll(); });
+    const dialog = document.getElementById('buy-dialog');
+    dialog.addEventListener('close', () => { if (order) say('如果已经付款，稍等片刻刷新页面就能看到。'); });
+
+    const pay = document.getElementById('buy-pay');
+    if (pay) pay.addEventListener('click', async () => {
+      const items = render();
+      if (!items.length) return;
+      pay.disabled = true;
+      say('正在下单…');
+      try {
+        const data = await post('/api/pay/order', {items});
+        order = data.order;
+        clearInterval(timer);
+        timer = setInterval(poll, 2500);
+        if (data.qr) {
+          document.getElementById('buy-qr').src = data.qr;
+          document.getElementById('buy-dialog-amount').textContent = yuan(data.amount);
+          dialog.showModal();
+          say('');
+        } else if (data.pay && window.wx && wx.miniProgram) {
+          const q = Object.entries(Object.assign({order: data.order}, data.pay)).map(([k, v]) => k + '=' + encodeURIComponent(v)).join('&');
+          wx.miniProgram.navigateTo({url: '/pages/pay/pay?' + q, fail: () => say('打不开微信支付，请更新小程序后再试', true)});
+          say('付款完成后会自动开通…');
+        } else {
+          say('打不开微信支付，请更新微信后再试', true);
+        }
+      } catch (err) {
+        if (err.code === 'login') location.href = {{url_for('wxlogin_page', next='/buy')|tojson}};
+        say(err.message, true);
+      } finally {
+        pay.disabled = false;
+      }
+    });
+  })();
+  </script>
+{% endblock %}

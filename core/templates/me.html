@@ -34,7 +34,9 @@
       </ul>
       {% set terms_all = account_held(acct) %}
       <p class="acct-row"><span>当前年级</span>{% for t in terms_all %}<button type="button" class="acct-grade{{' on' if t == account_grade(acct)}}" data-grade="{{t}}">{{grades[t]}}</button>{% endfor %}</p>
-      <p class="acct-row"><span>微信</span>{% if acct.wx_openid %}已绑定，在小程序里打开会自动登录。<button type="button" class="text-button" id="wx-unbind">解绑</button>{% else %}<span class="hint">未绑定（在微信小程序里打开并激活后自动绑定）</span>{% endif %}</p>
+      <p class="acct-row"><span>微信</span>{% if acct.wx_openid %}已绑定，在小程序里打开会自动登录。<button type="button" class="text-button" id="wx-unbind">解绑</button>{% elif in_miniprogram() %}<span class="hint">未绑定（在微信小程序里打开并激活后自动绑定）</span>{% else %}<span class="hint">未绑定</span><a class="text-button" href="/wxlogin?next=/me">微信扫码绑定</a>{% endif %}</p>
+      {% if acct.code %}<p class="acct-row"><span>授权码</span><code>{{acct.code}}</code><span class="hint">在别的浏览器里输入它也能登录</span></p>{% endif %}
+      <p class="acct-row"><span>购买</span><a class="text-button" href="/buy">🛒 加购其他年级或学科</a></p>
       <details class="acct-merge">
         <summary>合并授权码</summary>
         <p class="hint">以前给不同学科或年级分别买过授权码？输入另一个授权码，它的学科、年级、成绩和段位都会并到当前账号，之后用哪个码登录都是同一个账号。</p>

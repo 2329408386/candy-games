@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% block title %}订单 · 管理{% endblock %}
+{% block content %}
+  <div class="page-heading">
+    <div>
+      <span class="eyebrow">管理工作台</span>
+      <h1>订单</h1>
+      <p>在线购买的微信支付订单。付款后自动开通；没自动开通的，点「查单」向微信核实后补开。退款请在微信支付商户平台操作，再到授权码页面去掉对应学期。</p>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat highlight"><span>已支付订单</span><strong>{{paid[0]}}</strong></div>
+    <div class="stat"><span>已收金额</span><strong>¥{{'%.2f' % (paid[1] / 100)}}</strong></div>
+    <div class="stat"><span>在线支付</span><strong>{{'已配置' if ready else '未配置'}}</strong></div>
+  </div>
+  <section class="panel">
+    <form class="filters">
+      <div class="filter search"><label for="q">搜索</label><input id="q" name="q" value="{{q}}" placeholder="订单号、微信交易号、授权码或账号编号"></div>
+      <div class="filter"><label for="status">状态</label><select id="status" name="status"><option value="">全部</option>{% for id, name in names.items() %}<option value="{{id}}"{{' selected' if status == id}}>{{name}}</option>{% endfor %}</select></div>
+      <button>查询</button><a class="text-button" href="{{url_for('orders_admin')}}">重置</a>
+    </form>
+  </section>
+  <section class="panel">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>下单时间</th><th>订单号</th><th>账号</th><th>内容</th><th>金额</th><th>方式</th><th>状态</th><th>操作</th></tr></thead>
+        <tbody>
+          {% for r in rows %}
+          <tr>
+            <td style="white-space:nowrap">{{r.created_at|datetime}}</td>
+            <td><code>{{r.id}}</code>{% if r.transaction_id %}<br><span class="hint">{{r.transaction_id}}</span>{% endif %}</td>
+            <td><a href="{{url_for('account_detail', aid=r.account_id)}}">#{{r.account_id}}</a>{% if r.code %}<br><code>{{r.code}}</code>{% endif %}</td>
+            <td>{{item_names(r['items'])}}</td>
+            <td>¥{{'%.2f' % (r.amount / 100)}}</td>
+            <td>{{'小程序' if r.channel == 'jsapi' else '扫码'}}</td>
+            <td><span class="tag {{'off' if r.status in ('closed', 'failed') else ''}}">{{names.get(r.status, r.status)}}</span>{% if r.paid_at %}<br><span class="hint">{{r.paid_at|datetime}}</span>{% endif %}{% if r.error %}<br><span class="hint">{{r.error}}</span>{% endif %}</td>
+            <td>{% if r.status != 'paid' %}<form method="post" action="{{url_for('orders_check', order_no=r.id)}}"><input type="hidden" name="csrf" value="{{csrf()}}"><button class="text-button">查单</button></form>{% endif %}</td>
+          </tr>
+          {% else %}
+          <tr><td colspan="8" class="empty">还没有订单。</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+{% endblock %}

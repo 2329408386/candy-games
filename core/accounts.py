@@ -19,9 +19,11 @@ import hashlib, hmac, json, os, secrets, time, urllib.parse, urllib.request
 from flask import abort, g, jsonify, redirect, render_template, request, session, url_for
 from itsdangerous import BadSignature, URLSafeSerializer
 from . import account_store as store
-from .app import GRADES, db, digest, in_miniprogram, json_body, json_fail as fail, limited, site
+from .app import GRADES, KEY_ALPHABET, db, digest, in_miniprogram, json_body, json_fail as fail, limited, site
 
 COOKIE = "candy_account"
+WX_COOKIE = "candy_wx"  # the WeChat user of this mini program web-view (signed openid), for paying and scan logins
+WX_COOKIE_AGE = 86400 * 30
 COOKIE_AGE = 86400 * 3650
 SUBJECT_SITES = store.SUBJECTS
 EDITIONS = ("bsd", "rj")
@@ -93,6 +95,10 @@ def sign_out():
 
 def after_request(response):
     """Writes or removes the sign-in cookie decided during the request (and the free-trial visitor cookie)."""
+    if g.get("wx_cookie"):
+        response.set_cookie(
+            WX_COOKIE, signer().dumps({"o": g.wx_cookie}), max_age=WX_COOKIE_AGE, path="/", httponly=True, samesite="Lax"
+        )
     if g.get("new_visitor"):
         response.set_cookie("candy_visitor", g.new_visitor, max_age=COOKIE_AGE, path="/", httponly=True, samesite="Lax")
     if "account_cookie" in g:
@@ -262,6 +268,52 @@ def wechat_openid(code):
     return openid if isinstance(openid, str) and 5 < len(openid) < 100 else None
 
 
+def wechat_here():
+    """The openid of the WeChat user of this mini program browser (seen at the last ?wxcode=), or None."""
+    if not in_miniprogram():
+        return None
+    try:
+        data = signer().loads(request.cookies.get(WX_COOKIE, ""))
+    except BadSignature:
+        return None
+    openid = data.get("o") if isinstance(data, dict) else None
+    return openid if isinstance(openid, str) else None
+
+
+def add_device(d, acct, label):
+    """Binds a new browser to an account (inside a transaction): its token, or None when the account is full."""
+    if device_count(acct["id"]) >= acct["device_limit"]:
+        return None
+    token, now = secrets.token_urlsafe(32), int(time.time())
+    d.execute(
+        "INSERT INTO account_devices(account_id,token_hash,label,created_at,last_seen) VALUES(?,?,?,?,?)",
+        (acct["id"], digest(token), label[:200], now, now),
+    )
+    return token
+
+
+def new_code(d):
+    """A fresh 16-character code that no account or license uses."""
+    while True:
+        code = "".join(secrets.choice(KEY_ALPHABET) for _ in range(16))
+        if not d.execute("SELECT 1 FROM accounts WHERE key_hash=?", (digest(code),)).fetchone() and not d.execute(
+            "SELECT 1 FROM licenses WHERE key_hash=?", (digest(code),)
+        ).fetchone():
+            return code
+
+
+def new_wechat_account(d, openid):
+    """A new account bound to a WeChat user, with no terms yet (inside a transaction). It has a code like any other,
+    shown on 「我的」, so it also opens in a browser without WeChat."""
+    code, now = new_code(d), int(time.time())
+    cur = d.execute(
+        "INSERT INTO accounts(key_hash,code,buyer,created_at,assigned_at,wx_openid) VALUES(?,?,?,?,?,?)",
+        (digest(code), code, "微信", now, now, openid),
+    )
+    store.audit(d, "wx_create", cur.lastrowid)
+    return store.resolve(d, cur.lastrowid)
+
+
 def bind_pending_wechat(d, acct):
     """Binds the WeChat user seen in this browser to the account, when neither is bound yet (inside a transaction)."""
     openid = session.get("wx_openid")
@@ -280,6 +332,7 @@ def wechat_login(code):
     openid = wechat_openid(code)
     if not openid:
         return
+    g.wx_cookie = openid
     d = db()
     acct = current_account()
     d.execute("BEGIN IMMEDIATE")

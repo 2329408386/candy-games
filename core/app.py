@@ -709,7 +709,7 @@ def create_app(site_config):
 
     @app.before_request
     def protect():
-        if request.method == "POST":
+        if request.method == "POST" and request.path != "/pay/notify":  # WeChat's notification is signed instead
             supplied = request.headers.get("X-CSRF-Token") or request.form.get("csrf", "")
             if not session.get("csrf") or not secrets.compare_digest(supplied, session["csrf"]):
                 if request.path.startswith("/api/"):
@@ -783,6 +783,10 @@ def create_app(site_config):
         from . import papers  # 测试 papers of every subject
 
         papers.register(app)
+        from . import shop, wxlogin  # 在线购买 (微信支付) and 微信扫码登录 on computers
+
+        shop.register(app)
+        wxlogin.register(app)
     if site_config.key == "english":
         from .speech import register_speech
 

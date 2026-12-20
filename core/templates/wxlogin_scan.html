@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block title %}电脑登录确认 · 敏而惠学{% endblock %}
+{% block brand_title %}敏而惠学{% endblock %}
+{% block content %}
+  <section class="panel wxlogin-panel">
+    <div class="wxlogin-icon" aria-hidden="true">💻</div>
+    {% if state == 'ok' %}
+      <h2>在电脑上登录敏而惠学？</h2>
+      <p>确认后，电脑和这个微信用同一个账号：已经开通的学科、成绩都通用，在电脑上买的，手机上也能用。</p>
+      <button type="button" class="button" id="scan-ok">确认登录</button>
+      <button type="button" class="button secondary" id="scan-no">取消</button>
+      <p class="me-msg" id="scan-msg" role="status"></p>
+    {% elif state == 'expired' %}
+      <h2>二维码已过期</h2>
+      <p>请在电脑上点「刷新二维码」，再重新扫码。</p>
+    {% elif state == 'nowx' %}
+      <h2>没有认出你的微信</h2>
+      <p>请关掉小程序，回到电脑上重新扫码。</p>
+    {% else %}
+      <h2>请用微信扫码</h2>
+      <p>这个页面需要用手机微信「扫一扫」电脑上的小程序码打开。</p>
+    {% endif %}
+    <a class="text-button" href="/">返回首页</a>
+  </section>
+  <style>
+    .wxlogin-panel{max-width:520px;margin:0 auto;text-align:center}
+    .wxlogin-panel p{line-height:1.8}
+    .wxlogin-panel .button{width:100%;margin:6px 0}
+    .wxlogin-icon{font-size:56px}
+  </style>
+  {% if state == 'ok' %}
+  <script>
+  (() => {
+    const msg = document.getElementById('scan-msg');
+    async function answer(ok) {
+      msg.className = 'me-msg'; msg.textContent = '…';
+      try {
+        const t = await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json();
+        const r = await fetch('/api/wxlogin/confirm', {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', 'X-CSRF-Token': t.csrf}, body: JSON.stringify({t: {{token|tojson}}, ok})});
+        const data = await r.json();
+        if (!r.ok) throw new Error(data.error || '操作失败');
+        document.querySelectorAll('#scan-ok,#scan-no').forEach(b => b.hidden = true);
+        msg.textContent = ok ? '✅ 已确认，电脑上马上就登录好了' : '已取消';
+        setTimeout(() => location.href = '/', 1500);
+      } catch (err) { msg.className = 'me-msg error'; msg.textContent = err.message; }
+    }
+    document.getElementById('scan-ok').addEventListener('click', () => answer(true));
+    document.getElementById('scan-no').addEventListener('click', () => answer(false));
+  })();
+  </script>
+  {% endif %}
+{% endblock %}

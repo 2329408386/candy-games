@@ -17,8 +17,10 @@ function withCode(url, code) {
 Page({
   data: { url: '' },
   // The first page: with no ?url= it opens the 学习首页 (all three subjects, the chosen term).
+  // Scanning the code on a computer's 微信扫码登录 page (core/wxlogin.py) opens this page with ?scene=l<token>.
   onLoad(options) {
-    const target = safe(decodeURIComponent(options.url || ''));
+    const scene = /^l([\w-]{16,40})$/.exec(decodeURIComponent(options.scene || ''));
+    const target = scene ? origin + '/wxlogin/scan?t=' + scene[1] : safe(decodeURIComponent(options.url || ''));
     this.target = target;
     wx.login({
       timeout: 4000,

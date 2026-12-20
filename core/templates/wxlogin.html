@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block title %}微信扫码登录 · 敏而惠学{% endblock %}
+{% block brand_title %}敏而惠学{% endblock %}
+{% block content %}
+  <section class="panel wxlogin-panel">
+    <h2>{{'绑定微信' if acct else '微信扫码登录'}}</h2>
+    {% if in_mp %}
+      <p>你已经在微信小程序里了，不需要扫码。</p>
+      <a class="button" href="{{target}}">返回</a>
+    {% else %}
+      <p>打开手机微信，「扫一扫」下面的小程序码，在小程序里点「确认登录」。<br>之后手机小程序和这台电脑就是同一个账号{{'，原来的授权、成绩都会保留' if acct}}。</p>
+      <div class="wxlogin-qr"><img id="wxlogin-qr" alt="小程序码" width="240" height="240" hidden><span id="wxlogin-wait">正在生成二维码…</span></div>
+      <p class="me-msg" id="wxlogin-msg" role="status"></p>
+      <button type="button" class="button secondary" id="wxlogin-refresh" hidden>刷新二维码</button>
+      <p class="hint">已有授权码？也可以回<a href="/">首页</a>输入授权码激活。</p>
+    {% endif %}
+  </section>
+  <style>
+    .wxlogin-panel{max-width:520px;margin:0 auto;text-align:center}
+    .wxlogin-panel p{line-height:1.8}
+    .wxlogin-panel a:not(.button){color:var(--green-dark);text-decoration:underline}
+    .wxlogin-qr{display:grid;place-items:center;width:240px;height:240px;margin:14px auto;border:1px solid var(--line);border-radius:16px;background:#fff}
+    .wxlogin-qr img{width:220px;height:220px}
+  </style>
+  {% if not in_mp %}
+  <script>
+  (() => {
+    const img = document.getElementById('wxlogin-qr'), wait = document.getElementById('wxlogin-wait');
+    const msg = document.getElementById('wxlogin-msg'), refresh = document.getElementById('wxlogin-refresh');
+    const target = {{target|tojson}};
+    let token = '', timer = 0, until = 0;
+    const say = (text, bad) => { msg.className = 'me-msg' + (bad ? ' error' : ''); msg.textContent = text; };
+    async function start() {
+      clearInterval(timer);
+      refresh.hidden = true; img.hidden = true; wait.hidden = false; wait.textContent = '正在生成二维码…'; say('');
+      try {
+        const t = await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json();
+        const r = await fetch('/api/wxlogin/new', {method: 'POST', credentials: 'same-origin', headers: {'Content-Type': 'application/json', 'X-CSRF-Token': t.csrf}, body: '{}'});
+        const data = await r.json();
+        if (!r.ok) throw new Error(data.error || '暂时拿不到二维码');
+        token = data.token; until = Date.now() + data.seconds * 1000;
+        img.src = data.qr; img.hidden = false; wait.hidden = true;
+        timer = setInterval(poll, 2000);
+      } catch (err) { wait.textContent = '😕'; say(err.message, true); refresh.hidden = false; }
+    }
+    async function poll() {
+      if (Date.now() > until) { clearInterval(timer); img.hidden = true; wait.hidden = false; wait.textContent = '二维码已过期'; refresh.hidden = false; return; }
+      try {
+        const data = await (await fetch('/api/wxlogin/poll?t=' + encodeURIComponent(token), {cache: 'no-store', credentials: 'same-origin'})).json();
+        if (data.status === 'done') { clearInterval(timer); say('✅ 登录成功'); location.href = target; }
+        else if (data.status === 'cancelled') { clearInterval(timer); say('已在手机上取消', true); refresh.hidden = false; }
+        else if (data.status === 'full') { clearInterval(timer); say(data.error, true); refresh.hidden = false; }
+        else if (data.status === 'expired') { until = 0; }
+      } catch {}
+    }
+    refresh.addEventListener('click', start);
+    start();
+  })();
+  </script>
+  {% endif %}
+{% endblock %}

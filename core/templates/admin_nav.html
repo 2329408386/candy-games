@@ -7,6 +7,8 @@
       <a href="/admin/stats"{% if on_stats %} class="on" aria-current="page"{% endif %}>统计</a>
       {% set on_accounts = request.script_root == '' and request.path.startswith('/admin/accounts') %}
       <a href="/admin/accounts"{% if on_accounts %} class="on" aria-current="page"{% endif %}>授权码</a>
+      {% set on_orders = request.script_root == '' and request.path.startswith('/admin/orders') %}
+      <a href="/admin/orders"{% if on_orders %} class="on" aria-current="page"{% endif %}>订单</a>
       <a href="{{all_sites['teacher'].url}}admin"{% if site.key == 'teacher' %} class="on"{% endif %}>工作台</a>
       <a href="/workspace/chinese/admin/feedback">用户建议{% if waiting %} <span class="tag">{{waiting}}</span>{% endif %}</a>
       <a href="/workspace/chinese/admin/models">模型设置</a>

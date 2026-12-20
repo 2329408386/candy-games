@@ -24,7 +24,7 @@
     <div class="card-bottom">
       {% if gm.open %}<a class="game-link" href="{{gm.url}}"{{' data-secure' if gm.secure}}>开始游戏<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       {% elif not gm.tried %}<a class="game-link trial-link" href="{{gm.url}}"{{' data-secure' if gm.secure}}>免费试玩一局<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      {% else %}<span class="locked"><svg aria-hidden="true"><use href="#i-lock"/></svg>试玩已结束</span><button type="button" class="text-button inline-link" data-contact>获取授权码</button>{% endif %}
+      {% else %}<span class="locked"><svg aria-hidden="true"><use href="#i-lock"/></svg>试玩已结束</span><a class="text-button inline-link" href="/buy">购买解锁</a>{% endif %}
     </div>
   </article>
 {% endmacro %}
@@ -73,7 +73,7 @@
           <div class="activate-row"><input id="key" name="key" placeholder="输入你的16位授权码" maxlength="32" required autocomplete="off" autocapitalize="characters"><button id="submit">激活 <span aria-hidden="true">↗</span></button></div>
         </form>
         <p id="message" role="status"></p>
-        <p class="hint">只需激活一次，语文、数学、英语都会记住你。还没有授权码？每个游戏都可以免费试玩一局。<button type="button" class="text-button inline-link" data-contact>{{'获取授权码' if in_mp else '扫码获取授权码'}}</button></p>
+        <p class="hint">只需激活一次，语文、数学、英语都会记住你。还没有授权码？每个游戏都可以免费试玩一局。<a class="text-button inline-link" href="/buy">在线购买</a>{% if not in_mp %} · <a class="text-button inline-link" href="/wxlogin">微信扫码登录</a>{% endif %} · <button type="button" class="text-button inline-link" data-contact>联系管理员</button></p>
       </section>
     </div>
   </section>
@@ -99,8 +99,8 @@
     {% if acct and not p.held %}
     <div class="locked-note">
       <span aria-hidden="true">🔒</span>
-      <div><strong>{{grades[grade]}}{{p.name}}还没有开通</strong><p>下面每个游戏都可以免费试玩一局；想全部解锁，联系管理员加购就行，还是用现在这个授权码。</p></div>
-      <button type="button" class="button" data-contact>获取授权</button>
+      <div><strong>{{grades[grade]}}{{p.name}}还没有开通</strong><p>下面每个游戏都可以免费试玩一局；想全部解锁，可以在线购买（一学期一科 19.9 元），还是用现在这个账号。</p></div>
+      <a class="button" href="/buy?grade={{grade}}&subject={{p.key}}">购买</a>
     </div>
     {% endif %}
 

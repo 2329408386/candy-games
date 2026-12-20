@@ -1,6 +1,8 @@
 <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
   <form method="dialog"><button class="contact-close" aria-label="关闭">×</button></form>
   <h2 id="contact-title">获取授权码</h2>
+  <p><a class="button" href="/buy">🛒 在线购买（一学期一科 19.9 元）</a></p>
+  <p class="hint">或者联系管理员：</p>
   {% if in_miniprogram() %}
   <p>添加管理员为微信好友，<br>告诉我们年级和想解锁的游戏就可以了。</p>
   {% include 'wechat_id.html' %}
