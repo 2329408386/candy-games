@@ -57,6 +57,8 @@ def question_text(it):
     """The item as the model sees it: question, key and score."""
     t = it["type"]
     lines = [f"【{it['id']}】{TYPE_NAMES[t]}，{it['score']:g} 分"]
+    if it.get("ctx"):
+        lines.append(it["ctx"])
     if t == "fill":
         lines.append("题目：" + re.sub(r"\[(\d+)\]", lambda m: f"（第{int(m[1]) + 1}空）", it["text"]))
         lines.append("标准答案：" + "；".join(f"第{k + 1}空 " + " 或 ".join(acc) for k, acc in enumerate(it["answers"])))
@@ -86,7 +88,9 @@ def parts_of(aid, it, mark):
     images = 0
     if it["type"] == "fill":
         for k, b in enumerate(mark["blanks"]):
-            if b.get("pending"):
+            if b.get("pending") and not b.get("ink"):
+                out.append({"type": "text", "text": f"学生第{k + 1}空打字写的（照抄，只判对错）：{b.get('read') or '（空）'}"})
+            elif b.get("pending"):
                 out.append({"type": "text", "text": f"学生第{k + 1}空写的："})
                 out.append(image_part((folder / f"{it['id']}-{k}.png").read_bytes(), "image/png"))
                 images += 1
@@ -171,7 +175,7 @@ def apply(it, mark, x):
         for k, b in enumerate(mark["blanks"]):
             if not b.get("pending"):
                 continue
-            read = reads[k].strip() if k < len(reads) else ""
+            read = b["read"] if b.get("how") == "typed" else reads[k].strip() if k < len(reads) else ""
             b.update(read=read[:60], right=judged(read, it["answers"][k], k < len(flags) and flags[k] is True), pending=False)
         papers.settle_fill(it, mark)
         if mark["right"]:

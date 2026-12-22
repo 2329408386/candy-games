@@ -15,7 +15,7 @@
     <header class="paper-head">
       <p class="paper-eyebrow">{{meta.subject}} · {{meta.term}}{% if meta.edition %} · {{meta.edition}}{% endif %}</p>
       <h1>{{paper.title}}</h1>
-      <p class="paper-sub">满分 {{paper.total}} 分 · 建议用时 {{paper.minutes}} 分钟 · 每次都从题库里随机出题
+      <p class="paper-sub">满分 {{paper.total}} 分 · 建议用时 {{paper.minutes}} 分钟
         {% if last %}· <a href="{{url_for('attempt_page', aid=last.id)}}">{% if last.status == 'done' %}上次得分 {{last.score|round(1)}} 分{% else %}上次的卷子{{'正在批改' if last.status in ('queued', 'grading') else '没批改完'}}{% endif %}</a>{% endif %}</p>
       <p class="paper-timer no-print" aria-live="off">已用时 <strong id="paper-clock">0:00</strong></p>
       <p class="paper-how no-print">选择题、判断题点一下就行；要写字的地方点 ✎ 用手指或笔写在框里，交卷后老师用红笔批改。</p>

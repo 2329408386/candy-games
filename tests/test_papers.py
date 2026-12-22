@@ -233,3 +233,75 @@ def test_home_tabs_header_and_back(db, live):
     assert "data-back" in me and "返回上一步" in me
     msg = c.get("/messages").get_data(as_text=True)
     assert "敏而惠学团队" in msg
+
+
+def test_exam_layout_pages(db, live):
+    """语文 检测卷 layout: questions numbered across the paper with stems and parts, word boxes and tables; the print
+    copy has the score table, 密封线 and 方格稿纸; the answer sheet lists the keys by question; marking sees context."""
+    from core import paper_bank, papers
+
+    pid = "chinese-g3t1-final"
+    paper = live.all_papers()[pid]
+    assert paper["layout"] == "exam"
+    c = SiteClient("chinese")
+    c.activate()
+    data, cfg, page = page_data(c, pid)
+    assert data["layout"] == "exam" and "随机" not in page
+    shown = items(data)
+    assert all("answer" not in it and "answers" not in it and "reference" not in it and "ctx" not in it for it in shown)
+    assert any(it.get("stem") for it in shown) and any(it.get("sub") == "(1)" for it in shown)
+    assert any(it.get("bank") for it in shown) and any(it.get("table") for it in shown)
+    assert [it["no"] for it in shown] == sorted(it["no"] for it in shown) and shown[0]["no"] == 1
+    # the passage and the stem go to the teacher with a reading question
+    body = draw_body(db, cfg["draw"])
+    reading = next(it for sec in body["sections"] if sec.get("passage") for it in sec["items"] if it["type"] == "short")
+    assert "阅读材料" in reading["ctx"] and "本题题干" in reading["ctx"]
+    assert body["layout"] == "exam" and paper_bank.draw(paper)["layout"] == "exam"
+    blank = c.get(f"/papers/{pid}?print=paper").get_data(as_text=True)
+    assert 'class="score-table"' in blank and 'class="seal"' in blank and 'class="grid-paper"' in blank
+    assert '<span class="dot">' in blank and 'class="paren"' in blank and "习作要求" in blank
+    key = c.get(f"/papers/{pid}?print=answers").get_data(as_text=True)
+    first_choice = next(it for it in items(paper) if it["type"] == "choice")
+    assert "参考答案及评分标准" in key and papers.key_of(first_choice) in "ABCD" and 'class="seal"' not in key
+    # answered: the marked paper has the score table with each 大题's points
+    r = submit(c, pid, cfg["draw"], right_answers(body))
+    aid = r.get_json()["attempt"]
+    marked = c.get(f"/papers/attempts/{aid}").get_data(as_text=True)
+    assert 'class="score-table"' in marked and "（一）课内阅读" in marked and "四、阅读理解" in marked
+    db.execute("UPDATE paper_attempts SET status='queued' WHERE id=?", (aid,))
+    db.commit()
+    assert 'class="score-table"' not in c.get(f"/papers/attempts/{aid}").get_data(as_text=True), "no scores while the teacher marks"
+    # a typed blank that is not in the key is not marked wrong at once: the teacher decides (语文 has many right wordings)
+    _, cfg2, _ = page_data(c, pid)
+    body2 = draw_body(db, cfg2["draw"])
+    fill = next(it for it in items(body2) if it["type"] == "fill")
+    aid2 = submit(c, pid, cfg2["draw"], {fill["id"]: ["另一种说法"] + [a[0] for a in fill["answers"][1:]]}).get_json()["attempt"]
+    result = json.loads(db.execute("SELECT result,status FROM paper_attempts WHERE id=?", (aid2,)).fetchone()[0])
+    blank = result["items"][fill["id"]]["blanks"][0]
+    assert blank == {"read": "另一种说法", "pending": True, "how": "typed"}
+    from core.paper_grading import parts_of
+    parts, images = parts_of(aid2, fill, result["items"][fill["id"]])
+    assert images == 0 and any("另一种说法" in p.get("text", "") for p in parts)
+
+
+def test_exam_text_and_checks():
+    import importlib.util, sys
+    from pathlib import Path
+    from core.papers import exam_sections, rich
+
+    assert str(rich("加点{字}<b>\n下一行")) == '加点<span class="dot">字</span>&lt;b&gt;<br>下一行'
+    spec = importlib.util.spec_from_file_location("paper_tools", Path(__file__).resolve().parent.parent / "tools" / "papers.py")
+    tools = importlib.util.module_from_spec(spec)
+    sys.modules["paper_tools"] = tools
+    spec.loader.exec_module(tools)
+    base = {"subject": "chinese", "term": "g3-t1", "kind": "unit", "layout": "exam"}
+    item = lambda iid, no, **kw: {"id": iid, "no": no, "type": "judge", "prompt": "题目" + iid, "answer": True, "score": 50, "explanation": "解析"} | kw
+    good = base | {"sections": [{"title": "一、字词", "items": [item("a", 1), item("b", 2)]}]}
+    assert tools.check_exam("p", good) == []
+    gap = base | {"sections": [{"title": "一、字词", "items": [item("a", 1), item("b", 3)]}]}
+    assert any("题号" in e for e in tools.check_exam("p", gap))
+    split = base | {"sections": [{"title": "一、字词", "items": [item("a", 1), item("b", 2), item("c", 1)]}]}
+    assert any("挨在一起" in e for e in tools.check_exam("p", split))
+    assert any("sub" in e for e in tools.check_exam_item(item("a", 1, sub="1"), "p"))
+    secs, table = exam_sections({"sections": [{"title": "一、字词", "items": [item("a", 1)]}, {"group": "二、阅读", "title": "（一）课内", "items": [item("b", 2)]}]}, {"a": {"points": 50}})
+    assert [t["label"] for t in table] == ["一", "二"] and table[0]["got"] == 50 and secs[1]["group_head"] == "二、阅读"

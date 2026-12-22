@@ -24,6 +24,15 @@
   short    prompt, reference（参考答案）, points?（评分要点）—— 手写作答，老师（core/paper_grading.py）批改
   writing  prompt, requirement, reference?（写作提示）—— 拍照上传；语文按作文批改，英语由老师看图批改
 任何小题都可以带 audio + audioText（英语听力，录音由 tools/english_audio.py 合成）和 figure（内联 SVG 配图）。
+
+检测卷版式（"layout": "exam"，语文按 NAS「原始物料/试卷/语文」的样卷）：
+  大题      title「一、字词积累与运用」（分数自动算，不写）；阅读等分小节的写 group「四、阅读理解」，title「（一）课内阅读」；
+            passageTitle 阅读材料的题目
+  小题      no 全卷连续的题号（1、2…），同一题的几个小题 no 相同、挨在一起；stem 题干（写在该题第一个小题上）；
+            sub「(1)」「(2)」小问号；bank 选词框里的词语；table 表格（第一行是表头）；blank "paren" 打印成括号；
+            lines 简答题打印的横线行数；grid 习作方格稿纸的字数
+  文字里 {字} 是加点字（字下加点），\n 换行
+  三上起的检测卷：选择题不超过 6 道（小问算一道），习作 30 分并配方格稿纸
 """
 
 import argparse, json, re, sys
@@ -52,6 +61,69 @@ def expected_id(p):
     n = p.get("set", 1)
     tail = (f"u{unit}" if isinstance(unit, int) else str(unit).lower()) if p["kind"] == "unit" else p["kind"] + (str(n) if n > 1 else "")
     return "-".join([s, term] + ([p["edition"]] if p.get("edition") else []) + [tail])
+
+
+EXAM_LAYOUT_KEYS = {"no", "stem", "sub", "bank", "table", "blank", "lines", "grid"}
+
+
+def check_exam_item(it, where):
+    errors = []
+    if not (isinstance(it.get("no"), int) and it["no"] > 0):
+        errors.append(f"{where}：检测卷的小题要写题号 no")
+    for key in ("stem", "sub"):
+        if key in it and not (isinstance(it[key], str) and it[key].strip()):
+            errors.append(f"{where}：{key} 不能为空")
+    if "sub" in it and not re.fullmatch(r"\(\d+\)", it["sub"]):
+        errors.append(f"{where}：sub 写成 (1)、(2)…")
+    if "bank" in it and not (isinstance(it["bank"], list) and len(it["bank"]) >= 2 and all(isinstance(w, str) and w.strip() for w in it["bank"])):
+        errors.append(f"{where}：bank 是至少两个词语的列表")
+    if "table" in it:
+        t = it["table"]
+        if not (isinstance(t, list) and len(t) >= 2 and all(isinstance(r, list) and r and len(r) == len(t[0]) and all(isinstance(c, str) for c in r) for r in t)):
+            errors.append(f"{where}：table 是行的列表，每行格数相同，第一行是表头")
+    if "blank" in it and (it["blank"] != "paren" or it["type"] != "fill"):
+        errors.append(f"{where}：blank 只能在填空题上写 paren")
+    if "lines" in it and not (it["type"] == "short" and isinstance(it["lines"], int) and 1 <= it["lines"] <= 8):
+        errors.append(f"{where}：lines 只用在简答题上，1—8 行")
+    if "grid" in it and not (it["type"] == "writing" and isinstance(it["grid"], int) and 100 <= it["grid"] <= 800):
+        errors.append(f"{where}：grid 只用在习作上，100—800 字")
+    for key in ("prompt", "text", "stem"):
+        if key in it and isinstance(it[key], str) and it[key].count("{") != it[key].count("}"):
+            errors.append(f"{where}：{key} 的加点字 {{}} 不成对")
+    return errors
+
+
+def check_exam(rel, p):
+    """The exam layout's numbering and shape: questions 1, 2 … across the paper, each question's items together."""
+    errors, last, seen = [], 0, set()
+    choices, writing = set(), []
+    for sec in p["sections"]:
+        if "group" in sec and not (isinstance(sec["group"], str) and re.match(r"^[一二三四五六七八九十]+、", sec["group"])):
+            errors.append(f"{rel}：group 要写成「四、阅读理解」的样子")
+        if not re.match(r"^([一二三四五六七八九十]+、|（[一二三四五六]）)", sec.get("title", "")):
+            errors.append(f"{rel}：大题 title 以「一、」或「（一）」开头：{sec.get('title')}")
+        if re.search(r"[（(]\d+分[）)]", sec.get("title", "")):
+            errors.append(f"{rel}：大题 title 不写分数（自动算）：{sec['title']}")
+        for it in sec["items"]:
+            no = it.get("no")
+            if not isinstance(no, int):
+                continue
+            if no != last:
+                if no != last + 1 or no in seen:
+                    errors.append(f"{rel} {it.get('id')}：题号应接着 {last} 写 {last + 1}，同一题的小题要挨在一起")
+                seen.add(no)
+                last = no
+            if it.get("type") == "choice":
+                choices.add(no)
+            if it.get("type") == "writing":
+                writing.append(it)
+    year = int(p["term"][1])
+    if p["subject"] == "chinese" and year >= 3:
+        if len(choices) > 6:
+            errors.append(f"{rel}：选择题 {len(choices)} 道，检测卷不超过 6 道")
+        if p["kind"] != "unit" and not any(it.get("grid") for it in writing):
+            errors.append(f"{rel}：期中、期末卷要有配方格稿纸（grid）的习作")
+    return errors
 
 
 def check_item(it, where):
@@ -138,6 +210,9 @@ def check_paper(path, p):
             errors.append(f"{rel}：缺少 {key}")
     if p.get("total") != 100:
         errors.append(f"{rel}：total 必须是 100")
+    exam = p.get("layout") == "exam"
+    if "layout" in p and not exam:
+        errors.append(f"{rel}：layout 只能是 exam")
     total, ids = 0, set()
     for si, sec in enumerate(p.get("sections") or []):
         if not sec.get("title") or not sec.get("items"):
@@ -149,9 +224,15 @@ def check_paper(path, p):
                 errors.append(f"{rel}：小题 id 缺少或重复：{iid}")
             ids.add(iid)
             errors += check_item(it, f"{rel} {iid}")
+            if exam:
+                errors += check_exam_item(it, f"{rel} {iid}")
+            elif EXAM_LAYOUT_KEYS & set(it):
+                errors.append(f"{rel} {iid}：{'、'.join(sorted(EXAM_LAYOUT_KEYS & set(it)))} 只用在检测卷版式（layout exam）")
             total += it.get("score") or 0
     if abs(total - 100) > 1e-9:
         errors.append(f"{rel}：小题分数合计 {total}，应为 100")
+    if exam and not errors:
+        errors += check_exam(rel, p)
     return errors
 
 
@@ -177,10 +258,17 @@ def check_term(papers):
                 continue
             for sec in p["sections"]:
                 keys = [("材料", sec["passage"])] if sec.get("passage") else []
+                stem, no = "", None
                 for it in sec["items"]:
+                    if it.get("no") != no:
+                        no, stem = it.get("no"), it.get("stem") or ""
                     if it["type"] == "fill" and len(BLANK.findall(it["text"])) == len(fingerprint(it["text"])):
                         continue
-                    body = (it.get("prompt") or it.get("text") or "") + " " + (it.get("audioText") or "") + (it.get("figure") or "")
+                    # an exam item's own words may be short ("(1) 写出加点字的意思"): with its stem and passage it is the question
+                    lead = (sec.get("passageTitle") or "") + stem if p.get("layout") == "exam" else ""
+                    body = lead + (it.get("prompt") or it.get("text") or "") + " " + (it.get("audioText") or "") + (it.get("figure") or "")
+                    if it.get("table"):
+                        body += json.dumps(it["table"], ensure_ascii=False)
                     if it["type"] == "choice":
                         body += " " + " ".join(map(str, it["options"]))
                     keys.append((it["id"], body))
@@ -212,14 +300,27 @@ def render_doc(p):
     head += f" · {EDITIONS[p['edition']]}" if p.get("edition") else ""
     head += f" · 建议用时 {p['minutes']} 分钟 · 满分 {p['total']} 分\n"
     lines = [head]
+    group = None
     for sec in p["sections"]:
-        lines.append(f"\n## {sec['title']}（{sum(i['score'] for i in sec['items']):g} 分）\n")
+        if sec.get("group") and sec["group"] != group:
+            lines.append(f"\n## {sec['group']}\n")
+        group = sec.get("group")
+        lines.append(f"\n{'###' if group else '##'} {sec['title']}（{sum(i['score'] for i in sec['items']):g} 分）\n")
+        if sec.get("passageTitle"):
+            lines.append(f"**{sec['passageTitle']}**\n")
         if sec.get("instruction"):
             lines.append(sec["instruction"] + "\n")
         if sec.get("passage"):
             lines.append("> " + sec["passage"].replace("\n", "\n> ") + "\n")
         for it in sec["items"]:
-            body = it.get("prompt") or BLANK.sub("（ ）", it.get("text", ""))
+            if it.get("stem"):
+                lines.append(f"- **{it.get('no')}. {it['stem']}**")
+            body = (f"{it['no']}. " if it.get("no") and not it.get("stem") and not it.get("sub") else "") + (it.get("sub") or "")
+            body += it.get("prompt") or BLANK.sub("（ ）", it.get("text", ""))
+            if it.get("bank"):
+                body += " 词语框：" + " / ".join(it["bank"])
+            if it.get("table"):
+                body += " 表格：" + " ‖ ".join("｜".join(r) for r in it["table"])
             if it.get("audioText"):
                 body += f"（录音：{it['audioText']}）"
             if it["type"] == "choice":

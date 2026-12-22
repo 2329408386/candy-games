@@ -1,0 +1,69 @@
+{# A 测试 paper in the exam layout (paper "layout": "exam"), printed like a 检测卷: score table, 密封线, questions
+   numbered across the paper with their parts; ?print=answers is the 参考答案及评分标准 sheet. core/papers.py. #}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{paper.title}}{{'（参考答案）' if answers}}</title>
+  <link rel="stylesheet" href="/static/shared/paper/paper.css?v={{shared_version('paper/paper.css')}}">
+</head>
+{% macro qtable(rows) %}<table class="q-table">{% for row in rows %}{% set head = loop.first %}<tr>{% for cell in row %}{% if head %}<th>{{cell|rich}}</th>{% else %}<td>{{cell|rich}}</td>{% endif %}{% endfor %}</tr>{% endfor %}</table>{% endmacro %}
+<body class="print-page exam{{' key-sheet' if answers}}">
+  <div class="print-tools no-print"><button onclick="window.print()">🖨 打印</button> <span>建议 A4 纸、纵向打印。</span></div>
+  {% set secs, table = exam_sections(paper) %}
+  {% if not answers %}
+  <div class="seal" aria-hidden="true"><span>学校＿＿＿＿＿＿</span><span>班级＿＿＿＿＿＿</span><span>姓名＿＿＿＿＿＿</span><span>考号＿＿＿＿＿＿</span><i>密　封　线</i></div>
+  {% endif %}
+  <header class="exam-head">
+    <h1>{{paper.title}}</h1>
+    {% if answers %}<p class="key-sub">参考答案及评分标准</p>{% else %}
+    <p>考试时间：{{paper.minutes}}分钟　　满分：{{paper.total}}分</p>
+    <table class="score-table"><tr><th>题号</th>{% for t in table %}<th>{{t.label}}</th>{% endfor %}<th>总分</th></tr>
+      <tr><th>得分</th>{% for t in table %}<td></td>{% endfor %}<td></td></tr></table>
+    {% endif %}
+  </header>
+  {% for sec in secs %}
+  <section class="exam-section">
+    {% if sec.group_head %}<h2>{{sec.group_head}}。（{{sec.group_score|round(1)|replace('.0','')}}分）</h2>{% endif %}
+    {% if sec.group %}<h3>{{sec.title}}。（{{sec.score|round(1)|replace('.0','')}}分）</h3>{% else %}<h2>{{sec.title}}。（{{sec.score|round(1)|replace('.0','')}}分）</h2>{% endif %}
+    {% if answers %}
+      {% for q in sec.questions %}
+      <p class="key-q"><b>{{q.no}}.</b>{% for it in q["items"] %} {% if it.sub %}{{it.sub}}{% endif %}{{key_of(it)}}{% endfor %}</p>
+      {% endfor %}
+    {% else %}
+    {% if sec.instruction %}<p class="instruction">{{sec.instruction|rich}}</p>{% endif %}
+    {% if sec.passage %}<div class="passage">{% if sec.passageTitle %}<p class="passage-title">{{sec.passageTitle}}</p>{% endif %}{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para|rich}}</p>{% endfor %}</div>{% endif %}
+    {% for q in sec.questions %}
+    {% set one = q["items"]|length == 1 and not q.stem %}
+    <div class="exq">
+      <div class="q-head"><b class="no">{{q.no}}.</b>
+        {% if one %}{% set it = q["items"][0] %}{% if it.type == 'fill' %}{{ it.text | blanks(none, it.blank == 'paren') }}{% else %}{{it.prompt|rich}}{% endif %}{% if it.type == 'judge' %}（　　）{% endif %}{% else %}{{q.stem|rich}}{% endif %}
+        <span class="pts">（{{q.score|round(1)|replace('.0','')}}分）</span></div>
+      {% for it in q["items"] %}
+        {% if it.table and it.type != 'writing' %}{{ qtable(it.table) }}{% endif %}
+        {% if it.bank %}<div class="bank">{% for w in it.bank %}<span>{{w|rich}}</span>{% endfor %}</div>{% endif %}
+        {% if not one %}
+        <div class="sub">{% if it.sub %}<span class="sub-no">{{it.sub}}</span>{% endif %}
+          {% if it.type == 'fill' %}{{ it.text | blanks(none, it.blank == 'paren') }}{% else %}{{(it.prompt or '')|rich}}{% endif %}{% if it.type == 'judge' %}（　　）{% endif %}
+          {% if it.sub and q["items"]|length > 1 %}<span class="pts">（{{it.score|round(1)|replace('.0','')}}分）</span>{% endif %}</div>
+        {% endif %}
+        {% if it.table and it.type == 'writing' %}{{ qtable(it.table) }}{% endif %}
+        {% if it.figure %}<div class="figure">{{it.figure|safe}}</div>{% endif %}
+        {% if it.type == 'choice' %}<p class="options{{' wide' if it.options|map('length')|max > 12}}">{% for o in it.options %}<span>{{'ABCD'[loop.index0]}}. {{o|rich}}</span>{% endfor %}</p>{% endif %}
+        {% if it.type == 'calc' %}<p class="write-line"><span class="blank-line"></span></p>{% endif %}
+        {% if it.type == 'short' %}<div class="lines" style="--n:{{it.lines or 2}}"></div>{% endif %}
+        {% if it.type == 'writing' %}
+          {% if it.requirement %}<p class="instruction req">{{it.requirement|rich}}</p>{% endif %}
+          {% if it.grid %}<div class="grid-paper">{% for r in range((it.grid / 20)|round(0, 'ceil')|int) %}<div class="grid-row">{% for c in range(20) %}<i></i>{% endfor %}{% if (r + 1) * 20 % 100 == 0 %}<em>{{(r + 1) * 20}}字</em>{% endif %}</div>{% endfor %}</div>
+          {% else %}<div class="lines" style="--n:14"></div>{% endif %}
+        {% endif %}
+      {% endfor %}
+    </div>
+    {% endfor %}
+    {% endif %}
+  </section>
+  {% endfor %}
+  {% if answers %}<p class="key-note">说明：开放性试题答案不唯一，符合题意、言之有理即可酌情给分。</p>{% endif %}
+</body>
+</html>

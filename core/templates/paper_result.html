@@ -10,6 +10,50 @@
 <style>@font-face{font-family:RedPen;src:url({{workbench_asset('redpen-font.0924cd57.woff2')}}) format('woff2');font-display:swap}</style>
 {% endblock %}
 {% block content %}
+{% macro marked(it, label=none, show_pts=true, one=false) %}{% set m = marks.get(it.id, {}) %}
+        {% set lost = (it.score - (m.points or 0)) if not m.pending else 0 %}
+        <li class="sheet-item{{' is-wrong' if lost > 0.001 else ''}}{{' is-pending' if m.pending}}{{' exam' if label is not none}}">
+          <span class="rp item-mark" aria-hidden="true">{% if m.pending %}{% elif m.right %}✓{% elif (m.points or 0) > 0 %}<b class="half">✓</b>{% else %}✗{% endif %}</span>
+          {% if lost > 0.001 %}<span class="rp lost">－{{(lost|round(1))|string|replace('.0','')}}</span>{% endif %}
+          {% if it.table and it.type != 'writing' %}<div class="table-wrap"><table class="q-table">{% for row in it.table %}{% set head = loop.first %}<tr>{% for cell in row %}{% if head %}<th>{{cell|rich}}</th>{% else %}<td>{{cell|rich}}</td>{% endif %}{% endfor %}</tr>{% endfor %}</table></div>{% endif %}
+          {% if it.bank %}<div class="bank">{% for w in it.bank %}<span>{{w|rich}}</span>{% endfor %}</div>{% endif %}
+          <div class="q">{% if label %}<b class="{{'no' if one else 'sub-no'}}">{{label}}</b>{% endif %}{% if it.audio %}<span class="tag">听力</span> {% endif %}
+            {% if it.type == 'fill' %}{{ marked_blanks(it.text if label is not none else it.text|replace('\n', ' '), it.id, m, it.answers, ink_url) }}{% else %}{{(it.prompt or '')|rich}}{% endif %}
+            {% if show_pts %}<span class="pts">（{{(it.score|round(1))|string|replace('.0','')}}分）</span>{% endif %}</div>
+          {% if it.table and it.type == 'writing' %}<div class="table-wrap"><table class="q-table">{% for row in it.table %}{% set head = loop.first %}<tr>{% for cell in row %}{% if head %}<th>{{cell|rich}}</th>{% else %}<td>{{cell|rich}}</td>{% endif %}{% endfor %}</tr>{% endfor %}</table></div>{% endif %}
+          {% if it.figure %}<div class="figure">{{it.figure|safe}}</div>{% endif %}
+          {% if it.type == 'choice' %}
+            <p class="options">{% for o in it.options %}<span class="{{'picked' if m.given == o}}{{' key' if o == it.answer and not m.right}}">{{"ABCD"[loop.index0]}}. {{o|rich}}</span>{% endfor %}</p>
+            {% if m.given is none %}<p class="rp note">没有选</p>{% endif %}
+          {% elif it.type == 'judge' %}
+            <p class="answer-line">你的判断：<span class="picked">{{'√' if m.given is sameas true else '×' if m.given is sameas false else '（没有判断）'}}</span>{% if not m.right %}<b class="rp fix">应该是 {{'√' if it.answer else '×'}}</b>{% endif %}</p>
+          {% elif it.type in ('calc', 'short') %}
+            <div class="answer-line">{% if it.type == 'calc' %}答：{% endif %}
+              {% if m.ink %}<img class="ink big" src="{{ink_url(m.ink)}}" alt="{{m.read or '手写答案'}}">{% elif m.read %}<span class="typed">{{m.read}}</span>{% else %}<span class="rp note">没有作答</span>{% endif %}
+              {% if it.type == 'calc' and it.unit %}<span class="unit">{{it.unit}}</span>{% endif %}
+              {% if it.type == 'calc' and not m.pending and not m.right %}<b class="rp fix">得数：{{it.answers[0]}}{{it.unit or ''}}</b>{% endif %}
+              {% if it.type == 'short' and not m.pending %}<b class="rp got">{{((m.points or 0)|round(1))|string|replace('.0','')}}/{{(it.score|round(1))|string|replace('.0','')}}</b>{% endif %}
+            </div>
+            {% if m.ink and m.read and not m.pending %}<p class="read-as">老师认出你写的是：{{m.read}}</p>{% endif %}
+          {% elif it.type == 'writing' %}
+            {% if it.requirement %}<p class="instruction req">{{it.requirement|rich}}</p>{% endif %}
+            <div class="answer-line">
+              {% if essays.get(it.id) %}<a class="button secondary no-print" href="{{essays[it.id]}}">✍️ 看作文的红笔批改</a>
+              {% elif m.photos %}<span class="photo-row">{% for k in range(m.photos) %}<img class="photo" src="{{photo_url(it.id, k)}}" alt="作文第{{k + 1}}张">{% endfor %}</span>{% endif %}
+              {% if not m.pending %}<b class="rp got">{{((m.points or 0)|round(1))|string|replace('.0','')}}/{{(it.score|round(1))|string|replace('.0','')}}</b>{% if m.level %}<span class="rp note">{{m.level}}</span>{% endif %}{% endif %}
+            </div>
+          {% endif %}
+          {% if m.pending %}<p class="waiting no-print">老师正在看…</p>{% endif %}
+          {% if m.comment %}<p class="rp comment">{{m.comment}}</p>{% endif %}
+          {% if it.explanation or it.reference %}
+          <details class="explain-box"{% if printing and lost > 0.001 %} open{% endif %}>
+            <summary>{{'参考答案和解析' if it.type in ('short', 'writing') else '解析'}}</summary>
+            {% if it.reference %}<p>参考答案：{{it.reference}}</p>{% endif %}
+            {% if it.explanation %}<p>{{it.explanation}}</p>{% endif %}
+          </details>
+          {% endif %}
+        </li>
+{% endmacro %}
 {% set busy = attempt.status in ('queued', 'grading') %}
 {% set LETTERS = 'ABCD' %}
 <div class="paper-page marked{{' printing' if printing}}">
@@ -31,6 +75,25 @@
       {% if not busy %}<div class="rp score-ring" aria-label="得分 {{attempt.score|round(1)}} 分"><span>{{(attempt.score|round(1))|string|replace('.0','')}}</span></div>{% endif %}
       {% if summary %}<p class="rp summary">{{summary}}</p>{% endif %}
     </header>
+    {% if body.layout == 'exam' %}
+    {% set secs, table = exam_sections(body, marks) %}
+    {% if not busy %}<table class="score-table"><tr><th>题号</th>{% for t in table %}<th>{{t.label}}</th>{% endfor %}<th>总分</th></tr>
+      <tr><th>得分</th>{% for t in table %}<td class="rp">{{t.got|string|replace('.0','')}}</td>{% endfor %}<td class="rp">{{(attempt.score|round(1))|string|replace('.0','')}}</td></tr></table>{% endif %}
+    {% for sec in secs %}
+    <section class="sheet-section exam">
+      {% if sec.group_head %}<h2>{{sec.group_head}}（{{sec.group_score|round(1)|string|replace('.0','')}}分）</h2>{% endif %}
+      {% if sec.group %}<h3>{{sec.title}}（{{sec.score|round(1)|string|replace('.0','')}}分）</h3>{% else %}<h2>{{sec.title}}（{{sec.score|round(1)|string|replace('.0','')}}分）</h2>{% endif %}
+      {% if sec.instruction %}<p class="instruction">{{sec.instruction|rich}}</p>{% endif %}
+      {% if sec.passage %}<div class="passage">{% if sec.passageTitle %}<p class="passage-title">{{sec.passageTitle}}</p>{% endif %}{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para|rich}}</p>{% endfor %}</div>{% endif %}
+      {% for q in sec.questions %}{% set one = q["items"]|length == 1 and not q.stem %}
+      <div class="exq">
+        {% if not one %}<div class="q-head"><b class="no">{{q.no}}. </b>{{(q.stem or '')|rich}} <span class="pts">（{{q.score|round(1)|string|replace('.0','')}}分）</span></div>{% endif %}
+        <ul class="sheet-items exq-items">{% for it in q["items"] %}{{ marked(it, (q.no ~ '. ') if one else (it.sub or ''), one or it.sub, one) }}{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </section>
+    {% endfor %}
+    {% else %}
     {% set ns = namespace(n=0) %}
     {% for sec in body.sections %}
     <section class="sheet-section">
@@ -38,50 +101,11 @@
       {% if sec.instruction %}<p class="instruction">{{sec.instruction}}</p>{% endif %}
       {% if sec.passage %}<div class="passage">{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para}}</p>{% endfor %}</div>{% endif %}
       <ol class="sheet-items" start="{{ns.n + 1}}">
-      {% for it in sec["items"] %}{% set ns.n = ns.n + 1 %}{% set m = marks.get(it.id, {}) %}
-        {% set lost = (it.score - (m.points or 0)) if not m.pending else 0 %}
-        <li class="sheet-item{{' is-wrong' if lost > 0.001 else ''}}{{' is-pending' if m.pending}}">
-          <span class="rp item-mark" aria-hidden="true">{% if m.pending %}{% elif m.right %}✓{% elif (m.points or 0) > 0 %}<b class="half">✓</b>{% else %}✗{% endif %}</span>
-          {% if lost > 0.001 %}<span class="rp lost">－{{(lost|round(1))|string|replace('.0','')}}</span>{% endif %}
-          <div class="q">{% if it.audio %}<span class="tag">听力</span> {% endif %}
-            {% if it.type == 'fill' %}{{ marked_blanks(it.text|replace('\n', ' '), it.id, m, it.answers, ink_url) }}{% else %}{{it.prompt}}{% endif %}
-            <span class="pts">（{{(it.score|round(1))|string|replace('.0','')}}分）</span></div>
-          {% if it.figure %}<div class="figure">{{it.figure|safe}}</div>{% endif %}
-          {% if it.type == 'choice' %}
-            <p class="options">{% for o in it.options %}<span class="{{'picked' if m.given == o}}{{' key' if o == it.answer and not m.right}}">{{LETTERS[loop.index0]}}. {{o}}</span>{% endfor %}</p>
-            {% if m.given is none %}<p class="rp note">没有选</p>{% endif %}
-          {% elif it.type == 'judge' %}
-            <p class="answer-line">你的判断：<span class="picked">{{'√' if m.given is sameas true else '×' if m.given is sameas false else '（没有判断）'}}</span>{% if not m.right %}<b class="rp fix">应该是 {{'√' if it.answer else '×'}}</b>{% endif %}</p>
-          {% elif it.type in ('calc', 'short') %}
-            <div class="answer-line">{% if it.type == 'calc' %}答：{% endif %}
-              {% if m.ink %}<img class="ink big" src="{{ink_url(m.ink)}}" alt="{{m.read or '手写答案'}}">{% elif m.read %}<span class="typed">{{m.read}}</span>{% else %}<span class="rp note">没有作答</span>{% endif %}
-              {% if it.type == 'calc' and it.unit %}<span class="unit">{{it.unit}}</span>{% endif %}
-              {% if it.type == 'calc' and not m.pending and not m.right %}<b class="rp fix">得数：{{it.answers[0]}}{{it.unit or ''}}</b>{% endif %}
-              {% if it.type == 'short' and not m.pending %}<b class="rp got">{{((m.points or 0)|round(1))|string|replace('.0','')}}/{{(it.score|round(1))|string|replace('.0','')}}</b>{% endif %}
-            </div>
-            {% if m.ink and m.read and not m.pending %}<p class="read-as">老师认出你写的是：{{m.read}}</p>{% endif %}
-          {% elif it.type == 'writing' %}
-            {% if it.requirement %}<p class="instruction">{{it.requirement}}</p>{% endif %}
-            <div class="answer-line">
-              {% if essays.get(it.id) %}<a class="button secondary no-print" href="{{essays[it.id]}}">✍️ 看作文的红笔批改</a>
-              {% elif m.photos %}<span class="photo-row">{% for k in range(m.photos) %}<img class="photo" src="{{photo_url(it.id, k)}}" alt="作文第{{k + 1}}张">{% endfor %}</span>{% endif %}
-              {% if not m.pending %}<b class="rp got">{{((m.points or 0)|round(1))|string|replace('.0','')}}/{{(it.score|round(1))|string|replace('.0','')}}</b>{% if m.level %}<span class="rp note">{{m.level}}</span>{% endif %}{% endif %}
-            </div>
-          {% endif %}
-          {% if m.pending %}<p class="waiting no-print">老师正在看…</p>{% endif %}
-          {% if m.comment %}<p class="rp comment">{{m.comment}}</p>{% endif %}
-          {% if it.explanation or it.reference %}
-          <details class="explain-box"{% if printing and lost > 0.001 %} open{% endif %}>
-            <summary>{{'参考答案和解析' if it.type in ('short', 'writing') else '解析'}}</summary>
-            {% if it.reference %}<p>参考答案：{{it.reference}}</p>{% endif %}
-            {% if it.explanation %}<p>{{it.explanation}}</p>{% endif %}
-          </details>
-          {% endif %}
-        </li>
-      {% endfor %}
+      {% for it in sec["items"] %}{% set ns.n = ns.n + 1 %}{{ marked(it) }}{% endfor %}
       </ol>
     </section>
     {% endfor %}
+    {% endif %}
   </article>
 </div>
 <script>

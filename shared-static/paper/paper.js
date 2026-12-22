@@ -122,9 +122,19 @@
   // ---------- the paper ----------
   const typing = () => draft.mode === 'type';
   let n = 0;
+  // {字} is a 加点字 (dot under it); line breaks are kept.
+  function rich(node, text) {
+    String(text || '').split('\n').forEach((line, i) => {
+      if (i) node.append(el('br'));
+      line.split(/\{([^{}]{1,4})\}/).forEach((part, k) => { if (part) node.append(k % 2 ? el('span', 'dot', part) : document.createTextNode(part)); });
+    });
+    return node;
+  }
+  const fmt = x => String(+(+x).toFixed(1));
   function render() {
     body.replaceChildren();
     n = 0;
+    if (P.layout === 'exam') return renderExam();
     for (const sec of P.sections) {
       const s = el('section', 'paper-section');
       s.append(el('h2', '', sec.title));
@@ -141,29 +151,84 @@
       body.append(s);
     }
   }
-  function item(it) {
+  // Exam layout: questions numbered across the paper ("no"), a stem over their parts ("sub"), word boxes and tables.
+  function table(rows) {
+    const t = el('table', 'q-table');
+    rows.forEach((row, r) => { const tr = el('tr'); row.forEach(c => tr.append(rich(el(r ? 'td' : 'th'), c))); t.append(tr); });
+    const wrap = el('div', 'table-wrap'); wrap.append(t); return wrap;
+  }
+  function renderExam() {
+    const score = items => items.reduce((a, it) => a + it.score, 0);
+    const groups = {};
+    for (const sec of P.sections) for (const it of sec.items) groups[sec.group || sec.title] = (groups[sec.group || sec.title] || 0) + it.score;
+    let lastGroup = null, s = null;
+    for (const sec of P.sections) {
+      if (!sec.group || sec.group !== lastGroup) {
+        s = el('section', 'paper-section exam');
+        s.append(el('h2', '', `${sec.group || sec.title}（${fmt(groups[sec.group || sec.title])}分）`));
+        body.append(s);
+      }
+      lastGroup = sec.group || null;
+      if (sec.group) s.append(el('h3', 'part-title', `${sec.title}（${fmt(score(sec.items))}分）`));
+      if (sec.instruction) s.append(rich(el('p', 'instruction'), sec.instruction));
+      if (sec.passage) {
+        const box = el('div', 'passage');
+        if (sec.passageTitle) box.append(el('p', 'passage-title', sec.passageTitle));
+        sec.passage.split('\n').filter(x => x.trim()).forEach(p => box.append(rich(el('p'), p)));
+        s.append(box);
+      }
+      const qs = [];
+      for (const it of sec.items) {
+        const last = qs[qs.length - 1];
+        if (last && it.no != null && last.no === it.no) last.items.push(it); else qs.push({ no: it.no, stem: it.stem, items: [it] });
+      }
+      for (const q of qs) {
+        const box = el('div', 'exq');
+        const one = q.items.length === 1 && !q.stem;
+        if (!one) {
+          const head = el('div', 'q-head');
+          head.append(el('b', 'no', q.no + '. '));
+          rich(head, q.stem || '');
+          head.append(el('span', 'pts', `（${fmt(score(q.items))}分）`));
+          box.append(head);
+        }
+        const list = el('ul', 'exq-items');
+        for (const it of q.items) {
+          const label = one ? q.no + '. ' : (it.sub || '');
+          list.append(item(it, { no: q.no, label, pts: one || !!it.sub, title: `第${q.no}题${it.sub || ''}`, cls: one ? 'one' : '' }));
+        }
+        box.append(list);
+        s.append(box);
+      }
+    }
+  }
+  function item(it, opt = {}) {
     n += 1;
-    const no = n, A = draft.answers;
-    const li = el('li', 'paper-item t-' + it.type);
+    const no = opt.no ?? n, A = draft.answers, title = opt.title || `第${no}题`;
+    const li = el('li', 'paper-item t-' + it.type + (opt.cls ? ' ' + opt.cls : ''));
     li.dataset.id = it.id;
+    if (it.table && it.type !== 'writing') li.append(table(it.table));
+    if (it.bank) { const b = el('div', 'bank'); it.bank.forEach(w => b.append(rich(el('span'), w))); li.append(b); }
     const q = el('div', 'q');
+    if (opt.label) q.append(el('b', opt.cls === 'one' ? 'no' : 'sub-no', opt.label));
     if (it.audio) { const a = el('audio'); a.controls = true; a.preload = 'none'; a.src = CFG.audio + it.audio; li.append(a); }
     if (it.type === 'fill') {
       for (const part of it.text.split(/(\[\d+\])/)) {
         const m = part.match(/^\[(\d+)\]$/);
-        if (!m) { q.append(document.createTextNode(part)); continue; }
+        if (!m) { rich(q, part); continue; }
         const k = +m[1];
         if (typing()) {
           const input = el('input', 'blank');
-          input.type = 'text'; input.autocomplete = 'off'; input.setAttribute('aria-label', `第${no}题 第${k + 1}空`);
+          input.type = 'text'; input.autocomplete = 'off'; input.setAttribute('aria-label', `${title} 第${k + 1}空`);
           input.value = (Array.isArray(A[it.id]) ? A[it.id] : [])[k] || '';
           input.addEventListener('input', () => { const arr = Array.isArray(A[it.id]) ? A[it.id] : Array(it.blanks).fill(''); arr[k] = input.value; A[it.id] = arr; save(); });
           q.append(input);
-        } else q.append(inkSpot(`${it.id}:${k}`, 'fill', `第${no}题 第${k + 1}空`, 'ink-blank'));
+        } else q.append(inkSpot(`${it.id}:${k}`, 'fill', `${title} 第${k + 1}空`, 'ink-blank'));
       }
-    } else q.append(it.prompt || '');
-    q.append(el('span', 'pts', `（${+it.score.toFixed(1)}分）`));
+    } else rich(q, it.prompt || '');
+    if (opt.pts !== false) q.append(el('span', 'pts', `（${+it.score.toFixed(1)}分）`));
     li.append(q);
+    if (it.table && it.type === 'writing') li.append(table(it.table));
     if (it.figure) { const f = el('div', 'figure'); f.innerHTML = it.figure; li.append(f); } // checked inline SVG (tools/papers.py)
     if (it.type === 'choice' || it.type === 'judge') {
       const opts = el('div', 'options');
@@ -172,7 +237,7 @@
         const lab = el('label', 'option'), r = el('input');
         r.type = 'radio'; r.name = 'q-' + it.id; r.value = String(i); r.checked = A[it.id] === value;
         r.addEventListener('change', () => { A[it.id] = value; save(); });
-        lab.append(r, el('span', '', text));
+        lab.append(r, rich(el('span'), text));
         opts.append(lab);
       });
       li.append(opts);
@@ -181,29 +246,29 @@
       const row = el('div', 'calc-row');
       if (typing()) {
         const input = el('input', 'calc');
-        input.type = 'text'; input.autocomplete = 'off'; input.inputMode = 'decimal'; input.setAttribute('aria-label', `第${no}题 答案`);
+        input.type = 'text'; input.autocomplete = 'off'; input.inputMode = 'decimal'; input.setAttribute('aria-label', `${title} 答案`);
         input.value = typeof A[it.id] === 'string' ? A[it.id] : '';
         input.addEventListener('input', () => { A[it.id] = input.value; save(); });
         row.append(el('span', '', '答：'), input);
         if (it.unit) row.append(el('span', 'unit', it.unit));
       } else {
-        row.append(inkSpot(it.id, 'calc', `第${no}题`, 'ink-area'));
+        row.append(inkSpot(it.id, 'calc', title, 'ink-area'));
         if (it.unit) row.append(el('span', 'unit', '单位：' + it.unit + '（已写好，不用再写）'));
       }
       li.append(row);
     }
     if (it.type === 'short') {
-      if (it.requirement) li.append(el('p', 'instruction', it.requirement));
+      if (it.requirement) li.append(rich(el('p', 'instruction'), it.requirement));
       if (typing()) {
         const t = el('textarea', 'long');
         t.rows = 3; t.placeholder = '写下你的答案';
         t.value = typeof A[it.id] === 'string' ? A[it.id] : '';
         t.addEventListener('input', () => { A[it.id] = t.value; save(); });
         li.append(t);
-      } else li.append(inkSpot(it.id, 'short', `第${no}题`, 'ink-area ink-tall'));
+      } else li.append(inkSpot(it.id, 'short', title, 'ink-area ink-tall'));
     }
     if (it.type === 'writing') {
-      if (it.requirement) li.append(el('p', 'instruction', it.requirement));
+      if (it.requirement) li.append(rich(el('p', 'instruction req'), it.requirement));
       li.append(photoPicker(it));
     }
     nodes[it.id] = { li, it };

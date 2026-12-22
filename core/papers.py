@@ -117,7 +117,7 @@ def allowed(paper, acct):
 
 def public_item(it):
     """An item as the answering page sees it: no answers, references or explanations."""
-    keep = ("id", "type", "score", "prompt", "text", "options", "unit", "audio", "figure", "requirement")
+    keep = ("id", "type", "score", "prompt", "text", "options", "unit", "audio", "figure", "requirement") + EXAM_KEYS
     out = {k: it[k] for k in keep if k in it}
     if it["type"] == "fill":
         out["blanks"] = len(it["answers"])
@@ -127,11 +127,78 @@ def public_item(it):
 def public_paper(pid, body):
     return {
         "id": pid,
+        "layout": body.get("layout"),
         "sections": [
-            {k: sec[k] for k in ("title", "instruction", "passage") if sec.get(k)} | {"items": [public_item(i) for i in sec["items"]]}
+            {k: sec[k] for k in paper_bank.SECTION_KEYS if sec.get(k)} | {"items": [public_item(i) for i in sec["items"]]}
             for sec in body["sections"]
         ],
     }
+
+
+# ---- exam layout (语文, like a printed 检测卷): numbered questions across the paper, parts (1)(2), boxes and tables ----
+EXAM_KEYS = ("no", "stem", "sub", "bank", "table", "blank", "lines", "grid")
+NUMERALS = "一二三四五六七八九十"
+DOT = re.compile(r"\{([^{}\n]{1,4})\}")
+
+
+def rich(text):
+    """Escaped text with {字} as a 加点字 (a dot under it) and line breaks kept."""
+    from markupsafe import Markup, escape
+
+    out = DOT.sub(r'<span class="dot">\1</span>', str(escape(text or "")))
+    return Markup(out.replace("\n", "<br>"))
+
+
+def plain(text):
+    """Text without the {字} marks, for places that show plain text."""
+    return DOT.sub(r"\1", text or "")
+
+
+def heading(sec):
+    """The 大题 a section belongs to: its group ("四、阅读理解") or its own title."""
+    return sec.get("group") or sec["title"]
+
+
+def exam_sections(body, marks=None):
+    """The sections as the exam layout shows them: each with its questions ({no, stem, score, items}), its score, and
+    on the first section of a group the group's heading and score."""
+    marks = marks or {}
+    out, groups = [], {}
+    for sec in body["sections"]:
+        qs = []
+        for it in sec["items"]:
+            if qs and it.get("no") is not None and qs[-1]["no"] == it.get("no"):
+                qs[-1]["items"].append(it)
+            else:
+                qs.append({"no": it.get("no"), "stem": it.get("stem"), "items": [it]})
+        for q in qs:
+            q["score"] = sum(i["score"] for i in q["items"])
+        score = sum(q["score"] for q in qs)
+        g = groups.setdefault(heading(sec), {"score": 0, "got": 0})
+        g["score"] += score
+        g["got"] += sum((marks.get(i["id"]) or {}).get("points") or 0 for q in qs for i in q["items"])
+        out.append(dict(sec, questions=qs, score=score, group_head=sec.get("group") if sec.get("group") and (not out or out[-1].get("group") != sec["group"]) else None))
+    for sec in out:
+        if sec["group_head"]:
+            sec["group_score"] = groups[sec["group"]]["score"]
+    table = [{"label": h.split("、")[0] if "、" in h else str(n + 1), "score": g["score"], "got": round(g["got"], 1)} for n, (h, g) in enumerate(groups.items())]
+    return out, table
+
+
+def key_of(it):
+    """An item's answer as the answer sheet prints it."""
+    t = it["type"]
+    if t == "choice":
+        return "ABCD"[it["options"].index(it["answer"])] if it["answer"] in it["options"] else str(it["answer"])
+    if t == "judge":
+        return "√" if it["answer"] else "×"
+    if t == "fill":
+        return "　".join(a[0] for a in it["answers"])
+    if t == "calc":
+        return it["answers"][0] + (it.get("unit") or "")
+    if t == "short":
+        return it.get("reference") or ""
+    return it.get("reference") or "略"
 
 
 HALF = str.maketrans("０１２３４５６７８９．／－＋（）：，。", "0123456789./-+():,.")
@@ -238,7 +305,11 @@ def first_marks(body, answers, inks, photos):
                 if f"{iid}:{k}" in inks:
                     blanks.append({"ink": f"{iid}:{k}", "pending": True})
                 elif k < len(typed) and isinstance(typed[k], str) and typed[k].strip():
-                    blanks.append({"read": typed[k].strip()[:60], "right": same(typed[k], acc), "how": "typed"})
+                    ok = same(typed[k], acc)
+                    if not ok and body.get("layout") == "exam":  # many 语文 blanks have more right answers than the key lists: the teacher decides
+                        blanks.append({"read": typed[k].strip()[:60], "pending": True, "how": "typed"})
+                    else:
+                        blanks.append({"read": typed[k].strip()[:60], "right": ok, "how": "typed"})
                 else:
                     blanks.append({"read": "", "right": False, "how": "empty"})
             out[iid] = {"blanks": blanks, "pending": any(b.get("pending") for b in blanks)}
@@ -373,17 +444,18 @@ def attempt_of(aid, acct):
     return row
 
 
-def blanks(text, answers=None):
-    """A fill item's text for print: each [n] becomes a line to write on, or (answer key) the first accepted answer."""
+def blanks(text, answers=None, paren=False):
+    """A fill item's text for print: each [n] becomes a line to write on (paren: brackets to write in), or (answer
+    key) the first accepted answer."""
     from markupsafe import Markup, escape
 
     def one(m):
         i = int(m.group(1))
         if answers is not None and i < len(answers):
             return f'<u class="filled">{escape(answers[i][0])}</u>'
-        return '<span class="blank"></span>'
+        return '<span class="paren">（<i></i>）</span>' if paren else '<span class="blank"></span>'
 
-    return Markup(re.sub(r"\[(\d+)\]", one, str(escape(text))))
+    return Markup(re.sub(r"\[(\d+)\]", one, str(rich(text))))
 
 
 def marked_blanks(text, iid, mark, answers, ink_url):
@@ -406,11 +478,14 @@ def marked_blanks(text, iid, mark, answers, ink_url):
         fix = "" if b.get("right") or k >= len(answers) else f'<b class="rp fix">{escape(answers[k][0])}</b>'
         return f'<span class="mb{" wrong" if not b.get("right") else ""}">{shown}{tick}</span>{fix}'
 
-    return Markup(re.sub(r"\[(\d+)\]", one, str(escape(text))))
+    return Markup(re.sub(r"\[(\d+)\]", one, str(rich(text))))
 
 
 def register(app):
     app.jinja_env.filters["blanks"] = blanks
+    app.jinja_env.filters["rich"] = rich
+    app.jinja_env.globals["exam_sections"] = exam_sections
+    app.jinja_env.globals["key_of"] = key_of
     app.jinja_env.globals["marked_blanks"] = marked_blanks
 
     def meta_of(paper):
@@ -435,7 +510,8 @@ def register(app):
         mode = request.args.get("print")
         shown = dict(paper, title=title_of(paper), sections=body["sections"])
         if mode in ("paper", "answers"):
-            return render_template("paper_print.html", paper=shown, meta=meta_of(paper), answers=mode == "answers")
+            page = "paper_exam_print.html" if paper.get("layout") == "exam" else "paper_print.html"
+            return render_template(page, paper=shown, meta=meta_of(paper), answers=mode == "answers")
         last = acct and db().execute(
             "SELECT id,score,total,status FROM paper_attempts WHERE account_id=? AND paper_id=? ORDER BY id DESC LIMIT 1", (acct["id"], pid)
         ).fetchone()
