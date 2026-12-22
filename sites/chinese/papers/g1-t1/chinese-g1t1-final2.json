@@ -6,585 +6,553 @@
  "kind": "final",
  "set": 2,
  "title": "一年级上册 期末测试卷（二）",
+ "layout": "exam",
  "minutes": 70,
  "total": 100,
  "sections": [
   {
-   "title": "一、拼音小能手",
+   "title": "一、{看图|kàn tú}，{选择合适的韵母填一填|xuǎn zé hé shì de yùn mǔ tián yì tián}，{并加上声调|bìng jiā shàng shēng diào}",
    "items": [
     {
-     "id": "1-1",
-     "type": "choice",
-     "prompt": "“大雁”的拼音是哪一个？",
-     "options": [
-      "dà yàng",
-      "dà yàn",
-      "tà yàn",
-      "dà yān"
+     "id": "1",
+     "no": 1,
+     "type": "fill",
+     "score": 4,
+     "blank": "paren",
+     "text": "1. en—eng　🍁 f[0] yè　　2. a—ua　🍉 xī g[1]\n3. a—ia　🌙 yuè y[2]　　4. u—ü　🟢 l[3] sè",
+     "answers": [
+      [
+       "ēng"
+      ],
+      [
+       "uā"
+      ],
+      [
+       "á"
+      ],
+      [
+       "ǜ"
+      ]
      ],
-     "answer": "dà yàn",
-     "score": 2,
-     "explanation": "“雁”是前鼻韵母，读 yàn，第四声。"
-    },
-    {
-     "id": "1-2",
-     "type": "choice",
-     "prompt": "“月牙”的拼音是哪一个？",
-     "options": [
-      "yuè yá",
-      "yüè yá",
-      "yè yá",
-      "yuè yā"
-     ],
-     "answer": "yuè yá",
-     "score": 2,
-     "explanation": "“月”是整体认读音节 yuè，“牙”读 yá。"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "“枫叶”的拼音是哪一个？",
-     "options": [
-      "fēn yè",
-      "hēng yè",
-      "fēng yè",
-      "fēng yuè"
-     ],
-     "answer": "fēng yè",
-     "score": 2,
-     "explanation": "“枫”是后鼻韵母 fēng，“叶”读 yè。"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "下面哪个音节是三拼音节？",
-     "options": [
-      "gā",
-      "gū",
-      "gē",
-      "guā"
-     ],
-     "answer": "guā",
-     "score": 2,
-     "explanation": "guā 由 g、u、ā 三部分拼成，是三拼音节。"
-    },
-    {
-     "id": "1-5",
-     "type": "choice",
-     "prompt": "“绿”的拼音是 lǜ。为什么 ü 上的两点不能去掉？",
-     "options": [
-      "两点是声调符号",
-      "l 和 ü 相拼，两点要保留",
-      "ü 上的两点什么时候都不能去掉"
-     ],
-     "answer": "l 和 ü 相拼，两点要保留",
-     "score": 2,
-     "explanation": "ü 和 n、l 相拼，两点要保留，不然就成了 lù；只有遇到 j q x y 才去掉两点。"
+     "explanation": "枫叶 fēng yè（后鼻韵母 eng）；西瓜 xī guā（三拼音节 g-u-ā）；月牙 yuè yá；绿色 lǜ sè（ü 和 l 相拼，两点要保留）。"
     }
    ]
   },
   {
-   "title": "二、看拼音，写字词",
-   "instruction": "读拼音，把字词写在括号里。",
+   "title": "二、{给加点字选择正确的读音|gěi jiā diǎn zì xuǎn zé zhèng què de dú yīn}",
    "items": [
     {
      "id": "2-1",
-     "type": "fill",
-     "text": "shuǐ guǒ [0]",
-     "answers": [
-      [
-       "水果"
-      ]
+     "no": 2,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{大|dà}{雁}",
+     "options": [
+      "yàn",
+      "yàng"
      ],
-     "score": 2,
-     "explanation": "“水”和“果”：水果。"
+     "answer": "yàn",
+     "explanation": "“雁”是前鼻韵母，读 yàn。"
     },
     {
      "id": "2-2",
-     "type": "fill",
-     "text": "xiǎo niǎo [0]",
-     "answers": [
-      [
-       "小鸟"
-      ]
+     "no": 2,
+     "sub": "(2)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{枫}{叶|yè}",
+     "options": [
+      "fēn",
+      "fēng"
      ],
-     "score": 2,
-     "explanation": "“小”和“鸟”：小鸟。"
+     "answer": "fēng",
+     "explanation": "“枫”是后鼻韵母，读 fēng。"
     },
     {
      "id": "2-3",
-     "type": "fill",
-     "text": "tián dì [0]",
-     "answers": [
-      [
-       "田地"
-      ]
+     "no": 2,
+     "sub": "(3)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{种}{瓜得瓜|guā dé guā}",
+     "options": [
+      "zhòng",
+      "zhǒng"
      ],
-     "score": 2,
-     "explanation": "“田”和“地”：田地。"
+     "answer": "zhòng",
+     "explanation": "“种瓜”是把瓜种到地里，读 zhòng。"
     },
     {
      "id": "2-4",
-     "type": "fill",
-     "text": "mù tou [0]",
-     "answers": [
-      [
-       "木头"
-      ]
+     "no": 2,
+     "sub": "(4)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{泥土是|ní tǔ shì}{种}{子的家|zi de jiā}",
+     "options": [
+      "zhòng",
+      "zhǒng"
      ],
-     "score": 2,
-     "explanation": "“木头”的“头”读轻声。"
+     "answer": "zhǒng",
+     "explanation": "“种子”的“种”读 zhǒng。"
     },
     {
      "id": "2-5",
-     "type": "fill",
-     "text": "huǒ shān [0]",
-     "answers": [
-      [
-       "火山"
-      ]
+     "no": 2,
+     "sub": "(5)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{种瓜|zhòng guā}{得}{瓜|guā}",
+     "options": [
+      "dé",
+      "de"
      ],
-     "score": 2,
-     "explanation": "“火”和“山”：火山。"
+     "answer": "dé",
+     "explanation": "“得瓜”是得到瓜，读 dé。"
     },
     {
      "id": "2-6",
-     "type": "fill",
-     "text": "rén kǒu [0]",
-     "answers": [
-      [
-       "人口"
-      ]
+     "no": 2,
+     "sub": "(6)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{春去花|chūn qù huā}{还}{在|zài}",
+     "options": [
+      "hái",
+      "huán"
      ],
-     "score": 2,
-     "explanation": "“人”和“口”：人口。"
+     "answer": "hái",
+     "explanation": "“花还在”是花仍然在，读 hái。"
+    },
+    {
+     "id": "2-7",
+     "no": 2,
+     "sub": "(7)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{柳|liǔ}{绿}{对桃红|duì táo hóng}",
+     "options": [
+      "lǜ",
+      "lù"
+     ],
+     "answer": "lǜ",
+     "explanation": "“绿”是 l 和 ü 相拼，两点要保留，读 lǜ。"
     }
    ]
   },
   {
-   "title": "三、字词小能手",
+   "title": "三、{看图或拼音|kàn tú huò pīn yīn}，{写字词|xiě zì cí}",
    "items": [
     {
      "id": "3-1",
-     "type": "choice",
-     "prompt": "“力”的第一笔是什么？",
-     "options": [
-      "撇",
-      "横折钩",
-      "横",
-      "竖钩"
+     "no": 3,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 6,
+     "blank": "grid",
+     "text": "{看图写字|kàn tú xiě zì}：\n☀️[0]　☁️[1]　🌳[2]　👂[3]　🐴[4]　🦷[5]",
+     "answers": [
+      [
+       "日"
+      ],
+      [
+       "云"
+      ],
+      [
+       "木"
+      ],
+      [
+       "耳"
+      ],
+      [
+       "马"
+      ],
+      [
+       "牙"
+      ]
      ],
-     "answer": "横折钩",
-     "score": 2,
-     "explanation": "“力”：横折钩、撇，第一笔是横折钩。"
+     "explanation": "图上依次是太阳（日）、云、树木（木）、耳朵（耳）、马、牙齿（牙）。"
     },
     {
      "id": "3-2",
-     "type": "choice",
-     "prompt": "“女”一共有几画？",
-     "options": [
-      "2画",
-      "4画",
-      "3画",
-      "5画"
+     "no": 3,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 20,
+     "blank": "grid",
+     "text": "{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}：\n[0|shuǐ guǒ]　[1|xiǎo niǎo]　[2|tián dì]　[3|mù tou]　[4|huǒ shān]\n[5|rén kǒu]　[6|rì chū]　[7|kāi xīn]　[8|zǎo shang]　[9|dōng xi]",
+     "answers": [
+      [
+       "水果"
+      ],
+      [
+       "小鸟"
+      ],
+      [
+       "田地"
+      ],
+      [
+       "木头"
+      ],
+      [
+       "火山"
+      ],
+      [
+       "人口"
+      ],
+      [
+       "日出"
+      ],
+      [
+       "开心"
+      ],
+      [
+       "早上"
+      ],
+      [
+       "东西"
+      ]
      ],
-     "answer": "3画",
-     "score": 2,
-     "explanation": "“女”：撇点、撇、横，一共3画。"
-    },
-    {
-     "id": "3-3",
-     "type": "choice",
-     "prompt": "两个“人”合起来是哪个字？",
-     "options": [
-      "众",
-      "从",
-      "大",
-      "天"
-     ],
-     "answer": "从",
-     "score": 2,
-     "explanation": "二人从，三人众。"
-    },
-    {
-     "id": "3-4",
-     "type": "choice",
-     "prompt": "一（  ）小河",
-     "options": [
-      "朵",
-      "只",
-      "条",
-      "本"
-     ],
-     "answer": "条",
-     "score": 2,
-     "explanation": "小河长长的，说“一条小河”。"
-    },
-    {
-     "id": "3-5",
-     "type": "choice",
-     "prompt": "和“多”意思相反的字是哪一个？",
-     "options": [
-      "大",
-      "小",
-      "高",
-      "少"
-     ],
-     "answer": "少",
-     "score": 2,
-     "explanation": "多和少意思相反。"
-    },
-    {
-     "id": "3-6",
-     "type": "choice",
-     "prompt": "（  ）的谷穗",
-     "options": [
-      "弯弯",
-      "尖尖",
-      "圆圆",
-      "方方"
-     ],
-     "answer": "弯弯",
-     "score": 2,
-     "explanation": "《四季》：谷穗弯弯。"
-    },
-    {
-     "id": "3-7",
-     "type": "choice",
-     "prompt": "下面哪一组说的都是水果？",
-     "options": [
-      "白菜 萝卜",
-      "西瓜 鸭梨",
-      "铅笔 橡皮",
-      "小鸡 小鸭"
-     ],
-     "answer": "西瓜 鸭梨",
-     "score": 2,
-     "explanation": "西瓜和鸭梨是水果；白菜、萝卜是蔬菜。"
-    },
-    {
-     "id": "3-8",
-     "type": "choice",
-     "prompt": "“口”字中间加一横，变成哪个字？",
-     "options": [
-      "田",
-      "目",
-      "日",
-      "白"
-     ],
-     "answer": "日",
-     "score": 2,
-     "explanation": "“口”中间加一横就是“日”。"
+     "explanation": "每个词 2 分，一个字 1 分。“木头、早上、东西”的第二个字读轻声；“鸟”不要漏写里面的点。"
     }
    ]
   },
   {
-   "title": "四、句子和标点",
+   "title": "四、{读一读|dú yì dú}，{连一连|lián yì lián}",
    "items": [
     {
      "id": "4-1",
-     "type": "fill",
-     "text": "给句子加上标点：你今天吃早饭了吗[0]",
-     "answers": [
-      [
-       "？",
-       "?"
-      ]
+     "no": 4,
+     "sub": "(1)",
+     "type": "match",
+     "score": 4,
+     "prompt": "《{哪座房子最漂亮|nǎ zuò fáng zi zuì piào liang}》：{连一连|lián yì lián}，{组成合适的词语|zǔ chéng hé shì de cí yǔ}。",
+     "left": [
+      "{青青的|qīng qīng de}",
+      "{白白的|bái bái de}",
+      "{宽宽的|kuān kuān de}",
+      "{大大的|dà dà de}"
      ],
-     "score": 2,
-     "explanation": "句子里有“吗”，是在问别人，用问号。"
+     "right": [
+      "{墙|qiáng}",
+      "{窗|chuāng}",
+      "{瓦|wǎ}",
+      "{门|mén}"
+     ],
+     "answer": [
+      "{瓦|wǎ}",
+      "{墙|qiáng}",
+      "{门|mén}",
+      "{窗|chuāng}"
+     ],
+     "explanation": "课文：青青的瓦，白白的墙，宽宽的门，大大的窗。"
     },
     {
      "id": "4-2",
-     "type": "fill",
-     "text": "给句子加上标点：我和妈妈一起去公园[0]",
-     "answers": [
-      [
-       "。",
-       "."
-      ]
+     "no": 4,
+     "sub": "(2)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{连一连|lián yì lián}，{把句子补充完整|bǎ jù zi bǔ chōng wán zhěng}。",
+     "left": [
+      "{种瓜得瓜|zhòng guā dé guā}，",
+      "{远看山有色|yuǎn kàn shān yǒu sè}，",
+      "{鹅|é}，{鹅|é}，{鹅|é}，",
+      "{国歌声中|guó gē shēng zhōng}，"
      ],
-     "score": 2,
-     "explanation": "这句话是告诉别人一件事，末尾用句号。"
-    },
-    {
-     "id": "4-3",
-     "type": "choice",
-     "prompt": "把词语排成一句通顺的话：喜欢　小猫　吃鱼",
-     "options": [
-      "吃鱼喜欢小猫。",
-      "小猫喜欢吃鱼。",
-      "喜欢小猫吃鱼。",
-      "小猫吃鱼喜欢。"
+     "right": [
+      "{曲项向天歌|qū xiàng xiàng tiān gē}。",
+      "{徐徐升起|xú xú shēng qǐ}。",
+      "{种豆得豆|zhòng dòu dé dòu}。",
+      "{近听水无声|jìn tīng shuǐ wú shēng}。"
      ],
-     "answer": "小猫喜欢吃鱼。",
-     "score": 2,
-     "explanation": "先说谁（小猫），再说喜欢什么（吃鱼）：小猫喜欢吃鱼。"
-    },
-    {
-     "id": "4-4",
-     "type": "choice",
-     "prompt": "“小狗（  ）地跑过来。”括号里填哪个词最合适？",
-     "options": [
-      "红红绿绿",
-      "大大小小",
-      "高高兴兴",
-      "方方正正"
+     "answer": [
+      "{种豆得豆|zhòng dòu dé dòu}。",
+      "{近听水无声|jìn tīng shuǐ wú shēng}。",
+      "{曲项向天歌|qū xiàng xiàng tiān gē}。",
+      "{徐徐升起|xú xú shēng qǐ}。"
      ],
-     "answer": "高高兴兴",
-     "score": 2,
-     "explanation": "“高高兴兴地跑过来”写出了小狗很开心。"
+     "explanation": "名言“种瓜得瓜，种豆得豆”；古诗《画》“远看山有色，近听水无声”；《咏鹅》“鹅，鹅，鹅，曲项向天歌”；《升国旗》“国歌声中，徐徐升起”。"
     }
    ]
   },
   {
-   "title": "五、积累背诵",
-   "instruction": "背一背，把句子写完整。",
+   "title": "五、{冬天|dōng tiān}，{小兰和爸爸来到公园|xiǎo lán hé bà ba lái dào gōng yuán}。{看图完成练习|kàn tú wán chéng liàn xí}",
+   "instruction": "⛄　🌉　🏞️🦆🦆🦆🦆　🌳🐦",
    "items": [
     {
      "id": "5-1",
+     "no": 5,
+     "sub": "(1)",
      "type": "fill",
-     "text": "《画》：远看山有色，[0]。",
+     "score": 6,
+     "blank": "paren",
+     "text": "{在括号里填上合适的量词|zài kuò hào lǐ tián shàng hé shì de liàng cí}。\n{一|yí}[0]{雪人|xuě rén}　{一|yí}[1]{小桥|xiǎo qiáo}　{一|yì}[2]{小河|xiǎo hé}",
      "answers": [
       [
-       "近听水无声"
+       "个"
+      ],
+      [
+       "座"
+      ],
+      [
+       "条"
       ]
      ],
-     "score": 3,
-     "explanation": "《画》原句：远看山有色，近听水无声。"
+     "explanation": "一个雪人，一座小桥，一条小河。每空 2 分。"
     },
     {
      "id": "5-2",
+     "no": 5,
+     "sub": "(2)",
      "type": "fill",
-     "text": "《咏鹅》：鹅，鹅，鹅，[0]。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{读句子|dú jù zi}，{写出加点字的反义词|xiě chū jiā diǎn zì de fǎn yì cí}。\n{河里的鸭子|hé lǐ de yā zi}{多}，{树上的小鸟|shù shàng de xiǎo niǎo}[0]。\n{雪人在小桥|xuě rén zài xiǎo qiáo}{前}{面|miàn}，{大树在小桥|dà shù zài xiǎo qiáo}[1]{面|miàn}。",
      "answers": [
       [
-       "曲项向天歌"
-      ]
-     ],
-     "score": 3,
-     "explanation": "《咏鹅》第一句：鹅，鹅，鹅，曲项向天歌。"
-    },
-    {
-     "id": "5-3",
-     "type": "fill",
-     "text": "《升国旗》：国歌声中，[0]；迎风飘扬，多么美丽。",
-     "answers": [
+       "少"
+      ],
       [
-       "徐徐升起"
+       "后"
       ]
      ],
-     "score": 3,
-     "explanation": "课文原句：国歌声中，徐徐升起。"
-    },
-    {
-     "id": "5-4",
-     "type": "fill",
-     "text": "种瓜得瓜，[0]。",
-     "answers": [
-      [
-       "种豆得豆"
-      ]
-     ],
-     "score": 3,
-     "explanation": "名言：种瓜得瓜，种豆得豆。"
-    },
-    {
-     "id": "5-5",
-     "type": "fill",
-     "text": "《影子》：影子常常陪着我，它是我的[0]。",
-     "answers": [
-      [
-       "好朋友"
-      ]
-     ],
-     "score": 3,
-     "explanation": "课文原句：它是我的好朋友。"
-    },
-    {
-     "id": "5-6",
-     "type": "fill",
-     "text": "《两只羊》：桥东走来一只羊，桥西走来一只羊，一起走到[0]。",
-     "answers": [
-      [
-       "小桥上"
-      ]
-     ],
-     "score": 3,
-     "explanation": "儿歌原句：一起走到小桥上。"
+     "explanation": "“多”的反义词是“少”，“前”的反义词是“后”。每空 2 分。"
     }
    ]
   },
   {
-   "title": "六、课内阅读：秋天",
-   "passage": "天气凉了，树叶黄了，一片片叶子从树上落下来。\n天空那么蓝，那么高。一群大雁往南飞，一会儿排成个“人”字，一会儿排成个“一”字。\n啊！秋天来了！",
+   "title": "六、{照样子|zhào yàng zi}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
      "id": "6-1",
-     "type": "choice",
-     "prompt": "秋天到了，树叶变成了什么颜色？",
-     "options": [
-      "绿色",
-      "白色",
-      "黄色",
-      "蓝色"
-     ],
-     "answer": "黄色",
-     "score": 3,
-     "explanation": "课文说：天气凉了，树叶黄了。"
+     "no": 6,
+     "sub": "(1)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{小猫喜欢吃鱼|xiǎo māo xǐ huan chī yú}。\n____{喜欢|xǐ huan}____。",
+     "reference": "示例：小狗喜欢啃骨头。／我喜欢读书。",
+     "points": [
+      "写出“谁”1.5 分",
+      "写出喜欢做什么 1.5 分",
+      "句子通顺、末尾有句号 1 分"
+     ]
     },
     {
      "id": "6-2",
-     "type": "choice",
-     "prompt": "课文里的大雁往哪儿飞？",
-     "options": [
-      "往南飞",
-      "往北飞",
-      "往东飞",
-      "往西飞"
-     ],
-     "answer": "往南飞",
-     "score": 3,
-     "explanation": "课文说：一群大雁往南飞。"
-    },
-    {
-     "id": "6-3",
-     "type": "choice",
-     "prompt": "“一片片叶子从树上落下来”，说明了什么？",
-     "options": [
-      "只落下了一片叶子",
-      "落下的叶子很多",
-      "叶子往天上飞",
-      "树叶还是绿的"
-     ],
-     "answer": "落下的叶子很多",
-     "score": 3,
-     "explanation": "“一片片”是说一片接着一片，落下的叶子很多。"
-    },
-    {
-     "id": "6-4",
-     "type": "choice",
-     "prompt": "读“啊！秋天来了！”这句话，要用什么样的语气？",
-     "options": [
-      "伤心的语气",
-      "生气的语气",
-      "害怕的语气",
-      "惊喜、赞美的语气"
-     ],
-     "answer": "惊喜、赞美的语气",
-     "score": 3,
-     "explanation": "句子用了叹号，表达看到秋天来了的惊喜和喜爱。"
+     "no": 6,
+     "sub": "(2)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{小狗高高兴兴地跑过来|xiǎo gǒu gāo gāo xìng xìng de pǎo guò lái}。\n____{高高兴兴地|gāo gāo xìng xìng de}____。",
+     "reference": "示例：我们高高兴兴地去上学。",
+     "points": [
+      "写出“谁”1.5 分",
+      "写出做什么 1.5 分",
+      "句子通顺 1 分"
+     ]
     }
    ]
   },
   {
-   "title": "七、课外阅读：一把大红伞",
-   "passage": "一把大红伞\n下雨了，小熊打着一把大红伞去上学。\n走到半路，小熊看见小兔站在大树下，身上湿湿的，冷得直发抖。原来，小兔忘了带伞。\n小熊跑过去说：“小兔，快到我的伞下来！”\n两个好朋友在一把伞下，高高兴兴地走进了学校。",
+   "title": "七、{根据所学内容填空|gēn jù suǒ xué nèi róng tián kòng}",
    "items": [
     {
      "id": "7-1",
-     "type": "choice",
-     "prompt": "小熊打着什么去上学？",
-     "options": [
-      "一顶草帽",
-      "一把大红伞",
-      "一把小花伞",
-      "一件雨衣"
-     ],
-     "answer": "一把大红伞",
+     "no": 7,
+     "sub": "(1)",
+     "type": "fill",
      "score": 3,
-     "explanation": "短文第一句：小熊打着一把大红伞去上学。"
+     "blank": "grid",
+     "text": "{影子在左|yǐng zi zài zuǒ}，{影子在|yǐng zi zài}[0|yòu]，{影子常常陪着我|yǐng zi cháng cháng péi zhe wǒ}，{它是我的|tā shì wǒ de}[1|hǎo]{朋|péng}[2|yǒu]。",
+     "answers": [
+      [
+       "右"
+      ],
+      [
+       "好"
+      ],
+      [
+       "友"
+      ]
+     ],
+     "explanation": "《影子》第二小节。"
     },
     {
      "id": "7-2",
-     "type": "choice",
-     "prompt": "小兔的身上为什么湿湿的？",
-     "options": [
-      "掉进了小河里",
-      "刚刚洗了澡",
-      "忘了带伞",
-      "在玩水"
-     ],
-     "answer": "忘了带伞",
+     "no": 7,
+     "sub": "(2)",
+     "type": "fill",
      "score": 3,
-     "explanation": "短文说：原来，小兔忘了带伞。"
+     "blank": "grid",
+     "text": "{桥|qiáo}[0|dōng]{走来一只羊|zǒu lái yì zhī yáng}，{桥|qiáo}[1|xī]{走来一只羊|zǒu lái yì zhī yáng}，{一起走到小桥|yì qǐ zǒu dào xiǎo qiáo}[2|shàng]。",
+     "answers": [
+      [
+       "东"
+      ],
+      [
+       "西"
+      ],
+      [
+       "上"
+      ]
+     ],
+     "explanation": "《两只羊》。"
     },
     {
      "id": "7-3",
-     "type": "choice",
-     "prompt": "最后，小熊和小兔怎么样了？",
-     "options": [
-      "都淋湿了",
-      "在树下躲雨",
-      "一起回家了",
-      "高高兴兴地走进了学校"
-     ],
-     "answer": "高高兴兴地走进了学校",
+     "no": 7,
+     "sub": "(3)",
+     "type": "fill",
      "score": 3,
-     "explanation": "短文最后一句：两个好朋友高高兴兴地走进了学校。"
+     "blank": "grid",
+     "text": "{天气凉了|tiān qì liáng le}，{树|shù}[0|yè]{黄了|huáng le}，{一片片叶子从树|yí piàn piàn yè zi cóng shù}[1|shàng]{落|luò}[2|xià]{来|lái}。",
+     "answers": [
+      [
+       "叶"
+      ],
+      [
+       "上"
+      ],
+      [
+       "下"
+      ]
+     ],
+     "explanation": "《秋天》第一段。"
     },
     {
      "id": "7-4",
-     "type": "short",
-     "prompt": "你觉得小熊是一个怎样的孩子？说一说为什么。",
-     "reference": "小熊是一个关心朋友、乐于助人的孩子，因为他看见小兔没带伞，就请小兔到自己的伞下来。",
-     "points": [
-      "说出小熊关心朋友、乐于助人",
-      "说出原因：请没带伞的小兔一起打伞"
+     "no": 7,
+     "sub": "(4)",
+     "type": "fill",
+     "score": 3,
+     "blank": "grid",
+     "text": "{谷穗|gǔ suì}[0|wān]{弯|wān}，{他鞠着躬说|tā jū zhe gōng shuō}：“{我是|wǒ shì}[1|qiū][2|tiān]。”",
+     "answers": [
+      [
+       "弯"
+      ],
+      [
+       "秋"
+      ],
+      [
+       "天"
+      ]
      ],
-     "score": 7
+     "explanation": "《四季》第三小节。"
     }
    ]
   },
   {
-   "title": "八、判断对错",
+   "title": "八、{口语交际|kǒu yǔ jiāo jì}：{用多大的声音|yòng duō dà de shēng yīn}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
-     "id": "8-1",
-     "type": "judge",
-     "prompt": "《四季》中，谷穗弯弯，他鞠着躬说：“我是秋天。”",
-     "answer": true,
-     "score": 2,
-     "explanation": "这是课文原句。"
+     "id": "8",
+     "no": 8,
+     "type": "short",
+     "score": 6,
+     "lines": 3,
+     "prompt": "{在图书角|zài tú shū jiǎo}，{你想请同学把一本书借给你看看|nǐ xiǎng qǐng tóng xué bǎ yì běn shū jiè gěi nǐ kàn kan}。{你会用多大的声音|nǐ huì yòng duō dà de shēng yīn}？{会怎么说|huì zěn me shuō}？",
+     "reference": "示例：我会小声说：“请问，这本书能借给我看看吗？谢谢你！”",
+     "points": [
+      "说出要小声说 2 分",
+      "用上“请”“谢谢”等礼貌用语 2 分",
+      "说清楚想借什么 2 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "九、{读短文|dú duǎn wén}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{找手套|zhǎo shǒu tào}",
+   "passage": "{下雪了|xià xuě le}，{哥哥和妹妹在院子里堆雪人|gē ge hé mèi mei zài yuàn zi lǐ duī xuě rén}。\n{雪人堆好了|xuě rén duī hǎo le}，{妹妹一看|mèi mei yí kàn}，{自己的一只红手套不见了|zì jǐ de yì zhī hóng shǒu tào bú jiàn le}。{她急得快要哭了|tā jí de kuài yào kū le}。\n{小狗跑过来|xiǎo gǒu pǎo guò lái}，{在雪地里闻闻这儿|zài xuě dì lǐ wén wén zhè r}，{闻闻那儿|wén wén nà r}，{用爪子刨开一堆雪|yòng zhuǎ zi páo kāi yì duī xuě}，{叼出了那只红手套|diāo chū le nà zhī hóng shǒu tào}。\n{妹妹抱着小狗说|mèi mei bào zhe xiǎo gǒu shuō}：“{谢谢你|xiè xie nǐ}，{你真是我的好朋友|nǐ zhēn shì wǒ de hǎo péng you}！”",
+   "items": [
+    {
+     "id": "9-1",
+     "no": 9,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 3,
+     "prompt": "{哥哥和妹妹在院子里做什么|gē ge hé mèi mei zài yuàn zi lǐ zuò shén me}？（　　）",
+     "options": [
+      "{打雪仗|dǎ xuě zhàng}",
+      "{堆雪人|duī xuě rén}",
+      "{滑冰|huá bīng}"
+     ],
+     "answer": "{堆雪人|duī xuě rén}",
+     "explanation": "短文第一句：哥哥和妹妹在院子里堆雪人。"
     },
     {
-     "id": "8-2",
-     "type": "judge",
-     "prompt": "《小白兔》里说，小白兔耳朵短，尾巴长。",
-     "answer": false,
+     "id": "9-2",
+     "no": 9,
+     "sub": "(2)",
+     "type": "fill",
      "score": 2,
-     "explanation": "儿歌说的是：耳朵长，尾巴小。"
+     "blank": "paren",
+     "text": "{妹妹丢了一只|mèi mei diū le yì zhī}[0]，{是|shì}[1]{帮她找到的|bāng tā zhǎo dào de}。（{用短文里的词填空|yòng duǎn wén lǐ de cí tián kòng}）",
+     "answers": [
+      [
+       "红手套",
+       "手套"
+      ],
+      [
+       "小狗"
+      ]
+     ],
+     "explanation": "见短文第二、三段。"
     },
     {
-     "id": "8-3",
-     "type": "judge",
-     "prompt": "《江南》里，鱼儿在莲叶的东、西、南、北游来游去。",
-     "answer": true,
-     "score": 2,
-     "explanation": "课文写了：鱼戏莲叶东，鱼戏莲叶西，鱼戏莲叶南，鱼戏莲叶北。"
-    },
+     "id": "9-3",
+     "no": 9,
+     "sub": "(3)",
+     "type": "short",
+     "score": 4,
+     "lines": 2,
+     "prompt": "{小狗是怎样找到手套的|xiǎo gǒu shì zěn yàng zhǎo dào shǒu tào de}？（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "小狗在雪地里闻闻这儿，闻闻那儿，用爪子刨开一堆雪，叼出了红手套。",
+     "points": [
+      "说出小狗在雪地里到处闻 2 分",
+      "说出刨开雪、叼出手套 2 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "十、{看图|kàn tú}，{根据提示补全下面的一段话|gēn jù tí shì bǔ quán xià miàn de yí duàn huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+   "items": [
     {
-     "id": "8-4",
-     "type": "judge",
-     "prompt": "《两件宝》里的“两件宝”是双手和双脚。",
-     "answer": false,
-     "score": 2,
-     "explanation": "课文说：人有两件宝，双手和大脑。"
+     "id": "10",
+     "no": 10,
+     "type": "short",
+     "score": 10,
+     "lines": 4,
+     "prompt": "❄️　🏫　👦👧⛄\n{下课了|xià kè le}，{外面下着大雪|wài miàn xià zhe dà xuě}。____{和|hé}____{在操场上|zài cāo chǎng shàng}____。{雪人有|xuě rén yǒu}____{的眼睛|de yǎn jing}，____{的鼻子|de bí zi}。{他们觉得|tā men jué de}____。",
+     "reference": "示例：下课了，外面下着大雪。小明和小红在操场上堆雪人。雪人有黑黑的眼睛，红红的鼻子。他们觉得开心极了。",
+     "points": [
+      "写出是谁 2 分",
+      "写出在干什么 2 分",
+      "写出雪人的样子 4 分（眼睛、鼻子各 2 分）",
+      "写出心情、句子通顺 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "期末卷范围：全册（我上学了、识字、汉语拼音、各单元课文和语文园地日积月累）。",
-   "课内阅读《秋天》原文照录 NAS 课文原文（课文排版的折行已连成整句）。",
-   "古诗、名言和数字诗取自知识点汇总“全册必背”，与仓库题库 sites/chinese/banks/g1t1-poetry.json 一致。",
-   "课外阅读《一把大红伞》为自编短文。"
+   "期末卷范围：全册。版式照期末卷一（NAS 一上期末样卷）：题目和短文全部注音，看图写字、看拼音写词语、课文填空用田字格，有连线题、看图题和看图补全一段话。",
+   "保留旧卷知识点：大雁、枫叶、月牙、三拼音节、ü 两点；水果、小鸟、田地、木头、火山、人口；种瓜得瓜、《画》、《咏鹅》、《升国旗》、《影子》、《两只羊》、《秋天》、《四季》。",
+   "课文填空、连线中的课文句子与 NAS 课文原文逐字一致；《画》《咏鹅》、名言“种瓜得瓜，种豆得豆”不在课文原文里，沿用旧卷写法（知识点汇总）。",
+   "课外阅读《找手套》、看图写话（课间操场堆雪人）为自编。拼音由 pypinyin 生成后人工核对了多音字（种、得、还、着、只、这儿/那儿、爪子、曲项）。"
   ],
   "sources": [
-   "统编版语文一年级上册教材",
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
+   "统编版语文一年级上册教材",
    "题目全部自编"
   ]
  }

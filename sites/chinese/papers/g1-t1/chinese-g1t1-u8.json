@@ -7,342 +7,376 @@
  "unit": 8,
  "unitName": "阅读：比尾巴 乌鸦喝水 雨点儿",
  "title": "一年级上册 第八单元 测试卷",
+ "layout": "exam",
  "minutes": 35,
  "total": 100,
  "sections": [
   {
-   "title": "一、看拼音，写字",
-   "instruction": "读拼音，把字写在括号里。",
+   "title": "一、{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}",
    "items": [
     {
-     "id": "1-1",
+     "id": "1",
+     "no": 1,
      "type": "fill",
-     "text": "píng kǒu 瓶[0]",
+     "score": 16,
+     "blank": "grid",
+     "text": "[0|wěi ba]　[1|cháng duǎn]　[2|shí zǐ]　[3|huā cǎo]\n[4|dà yǔ]　[5|chū lái]　[6|bàn kōng]　[7|bù jiǔ]",
      "answers": [
       [
-       "口"
+       "尾巴"
+      ],
+      [
+       "长短"
+      ],
+      [
+       "石子"
+      ],
+      [
+       "花草"
+      ],
+      [
+       "大雨"
+      ],
+      [
+       "出来"
+      ],
+      [
+       "半空"
+      ],
+      [
+       "不久"
       ]
      ],
-     "score": 4,
-     "explanation": "“瓶口”的“口”读 kǒu。"
+     "explanation": "每个词 2 分，一个字 1 分。“巴”最后一笔是竖弯钩；“长”和“短”意思相反。"
+    }
+   ]
+  },
+  {
+   "title": "二、{给加点字选择正确的读音|gěi jiā diǎn zì xuǎn zé zhèng què de dú yīn}",
+   "items": [
+    {
+     "id": "2-1",
+     "no": 2,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{猴子的尾巴|hóu zi de wěi ba}{长}",
+     "options": [
+      "cháng",
+      "zhǎng"
+     ],
+     "answer": "cháng",
+     "explanation": "说尾巴不短，“长”读 cháng。"
     },
     {
-     "id": "1-2",
+     "id": "2-2",
+     "no": 2,
+     "sub": "(2)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{开出了红的花|kāi chū le hóng de huā}，{长}{出了绿的草|chū le lǜ de cǎo}",
+     "options": [
+      "cháng",
+      "zhǎng"
+     ],
+     "answer": "zhǎng",
+     "explanation": "“长出”是生长出来，读 zhǎng。"
+    },
+    {
+     "id": "2-3",
+     "no": 2,
+     "sub": "(3)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{乌鸦喝不|wū yā hē bù}{着}{水|shuǐ}",
+     "options": [
+      "zhe",
+      "zháo"
+     ],
+     "answer": "zháo",
+     "explanation": "“喝不着”的“着”读 zháo。"
+    },
+    {
+     "id": "2-4",
+     "no": 2,
+     "sub": "(4)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{数}{不清的雨点儿|bù qīng de yǔ diǎn r}",
+     "options": [
+      "shù",
+      "shǔ"
+     ],
+     "answer": "shǔ",
+     "explanation": "“数不清”是数也数不过来，读第三声 shǔ。"
+    }
+   ]
+  },
+  {
+   "title": "三、{看图|kàn tú}，{连一连|lián yì lián}",
+   "items": [
+    {
+     "id": "3",
+     "no": 3,
+     "type": "match",
+     "score": 12,
+     "prompt": "{谁的尾巴什么样|shuí de wěi ba shén me yàng}？{连一连|lián yì lián}。",
+     "left": [
+      "🐒 {猴子的尾巴|hóu zi de wěi ba}",
+      "🐰 {兔子的尾巴|tù zi de wěi ba}",
+      "🐿️ {松鼠的尾巴|sōng shǔ de wěi ba}",
+      "🐓 {公鸡的尾巴|gōng jī de wěi ba}",
+      "🦆 {鸭子的尾巴|yā zi de wěi ba}",
+      "🦚 {孔雀的尾巴|kǒng què de wěi ba}"
+     ],
+     "right": [
+      "{弯|wān}",
+      "{长|cháng}",
+      "{最好看|zuì hǎo kàn}",
+      "{短|duǎn}",
+      "{扁|biǎn}",
+      "{好像一把伞|hǎo xiàng yì bǎ sǎn}"
+     ],
+     "answer": [
+      "{长|cháng}",
+      "{短|duǎn}",
+      "{好像一把伞|hǎo xiàng yì bǎ sǎn}",
+      "{弯|wān}",
+      "{扁|biǎn}",
+      "{最好看|zuì hǎo kàn}"
+     ],
+     "explanation": "《比尾巴》：猴子的尾巴长，兔子的尾巴短，松鼠的尾巴好像一把伞；公鸡的尾巴弯，鸭子的尾巴扁，孔雀的尾巴最好看。每条线 2 分。"
+    }
+   ]
+  },
+  {
+   "title": "四、{看图完成练习|kàn tú wán chéng liàn xí}",
+   "items": [
+    {
+     "id": "4-1",
+     "no": 4,
+     "sub": "(1)",
      "type": "fill",
-     "text": "hē shuǐ 喝[0]",
+     "score": 6,
+     "blank": "paren",
+     "text": "{在括号里填上合适的量词|zài kuò hào lǐ tián shàng hé shì de liàng cí}。\n🐦 {一|yì}[0]{乌鸦|wū yā}　{一|yí}[1]{瓶子|píng zi}　☂️ {一|yì}[2]{伞|sǎn}",
      "answers": [
       [
-       "水"
+       "只"
+      ],
+      [
+       "个"
+      ],
+      [
+       "把"
       ]
      ],
-     "score": 4,
-     "explanation": "“喝水”的“水”读 shuǐ。"
+     "explanation": "一只乌鸦，一个瓶子（课文“乌鸦看见一个瓶子”），一把伞（课文“好像一把伞”）。每空 2 分。"
     },
     {
-     "id": "1-3",
+     "id": "4-2",
+     "no": 4,
+     "sub": "(2)",
      "type": "fill",
-     "text": "dà yǔ diǎnr [0]雨点儿",
+     "score": 4,
+     "blank": "grid",
+     "text": "{读句子|dú jù zi}，{写出加点字的反义词|xiě chū jiā diǎn zì de fǎn yì cí}。\n{瓶子里水不|píng zi lǐ shuǐ bù}{多}，{乌鸦喝了一口|wū yā hē le yì kǒu}，{水更|shuǐ gèng}[0]{了|le}。\n{大}{雨点儿问|yǔ diǎn r wèn}[1]{雨点儿|yǔ diǎn r}：“{你要到哪里去|nǐ yào dào nǎ lǐ qù}？”",
      "answers": [
       [
-       "大"
-      ]
-     ],
-     "score": 4,
-     "explanation": "“大雨点儿”的“大”读 dà。"
-    },
-    {
-     "id": "1-4",
-     "type": "fill",
-     "text": "xiǎo shí zǐ [0]石子",
-     "answers": [
+       "少"
+      ],
       [
        "小"
       ]
      ],
-     "score": 4,
-     "explanation": "“小石子”的“小”读 xiǎo。"
-    },
-    {
-     "id": "1-5",
-     "type": "fill",
-     "text": "wěi ba cháng 尾巴[0]",
-     "answers": [
-      [
-       "长"
-      ]
-     ],
-     "score": 4,
-     "explanation": "“猴子的尾巴长”，“长”读 cháng。"
+     "explanation": "“多”的反义词是“少”，“大”的反义词是“小”。每空 2 分。"
     }
    ]
   },
   {
-   "title": "二、选一选",
+   "title": "五、{照样子|zhào yàng zi}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
-     "id": "2-1",
-     "type": "choice",
-     "prompt": "和“长”意思相反的字是哪一个？",
-     "options": [
-      "短",
-      "扁",
-      "弯",
-      "大"
-     ],
-     "answer": "短",
-     "score": 4,
-     "explanation": "猴子的尾巴长，兔子的尾巴短，“长”和“短”相反。"
+     "id": "5-1",
+     "no": 5,
+     "sub": "(1)",
+     "type": "short",
+     "score": 6,
+     "lines": 1,
+     "prompt": "{例|lì}：{花更红了|huā gèng hóng le}，{草更绿了|cǎo gèng lǜ le}。\n{下过雨|xià guò yǔ}，{天更|tiān gèng}____{了|le}，{树更|shù gèng}____{了|le}。",
+     "reference": "示例：下过雨，天更蓝了，树更绿了。",
+     "points": [
+      "两个空都填了合适的词，各 2 分",
+      "句子通顺 2 分"
+     ]
     },
     {
-     "id": "2-2",
-     "type": "choice",
-     "prompt": "一（  ）乌鸦",
-     "options": [
-      "条",
-      "本",
-      "朵",
-      "只"
-     ],
-     "answer": "只",
-     "score": 4,
-     "explanation": "乌鸦是鸟，用“只”：一只乌鸦。"
-    },
-    {
-     "id": "2-3",
-     "type": "choice",
-     "prompt": "一（  ）瓶子",
-     "options": [
-      "头",
-      "本",
-      "个",
-      "条"
-     ],
-     "answer": "个",
-     "score": 4,
-     "explanation": "课文说“一个瓶子”。"
-    },
-    {
-     "id": "2-4",
-     "type": "choice",
-     "prompt": "《比尾巴》：谁的尾巴好像一把伞？",
-     "options": [
-      "孔雀",
-      "松鼠",
-      "猴子",
-      "兔子"
-     ],
-     "answer": "松鼠",
-     "score": 4,
-     "explanation": "课文说：松鼠的尾巴好像一把伞。"
-    },
-    {
-     "id": "2-5",
-     "type": "choice",
-     "prompt": "《比尾巴》：谁的尾巴最好看？",
-     "options": [
-      "孔雀",
-      "公鸡",
-      "鸭子",
-      "松鼠"
-     ],
-     "answer": "孔雀",
-     "score": 4,
-     "explanation": "课文说：孔雀的尾巴最好看。"
+     "id": "5-2",
+     "no": 5,
+     "sub": "(2)",
+     "type": "short",
+     "score": 6,
+     "lines": 1,
+     "prompt": "{例|lì}：{谁的尾巴长|shuí de wěi ba cháng}？\n{用|yòng}“{谁的|shuí de}……？”{问一个问题|wèn yí gè wèn tí}，{句子末尾加上问号|jù zi mò wěi jiā shàng wèn hào}。",
+     "reference": "示例：谁的耳朵长？/ 谁的鼻子长？",
+     "points": [
+      "用上“谁的……”问一个合理的问题 4 分",
+      "句末用问号 2 分"
+     ]
     }
    ]
   },
   {
-   "title": "三、背一背，填一填",
+   "title": "六、{根据课文内容填空|gēn jù kè wén nèi róng tián kòng}",
    "items": [
     {
-     "id": "3-1",
+     "id": "6-1",
+     "no": 6,
+     "sub": "(1)",
      "type": "fill",
-     "text": "《比尾巴》：猴子的尾巴[0]。兔子的尾巴[1]。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{数不清的雨点儿|shǔ bù qīng de yǔ diǎn r}，{从|cóng}[0|yún]{彩里飘落|cǎi lǐ piāo luò}[1|xià]{来|lái}。",
      "answers": [
       [
-       "长"
+       "云"
       ],
       [
-       "短"
+       "下"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：猴子的尾巴长。兔子的尾巴短。"
+     "explanation": "《雨点儿》（金波）。"
     },
     {
-     "id": "3-2",
+     "id": "6-2",
+     "no": 6,
+     "sub": "(2)",
      "type": "fill",
-     "text": "《比尾巴》：公鸡的尾巴[0]。鸭子的尾巴[1]。",
+     "score": 8,
+     "blank": "grid",
+     "text": "{不久|bù jiǔ}，{有|yǒu}[0|huā]{有|yǒu}[1|cǎo]{的地方|de dì fang}，{花更|huā gèng}[2|hóng]{了|le}，{草更绿了|cǎo gèng lǜ le}。{没有花没有草的地方|méi yǒu huā méi yǒu cǎo de dì fang}，{开|kāi}[3|chū]{了红的花|le hóng de huā}，{长出了绿的草|zhǎng chū le lǜ de cǎo}。",
      "answers": [
       [
-       "弯"
+       "花"
       ],
       [
-       "扁"
-      ]
-     ],
-     "score": 4,
-     "explanation": "课文原句：公鸡的尾巴弯。鸭子的尾巴扁。"
-    },
-    {
-     "id": "3-3",
-     "type": "fill",
-     "text": "给句子加上标点：谁的尾巴长[0]",
-     "answers": [
-      [
-       "？",
-       "?"
-      ]
-     ],
-     "score": 4,
-     "explanation": "这是在问别人，句末用问号“？”。"
-    },
-    {
-     "id": "3-4",
-     "type": "fill",
-     "text": "《雨点儿》：不久，有花有草的地方，花更[0]了，草更[1]了。",
-     "answers": [
+       "草"
+      ],
       [
        "红"
       ],
       [
-       "绿"
+       "出"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：花更红了，草更绿了。"
+     "explanation": "《雨点儿》（金波）。"
     },
     {
-     "id": "3-5",
+     "id": "6-3",
+     "no": 6,
+     "sub": "(3)",
      "type": "fill",
-     "text": "《雨点儿》：数不清的雨点儿，从[0]里飘落下来。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{谁的尾巴弯|shuí de wěi ba wān}？{谁的尾巴扁|shuí de wěi ba biǎn}？{谁的尾巴|shuí de wěi ba}[0|zuì][1|hǎo]{看|kàn}？",
      "answers": [
       [
-       "云彩"
+       "最"
+      ],
+      [
+       "好"
       ]
      ],
-     "score": 4,
-     "explanation": "课文第一句：数不清的雨点儿，从云彩里飘落下来。"
+     "explanation": "《比尾巴》（程宏明）。"
     }
    ]
   },
   {
-   "title": "四、读课文《乌鸦喝水》，答一答",
-   "passage": "一只乌鸦口渴了，到处找水喝。乌鸦看见一个瓶子，瓶子里有水。但是，瓶子里水不多，瓶口又小，乌鸦喝不着水。怎么办呢？\n乌鸦看见旁边有许多小石子，想出办法来了。\n乌鸦把小石子一颗一颗地放进瓶子里，瓶子里的水渐渐升高，乌鸦就喝着水了。",
+   "title": "七、{读课文选段|dú kè wén xuǎn duàn}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{乌鸦喝水|wū yā hē shuǐ}",
+   "passage": "{一只乌鸦口渴了|yì zhī wū yā kǒu kě le}，{到处找水喝|dào chù zhǎo shuǐ hē}。{乌鸦看见一个瓶子|wū yā kàn jiàn yí gè píng zi}，{瓶子里有水|píng zi lǐ yǒu shuǐ}。{但是|dàn shì}，{瓶子里水不多|píng zi lǐ shuǐ bù duō}，{瓶口又小|píng kǒu yòu xiǎo}，{乌鸦喝不着水|wū yā hē bù zháo shuǐ}。{怎么办呢|zěn me bàn ne}？\n{乌鸦看见旁边有许多小石子|wū yā kàn jiàn páng biān yǒu xǔ duō xiǎo shí zǐ}，{想出办法来了|xiǎng chū bàn fǎ lái le}。\n{乌鸦把小石子一颗一颗地放进瓶子里|wū yā bǎ xiǎo shí zǐ yì kē yì kē de fàng jìn píng zi lǐ}，{瓶子里的水渐渐升高|píng zi lǐ de shuǐ jiàn jiàn shēng gāo}，{乌鸦就喝着水了|wū yā jiù hē zháo shuǐ le}。",
    "items": [
     {
-     "id": "4-1",
-     "type": "choice",
-     "prompt": "乌鸦为什么喝不着水？",
-     "options": [
-      "瓶子里没有水",
-      "乌鸦不渴",
-      "瓶子被盖住了",
-      "瓶子里水不多，瓶口又小"
-     ],
-     "answer": "瓶子里水不多，瓶口又小",
+     "id": "7-1",
+     "no": 7,
+     "sub": "(1)",
+     "type": "fill",
      "score": 4,
-     "explanation": "课文说：瓶子里水不多，瓶口又小，乌鸦喝不着水。"
+     "blank": "paren",
+     "text": "{乌鸦喝不着水|wū yā hē bù zháo shuǐ}，{是因为瓶子里水|shì yīn wèi píng zi lǐ shuǐ}[0]，{瓶口|píng kǒu}[1]。（{用选段里的词填空|yòng xuǎn duàn lǐ de cí tián kòng}）",
+     "answers": [
+      [
+       "不多"
+      ],
+      [
+       "又小",
+       "小"
+      ]
+     ],
+     "explanation": "见选段第一段：瓶子里水不多，瓶口又小。每空 2 分。"
     },
     {
-     "id": "4-2",
-     "type": "choice",
-     "prompt": "乌鸦想出了什么办法？",
-     "options": [
-      "用吸管喝水",
-      "飞去找别的水",
-      "把小石子一颗一颗地放进瓶子里",
-      "把瓶子推倒"
-     ],
-     "answer": "把小石子一颗一颗地放进瓶子里",
-     "score": 4,
-     "explanation": "乌鸦把小石子一颗一颗地放进瓶子里。"
-    },
-    {
-     "id": "4-3",
-     "type": "choice",
-     "prompt": "小石子放进瓶子后，瓶子里的水怎么样了？",
-     "options": [
-      "变脏了",
-      "渐渐升高",
-      "渐渐变少",
-      "一下子没了"
-     ],
-     "answer": "渐渐升高",
-     "score": 4,
-     "explanation": "课文说：瓶子里的水渐渐升高，乌鸦就喝着水了。"
-    },
-    {
-     "id": "4-4",
-     "type": "choice",
-     "prompt": "这个故事告诉我们什么？",
-     "options": [
-      "遇到困难要动脑筋想办法",
-      "口渴了就要哭",
-      "瓶子里的水不能喝",
-      "乌鸦喜欢石子"
-     ],
-     "answer": "遇到困难要动脑筋想办法",
-     "score": 4,
-     "explanation": "乌鸦遇到难题没有放弃，动脑筋想出了好办法。"
-    },
-    {
-     "id": "4-5",
+     "id": "7-2",
+     "no": 7,
+     "sub": "(2)",
      "type": "short",
-     "prompt": "你觉得这只乌鸦怎么样？用一两句话说一说。",
+     "score": 6,
+     "lines": 2,
+     "prompt": "{乌鸦想出了什么办法|wū yā xiǎng chū le shén me bàn fǎ}？{用选段里的话回答|yòng xuǎn duàn lǐ de huà huí dá}。",
+     "reference": "乌鸦把小石子一颗一颗地放进瓶子里，瓶子里的水渐渐升高，乌鸦就喝着水了。",
+     "points": [
+      "答出“把小石子一颗一颗地放进瓶子里”4 分",
+      "答出“水渐渐升高”2 分"
+     ]
+    },
+    {
+     "id": "7-3",
+     "no": 7,
+     "sub": "(3)",
+     "type": "short",
+     "score": 6,
+     "lines": 2,
+     "prompt": "{你觉得这只乌鸦怎么样|nǐ jué de zhè zhī wū yā zěn me yàng}？{说说理由|shuō shuo lǐ yóu}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
      "reference": "这只乌鸦很聪明，遇到困难会动脑筋想办法。",
      "points": [
-      "说出乌鸦聪明、会想办法"
-     ],
-     "score": 8
+      "说出乌鸦聪明 3 分",
+      "说出它遇到困难会想办法 3 分"
+     ]
     }
    ]
   },
   {
-   "title": "五、判断对错",
+   "title": "八、{看图|kàn tú}，{根据提示补全下面的一段话|gēn jù tí shì bǔ quán xià miàn de yí duàn huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
-     "id": "5-1",
-     "type": "judge",
-     "prompt": "《雨点儿》中，大雨点儿要去没有花没有草的地方。",
-     "answer": true,
-     "score": 4,
-     "explanation": "大雨点儿说：“我要去没有花没有草的地方。”"
-    },
-    {
-     "id": "5-2",
-     "type": "judge",
-     "prompt": "《雨点儿》中，小雨点儿要去没有花没有草的地方。",
-     "answer": false,
-     "score": 4,
-     "explanation": "小雨点儿要去有花有草的地方。"
-    },
-    {
-     "id": "5-3",
-     "type": "judge",
-     "prompt": "鸭子的尾巴是弯的。",
-     "answer": false,
-     "score": 4,
-     "explanation": "公鸡的尾巴弯，鸭子的尾巴扁。"
-    },
-    {
-     "id": "5-4",
-     "type": "judge",
-     "prompt": "“兔子的尾巴短”句末用句号。",
-     "answer": true,
-     "score": 4,
-     "explanation": "这句话是把事情说清楚，用句号。"
+     "id": "8",
+     "no": 8,
+     "type": "short",
+     "score": 10,
+     "lines": 4,
+     "prompt": "🌧️　☂️👧🏻　🌷🌱\n{下雨了|xià yǔ le}，{小红打着|xiǎo hóng dǎ zhe}____{来到|lái dào}____。{雨点儿落在|yǔ diǎn r luò zài}____{上|shàng}，____。{小红心里想|xiǎo hóng xīn lǐ xiǎng}：____。",
+     "reference": "示例：下雨了，小红打着雨伞来到花园里。雨点儿落在小花小草上，花更红了，草更绿了。小红心里想：雨点儿真是花草的好朋友！",
+     "points": [
+      "写出打着伞 2 分",
+      "写出地点 2 分",
+      "写出雨点儿落在哪里 2 分",
+      "写出花草的变化 2 分",
+      "写出心里想的话、句子通顺 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "第八单元课文：比尾巴、乌鸦喝水、雨点儿。"
+   "第八单元（阅读）：比尾巴、乌鸦喝水、雨点儿。版式照 NAS 一上期末样卷：题目和选段全部注音，田字格写字，有连线和看图题。",
+   "课文填空、连线和课内选段《乌鸦喝水》与 NAS 课文原文逐字一致；保留旧卷的知识点（口、水、大、小、长的书写，长—短，量词只/个/把，比尾巴，问号，雨点儿，乌鸦想办法）。",
+   "拼音由 pypinyin 生成后人工核对了多音字（长、着、数、地、一）。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

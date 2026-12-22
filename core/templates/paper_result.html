@@ -25,6 +25,9 @@
           {% if it.type == 'choice' %}
             <p class="options">{% for o in it.options %}<span class="{{'picked' if m.given == o}}{{' key' if o == it.answer and not m.right}}">{{"ABCD"[loop.index0]}}. {{o|rich}}</span>{% endfor %}</p>
             {% if m.given is none %}<p class="rp note">没有选</p>{% endif %}
+          {% elif it.type == 'match' %}
+            <ul class="match-marked">{% for l in it.left %}{% set pr = m.pairs[loop.index0] if m.pairs and loop.index0 < m.pairs|length else {} %}
+              <li><span>{{l|rich}}</span> — {% if pr.given %}<span class="picked">{{pr.given|rich}}</span>{% else %}<span class="rp note">没有连</span>{% endif %}{% if pr.right %}<i class="rp ok">✓</i>{% else %}<i class="rp no">✗</i><b class="rp fix">{{it.answer[loop.index0]|rich}}</b>{% endif %}</li>{% endfor %}</ul>
           {% elif it.type == 'judge' %}
             <p class="answer-line">你的判断：<span class="picked">{{'√' if m.given is sameas true else '×' if m.given is sameas false else '（没有判断）'}}</span>{% if not m.right %}<b class="rp fix">应该是 {{'√' if it.answer else '×'}}</b>{% endif %}</p>
           {% elif it.type in ('calc', 'short') %}
@@ -56,7 +59,7 @@
 {% endmacro %}
 {% set busy = attempt.status in ('queued', 'grading') %}
 {% set LETTERS = 'ABCD' %}
-<div class="paper-page marked{{' printing' if printing}}">
+<div class="paper-page marked{{' printing' if printing}}{{' young' if young}}">
   <div class="paper-tools no-print">
     <a class="button secondary" href="{{url_for('paper_page', pid=paper.id)}}">🔁 再做一遍</a>
     <span class="spacer"></span>
@@ -76,19 +79,19 @@
       {% if summary %}<p class="rp summary">{{summary}}</p>{% endif %}
     </header>
     {% if body.layout == 'exam' %}
-    {% set secs, table = exam_sections(body, marks) %}
+    {% set secs, table = exam_sections(body, marks, young) %}
     {% if not busy %}<table class="score-table"><tr><th>题号</th>{% for t in table %}<th>{{t.label}}</th>{% endfor %}<th>总分</th></tr>
       <tr><th>得分</th>{% for t in table %}<td class="rp">{{t.got|string|replace('.0','')}}</td>{% endfor %}<td class="rp">{{(attempt.score|round(1))|string|replace('.0','')}}</td></tr></table>{% endif %}
     {% for sec in secs %}
     <section class="sheet-section exam">
-      {% if sec.group_head %}<h2>{{sec.group_head}}（{{sec.group_score|round(1)|string|replace('.0','')}}分）</h2>{% endif %}
-      {% if sec.group %}<h3>{{sec.title}}（{{sec.score|round(1)|string|replace('.0','')}}分）</h3>{% else %}<h2>{{sec.title}}（{{sec.score|round(1)|string|replace('.0','')}}分）</h2>{% endif %}
+      {% if sec.group_head %}<h2>{{sec.group_head|rich}}（{{sec.group_score|round(1)|string|replace('.0','')}}分）</h2>{% endif %}
+      {% if sec.group %}<h3>{{sec.title|rich}}（{{sec.score|round(1)|string|replace('.0','')}}分）</h3>{% else %}<h2>{{sec.title|rich}}（{{sec.score|round(1)|string|replace('.0','')}}分）</h2>{% endif %}
       {% if sec.instruction %}<p class="instruction">{{sec.instruction|rich}}</p>{% endif %}
-      {% if sec.passage %}<div class="passage">{% if sec.passageTitle %}<p class="passage-title">{{sec.passageTitle}}</p>{% endif %}{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para|rich}}</p>{% endfor %}</div>{% endif %}
-      {% for q in sec.questions %}{% set one = q["items"]|length == 1 and not q.stem %}
+      {% if sec.passage %}<div class="passage">{% if sec.passageTitle %}<p class="passage-title">{{sec.passageTitle|rich}}</p>{% endif %}{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para|rich}}</p>{% endfor %}</div>{% endif %}
+      {% for q in sec.questions %}{% set one = q["items"]|length == 1 and not q.stem and not q.bare %}
       <div class="exq">
-        {% if not one %}<div class="q-head"><b class="no">{{q.no}}. </b>{{(q.stem or '')|rich}} <span class="pts">（{{q.score|round(1)|string|replace('.0','')}}分）</span></div>{% endif %}
-        <ul class="sheet-items exq-items">{% for it in q["items"] %}{{ marked(it, (q.no ~ '. ') if one else (it.sub or ''), one or it.sub, one) }}{% endfor %}</ul>
+        {% if not one and not q.bare %}<div class="q-head"><b class="no">{{q.no}}. </b>{{(q.stem or '')|rich}} <span class="pts">（{{q.score|round(1)|string|replace('.0','')}}分）</span></div>{% endif %}
+        <ul class="sheet-items exq-items">{% for it in q["items"] %}{{ marked(it, (q.no ~ '. ') if one else (it.sub or ''), one or (it.sub and not (q.bare and q["items"]|length == 1)), one) }}{% endfor %}</ul>
       </div>
       {% endfor %}
     </section>

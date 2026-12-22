@@ -7,363 +7,333 @@
  "unit": 4,
  "unitName": "汉语拼音：ai ei ui　ao ou iu　ie üe er　an en in un ün　ang eng ing ong",
  "title": "一年级上册 第四单元 测试卷",
+ "layout": "exam",
  "minutes": 30,
  "total": 100,
  "sections": [
   {
-   "title": "一、认一认，选一选",
+   "title": "一、{看图|kàn tú}，{写出韵母|xiě chū yùn mǔ}，{并标上声调|bìng biāo shàng shēng diào}",
    "items": [
     {
-     "id": "1-1",
-     "type": "choice",
-     "prompt": "下面哪个是复韵母？",
-     "options": [
-      "an",
-      "ang",
-      "a",
-      "ai"
+     "id": "1",
+     "no": 1,
+     "type": "fill",
+     "score": 16,
+     "blank": "paren",
+     "text": "🐱 m[0]　　🐮 n[1]　　🐕 g[2]　　☁️ y[3]\n🍃 y[4]　　🔔 zh[5]　　🥚 d[6]　　👂 [7]",
+     "answers": [
+      [
+       "āo"
+      ],
+      [
+       "iú"
+      ],
+      [
+       "ǒu"
+      ],
+      [
+       "ún"
+      ],
+      [
+       "è"
+      ],
+      [
+       "ōng"
+      ],
+      [
+       "àn"
+      ],
+      [
+       "ěr"
+      ]
      ],
-     "answer": "ai",
-     "score": 4,
-     "explanation": "ai ei ui ao ou iu ie üe er 是复韵母，an 是前鼻韵母，ang 是后鼻韵母。"
-    },
-    {
-     "id": "1-2",
-     "type": "choice",
-     "prompt": "下面哪个是前鼻韵母？",
-     "options": [
-      "ei",
-      "ing",
-      "en",
-      "eng"
-     ],
-     "answer": "en",
-     "score": 4,
-     "explanation": "an en in un ün 是前鼻韵母，eng、ing 是后鼻韵母。"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "下面哪个是后鼻韵母？",
-     "options": [
-      "ou",
-      "ong",
-      "un",
-      "in"
-     ],
-     "answer": "ong",
-     "score": 4,
-     "explanation": "ang eng ing ong 是后鼻韵母。"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "“er”是什么样的韵母？",
-     "options": [
-      "特殊韵母，自成音节",
-      "声母",
-      "单韵母",
-      "前鼻韵母"
-     ],
-     "answer": "特殊韵母，自成音节",
-     "score": 4,
-     "explanation": "er 是特殊韵母，不和声母相拼，自己就是一个音节。"
-    },
-    {
-     "id": "1-5",
-     "type": "choice",
-     "prompt": "下面哪个是整体认读音节？",
-     "options": [
-      "ie",
-      "üe",
-      "ei",
-      "ye"
-     ],
-     "answer": "ye",
-     "score": 4,
-     "explanation": "ye 是整体认读音节；ie、üe、ei 是复韵母。"
-    },
-    {
-     "id": "1-6",
-     "type": "choice",
-     "prompt": "“liú”的声调标在哪个字母上？",
-     "options": [
-      "l",
-      "都可以",
-      "u",
-      "i"
-     ],
-     "answer": "u",
-     "score": 4,
-     "explanation": "i 和 u 在一起，标在后面的那个上，所以标在 u 上。"
+     "explanation": "猫 māo，牛 niú（iu 的声调标在 u 上），狗 gǒu，云 yún（ü 和 y 相拼去掉两点），叶 yè，钟 zhōng，蛋 dàn，耳 ěr。每空 2 分。"
     }
    ]
   },
   {
-   "title": "二、看词语，选拼音",
+   "title": "二、{读词语|dú cí yǔ}，{给音节标上声调|gěi yīn jié biāo shàng shēng diào}",
    "items": [
     {
-     "id": "2-1",
-     "type": "choice",
-     "prompt": "“白菜”的拼音是哪一个？",
-     "options": [
-      "bá cài",
-      "bái cài",
-      "bái chài",
-      "pái cài"
+     "id": "2",
+     "no": 2,
+     "type": "fill",
+     "score": 12,
+     "blank": "paren",
+     "text": "白菜 bai cai [0]　　水果 shui guo [1]　　流水 liu shui [2]\n雪花 xue hua [3]　　森林 sen lin [4]　　游泳 you yong [5]",
+     "answers": [
+      [
+       "bái cài",
+       "báicài"
+      ],
+      [
+       "shuǐ guǒ",
+       "shuǐguǒ"
+      ],
+      [
+       "liú shuǐ",
+       "liúshuǐ"
+      ],
+      [
+       "xuě huā",
+       "xuěhuā"
+      ],
+      [
+       "sēn lín",
+       "sēnlín"
+      ],
+      [
+       "yóu yǒng",
+       "yóuyǒng"
+      ]
      ],
-     "answer": "bái cài",
-     "score": 4,
-     "explanation": "“白”读 bái，“菜”是平舌音 cài。"
-    },
-    {
-     "id": "2-2",
-     "type": "choice",
-     "prompt": "“水果”的拼音是哪一个？",
-     "options": [
-      "shuǐ guǒ",
-      "shǔi guǒ",
-      "suǐ guǒ",
-      "shuǐ gǒu"
-     ],
-     "answer": "shuǐ guǒ",
-     "score": 4,
-     "explanation": "ui 的声调标在 i 上，写作 shuǐ；“果”读 guǒ。"
-    },
-    {
-     "id": "2-3",
-     "type": "choice",
-     "prompt": "“小桥”的拼音是哪一个？",
-     "options": [
-      "xiǎo jiáo",
-      "xiǎo qiǎo",
-      "xǎo qiáo",
-      "xiǎo qiáo"
-     ],
-     "answer": "xiǎo qiáo",
-     "score": 4,
-     "explanation": "“小”读 xiǎo，“桥”读 qiáo（第二声）。"
-    },
-    {
-     "id": "2-4",
-     "type": "choice",
-     "prompt": "“雪花”的拼音是哪一个？",
-     "options": [
-      "xiě huā",
-      "xuě hā",
-      "xuě huā",
-      "xüě huā"
-     ],
-     "answer": "xuě huā",
-     "score": 4,
-     "explanation": "x 和 üe 相拼要去掉两点，写作 xuě；“花”读 huā。"
-    },
-    {
-     "id": "2-5",
-     "type": "choice",
-     "prompt": "“白云”的拼音是哪一个？",
-     "options": [
-      "bái ún",
-      "bái yún",
-      "bái yín",
-      "bái yǘn"
-     ],
-     "answer": "bái yún",
-     "score": 4,
-     "explanation": "“云”写作 yún，y 后面的 ü 去掉两点。"
-    },
-    {
-     "id": "2-6",
-     "type": "choice",
-     "prompt": "“滑冰”的拼音是哪一个？",
-     "options": [
-      "huá bīng",
-      "huá bīn",
-      "huá pīng",
-      "há bīng"
-     ],
-     "answer": "huá bīng",
-     "score": 4,
-     "explanation": "“冰”是后鼻韵母 ing，读 bīng。"
+     "explanation": "标调歌：有 a 不放过，没 a 找 o e，i u 并列标在后。所以 shuǐ、liú 标在后面的字母上，guǒ 标在 o 上，xuě 标在 e 上。每个词 2 分。"
     }
    ]
   },
   {
-   "title": "三、背一背，填一填",
+   "title": "三、{分一分|fēn yì fēn}，{选一选|xuǎn yì xuǎn}",
    "items": [
     {
      "id": "3-1",
+     "no": 3,
+     "sub": "(1)",
      "type": "fill",
-     "text": "《家》：蓝天是[0]的家，树林是[1]的家。",
+     "score": 8,
+     "blank": "paren",
+     "text": "{复韵母|fù yùn mǔ}：ai　ei　[0]　ao　ou　[1]　ie　üe　er\n{前鼻韵母|qián bí yùn mǔ}：an　en　in　[2]　ün\n{后鼻韵母|hòu bí yùn mǔ}：ang　[3]　ing　ong",
      "answers": [
       [
-       "白云"
+       "ui"
       ],
       [
-       "小鸟"
+       "iu"
+      ],
+      [
+       "un"
+      ],
+      [
+       "eng"
       ]
      ],
-     "score": 4,
-     "explanation": "儿歌原句：蓝天是白云的家，树林是小鸟的家。"
+     "explanation": "复韵母 ai ei ui ao ou iu ie üe er；前鼻韵母 an en in un ün；后鼻韵母 ang eng ing ong。每空 2 分。"
     },
     {
      "id": "3-2",
-     "type": "fill",
-     "text": "《家》：小河是[0]的家，泥土是[1]的家。",
-     "answers": [
-      [
-       "鱼儿"
-      ],
-      [
-       "种子"
-      ]
-     ],
+     "no": 3,
+     "sub": "(2)",
+     "type": "choice",
      "score": 4,
-     "explanation": "儿歌原句：小河是鱼儿的家，泥土是种子的家。"
-    },
-    {
-     "id": "3-3",
-     "type": "fill",
-     "text": "《月儿弯弯》：月儿弯弯挂[0]，小溪弯弯出[1]。",
-     "answers": [
-      [
-       "蓝天"
-      ],
-      [
-       "青山"
-      ]
+     "prompt": "{下面哪一组都是整体认读音节|xià miàn nǎ yì zǔ dōu shì zhěng tǐ rèn dú yīn jié}？（　　）",
+     "options": [
+      "ye　yue　yuan",
+      "ya　yao　you",
+      "wa　wo　wai"
      ],
-     "score": 4,
-     "explanation": "儿歌原句：月儿弯弯挂蓝天，小溪弯弯出青山。"
-    },
-    {
-     "id": "3-4",
-     "type": "fill",
-     "text": "《两只羊》：你也不肯让，我也不肯让，扑通掉进[0]。",
-     "answers": [
-      [
-       "河中央"
-      ]
-     ],
-     "score": 4,
-     "explanation": "儿歌原句：扑通掉进河中央。"
+     "answer": "ye　yue　yuan",
+     "explanation": "ye、yue、yuan（还有 yin、yun、ying）是整体认读音节，直接读；ya、yao、you、wa 要拼着读。"
     }
    ]
   },
   {
-   "title": "四、判断对错",
+   "title": "四、{拼一拼|pīn yì pīn}，{写出音节|xiě chū yīn jié}",
    "items": [
     {
-     "id": "4-1",
-     "type": "judge",
-     "prompt": "an、en、in、un、ün 都是前鼻韵母。",
-     "answer": true,
-     "score": 4,
-     "explanation": "这五个是前鼻韵母，读的时候舌尖顶住上牙床。"
-    },
-    {
-     "id": "4-2",
-     "type": "judge",
-     "prompt": "音节“yun”里的 u 其实读 ü。",
-     "answer": true,
-     "score": 4,
-     "explanation": "ü 和 y 在一起，去掉两点写成 yun，还是读 ü。"
-    },
-    {
-     "id": "4-3",
-     "type": "judge",
-     "prompt": "“ie”是整体认读音节。",
-     "answer": false,
-     "score": 4,
-     "explanation": "ie 是复韵母，ye 才是整体认读音节。"
-    },
-    {
-     "id": "4-4",
-     "type": "judge",
-     "prompt": "“hǎo”的声调标在 a 上，写对了。",
-     "answer": true,
-     "score": 4,
-     "explanation": "有 a 不放过，声调标在 a 上。"
-    },
-    {
-     "id": "4-5",
-     "type": "judge",
-     "prompt": "ai、ei、ui 都是前鼻韵母。",
-     "answer": false,
-     "score": 4,
-     "explanation": "ai ei ui 是复韵母，不是前鼻韵母。"
+     "id": "4",
+     "no": 4,
+     "type": "fill",
+     "score": 12,
+     "blank": "paren",
+     "text": "l—iú→[0]　　x—üě→[1]　　q—ún→[2]\nb—īng→[3]　　ch—uí→[4]　　q—i—áo→[5]",
+     "answers": [
+      [
+       "liú"
+      ],
+      [
+       "xuě"
+      ],
+      [
+       "qún"
+      ],
+      [
+       "bīng"
+      ],
+      [
+       "chuí"
+      ],
+      [
+       "qiáo"
+      ]
+     ],
+     "explanation": "liú、bīng、chuí 直接拼；x 和 üe、q 和 ün 相拼，ü 去掉两点，写成 xuě、qún；q—i—áo 是三拼音节 qiáo。每空 2 分。"
     }
    ]
   },
   {
-   "title": "五、读儿歌，选一选",
+   "title": "五、{读一读|dú yì dú}，{连一连|lián yì lián}",
    "items": [
     {
      "id": "5-1",
-     "type": "choice",
-     "prompt": "《洗手歌》：毛巾给我（  ）手。",
-     "options": [
-      "擦擦",
-      "冲冲",
-      "搓搓"
+     "no": 5,
+     "sub": "(1)",
+     "type": "match",
+     "score": 10,
+     "prompt": "{拼一拼|pīn yì pīn}，{把音节和图连起来|bǎ yīn jié hé tú lián qǐ lái}。",
+     "left": [
+      "chuán",
+      "xuě huā",
+      "xī guā",
+      "yóu yǒng",
+      "huá bīng"
      ],
-     "answer": "擦擦",
-     "score": 4,
-     "explanation": "儿歌里：肥皂用来搓搓手，清水帮我冲冲手，毛巾给我擦擦手。"
+     "right": [
+      "⛸️",
+      "❄️",
+      "⛵",
+      "🏊",
+      "🍉",
+      "🌙"
+     ],
+     "answer": [
+      "⛵",
+      "❄️",
+      "🍉",
+      "🏊",
+      "⛸️"
+     ],
+     "explanation": "船 chuán，雪花 xuě huā，西瓜 xī guā，游泳 yóu yǒng，滑冰 huá bīng。"
     },
     {
      "id": "5-2",
-     "type": "choice",
-     "prompt": "《欢迎台湾小朋友》：一只船，扬白帆，漂啊漂啊到（  ）。",
-     "options": [
-      "学校",
-      "江南",
-      "台湾",
-      "北京"
+     "no": 5,
+     "sub": "(2)",
+     "type": "match",
+     "score": 8,
+     "prompt": "《{家|jiā}》：{连一连|lián yì lián}，{读一读|dú yì dú}。",
+     "left": [
+      "{蓝天是|lán tiān shì}",
+      "{树林是|shù lín shì}",
+      "{小河是|xiǎo hé shì}",
+      "{泥土是|ní tǔ shì}"
      ],
-     "answer": "台湾",
+     "right": [
+      "{鱼儿的家|yú ér de jiā}",
+      "{种子的家|zhǒng zi de jiā}",
+      "{白云的家|bái yún de jiā}",
+      "{小鸟的家|xiǎo niǎo de jiā}",
+      "{小猫的家|xiǎo māo de jiā}"
+     ],
+     "answer": [
+      "{白云的家|bái yún de jiā}",
+      "{小鸟的家|xiǎo niǎo de jiā}",
+      "{鱼儿的家|yú ér de jiā}",
+      "{种子的家|zhǒng zi de jiā}"
+     ],
+     "explanation": "《家》：蓝天是白云的家，树林是小鸟的家，小河是鱼儿的家，泥土是种子的家。"
+    }
+   ]
+  },
+  {
+   "title": "六、{读儿歌|dú ér gē}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{小猴吃桃|xiǎo hóu chī táo}",
+   "passage": "{小猴子|xiǎo hóu zi}，{爱吃桃|ài chī táo}，\n{爬上桃树摘大桃|pá shàng táo shù zhāi dà táo}。\n{一个桃|yí gè táo}，{两个桃|liǎng gè táo}，\n{一个一个往下抛|yí gè yí gè wǎng xià pāo}。\n{送给妈妈尝一尝|sòng gěi mā ma cháng yì cháng}，\n{妈妈夸他好宝宝|mā ma kuā tā hǎo bǎo bao}。",
+   "items": [
+    {
+     "id": "6-1",
+     "no": 6,
+     "sub": "(1)",
+     "type": "fill",
      "score": 4,
-     "explanation": "儿歌原句：漂啊漂啊到台湾。"
+     "blank": "paren",
+     "text": "{小猴子爱吃|xiǎo hóu zi ài chī}[0]。",
+     "answers": [
+      [
+       "桃",
+       "桃子",
+       "táo"
+      ]
+     ],
+     "explanation": "儿歌第一句：小猴子，爱吃桃。"
     },
     {
-     "id": "5-3",
-     "type": "choice",
-     "prompt": "《家》：“我们是祖国的花朵，祖国就是我们的家。”这里的“我们”是谁？",
-     "options": [
-      "种子",
-      "小朋友",
-      "白云",
-      "小鸟"
+     "id": "6-2",
+     "no": 6,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 6,
+     "blank": "paren",
+     "text": "{儿歌里|ér gē lǐ}“{桃|táo}、{抛|pāo}、{宝|bǎo}”{的韵母都是|de yùn mǔ dōu shì}[0]，{它是|tā shì}[1]{韵母|yùn mǔ}。（{填|tián}“{复|fù}”{或|huò}“{鼻|bí}”）",
+     "answers": [
+      [
+       "ao"
+      ],
+      [
+       "复"
+      ]
      ],
-     "answer": "小朋友",
-     "score": 4,
-     "explanation": "我们是祖国的花朵，说的是小朋友。"
+     "explanation": "桃 táo、抛 pāo、宝 bǎo 的韵母都是 ao，ao 是复韵母。每空 3 分。"
     },
     {
-     "id": "5-4",
+     "id": "6-3",
+     "no": 6,
+     "sub": "(3)",
      "type": "choice",
-     "prompt": "《两只羊》里，两只羊为什么掉进了河里？",
-     "options": [
-      "谁也不肯让",
-      "桥断了",
-      "天太黑了",
-      "它们想洗澡"
-     ],
-     "answer": "谁也不肯让",
      "score": 4,
-     "explanation": "两只羊“你也不肯让，我也不肯让”，就掉进了河中央。"
+     "prompt": "{小猴子把桃送给了谁|xiǎo hóu zi bǎ táo sòng gěi le shuí}？（　　）",
+     "options": [
+      "{妈妈|mā ma}",
+      "{爸爸|bà ba}",
+      "{小鸟|xiǎo niǎo}"
+     ],
+     "answer": "{妈妈|mā ma}",
+     "explanation": "儿歌说：送给妈妈尝一尝。"
+    },
+    {
+     "id": "6-4",
+     "no": 6,
+     "sub": "(4)",
+     "type": "short",
+     "score": 6,
+     "lines": 2,
+     "prompt": "{你有好吃的东西|nǐ yǒu hǎo chī de dōng xi}，{会送给谁|huì sòng gěi shuí}？{写一句话|xiě yí jù huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "示例：我有好吃的苹果，会送给奶奶尝一尝。",
+     "points": [
+      "说出送给谁 3 分",
+      "说出送什么 2 分",
+      "句子完整 1 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "七、{照样子|zhào yàng zi}，{写一写|xiě yì xiě}",
+   "items": [
+    {
+     "id": "7",
+     "no": 7,
+     "type": "short",
+     "score": 10,
+     "lines": 2,
+     "prompt": "{例|lì}：{蓝天是白云的家|lán tiān shì bái yún de jiā}。\n{照样子写一句|zhào yàng zi xiě yí jù}：____{是|shì}____{的家|de jiā}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "示例：大海是鱼儿的家。／草地是小羊的家。",
+     "points": [
+      "前后两个空搭配合理（谁住在哪里）8 分",
+      "句子完整、有句号 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "第四单元汉语拼音 10—14 课（复韵母、前鼻韵母、后鼻韵母）和各课儿歌。",
-   "《洗手歌》课文原文 md 中有一句疑似错字（“洗的”），这句不出题。"
+   "第四单元汉语拼音 10—14 课：复韵母、前鼻韵母、后鼻韵母、整体认读音节 ye yue yuan yin yun ying 和各课儿歌。版式照 NAS 一上期末样卷，题目全部注音，以拼音为主。",
+   "给音节标调的词语不注音（注了就把答案露出来了）。这一单元还没有写字，所以没有田字格。",
+   "《家》的句子与 NAS 课文原文逐字一致；儿歌《小猴吃桃》为自编。拼音由 pypinyin 生成后人工核对。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

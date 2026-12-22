@@ -6,466 +6,514 @@
  "kind": "mid",
  "set": 1,
  "title": "一年级上册 期中测试卷（一）",
+ "layout": "exam",
  "minutes": 60,
  "total": 100,
  "sections": [
   {
-   "title": "一、拼音认一认",
+   "title": "一、{看图|kàn tú}，{选择合适的声母填一填|xuǎn zé hé shì de shēng mǔ tián yì tián}",
    "items": [
     {
-     "id": "1-1",
-     "type": "choice",
-     "prompt": "下面哪个是声母？",
-     "options": [
-      "a",
-      "e",
-      "ü",
-      "g"
+     "id": "1",
+     "no": 1,
+     "type": "fill",
+     "score": 8,
+     "blank": "paren",
+     "text": "1. d—t　🐰 [0]ù　　2. m—n　🐮 [1]iú\n3. h—f　🔥 [2]uǒ　　4. s—sh　🌳 [3]ù\n5. j—q　🐔 [4]ī　　6. c—ch　🚗 [5]ē\n7. m—n　🐴 [6]ǎ　　8. x—q　🍉 [7]ī guā",
+     "answers": [
+      [
+       "t"
+      ],
+      [
+       "n"
+      ],
+      [
+       "h"
+      ],
+      [
+       "sh"
+      ],
+      [
+       "j"
+      ],
+      [
+       "ch"
+      ],
+      [
+       "m"
+      ],
+      [
+       "x"
+      ]
      ],
-     "answer": "g",
-     "score": 3,
-     "explanation": "g 是声母；a、e、ü 是单韵母。"
-    },
-    {
-     "id": "1-2",
-     "type": "choice",
-     "prompt": "下面哪个是翘舌音？",
-     "options": [
-      "z",
-      "c",
-      "sh",
-      "s"
-     ],
-     "answer": "sh",
-     "score": 3,
-     "explanation": "zh ch sh r 是翘舌音。"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "下面哪个是整体认读音节？",
-     "options": [
-      "ya",
-      "yu",
-      "y",
-      "ü"
-     ],
-     "answer": "yu",
-     "score": 3,
-     "explanation": "yu 是整体认读音节；y 是声母，ü 是单韵母，ya 要拼读。"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "下面哪个是后鼻韵母？",
-     "options": [
-      "ing",
-      "in",
-      "ie",
-      "iu"
-     ],
-     "answer": "ing",
-     "score": 3,
-     "explanation": "ang eng ing ong 是后鼻韵母。"
-    },
-    {
-     "id": "1-5",
-     "type": "choice",
-     "prompt": "q 和 üe 拼在一起，要写成哪一个？",
-     "options": [
-      "qie",
-      "que",
-      "qüe"
-     ],
-     "answer": "que",
-     "score": 3,
-     "explanation": "小 ü 见到 j q x，去掉两点还读 ü，写作 que。"
-    },
-    {
-     "id": "1-6",
-     "type": "choice",
-     "prompt": "“gāo”的声调要标在哪个字母上？",
-     "options": [
-      "g",
-      "都可以",
-      "a",
-      "o"
-     ],
-     "answer": "a",
-     "score": 3,
-     "explanation": "有 a 不放过，声调标在 a 上。"
+     "explanation": "兔 tù、牛 niú、火 huǒ、树 shù（翘舌音 sh）、鸡 jī、车 chē（翘舌音 ch）、马 mǎ、西瓜 xī guā。"
     }
    ]
   },
   {
-   "title": "二、看词语，选拼音",
+   "title": "二、{给加点字选择正确的读音|gěi jiā diǎn zì xuǎn zé zhèng què de dú yīn}",
    "items": [
     {
      "id": "2-1",
+     "no": 2,
+     "sub": "(1)",
      "type": "choice",
-     "prompt": "“荷花”的拼音是哪一个？",
+     "score": 1,
+     "prompt": "{打|dǎ}{鼓}",
      "options": [
-      "é huā",
-      "hé huā",
-      "hé fā",
-      "hè huā"
+      "gǔ",
+      "kǔ"
      ],
-     "answer": "hé huā",
-     "score": 3,
-     "explanation": "“荷”读 hé，“花”读 huā。"
+     "answer": "gǔ",
+     "explanation": "“鼓”的声母是 g，读 gǔ。"
     },
     {
      "id": "2-2",
+     "no": 2,
+     "sub": "(2)",
      "type": "choice",
-     "prompt": "“打鼓”的拼音是哪一个？",
+     "score": 1,
+     "prompt": "{下|xià}{棋}",
      "options": [
-      "dǎ gǔ",
-      "dǎ kǔ",
-      "tǎ gǔ",
-      "dǎ gū"
+      "xí",
+      "qí"
      ],
-     "answer": "dǎ gǔ",
-     "score": 3,
-     "explanation": "“打”读 dǎ，“鼓”读 gǔ，两个都是第三声。"
+     "answer": "qí",
+     "explanation": "“棋”的声母是 q，读 qí。"
     },
     {
      "id": "2-3",
+     "no": 2,
+     "sub": "(3)",
      "type": "choice",
-     "prompt": "“折纸”的拼音是哪一个？",
+     "score": 1,
+     "prompt": "{擦}{桌子|zhuō zi}",
      "options": [
-      "zé zǐ",
-      "zhé zǐ",
-      "zhě zhǐ",
-      "zhé zhǐ"
+      "chā",
+      "cā"
      ],
-     "answer": "zhé zhǐ",
-     "score": 3,
-     "explanation": "“折”“纸”都是翘舌音：zhé zhǐ。"
+     "answer": "cā",
+     "explanation": "“擦”是平舌音，读 cā。"
     },
     {
      "id": "2-4",
+     "no": 2,
+     "sub": "(4)",
      "type": "choice",
-     "prompt": "“森林”的拼音是哪一个？",
+     "score": 1,
+     "prompt": "{折|zhé}{纸}",
      "options": [
-      "sēn líng",
-      "sēng lín",
-      "sēn lín",
-      "shēn lín"
+      "zhǐ",
+      "zǐ"
      ],
-     "answer": "sēn lín",
-     "score": 3,
-     "explanation": "“森”是平舌音、前鼻韵母，读 sēn；“林”读 lín。"
+     "answer": "zhǐ",
+     "explanation": "“纸”是翘舌音，读 zhǐ。"
     },
     {
      "id": "2-5",
+     "no": 2,
+     "sub": "(5)",
      "type": "choice",
-     "prompt": "“游泳”的拼音是哪一个？",
+     "score": 1,
+     "prompt": "{小|xiǎo}{鸭}{子|zi}",
      "options": [
-      "yòu yǒng",
-      "yóu yǒng",
-      "yóu yǒn",
-      "yóu yǔ"
+      "yá",
+      "yā"
      ],
-     "answer": "yóu yǒng",
-     "score": 3,
-     "explanation": "“泳”是后鼻韵母，读 yǒng。"
+     "answer": "yā",
+     "explanation": "“鸭”读第一声 yā。"
     },
     {
      "id": "2-6",
+     "no": 2,
+     "sub": "(6)",
      "type": "choice",
-     "prompt": "“西瓜”的拼音是哪一个？",
+     "score": 1,
+     "prompt": "{森}{林|lín}",
      "options": [
-      "xī guā",
-      "xī gā",
-      "sī guā",
-      "xí guā"
+      "sēn",
+      "shēn"
      ],
-     "answer": "xī guā",
-     "score": 3,
-     "explanation": "“西”读 xī，“瓜”是三拼音节 guā。"
+     "answer": "sēn",
+     "explanation": "“森”是平舌音、前鼻韵母，读 sēn。"
     }
    ]
   },
   {
-   "title": "三、拼一拼，选音节",
+   "title": "三、{看图或拼音|kàn tú huò pīn yīn}，{写字词|xiě zì cí}",
    "items": [
     {
      "id": "3-1",
-     "type": "choice",
-     "prompt": "h—u—ā→（  ）",
-     "options": [
-      "hā",
-      "kuā",
-      "huà",
-      "huā"
+     "no": 3,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 6,
+     "blank": "grid",
+     "text": "{看图写字|kàn tú xiě zì}：\n☀️[0]　🌙[1]　💧[2]　🌾[3]　👂[4]　🦶[5]",
+     "answers": [
+      [
+       "日"
+      ],
+      [
+       "月"
+      ],
+      [
+       "水"
+      ],
+      [
+       "禾"
+      ],
+      [
+       "耳"
+      ],
+      [
+       "足"
+      ]
      ],
-     "answer": "huā",
-     "score": 4,
-     "explanation": "三拼音节：h、u、ā 连起来读 huā。"
+     "explanation": "图上依次是太阳（日）、月亮（月）、水、禾苗（禾）、耳朵（耳）、脚（足）。"
     },
     {
      "id": "3-2",
-     "type": "choice",
-     "prompt": "x—i—à→（  ）",
-     "options": [
-      "qià",
-      "xà",
-      "xià",
-      "xiā"
+     "no": 3,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 16,
+     "blank": "grid",
+     "text": "{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}：\n[0|rén kǒu]　[1|shān chuān]　[2|shuǐ tián]　[3|shǒu zú]\n[4|nǐ wǒ]　[5|wǔ jīn]　[6|tǔ dì]　[7|huǒ shān]",
+     "answers": [
+      [
+       "人口"
+      ],
+      [
+       "山川"
+      ],
+      [
+       "水田"
+      ],
+      [
+       "手足"
+      ],
+      [
+       "你我"
+      ],
+      [
+       "五金"
+      ],
+      [
+       "土地"
+      ],
+      [
+       "火山"
+      ]
      ],
-     "answer": "xià",
-     "score": 4,
-     "explanation": "x、i、à 连起来读 xià。"
-    },
-    {
-     "id": "3-3",
-     "type": "choice",
-     "prompt": "q—ǖ→（  ）",
-     "options": [
-      "cū",
-      "qū",
-      "qǖ",
-      "qī"
-     ],
-     "answer": "qū",
-     "score": 4,
-     "explanation": "q 和 ü 相拼去掉两点，写作 qu，读第一声就是 qū。"
-    },
-    {
-     "id": "3-4",
-     "type": "choice",
-     "prompt": "zh—u—ō→（  ）",
-     "options": [
-      "zhuō",
-      "zuō",
-      "zhōu",
-      "chuō"
-     ],
-     "answer": "zhuō",
-     "score": 4,
-     "explanation": "zh、u、ō 连起来读 zhuō，“桌子”的“桌”。"
+     "explanation": "每个词 2 分，一个字 1 分。注意“川”是三笔，“足”的最后一笔是捺。"
     }
    ]
   },
   {
-   "title": "四、识字小能手",
+   "title": "四、{读一读|dú yì dú}，{连一连|lián yì lián}",
    "items": [
     {
      "id": "4-1",
-     "type": "choice",
-     "prompt": "“日月山川”中，表示河流的字是哪个？",
-     "options": [
-      "日",
-      "月",
-      "山",
-      "川"
+     "no": 4,
+     "sub": "(1)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{拼一拼|pīn yì pīn}，{把音节和图连起来|bǎ yīn jié hé tú lián qǐ lái}。",
+     "left": [
+      "yú",
+      "huā",
+      "yǔ",
+      "xīng"
      ],
-     "answer": "川",
-     "score": 3,
-     "explanation": "“川”像水在两岸之间流，表示河流。"
+     "right": [
+      "🌧️",
+      "⭐",
+      "🐟",
+      "🌸",
+      "🍎"
+     ],
+     "answer": [
+      "🐟",
+      "🌸",
+      "🌧️",
+      "⭐"
+     ],
+     "explanation": "yú 鱼、huā 花、yǔ 雨、xīng 星。"
     },
     {
      "id": "4-2",
-     "type": "choice",
-     "prompt": "“手”一共有几画？",
-     "options": [
-      "5画",
-      "2画",
-      "4画",
-      "3画"
+     "no": 4,
+     "sub": "(2)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{连一连|lián yì lián}，{把儿歌补充完整|bǎ ér gē bǔ chōng wán zhěng}。",
+     "left": [
+      "{耳朵长|ěr duo cháng}，",
+      "{三瓣嘴|sān bàn zuǐ}，",
+      "{四是四|sì shì sì}，",
+      "{做对了|zuò duì le}，"
      ],
-     "answer": "4画",
-     "score": 3,
-     "explanation": "“手”的笔顺是：撇、横、横、竖钩，一共4画。"
-    },
-    {
-     "id": "4-3",
-     "type": "choice",
-     "prompt": "“田”一共有几画？",
-     "options": [
-      "6画",
-      "5画",
-      "4画",
-      "3画"
+     "right": [
+      "{十是十|shí shì shí}。",
+      "{过不了|guò bù liǎo}。",
+      "{尾巴小|wěi ba xiǎo}。",
+      "{走过桥|zǒu guò qiáo}。",
+      "{胡子翘|hú zi qiào}。"
      ],
-     "answer": "5画",
-     "score": 3,
-     "explanation": "“田”的笔顺是：竖、横折、横、竖、横，一共5画。"
-    },
-    {
-     "id": "4-4",
-     "type": "choice",
-     "prompt": "“土”的最后一笔是什么？",
-     "options": [
-      "横",
-      "竖",
-      "点",
-      "撇"
+     "answer": [
+      "{尾巴小|wěi ba xiǎo}。",
+      "{胡子翘|hú zi qiào}。",
+      "{十是十|shí shì shí}。",
+      "{走过桥|zǒu guò qiáo}。"
      ],
-     "answer": "横",
-     "score": 3,
-     "explanation": "“土”的笔顺是：横、竖、横，最后一笔是长横。"
-    },
-    {
-     "id": "4-5",
-     "type": "choice",
-     "prompt": "和“地”相对的字是哪一个？",
-     "options": [
-      "人",
-      "上",
-      "日",
-      "天"
-     ],
-     "answer": "天",
-     "score": 3,
-     "explanation": "“天地分上下”，天在上，地在下。"
-    },
-    {
-     "id": "4-6",
-     "type": "choice",
-     "prompt": "“口耳目手足”中，用来走路的是哪个？",
-     "options": [
-      "目",
-      "口",
-      "足",
-      "手"
-     ],
-     "answer": "足",
-     "score": 3,
-     "explanation": "“足”就是脚，用来走路。"
+     "explanation": "《小白兔》：耳朵长，尾巴小。三瓣嘴，胡子翘。《绕口令》：四是四，十是十。《过桥》：做对了，走过桥。"
     }
    ]
   },
   {
-   "title": "五、背一背，填一填",
+   "title": "五、{拼一拼|pīn yì pīn}，{写出音节|xiě chū yīn jié}",
    "items": [
     {
-     "id": "5-1",
+     "id": "5",
+     "no": 5,
      "type": "fill",
-     "text": "一二三四五，金木水火土。天地分[0]，日月照[1]。",
+     "score": 8,
+     "blank": "paren",
+     "text": "g—u—ō→[0]　　x—i—ǎo→[1]　　zh—u—ō→[2]　　j—i—ā→[3]\nsh—u—ǐ→[4]　　k—u—ā→[5]　　d—u—ì→[6]　　h—u—á→[7]",
      "answers": [
       [
-       "上下"
+       "guō"
       ],
       [
-       "今古"
-      ]
-     ],
-     "score": 4,
-     "explanation": "《金木水火土》原句。"
-    },
-    {
-     "id": "5-2",
-     "type": "fill",
-     "text": "站如松，坐如钟。行如[0]，卧如[1]。",
-     "answers": [
-      [
-       "风"
+       "xiǎo"
       ],
       [
-       "弓"
-      ]
-     ],
-     "score": 4,
-     "explanation": "《口耳目手足》原句。"
-    },
-    {
-     "id": "5-3",
-     "type": "fill",
-     "text": "《小白兔》：小白兔，穿皮袄，耳朵[0]，尾巴[1]。",
-     "answers": [
-      [
-       "长"
+       "zhuō"
       ],
       [
-       "小"
-      ]
-     ],
-     "score": 4,
-     "explanation": "儿歌原句：耳朵长，尾巴小。"
-    },
-    {
-     "id": "5-4",
-     "type": "fill",
-     "text": "《说话》：小青蛙说话，[0]，[1]。",
-     "answers": [
-      [
-       "呱呱"
+       "jiā"
       ],
       [
-       "呱呱"
-      ]
-     ],
-     "score": 4,
-     "explanation": "儿歌原句：小青蛙说话，呱呱，呱呱。"
-    },
-    {
-     "id": "5-5",
-     "type": "fill",
-     "text": "《家》：蓝天是白云的家，[0]是小鸟的家。",
-     "answers": [
+       "shuǐ"
+      ],
       [
-       "树林"
+       "kuā"
+      ],
+      [
+       "duì"
+      ],
+      [
+       "huá"
       ]
      ],
-     "score": 4,
-     "explanation": "儿歌原句：树林是小鸟的家。"
+     "explanation": "三拼音节：声母轻短、介母快、韵母响亮，三个音连起来读。声调标在韵母上。"
     }
    ]
   },
   {
-   "title": "六、判断对错",
+   "title": "六、{照样子|zhào yàng zi}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
      "id": "6-1",
-     "type": "judge",
-     "prompt": "y 和 w 都是声母。",
-     "answer": true,
-     "score": 2,
-     "explanation": "y、w 是 23 个声母里的最后两个。"
+     "no": 6,
+     "sub": "(1)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{我是中国人|wǒ shì zhōng guó rén}。\n{我是|wǒ shì}____。",
+     "reference": "示例：我是小学生。/ 我是一年级的学生。",
+     "points": [
+      "写出“我是”后面合适的身份 3 分",
+      "句子完整，句末有句号 1 分"
+     ]
     },
     {
      "id": "6-2",
-     "type": "judge",
-     "prompt": "“ju”里的 u 其实读 ü。",
-     "answer": true,
-     "score": 2,
-     "explanation": "j 和 ü 相拼去掉两点，还读 ü。"
+     "no": 6,
+     "sub": "(2)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{我会读书|wǒ huì dú shū}，{我会写字|wǒ huì xiě zì}。\n{我会|wǒ huì}____，{我会|wǒ huì}____。",
+     "reference": "示例：我会扫地，我会洗碗。",
+     "points": [
+      "两个空都写了自己会做的事，各 1.5 分",
+      "两件事不一样，句子通顺 1 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "七、{根据所学内容填空|gēn jù suǒ xué nèi róng tián kòng}",
+   "items": [
+    {
+     "id": "7-1",
+     "no": 7,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 7,
+     "blank": "grid",
+     "text": "{一二三四五|yī èr sān sì wǔ}，[0|jīn][1|mù][2|shuǐ][3|huǒ][4|tǔ]。{天地分|tiān dì fēn}[5|shàng][6|xià]，{日月照今古|rì yuè zhào jīn gǔ}。",
+     "answers": [
+      [
+       "金"
+      ],
+      [
+       "木"
+      ],
+      [
+       "水"
+      ],
+      [
+       "火"
+      ],
+      [
+       "土"
+      ],
+      [
+       "上"
+      ],
+      [
+       "下"
+      ]
+     ],
+     "explanation": "《金木水火土》。"
     },
     {
-     "id": "6-3",
-     "type": "judge",
-     "prompt": "“zi、ci、si”都是整体认读音节。",
-     "answer": true,
-     "score": 2,
-     "explanation": "整体认读音节里有 zi ci si。"
+     "id": "7-2",
+     "no": 7,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 5,
+     "blank": "grid",
+     "text": "{太阳当|tài yáng dāng}[0|kōng]{照|zhào}，{花儿对|huā ér duì}[1|wǒ]{笑|xiào}。{小|xiǎo}[2|niǎo]{说|shuō}：“{早|zǎo}，{早|zǎo}，{早|zǎo}，{你为什么背上|nǐ wèi shén me bēi shàng}[3|xiǎo][4|shū]{包|bāo}？”",
+     "answers": [
+      [
+       "空"
+      ],
+      [
+       "我"
+      ],
+      [
+       "鸟"
+      ],
+      [
+       "小"
+      ],
+      [
+       "书"
+      ]
+     ],
+     "explanation": "《上学歌》（我是小学生）。"
+    }
+   ]
+  },
+  {
+   "title": "八、{口语交际|kǒu yǔ jiāo jì}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+   "items": [
+    {
+     "id": "8",
+     "no": 8,
+     "type": "short",
+     "score": 6,
+     "lines": 2,
+     "prompt": "{我说你做|wǒ shuō nǐ zuò}：{请你当小老师|qǐng nǐ dāng xiǎo lǎo shī}，{给同学发两个口令|gěi tóng xué fā liǎng gè kǒu lìng}，{让大家跟着做|ràng dà jiā gēn zhe zuò}。{把你的口令写下来|bǎ nǐ de kǒu lìng xiě xià lái}。",
+     "reference": "示例：请大家站起来，拍拍手。请大家摸摸耳朵，再坐下。",
+     "points": [
+      "口令里有两个动作 2 分",
+      "说得清楚，同学一听就会做 2 分",
+      "用上“请” 2 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "九、{读儿歌|dú ér gē}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{我的书包|wǒ de shū bāo}",
+   "passage": "{小书包|xiǎo shū bāo}，{方又方|fāng yòu fāng}，\n{天天陪我上学堂|tiān tiān péi wǒ shàng xué táng}。\n{课本本子排排坐|kè běn běn zi pái pái zuò}，\n{铅笔橡皮躺一旁|qiān bǐ xiàng pí tǎng yì páng}。\n{放学回家先收拾|fàng xué huí jiā xiān shōu shi}，\n{明天上学不慌忙|míng tiān shàng xué bù huāng máng}。",
+   "items": [
+    {
+     "id": "9-1",
+     "no": 9,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 3,
+     "prompt": "{小书包是什么样子的|xiǎo shū bāo shì shén me yàng zi de}？（　　）",
+     "options": [
+      "{圆又圆|yuán yòu yuán}",
+      "{方又方|fāng yòu fāng}",
+      "{长又长|cháng yòu cháng}"
+     ],
+     "answer": "{方又方|fāng yòu fāng}",
+     "explanation": "儿歌第一句：小书包，方又方。"
     },
     {
-     "id": "6-4",
-     "type": "judge",
-     "prompt": "ün 是后鼻韵母。",
-     "answer": false,
-     "score": 2,
-     "explanation": "ün 是前鼻韵母。"
+     "id": "9-2",
+     "no": 9,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 4,
+     "blank": "paren",
+     "text": "{书包里|shū bāo lǐ}，{课本本子|kè běn běn zi}[0]，{铅笔橡皮|qiān bǐ xiàng pí}[1]。（{用儿歌里的词填空|yòng ér gē lǐ de cí tián kòng}）",
+     "answers": [
+      [
+       "排排坐"
+      ],
+      [
+       "躺一旁"
+      ]
+     ],
+     "explanation": "见儿歌第三、四句。每空 2 分。"
     },
     {
-     "id": "6-5",
-     "type": "judge",
-     "prompt": "音节 “liú” 的声调标在 i 上。",
-     "answer": false,
-     "score": 2,
-     "explanation": "iu 两个在一起，标在后面的 u 上。"
+     "id": "9-3",
+     "no": 9,
+     "sub": "(3)",
+     "type": "short",
+     "score": 5,
+     "lines": 2,
+     "prompt": "{放学回家|fàng xué huí jiā}，{小朋友先做什么|xiǎo péng you xiān zuò shén me}？{这样做有什么好处|zhè yàng zuò yǒu shén me hǎo chù}？（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "先收拾书包，这样明天上学就不慌忙。",
+     "points": [
+      "说出“先收拾书包” 3 分",
+      "说出“明天上学不慌忙” 2 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "十、{看图|kàn tú}，{根据提示补全下面的一段话|gēn jù tí shì bǔ quán xià miàn de yí duàn huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+   "items": [
+    {
+     "id": "10",
+     "no": 10,
+     "type": "short",
+     "score": 10,
+     "lines": 4,
+     "prompt": "🌅　👦🏻🎒　👩‍🏫　🏫\n{图上画的是|tú shàng huà de shì}：{早上|zǎo shang}，{一个小男孩背着书包去上学|yí gè xiǎo nán hái bēi zhe shū bāo qù shàng xué}，{在学校门口遇见了老师|zài xué xiào mén kǒu yù jiàn le lǎo shī}。\n{早上|zǎo shang}，____（{谁|shuí}）{背着书包去|bēi zhe shū bāo qù}____（{哪里|nǎ lǐ}）。{在学校门口|zài xué xiào mén kǒu}，{他看见了|tā kàn jiàn le}____，{他说|tā shuō}：“____！”{他心里觉得|tā xīn lǐ jué de}____。",
+     "reference": "示例：早上，小明背着书包去上学。在学校门口，他看见了王老师，他说：“老师早！”他心里觉得很高兴。",
+     "points": [
+      "写出是谁 2 分",
+      "写出去哪里 2 分",
+      "写出看见了谁 2 分",
+      "向老师问好的话有礼貌 2 分",
+      "写出心情、句子通顺 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "期中卷范围：开学《我上学了》、第一单元识字、第二至四单元汉语拼音（前半学期）。"
+   "期中卷范围：开学《我上学了》、第一单元识字、第二至四单元汉语拼音（与旧卷相同）。版式照一上期末卷一（NAS 一上期末样卷）：题目全部注音，写字用田字格，有连线题和看图写话。",
+   "课文填空和连线的儿歌句子与 NAS 课文原文逐字一致（《金木水火土》《上学歌》《小白兔》《绕口令》《过桥》）。",
+   "课外儿歌《我的书包》为自编。拼音由 pypinyin 生成后人工核对了多音字。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

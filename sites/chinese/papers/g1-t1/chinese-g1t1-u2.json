@@ -7,365 +7,342 @@
  "unit": 2,
  "unitName": "汉语拼音：a o e　i u ü　b p m f　d t n l",
  "title": "一年级上册 第二单元 测试卷",
+ "layout": "exam",
  "minutes": 30,
  "total": 100,
  "sections": [
   {
-   "title": "一、认一认，选一选",
+   "title": "一、{看图|kàn tú}，{补全音节|bǔ quán yīn jié}",
    "items": [
     {
      "id": "1-1",
-     "type": "choice",
-     "prompt": "下面哪个是单韵母？",
-     "options": [
-      "m",
-      "f",
-      "o",
-      "b"
+     "no": 1,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 8,
+     "blank": "paren",
+     "text": "{写声母|xiě shēng mǔ}：\n🐴 [0]ǎ　　🍇 [1]ú　　🦌 [2]ù　　🐰 [3]ù",
+     "answers": [
+      [
+       "m"
+      ],
+      [
+       "p"
+      ],
+      [
+       "l"
+      ],
+      [
+       "t"
+      ]
      ],
-     "answer": "o",
-     "score": 4,
-     "explanation": "a o e i u ü 是单韵母；b、m、f 是声母。"
+     "explanation": "马 mǎ，葡萄的“葡”pú，鹿 lù，兔 tù。每空 2 分。"
     },
     {
      "id": "1-2",
-     "type": "choice",
-     "prompt": "下面哪个是声母？",
-     "options": [
-      "u",
-      "t",
-      "a",
-      "i"
-     ],
-     "answer": "t",
-     "score": 4,
-     "explanation": "b p m f d t n l 是声母；a、i、u 是单韵母。"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "下面哪个不是单韵母？",
-     "options": [
-      "p",
-      "e",
-      "ü",
-      "i"
-     ],
-     "answer": "p",
-     "score": 4,
-     "explanation": "p 是声母，不是单韵母。"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "“ǎ”读第几声？",
-     "options": [
-      "第一声",
-      "第二声",
-      "第四声",
-      "第三声"
-     ],
-     "answer": "第三声",
-     "score": 4,
-     "explanation": "声调像个对号“ˇ”，是第三声。"
-    },
-    {
-     "id": "1-5",
-     "type": "choice",
-     "prompt": "“lù”读第几声？",
-     "options": [
-      "第二声",
-      "第三声",
-      "第四声",
-      "第一声"
-     ],
-     "answer": "第四声",
-     "score": 4,
-     "explanation": "声调从左上往右下“ˋ”，是第四声。"
-    },
-    {
-     "id": "1-6",
-     "type": "choice",
-     "prompt": "“右下半圆”是哪个字母？",
-     "options": [
-      "n",
-      "b",
-      "d",
-      "p"
-     ],
-     "answer": "b",
-     "score": 4,
-     "explanation": "儿歌：右下半圆 b b b，左下半圆 d d d。"
-    }
-   ]
-  },
-  {
-   "title": "二、拼一拼，选音节",
-   "items": [
-    {
-     "id": "2-1",
-     "type": "choice",
-     "prompt": "b—ǎ→（  ）",
-     "options": [
-      "bǎ",
-      "pǎ",
-      "bā",
-      "dǎ"
-     ],
-     "answer": "bǎ",
-     "score": 4,
-     "explanation": "声母 b 和带三声的 ǎ 拼在一起，读 bǎ。"
-    },
-    {
-     "id": "2-2",
-     "type": "choice",
-     "prompt": "m—ù→（  ）",
-     "options": [
-      "nù",
-      "mǔ",
-      "bù",
-      "mù"
-     ],
-     "answer": "mù",
-     "score": 4,
-     "explanation": "声母 m 和带四声的 ù 拼在一起，读 mù。"
-    },
-    {
-     "id": "2-3",
-     "type": "choice",
-     "prompt": "f—ā→（  ）",
-     "options": [
-      "pā",
-      "tā",
-      "fā",
-      "fá"
-     ],
-     "answer": "fā",
-     "score": 4,
-     "explanation": "声母 f 和带一声的 ā 拼在一起，读 fā。"
-    },
-    {
-     "id": "2-4",
-     "type": "choice",
-     "prompt": "t—ǐ→（  ）",
-     "options": [
-      "lǐ",
-      "tǐ",
-      "dǐ",
-      "tì"
-     ],
-     "answer": "tǐ",
-     "score": 4,
-     "explanation": "声母 t 和带三声的 ǐ 拼在一起，读 tǐ。"
-    },
-    {
-     "id": "2-5",
-     "type": "choice",
-     "prompt": "l—ǜ→（  ）",
-     "options": [
-      "lǜ",
-      "lù",
-      "nǜ",
-      "lǚ"
-     ],
-     "answer": "lǜ",
-     "score": 4,
-     "explanation": "声母 l 和带四声的 ǜ 拼在一起，读 lǜ，ü 上的两点不能省。"
-    }
-   ]
-  },
-  {
-   "title": "三、看词语，选拼音",
-   "items": [
-    {
-     "id": "3-1",
-     "type": "choice",
-     "prompt": "“爸爸”的拼音是哪一个？",
-     "options": [
-      "pà pa",
-      "bā ba",
-      "dà da",
-      "bà ba"
-     ],
-     "answer": "bà ba",
-     "score": 4,
-     "explanation": "“爸爸”读 bà ba，第二个“爸”读轻声，不标调。"
-    },
-    {
-     "id": "3-2",
-     "type": "choice",
-     "prompt": "“妈妈”的拼音是哪一个？",
-     "options": [
-      "nā na",
-      "mǎ ma",
-      "mā ma",
-      "má ma"
-     ],
-     "answer": "mā ma",
-     "score": 4,
-     "explanation": "“妈妈”读 mā ma，第二个“妈”读轻声。"
-    },
-    {
-     "id": "3-3",
-     "type": "choice",
-     "prompt": "“大地”的拼音是哪一个？",
-     "options": [
-      "dǎ dì",
-      "dà dì",
-      "tà dì",
-      "dà tì"
-     ],
-     "answer": "dà dì",
-     "score": 4,
-     "explanation": "“大地”读 dà dì，两个字都是声母 d、第四声。"
-    },
-    {
-     "id": "3-4",
-     "type": "choice",
-     "prompt": "“马路”的拼音是哪一个？",
-     "options": [
-      "mǎ lù",
-      "mā lù",
-      "mǎ nù",
-      "nǎ lù"
-     ],
-     "answer": "mǎ lù",
-     "score": 4,
-     "explanation": "“马”读 mǎ（第三声），“路”读 lù（第四声）。"
-    },
-    {
-     "id": "3-5",
-     "type": "choice",
-     "prompt": "“泥土”的拼音是哪一个？",
-     "options": [
-      "lí tǔ",
-      "ní dǔ",
-      "nǐ tǔ",
-      "ní tǔ"
-     ],
-     "answer": "ní tǔ",
-     "score": 4,
-     "explanation": "“泥”读 ní（声母 n，第二声），“土”读 tǔ。"
-    }
-   ]
-  },
-  {
-   "title": "四、填一填",
-   "instruction": "按要求把字母或字填在括号里。",
-   "items": [
-    {
-     "id": "4-1",
+     "no": 1,
+     "sub": "(2)",
      "type": "fill",
-     "text": "按顺序写声母：b　p　m　[0]",
+     "score": 8,
+     "blank": "paren",
+     "text": "{写单韵母|xiě dān yùn mǔ}，{并标上声调|bìng biāo shàng shēng diào}：\n✏️ b[0]　　👃 b[1]　　🍐 l[2]　　🦢 [3]",
      "answers": [
       [
-       "f"
+       "ǐ"
+      ],
+      [
+       "í"
+      ],
+      [
+       "í"
+      ],
+      [
+       "é"
       ]
      ],
-     "score": 4,
-     "explanation": "声母的顺序是 b p m f，最后一个是 f。"
-    },
+     "explanation": "笔 bǐ（第三声），鼻 bí（第二声），梨 lí（第二声），鹅 é（第二声）。每空 2 分。"
+    }
+   ]
+  },
+  {
+   "title": "二、{拼一拼|pīn yì pīn}，{写出音节|xiě chū yīn jié}",
+   "items": [
     {
-     "id": "4-2",
+     "id": "2",
+     "no": 2,
      "type": "fill",
-     "text": "按顺序写声母：d　t　[0]　l",
+     "score": 12,
+     "blank": "paren",
+     "text": "p—á→[0]　　f—ó→[1]　　d—ú→[2]\nt—ǐ→[3]　　n—ǘ→[4]　　l—ù→[5]",
      "answers": [
+      [
+       "pá"
+      ],
+      [
+       "fó"
+      ],
+      [
+       "dú"
+      ],
+      [
+       "tǐ"
+      ],
+      [
+       "nǘ"
+      ],
+      [
+       "lù"
+      ]
+     ],
+     "explanation": "声母和带调的韵母连起来读：pá、fó、dú、tǐ、nǘ、lù。n、l 和 ü 相拼，ü 上的两点不能省。每空 2 分。"
+    }
+   ]
+  },
+  {
+   "title": "三、{读词语|dú cí yǔ}，{给音节标上声调|gěi yīn jié biāo shàng shēng diào}",
+   "items": [
+    {
+     "id": "3",
+     "no": 3,
+     "type": "fill",
+     "score": 15,
+     "blank": "paren",
+     "text": "大地 da di [0]　　马路 ma lu [1]　　泥土 ni tu [2]\n爸爸 ba ba [3]　　妈妈 ma ma [4]",
+     "answers": [
+      [
+       "dà dì",
+       "dàdì"
+      ],
+      [
+       "mǎ lù",
+       "mǎlù"
+      ],
+      [
+       "ní tǔ",
+       "nítǔ"
+      ],
+      [
+       "bà ba",
+       "bàba"
+      ],
+      [
+       "mā ma",
+       "māma"
+      ]
+     ],
+     "explanation": "大地 dà dì，马路 mǎ lù，泥土 ní tǔ；“爸爸”“妈妈”的第二个字读轻声，不标调：bà ba、mā ma。每个词 3 分。"
+    }
+   ]
+  },
+  {
+   "title": "四、{读一读|dú yì dú}，{写出字母|xiě chū zì mǔ}",
+   "items": [
+    {
+     "id": "4",
+     "no": 4,
+     "type": "fill",
+     "score": 12,
+     "blank": "paren",
+     "text": "{右下半圆|yòu xià bàn yuán}[0]　{左下半圆|zuǒ xià bàn yuán}[1]　{右上半圆|yòu shàng bàn yuán}[2]\n{一个门洞|yí gè mén dòng}[3]　{两个门洞|liǎng gè mén dòng}[4]　{一根小棍|yì gēn xiǎo gùn}[5]",
+     "answers": [
+      [
+       "b"
+      ],
+      [
+       "d"
+      ],
+      [
+       "p"
+      ],
       [
        "n"
-      ]
-     ],
-     "score": 4,
-     "explanation": "声母的顺序是 d t n l，第三个是 n。"
-    },
-    {
-     "id": "4-3",
-     "type": "fill",
-     "text": "按顺序写单韵母：a　o　[0]　i　u　ü",
-     "answers": [
-      [
-       "e"
-      ]
-     ],
-     "score": 4,
-     "explanation": "单韵母的顺序是 a o e i u ü，第三个是 e。"
-    },
-    {
-     "id": "4-4",
-     "type": "fill",
-     "text": "《小白兔》：小白兔，穿皮袄，耳朵[0]，尾巴[1]。",
-     "answers": [
-      [
-       "长"
       ],
       [
-       "小"
-      ]
-     ],
-     "score": 4,
-     "explanation": "儿歌原句：小白兔，穿皮袄，耳朵长，尾巴小。"
-    },
-    {
-     "id": "4-5",
-     "type": "fill",
-     "text": "《小白兔》：三瓣嘴，胡子[0]，一动一动总在[1]。",
-     "answers": [
-      [
-       "翘"
+       "m"
       ],
       [
-       "笑"
+       "l"
       ]
      ],
-     "score": 4,
-     "explanation": "儿歌原句：三瓣嘴，胡子翘，一动一动总在笑。"
+     "explanation": "右下半圆 b，左下半圆 d，右上半圆 p；一个门洞 n，两个门洞 m，一根小棍 l。每空 2 分。"
     }
    ]
   },
   {
-   "title": "五、判断对错",
+   "title": "五、{按顺序填一填|àn shùn xù tián yì tián}，{再选一选|zài xuǎn yì xuǎn}",
    "items": [
     {
      "id": "5-1",
-     "type": "judge",
-     "prompt": "i、u、ü 都是单韵母。",
-     "answer": true,
-     "score": 4,
-     "explanation": "单韵母有 a o e i u ü 六个，i、u、ü 都在里面。"
+     "no": 5,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 10,
+     "blank": "paren",
+     "text": "{单韵母|dān yùn mǔ}：a　o　[0]　i　[1]　ü\n{声母|shēng mǔ}：b　[2]　m　f　　d　t　[3]　[4]",
+     "answers": [
+      [
+       "e"
+      ],
+      [
+       "u"
+      ],
+      [
+       "p"
+      ],
+      [
+       "n"
+      ],
+      [
+       "l"
+      ]
+     ],
+     "explanation": "单韵母 a o e i u ü；声母 b p m f、d t n l。每空 2 分。"
     },
     {
      "id": "5-2",
-     "type": "judge",
-     "prompt": "b、p、m、f 都是声母。",
-     "answer": true,
+     "no": 5,
+     "sub": "(2)",
+     "type": "choice",
      "score": 4,
-     "explanation": "b p m f 是我们最先学的四个声母。"
+     "prompt": "{下面哪一组都是声母|xià miàn nǎ yì zǔ dōu shì shēng mǔ}？（　　）",
+     "options": [
+      "b　o　m",
+      "d　t　f",
+      "i　u　l"
+     ],
+     "answer": "d　t　f",
+     "explanation": "d、t、f 都是声母；o、i、u 是单韵母。"
+    }
+   ]
+  },
+  {
+   "title": "六、{读一读|dú yì dú}，{连一连|lián yì lián}",
+   "items": [
+    {
+     "id": "6-1",
+     "no": 6,
+     "sub": "(1)",
+     "type": "match",
+     "score": 10,
+     "prompt": "{拼一拼|pīn yì pīn}，{把音节和字连起来|bǎ yīn jié hé zì lián qǐ lái}。",
+     "left": [
+      "dì",
+      "tǔ",
+      "mù",
+      "nǐ",
+      "mǎ"
+     ],
+     "right": [
+      "木",
+      "马",
+      "你",
+      "地",
+      "土",
+      "他"
+     ],
+     "answer": [
+      "地",
+      "土",
+      "木",
+      "你",
+      "马"
+     ],
+     "explanation": "地 dì，土 tǔ，木 mù，你 nǐ，马 mǎ；“他”读 tā。"
     },
     {
-     "id": "5-3",
-     "type": "judge",
-     "prompt": "“ǐ”读第二声。",
-     "answer": false,
+     "id": "6-2",
+     "no": 6,
+     "sub": "(2)",
+     "type": "match",
+     "score": 6,
+     "prompt": "{连一连|lián yì lián}，{读第几声|dú dì jǐ shēng}？",
+     "left": [
+      "ō",
+      "ó",
+      "ǒ"
+     ],
+     "right": [
+      "{第一声|dì yī shēng}",
+      "{第二声|dì èr shēng}",
+      "{第三声|dì sān shēng}",
+      "{第四声|dì sì shēng}"
+     ],
+     "answer": [
+      "{第一声|dì yī shēng}",
+      "{第二声|dì èr shēng}",
+      "{第三声|dì sān shēng}"
+     ],
+     "explanation": "一声平（ˉ），二声扬（ˊ），三声拐弯（ˇ），四声降（ˋ）。"
+    }
+   ]
+  },
+  {
+   "title": "七、{读儿歌|dú ér gē}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{小白兔|xiǎo bái tù}",
+   "passage": "{小白兔|xiǎo bái tù}，{穿皮袄|chuān pí ǎo}，\n{耳朵长|ěr duo cháng}，{尾巴小|wěi ba xiǎo}。\n{三瓣嘴|sān bàn zuǐ}，{胡子翘|hú zi qiào}，\n{一动一动总在笑|yí dòng yí dòng zǒng zài xiào}。",
+   "items": [
+    {
+     "id": "7-1",
+     "no": 7,
+     "sub": "(1)",
+     "type": "fill",
      "score": 4,
-     "explanation": "“ǐ”的声调是“ˇ”，读第三声。"
+     "blank": "paren",
+     "text": "{小白兔的耳朵|xiǎo bái tù de ěr duo}[0]，{尾巴|wěi ba}[1]。（{填|tián}“{长|cháng}”{或|huò}“{小|xiǎo}”）",
+     "answers": [
+      [
+       "长",
+       "cháng"
+      ],
+      [
+       "小",
+       "xiǎo"
+      ]
+     ],
+     "explanation": "儿歌原句：耳朵长，尾巴小。每空 2 分。"
     },
     {
-     "id": "5-4",
-     "type": "judge",
-     "prompt": "“d”的半圆在左下边。",
-     "answer": true,
+     "id": "7-2",
+     "no": 7,
+     "sub": "(2)",
+     "type": "choice",
      "score": 4,
-     "explanation": "左下半圆 d d d，右下半圆才是 b。"
+     "prompt": "{小白兔穿的是什么|xiǎo bái tù chuān de shì shén me}？（　　）",
+     "options": [
+      "{皮袄|pí ǎo}",
+      "{裙子|qún zi}",
+      "{雨衣|yǔ yī}"
+     ],
+     "answer": "{皮袄|pí ǎo}",
+     "explanation": "儿歌第一句：小白兔，穿皮袄。"
+    },
+    {
+     "id": "7-3",
+     "no": 7,
+     "sub": "(3)",
+     "type": "short",
+     "score": 7,
+     "lines": 2,
+     "prompt": "{照样子|zhào yàng zi}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）\n{小白兔|xiǎo bái tù}，{耳朵长|ěr duo cháng}，{尾巴小|wěi ba xiǎo}。\n{小花猫|xiǎo huā māo}，____，____。",
+     "reference": "示例：小花猫，眼睛圆，胡子长。",
+     "points": [
+      "写出小花猫的两个样子，各 3 分",
+      "句子通顺 1 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "第二单元汉语拼音 1—4 课：a o e、i u ü、b p m f、d t n l 和“读一读”儿歌《小白兔》。"
+   "第二单元汉语拼音 1—4 课：a o e、i u ü、b p m f、d t n l 和“读一读”儿歌《小白兔》。版式照 NAS 一上期末样卷，题目全部注音，以拼音为主。",
+   "考音节、标调、连字的题里，被考的字词不注音（注了就把答案露出来了）：三题的词语、六(1)的字。这一单元还没有写字，所以没有田字格。",
+   "《小白兔》与 NAS 课文原文逐字一致；“耳朵长”的“长”读 cháng，已人工核对。“右下半圆 b”等是教学常用的字母儿歌（旧卷沿用）。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

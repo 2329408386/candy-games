@@ -6,590 +6,553 @@
  "kind": "final",
  "set": 5,
  "title": "一年级上册 期末测试卷（五）",
+ "layout": "exam",
  "minutes": 70,
  "total": 100,
  "sections": [
   {
-   "title": "一、拼音小能手",
+   "title": "一、{看图|kàn tú}，{选择合适的韵母填一填|xuǎn zé hé shì de yùn mǔ tián yì tián}，{并加上声调|bìng jiā shàng shēng diào}",
    "items": [
     {
-     "id": "1-1",
-     "type": "choice",
-     "prompt": "“国旗”的拼音是哪一个？",
-     "options": [
-      "guó jí",
-      "gó qí",
-      "guó qí",
-      "guǒ qí"
+     "id": "1",
+     "no": 1,
+     "type": "fill",
+     "score": 4,
+     "blank": "paren",
+     "text": "1. o—uo　🇨🇳 g[0] qí　　2. u—ü　🌧️ xià y[1]\n3. ian—iang　🐘 dà x[2]　　4. a—ia　🐴 m[3]",
+     "answers": [
+      [
+       "uó"
+      ],
+      [
+       "ǔ"
+      ],
+      [
+       "iàng"
+      ],
+      [
+       "ǎ"
+      ]
      ],
-     "answer": "guó qí",
-     "score": 2,
-     "explanation": "“国”是三拼音节 guó，“旗”读 qí。"
-    },
-    {
-     "id": "1-2",
-     "type": "choice",
-     "prompt": "“影子”的拼音是哪一个？",
-     "options": [
-      "yǐng zi",
-      "yǐn zi",
-      "yǒng zi",
-      "yǐng zhi"
-     ],
-     "answer": "yǐng zi",
-     "score": 2,
-     "explanation": "“影”是整体认读音节 yǐng，“子”读轻声 zi。"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "“橡皮”的拼音是哪一个？",
-     "options": [
-      "xiàn pí",
-      "xiàng bí",
-      "shàng pí",
-      "xiàng pí"
-     ],
-     "answer": "xiàng pí",
-     "score": 2,
-     "explanation": "“橡”是三拼音节 xiàng，“皮”读 pí。"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "下面哪个音节是两拼音节？",
-     "options": [
-      "guā",
-      "mā",
-      "huǒ",
-      "xiǎo"
-     ],
-     "answer": "mā",
-     "score": 2,
-     "explanation": "mā 由 m 和 ā 两部分拼成；另外三个都是三拼音节。"
-    },
-    {
-     "id": "1-5",
-     "type": "choice",
-     "prompt": "y 和 ü 组成的整体认读音节，正确的写法是哪一个？",
-     "options": [
-      "yü",
-      "wu",
-      "yu",
-      "yi"
-     ],
-     "answer": "yu",
-     "score": 2,
-     "explanation": "小 ü 见到 y，去掉两点，写作 yu。"
+     "explanation": "国旗 guó qí（三拼音节 g-u-ó）；下雨 xià yǔ（ü 和 y 相拼，去掉两点写作 u）；大象 dà xiàng（后鼻韵母 iang）；马 mǎ（两拼音节）。"
     }
    ]
   },
   {
-   "title": "二、看拼音，写字词",
-   "instruction": "读拼音，把字词写在括号里。",
+   "title": "二、{给加点字选择正确的读音|gěi jiā diǎn zì xuǎn zé zhèng què de dú yīn}",
    "items": [
     {
      "id": "2-1",
-     "type": "fill",
-     "text": "sì shí [0]",
-     "answers": [
-      [
-       "四十"
-      ]
+     "no": 2,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{影}{子|zi}",
+     "options": [
+      "yǐng",
+      "yǐn"
      ],
-     "score": 2,
-     "explanation": "数字：四十。"
+     "answer": "yǐng",
+     "explanation": "“影”是后鼻韵母，读 yǐng。"
     },
     {
      "id": "2-2",
-     "type": "fill",
-     "text": "kāi kǒu [0]",
-     "answers": [
-      [
-       "开口"
-      ]
+     "no": 2,
+     "sub": "(2)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{橡}{皮|pí}",
+     "options": [
+      "xiàng",
+      "xiàn"
      ],
-     "score": 2,
-     "explanation": "“开”和“口”：开口。"
+     "answer": "xiàng",
+     "explanation": "“橡”是三拼音节、后鼻韵母，读 xiàng。"
     },
     {
      "id": "2-3",
-     "type": "fill",
-     "text": "lì zhèng [0]",
-     "answers": [
-      [
-       "立正"
-      ]
+     "no": 2,
+     "sub": "(3)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{旗}{子|zi}",
+     "options": [
+      "qí",
+      "jí"
      ],
-     "score": 2,
-     "explanation": "“立”和“正”：立正。"
+     "answer": "qí",
+     "explanation": "“旗”的声母是 q，读 qí。"
     },
     {
      "id": "2-4",
-     "type": "fill",
-     "text": "bái yún [0]",
-     "answers": [
-      [
-       "白云"
-      ]
+     "no": 2,
+     "sub": "(4)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{宝贝真不|bǎo bèi zhēn bù}{少}",
+     "options": [
+      "shǎo",
+      "shào"
      ],
-     "score": 2,
-     "explanation": "“白”和“云”：白云。"
+     "answer": "shǎo",
+     "explanation": "“不少”是很多，“少”读 shǎo。"
     },
     {
      "id": "2-5",
-     "type": "fill",
-     "text": "wǔ yuè [0]",
-     "answers": [
-      [
-       "五月"
-      ]
+     "no": 2,
+     "sub": "(5)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{快快|kuài kuài}{乐}{乐|lè}",
+     "options": [
+      "lè",
+      "yuè"
      ],
-     "score": 2,
-     "explanation": "“五”和“月”：五月。"
+     "answer": "lè",
+     "explanation": "“快乐”的“乐”读 lè。"
     },
     {
      "id": "2-6",
-     "type": "fill",
-     "text": "xià yǔ [0]",
-     "answers": [
-      [
-       "下雨"
-      ]
+     "no": 2,
+     "sub": "(6)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{你|nǐ}{为}{什么背上小书包|shén me bèi shàng xiǎo shū bāo}",
+     "options": [
+      "wèi",
+      "wéi"
      ],
-     "score": 2,
-     "explanation": "“下”和“雨”：下雨。"
+     "answer": "wèi",
+     "explanation": "“为什么”的“为”读 wèi。"
+    },
+    {
+     "id": "2-7",
+     "no": 2,
+     "sub": "(7)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{长}{大要为人民立功劳|dà yào wèi rén mín lì gōng láo}",
+     "options": [
+      "zhǎng",
+      "cháng"
+     ],
+     "answer": "zhǎng",
+     "explanation": "“长大”的“长”读 zhǎng。"
     }
    ]
   },
   {
-   "title": "三、字词小能手",
+   "title": "三、{看图或拼音|kàn tú huò pīn yīn}，{写字词|xiě zì cí}",
    "items": [
     {
      "id": "3-1",
-     "type": "choice",
-     "prompt": "“儿”一共有几画？",
-     "options": [
-      "1画",
-      "3画",
-      "2画",
-      "4画"
+     "no": 3,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 6,
+     "blank": "grid",
+     "text": "{看图写字|kàn tú xiě zì}：\n❤️[0]　🌲🌲[1]　🖐️[2]　👧[3]　💧[4]　⬇️[5]",
+     "answers": [
+      [
+       "心"
+      ],
+      [
+       "林"
+      ],
+      [
+       "五"
+      ],
+      [
+       "女"
+      ],
+      [
+       "水"
+      ],
+      [
+       "下"
+      ]
      ],
-     "answer": "2画",
-     "score": 2,
-     "explanation": "“儿”：撇、竖弯钩，一共2画。"
+     "explanation": "图上依次是心、两棵树（双木林）、五根手指（五）、女孩（女）、水滴（水）、向下的箭头（下）。"
     },
     {
      "id": "3-2",
-     "type": "choice",
-     "prompt": "“月”的第一笔是什么？",
-     "options": [
-      "撇",
-      "横折钩",
-      "竖",
-      "横"
+     "no": 3,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 20,
+     "blank": "grid",
+     "text": "{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}：\n[0|sì shí]　[1|kāi kǒu]　[2|lì zhèng]　[3|bái yún]　[4|wǔ yuè]\n[5|xià yǔ]　[6|zhú lín]　[7|huí lái]　[8|hǎo duō]　[9|běn zi]",
+     "answers": [
+      [
+       "四十"
+      ],
+      [
+       "开口"
+      ],
+      [
+       "立正"
+      ],
+      [
+       "白云"
+      ],
+      [
+       "五月"
+      ],
+      [
+       "下雨"
+      ],
+      [
+       "竹林"
+      ],
+      [
+       "回来"
+      ],
+      [
+       "好多"
+      ],
+      [
+       "本子"
+      ]
      ],
-     "answer": "撇",
-     "score": 2,
-     "explanation": "“月”：撇、横折钩、横、横，第一笔是撇。"
-    },
-    {
-     "id": "3-3",
-     "type": "choice",
-     "prompt": "“三人众”的“众”是什么意思？",
-     "options": [
-      "一个人",
-      "很多人",
-      "两个人",
-      "大人"
-     ],
-     "answer": "很多人",
-     "score": 2,
-     "explanation": "三个“人”组成“众”，表示人很多。"
-    },
-    {
-     "id": "3-4",
-     "type": "choice",
-     "prompt": "一（  ）国旗",
-     "options": [
-      "本",
-      "朵",
-      "只",
-      "面"
-     ],
-     "answer": "面",
-     "score": 2,
-     "explanation": "国旗用“面”：一面国旗。"
-    },
-    {
-     "id": "3-5",
-     "type": "choice",
-     "prompt": "和“来”意思相反的字是哪一个？",
-     "options": [
-      "去",
-      "到",
-      "回",
-      "在"
-     ],
-     "answer": "去",
-     "score": 2,
-     "explanation": "来和去意思相反。"
-    },
-    {
-     "id": "3-6",
-     "type": "choice",
-     "prompt": "（  ）的山路",
-     "options": [
-      "圆圆",
-      "弯弯",
-      "尖尖",
-      "方方"
-     ],
-     "answer": "弯弯",
-     "score": 2,
-     "explanation": "《月儿弯弯》：山路弯弯到校园。"
-    },
-    {
-     "id": "3-7",
-     "type": "choice",
-     "prompt": "下面哪一组说的都是身体的部位？",
-     "options": [
-      "日 月 山",
-      "金 木 水",
-      "口 耳 目",
-      "天 地 人"
-     ],
-     "answer": "口 耳 目",
-     "score": 2,
-     "explanation": "口是嘴巴，耳是耳朵，目是眼睛，都是身体的部位。"
-    },
-    {
-     "id": "3-8",
-     "type": "choice",
-     "prompt": "下面哪个字里有“日”？",
-     "options": [
-      "林",
-      "男",
-      "众",
-      "明"
-     ],
-     "answer": "明",
-     "score": 2,
-     "explanation": "日月明：“明”的左边是“日”。"
+     "explanation": "每个词 2 分，一个字 1 分。“四”是平舌音、“十”是翘舌音；“林”左边的“木”捺变点。"
     }
    ]
   },
   {
-   "title": "四、句子和标点",
+   "title": "四、{读一读|dú yì dú}，{连一连|lián yì lián}",
    "items": [
     {
      "id": "4-1",
-     "type": "fill",
-     "text": "给句子加上标点：你会叠纸飞机吗[0]",
-     "answers": [
-      [
-       "？",
-       "?"
-      ]
+     "no": 4,
+     "sub": "(1)",
+     "type": "match",
+     "score": 4,
+     "prompt": "《{对韵歌|duì yùn gē}》：{连一连|lián yì lián}，{对一对|duì yí duì}。",
+     "left": [
+      "{云对|yún duì}",
+      "{雪对|xuě duì}",
+      "{山清对|shān qīng duì}",
+      "{柳绿对|liǔ lǜ duì}"
      ],
-     "score": 2,
-     "explanation": "句子里有“吗”，是问话，用问号。"
+     "right": [
+      "{桃红|táo hóng}",
+      "{雨|yǔ}",
+      "{水秀|shuǐ xiù}",
+      "{风|fēng}"
+     ],
+     "answer": [
+      "{雨|yǔ}",
+      "{风|fēng}",
+      "{水秀|shuǐ xiù}",
+      "{桃红|táo hóng}"
+     ],
+     "explanation": "《对韵歌》：云对雨，雪对风。花对树，鸟对虫。山清对水秀，柳绿对桃红。"
     },
     {
      "id": "4-2",
-     "type": "fill",
-     "text": "给句子加上标点：我们向着国旗敬礼[0]",
-     "answers": [
-      [
-       "。",
-       "."
-      ]
+     "no": 4,
+     "sub": "(2)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{连一连|lián yì lián}，{把句子补充完整|bǎ jù zi bǔ chōng wán zhěng}。",
+     "left": [
+      "{一年之计在于春|yì nián zhī jì zài yú chūn}，",
+      "{百尺竿头|bǎi chǐ gān tóu}，",
+      "{我们是祖国的花朵|wǒ men shì zǔ guó de huā duǒ}，",
+      "{一片两片三四片|yí piàn liǎng piàn sān sì piàn}，"
      ],
-     "score": 2,
-     "explanation": "这句话说的是一件事，末尾用句号。"
-    },
-    {
-     "id": "4-3",
-     "type": "choice",
-     "prompt": "下面哪句话说得不对？",
-     "options": [
-      "小鸟在天上飞。",
-      "鱼儿在水里游。",
-      "太阳从西边升起来。",
-      "冬天会下雪。"
+     "right": [
+      "{祖国就是我们的家|zǔ guó jiù shì wǒ men de jiā}。",
+      "{五片六片七八片|wǔ piàn liù piàn qī bā piàn}。",
+      "{一日之计在于晨|yí rì zhī jì zài yú chén}。",
+      "{更进一步|gèng jìn yí bù}。"
      ],
-     "answer": "太阳从西边升起来。",
-     "score": 2,
-     "explanation": "太阳是从东边升起来的，所以这句话不对。"
-    },
-    {
-     "id": "4-4",
-     "type": "choice",
-     "prompt": "“天黑了，（  ）星星出来了。”括号里填哪个词最合适？",
-     "options": [
-      "一条条",
-      "一颗颗",
-      "一朵朵",
-      "一本本"
+     "answer": [
+      "{一日之计在于晨|yí rì zhī jì zài yú chén}。",
+      "{更进一步|gèng jìn yí bù}。",
+      "{祖国就是我们的家|zǔ guó jiù shì wǒ men de jiā}。",
+      "{五片六片七八片|wǔ piàn liù piàn qī bā piàn}。"
      ],
-     "answer": "一颗颗",
-     "score": 2,
-     "explanation": "星星用“颗”：一颗颗星星。"
+     "explanation": "名言“一年之计在于春，一日之计在于晨”“百尺竿头，更进一步”；儿歌《家》“我们是祖国的花朵，祖国就是我们的家”；数字诗“一片两片三四片，五片六片七八片”。"
     }
    ]
   },
   {
-   "title": "五、积累背诵",
-   "instruction": "背一背，把句子写完整。",
+   "title": "五、{星期|xīng qī}{一|yī}{早上|zǎo shang}，{同学们在操场上升国旗|tóng xué men zài cāo chǎng shàng shēng guó qí}。{看图完成练习|kàn tú wán chéng liàn xí}",
+   "instruction": "🇨🇳　🧒👧🧒👦👧　🌳🌳",
    "items": [
     {
      "id": "5-1",
+     "no": 5,
+     "sub": "(1)",
      "type": "fill",
-     "text": "一年之计在于春，[0]。",
+     "score": 6,
+     "blank": "paren",
+     "text": "{在括号里填上合适的量词|zài kuò hào lǐ tián shàng hé shì de liàng cí}。\n{一|yí}[0]{国旗|guó qí}　{一|yì}[1]{同学|tóng xué}　{两|liǎng}[2]{大树|dà shù}",
      "answers": [
       [
-       "一日之计在于晨"
+       "面"
+      ],
+      [
+       "群"
+      ],
+      [
+       "棵"
       ]
      ],
-     "score": 3,
-     "explanation": "名言：一年之计在于春，一日之计在于晨。"
+     "explanation": "一面国旗，一群同学，两棵大树。每空 2 分。"
     },
     {
      "id": "5-2",
+     "no": 5,
+     "sub": "(2)",
      "type": "fill",
-     "text": "百尺竿头，[0]。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{读句子|dú jù zi}，{写出加点字的反义词|xiě chū jiā diǎn zì de fǎn yì cí}。\n{一只小鸟飞|yì zhī xiǎo niǎo fēi}{来}{了|le}，{一会儿又飞|yí huì r yòu fēi}[0]{了|le}。\n{旗杆|qí gān}{高}，{小树|xiǎo shù}[1]。",
      "answers": [
       [
-       "更进一步"
-      ]
-     ],
-     "score": 3,
-     "explanation": "名言：百尺竿头，更进一步。"
-    },
-    {
-     "id": "5-3",
-     "type": "fill",
-     "text": "一片两片三四片，五片六片七八片，九片十片无数片，[0]。",
-     "answers": [
-      [
-       "飞入芦花都不见"
-      ]
-     ],
-     "score": 3,
-     "explanation": "数字诗最后一句：飞入芦花都不见。"
-    },
-    {
-     "id": "5-4",
-     "type": "fill",
-     "text": "《四季》：草芽尖尖，他对[0]说：“我是春天。”",
-     "answers": [
-      [
-       "小鸟"
-      ]
-     ],
-     "score": 3,
-     "explanation": "课文原句：草芽尖尖，他对小鸟说：“我是春天。”"
-    },
-    {
-     "id": "5-5",
-     "type": "fill",
-     "text": "《家》：我们是祖国的[0]，祖国就是我们的[1]。",
-     "answers": [
-      [
-       "花朵"
+       "去",
+       "走"
       ],
       [
-       "家"
+       "矮",
+       "低"
       ]
      ],
-     "score": 3,
-     "explanation": "儿歌原句：我们是祖国的花朵，祖国就是我们的家。"
-    },
-    {
-     "id": "5-6",
-     "type": "fill",
-     "text": "《对韵歌》：云对雨，雪对风。花对树，[0]。",
-     "answers": [
-      [
-       "鸟对虫"
-      ]
-     ],
-     "score": 3,
-     "explanation": "课文原句：花对树，鸟对虫。"
+     "explanation": "“来”的反义词是“去”，“高”的反义词是“矮”（也可以写“低”）。每空 2 分。"
     }
    ]
   },
   {
-   "title": "六、课内阅读：两件宝",
-   "passage": "人有两件宝，\n双手和大脑。\n双手会做工，\n大脑会思考。\n用手不用脑，\n事情做不好。\n用脑不用手，\n啥也办不到。\n用手又用脑，\n才能有创造。",
+   "title": "六、{照样子|zhào yàng zi}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
      "id": "6-1",
-     "type": "choice",
-     "prompt": "下面哪件事主要是靠“双手”来做的？",
-     "options": [
-      "想一个好办法",
-      "扫地",
-      "记住一首诗",
-      "猜一个谜语"
-     ],
-     "answer": "扫地",
-     "score": 3,
-     "explanation": "课文说“双手会做工”，扫地主要靠双手来做。"
+     "no": 6,
+     "sub": "(1)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{天黑了|tiān hēi le}，{一颗颗星星出来了|yì kē kē xīng xing chū lái le}。\n{下雪了|xià xuě le}，{一|yí}____{雪花飘下来了|xuě huā piāo xià lái le}。",
+     "reference": "下雪了，一片片雪花飘下来了。",
+     "points": [
+      "填出“片片”3 分",
+      "句子通顺 1 分"
+     ]
     },
     {
      "id": "6-2",
-     "type": "choice",
-     "prompt": "照课文说，怎样才能有创造？",
-     "options": [
-      "只用手",
-      "只用脑",
-      "用手又用脑",
-      "什么也不用"
-     ],
-     "answer": "用手又用脑",
-     "score": 3,
-     "explanation": "课文说：用手又用脑，才能有创造。"
-    },
-    {
-     "id": "6-3",
-     "type": "choice",
-     "prompt": "“啥也办不到”里的“啥”是什么意思？",
-     "options": [
-      "谁",
-      "什么",
-      "哪里",
-      "怎么"
-     ],
-     "answer": "什么",
-     "score": 3,
-     "explanation": "“啥”就是“什么”，“啥也办不到”就是什么也办不到。"
-    },
-    {
-     "id": "6-4",
-     "type": "choice",
-     "prompt": "“双手”的“双”是什么意思？",
-     "options": [
-      "一个",
-      "三个",
-      "很多",
-      "两个"
-     ],
-     "answer": "两个",
-     "score": 3,
-     "explanation": "“双”是两个，“双手”就是两只手。"
+     "no": 6,
+     "sub": "(2)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{花更红了|huā gèng hóng le}，{草更绿了|cǎo gèng lǜ le}。\n____{更|gèng}____{了|le}，____{更|gèng}____{了|le}。",
+     "reference": "示例：天更蓝了，水更清了。",
+     "points": [
+      "前后两部分各写出一样东西和它的样子，各 1.5 分",
+      "句子通顺 1 分"
+     ]
     }
    ]
   },
   {
-   "title": "七、课外阅读：小花籽",
-   "passage": "小花籽\n春天，小女孩在花盆里种下一颗小花籽。\n她每天给花籽浇水，还把花盆搬到有太阳的窗台上。\n过了几天，泥土里钻出了一棵小绿芽。小绿芽一天天长高，长出了绿叶子。\n一天早上，小女孩看见花盆里开出了一朵红红的小花。她高兴地拍着手说：“我的花开啦！”",
+   "title": "七、{根据所学内容填空|gēn jù suǒ xué nèi róng tián kòng}",
    "items": [
     {
      "id": "7-1",
-     "type": "choice",
-     "prompt": "小女孩在花盆里种下了什么？",
-     "options": [
-      "一棵小树",
-      "一颗小花籽",
-      "一粒豆子",
-      "一颗西瓜子"
+     "no": 7,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 4,
+     "blank": "grid",
+     "text": "{一二|yī èr}[0|sān]{四|sì}[1|wǔ]，{金木|jīn mù}[2|shuǐ][3|huǒ]{土|tǔ}。",
+     "answers": [
+      [
+       "三"
+      ],
+      [
+       "五"
+      ],
+      [
+       "水"
+      ],
+      [
+       "火"
+      ]
      ],
-     "answer": "一颗小花籽",
-     "score": 3,
-     "explanation": "短文第一句：小女孩在花盆里种下一颗小花籽。"
+     "explanation": "《金木水火土》。"
     },
     {
      "id": "7-2",
-     "type": "choice",
-     "prompt": "小女孩把花盆搬到了哪里？",
-     "options": [
-      "床底下",
-      "门外的雪地里",
-      "有太阳的窗台上",
-      "冰箱里"
+     "no": 7,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 2,
+     "blank": "grid",
+     "text": "{双手会做|shuāng shǒu huì zuò}[0|gōng]，{大脑会思考|dà nǎo huì sī kǎo}。……{用脑不用|yòng nǎo bú yòng}[1|shǒu]，{啥也办不到|shá yě bàn bú dào}。",
+     "answers": [
+      [
+       "工"
+      ],
+      [
+       "手"
+      ]
      ],
-     "answer": "有太阳的窗台上",
-     "score": 3,
-     "explanation": "短文说：还把花盆搬到有太阳的窗台上。"
+     "explanation": "《两件宝》。"
     },
     {
      "id": "7-3",
-     "type": "choice",
-     "prompt": "最后，花盆里开出了一朵什么颜色的花？",
-     "options": [
-      "黄黄的",
-      "白白的",
-      "蓝蓝的",
-      "红红的"
-     ],
-     "answer": "红红的",
+     "no": 7,
+     "sub": "(3)",
+     "type": "fill",
      "score": 3,
-     "explanation": "短文说：花盆里开出了一朵红红的小花。"
+     "blank": "grid",
+     "text": "{上课静悄悄|shàng kè jìng qiāo qiāo}，[0|xià]{课不乱跑|kè bú luàn pǎo}。[1|tiān][2|tiān]{起得早|qǐ de zǎo}，{陪我去学校|péi wǒ qù xué xiào}。",
+     "answers": [
+      [
+       "下"
+      ],
+      [
+       "天"
+      ],
+      [
+       "天"
+      ]
+     ],
+     "explanation": "《小书包》。"
     },
     {
      "id": "7-4",
-     "type": "short",
-     "prompt": "小花籽是怎样一步一步变成小花的？按顺序说一说。",
-     "reference": "小花籽先从泥土里钻出一棵小绿芽，小绿芽一天天长高，长出了绿叶子，最后开出了一朵红红的小花。",
-     "points": [
-      "先钻出小绿芽",
-      "再长高、长出绿叶子",
-      "最后开出红红的小花"
+     "no": 7,
+     "sub": "(4)",
+     "type": "fill",
+     "score": 3,
+     "blank": "grid",
+     "text": "{我爱|wǒ ài}[0|wǔ]{星红旗|xīng hóng qí}。{我爱北京|wǒ ài běi jīng}[1|tiān]{安门|ān mén}。{我爱|wǒ ài}[2|cháng]{江|jiāng}，{我爱黄河|wǒ ài huáng hé}。",
+     "answers": [
+      [
+       "五"
+      ],
+      [
+       "天"
+      ],
+      [
+       "长"
+      ]
      ],
-     "score": 7
+     "explanation": "《我爱我们的祖国》。"
     }
    ]
   },
   {
-   "title": "八、判断对错",
+   "title": "八、{口语交际|kǒu yǔ jiāo jì}：{向别人借东西|xiàng bié rén jiè dōng xi}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
-     "id": "8-1",
-     "type": "judge",
-     "prompt": "《小小的船》里，“我”坐在船里，看见了闪闪的星星和蓝蓝的天。",
-     "answer": true,
-     "score": 2,
-     "explanation": "课文说：只看见闪闪的星星蓝蓝的天。"
+     "id": "8",
+     "no": 8,
+     "type": "short",
+     "score": 6,
+     "lines": 3,
+     "prompt": "{上课前|shàng kè qián}，{你发现自己忘了带橡皮|nǐ fā xiàn zì jǐ wàng le dài xiàng pí}，{想向同桌借一下|xiǎng xiàng tóng zhuō jiè yí xià}。{你会怎么说|nǐ huì zěn me shuō}？{用完还给同桌时|yòng wán huán gěi tóng zhuō shí}，{你又会怎么说|nǐ yòu huì zěn me shuō}？",
+     "reference": "示例：借的时候说：“请问，你的橡皮能借我用一下吗？”还的时候说：“谢谢你！橡皮还给你。”",
+     "points": [
+      "借的时候用上“请”，说清楚借什么 3 分",
+      "还的时候说“谢谢”3 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "九、{读短文|dú duǎn wén}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{冬天的早上|dōng tiān de zǎo shang}",
+   "passage": "{冬天的早上|dōng tiān de zǎo shang}，{天还没亮|tiān hái méi liàng}，{窗外飘着雪花|chuāng wài piāo zhe xuě huā}。\n{妈妈叫明明起床|mā ma jiào míng míng qǐ chuáng}，{明明说|míng míng shuō}：“{好冷啊|hǎo lěng a}，{我再睡一会儿|wǒ zài shuì yí huì r}。”\n{妈妈笑着说|mā ma xiào zhe shuō}：“{小鸟早就起来找吃的了|xiǎo niǎo zǎo jiù qǐ lái zhǎo chī de le}。”\n{明明一听|míng míng yì tīng}，{马上穿好衣服|mǎ shàng chuān hǎo yī fu}，{戴上帽子和围巾|dài shàng mào zi hé wéi jīn}，{高高兴兴地去上学了|gāo gāo xìng xìng de qù shàng xué le}。",
+   "items": [
+    {
+     "id": "9-1",
+     "no": 9,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 3,
+     "prompt": "{明明起床的时候|míng míng qǐ chuáng de shí hou}，{窗外飘着什么|chuāng wài piāo zhe shén me}？（　　）",
+     "options": [
+      "{雨点|yǔ diǎn}",
+      "{雪花|xuě huā}",
+      "{树叶|shù yè}"
+     ],
+     "answer": "{雪花|xuě huā}",
+     "explanation": "短文第一句：窗外飘着雪花。"
     },
     {
-     "id": "8-2",
-     "type": "judge",
-     "prompt": "《在一起》中，小黄鸡和小黑鸡在青草地上做游戏。",
-     "answer": true,
+     "id": "9-2",
+     "no": 9,
+     "sub": "(2)",
+     "type": "fill",
      "score": 2,
-     "explanation": "儿歌说：青草地上做游戏。"
+     "blank": "paren",
+     "text": "{明明穿好衣服|míng míng chuān hǎo yī fu}，{戴上|dài shàng}[0]{和|hé}[1]。（{用短文里的词填空|yòng duǎn wén lǐ de cí tián kòng}）",
+     "answers": [
+      [
+       "帽子",
+       "围巾"
+      ],
+      [
+       "围巾",
+       "帽子"
+      ]
+     ],
+     "explanation": "见短文最后一段：戴上帽子和围巾。"
     },
     {
-     "id": "8-3",
-     "type": "judge",
-     "prompt": "《秋天》中说，秋天天气热了。",
-     "answer": false,
-     "score": 2,
-     "explanation": "课文说：天气凉了。"
-    },
+     "id": "9-3",
+     "no": 9,
+     "sub": "(3)",
+     "type": "short",
+     "score": 4,
+     "lines": 2,
+     "prompt": "{明明为什么马上起床了|míng míng wèi shén me mǎ shàng qǐ chuáng le}？（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "因为妈妈说小鸟早就起来找吃的了，明明也不想睡懒觉，就马上起床了。",
+     "points": [
+      "说出妈妈说小鸟早就起来找吃的了 3 分",
+      "句子完整 1 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "十、{看图|kàn tú}，{根据提示补全下面的一段话|gēn jù tí shì bǔ quán xià miàn de yí duàn huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+   "items": [
     {
-     "id": "8-4",
-     "type": "judge",
-     "prompt": "《洗手歌》里，是用毛巾来冲冲手的。",
-     "answer": false,
-     "score": 2,
-     "explanation": "清水帮我冲冲手，毛巾给我擦擦手。"
+     "id": "10",
+     "no": 10,
+     "type": "short",
+     "score": 10,
+     "lines": 4,
+     "prompt": "🎉　🏫　👦👧✂️🏮\n{新年快到了|xīn nián kuài dào le}，____{和同学们在|hé tóng xué men zài}____{里|lǐ}____。{有的|yǒu de}____，{有的|yǒu de}____。{教室变得|jiào shì biàn de}____。",
+     "reference": "示例：新年快到了，我和同学们在教室里布置联欢会。有的剪窗花，有的挂灯笼。教室变得漂亮极了。",
+     "points": [
+      "写出地点 2 分",
+      "写出在干什么 2 分",
+      "用“有的……有的……”写出两件事 4 分",
+      "写出教室的样子、句子通顺 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "期末卷范围：全册（我上学了、识字、汉语拼音、各单元课文和语文园地日积月累）。",
-   "课内阅读《两件宝》原文照录 NAS 课文原文（课文排版的折行已连成整句）。",
-   "古诗、名言和数字诗取自知识点汇总“全册必背”，与仓库题库 sites/chinese/banks/g1t1-poetry.json 一致。",
-   "课外阅读《小花籽》为自编短文。"
+   "期末卷范围：全册。版式照期末卷一（NAS 一上期末样卷）：题目和短文全部注音，看图写字、看拼音写词语、课文填空用田字格，有连线题、看图题和看图补全一段话。",
+   "保留旧卷知识点：国旗、影子、橡皮、两拼音节、yu；四十、开口、立正、白云、五月、下雨；一面国旗、来—去、一颗颗；一年之计、百尺竿头、数字诗、《家》《对韵歌》《两件宝》、日月明（双木林）。",
+   "课文填空、连线中的课文句子与 NAS 课文原文逐字一致（《上学歌》《小书包》《我爱我们的祖国》《金木水火土》《雨点儿》）；名言和数字诗不在课文原文里，沿用旧卷写法（知识点汇总）。",
+   "课外阅读《冬天的早上》、看图写话（新年前在教室布置联欢会）为自编。拼音由 pypinyin 生成后人工核对了多音字（少、乐、为、长、还、着、得、地、发）。"
   ],
   "sources": [
-   "统编版语文一年级上册教材",
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
+   "统编版语文一年级上册教材",
    "题目全部自编"
   ]
  }

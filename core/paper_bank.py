@@ -14,6 +14,14 @@ def bare_title(title):
 SECTION_KEYS = ("title", "instruction", "passage", "group", "passageTitle")
 
 
+MARKS = re.compile(r"\{([^{}|\n]+)(?:\|[^{}\n]+)?\}")
+
+
+def unmark(text):
+    """Text without the 拼音 / 加点字 marks ({秋天|qiū tiān} → 秋天, {字} → 字): what the teacher reads."""
+    return MARKS.sub(r"\1", re.sub(r"\[(\d+)\|[^\]\n]+\]", r"[\1]", text or ""))
+
+
 def context(sec, it, stem):
     """What the teacher needs besides the item itself to mark it (exam layout): the question's stem and, for a
     written answer about a passage, the passage."""
@@ -26,7 +34,7 @@ def context(sec, it, stem):
         parts.append("阅读材料" + (f"《{sec['passageTitle']}》" if sec.get("passageTitle") else "") + "：" + sec["passage"][:2000])
     if it.get("table"):
         parts.append("表格：" + " / ".join("｜".join(map(str, row)) for row in it["table"]))
-    return "\n".join(parts)
+    return unmark("\n".join(parts))
 
 
 def draw(paper):

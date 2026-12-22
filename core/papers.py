@@ -72,6 +72,11 @@ def title_of(paper):
     return paper["title"].replace("自测", "测试")
 
 
+def young(paper):
+    """一、二年级: bigger type and room for pinyin over the characters."""
+    return paper["term"][1] in "12" and paper.get("layout") == "exam"
+
+
 def visible():
     return LIVE or admin_signed_in()
 
@@ -121,6 +126,8 @@ def public_item(it):
     out = {k: it[k] for k in keep if k in it}
     if it["type"] == "fill":
         out["blanks"] = len(it["answers"])
+        if it.get("blank") == "grid":
+            out["boxes"] = [len(a[0]) for a in it["answers"]]
     return out
 
 
@@ -136,22 +143,40 @@ def public_paper(pid, body):
 
 
 # ---- exam layout (语文, like a printed 检测卷): numbered questions across the paper, parts (1)(2), boxes and tables ----
-EXAM_KEYS = ("no", "stem", "sub", "bank", "table", "blank", "lines", "grid")
+EXAM_KEYS = ("no", "stem", "sub", "bank", "table", "blank", "lines", "grid", "left", "right")
 NUMERALS = "一二三四五六七八九十"
 DOT = re.compile(r"\{([^{}\n]{1,4})\}")
 
 
+RUBY = re.compile(r"\{([^{}|\n]+)\|([^{}\n]+)\}")
+HAN = re.compile(r"[\u3400-\u9fff]")
+EMOJI = re.compile(r"([\U0001F300-\U0001FAFF\u2600-\u27BF][\uFE0F\u200D\U0001F300-\U0001FAFF]*)")
+BLANK = re.compile(r"\[(\d+)(?:\|([^\]\n]+))?\]")  # [0] or, with pinyin over it, [0|shān shuǐ]
+
+
+def _ruby(m):
+    """{汉字|hàn zì}: pinyin over each character (over the whole run when the counts differ)."""
+    base, syl = m[1], m[2].split()
+    if sum(1 for c in base if HAN.match(c)) != len(syl):
+        return f"<ruby>{base}<rt>{m[2]}</rt></ruby>"
+    it = iter(syl)
+    return "".join(f"<ruby>{c}<rt>{next(it)}</rt></ruby>" if HAN.match(c) else c for c in base)
+
+
 def rich(text):
-    """Escaped text with {字} as a 加点字 (a dot under it) and line breaks kept."""
+    """Escaped text with {汉字|hàn zì} as pinyin over the characters, {字} as a 加点字 (a dot under it), pictures
+    (emoji) drawn large and line breaks kept."""
     from markupsafe import Markup, escape
 
-    out = DOT.sub(r'<span class="dot">\1</span>', str(escape(text or "")))
+    out = RUBY.sub(_ruby, str(escape(text or "")))
+    out = DOT.sub(r'<span class="dot">\1</span>', out)
+    out = EMOJI.sub(r'<span class="pic">\1</span>', out)
     return Markup(out.replace("\n", "<br>"))
 
 
 def plain(text):
-    """Text without the {字} marks, for places that show plain text."""
-    return DOT.sub(r"\1", text or "")
+    """Text without the {字} / {汉字|pinyin} marks, for places that show plain text."""
+    return DOT.sub(r"\1", RUBY.sub(r"\1", text or ""))
 
 
 def heading(sec):
@@ -159,9 +184,10 @@ def heading(sec):
     return sec.get("group") or sec["title"]
 
 
-def exam_sections(body, marks=None):
-    """The sections as the exam layout shows them: each with its questions ({no, stem, score, items}), its score, and
-    on the first section of a group the group's heading and score."""
+def exam_sections(body, marks=None, young=False):
+    """The sections as the exam layout shows them: each with its questions ({no, stem, score, items, bare}), its
+    score, and on the first section of a group the group's heading and score. bare (一、二年级): the section is one
+    question without a stem, its title says what to do, so the question is shown without a number line."""
     marks = marks or {}
     out, groups = [], {}
     for sec in body["sections"]:
@@ -173,6 +199,7 @@ def exam_sections(body, marks=None):
                 qs.append({"no": it.get("no"), "stem": it.get("stem"), "items": [it]})
         for q in qs:
             q["score"] = sum(i["score"] for i in q["items"])
+            q["bare"] = young and len(qs) == 1 and not q["stem"]
         score = sum(q["score"] for q in qs)
         g = groups.setdefault(heading(sec), {"score": 0, "got": 0})
         g["score"] += score
@@ -198,6 +225,8 @@ def key_of(it):
         return it["answers"][0] + (it.get("unit") or "")
     if t == "short":
         return it.get("reference") or ""
+    if t == "match":
+        return "；".join(f"{plain(l)}—{plain(a)}" for l, a in zip(it["left"], it["answer"]))
     return it.get("reference") or "略"
 
 
@@ -298,6 +327,14 @@ def first_marks(body, answers, inks, photos):
         given = answers.get(iid)
         if t in CLICK:
             out[iid] = mark_click(it, given) if given is not None else {"right": False, "points": 0, "given": None, "how": "empty"}
+        elif t == "match":  # 连线: the right-hand item picked for each left-hand one
+            picked = given if isinstance(given, list) else []
+            pairs = [{"given": picked[k] if k < len(picked) and isinstance(picked[k], str) else None} for k in range(len(it["left"]))]
+            for k, pr in enumerate(pairs):
+                pr["right"] = pr["given"] == it["answer"][k]
+            got = sum(pr["right"] for pr in pairs)
+            how = "click" if any(pr["given"] for pr in pairs) else "empty"
+            out[iid] = {"pairs": pairs, "right": got == len(pairs), "points": round(it["score"] * got / len(pairs), 2), "how": how}
         elif t == "fill":
             typed = given if isinstance(given, list) else []
             blanks = []
@@ -444,18 +481,24 @@ def attempt_of(aid, acct):
     return row
 
 
-def blanks(text, answers=None, paren=False):
-    """A fill item's text for print: each [n] becomes a line to write on (paren: brackets to write in), or (answer
-    key) the first accepted answer."""
+def blanks(text, answers=None, style=None, key=None):
+    """A fill item's text for print: each [n] becomes a line to write on (style paren: brackets, grid: 田字格 boxes,
+    one per character of the key), or (answer key) the first accepted answer; [n|pinyin] has the pinyin over it."""
     from markupsafe import Markup, escape
 
     def one(m):
         i = int(m.group(1))
         if answers is not None and i < len(answers):
-            return f'<u class="filled">{escape(answers[i][0])}</u>'
-        return '<span class="paren">（<i></i>）</span>' if paren else '<span class="blank"></span>'
+            shown = f'<u class="filled">{escape(answers[i][0])}</u>'
+        elif style == "grid":
+            shown = '<span class="tzg">' + "<i></i>" * (len(key[i][0]) if key and i < len(key) else 2) + "</span>"
+        elif style == "paren" or style is True:
+            shown = '<span class="paren">（<i></i>）</span>'
+        else:
+            shown = '<span class="blank"></span>'
+        return f'<span class="py-blank"><span class="py">{m.group(2)}</span>{shown}</span>' if m.group(2) else shown
 
-    return Markup(re.sub(r"\[(\d+)\]", one, str(rich(text))))
+    return Markup(BLANK.sub(one, str(rich(text))))
 
 
 def marked_blanks(text, iid, mark, answers, ink_url):
@@ -473,12 +516,14 @@ def marked_blanks(text, iid, mark, answers, ink_url):
         else:
             shown = escape(b.get("read") or "") or "&nbsp;&nbsp;&nbsp;&nbsp;"
         if b.get("pending"):
-            return f'<span class="mb">{shown}</span>'
+            out = f'<span class="mb">{shown}</span>'
+            return f'<span class="py-blank"><span class="py">{m.group(2)}</span>{out}</span>' if m.group(2) else out
         tick = '<i class="rp ok">✓</i>' if b.get("right") else '<i class="rp no">✗</i>'
         fix = "" if b.get("right") or k >= len(answers) else f'<b class="rp fix">{escape(answers[k][0])}</b>'
-        return f'<span class="mb{" wrong" if not b.get("right") else ""}">{shown}{tick}</span>{fix}'
+        out = f'<span class="mb{" wrong" if not b.get("right") else ""}">{shown}{tick}</span>{fix}'
+        return f'<span class="py-blank"><span class="py">{m.group(2)}</span>{out}</span>' if m.group(2) else out
 
-    return Markup(re.sub(r"\[(\d+)\]", one, str(rich(text))))
+    return Markup(BLANK.sub(one, str(rich(text))))
 
 
 def register(app):
@@ -511,7 +556,7 @@ def register(app):
         shown = dict(paper, title=title_of(paper), sections=body["sections"])
         if mode in ("paper", "answers"):
             page = "paper_exam_print.html" if paper.get("layout") == "exam" else "paper_print.html"
-            return render_template(page, paper=shown, meta=meta_of(paper), answers=mode == "answers")
+            return render_template(page, paper=shown, meta=meta_of(paper), answers=mode == "answers", young=young(paper))
         last = acct and db().execute(
             "SELECT id,score,total,status FROM paper_attempts WHERE account_id=? AND paper_id=? ORDER BY id DESC LIMIT 1", (acct["id"], pid)
         ).fetchone()
@@ -523,6 +568,7 @@ def register(app):
             draw_id=draw_id,
             audio_root="/english/static/audio/",
             can_submit=bool(acct),
+            young=young(paper),
             home=home_of(paper),
             last=last and dict(last),
         )
@@ -628,6 +674,7 @@ def register(app):
             ink_url=lambda name: url_for("attempt_ink", aid=aid, name=name.replace(":", "-")),
             photo_url=lambda iid, n: url_for("attempt_ink", aid=aid, name=f"{iid}-photo{n}"),
             printing=request.args.get("print") == "1",
+            young=young(paper),
             home=home_of(paper),
         )
 

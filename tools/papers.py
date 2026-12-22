@@ -20,6 +20,7 @@
   choice   prompt, options(2—4), answer（options 里的一项）
   judge    prompt, answer（true / false）
   fill     text（空格写 [0] [1] …）, answers（每个空一组可接受的写法），按空平分分数
+  match    （只在检测卷）连线：prompt, left（左边一列）, right（右边一列，可多于 left）, answer（每个 left 连到的 right）
   calc     prompt, answers（可接受的写法，如 ["36", "36.0"]）, unit?（如 "元"）
   short    prompt, reference（参考答案）, points?（评分要点）—— 手写作答，老师（core/paper_grading.py）批改
   writing  prompt, requirement, reference?（写作提示）—— 拍照上传；语文按作文批改，英语由老师看图批改
@@ -31,8 +32,11 @@
   小题      no 全卷连续的题号（1、2…），同一题的几个小题 no 相同、挨在一起；stem 题干（写在该题第一个小题上）；
             sub「(1)」「(2)」小问号；bank 选词框里的词语；table 表格（第一行是表头）；blank "paren" 打印成括号；
             lines 简答题打印的横线行数；grid 习作方格稿纸的字数
-  文字里 {字} 是加点字（字下加点），\n 换行
+  文字里 {字} 是加点字（字下加点），{汉字|hàn zì} 是注音（拼音印在每个字上方，一字一个音节），[0|shān shuǐ] 是
+            上方印拼音的空，emoji 当图（印大一些），\n 换行
   三上起的检测卷：选择题不超过 6 道（小问算一道），习作 30 分并配方格稿纸
+  一、二年级：blank "grid" 把空印成田字格（第一个答案几个字就几格）；match 连线题；一个大题只有一道题、没有 stem 时，
+            大题 title 就是题目要求，页面不再印这道题的题号行
 """
 
 import argparse, json, re, sys
@@ -41,11 +45,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SUBJECTS = ("chinese", "math", "english")
 TERMS = [f"g{y}-t{t}" for y in range(1, 7) for t in (1, 2)]
-TYPES = {"choice", "judge", "fill", "calc", "short", "writing"}
+TYPES = {"choice", "judge", "fill", "calc", "short", "writing", "match"}
 KINDS = ("unit", "mid", "final")
 SETS = {"mid": 3, "final": 5}  # papers per term (math: per edition)
 CN = "一二三四五"
-BLANK = re.compile(r"\[(\d+)\]")
+BLANK = re.compile(r"\[(\d+)(?:\|[^\]\n]+)?\]")  # [0], or [0|pīn yīn] with pinyin printed over the blank
 TERM_NAMES = {f"g{y}-t{t}": f"{'一二三四五六'[y - 1]}年级{'上' if t == 1 else '下'}册" for y in range(1, 7) for t in (1, 2)}
 EDITIONS = {"bsd": "北师大版", "rj": "人教版"}
 SUBJECT_NAMES = {"chinese": "语文", "math": "数学", "english": "英语"}
@@ -63,7 +67,7 @@ def expected_id(p):
     return "-".join([s, term] + ([p["edition"]] if p.get("edition") else []) + [tail])
 
 
-EXAM_LAYOUT_KEYS = {"no", "stem", "sub", "bank", "table", "blank", "lines", "grid"}
+EXAM_LAYOUT_KEYS = {"no", "stem", "sub", "bank", "table", "blank", "lines", "grid", "left", "right"}
 
 
 def check_exam_item(it, where):
@@ -81,15 +85,24 @@ def check_exam_item(it, where):
         t = it["table"]
         if not (isinstance(t, list) and len(t) >= 2 and all(isinstance(r, list) and r and len(r) == len(t[0]) and all(isinstance(c, str) for c in r) for r in t)):
             errors.append(f"{where}：table 是行的列表，每行格数相同，第一行是表头")
-    if "blank" in it and (it["blank"] != "paren" or it["type"] != "fill"):
-        errors.append(f"{where}：blank 只能在填空题上写 paren")
+    if "blank" in it and (it["blank"] not in ("paren", "grid") or it["type"] != "fill"):
+        errors.append(f"{where}：blank 只能在填空题上写 paren 或 grid（田字格）")
+    if it.get("blank") == "grid" and not all(1 <= len(a[0]) <= 6 for a in it.get("answers") or [[""]]):
+        errors.append(f"{where}：田字格的空，第一个答案就是要写的字（1—6 个）")
     if "lines" in it and not (it["type"] == "short" and isinstance(it["lines"], int) and 1 <= it["lines"] <= 8):
         errors.append(f"{where}：lines 只用在简答题上，1—8 行")
     if "grid" in it and not (it["type"] == "writing" and isinstance(it["grid"], int) and 100 <= it["grid"] <= 800):
         errors.append(f"{where}：grid 只用在习作上，100—800 字")
     for key in ("prompt", "text", "stem"):
-        if key in it and isinstance(it[key], str) and it[key].count("{") != it[key].count("}"):
-            errors.append(f"{where}：{key} 的加点字 {{}} 不成对")
+        if key in it and isinstance(it[key], str):
+            if it[key].count("{") != it[key].count("}"):
+                errors.append(f"{where}：{key} 的加点字 {{}} 不成对")
+            for base, py in re.findall(r"\{([^{}|\n]+)\|([^{}\n]+)\}", it[key]):
+                han = len(re.findall(r"[\u3400-\u9fff]", base))
+                if not han or han != len(py.split()):
+                    errors.append(f"{where}：{{{base}|{py}}} 的拼音要一字一个音节，用空格隔开")
+    if it["type"] != "match" and ("left" in it or "right" in it):
+        errors.append(f"{where}：left / right 只用在连线题")
     return errors
 
 
@@ -118,6 +131,11 @@ def check_exam(rel, p):
             if it.get("type") == "writing":
                 writing.append(it)
     year = int(p["term"][1])
+    if p["subject"] != "chinese" or year >= 3:
+        for sec in p["sections"]:
+            for it in sec["items"]:
+                if it.get("type") == "match" or it.get("blank") == "grid":
+                    errors.append(f"{rel} {it.get('id')}：连线题和田字格只用在一、二年级语文卷")
     if p["subject"] == "chinese" and year >= 3:
         if len(choices) > 6:
             errors.append(f"{rel}：选择题 {len(choices)} 道，检测卷不超过 6 道")
@@ -160,6 +178,13 @@ def check_item(it, where):
             errors.append(f"{where}：text 的空格必须从 [0] 起连续编号")
         if not (isinstance(ans, list) and len(ans) == len(slots) and all(isinstance(a, list) and a and all(isinstance(x, str) and x.strip() for x in a) for a in ans)):
             errors.append(f"{where}：answers 必须是每个空一组非空写法")
+    elif t == "match":
+        left, right, ans = it.get("left"), it.get("right"), it.get("answer")
+        strs = lambda xs: isinstance(xs, list) and all(isinstance(x, str) and x.strip() for x in xs)
+        if not (strs(left) and strs(right) and 2 <= len(left) <= 6 and len(left) <= len(right) <= 8 and len(set(right)) == len(right)):
+            errors.append(f"{where}：match 要 left（2—6 个）和 right（不少于 left、不重复）")
+        elif not (strs(ans) and len(ans) == len(left) and all(a in right for a in ans)):
+            errors.append(f"{where}：match 的 answer 是每个 left 连到的 right")
     elif t == "calc":
         ans = it.get("answers")
         if not (isinstance(ans, list) and ans and all(isinstance(x, str) and x.strip() for x in ans)):
@@ -173,7 +198,7 @@ def check_item(it, where):
     for key in ("prompt", "text"):
         if key in it and not (isinstance(it[key], str) and it[key].strip()):
             errors.append(f"{where}：{key} 不能为空")
-    if t in ("choice", "judge", "calc", "short", "writing") and not it.get("prompt"):
+    if t in ("choice", "judge", "calc", "short", "writing", "match") and not it.get("prompt"):
         errors.append(f"{where}：缺少 prompt")
     return errors
 
@@ -271,6 +296,10 @@ def check_term(papers):
                         body += json.dumps(it["table"], ensure_ascii=False)
                     if it["type"] == "choice":
                         body += " " + " ".join(map(str, it["options"]))
+                    if it["type"] == "match":
+                        body += " " + " ".join(it["left"] + it["right"])
+                    if it["type"] == "fill" and p.get("layout") == "exam":  # 看拼音写词语、看图写字: the same instruction, other words
+                        body += " " + " ".join(a[0] for a in it["answers"])
                     keys.append((it["id"], body))
                 for where, text in keys:
                     fp = fingerprint(text)
@@ -292,6 +321,8 @@ def answer_text(it):
         return "；".join(" / ".join(a) for a in it["answers"])
     if t == "calc":
         return " / ".join(it["answers"]) + (it.get("unit") or "")
+    if t == "match":
+        return "；".join(f"{l}—{a}" for l, a in zip(it["left"], it["answer"]))
     return it.get("reference") or "（自评）"
 
 
@@ -325,6 +356,8 @@ def render_doc(p):
                 body += f"（录音：{it['audioText']}）"
             if it["type"] == "choice":
                 body += " 选项：" + " / ".join(map(str, it["options"]))
+            if it["type"] == "match":
+                body += "\n  左：" + " / ".join(it["left"]) + "\n  右：" + " / ".join(it["right"])
             if it["type"] == "writing":
                 body += " 要求：" + it["requirement"]
             lines.append(f"- {it['id']}（{it['type']}，{it['score']:g} 分）{body}\n  - 答案：**{answer_text(it)}**")

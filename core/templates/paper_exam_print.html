@@ -9,9 +9,9 @@
   <link rel="stylesheet" href="/static/shared/paper/paper.css?v={{shared_version('paper/paper.css')}}">
 </head>
 {% macro qtable(rows) %}<table class="q-table">{% for row in rows %}{% set head = loop.first %}<tr>{% for cell in row %}{% if head %}<th>{{cell|rich}}</th>{% else %}<td>{{cell|rich}}</td>{% endif %}{% endfor %}</tr>{% endfor %}</table>{% endmacro %}
-<body class="print-page exam{{' key-sheet' if answers}}">
+<body class="print-page exam{{' key-sheet' if answers}}{{' young' if young}}">
   <div class="print-tools no-print"><button onclick="window.print()">🖨 打印</button> <span>建议 A4 纸、纵向打印。</span></div>
-  {% set secs, table = exam_sections(paper) %}
+  {% set secs, table = exam_sections(paper, none, young) %}
   {% if not answers %}
   <div class="seal" aria-hidden="true"><span>学校＿＿＿＿＿＿</span><span>班级＿＿＿＿＿＿</span><span>姓名＿＿＿＿＿＿</span><span>考号＿＿＿＿＿＿</span><i>密　封　线</i></div>
   {% endif %}
@@ -25,32 +25,33 @@
   </header>
   {% for sec in secs %}
   <section class="exam-section">
-    {% if sec.group_head %}<h2>{{sec.group_head}}。（{{sec.group_score|round(1)|replace('.0','')}}分）</h2>{% endif %}
-    {% if sec.group %}<h3>{{sec.title}}。（{{sec.score|round(1)|replace('.0','')}}分）</h3>{% else %}<h2>{{sec.title}}。（{{sec.score|round(1)|replace('.0','')}}分）</h2>{% endif %}
+    {% if sec.group_head %}<h2>{{sec.group_head|rich}}。（{{sec.group_score|round(1)|replace('.0','')}}分）</h2>{% endif %}
+    {% if sec.group %}<h3>{{sec.title|rich}}。（{{sec.score|round(1)|replace('.0','')}}分）</h3>{% else %}<h2>{{sec.title|rich}}。（{{sec.score|round(1)|replace('.0','')}}分）</h2>{% endif %}
     {% if answers %}
       {% for q in sec.questions %}
       <p class="key-q"><b>{{q.no}}.</b>{% for it in q["items"] %} {% if it.sub %}{{it.sub}}{% endif %}{{key_of(it)}}{% endfor %}</p>
       {% endfor %}
     {% else %}
     {% if sec.instruction %}<p class="instruction">{{sec.instruction|rich}}</p>{% endif %}
-    {% if sec.passage %}<div class="passage">{% if sec.passageTitle %}<p class="passage-title">{{sec.passageTitle}}</p>{% endif %}{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para|rich}}</p>{% endfor %}</div>{% endif %}
+    {% if sec.passage %}<div class="passage">{% if sec.passageTitle %}<p class="passage-title">{{sec.passageTitle|rich}}</p>{% endif %}{% for para in sec.passage.split('\n') if para.strip() %}<p>{{para|rich}}</p>{% endfor %}</div>{% endif %}
     {% for q in sec.questions %}
-    {% set one = q["items"]|length == 1 and not q.stem %}
+    {% set one = q["items"]|length == 1 and not q.stem and not q.bare %}
     <div class="exq">
-      <div class="q-head"><b class="no">{{q.no}}.</b>
-        {% if one %}{% set it = q["items"][0] %}{% if it.type == 'fill' %}{{ it.text | blanks(none, it.blank == 'paren') }}{% else %}{{it.prompt|rich}}{% endif %}{% if it.type == 'judge' %}（　　）{% endif %}{% else %}{{q.stem|rich}}{% endif %}
-        <span class="pts">（{{q.score|round(1)|replace('.0','')}}分）</span></div>
+      {% if not q.bare %}<div class="q-head"><b class="no">{{q.no}}.</b>
+        {% if one %}{% set it = q["items"][0] %}{% if it.type == 'fill' %}{{ it.text | blanks(none, it.blank, it.answers) }}{% else %}{{it.prompt|rich}}{% endif %}{% if it.type == 'judge' %}（　　）{% endif %}{% else %}{{q.stem|rich}}{% endif %}
+        <span class="pts">（{{q.score|round(1)|replace('.0','')}}分）</span></div>{% endif %}
       {% for it in q["items"] %}
         {% if it.table and it.type != 'writing' %}{{ qtable(it.table) }}{% endif %}
         {% if it.bank %}<div class="bank">{% for w in it.bank %}<span>{{w|rich}}</span>{% endfor %}</div>{% endif %}
         {% if not one %}
         <div class="sub">{% if it.sub %}<span class="sub-no">{{it.sub}}</span>{% endif %}
-          {% if it.type == 'fill' %}{{ it.text | blanks(none, it.blank == 'paren') }}{% else %}{{(it.prompt or '')|rich}}{% endif %}{% if it.type == 'judge' %}（　　）{% endif %}
+          {% if it.type == 'fill' %}{{ it.text | blanks(none, it.blank, it.answers) }}{% else %}{{(it.prompt or '')|rich}}{% endif %}{% if it.type == 'judge' %}（　　）{% endif %}
           {% if it.sub and q["items"]|length > 1 %}<span class="pts">（{{it.score|round(1)|replace('.0','')}}分）</span>{% endif %}</div>
         {% endif %}
         {% if it.table and it.type == 'writing' %}{{ qtable(it.table) }}{% endif %}
         {% if it.figure %}<div class="figure">{{it.figure|safe}}</div>{% endif %}
         {% if it.type == 'choice' %}<p class="options{{' wide' if it.options|map('length')|max > 12}}">{% for o in it.options %}<span>{{'ABCD'[loop.index0]}}. {{o|rich}}</span>{% endfor %}</p>{% endif %}
+        {% if it.type == 'match' %}<div class="match-print">{% for col in (it.left, it.right) %}<ul>{% for x in col %}<li><span>{{x|rich}}</span></li>{% endfor %}</ul>{% endfor %}</div>{% endif %}
         {% if it.type == 'calc' %}<p class="write-line"><span class="blank-line"></span></p>{% endif %}
         {% if it.type == 'short' %}<div class="lines" style="--n:{{it.lines or 2}}"></div>{% endif %}
         {% if it.type == 'writing' %}

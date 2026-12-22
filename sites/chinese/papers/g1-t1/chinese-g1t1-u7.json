@@ -7,338 +7,392 @@
  "unit": 7,
  "unitName": "阅读：小小的船 影子 两件宝",
  "title": "一年级上册 第七单元 测试卷",
+ "layout": "exam",
  "minutes": 35,
  "total": 100,
  "sections": [
   {
-   "title": "一、看拼音，写字词",
-   "instruction": "读拼音，把字写在括号里。",
+   "title": "一、{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}",
    "items": [
     {
-     "id": "1-1",
+     "id": "1",
+     "no": 1,
      "type": "fill",
-     "text": "xiǎo xiǎo [0]的船",
+     "score": 16,
+     "blank": "grid",
+     "text": "[0|qián hòu]　[1|zuǒ yòu]　[2|xiǎo chuán]　[3|liǎng tóu]\n[4|shuāng shǒu]　[5|lán tiān]　[6|hǎo yǒu]　[7|yuè ér]",
      "answers": [
       [
-       "小小"
+       "前后"
+      ],
+      [
+       "左右"
+      ],
+      [
+       "小船"
+      ],
+      [
+       "两头"
+      ],
+      [
+       "双手"
+      ],
+      [
+       "蓝天"
+      ],
+      [
+       "好友"
+      ],
+      [
+       "月儿"
       ]
      ],
-     "score": 4,
-     "explanation": "“小小的船”，“小”读 xiǎo。"
+     "explanation": "每个词 2 分，一个字 1 分。“左”下面是“工”，“右”下面是“口”；“月儿”的“儿”在这里不儿化，读 ér。"
+    }
+   ]
+  },
+  {
+   "title": "二、{给加点字选择正确的读音|gěi jiā diǎn zì xuǎn zé zhèng què de dú yīn}",
+   "items": [
+    {
+     "id": "2-1",
+     "no": 2,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{影子常常跟|yǐng zi cháng cháng gēn}{着}{我|wǒ}",
+     "options": [
+      "zhe",
+      "zháo"
+     ],
+     "answer": "zhe",
+     "explanation": "“跟着”的“着”读轻声 zhe。"
     },
     {
-     "id": "1-2",
+     "id": "2-2",
+     "no": 2,
+     "sub": "(2)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{只}{看见闪闪的星星|kàn jiàn shǎn shǎn de xīng xing}",
+     "options": [
+      "zhī",
+      "zhǐ"
+     ],
+     "answer": "zhǐ",
+     "explanation": "“只看见”是“仅仅看见”的意思，读 zhǐ。"
+    },
+    {
+     "id": "2-3",
+     "no": 2,
+     "sub": "(3)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{小小的船儿两头|xiǎo xiǎo de chuán ér liǎng tóu}{尖}",
+     "options": [
+      "jiān",
+      "qiān"
+     ],
+     "answer": "jiān",
+     "explanation": "“尖”的声母是 j，读 jiān。"
+    },
+    {
+     "id": "2-4",
+     "no": 2,
+     "sub": "(4)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{大脑会思|dà nǎo huì sī}{考}",
+     "options": [
+      "kǎo",
+      "kào"
+     ],
+     "answer": "kǎo",
+     "explanation": "“思考”的“考”读第三声 kǎo。"
+    }
+   ]
+  },
+  {
+   "title": "三、{读一读|dú yì dú}，{连一连|lián yì lián}",
+   "items": [
+    {
+     "id": "3-1",
+     "no": 3,
+     "sub": "(1)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{找朋友|zhǎo péng you}：{把意思相反的字连起来|bǎ yì si xiāng fǎn de zì lián qǐ lái}。",
+     "left": [
+      "{前|qián}",
+      "{左|zuǒ}",
+      "{大|dà}",
+      "{上|shàng}"
+     ],
+     "right": [
+      "{下|xià}",
+      "{右|yòu}",
+      "{后|hòu}",
+      "{小|xiǎo}"
+     ],
+     "answer": [
+      "{后|hòu}",
+      "{右|yòu}",
+      "{小|xiǎo}",
+      "{下|xià}"
+     ],
+     "explanation": "前—后，左—右（《影子》），大—小，上—下。"
+    },
+    {
+     "id": "3-2",
+     "no": 3,
+     "sub": "(2)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{连一连|lián yì lián}，{把句子补充完整|bǎ jù zi bǔ chōng wán zhěng}。",
+     "left": [
+      "{双手会|shuāng shǒu huì}",
+      "{大脑会|dà nǎo huì}",
+      "{用脑不用手|yòng nǎo bú yòng shǒu}，",
+      "{用手又用脑|yòng shǒu yòu yòng nǎo}，"
+     ],
+     "right": [
+      "{思考|sī kǎo}。",
+      "{才能有创造|cái néng yǒu chuàng zào}。",
+      "{做工|zuò gōng}。",
+      "{啥也办不到|shá yě bàn bú dào}。"
+     ],
+     "answer": [
+      "{做工|zuò gōng}。",
+      "{思考|sī kǎo}。",
+      "{啥也办不到|shá yě bàn bú dào}。",
+      "{才能有创造|cái néng yǒu chuàng zào}。"
+     ],
+     "explanation": "《两件宝》：双手会做工，大脑会思考。……用脑不用手，啥也办不到。用手又用脑，才能有创造。"
+    }
+   ]
+  },
+  {
+   "title": "四、{看图|kàn tú}，{在括号里填上合适的量词|zài kuò hào lǐ tián shàng hé shì de liàng cí}",
+   "items": [
+    {
+     "id": "4",
+     "no": 4,
      "type": "fill",
-     "text": "shuāng shǒu 双[0]",
+     "score": 8,
+     "blank": "paren",
+     "text": "🐕 {一|yì}[0]{小黑狗|xiǎo hēi gǒu}　⭐⭐ {两|liǎng}[1]{星星|xīng xing}　🎁🎁 {两|liǎng}[2]{宝|bǎo}　⛵ {一|yì}[3]{小船|xiǎo chuán}",
      "answers": [
+      [
+       "条",
+       "只"
+      ],
+      [
+       "颗"
+      ],
+      [
+       "件"
+      ],
+      [
+       "条",
+       "只",
+       "艘"
+      ]
+     ],
+     "explanation": "一条小黑狗（课文“就像一条小黑狗”），两颗星星，两件宝，一条（只）小船。每空 2 分。"
+    }
+   ]
+  },
+  {
+   "title": "五、{照样子|zhào yàng zi}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+   "items": [
+    {
+     "id": "5-1",
+     "no": 5,
+     "sub": "(1)",
+     "type": "short",
+     "score": 6,
+     "lines": 1,
+     "prompt": "{例|lì}：{影子常常跟着我|yǐng zi cháng cháng gēn zhe wǒ}，{就像一条小黑狗|jiù xiàng yì tiáo xiǎo hēi gǒu}。\n{弯弯的月儿就像|wān wān de yuè ér jiù xiàng}____。",
+     "reference": "示例：弯弯的月儿就像一条小小的船。（或：就像香蕉。）",
+     "points": [
+      "比得像（弯弯的东西）4 分",
+      "句子完整 2 分"
+     ]
+    },
+    {
+     "id": "5-2",
+     "no": 5,
+     "sub": "(2)",
+     "type": "short",
+     "score": 6,
+     "lines": 1,
+     "prompt": "{例|lì}：{闪闪的星星|shǎn shǎn de xīng xing}　{蓝蓝的天|lán lán de tiān}\n（　　）{的小船|de xiǎo chuán}　（　　）{的月儿|de yuè ér}",
+     "reference": "示例：小小的小船，弯弯的月儿。",
+     "points": [
+      "每个空填对一个叠词（AA），各 3 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "六、{根据课文内容填空|gēn jù kè wén nèi róng tián kòng}",
+   "items": [
+    {
+     "id": "6-1",
+     "no": 6,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 10,
+     "blank": "grid",
+     "text": "{弯弯的|wān wān de}[0|yuè]{儿|ér}[1|xiǎo]{小的船|xiǎo de chuán}，{小小的船儿两|xiǎo xiǎo de chuán ér liǎng}[2|tóu]{尖|jiān}。{我|wǒ}[3|zài]{小小的船|xiǎo xiǎo de chuán}[4|lǐ]{坐|zuò}，{只看见闪闪的星星蓝蓝的天|zhǐ kàn jiàn shǎn shǎn de xīng xing lán lán de tiān}。",
+     "answers": [
+      [
+       "月"
+      ],
+      [
+       "小"
+      ],
+      [
+       "头"
+      ],
+      [
+       "在"
+      ],
+      [
+       "里"
+      ]
+     ],
+     "explanation": "《小小的船》（叶圣陶）。"
+    },
+    {
+     "id": "6-2",
+     "no": 6,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 6,
+     "blank": "grid",
+     "text": "{影子在|yǐng zi zài}[0|qián]，{影子在|yǐng zi zài}[1|hòu]，{影子常常跟着|yǐng zi cháng cháng gēn zhe}[2|wǒ]，{就像一条小黑狗|jiù xiàng yì tiáo xiǎo hēi gǒu}。",
+     "answers": [
+      [
+       "前"
+      ],
+      [
+       "后"
+      ],
+      [
+       "我"
+      ]
+     ],
+     "explanation": "《影子》（林焕彰）。"
+    },
+    {
+     "id": "6-3",
+     "no": 6,
+     "sub": "(3)",
+     "type": "fill",
+     "score": 4,
+     "blank": "grid",
+     "text": "{人|rén}[0|yǒu]{两件宝|liǎng jiàn bǎo}，{双|shuāng}[1|shǒu]{和大脑|hé dà nǎo}。",
+     "answers": [
+      [
+       "有"
+      ],
       [
        "手"
       ]
      ],
-     "score": 4,
-     "explanation": "“双手”的“手”读 shǒu。"
-    },
-    {
-     "id": "1-3",
-     "type": "fill",
-     "text": "lán tiān 蓝[0]",
-     "answers": [
-      [
-       "天"
-      ]
-     ],
-     "score": 4,
-     "explanation": "“蓝蓝的天”的“天”读 tiān。"
-    },
-    {
-     "id": "1-4",
-     "type": "fill",
-     "text": "liǎng tóu jiān 两头[0]",
-     "answers": [
-      [
-       "尖"
-      ]
-     ],
-     "score": 4,
-     "explanation": "“小小的船儿两头尖”，“尖”是上小下大。"
-    },
-    {
-     "id": "1-5",
-     "type": "fill",
-     "text": "rén yǒu liǎng jiàn bǎo [0]有两件宝",
-     "answers": [
-      [
-       "人"
-      ]
-     ],
-     "score": 4,
-     "explanation": "《两件宝》第一句：人有两件宝。"
+     "explanation": "《两件宝》（陶行知）。"
     }
    ]
   },
   {
-   "title": "二、选一选",
+   "title": "七、{读儿歌|dú ér gē}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{小小手|xiǎo xiǎo shǒu}",
+   "passage": "{我有一双小小手|wǒ yǒu yì shuāng xiǎo xiǎo shǒu}，\n{一只左来一只右|yì zhī zuǒ lái yì zhī yòu}。\n{小小手|xiǎo xiǎo shǒu}，{十个指头|shí gè zhǐ tou}，\n{会画画|huì huà huà}，{会写字|huì xiě zì}，\n{还会帮妈妈扫扫地|hái huì bāng mā ma sǎo sǎo dì}。",
    "items": [
     {
-     "id": "2-1",
-     "type": "choice",
-     "prompt": "“弯弯的月儿小小的船”，“弯弯的”说的是什么？",
-     "options": [
-      "天",
-      "月儿",
-      "船",
-      "星星"
-     ],
-     "answer": "月儿",
-     "score": 4,
-     "explanation": "弯弯的是月儿，月儿弯弯的，就像小小的船。"
-    },
-    {
-     "id": "2-2",
-     "type": "choice",
-     "prompt": "（  ）的星星",
-     "options": [
-      "闪闪",
-      "弯弯",
-      "蓝蓝",
-      "尖尖"
-     ],
-     "answer": "闪闪",
-     "score": 4,
-     "explanation": "课文说“闪闪的星星蓝蓝的天”。"
-    },
-    {
-     "id": "2-3",
-     "type": "choice",
-     "prompt": "和“前”意思相反的字是哪一个？",
-     "options": [
-      "左",
-      "右",
-      "上",
-      "后"
-     ],
-     "answer": "后",
-     "score": 4,
-     "explanation": "影子在前，影子在后，“前”和“后”相反。"
-    },
-    {
-     "id": "2-4",
-     "type": "choice",
-     "prompt": "和“左”意思相反的字是哪一个？",
-     "options": [
-      "后",
-      "下",
-      "右",
-      "前"
-     ],
-     "answer": "右",
-     "score": 4,
-     "explanation": "影子在左，影子在右，“左”和“右”相反。"
-    },
-    {
-     "id": "2-5",
-     "type": "choice",
-     "prompt": "《两件宝》里的“两件宝”是什么？",
-     "options": [
-      "爸爸和妈妈",
-      "双手和大脑",
-      "书包和铅笔",
-      "星星和月亮"
-     ],
-     "answer": "双手和大脑",
-     "score": 4,
-     "explanation": "课文说：人有两件宝，双手和大脑。"
-    }
-   ]
-  },
-  {
-   "title": "三、背一背，填一填",
-   "items": [
-    {
-     "id": "3-1",
+     "id": "7-1",
+     "no": 7,
+     "sub": "(1)",
      "type": "fill",
-     "text": "《小小的船》：小小的船儿两头[0]。",
+     "score": 4,
+     "blank": "paren",
+     "text": "{我有一双小小手|wǒ yǒu yì shuāng xiǎo xiǎo shǒu}，{一只|yì zhī}[0]{来一只|lái yì zhī}[1]。（{用儿歌里的字填空|yòng ér gē lǐ de zì tián kòng}）",
      "answers": [
       [
-       "尖"
-      ]
-     ],
-     "score": 4,
-     "explanation": "课文原句：小小的船儿两头尖。"
-    },
-    {
-     "id": "3-2",
-     "type": "fill",
-     "text": "《小小的船》：我在小小的船里坐，只看见[0]的星星[1]的天。",
-     "answers": [
-      [
-       "闪闪"
+       "左"
       ],
       [
-       "蓝蓝"
+       "右"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：只看见闪闪的星星蓝蓝的天。"
+     "explanation": "见儿歌第二行。每空 2 分。"
     },
     {
-     "id": "3-3",
+     "id": "7-2",
+     "no": 7,
+     "sub": "(2)",
      "type": "fill",
-     "text": "《两件宝》：双手会[0]，大脑会[1]。",
+     "score": 4,
+     "blank": "paren",
+     "text": "{两只小手一共有|liǎng zhī xiǎo shǒu yí gòng yǒu}[0]{个指头|gè zhǐ tou}。",
      "answers": [
       [
-       "做工"
-      ],
-      [
-       "思考"
+       "十",
+       "10"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：双手会做工，大脑会思考。"
+     "explanation": "儿歌说“小小手，十个指头”。"
     },
     {
-     "id": "3-4",
-     "type": "fill",
-     "text": "《两件宝》：用手又用脑，才能有[0]。",
-     "answers": [
-      [
-       "创造"
-      ]
-     ],
-     "score": 4,
-     "explanation": "课文原句：用手又用脑，才能有创造。"
-    },
-    {
-     "id": "3-5",
-     "type": "fill",
-     "text": "《两件宝》：用手不用脑，事情[0]。",
-     "answers": [
-      [
-       "做不好"
-      ]
-     ],
-     "score": 4,
-     "explanation": "课文原句：用手不用脑，事情做不好。"
-    }
-   ]
-  },
-  {
-   "title": "四、读儿歌《影子》，选一选",
-   "passage": "影子在前，\n影子在后，\n影子常常跟着我，\n就像一条小黑狗。\n影子在左，\n影子在右，\n影子常常陪着我，\n它是我的好朋友。",
-   "items": [
-    {
-     "id": "4-1",
-     "type": "choice",
-     "prompt": "影子常常跟着我，就像一条（  ）。",
-     "options": [
-      "小黑狗",
-      "小白兔",
-      "小花猫",
-      "小黄鸡"
-     ],
-     "answer": "小黑狗",
-     "score": 4,
-     "explanation": "课文说影子“就像一条小黑狗”，影子是黑黑的。"
-    },
-    {
-     "id": "4-2",
-     "type": "choice",
-     "prompt": "影子是“我”的什么？",
-     "options": [
-      "小老师",
-      "小弟弟",
-      "大哥哥",
-      "好朋友"
-     ],
-     "answer": "好朋友",
-     "score": 4,
-     "explanation": "课文最后一句：它是我的好朋友。"
-    },
-    {
-     "id": "4-3",
-     "type": "choice",
-     "prompt": "儿歌里写了影子在哪些地方？",
-     "options": [
-      "只在左边",
-      "在天上",
-      "前、后、左、右",
-      "只在前面"
-     ],
-     "answer": "前、后、左、右",
-     "score": 4,
-     "explanation": "影子在前，在后，在左，在右。"
-    },
-    {
-     "id": "4-4",
-     "type": "choice",
-     "prompt": "“影子常常（  ）我”，下面哪个词是儿歌里的？",
-     "options": [
-      "背着",
-      "陪着",
-      "叫着",
-      "推着"
-     ],
-     "answer": "陪着",
-     "score": 4,
-     "explanation": "课文原句：影子常常陪着我。"
-    },
-    {
-     "id": "4-5",
+     "id": "7-3",
+     "no": 7,
+     "sub": "(3)",
      "type": "short",
-     "prompt": "你在什么时候能看到自己的影子？说一说。",
-     "reference": "有太阳照着的时候，或者晚上有灯光照着的时候，就能看到自己的影子。",
+     "score": 8,
+     "lines": 2,
+     "prompt": "{你的小手还会做什么|nǐ de xiǎo shǒu hái huì zuò shén me}？{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "示例：我的小手还会洗碗、叠衣服、给花浇水。",
      "points": [
-      "说到有光照着（太阳或灯光）"
-     ],
-     "score": 8
+      "写出小手会做的两件事，各 3 分",
+      "句子通顺 2 分"
+     ]
     }
    ]
   },
   {
-   "title": "五、判断对错",
+   "title": "八、{看图|kàn tú}，{根据提示补全下面的一段话|gēn jù tí shì bǔ quán xià miàn de yí duàn huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
-     "id": "5-1",
-     "type": "judge",
-     "prompt": "《两件宝》告诉我们，做事要用手又用脑。",
-     "answer": true,
-     "score": 4,
-     "explanation": "用手又用脑，才能有创造。"
-    },
-    {
-     "id": "5-2",
-     "type": "judge",
-     "prompt": "《小小的船》里，“小小的船”说的是弯弯的月亮。",
-     "answer": true,
-     "score": 4,
-     "explanation": "弯弯的月儿就像小小的船。"
-    },
-    {
-     "id": "5-3",
-     "type": "judge",
-     "prompt": "影子是白色的。",
-     "answer": false,
-     "score": 4,
-     "explanation": "影子“就像一条小黑狗”，是黑色的。"
-    },
-    {
-     "id": "5-4",
-     "type": "judge",
-     "prompt": "《小小的船》里，“我”坐在船里看见了太阳。",
-     "answer": false,
-     "score": 4,
-     "explanation": "“我”只看见闪闪的星星蓝蓝的天，那是晚上。"
+     "id": "8",
+     "no": 8,
+     "type": "short",
+     "score": 12,
+     "lines": 4,
+     "prompt": "🌙⭐⭐　🪟　👦🏻\n{晚上|wǎn shang}，{小明在窗前看月亮|xiǎo míng zài chuāng qián kàn yuè liang}。{请你帮他把看到的和想到的写下来|qǐng nǐ bāng tā bǎ kàn dào de hé xiǎng dào de xiě xià lái}。\n____{的月儿像|de yuè ér xiàng}____。{天上有|tiān shàng yǒu}____{的星星|de xīng xing}。{小明想|xiǎo míng xiǎng}：____。",
+     "reference": "示例：弯弯的月儿像小船。天上有闪闪的星星。小明想：我要是能坐在月亮船里，去看星星，那该多好啊！",
+     "points": [
+      "写出月儿的样子 2 分",
+      "写出月儿像什么 2 分",
+      "写出星星的样子 2 分",
+      "写出小明想的话 2 分",
+      "句子通顺 2 分",
+      "标点正确 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "第七单元课文：小小的船、影子、两件宝。"
+   "第七单元（阅读）：小小的船、影子、两件宝。版式照 NAS 一上期末样卷：题目和短文全部注音，田字格写字，有连线和看图题。",
+   "课文填空和连线的课文句子与 NAS 课文原文逐字一致；保留旧卷的知识点（小、手、天、尖、人的书写，前—后、左—右，闪闪的星星，两件宝，影子像小黑狗）。",
+   "儿歌《小小手》为自编。拼音由 pypinyin 生成后人工核对了多音字（着、只、还、地、一）。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

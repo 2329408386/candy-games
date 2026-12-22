@@ -5,7 +5,7 @@
 {% block back_href %}{{home}}{% endblock %}
 {% block head %}<link rel="stylesheet" href="/static/shared/paper/paper.css?v={{shared_version('paper/paper.css')}}">{% endblock %}
 {% block content %}
-  <div class="paper-page">
+  <div class="paper-page{{' young' if young}}">
     <div class="paper-tools no-print">
       <button type="button" class="secondary" id="paper-mode">⌨️ 改用键盘</button>
       <span class="spacer"></span>

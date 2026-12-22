@@ -305,3 +305,26 @@ def test_exam_text_and_checks():
     assert any("sub" in e for e in tools.check_exam_item(item("a", 1, sub="1"), "p"))
     secs, table = exam_sections({"sections": [{"title": "一、字词", "items": [item("a", 1)]}, {"group": "二、阅读", "title": "（一）课内", "items": [item("b", 2)]}]}, {"a": {"points": 50}})
     assert [t["label"] for t in table] == ["一", "二"] and table[0]["got"] == 50 and secs[1]["group_head"] == "二、阅读"
+
+
+def test_young_marks_and_match(tmp_path):
+    """一、二年级: {汉字|pinyin} puts pinyin over each character, [0|pinyin] over a blank, blank grid draws 田字格
+    boxes, and a 连线 item is marked pair by pair."""
+    from core import papers as P
+    import importlib.util, sys
+    from pathlib import Path
+
+    html = str(P.rich("{秋天|qiū tiān}来了🍎"))
+    assert "<ruby>秋<rt>qiū</rt></ruby><ruby>天<rt>tiān</rt></ruby>" in html and 'class="pic">🍎' in html
+    assert P.plain("{秋天|qiū tiān}的{美}") == "秋天的美"
+    out = str(P.blanks("写字：[0|shān]", None, "grid", [["山"]]))
+    assert 'class="py">shān' in out and out.count("<i></i>") == 1
+    it = {"id": "1-1", "type": "match", "score": 4, "left": ["🍎", "🍌"], "right": ["苹果", "香蕉", "梨"], "answer": ["苹果", "香蕉"]}
+    m = P.first_marks({"sections": [{"items": [it]}]}, {"1-1": ["苹果", "梨"]}, {}, {})["1-1"]
+    assert m["points"] == 2 and not m["right"] and m["pairs"][0]["right"]
+    spec = importlib.util.spec_from_file_location("tp", Path(__file__).resolve().parent.parent / "tools" / "papers.py")
+    T = importlib.util.module_from_spec(spec); spec.loader.exec_module(T)
+    assert T.check_item(dict(it, prompt="连一连", explanation="x"), "w") == []
+    assert T.check_item(dict(it, prompt="连一连", explanation="x", answer=["苹果", "桃"]), "w")
+    assert T.check_exam_item({"no": 1, "type": "fill", "blank": "grid", "answers": [["山"]], "text": "{天|tiān}[0]"}, "w") == []
+    assert T.check_exam_item({"no": 1, "type": "fill", "text": "{天空|tiān}[0]", "answers": [["x"]]}, "w")

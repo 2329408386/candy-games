@@ -122,11 +122,32 @@
   // ---------- the paper ----------
   const typing = () => draft.mode === 'type';
   let n = 0;
-  // {字} is a 加点字 (dot under it); line breaks are kept.
+  // {汉字|hàn zì} puts pinyin over the characters, {字} is a 加点字 (dot under it), pictures (emoji) are drawn large;
+  // line breaks are kept. Same marks as core/papers.py rich().
+  const HAN = /[\u3400-\u9fff]/;
+  function ruby(node, base, py) {
+    const syl = py.split(/\s+/).filter(Boolean), hans = [...base].filter(c => HAN.test(c));
+    const one = (b, t) => { const r = el('ruby', '', b); r.append(el('rt', '', t)); return r; };
+    if (hans.length !== syl.length) { node.append(one(base, py)); return; }
+    let k = 0;
+    for (const c of base) node.append(HAN.test(c) ? one(c, syl[k++]) : document.createTextNode(c));
+  }
+  function words(node, text) {
+    text.split(/([\u{1F300}-\u{1FAFF}\u2600-\u27BF][\uFE0F\u200D\u{1F300}-\u{1FAFF}]*)/u).forEach((part, i) => {
+      if (part) node.append(i % 2 ? el('span', 'pic', part) : document.createTextNode(part));
+    });
+  }
   function rich(node, text) {
     String(text || '').split('\n').forEach((line, i) => {
       if (i) node.append(el('br'));
-      line.split(/\{([^{}]{1,4})\}/).forEach((part, k) => { if (part) node.append(k % 2 ? el('span', 'dot', part) : document.createTextNode(part)); });
+      line.split(/\{([^{}\n]+)\}/).forEach((part, k) => {
+        if (!part) return;
+        if (!(k % 2)) return words(node, part);
+        const bar = part.indexOf('|');
+        if (bar > 0) ruby(node, part.slice(0, bar), part.slice(bar + 1));
+        else if (part.length <= 4) node.append(el('span', 'dot', part));
+        else words(node, '{' + part + '}');
+      });
     });
     return node;
   }
@@ -165,15 +186,15 @@
     for (const sec of P.sections) {
       if (!sec.group || sec.group !== lastGroup) {
         s = el('section', 'paper-section exam');
-        s.append(el('h2', '', `${sec.group || sec.title}（${fmt(groups[sec.group || sec.title])}分）`));
+        s.append(rich(el('h2'), `${sec.group || sec.title}（${fmt(groups[sec.group || sec.title])}分）`));
         body.append(s);
       }
       lastGroup = sec.group || null;
-      if (sec.group) s.append(el('h3', 'part-title', `${sec.title}（${fmt(score(sec.items))}分）`));
+      if (sec.group) s.append(rich(el('h3', 'part-title'), `${sec.title}（${fmt(score(sec.items))}分）`));
       if (sec.instruction) s.append(rich(el('p', 'instruction'), sec.instruction));
       if (sec.passage) {
         const box = el('div', 'passage');
-        if (sec.passageTitle) box.append(el('p', 'passage-title', sec.passageTitle));
+        if (sec.passageTitle) box.append(rich(el('p', 'passage-title'), sec.passageTitle));
         sec.passage.split('\n').filter(x => x.trim()).forEach(p => box.append(rich(el('p'), p)));
         s.append(box);
       }
@@ -182,10 +203,12 @@
         const last = qs[qs.length - 1];
         if (last && it.no != null && last.no === it.no) last.items.push(it); else qs.push({ no: it.no, stem: it.stem, items: [it] });
       }
+      const young = !!document.querySelector('.paper-page.young');
       for (const q of qs) {
         const box = el('div', 'exq');
-        const one = q.items.length === 1 && !q.stem;
-        if (!one) {
+        const bare = young && qs.length === 1 && !q.stem; // 一、二年级: the section title says what to do
+        const one = q.items.length === 1 && !q.stem && !bare;
+        if (!one && !bare) {
           const head = el('div', 'q-head');
           head.append(el('b', 'no', q.no + '. '));
           rich(head, q.stem || '');
@@ -195,7 +218,7 @@
         const list = el('ul', 'exq-items');
         for (const it of q.items) {
           const label = one ? q.no + '. ' : (it.sub || '');
-          list.append(item(it, { no: q.no, label, pts: one || !!it.sub, title: `第${q.no}题${it.sub || ''}`, cls: one ? 'one' : '' }));
+          list.append(item(it, { no: q.no, label, pts: one || (!!it.sub && q.items.length > 1), title: `第${q.no}题${it.sub || ''}`, cls: one ? 'one' : '' }));
         }
         box.append(list);
         s.append(box);
@@ -213,17 +236,23 @@
     if (opt.label) q.append(el('b', opt.cls === 'one' ? 'no' : 'sub-no', opt.label));
     if (it.audio) { const a = el('audio'); a.controls = true; a.preload = 'none'; a.src = CFG.audio + it.audio; li.append(a); }
     if (it.type === 'fill') {
-      for (const part of it.text.split(/(\[\d+\])/)) {
-        const m = part.match(/^\[(\d+)\]$/);
+      for (const part of it.text.split(/(\[\d+(?:\|[^\]\n]+)?\])/)) {
+        const m = part.match(/^\[(\d+)(?:\|([^\]\n]+))?\]$/);
         if (!m) { rich(q, part); continue; }
         const k = +m[1];
+        let host = q;
+        if (m[2]) { host = el('span', 'py-blank'); host.append(el('span', 'py', m[2])); q.append(host); }
         if (typing()) {
           const input = el('input', 'blank');
           input.type = 'text'; input.autocomplete = 'off'; input.setAttribute('aria-label', `${title} 第${k + 1}空`);
           input.value = (Array.isArray(A[it.id]) ? A[it.id] : [])[k] || '';
           input.addEventListener('input', () => { const arr = Array.isArray(A[it.id]) ? A[it.id] : Array(it.blanks).fill(''); arr[k] = input.value; A[it.id] = arr; save(); });
-          q.append(input);
-        } else q.append(inkSpot(`${it.id}:${k}`, 'fill', `${title} 第${k + 1}空`, 'ink-blank'));
+          host.append(input);
+        } else {
+          const spot = inkSpot(`${it.id}:${k}`, 'fill', `${title} 第${k + 1}空`, it.boxes ? 'ink-blank ink-grid' : 'ink-blank');
+          if (it.boxes) spot.style.setProperty('--boxes', it.boxes[k] || 2);
+          host.append(spot);
+        }
       }
     } else rich(q, it.prompt || '');
     if (opt.pts !== false) q.append(el('span', 'pts', `（${+it.score.toFixed(1)}分）`));
@@ -241,6 +270,20 @@
         opts.append(lab);
       });
       li.append(opts);
+    }
+    if (it.type === 'match') { // 连线: pick the right-hand item for each left-hand one
+      const rows = el('div', 'match-rows');
+      it.left.forEach((l, k) => {
+        const row = el('label', 'match-row'), sel = el('select');
+        sel.append(new Option('连到…', ''));
+        it.right.forEach(r => sel.append(new Option(r.replace(/\{([^{}|]+)\|[^{}]+\}/g, '$1').replace(/\{([^{}]+)\}/g, '$1'), r)));
+        const cur = Array.isArray(A[it.id]) ? A[it.id] : [];
+        sel.value = cur[k] || '';
+        sel.addEventListener('change', () => { const arr = Array.isArray(A[it.id]) ? A[it.id] : Array(it.left.length).fill(''); arr[k] = sel.value; A[it.id] = arr; save(); });
+        row.append(rich(el('span', 'match-left'), l), el('span', 'match-dash', '——'), sel);
+        rows.append(row);
+      });
+      li.append(rows);
     }
     if (it.type === 'calc') {
       const row = el('div', 'calc-row');
@@ -323,6 +366,7 @@
   function answered(it) {
     const a = draft.answers[it.id];
     if (it.type === 'choice' || it.type === 'judge') return a != null;
+    if (it.type === 'match') return Array.isArray(a) && a.some(Boolean);
     if (it.type === 'writing') return (photos[it.id] || []).length > 0;
     if (typing()) return Array.isArray(a) ? a.some(x => x && x.trim()) : typeof a === 'string' && a.trim() !== '';
     if (it.type === 'fill') return [...Array(it.blanks).keys()].some(k => draft.ink[`${it.id}:${k}`]?.length);
@@ -340,7 +384,7 @@
       const answers = {};
       for (const { it } of Object.values(nodes)) {
         const a = draft.answers[it.id];
-        if (it.type === 'choice' || it.type === 'judge') { if (a != null) answers[it.id] = a; }
+        if (it.type === 'choice' || it.type === 'judge' || it.type === 'match') { if (a != null) answers[it.id] = a; }
         else if (typing() && it.type !== 'writing' && a != null) answers[it.id] = a;
         if (!typing()) {
           const names = it.type === 'fill' ? [...Array(it.blanks).keys()].map(k => `${it.id}:${k}`) : ['calc', 'short'].includes(it.type) ? [it.id] : [];

@@ -14,7 +14,7 @@ is 'failed' and the student can ask for 重新批改.
 """
 
 import base64, json, logging, re, time
-from . import papers
+from . import paper_bank, papers
 from .essay import llm
 
 CHUNK = 10
@@ -60,20 +60,20 @@ def question_text(it):
     if it.get("ctx"):
         lines.append(it["ctx"])
     if t == "fill":
-        lines.append("题目：" + re.sub(r"\[(\d+)\]", lambda m: f"（第{int(m[1]) + 1}空）", it["text"]))
+        lines.append("题目：" + re.sub(r"\[(\d+)\]", lambda m: f"（第{int(m[1]) + 1}空）", paper_bank.unmark(it["text"])))
         lines.append("标准答案：" + "；".join(f"第{k + 1}空 " + " 或 ".join(acc) for k, acc in enumerate(it["answers"])))
     elif t == "calc":
-        lines.append("题目：" + (it.get("prompt") or ""))
+        lines.append("题目：" + paper_bank.unmark(it.get("prompt")))
         lines.append("标准得数：" + " 或 ".join(it["answers"]) + (f"（单位 {it['unit']} 已印在答题处）" if it.get("unit") else ""))
     elif t == "short":
-        lines.append("题目：" + (it.get("prompt") or ""))
+        lines.append("题目：" + paper_bank.unmark(it.get("prompt")))
         if it.get("reference"):
             lines.append("参考答案：" + it["reference"])
         if it.get("points"):
             pts = it["points"]
             lines.append("评分要点：" + ("；".join(map(str, pts)) if isinstance(pts, list) else str(pts)))
     elif t == "writing":
-        lines.append("题目：" + (it.get("prompt") or ""))
+        lines.append("题目：" + paper_bank.unmark(it.get("prompt")))
         if it.get("requirement"):
             lines.append("要求：" + it["requirement"])
         if it.get("reference"):

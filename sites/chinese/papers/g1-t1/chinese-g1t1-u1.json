@@ -7,246 +7,232 @@
  "unit": 1,
  "unitName": "识字：天地人 金木水火土 口耳目手足 日月山川",
  "title": "一年级上册 第一单元 测试卷",
+ "layout": "exam",
  "minutes": 30,
  "total": 100,
  "sections": [
   {
-   "title": "一、看图选字",
-   "instruction": "仔细看图，想一想这是什么，再选字。",
+   "title": "一、{看图|kàn tú}，{写汉字|xiě hàn zì}",
    "items": [
     {
-     "id": "1-1",
-     "type": "choice",
-     "prompt": "看图，选出和图意思一样的字。",
-     "options": [
-      "日",
-      "月",
-      "目",
-      "田"
+     "id": "1",
+     "no": 1,
+     "type": "fill",
+     "score": 14,
+     "blank": "grid",
+     "text": "☀️[0]　🌙[1]　⛰️[2]　🔥[3]\n💧[4]　🌳[5]　🌾[6]",
+     "answers": [
+      [
+       "日"
+      ],
+      [
+       "月"
+      ],
+      [
+       "山"
+      ],
+      [
+       "火"
+      ],
+      [
+       "水"
+      ],
+      [
+       "木"
+      ],
+      [
+       "禾"
+      ]
      ],
-     "answer": "日",
-     "score": 4,
-     "explanation": "图上画的是太阳。“日”就是太阳，古时候的“日”字就像圆圆的太阳。",
-     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\" width=\"120\" height=\"100\"><circle cx=\"60\" cy=\"50\" r=\"20\" fill=\"#f6b800\" stroke=\"#c98a00\" stroke-width=\"2\"/><line x1=\"86.0\" y1=\"50.0\" x2=\"98.0\" y2=\"50.0\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"78.4\" y1=\"68.4\" x2=\"86.9\" y2=\"76.9\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"76.0\" x2=\"60.0\" y2=\"88.0\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41.6\" y1=\"68.4\" x2=\"33.1\" y2=\"76.9\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"34.0\" y1=\"50.0\" x2=\"22.0\" y2=\"50.0\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"41.6\" y1=\"31.6\" x2=\"33.1\" y2=\"23.1\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"24.0\" x2=\"60.0\" y2=\"12.0\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"78.4\" y1=\"31.6\" x2=\"86.9\" y2=\"23.1\" stroke=\"#f08c00\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
-    },
-    {
-     "id": "1-2",
-     "type": "choice",
-     "prompt": "看图，选出和图意思一样的字。",
-     "options": [
-      "日",
-      "山",
-      "川",
-      "月"
-     ],
-     "answer": "月",
-     "score": 4,
-     "explanation": "图上画的是弯弯的月亮，“月”字就像一弯月牙。",
-     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\" width=\"120\" height=\"100\"><path d=\"M72 14 A36 36 0 1 0 72 86 A46 46 0 0 1 72 14 Z\" fill=\"#ffd54f\" stroke=\"#c9a400\" stroke-width=\"2\"/></svg>"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "看图，选出和图意思一样的字。",
-     "options": [
-      "土",
-      "火",
-      "山",
-      "川"
-     ],
-     "answer": "山",
-     "score": 4,
-     "explanation": "图上画的是连在一起的山峰，“山”字就像三座山峰，中间最高。",
-     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\" width=\"120\" height=\"100\"><path d=\"M8 92 L30 48 L44 70 L60 12 L76 70 L90 48 L112 92 Z\" fill=\"#81c784\" stroke=\"#2e7d32\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "看图，选出和图意思一样的字。",
-     "options": [
-      "水",
-      "火",
-      "禾",
-      "木"
-     ],
-     "answer": "火",
-     "score": 4,
-     "explanation": "图上画的是燃烧的火苗，“火”字就像一团火。",
-     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\" width=\"120\" height=\"100\"><path d=\"M60 94 C28 94 26 62 44 40 C46 56 54 58 55 46 C56 30 64 20 70 8 C76 30 94 46 92 68 C90 84 78 94 60 94 Z\" fill=\"#ff7043\" stroke=\"#d84315\" stroke-width=\"2\"/><path d=\"M60 92 C46 92 44 76 54 64 C56 72 62 72 62 66 C64 72 74 76 72 84 C70 90 66 92 60 92 Z\" fill=\"#ffca28\"/></svg>"
+     "explanation": "图上依次是太阳（日）、月亮（月）、山、火、水、树木（木）、禾苗（禾）。每个字 2 分。"
     }
    ]
   },
   {
-   "title": "二、认一认，选一选",
+   "title": "二、{读一读|dú yì dú}，{连一连|lián yì lián}",
    "items": [
     {
      "id": "2-1",
-     "type": "choice",
-     "prompt": "“目”说的是身体的哪个部分？",
-     "options": [
-      "眼睛",
-      "耳朵",
-      "嘴巴",
-      "手"
-     ],
-     "answer": "眼睛",
+     "no": 2,
+     "sub": "(1)",
+     "type": "match",
      "score": 4,
-     "explanation": "“目”就是眼睛，字的样子像一只竖起来的眼睛。"
+     "prompt": "{看图连一连|kàn tú lián yì lián}。",
+     "left": [
+      "{口|kǒu}",
+      "{耳|ěr}",
+      "{目|mù}",
+      "{足|zú}"
+     ],
+     "right": [
+      "👂",
+      "👄",
+      "🦶",
+      "👁️",
+      "✋"
+     ],
+     "answer": [
+      "👄",
+      "👂",
+      "👁️",
+      "🦶"
+     ],
+     "explanation": "口是嘴巴，耳是耳朵，目是眼睛，足是脚（《口耳目手足》）。"
     },
     {
      "id": "2-2",
-     "type": "choice",
-     "prompt": "“足”说的是身体的哪个部分？",
-     "options": [
-      "手",
-      "眼睛",
-      "耳朵",
-      "脚"
-     ],
-     "answer": "脚",
+     "no": 2,
+     "sub": "(2)",
+     "type": "match",
      "score": 4,
-     "explanation": "“足”就是脚，我们说“手足”就是手和脚。"
+     "prompt": "{连一连|lián yì lián}，{读一读|dú yì dú}。",
+     "left": [
+      "{站如|zhàn rú}",
+      "{坐如|zuò rú}",
+      "{行如|xíng rú}",
+      "{卧如|wò rú}"
+     ],
+     "right": [
+      "{风|fēng}",
+      "{钟|zhōng}",
+      "{弓|gōng}",
+      "{松|sōng}"
+     ],
+     "answer": [
+      "{松|sōng}",
+      "{钟|zhōng}",
+      "{风|fēng}",
+      "{弓|gōng}"
+     ],
+     "explanation": "《口耳目手足》：站如松，坐如钟。行如风，卧如弓。"
     },
     {
      "id": "2-3",
-     "type": "choice",
-     "prompt": "“禾”指的是什么？",
-     "options": [
-      "小河",
-      "大树",
-      "禾苗",
-      "火苗"
-     ],
-     "answer": "禾苗",
+     "no": 2,
+     "sub": "(3)",
+     "type": "match",
      "score": 4,
-     "explanation": "“禾”是禾苗，上面那一撇像垂下来的禾穗。"
-    },
-    {
-     "id": "2-4",
-     "type": "choice",
-     "prompt": "《口耳目手足》里，用来听声音的是哪个？",
-     "options": [
-      "足",
-      "耳",
-      "口",
-      "目"
+     "prompt": "{把意思相对的字连起来|bǎ yì si xiāng duì de zì lián qǐ lái}。",
+     "left": [
+      "{上|shàng}",
+      "{天|tiān}",
+      "{日|rì}",
+      "{今|jīn}"
      ],
-     "answer": "耳",
-     "score": 4,
-     "explanation": "耳朵用来听声音，所以选“耳”。"
-    },
-    {
-     "id": "2-5",
-     "type": "choice",
-     "prompt": "哪个字表示河流？",
-     "options": [
-      "川",
-      "山",
-      "田",
-      "土"
+     "right": [
+      "{地|dì}",
+      "{古|gǔ}",
+      "{下|xià}",
+      "{月|yuè}"
      ],
-     "answer": "川",
-     "score": 4,
-     "explanation": "“川”就像水在两岸之间流，表示河流。"
+     "answer": [
+      "{下|xià}",
+      "{地|dì}",
+      "{月|yuè}",
+      "{古|gǔ}"
+     ],
+     "explanation": "《金木水火土》：天地分上下，日月照今古。上—下、天—地、日—月、今—古。"
     }
    ]
   },
   {
-   "title": "三、数一数，选一选",
+   "title": "三、{数一数|shǔ yì shǔ}，{填一填|tián yì tián}",
    "items": [
     {
-     "id": "3-1",
-     "type": "choice",
-     "prompt": "“二”一共有几画？",
-     "options": [
-      "1画",
-      "3画",
-      "4画",
-      "2画"
-     ],
-     "answer": "2画",
-     "score": 4,
-     "explanation": "“二”是两横：横、横，一共2画。"
-    },
-    {
-     "id": "3-2",
-     "type": "choice",
-     "prompt": "“口”一共有几画？",
-     "options": [
-      "4画",
-      "5画",
-      "3画",
-      "2画"
-     ],
-     "answer": "3画",
-     "score": 4,
-     "explanation": "“口”的笔顺是：竖、横折、横，一共3画。"
-    },
-    {
-     "id": "3-3",
-     "type": "choice",
-     "prompt": "“木”一共有几画？",
-     "options": [
-      "2画",
-      "4画",
-      "3画",
-      "5画"
-     ],
-     "answer": "4画",
-     "score": 4,
-     "explanation": "“木”的笔顺是：横、竖、撇、点，一共4画。"
-    },
-    {
-     "id": "3-4",
-     "type": "choice",
-     "prompt": "“目”一共有几画？",
-     "options": [
-      "5画",
-      "4画",
-      "6画",
-      "3画"
-     ],
-     "answer": "5画",
-     "score": 4,
-     "explanation": "“目”的笔顺是：竖、横折、横、横、横，一共5画。"
-    },
-    {
-     "id": "3-5",
-     "type": "choice",
-     "prompt": "“山”的第一笔是什么？",
-     "options": [
-      "横",
-      "撇",
-      "点",
-      "竖"
-     ],
-     "answer": "竖",
-     "score": 4,
-     "explanation": "“山”的笔顺是：竖、竖折、竖，第一笔是竖。"
-    }
-   ]
-  },
-  {
-   "title": "四、背一背，填一填",
-   "instruction": "背一背课文，把字填在括号里。",
-   "items": [
-    {
-     "id": "4-1",
+     "id": "3",
+     "no": 3,
      "type": "fill",
-     "text": "一二三四五，[0]。",
+     "score": 12,
+     "blank": "paren",
+     "text": "“{二|èr}”{有|yǒu}[0]{画|huà}　“{口|kǒu}”{有|yǒu}[1]{画|huà}　“{木|mù}”{有|yǒu}[2]{画|huà}\n“{目|mù}”{有|yǒu}[3]{画|huà}　“{山|shān}”{的第一笔是|de dì yī bǐ shì}[4]　“{火|huǒ}”{的第一笔是|de dì yī bǐ shì}[5]",
+     "answers": [
+      [
+       "2",
+       "两",
+       "二"
+      ],
+      [
+       "3",
+       "三"
+      ],
+      [
+       "4",
+       "四"
+      ],
+      [
+       "5",
+       "五"
+      ],
+      [
+       "竖",
+       "丨",
+       "shù"
+      ],
+      [
+       "点",
+       "丶",
+       "diǎn"
+      ]
+     ],
+     "explanation": "二：横、横，2 画；口：竖、横折、横，3 画；木：横、竖、撇、点，4 画；目：竖、横折、横、横、横，5 画；山：竖、竖折、竖，第一笔是竖；火：点、撇、撇、捺，第一笔是点。每空 2 分。"
+    }
+   ]
+  },
+  {
+   "title": "四、{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}",
+   "items": [
+    {
+     "id": "4",
+     "no": 4,
+     "type": "fill",
+     "score": 16,
+     "blank": "grid",
+     "text": "[0|tiān dì]　[1|rì yuè]　[2|shàng xià]　[3|shān chuān]\n[4|shuǐ huǒ]　[5|tián hé]　[6|rén kǒu]　[7|yī èr sān]",
+     "answers": [
+      [
+       "天地"
+      ],
+      [
+       "日月"
+      ],
+      [
+       "上下"
+      ],
+      [
+       "山川"
+      ],
+      [
+       "水火"
+      ],
+      [
+       "田禾"
+      ],
+      [
+       "人口"
+      ],
+      [
+       "一二三"
+      ]
+     ],
+     "explanation": "每个词 2 分。注意“川”是三笔：撇、竖、竖；“禾”的第一笔是撇；“火”先写两点。"
+    }
+   ]
+  },
+  {
+   "title": "五、{根据课文内容填空|gēn jù kè wén nèi róng tián kòng}",
+   "items": [
+    {
+     "id": "5-1",
+     "no": 5,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 6,
+     "blank": "grid",
+     "text": "{一二三四五|yī èr sān sì wǔ}，[0|jīn mù shuǐ huǒ tǔ]。{天地分|tiān dì fēn}[1|shàng xià]，{日月照|rì yuè zhào}[2|jīn gǔ]。",
      "answers": [
       [
        "金木水火土"
-      ]
-     ],
-     "score": 4,
-     "explanation": "《金木水火土》第一句：一二三四五，金木水火土。"
-    },
-    {
-     "id": "4-2",
-     "type": "fill",
-     "text": "天地分[0]，日月照[1]。",
-     "answers": [
+      ],
       [
        "上下"
       ],
@@ -254,119 +240,161 @@
        "今古"
       ]
      ],
-     "score": 4,
-     "explanation": "《金木水火土》：天地分上下，日月照今古。"
+     "explanation": "《金木水火土》：一二三四五，金木水火土。天地分上下，日月照今古。每空 2 分。"
     },
     {
-     "id": "4-3",
+     "id": "5-2",
+     "no": 5,
+     "sub": "(2)",
      "type": "fill",
-     "text": "站如[0]，坐如[1]。",
-     "answers": [
-      [
-       "松"
-      ],
-      [
-       "钟"
-      ]
-     ],
      "score": 4,
-     "explanation": "《口耳目手足》：站如松，坐如钟。"
-    },
-    {
-     "id": "4-4",
-     "type": "fill",
-     "text": "行如[0]，卧如[1]。",
-     "answers": [
-      [
-       "风"
-      ],
-      [
-       "弓"
-      ]
-     ],
-     "score": 4,
-     "explanation": "《口耳目手足》：行如风，卧如弓。"
-    },
-    {
-     "id": "4-5",
-     "type": "fill",
-     "text": "我是中国人。我们都是中国人。中华民族是[0]。",
+     "blank": "grid",
+     "text": "{我是中国人|wǒ shì zhōng guó rén}。{我们都是中国人|wǒ men dōu shì zhōng guó rén}。{中华民族是|zhōng huá mín zú shì}[0|yì jiā]。",
      "answers": [
       [
        "一家"
       ]
      ],
-     "score": 4,
      "explanation": "《我是中国人》：中华民族是一家。"
     },
     {
-     "id": "4-6",
+     "id": "5-3",
+     "no": 5,
+     "sub": "(3)",
      "type": "fill",
-     "text": "太阳当空照，花儿对我[0]。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{太阳当空照|tài yáng dāng kōng zhào}，{花儿对我|huā ér duì wǒ}[0|xiào]。",
      "answers": [
       [
        "笑"
       ]
      ],
-     "score": 4,
      "explanation": "《上学歌》：太阳当空照，花儿对我笑。"
     }
    ]
   },
   {
-   "title": "五、判断对错",
+   "title": "六、{数一数|shǔ yì shǔ}，{用汉字写一写|yòng hàn zì xiě yì xiě}",
    "items": [
     {
-     "id": "5-1",
-     "type": "judge",
-     "prompt": "“上”和“下”意思相反。",
-     "answer": true,
-     "score": 4,
-     "explanation": "“天地分上下”，上和下是一对意思相反的字。"
+     "id": "6",
+     "no": 6,
+     "type": "fill",
+     "score": 10,
+     "blank": "grid",
+     "text": "🐟🐟🐟[0]　🐤🐤[1]　⭐[2]\n🍎🍎🍎🍎[3]　🌸🌸🌸🌸🌸[4]",
+     "answers": [
+      [
+       "三"
+      ],
+      [
+       "二"
+      ],
+      [
+       "一"
+      ],
+      [
+       "四"
+      ],
+      [
+       "五"
+      ]
+     ],
+     "explanation": "三条鱼、两只小鸡、一颗星星、四个苹果、五朵花，用汉字写：三、二、一、四、五。每个字 2 分。"
+    }
+   ]
+  },
+  {
+   "title": "七、{说一说|shuō yì shuō}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+   "items": [
+    {
+     "id": "7",
+     "no": 7,
+     "type": "short",
+     "score": 8,
+     "lines": 2,
+     "prompt": "{读书|dú shū}、{写字|xiě zì}、{讲故事|jiǎng gù shi}、{听故事|tīng gù shi}，{你最喜欢做什么|nǐ zuì xǐ huan zuò shén me}？{把话补充完整|bǎ huà bǔ chōng wán zhěng}。\n{我最喜欢|wǒ zuì xǐ huan}____，{因为|yīn wèi}____。",
+     "reference": "示例：我最喜欢听故事，因为故事很有趣。",
+     "points": [
+      "说出最喜欢做的事 4 分",
+      "说出原因 3 分",
+      "句子通顺 1 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "八、{读儿歌|dú ér gē}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{我的小手|wǒ de xiǎo shǒu}",
+   "passage": "{我有一双小手|wǒ yǒu yì shuāng xiǎo shǒu}，\n{左手五个手指|zuǒ shǒu wǔ gè shǒu zhǐ}，\n{右手五个手指|yòu shǒu wǔ gè shǒu zhǐ}。\n{小手会写字|xiǎo shǒu huì xiě zì}，\n{小手会画画|xiǎo shǒu huì huà huà}，\n{小手还会帮妈妈扫地|xiǎo shǒu hái huì bāng mā ma sǎo dì}。",
+   "items": [
+    {
+     "id": "8-1",
+     "no": 8,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 6,
+     "blank": "paren",
+     "text": "{左手|zuǒ shǒu}[0]{个手指|gè shǒu zhǐ}，{右手|yòu shǒu}[1]{个手指|gè shǒu zhǐ}，{一双手一共有|yì shuāng shǒu yí gòng yǒu}[2]{个手指|gè shǒu zhǐ}。",
+     "answers": [
+      [
+       "五",
+       "5"
+      ],
+      [
+       "五",
+       "5"
+      ],
+      [
+       "十",
+       "10"
+      ]
+     ],
+     "explanation": "儿歌说左手五个手指，右手五个手指，五加五一共十个。每空 2 分。"
     },
     {
-     "id": "5-2",
-     "type": "judge",
-     "prompt": "“人”字有两画：撇、捺。",
-     "answer": true,
-     "score": 4,
-     "explanation": "“人”先写撇，再写捺，一共两画。"
+     "id": "8-2",
+     "no": 8,
+     "sub": "(2)",
+     "type": "choice",
+     "score": 3,
+     "prompt": "{儿歌里|ér gē lǐ}，{小手会做什么|xiǎo shǒu huì zuò shén me}？（　　）",
+     "options": [
+      "{写字|xiě zì}",
+      "{唱歌|chàng gē}",
+      "{跑步|pǎo bù}"
+     ],
+     "answer": "{写字|xiě zì}",
+     "explanation": "儿歌说：小手会写字，小手会画画，小手还会帮妈妈扫地。唱歌要用嘴，跑步要用脚。"
     },
     {
-     "id": "5-3",
-     "type": "judge",
-     "prompt": "“火”字的第一笔是撇。",
-     "answer": false,
-     "score": 4,
-     "explanation": "“火”的笔顺是：点、撇、撇、捺，第一笔是点。"
-    },
-    {
-     "id": "5-4",
-     "type": "judge",
-     "prompt": "“站如松”是说站要像松树一样直。",
-     "answer": true,
-     "score": 4,
-     "explanation": "松树长得又高又直，站如松就是站得直直的。"
-    },
-    {
-     "id": "5-5",
-     "type": "judge",
-     "prompt": "“日”和“目”是同一个字。",
-     "answer": false,
-     "score": 4,
-     "explanation": "“日”中间一横，是太阳；“目”中间两横，是眼睛。"
+     "id": "8-3",
+     "no": 8,
+     "sub": "(3)",
+     "type": "short",
+     "score": 5,
+     "lines": 2,
+     "prompt": "{你的小手还会做什么|nǐ de xiǎo shǒu hái huì zuò shén me}？{写一句话|xiě yí jù huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "示例：我的小手会穿衣服。",
+     "points": [
+      "说出小手能做的一件事 4 分",
+      "句子完整 1 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "第一单元识字课：天地人、金木水火土、口耳目手足、日月山川；开学的《我上学了》（我是中国人、上学歌）也放在这张卷里。",
-   "这时还没学拼音，题目都不用拼音，请家长帮孩子读题。"
+   "第一单元识字：天地人、金木水火土、口耳目手足、日月山川，加开学的《我上学了》（我是中国人、上学歌、我爱学语文）。版式照 NAS 一上期末样卷，题目全部注音。",
+   "课文填空和连线的课文句子与 NAS 课文原文逐字一致。看拼音写词语、看图写字只用本单元的字；“今古”“一家”“笑”的空上印了拼音。",
+   "儿歌《我的小手》为自编。拼音由 pypinyin 生成后人工核对了多音字（还、为、当、数）。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

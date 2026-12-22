@@ -7,157 +7,248 @@
  "unit": 6,
  "unitName": "识字：对韵歌 日月明 小书包 升国旗",
  "title": "一年级上册 第六单元 测试卷",
+ "layout": "exam",
  "minutes": 35,
  "total": 100,
  "sections": [
   {
-   "title": "一、看拼音，写词语",
-   "instruction": "读拼音，把字写在括号里。",
+   "title": "一、{看图写字|kàn tú xiě zì}",
    "items": [
     {
-     "id": "1-1",
+     "id": "1",
+     "no": 1,
      "type": "fill",
-     "text": "rì yuè [0]",
+     "score": 12,
+     "blank": "grid",
+     "text": "☁️[0]　🌧️[1]　🌸[2]　🐦[3]　🐛[4]　🌙[5]",
+     "answers": [
+      [
+       "云"
+      ],
+      [
+       "雨"
+      ],
+      [
+       "花"
+      ],
+      [
+       "鸟"
+      ],
+      [
+       "虫"
+      ],
+      [
+       "月"
+      ]
+     ],
+     "explanation": "图上依次是云、雨、花、鸟、虫、月，都是《对韵歌》《日月明》里的字。每个字 2 分。"
+    }
+   ]
+  },
+  {
+   "title": "二、{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}",
+   "items": [
+    {
+     "id": "2",
+     "no": 2,
+     "type": "fill",
+     "score": 12,
+     "blank": "grid",
+     "text": "[0|rì yuè]　[1|shān shuǐ]　[2|dà xiǎo]\n[3|shàng xià]　[4|lì zhèng]　[5|shān lín]",
      "answers": [
       [
        "日月"
-      ]
-     ],
-     "score": 4,
-     "explanation": "“日月明”里的“日月”。"
-    },
-    {
-     "id": "1-2",
-     "type": "fill",
-     "text": "shàng xià [0]",
-     "answers": [
-      [
-       "上下"
-      ]
-     ],
-     "score": 4,
-     "explanation": "上课、下课的“上下”。"
-    },
-    {
-     "id": "1-3",
-     "type": "fill",
-     "text": "dà xiǎo [0]",
-     "answers": [
-      [
-       "大小"
-      ]
-     ],
-     "score": 4,
-     "explanation": "“小大尖”里有“大”和“小”。"
-    },
-    {
-     "id": "1-4",
-     "type": "fill",
-     "text": "shān shuǐ [0]",
-     "answers": [
+      ],
       [
        "山水"
+      ],
+      [
+       "大小"
+      ],
+      [
+       "上下"
+      ],
+      [
+       "立正"
+      ],
+      [
+       "山林"
       ]
      ],
-     "score": 4,
-     "explanation": "“山清对水秀”里有“山”和“水”。"
-    },
+     "explanation": "每个词 2 分，一个字 1 分。“上课、下课”的“上下”；升国旗时“我们立正”；“双木林”：两个“木”是“林”。"
+    }
+   ]
+  },
+  {
+   "title": "三、{加一加|jiā yì jiā}，{写一写|xiě yì xiě}",
+   "items": [
     {
-     "id": "1-5",
+     "id": "3",
+     "no": 3,
      "type": "fill",
-     "text": "mù [0]",
+     "score": 12,
+     "blank": "grid",
+     "text": "{日|rì}＋{月|yuè}＝[0]　{田|tián}＋{力|lì}＝[1]　{小|xiǎo}＋{大|dà}＝[2]\n{小|xiǎo}＋{土|tǔ}＝[3]　{木|mù}＋{木|mù}＝[4]　{人|rén}＋{人|rén}＝[5]",
      "answers": [
       [
-       "木"
+       "明"
+      ],
+      [
+       "男"
+      ],
+      [
+       "尖"
+      ],
+      [
+       "尘"
+      ],
+      [
+       "林"
+      ],
+      [
+       "从"
       ]
      ],
-     "score": 4,
-     "explanation": "“双木林，三木森”的“木”。"
+     "explanation": "《日月明》：日月明，田力男，小大尖，小土尘，二人从，双木林。每个字 2 分。"
     }
    ]
   },
   {
-   "title": "二、加一加，选一选",
+   "title": "四、{读一读|dú yì dú}，{连一连|lián yì lián}",
    "items": [
     {
-     "id": "2-1",
-     "type": "choice",
-     "prompt": "日＋月＝（  ）",
-     "options": [
-      "早",
-      "目",
-      "明",
-      "朋"
+     "id": "4-1",
+     "no": 4,
+     "sub": "(1)",
+     "type": "match",
+     "score": 6,
+     "prompt": "{对一对|duì yí duì}，{连一连|lián yì lián}。",
+     "left": [
+      "{花对|huā duì}",
+      "{鸟对|niǎo duì}",
+      "{山清对|shān qīng duì}",
+      "{柳绿对|liǔ lǜ duì}"
      ],
-     "answer": "明",
-     "score": 4,
-     "explanation": "日月明：“日”和“月”合起来是“明”。"
+     "right": [
+      "{桃红|táo hóng}",
+      "{树|shù}",
+      "{水秀|shuǐ xiù}",
+      "{虫|chóng}"
+     ],
+     "answer": [
+      "{树|shù}",
+      "{虫|chóng}",
+      "{水秀|shuǐ xiù}",
+      "{桃红|táo hóng}"
+     ],
+     "explanation": "《对韵歌》：花对树，鸟对虫。山清对水秀，柳绿对桃红。"
     },
     {
-     "id": "2-2",
-     "type": "choice",
-     "prompt": "田＋力＝（  ）",
-     "options": [
-      "思",
-      "男",
-      "果",
-      "里"
-     ],
-     "answer": "男",
+     "id": "4-2",
+     "no": 4,
+     "sub": "(2)",
+     "type": "match",
      "score": 4,
-     "explanation": "田力男：“田”和“力”合起来是“男”。"
-    },
-    {
-     "id": "2-3",
-     "type": "choice",
-     "prompt": "小＋大＝（  ）",
-     "options": [
-      "尖",
-      "尘",
-      "太",
-      "夫"
+     "prompt": "{看图|kàn tú}，{给小书包里的文具找名字|gěi xiǎo shū bāo lǐ de wén jù zhǎo míng zi}。",
+     "left": [
+      "✏️",
+      "📏",
+      "📖",
+      "🎒"
      ],
-     "answer": "尖",
-     "score": 4,
-     "explanation": "小大尖：上面小、下面大，是“尖”。"
-    },
-    {
-     "id": "2-4",
-     "type": "choice",
-     "prompt": "两个“木”合起来是哪个字？",
-     "options": [
-      "森",
-      "本",
-      "休",
-      "林"
+     "right": [
+      "{书包|shū bāo}",
+      "{橡皮|xiàng pí}",
+      "{铅笔|qiān bǐ}",
+      "{课本|kè běn}",
+      "{尺子|chǐ zi}"
      ],
-     "answer": "林",
-     "score": 4,
-     "explanation": "双木林：两个“木”是“林”，三个“木”才是“森”。"
-    },
-    {
-     "id": "2-5",
-     "type": "choice",
-     "prompt": "三个“人”合起来是哪个字？",
-     "options": [
-      "大",
-      "夫",
-      "众",
-      "从"
+     "answer": [
+      "{铅笔|qiān bǐ}",
+      "{尺子|chǐ zi}",
+      "{课本|kè běn}",
+      "{书包|shū bāo}"
      ],
-     "answer": "众",
-     "score": 4,
-     "explanation": "三人众：三个“人”是“众”；两个“人”是“从”。"
+     "explanation": "图上依次是铅笔、尺子、课本、书包；“橡皮”没有图。"
     }
    ]
   },
   {
-   "title": "三、背一背，填一填",
+   "title": "五、{选一选|xuǎn yì xuǎn}，{把正确答案的序号填在括号里|bǎ zhèng què dá àn de xù hào tián zài kuò hào lǐ}",
    "items": [
     {
-     "id": "3-1",
+     "id": "5-1",
+     "no": 5,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{下面哪一样不是文具|xià miàn nǎ yí yàng bú shì wén jù}？（　　）",
+     "options": [
+      "{转笔刀|zhuǎn bǐ dāo}",
+      "{作业本|zuò yè běn}",
+      "{西瓜|xī guā}"
+     ],
+     "answer": "{西瓜|xī guā}",
+     "explanation": "转笔刀、作业本都在小书包里，是文具；西瓜是水果。"
+    },
+    {
+     "id": "5-2",
+     "no": 5,
+     "sub": "(2)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "“{国歌声中|guó gē shēng zhōng}，{徐徐升起|xú xú shēng qǐ}”，“{徐徐|xú xú}”{的意思是|de yì si shì}（　　）。",
+     "options": [
+      "{很快地|hěn kuài de}",
+      "{慢慢地|màn màn de}",
+      "{高高地|gāo gāo de}"
+     ],
+     "answer": "{慢慢地|màn màn de}",
+     "explanation": "国旗随着国歌慢慢地升起来，“徐徐”就是慢慢地。"
+    },
+    {
+     "id": "5-3",
+     "no": 5,
+     "sub": "(3)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "{升国旗的时候|shēng guó qí de shí hou}，{我们应该|wǒ men yīng gāi}（　　）。",
+     "options": [
+      "{立正|lì zhèng}，{敬礼|jìng lǐ}",
+      "{跑来跑去|pǎo lái pǎo qù}",
+      "{大声说话|dà shēng shuō huà}"
+     ],
+     "answer": "{立正|lì zhèng}，{敬礼|jìng lǐ}",
+     "explanation": "课文说：向着国旗，我们立正；望着国旗，我们敬礼。"
+    },
+    {
+     "id": "5-4",
+     "no": 5,
+     "sub": "(4)",
+     "type": "choice",
+     "score": 2,
+     "prompt": "“{众人一条心|zhòng rén yì tiáo xīn}，{黄土变成金|huáng tǔ biàn chéng jīn}”{告诉我们|gào su wǒ men}（　　）。",
+     "options": [
+      "{土能变成金子|tǔ néng biàn chéng jīn zi}",
+      "{大家团结起来力量大|dà jiā tuán jié qǐ lái lì liàng dà}",
+      "{一个人做事最好|yí gè rén zuò shì zuì hǎo}"
+     ],
+     "answer": "{大家团结起来力量大|dà jiā tuán jié qǐ lái lì liàng dà}",
+     "explanation": "大家一条心，就能做成大事。"
+    }
+   ]
+  },
+  {
+   "title": "六、{根据课文内容填空|gēn jù kè wén nèi róng tián kòng}",
+   "items": [
+    {
+     "id": "6-1",
+     "no": 6,
+     "sub": "(1)",
      "type": "fill",
-     "text": "《对韵歌》：云对[0]，雪对[1]。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{云对|yún duì}[0|yǔ]，{雪对|xuě duì}[1|fēng]。",
      "answers": [
       [
        "雨"
@@ -166,183 +257,158 @@
        "风"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：云对雨，雪对风。"
+     "explanation": "《对韵歌》。"
     },
     {
-     "id": "3-2",
+     "id": "6-2",
+     "no": 6,
+     "sub": "(2)",
      "type": "fill",
-     "text": "《对韵歌》：花对[0]，鸟对[1]。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{一人不成众|yì rén bù chéng zhòng}，{独|dú}[0|mù]{不成林|bù chéng lín}。{众人一条心|zhòng rén yì tiáo xīn}，{黄|huáng}[1|tǔ]{变成金|biàn chéng jīn}。",
      "answers": [
       [
-       "树"
+       "木"
       ],
       [
-       "虫"
+       "土"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：花对树，鸟对虫。"
+     "explanation": "《日月明》。"
     },
     {
-     "id": "3-3",
+     "id": "6-3",
+     "no": 6,
+     "sub": "(3)",
      "type": "fill",
-     "text": "《对韵歌》：山清对[0]，柳绿对[1]。",
+     "score": 6,
+     "blank": "grid",
+     "text": "[0|shàng]{课静悄悄|kè jìng qiāo qiāo}，[1|xià]{课不乱跑|kè bú luàn pǎo}。{天天起得|tiān tiān qǐ de}[2|zǎo]，{陪我去学校|péi wǒ qù xué xiào}。",
      "answers": [
       [
-       "水秀"
+       "上"
       ],
       [
-       "桃红"
+       "下"
+      ],
+      [
+       "早"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：山清对水秀，柳绿对桃红。"
+     "explanation": "《小书包》。"
     },
     {
-     "id": "3-4",
+     "id": "6-4",
+     "no": 6,
+     "sub": "(4)",
      "type": "fill",
-     "text": "《日月明》：一人不成众，独木不成[0]。",
+     "score": 6,
+     "blank": "grid",
+     "text": "[0|wǔ]{星红旗|xīng hóng qí}，{我们的国旗|wǒ men de guó qí}。{国歌声中|guó gē shēng zhōng}，{徐徐升起|xú xú shēng qǐ}；{迎风飘扬|yíng fēng piāo yáng}，{多么美丽|duō me měi lì}。{向着国旗|xiàng zhe guó qí}，{我们|wǒ men}[1|lì][2|zhèng]；{望着国旗|wàng zhe guó qí}，{我们敬礼|wǒ men jìng lǐ}。",
      "answers": [
       [
-       "林"
+       "五"
+      ],
+      [
+       "立"
+      ],
+      [
+       "正"
       ]
      ],
-     "score": 4,
-     "explanation": "课文原句：一人不成众，独木不成林。"
+     "explanation": "《升国旗》。"
     }
    ]
   },
   {
-   "title": "四、选一选",
+   "title": "七、{读儿歌|dú ér gē}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{整齐的小书包|zhěng qí de xiǎo shū bāo}",
+   "passage": "{小书包|xiǎo shū bāo}，{方又方|fāng yòu fāng}，\n{天天陪我去学堂|tiān tiān péi wǒ qù xué táng}。\n{课本放左边|kè běn fàng zuǒ biān}，\n{笔袋放右边|bǐ dài fàng yòu biān}，\n{作业本|zuò yè běn}，{放中间|fàng zhōng jiān}，\n{用时一找就看见|yòng shí yì zhǎo jiù kàn jiàn}。",
    "items": [
     {
-     "id": "4-1",
-     "type": "choice",
-     "prompt": "下面哪一个不是文具？",
-     "options": [
-      "铅笔",
-      "西瓜",
-      "橡皮",
-      "尺子"
+     "id": "7-1",
+     "no": 7,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 6,
+     "blank": "paren",
+     "text": "{课本放|kè běn fàng}[0]，{笔袋放|bǐ dài fàng}[1]，{作业本放|zuò yè běn fàng}[2]。（{用儿歌里的词填空|yòng ér gē lǐ de cí tián kòng}）",
+     "answers": [
+      [
+       "左边"
+      ],
+      [
+       "右边"
+      ],
+      [
+       "中间"
+      ]
      ],
-     "answer": "西瓜",
-     "score": 4,
-     "explanation": "橡皮、尺子、铅笔都在小书包里，是文具；西瓜是水果。"
+     "explanation": "见儿歌第三至五行。每空 2 分。"
     },
     {
-     "id": "4-2",
-     "type": "choice",
-     "prompt": "《小书包》：上课（  ），下课不乱跑。",
-     "options": [
-      "静悄悄",
-      "哈哈笑",
-      "跑跑跳",
-      "大声叫"
-     ],
-     "answer": "静悄悄",
+     "id": "7-2",
+     "no": 7,
+     "sub": "(2)",
+     "type": "short",
      "score": 4,
-     "explanation": "课文原句：上课静悄悄，下课不乱跑。"
+     "lines": 1,
+     "prompt": "{书包里的东西这样放|shū bāo lǐ de dōng xi zhè yàng fàng}，{有什么好处|yǒu shén me hǎo chu}？",
+     "reference": "放得整整齐齐，用的时候一找就看见。",
+     "points": [
+      "说出“一找就看见”或“整齐、好找”4 分"
+     ]
     },
     {
-     "id": "4-3",
-     "type": "choice",
-     "prompt": "《升国旗》：五星红旗，我们的（  ）。",
-     "options": [
-      "书包",
-      "红花",
-      "朋友",
-      "国旗"
-     ],
-     "answer": "国旗",
-     "score": 4,
-     "explanation": "课文原句：五星红旗，我们的国旗。"
-    },
-    {
-     "id": "4-4",
-     "type": "choice",
-     "prompt": "升国旗的时候，我们应该怎么做？",
-     "options": [
-      "跑来跑去",
-      "坐着不动",
-      "立正，敬礼",
-      "大声说话"
-     ],
-     "answer": "立正，敬礼",
-     "score": 4,
-     "explanation": "课文说：向着国旗，我们立正；望着国旗，我们敬礼。"
+     "id": "7-3",
+     "no": 7,
+     "sub": "(3)",
+     "type": "short",
+     "score": 6,
+     "lines": 2,
+     "prompt": "{你的书包里有什么|nǐ de shū bāo lǐ yǒu shén me}？{你是怎样整理书包的|nǐ shì zěn yàng zhěng lǐ shū bāo de}？{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "示例：我的书包里有课本、作业本和笔袋。我把大的书放在后面，小的本子放在前面，笔袋放在旁边。",
+     "points": [
+      "说出书包里的两样以上东西 3 分",
+      "说出怎样放 2 分",
+      "句子通顺 1 分"
+     ]
     }
    ]
   },
   {
-   "title": "五、判断对错",
+   "title": "八、{看图|kàn tú}，{根据提示补全下面的一段话|gēn jù tí shì bǔ quán xià miàn de yí duàn huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
-     "id": "5-1",
-     "type": "judge",
-     "prompt": "“双木林”是说两个“木”字合成“林”字。",
-     "answer": true,
-     "score": 4,
-     "explanation": "两个“木”并排，就是“林”。"
-    },
-    {
-     "id": "5-2",
-     "type": "judge",
-     "prompt": "“尘”是由“小”和“土”组成的。",
-     "answer": true,
-     "score": 4,
-     "explanation": "小土尘：上面“小”，下面“土”。"
-    },
-    {
-     "id": "5-3",
-     "type": "judge",
-     "prompt": "“二人从”是说两个“人”组成“众”字。",
-     "answer": false,
-     "score": 4,
-     "explanation": "两个“人”组成“从”，三个“人”才是“众”。"
-    },
-    {
-     "id": "5-4",
-     "type": "judge",
-     "prompt": "“众人一条心，黄土变成金”告诉我们，大家团结起来力量大。",
-     "answer": true,
-     "score": 4,
-     "explanation": "大家一条心，就能做成大事。"
-    },
-    {
-     "id": "5-5",
-     "type": "judge",
-     "prompt": "转笔刀是用来削铅笔的。",
-     "answer": true,
-     "score": 4,
-     "explanation": "铅笔写钝了，用转笔刀削一削。"
-    },
-    {
-     "id": "5-6",
-     "type": "judge",
-     "prompt": "《对韵歌》里说“云对风”。",
-     "answer": false,
-     "score": 4,
-     "explanation": "课文是“云对雨，雪对风”。"
-    },
-    {
-     "id": "5-7",
-     "type": "judge",
-     "prompt": "“徐徐升起”的意思是很快地升起。",
-     "answer": false,
-     "score": 4,
-     "explanation": "“徐徐”是慢慢地，国旗是慢慢升起的。"
+     "id": "8",
+     "no": 8,
+     "type": "short",
+     "score": 10,
+     "lines": 4,
+     "prompt": "🏫　🇨🇳　🧒🏻👧🏻✋\n{星期一早上|xīng qī yì zǎo shang}，{同学们在|tóng xué men zài}____{升国旗|shēng guó qí}。{国歌声中|guó gē shēng zhōng}，{五星红旗|wǔ xīng hóng qí}____{升起|shēng qǐ}。{同学们向着国旗|tóng xué men xiàng zhe guó qí}____，{望着国旗|wàng zhe guó qí}____。{我心里想|wǒ xīn lǐ xiǎng}：____。",
+     "reference": "示例：星期一早上，同学们在学校的操场上升国旗。国歌声中，五星红旗徐徐升起。同学们向着国旗立正，望着国旗敬礼。我心里想：我爱五星红旗，我爱我的祖国！",
+     "points": [
+      "写出地点 2 分",
+      "写出国旗怎样升起 2 分",
+      "写出立正 2 分",
+      "写出敬礼 2 分",
+      "写出心里想的话、句子通顺 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "第六单元识字课：对韵歌、日月明、小书包、升国旗。"
+   "第六单元（识字）：对韵歌、日月明、小书包、升国旗。版式照 NAS 一上期末样卷：题目和短文全部注音，田字格写字，有连线和看图题。",
+   "课文填空和连线的课文句子与 NAS 课文原文逐字一致；保留旧卷的知识点（日月、上下、大小、山水、木的书写，日月明的会意字，对韵歌，文具，升国旗的礼仪，“徐徐”）。",
+   "儿歌《小书包》（课外）为自编。拼音由 pypinyin 生成后人工核对了多音字（得、着、为、一、不）。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

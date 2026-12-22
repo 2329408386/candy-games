@@ -6,583 +6,551 @@
  "kind": "final",
  "set": 1,
  "title": "一年级上册 期末测试卷（一）",
+ "layout": "exam",
  "minutes": 70,
  "total": 100,
  "sections": [
   {
-   "title": "一、拼音小能手",
+   "title": "一、{看图|kàn tú}，{选择合适的韵母填一填|xuǎn zé hé shì de yùn mǔ tián yì tián}，{并加上声调|bìng jiā shàng shēng diào}",
    "items": [
     {
-     "id": "1-1",
-     "type": "choice",
-     "prompt": "“秋天”的拼音是哪一个？",
-     "options": [
-      "qiú tiān",
-      "qiū tiān",
-      "qiū tān",
-      "jiū tiān"
+     "id": "1",
+     "no": 1,
+     "type": "fill",
+     "score": 4,
+     "blank": "paren",
+     "text": "1. ao—ou　🐱 m[0]　　2. ie—üe　🌙 y[1]\n3. an—ang　🐑 y[2]　　4. ui—iu　💧 sh[3]",
+     "answers": [
+      [
+       "āo"
+      ],
+      [
+       "uè",
+       "üè"
+      ],
+      [
+       "áng"
+      ],
+      [
+       "uǐ"
+      ]
      ],
-     "answer": "qiū tiān",
-     "score": 2,
-     "explanation": "“秋”读 qiū，“天”读 tiān。"
-    },
-    {
-     "id": "1-2",
-     "type": "choice",
-     "prompt": "“蓝天”的拼音是哪一个？",
-     "options": [
-      "lán tiān",
-      "nán tiān",
-      "láng tiān",
-      "lǎn tiān"
-     ],
-     "answer": "lán tiān",
-     "score": 2,
-     "explanation": "“蓝”是 l 开头的前鼻韵母，读 lán。"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "“尾巴”的拼音是哪一个？",
-     "options": [
-      "wěi bā",
-      "wēi ba",
-      "wǐ ba",
-      "wěi ba"
-     ],
-     "answer": "wěi ba",
-     "score": 2,
-     "explanation": "“尾巴”读 wěi ba，“巴”读轻声。"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "下面哪个是整体认读音节？",
-     "options": [
-      "yang",
-      "you",
-      "yuan",
-      "yan"
-     ],
-     "answer": "yuan",
-     "score": 2,
-     "explanation": "yuan 是整体认读音节，另外三个要拼着读。"
-    },
-    {
-     "id": "1-5",
-     "type": "choice",
-     "prompt": "“菊花”的“菊”是 j 和 ü 相拼、读第二声，正确的写法是哪一个？",
-     "options": [
-      "qú",
-      "jú",
-      "jǘ",
-      "jí"
-     ],
-     "answer": "jú",
-     "score": 2,
-     "explanation": "小 ü 见了 j q x，去掉两点还读 ü，所以写成 jú。"
+     "explanation": "猫 māo（ao，第一声）；月 yuè（üe 和 y 相拼，ü 上两点省去，写作 ue）；羊 yáng（ang，第二声）；水 shuǐ（ui 的声调标在 i 上）。"
     }
    ]
   },
   {
-   "title": "二、看拼音，写字词",
-   "instruction": "读拼音，把字词写在括号里。",
+   "title": "二、{给加点字选择正确的读音|gěi jiā diǎn zì xuǎn zé zhèng què de dú yīn}",
    "items": [
     {
      "id": "2-1",
-     "type": "fill",
-     "text": "tiān dì [0]",
-     "answers": [
-      [
-       "天地"
-      ]
+     "no": 2,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{秋}{天|tiān}",
+     "options": [
+      "qiū",
+      "qiú"
      ],
-     "score": 2,
-     "explanation": "“天地人”的“天地”。"
+     "answer": "qiū",
+     "explanation": "“秋”读第一声 qiū。"
     },
     {
      "id": "2-2",
-     "type": "fill",
-     "text": "rì yuè [0]",
-     "answers": [
-      [
-       "日月"
-      ]
+     "no": 2,
+     "sub": "(2)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{女}{孩|hái}",
+     "options": [
+      "nǚ",
+      "lǚ"
      ],
-     "score": 2,
-     "explanation": "“日月明”的“日月”。"
+     "answer": "nǚ",
+     "explanation": "“女”的声母是 n，读 nǚ。"
     },
     {
      "id": "2-3",
-     "type": "fill",
-     "text": "shān shuǐ [0]",
-     "answers": [
-      [
-       "山水"
-      ]
+     "no": 2,
+     "sub": "(3)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{前}{面|miàn}",
+     "options": [
+      "qián",
+      "qiáng"
      ],
-     "score": 2,
-     "explanation": "“山”和“水”。"
+     "answer": "qián",
+     "explanation": "“前”是前鼻韵母 ian，读 qián。"
     },
     {
      "id": "2-4",
-     "type": "fill",
-     "text": "dà xiǎo [0]",
-     "answers": [
-      [
-       "大小"
-      ]
+     "no": 2,
+     "sub": "(4)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{小鸡|xiǎo jī}{长}{大了|dà le}",
+     "options": [
+      "cháng",
+      "zhǎng"
      ],
-     "score": 2,
-     "explanation": "“大”和“小”意思相反。"
+     "answer": "zhǎng",
+     "explanation": "“长大”的“长”读 zhǎng。"
     },
     {
      "id": "2-5",
-     "type": "fill",
-     "text": "shàng xià [0]",
-     "answers": [
-      [
-       "上下"
-      ]
+     "no": 2,
+     "sub": "(5)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{一条|yì tiáo}{长}{长的小路|cháng de xiǎo lù}",
+     "options": [
+      "cháng",
+      "zhǎng"
      ],
-     "score": 2,
-     "explanation": "“天地分上下”的“上下”。"
+     "answer": "cháng",
+     "explanation": "“长长的”是说路不短，读 cháng。"
     },
     {
      "id": "2-6",
-     "type": "fill",
-     "text": "mù huǒ [0]",
-     "answers": [
-      [
-       "木火"
-      ]
+     "no": 2,
+     "sub": "(6)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{青蛙在洞里睡|qīng wā zài dòng lǐ shuì}{着}{了|le}",
+     "options": [
+      "zhe",
+      "zháo"
      ],
-     "score": 2,
-     "explanation": "“金木水火土”里的“木”和“火”。"
+     "answer": "zháo",
+     "explanation": "“睡着了”的“着”读 zháo。"
+    },
+    {
+     "id": "2-7",
+     "no": 2,
+     "sub": "(7)",
+     "type": "choice",
+     "score": 1,
+     "prompt": "{影子常常跟|yǐng zi cháng cháng gēn}{着}{我|wǒ}",
+     "options": [
+      "zhe",
+      "zháo"
+     ],
+     "answer": "zhe",
+     "explanation": "“跟着”的“着”读轻声 zhe。"
     }
    ]
   },
   {
-   "title": "三、字词小能手",
+   "title": "三、{看图或拼音|kàn tú huò pīn yīn}，{写字词|xiě zì cí}",
    "items": [
     {
      "id": "3-1",
-     "type": "choice",
-     "prompt": "“目”一共有几画？",
-     "options": [
-      "5画",
-      "4画",
-      "6画",
-      "3画"
+     "no": 3,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 6,
+     "blank": "grid",
+     "text": "{看图写字|kàn tú xiě zì}：\n✋[0]　🐮[1]　🐑[2]　🐦[3]　🔥[4]　⛰️[5]",
+     "answers": [
+      [
+       "手"
+      ],
+      [
+       "牛"
+      ],
+      [
+       "羊"
+      ],
+      [
+       "鸟"
+      ],
+      [
+       "火"
+      ],
+      [
+       "山"
+      ]
      ],
-     "answer": "5画",
-     "score": 2,
-     "explanation": "“目”：竖、横折、横、横、横，一共5画。"
+     "explanation": "图上依次是手、牛、羊、鸟、火、山。"
     },
     {
      "id": "3-2",
-     "type": "choice",
-     "prompt": "“火”的第一笔是什么？",
-     "options": [
-      "撇",
-      "横",
-      "捺",
-      "点"
+     "no": 3,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 20,
+     "blank": "grid",
+     "text": "{看拼音|kàn pīn yīn}，{写词语|xiě cí yǔ}：\n[0|tiān dì]　[1|rì yuè]　[2|shān shuǐ]　[3|dà xiǎo]　[4|shàng xià]\n[5|mù huǒ]　[6|kǒu ěr]　[7|tián hé]　[8|yún yǔ]　[9|huā niǎo]",
+     "answers": [
+      [
+       "天地"
+      ],
+      [
+       "日月"
+      ],
+      [
+       "山水"
+      ],
+      [
+       "大小"
+      ],
+      [
+       "上下"
+      ],
+      [
+       "木火"
+      ],
+      [
+       "口耳"
+      ],
+      [
+       "田禾"
+      ],
+      [
+       "云雨"
+      ],
+      [
+       "花鸟"
+      ]
      ],
-     "answer": "点",
-     "score": 2,
-     "explanation": "“火”：点、撇、撇、捺，第一笔是点。"
-    },
-    {
-     "id": "3-3",
-     "type": "choice",
-     "prompt": "日＋月＝（  ）",
-     "options": [
-      "早",
-      "目",
-      "明",
-      "朋"
-     ],
-     "answer": "明",
-     "score": 2,
-     "explanation": "日月明。"
-    },
-    {
-     "id": "3-4",
-     "type": "choice",
-     "prompt": "三个“木”合起来是哪个字？",
-     "options": [
-      "末",
-      "森",
-      "林",
-      "本"
-     ],
-     "answer": "森",
-     "score": 2,
-     "explanation": "双木林，三木森。"
-    },
-    {
-     "id": "3-5",
-     "type": "choice",
-     "prompt": "一（  ）小船",
-     "options": [
-      "只",
-      "群",
-      "本",
-      "朵"
-     ],
-     "answer": "只",
-     "score": 2,
-     "explanation": "课本里说“一只船”。"
-    },
-    {
-     "id": "3-6",
-     "type": "choice",
-     "prompt": "和“长”意思相反的字是哪一个？",
-     "options": [
-      "高",
-      "弯",
-      "扁",
-      "短"
-     ],
-     "answer": "短",
-     "score": 2,
-     "explanation": "长和短相反。"
-    },
-    {
-     "id": "3-7",
-     "type": "choice",
-     "prompt": "（  ）的星星",
-     "options": [
-      "尖尖",
-      "弯弯",
-      "闪闪",
-      "圆圆"
-     ],
-     "answer": "闪闪",
-     "score": 2,
-     "explanation": "《小小的船》：闪闪的星星蓝蓝的天。"
-    },
-    {
-     "id": "3-8",
-     "type": "choice",
-     "prompt": "下面哪一组字意思相反？",
-     "options": [
-      "花—草",
-      "左—右",
-      "大—高",
-      "天—空"
-     ],
-     "answer": "左—右",
-     "score": 2,
-     "explanation": "左和右是一对反义词。"
+     "explanation": "每个词 2 分，一个字 1 分。注意“鸟”的点在里面，“禾”的第一笔是撇。"
     }
    ]
   },
   {
-   "title": "四、句子和标点",
+   "title": "四、{读一读|dú yì dú}，{连一连|lián yì lián}",
    "items": [
     {
      "id": "4-1",
-     "type": "fill",
-     "text": "给句子加上标点：你要到哪里去[0]",
-     "answers": [
-      [
-       "？",
-       "?"
-      ]
+     "no": 4,
+     "sub": "(1)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{连一连|lián yì lián}，{组成合适的词语|zǔ chéng hé shì de cí yǔ}。",
+     "left": [
+      "{弯弯的|wān wān de}",
+      "{闪闪的|shǎn shǎn de}",
+      "{蓝蓝的|lán lán de}",
+      "{圆圆的|yuán yuán de}"
      ],
-     "score": 2,
-     "explanation": "这是一句问话，用问号。"
+     "right": [
+      "{天|tiān}",
+      "{月儿|yuè ér}",
+      "{星星|xīng xing}",
+      "{荷叶|hé yè}"
+     ],
+     "answer": [
+      "{月儿|yuè ér}",
+      "{星星|xīng xing}",
+      "{天|tiān}",
+      "{荷叶|hé yè}"
+     ],
+     "explanation": "《小小的船》：弯弯的月儿、闪闪的星星、蓝蓝的天；《四季》：荷叶圆圆。"
     },
     {
      "id": "4-2",
-     "type": "fill",
-     "text": "给句子加上标点：啊[0]秋天来了！",
-     "answers": [
-      [
-       "！",
-       "!"
-      ]
+     "no": 4,
+     "sub": "(2)",
+     "type": "match",
+     "score": 4,
+     "prompt": "{连一连|lián yì lián}，{把句子补充完整|bǎ jù zi bǔ chōng wán zhěng}。",
+     "left": [
+      "{一寸光阴一寸金|yí cùn guāng yīn yí cùn jīn}，",
+      "{用手不用脑|yòng shǒu bú yòng nǎo}，",
+      "{小鸡画竹叶|xiǎo jī huà zhú yè}，",
+      "{草芽尖尖|cǎo yá jiān jiān}，"
      ],
-     "score": 2,
-     "explanation": "课文原句：啊！秋天来了！“啊”后面用叹号。"
-    },
-    {
-     "id": "4-3",
-     "type": "choice",
-     "prompt": "下面哪句话是一句完整、通顺的话？",
-     "options": [
-      "小鸟在树上唱歌。",
-      "在树上小鸟。",
-      "唱歌树上在。",
-      "小鸟唱歌在树。"
+     "right": [
+      "{事情做不好|shì qing zuò bù hǎo}。",
+      "{寸金难买寸光阴|cùn jīn nán mǎi cùn guāng yīn}。",
+      "{小狗画梅花|xiǎo gǒu huà méi huā}。",
+      "{他对小鸟说|tā duì xiǎo niǎo shuō}。"
      ],
-     "answer": "小鸟在树上唱歌。",
-     "score": 2,
-     "explanation": "“小鸟在树上唱歌。”说清楚了谁在哪里干什么。"
-    },
-    {
-     "id": "4-4",
-     "type": "choice",
-     "prompt": "“乌鸦把小石子（  ）放进瓶子里。”括号里填哪个词最合适？",
-     "options": [
-      "一片一片地",
-      "一朵一朵地",
-      "一条一条地",
-      "一颗一颗地"
+     "answer": [
+      "{寸金难买寸光阴|cùn jīn nán mǎi cùn guāng yīn}。",
+      "{事情做不好|shì qing zuò bù hǎo}。",
+      "{小狗画梅花|xiǎo gǒu huà méi huā}。",
+      "{他对小鸟说|tā duì xiǎo niǎo shuō}。"
      ],
-     "answer": "一颗一颗地",
-     "score": 2,
-     "explanation": "石子用“颗”，课文原句是“一颗一颗地”。"
+     "explanation": "名言“一寸光阴一寸金，寸金难买寸光阴”；《两件宝》“用手不用脑，事情做不好”；《雪地里的小画家》“小鸡画竹叶，小狗画梅花”；《四季》“草芽尖尖，他对小鸟说”。"
     }
    ]
   },
   {
-   "title": "五、积累背诵",
-   "instruction": "背一背，把句子写完整。",
+   "title": "五、{周末|zhōu mò}，{小明和爸爸来到了农场|xiǎo míng hé bà ba lái dào le nóng chǎng}。{看图完成练习|kàn tú wán chéng liàn xí}",
+   "instruction": "🐤🐤🐤🐤　🐄　🌳🍎🍎🍎",
    "items": [
     {
      "id": "5-1",
+     "no": 5,
+     "sub": "(1)",
      "type": "fill",
-     "text": "《咏鹅》：鹅，鹅，鹅，曲项向天歌。白毛浮绿水，[0]。",
+     "score": 6,
+     "blank": "paren",
+     "text": "{在括号里填上合适的量词|zài kuò hào lǐ tián shàng hé shì de liàng cí}。\n{四|sì}[0]{小鸡|xiǎo jī}　{一|yì}[1]{牛|niú}　{三|sān}[2]{苹果|píng guǒ}",
      "answers": [
       [
-       "红掌拨清波"
+       "只"
+      ],
+      [
+       "头"
+      ],
+      [
+       "个"
       ]
      ],
-     "score": 3,
-     "explanation": "《咏鹅》最后一句：红掌拨清波。"
+     "explanation": "四只小鸡，一头牛，三个苹果。"
     },
     {
      "id": "5-2",
+     "no": 5,
+     "sub": "(2)",
      "type": "fill",
-     "text": "《悯农》：锄禾日当午，汗滴禾下土。谁知盘中餐，[0]。",
+     "score": 4,
+     "blank": "grid",
+     "text": "{读句子|dú jù zi}，{写出加点字的反义词|xiě chū jiā diǎn zì de fǎn yì cí}。\n{牛的个子|niú de gè zi}{大}，{小鸡的个子|xiǎo jī de gè zi}[0]。\n{苹果挂在树|píng guǒ guà zài shù}{上}，{小鸡在树|xiǎo jī zài shù}[1]{找虫子|zhǎo chóng zi}。",
      "answers": [
       [
-       "粒粒皆辛苦"
-      ]
-     ],
-     "score": 3,
-     "explanation": "《悯农》（其二）最后一句：粒粒皆辛苦。"
-    },
-    {
-     "id": "5-3",
-     "type": "fill",
-     "text": "《江南》：江南可采莲，莲叶何田田。鱼戏莲叶[0]。",
-     "answers": [
+       "小"
+      ],
       [
-       "间"
+       "下"
       ]
      ],
-     "score": 3,
-     "explanation": "《江南》原句：鱼戏莲叶间。"
-    },
-    {
-     "id": "5-4",
-     "type": "fill",
-     "text": "《风》：解落三秋叶，能开二月花。过江千尺浪，[0]。",
-     "answers": [
-      [
-       "入竹万竿斜"
-      ]
-     ],
-     "score": 3,
-     "explanation": "《风》最后一句：入竹万竿斜。"
-    },
-    {
-     "id": "5-5",
-     "type": "fill",
-     "text": "《古朗月行》（节选）：小时不识月，呼作[0]。",
-     "answers": [
-      [
-       "白玉盘"
-      ]
-     ],
-     "score": 3,
-     "explanation": "李白《古朗月行》：小时不识月，呼作白玉盘。"
-    },
-    {
-     "id": "5-6",
-     "type": "fill",
-     "text": "一寸光阴一寸金，[0]。",
-     "answers": [
-      [
-       "寸金难买寸光阴"
-      ]
-     ],
-     "score": 3,
-     "explanation": "名言：一寸光阴一寸金，寸金难买寸光阴。告诉我们要珍惜时间。"
+     "explanation": "“大”的反义词是“小”，“上”的反义词是“下”。每空 2 分。"
     }
    ]
   },
   {
-   "title": "六、课内阅读：雨点儿",
-   "passage": "数不清的雨点儿，从云彩里飘落下来。\n半空中，大雨点儿问小雨点儿：“你要到哪里去？”\n小雨点儿回答：“我要去有花有草的地方。你呢？”\n大雨点儿说：“我要去没有花没有草的地方。”\n不久，有花有草的地方，花更红了，草更绿了。没有花没有草的地方，开出了红的花，长出了绿的草。",
+   "title": "六、{照样子|zhào yàng zi}，{写一写|xiě yì xiě}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
      "id": "6-1",
-     "type": "choice",
-     "prompt": "大雨点儿要到哪里去？",
-     "options": [
-      "云彩里",
-      "小河里",
-      "没有花没有草的地方",
-      "有花有草的地方"
-     ],
-     "answer": "没有花没有草的地方",
-     "score": 3,
-     "explanation": "大雨点儿说：我要去没有花没有草的地方。"
+     "no": 6,
+     "sub": "(1)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{天空那么蓝|tiān kōng nà me lán}，{那么高|nà me gāo}。\n{小猫那么|xiǎo māo nà me}____，{那么|nà me}____。",
+     "reference": "示例：小猫那么小，那么可爱。",
+     "points": [
+      "两个空都填了写小猫样子的词，各 1.5 分",
+      "句子通顺 1 分"
+     ]
     },
     {
      "id": "6-2",
-     "type": "choice",
-     "prompt": "雨点儿落下来以后，有花有草的地方怎么样了？",
-     "options": [
-      "下起了雪",
-      "花更红了，草更绿了",
-      "花草都没有了",
-      "开出了白的花"
-     ],
-     "answer": "花更红了，草更绿了",
-     "score": 3,
-     "explanation": "课文说：有花有草的地方，花更红了，草更绿了。"
-    },
-    {
-     "id": "6-3",
-     "type": "choice",
-     "prompt": "半空中，大雨点儿问小雨点儿什么？",
-     "options": [
-      "你要到哪里去？",
-      "你叫什么名字？",
-      "你冷不冷？",
-      "花为什么红？"
-     ],
-     "answer": "你要到哪里去？",
-     "score": 3,
-     "explanation": "课文原句：大雨点儿问小雨点儿：“你要到哪里去？”"
-    },
-    {
-     "id": "6-4",
-     "type": "choice",
-     "prompt": "没有花没有草的地方，后来怎么样了？",
-     "options": [
-      "还是什么也没有",
-      "长出了大树",
-      "变成了小河",
-      "开出了红的花，长出了绿的草"
-     ],
-     "answer": "开出了红的花，长出了绿的草",
-     "score": 3,
-     "explanation": "雨水让那里开出了红的花，长出了绿的草。"
+     "no": 6,
+     "sub": "(2)",
+     "type": "short",
+     "score": 4,
+     "lines": 1,
+     "prompt": "{例|lì}：{一群大雁往南飞|yì qún dà yàn wǎng nán fēi}，{一会儿排成个|yí huì r pái chéng gè}“{人|rén}”{字|zì}，{一会儿排成个|yí huì r pái chéng gè}“{一|yī}”{字|zì}。\n{用|yòng}“{一会儿|yí huì r}……{一会儿|yí huì r}……”{说一句话|shuō yí jù huà}，{写下来|xiě xià lái}。",
+     "reference": "示例：小猫一会儿追蝴蝶，一会儿捉蜻蜓。",
+     "points": [
+      "用上“一会儿……一会儿……”，前后是两件不同的事 3 分",
+      "句子完整 1 分"
+     ]
     }
    ]
   },
   {
-   "title": "七、课外阅读：小猫种鱼",
-   "passage": "小猫种鱼\n小猫看见农民伯伯在地里种玉米，心想：我也来种点东西吧。\n小猫把一条小鱼埋进土里，天天给它浇水。他想：过些日子，地里就会长出好多小鱼来。\n等啊等，地里什么也没有长出来。小猫很着急，跑去问妈妈。妈妈笑着说：“小鱼不是种子，种在土里是长不出小鱼的。”",
+   "title": "七、{根据所学内容填空|gēn jù suǒ xué nèi róng tián kòng}",
    "items": [
     {
      "id": "7-1",
-     "type": "choice",
-     "prompt": "小猫看见谁在种玉米？",
-     "options": [
-      "小狗",
-      "小兔",
-      "农民伯伯",
-      "猫妈妈"
+     "no": 7,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 4,
+     "blank": "grid",
+     "text": "{弯弯的|wān wān de}[0|yuè]{儿小小的船|ér xiǎo xiǎo de chuán}，{小小的船儿两|xiǎo xiǎo de chuán ér liǎng}[1|tóu]{尖|jiān}。{我在小小的船|wǒ zài xiǎo xiǎo de chuán}[2|lǐ]{坐|zuò}，{只看见闪闪的星星|zhǐ kàn jiàn shǎn shǎn de xīng xing}[3|lán]{蓝的天|lán de tiān}。",
+     "answers": [
+      [
+       "月"
+      ],
+      [
+       "头"
+      ],
+      [
+       "里"
+      ],
+      [
+       "蓝"
+      ]
      ],
-     "answer": "农民伯伯",
-     "score": 3,
-     "explanation": "短文第一句：小猫看见农民伯伯在地里种玉米。"
+     "explanation": "《小小的船》（叶圣陶）。"
     },
     {
      "id": "7-2",
-     "type": "choice",
-     "prompt": "小猫在土里种了什么？",
-     "options": [
-      "小石子",
-      "一条小鱼",
-      "玉米",
-      "花籽"
+     "no": 7,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 2,
+     "blank": "grid",
+     "text": "{人|rén}[0|yǒu]{两件宝|liǎng jiàn bǎo}，{双手|shuāng shǒu}[1|hé]{大脑|dà nǎo}。",
+     "answers": [
+      [
+       "有"
+      ],
+      [
+       "和"
+      ]
      ],
-     "answer": "一条小鱼",
-     "score": 3,
-     "explanation": "小猫把一条小鱼埋进土里。"
+     "explanation": "《两件宝》（陶行知）。"
     },
     {
      "id": "7-3",
-     "type": "choice",
-     "prompt": "地里长出小鱼了吗？",
-     "options": [
-      "没有",
-      "长出了一条",
-      "长出了好多",
-      "长出了玉米"
-     ],
-     "answer": "没有",
+     "no": 7,
+     "sub": "(3)",
+     "type": "fill",
      "score": 3,
-     "explanation": "等啊等，地里什么也没有长出来。"
+     "blank": "grid",
+     "text": "{谁的尾巴|shuí de wěi ba}[0|cháng]？{谁的尾巴|shuí de wěi ba}[1|duǎn]？{谁的尾巴好像一把|shuí de wěi ba hǎo xiàng yì bǎ}[2|sǎn]？",
+     "answers": [
+      [
+       "长"
+      ],
+      [
+       "短"
+      ],
+      [
+       "伞"
+      ]
+     ],
+     "explanation": "《比尾巴》。"
     },
     {
      "id": "7-4",
-     "type": "short",
-     "prompt": "为什么地里长不出小鱼？用妈妈的话说一说。",
-     "reference": "因为小鱼不是种子，种在土里是长不出小鱼的。",
-     "points": [
-      "说出“小鱼不是种子”"
+     "no": 7,
+     "sub": "(4)",
+     "type": "fill",
+     "score": 3,
+     "blank": "grid",
+     "text": "{草芽尖尖|cǎo yá jiān jiān}，{他对小鸟说|tā duì xiǎo niǎo shuō}：“{我是|wǒ shì}[0|chūn]{天|tiān}。”{荷叶|hé yè}[1|yuán]{圆|yuán}，{他对|tā duì}[2|qīng]{蛙说|wā shuō}：“{我是夏天|wǒ shì xià tiān}。”",
+     "answers": [
+      [
+       "春"
+      ],
+      [
+       "圆"
+      ],
+      [
+       "青"
+      ]
      ],
-     "score": 7
+     "explanation": "《四季》。"
     }
    ]
   },
   {
-   "title": "八、判断对错",
+   "title": "八、{口语交际|kǒu yǔ jiāo jì}：{我们做朋友|wǒ men zuò péng you}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
    "items": [
     {
-     "id": "8-1",
-     "type": "judge",
-     "prompt": "《比尾巴》中，松鼠的尾巴好像一把伞。",
-     "answer": true,
-     "score": 2,
-     "explanation": "课文原句：松鼠的尾巴好像一把伞。"
+     "id": "8",
+     "no": 8,
+     "type": "short",
+     "score": 6,
+     "lines": 3,
+     "prompt": "{开学了|kāi xué le}，{小雨认识了一位新同学|xiǎo yǔ rèn shi le yí wèi xīn tóng xué}。{请你当这位新同学|qǐng nǐ dāng zhè wèi xīn tóng xué}，{把对话补充完整|bǎ duì huà bǔ chōng wán zhěng}。\n{小雨|xiǎo yǔ}：{你好|nǐ hǎo}，{我叫小雨|wǒ jiào xiǎo yǔ}，{今年七岁|jīn nián qī suì}。{我喜欢画画|wǒ xǐ huan huà huà}。{你呢|nǐ ne}？\n{我|wǒ}：{你好|nǐ hǎo}，{我叫|wǒ jiào}____，{今年|jīn nián}____{岁|suì}。{我喜欢|wǒ xǐ huan}____。",
+     "reference": "示例：你好，我叫明明，今年七岁。我喜欢踢球。",
+     "points": [
+      "说出自己的名字 2 分",
+      "说出年龄 2 分",
+      "说出喜欢做的事 2 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "九、{读短文|dú duǎn wén}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{小猫种鱼|xiǎo māo zhòng yú}",
+   "passage": "{小猫看见农民伯伯在地里种玉米|xiǎo māo kàn jiàn nóng mín bó bo zài dì lǐ zhòng yù mǐ}，{心想|xīn xiǎng}：{我也来种点东西吧|wǒ yě lái zhòng diǎn dōng xi ba}。\n{小猫把一条小鱼埋进土里|xiǎo māo bǎ yì tiáo xiǎo yú mái jìn tǔ lǐ}，{天天给它浇水|tiān tiān gěi tā jiāo shuǐ}。{他想|tā xiǎng}：{过些日子|guò xiē rì zi}，{地里就会长出好多小鱼来|dì lǐ jiù huì zhǎng chū hǎo duō xiǎo yú lái}。\n{等啊等|děng a děng}，{地里什么也没有长出来|dì lǐ shén me yě méi yǒu zhǎng chū lái}。{小猫很着急|xiǎo māo hěn zháo jí}，{跑去问妈妈|pǎo qù wèn mā ma}。\n{妈妈笑着说|mā ma xiào zhe shuō}：“{小鱼不是种子|xiǎo yú bú shì zhǒng zi}，{种在土里是长不出小鱼的|zhòng zài tǔ lǐ shì zhǎng bù chū xiǎo yú de}。”",
+   "items": [
+    {
+     "id": "9-1",
+     "no": 9,
+     "sub": "(1)",
+     "type": "choice",
+     "score": 3,
+     "prompt": "{小猫在土里种了什么|xiǎo māo zài tǔ lǐ zhòng le shén me}？（　　）",
+     "options": [
+      "{玉米|yù mǐ}",
+      "{一条小鱼|yì tiáo xiǎo yú}",
+      "{花籽|huā zǐ}"
+     ],
+     "answer": "{一条小鱼|yì tiáo xiǎo yú}",
+     "explanation": "短文第二段：小猫把一条小鱼埋进土里。"
     },
     {
-     "id": "8-2",
-     "type": "judge",
-     "prompt": "《四季》中，荷叶说：“我是春天。”",
-     "answer": false,
+     "id": "9-2",
+     "no": 9,
+     "sub": "(2)",
+     "type": "fill",
      "score": 2,
-     "explanation": "荷叶说：“我是夏天。”草芽才说“我是春天”。"
+     "blank": "paren",
+     "text": "{小猫天天给小鱼|xiǎo māo tiān tiān gěi xiǎo yú}[0]，{他想地里会长出|tā xiǎng dì lǐ huì zhǎng chū}[1]{来|lái}。（{用短文里的词填空|yòng duǎn wén lǐ de cí tián kòng}）",
+     "answers": [
+      [
+       "浇水"
+      ],
+      [
+       "好多小鱼",
+       "小鱼"
+      ]
+     ],
+     "explanation": "见短文第二段。"
     },
     {
-     "id": "8-3",
-     "type": "judge",
-     "prompt": "“徐徐升起”是慢慢升起的意思。",
-     "answer": true,
-     "score": 2,
-     "explanation": "“徐徐”就是慢慢地。"
-    },
+     "id": "9-3",
+     "no": 9,
+     "sub": "(3)",
+     "type": "short",
+     "score": 4,
+     "lines": 2,
+     "prompt": "{地里为什么长不出小鱼|dì lǐ wèi shén me zhǎng bù chū xiǎo yú}？（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "因为小鱼不是种子，种在土里是长不出小鱼的。",
+     "points": [
+      "说出“小鱼不是种子”3 分",
+      "句子完整 1 分"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "十、{看图|kàn tú}，{根据提示补全下面的一段话|gēn jù tí shì bǔ quán xià miàn de yí duàn huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+   "items": [
     {
-     "id": "8-4",
-     "type": "judge",
-     "prompt": "《两件宝》说，“用脑不用手，啥也办不到”。",
-     "answer": true,
-     "score": 2,
-     "explanation": "这是课文原句。"
+     "id": "10",
+     "no": 10,
+     "type": "short",
+     "score": 10,
+     "lines": 4,
+     "prompt": "☀️　🕗　👧🏻💧🌷🌻\n{星期六早上八点|xīng qī liù zǎo shang bā diǎn}，____（{谁|shuí}）{在|zài}____（{哪里|nǎ lǐ}）____（{干什么|gàn shén me}）。{她觉得很|tā jué de hěn}____（{心情|xīn qíng}），{因为|yīn wèi}____。",
+     "reference": "示例：星期六早上八点，小红在阳台上给花浇水。她觉得很开心，因为花儿喝足了水，开得更美了。",
+     "points": [
+      "写出是谁 2 分",
+      "写出地点 2 分",
+      "写出在干什么 2 分",
+      "写出心情 2 分",
+      "说出原因、句子通顺 2 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "期末卷范围：全册（我上学了、识字、汉语拼音、各单元课文和语文园地日积月累）。",
-   "古诗《咏鹅》《悯农》（其二）《风》《古朗月行》（节选）和名言取自知识点汇总“全册必背”，与仓库题库一致；它们在新教材各语文园地的具体位置未能核实，所以只放在期末卷。",
-   "课外阅读《小猫种鱼》为自编短文。"
+   "期末卷范围：全册。版式照 NAS 一上期末样卷：题目和短文全部注音，看拼音写词语、看图写字用田字格，有连线题、看图题和看图写话。",
+   "课文填空和连线的课文句子与 NAS 课文原文逐字一致；名言“一寸光阴一寸金，寸金难买寸光阴”沿用旧卷（知识点汇总）。",
+   "课外阅读《小猫种鱼》为自编短文（旧卷）。拼音由 pypinyin 生成后人工核对了多音字（长、着、种）。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }

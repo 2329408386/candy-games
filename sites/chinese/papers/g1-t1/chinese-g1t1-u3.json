@@ -7,365 +7,374 @@
  "unit": 3,
  "unitName": "汉语拼音：g k h　j q x　z c s　zh ch sh r　y w",
  "title": "一年级上册 第三单元 测试卷",
+ "layout": "exam",
  "minutes": 30,
  "total": 100,
  "sections": [
   {
-   "title": "一、认一认，选一选",
+   "title": "一、{看图|kàn tú}，{写出声母|xiě chū shēng mǔ}",
    "items": [
     {
-     "id": "1-1",
-     "type": "choice",
-     "prompt": "下面哪个是翘舌音？",
-     "options": [
-      "c",
-      "s",
-      "zh",
-      "z"
+     "id": "1",
+     "no": 1,
+     "type": "fill",
+     "score": 16,
+     "blank": "paren",
+     "text": "🥁 [0]ǔ　　🐔 [1]ī　　🚗 [2]ē　　📖 [3]ū\n🐯 [4]ǔ　　🦆 [5]ā　　🐸 [6]ā　　🦐 [7]iā",
+     "answers": [
+      [
+       "g"
+      ],
+      [
+       "j"
+      ],
+      [
+       "ch"
+      ],
+      [
+       "sh"
+      ],
+      [
+       "h"
+      ],
+      [
+       "y"
+      ],
+      [
+       "w"
+      ],
+      [
+       "x"
+      ]
      ],
-     "answer": "zh",
-     "score": 4,
-     "explanation": "zh ch sh r 是翘舌音，z c s 是平舌音。"
-    },
-    {
-     "id": "1-2",
-     "type": "choice",
-     "prompt": "下面哪个是平舌音？",
-     "options": [
-      "r",
-      "c",
-      "ch",
-      "sh"
-     ],
-     "answer": "c",
-     "score": 4,
-     "explanation": "z c s 是平舌音，ch、sh、r 是翘舌音。"
-    },
-    {
-     "id": "1-3",
-     "type": "choice",
-     "prompt": "下面哪个是整体认读音节？",
-     "options": [
-      "zhi",
-      "zh",
-      "zha",
-      "zu"
-     ],
-     "answer": "zhi",
-     "score": 4,
-     "explanation": "zhi 是整体认读音节，直接读，不用拼。zh 是声母。"
-    },
-    {
-     "id": "1-4",
-     "type": "choice",
-     "prompt": "下面哪个是整体认读音节？",
-     "options": [
-      "w",
-      "wa",
-      "wo",
-      "wu"
-     ],
-     "answer": "wu",
-     "score": 4,
-     "explanation": "wu 是整体认读音节；wa、wo 要拼着读。"
-    },
-    {
-     "id": "1-5",
-     "type": "choice",
-     "prompt": "x 和 ü 拼在一起，要写成哪一个？",
-     "options": [
-      "xi",
-      "su",
-      "xu",
-      "xü"
-     ],
-     "answer": "xu",
-     "score": 4,
-     "explanation": "小 ü 见到 j q x，去掉两点还读 ü，所以写成 xu。"
-    },
-    {
-     "id": "1-6",
-     "type": "choice",
-     "prompt": "j—i—ā→（  ）",
-     "options": [
-      "xiā",
-      "jiā",
-      "jā",
-      "qiā"
-     ],
-     "answer": "jiā",
-     "score": 4,
-     "explanation": "三拼音节：声母 j、介母 i、韵母 ā 连起来读 jiā。"
+     "explanation": "鼓 gǔ，鸡 jī，车 chē，书 shū，虎 hǔ，鸭 yā，蛙 wā，虾 xiā。“车”“书”是翘舌音。每空 2 分。"
     }
    ]
   },
   {
-   "title": "二、看词语，选拼音",
+   "title": "二、{拼一拼|pīn yì pīn}，{写出音节|xiě chū yīn jié}",
    "items": [
     {
      "id": "2-1",
-     "type": "choice",
-     "prompt": "“哥哥”的拼音是哪一个？",
-     "options": [
-      "gē ge",
-      "kē ke",
-      "gě ge",
-      "hē he"
+     "no": 2,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 12,
+     "blank": "paren",
+     "text": "{三拼音节|sān pīn yīn jié}：\ng—u—ā→[0]　　j—i—ā→[1]　　h—u—ǒ→[2]\nsh—u—ō→[3]　　x—i—á→[4]　　zh—u—ō→[5]",
+     "answers": [
+      [
+       "guā"
+      ],
+      [
+       "jiā"
+      ],
+      [
+       "huǒ"
+      ],
+      [
+       "shuō"
+      ],
+      [
+       "xiá"
+      ],
+      [
+       "zhuō"
+      ]
      ],
-     "answer": "gē ge",
-     "score": 4,
-     "explanation": "“哥哥”读 gē ge，第二个“哥”读轻声。"
+     "explanation": "三拼音节：声轻介快韵母响，三音连读很顺当。每空 2 分。"
     },
     {
      "id": "2-2",
-     "type": "choice",
-     "prompt": "“下棋”的拼音是哪一个？",
-     "options": [
-      "xià jí",
-      "shà qí",
-      "xiā qí",
-      "xià qí"
+     "no": 2,
+     "sub": "(2)",
+     "type": "fill",
+     "score": 6,
+     "blank": "paren",
+     "text": "{小|xiǎo}ü{见到|jiàn dào} j q x，{去掉两点还念|qù diào liǎng diǎn hái niàn}ü：\nj—ǜ→[0]　　q—ǖ→[1]　　x—ǚ→[2]",
+     "answers": [
+      [
+       "jù"
+      ],
+      [
+       "qū"
+      ],
+      [
+       "xǔ"
+      ]
      ],
-     "answer": "xià qí",
-     "score": 4,
-     "explanation": "“下”读 xià，“棋”读 qí。"
-    },
-    {
-     "id": "2-3",
-     "type": "choice",
-     "prompt": "“读书”的拼音是哪一个？",
-     "options": [
-      "tú shū",
-      "dǔ shū",
-      "dú shū",
-      "dú sū"
-     ],
-     "answer": "dú shū",
-     "score": 4,
-     "explanation": "“书”是翘舌音 shū，不要读成平舌 sū。"
-    },
-    {
-     "id": "2-4",
-     "type": "choice",
-     "prompt": "“字”的拼音是哪一个？",
-     "options": [
-      "sì",
-      "zì",
-      "zhì",
-      "cì"
-     ],
-     "answer": "zì",
-     "score": 4,
-     "explanation": "“字”是平舌音，读 zì。"
-    },
-    {
-     "id": "2-5",
-     "type": "choice",
-     "prompt": "“乌鸦”的拼音是哪一个？",
-     "options": [
-      "wū yā",
-      "wú yā",
-      "wū yá",
-      "ū yā"
-     ],
-     "answer": "wū yā",
-     "score": 4,
-     "explanation": "“乌鸦”读 wū yā，两个字都是第一声，“乌”要写 w。"
+     "explanation": "ü 和 j、q、x 相拼，要去掉两点，写成 jù、qū、xǔ，还是读 ü。每空 2 分。"
     }
    ]
   },
   {
-   "title": "三、读一读，填一填",
-   "instruction": "背一背“读一读”儿歌，把字填在括号里。",
+   "title": "三、{分清平舌音|fēn qīng píng shé yīn}、{翘舌音和整体认读音节|qiào shé yīn hé zhěng tǐ rèn dú yīn jié}",
    "items": [
     {
      "id": "3-1",
+     "no": 3,
+     "sub": "(1)",
      "type": "fill",
-     "text": "《说话》：小鸭子说话，[0]，[1]。",
+     "score": 8,
+     "blank": "paren",
+     "text": "{读一读|dú yì dú}，{写出声母|xiě chū shēng mǔ}（z c s {或|huò} zh ch sh）：\n字 [0]ì　　书 [1]ū　　词 [2]í　　纸 [3]ǐ\n四 [4]ì　　十 [5]í　　擦 [6]ā　　桌 [7]uō",
      "answers": [
       [
-       "嘎嘎"
+       "z"
       ],
       [
-       "嘎嘎"
+       "sh"
+      ],
+      [
+       "c"
+      ],
+      [
+       "zh"
+      ],
+      [
+       "s"
+      ],
+      [
+       "sh"
+      ],
+      [
+       "c"
+      ],
+      [
+       "zh"
       ]
      ],
-     "score": 4,
-     "explanation": "儿歌原句：小鸭子说话，嘎嘎，嘎嘎。"
+     "explanation": "字 zì、词 cí、四 sì、擦 cā 是平舌音；书 shū、纸 zhǐ、十 shí、桌 zhuō 是翘舌音。每空 1 分。"
     },
     {
      "id": "3-2",
-     "type": "fill",
-     "text": "《说话》：小雨点说话，[0]，[1]。",
-     "answers": [
-      [
-       "沙沙"
-      ],
-      [
-       "沙沙"
-      ]
-     ],
+     "no": 3,
+     "sub": "(2)",
+     "type": "choice",
      "score": 4,
-     "explanation": "儿歌原句：小雨点说话，沙沙，沙沙。"
-    },
-    {
-     "id": "3-3",
-     "type": "fill",
-     "text": "《在一起》：刨刨土，捉捉[0]，青草地上做[1]。",
-     "answers": [
-      [
-       "虫"
-      ],
-      [
-       "游戏"
-      ]
+     "prompt": "{下面哪一组都是整体认读音节|xià miàn nǎ yì zǔ dōu shì zhěng tǐ rèn dú yīn jié}？（　　）",
+     "options": [
+      "zhi　chi　shi　ri",
+      "zha　che　shu　re",
+      "zu　ci　sa　wo"
      ],
-     "score": 4,
-     "explanation": "儿歌原句：刨刨土，捉捉虫，青草地上做游戏。"
-    },
-    {
-     "id": "3-4",
-     "type": "fill",
-     "text": "《绕口令》：十四是[0]，四十是[1]。",
-     "answers": [
-      [
-       "十四"
-      ],
-      [
-       "四十"
-      ]
-     ],
-     "score": 4,
-     "explanation": "绕口令原句：十四是十四，四十是四十。"
-    },
-    {
-     "id": "3-5",
-     "type": "fill",
-     "text": "《哪座房子最漂亮》：哪座房子最漂亮？要数我们的[0]。",
-     "answers": [
-      [
-       "小学堂"
-      ]
-     ],
-     "score": 4,
-     "explanation": "儿歌最后一句：要数我们的小学堂。"
+     "answer": "zhi　chi　shi　ri",
+     "explanation": "zhi chi shi ri 是整体认读音节，直接读，不用拼；其他两组要拼着读。"
     }
    ]
   },
   {
-   "title": "四、判断对错",
+   "title": "四、{拼一拼|pīn yì pīn}，{连一连|lián yì lián}",
    "items": [
     {
      "id": "4-1",
-     "type": "judge",
-     "prompt": "z、c、s 是平舌音。",
-     "answer": true,
-     "score": 4,
-     "explanation": "z c s 读的时候舌头是平的，是平舌音。"
+     "no": 4,
+     "sub": "(1)",
+     "type": "match",
+     "score": 10,
+     "prompt": "{把音节和图连起来|bǎ yīn jié hé tú lián qǐ lái}。",
+     "left": [
+      "yú",
+      "xī guā",
+      "mǎ yǐ",
+      "hé huā",
+      "qí"
+     ],
+     "right": [
+      "🍉",
+      "🐜",
+      "🐟",
+      "🪷",
+      "🐢",
+      "🐎"
+     ],
+     "answer": [
+      "🐟",
+      "🍉",
+      "🐜",
+      "🪷",
+      "🐎"
+     ],
+     "explanation": "鱼 yú，西瓜 xī guā，蚂蚁 mǎ yǐ，荷花 hé huā，骑（马）qí。"
     },
     {
      "id": "4-2",
-     "type": "judge",
-     "prompt": "“qu”里的 u 其实读 ü。",
-     "answer": true,
-     "score": 4,
-     "explanation": "q 和 ü 相拼，去掉两点写成 qu，还是读 ü。"
-    },
-    {
-     "id": "4-3",
-     "type": "judge",
-     "prompt": "“sh”是平舌音。",
-     "answer": false,
-     "score": 4,
-     "explanation": "sh 是翘舌音，s 才是平舌音。"
-    },
-    {
-     "id": "4-4",
-     "type": "judge",
-     "prompt": "y 和 w 都是声母。",
-     "answer": true,
-     "score": 4,
-     "explanation": "声母一共 23 个，最后两个就是 y 和 w。"
-    },
-    {
-     "id": "4-5",
-     "type": "judge",
-     "prompt": "整体认读音节“zhi”要拆开来拼着读。",
-     "answer": false,
-     "score": 4,
-     "explanation": "整体认读音节直接读出来，不用拼。"
+     "no": 4,
+     "sub": "(2)",
+     "type": "match",
+     "score": 10,
+     "prompt": "{把音节和字连起来|bǎ yīn jié hé zì lián qǐ lái}。",
+     "left": [
+      "zì",
+      "cí",
+      "shū",
+      "sì",
+      "shí"
+     ],
+     "right": [
+      "十",
+      "书",
+      "字",
+      "四",
+      "词",
+      "是"
+     ],
+     "answer": [
+      "字",
+      "词",
+      "书",
+      "四",
+      "十"
+     ],
+     "explanation": "字 zì，词 cí，书 shū，四 sì，十 shí；“是”读 shì。分清平舌音和翘舌音。"
     }
    ]
   },
   {
-   "title": "五、读儿歌，选一选",
+   "title": "五、{读儿歌|dú ér gē}，{连一连|lián yì lián}、{填一填|tián yì tián}",
    "items": [
     {
      "id": "5-1",
-     "type": "choice",
-     "prompt": "《说话》里，“喵喵”是谁在说话？",
-     "options": [
-      "小鸭子",
-      "小青蛙",
-      "小鸽子",
-      "小花猫"
+     "no": 5,
+     "sub": "(1)",
+     "type": "match",
+     "score": 10,
+     "prompt": "《{说话|shuō huà}》：{谁在说话|shuí zài shuō huà}？{连一连|lián yì lián}。",
+     "left": [
+      "{小溪流说话|xiǎo xī liú shuō huà}，",
+      "{小鸽子说话|xiǎo gē zi shuō huà}，",
+      "{小鸭子说话|xiǎo yā zi shuō huà}，",
+      "{小花猫说话|xiǎo huā māo shuō huà}，",
+      "{小青蛙说话|xiǎo qīng wā shuō huà}，"
      ],
-     "answer": "小花猫",
-     "score": 4,
-     "explanation": "儿歌里说：小花猫说话，喵喵，喵喵。"
+     "right": [
+      "{嘎嘎|gā gā}，{嘎嘎|gā gā}。",
+      "{喵喵|miāo miāo}，{喵喵|miāo miāo}。",
+      "{哗哗|huā huā}，{哗哗|huā huā}。",
+      "{呱呱|guā guā}，{呱呱|guā guā}。",
+      "{咕咕|gū gū}，{咕咕|gū gū}。",
+      "{汪汪|wāng wāng}，{汪汪|wāng wāng}。"
+     ],
+     "answer": [
+      "{哗哗|huā huā}，{哗哗|huā huā}。",
+      "{咕咕|gū gū}，{咕咕|gū gū}。",
+      "{嘎嘎|gā gā}，{嘎嘎|gā gā}。",
+      "{喵喵|miāo miāo}，{喵喵|miāo miāo}。",
+      "{呱呱|guā guā}，{呱呱|guā guā}。"
+     ],
+     "explanation": "《说话》：小溪流说话，哗哗，哗哗。小鸽子说话，咕咕，咕咕。小鸭子说话，嘎嘎，嘎嘎。小花猫说话，喵喵，喵喵。小青蛙说话，呱呱，呱呱。"
     },
     {
      "id": "5-2",
-     "type": "choice",
-     "prompt": "《过桥》里说，数学题做对了会怎么样？",
-     "options": [
-      "掉进河里",
-      "回家了",
-      "走过桥",
-      "过不了"
-     ],
-     "answer": "走过桥",
+     "no": 5,
+     "sub": "(2)",
+     "type": "fill",
      "score": 4,
-     "explanation": "儿歌里说：做对了，走过桥；做错了，过不了。"
+     "blank": "paren",
+     "text": "《{过桥|guò qiáo}》：{做对了|zuò duì le}，{走过桥|zǒu guò qiáo}，{做错了|zuò cuò le}，[0]。\n《{哪座房子最漂亮|nǎ zuò fáng zi zuì piào liang}》：{哪座房子最漂亮|nǎ zuò fáng zi zuì piào liang}？{要数我们的|yào shǔ wǒ men de}[1]。",
+     "answers": [
+      [
+       "过不了",
+       "guò bù liǎo"
+      ],
+      [
+       "小学堂",
+       "xiǎo xué táng"
+      ]
+     ],
+     "explanation": "《过桥》：做错了，过不了。《哪座房子最漂亮》：要数我们的小学堂。每空 2 分，可以写拼音。"
+    }
+   ]
+  },
+  {
+   "title": "六、{读儿歌|dú ér gē}，{完成练习|wán chéng liàn xí}",
+   "passageTitle": "{找朋友|zhǎo péng you}",
+   "passage": "{小鸭子|xiǎo yā zi}，{嘎嘎嘎|gā gā gā}，\n{河里游来找青蛙|hé lǐ yóu lái zhǎo qīng wā}。\n{小青蛙|xiǎo qīng wā}，{呱呱呱|guā guā guā}，\n{跳上荷叶把手拉|tiào shàng hé yè bǎ shǒu lā}。\n{两个好朋友|liǎng gè hǎo péng you}，\n{一起去玩耍|yì qǐ qù wán shuǎ}。",
+   "items": [
+    {
+     "id": "6-1",
+     "no": 6,
+     "sub": "(1)",
+     "type": "fill",
+     "score": 4,
+     "blank": "paren",
+     "text": "{小鸭子在|xiǎo yā zi zài}[0]{里游|lǐ yóu}，{它去找|tā qù zhǎo}[1]。",
+     "answers": [
+      [
+       "河",
+       "hé"
+      ],
+      [
+       "青蛙",
+       "小青蛙",
+       "qīng wā"
+      ]
+     ],
+     "explanation": "儿歌第二句：河里游来找青蛙。每空 2 分。"
     },
     {
-     "id": "5-3",
+     "id": "6-2",
+     "no": 6,
+     "sub": "(2)",
      "type": "choice",
-     "prompt": "《哪座房子最漂亮》：青青的（  ），白白的墙。",
-     "options": [
-      "窗",
-      "瓦",
-      "墙",
-      "门"
-     ],
-     "answer": "瓦",
      "score": 4,
-     "explanation": "儿歌原句：青青的瓦，白白的墙。"
+     "prompt": "{小青蛙跳到了哪里|xiǎo qīng wā tiào dào le nǎ lǐ}？（　　）",
+     "options": [
+      "{荷叶上|hé yè shàng}",
+      "{小河边|xiǎo hé biān}",
+      "{大树上|dà shù shàng}"
+     ],
+     "answer": "{荷叶上|hé yè shàng}",
+     "explanation": "儿歌说：小青蛙跳上荷叶把手拉。"
     },
     {
-     "id": "5-4",
-     "type": "choice",
-     "prompt": "一（  ）房",
-     "options": [
-      "座",
-      "只",
-      "条",
-      "本"
+     "id": "6-3",
+     "no": 6,
+     "sub": "(3)",
+     "type": "fill",
+     "score": 6,
+     "blank": "paren",
+     "text": "{写出儿歌里这些字的声母|xiě chū ér gē lǐ zhè xiē zì de shēng mǔ}：\n鸭 [0]　　河 [1]　　找 [2]",
+     "answers": [
+      [
+       "y"
+      ],
+      [
+       "h"
+      ],
+      [
+       "zh"
+      ]
      ],
-     "answer": "座",
-     "score": 4,
-     "explanation": "房子很大，用“座”：一座房。"
+     "explanation": "鸭 yā 的声母是 y，河 hé 的声母是 h，找 zhǎo 的声母是翘舌音 zh。每空 2 分。"
+    },
+    {
+     "id": "6-4",
+     "no": 6,
+     "sub": "(4)",
+     "type": "short",
+     "score": 6,
+     "lines": 2,
+     "prompt": "{小鸭子和小青蛙一起去玩耍|xiǎo yā zi hé xiǎo qīng wā yì qǐ qù wán shuǎ}，{你喜欢和好朋友一起做什么|nǐ xǐ huan hé hǎo péng you yì qǐ zuò shén me}？{写一句话|xiě yí jù huà}。（{不会写的字可以用拼音代替|bú huì xiě de zì kě yǐ yòng pīn yīn dài tì}）",
+     "reference": "示例：我喜欢和好朋友一起搭积木。",
+     "points": [
+      "说出和好朋友一起做的一件事 5 分",
+      "句子完整 1 分"
+     ]
     }
    ]
   }
  ],
  "meta": {
   "notes": [
-   "第三单元汉语拼音 5—9 课：g k h、j q x、z c s、zh ch sh r、y w 和各课“读一读”儿歌。"
+   "第三单元汉语拼音 5—9 课：g k h、j q x、z c s、zh ch sh r、y w 和各课“读一读”儿歌。版式照 NAS 一上期末样卷，题目全部注音，以拼音为主。",
+   "考声母、连字的题里，被考的字不注音（三(1)、四(2)、六(3)）。这一单元还没有写字，所以没有田字格。",
+   "《说话》《过桥》《哪座房子最漂亮》的句子与 NAS 课文原文逐字一致；儿歌《找朋友》为自编。拼音由 pypinyin 生成后人工核对。"
   ],
   "sources": [
-   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
    "NAS 原始物料/语文/一年级上册/一年级（上）语文全册知识点汇总.pdf",
+   "NAS 原始物料/语文/一年级上册/人教版语文一年级上册课文原文.md（实为统编版 2024 新教材目录与课文）",
+   "NAS 教学视频/原始物料/试卷/语文/26一上语文期末卷1附答案.pdf（版式）",
    "仓库题库 sites/chinese/banks/g1t1-*.json（古诗原文、拼音、笔顺已复核）"
   ]
  }
