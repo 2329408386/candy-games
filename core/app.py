@@ -783,6 +783,9 @@ def create_app(site_config):
         from . import papers  # 测试 papers of every subject
 
         papers.register(app)
+        from . import videos  # 视频 on 百度网盘
+
+        videos.register(app)
         from . import shop, wxlogin  # 在线购买 (微信支付) and 微信扫码登录 on computers
 
         shop.register(app)

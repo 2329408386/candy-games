@@ -1,4 +1,4 @@
-{# 学习首页 (core/portal.py): student card; for each subject 小游戏 and 测试 of the chosen term, and (语文) 作文. #}
+{# 学习首页 (core/portal.py): student card; for each subject 小游戏 and 测试 of the chosen term, (语文) 作文 and 视频. #}
 {% extends 'base.html' %}
 {% block title %}敏而惠学 · {{grades[grade]}}{% endblock %}
 {% block brand_title %}敏而惠学{% endblock %}
@@ -106,11 +106,13 @@
 
     {% set list = papers[p.key] %}
     {% set has_essay = p.key == 'chinese' %}
-    {% set shown = part if (part != 'essay' or has_essay) else 'games' %}
-    <div class="part-tabs{{' three' if has_essay}}" role="tablist" aria-label="{{p.name}}：小游戏、测试{{'或作文' if has_essay}}">
+    {% set vids = videos[p.key] %}
+    {% set shown = part if (part != 'essay' or has_essay) and (part != 'video' or vids) else 'games' %}
+    <div class="part-tabs{{' four' if has_essay and vids else ' three' if has_essay or vids}}" role="tablist" aria-label="{{p.name}}：小游戏、测试{{'、作文' if has_essay}}{{'、视频' if vids}}">
       <button type="button" role="tab" id="pt-games-{{p.key}}" data-part="games" aria-controls="games-{{p.key}}" aria-selected="{{'true' if shown == 'games' else 'false'}}"><span aria-hidden="true">🎮</span>小游戏<span class="part-n">{{p.count}}</span></button>
       <button type="button" role="tab" id="pt-test-{{p.key}}" data-part="test" aria-controls="test-{{p.key}}" aria-selected="{{'true' if shown == 'test' else 'false'}}"><span aria-hidden="true">📝</span>测试<span class="part-n">{{list|length}}</span></button>
       {% if has_essay %}<button type="button" role="tab" id="pt-essay-{{p.key}}" data-part="essay" aria-controls="essay-{{p.key}}" aria-selected="{{'true' if shown == 'essay' else 'false'}}"><span aria-hidden="true">✍️</span>作文</button>{% endif %}
+      {% if vids %}<button type="button" role="tab" id="pt-video-{{p.key}}" data-part="video" aria-controls="video-{{p.key}}" aria-selected="{{'true' if shown == 'video' else 'false'}}"><span aria-hidden="true">🎬</span>视频<span class="part-n">{{vids.count}}</span></button>{% endif %}
     </div>
 
     <section class="part" id="games-{{p.key}}" role="tabpanel" aria-labelledby="pt-games-{{p.key}}" data-part-panel="games"{% if shown != 'games' %} hidden{% endif %}>
@@ -166,11 +168,50 @@
       </ol>
     </section>
     {% endif %}
+    {% if vids %}
+    <section class="part video-part" id="video-{{p.key}}" role="tabpanel" aria-labelledby="pt-video-{{p.key}}" data-part-panel="video"{% if shown != 'video' %} hidden{% endif %}>
+      <div class="part-head"><span class="count-label">{% if p.edition %}{{p.editions[p.edition]}} · {% endif %}{{grades[grade]}} · {{vids.count}} 个视频</span></div>
+      {% if p.edition %}
+      <nav class="edition-tabs" aria-label="选择教材版本">{% for id, label in p.editions.items() %}<a href="/?s=math&p=video&edition={{id}}{% if not acct %}&year={{year}}&term={{term}}{% endif %}"{% if id==p.edition %} class="on" aria-current="true"{% endif %}>{{label}}</a>{% endfor %}</nav>
+      {% endif %}
+      {% if not vids.count %}
+        <p class="hint soon">{{p.editions[p.edition] if p.edition}}{{grades[grade]}}的视频还在整理中。</p>
+      {% else %}
+        {% if vids.link %}
+        <div class="video-get">
+          <div><strong>下载本册视频</strong><p>在百度网盘里可以直接观看，也可以保存到自己的网盘再下载。{% if vids.link.code %}提取码 <b>{{vids.link.code}}</b>{% endif %}</p>
+          <p class="video-help">链接打不开？<button type="button" class="text-button inline-link" data-contact>联系管理员</button></p></div>
+          <div class="video-actions">
+            {% if not in_mp %}<a class="button" href="{{vids.link.url}}" target="_blank" rel="noopener noreferrer">打开百度网盘</a>{% endif %}
+            <button type="button" class="{{'secondary' if not in_mp}}" data-video-copy="{{vids.link.copy}}">复制链接</button>
+            <span class="hint" role="status">{% if in_mp %}复制后打开百度网盘 App{% endif %}</span>
+          </div>
+        </div>
+        {% elif vids.may %}
+        <p class="hint soon">这一册已经开通，下载链接还在整理中，准备好后会出现在这里。</p>
+        {% elif not acct or p.held %}
+        <p class="hint test-how">开通{{grades[grade]}}{{p.name}}后可以下载全部视频。<a class="text-button inline-link" href="/buy?grade={{grade}}&subject={{p.key}}">购买</a></p>
+        {% endif %}
+        {% for unit, items in vids.units %}
+        {% if unit %}<h3 class="video-unit">{{unit}}</h3>{% endif %}
+        <div class="video-grid">
+          {% for v in items %}
+          {% set tag = 'div' if vids.may else 'a' %}
+          <{{tag}} class="video-card"{% if not vids.may %} href="/buy?grade={{grade}}&subject={{p.key}}"{% endif %}>
+            <span class="video-cover"><img src="{{v.cover}}" alt="" width="300" height="400" loading="lazy" decoding="async">{% if not vids.may %}<span class="video-lock">🔒 开通后可下载</span>{% endif %}<span class="video-time">{{v.length}}</span></span>
+            <strong>{{v.title}}</strong>
+          </{{tag}}>
+          {% endfor %}
+        </div>
+        {% endfor %}
+      {% endif %}
+    </section>
+    {% endif %}
   </div>
   {% endfor %}
 </div>
 
-
+{% if in_mp %}<script src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js"></script>{% endif %}
 <script>
 (() => {
   const csrf = async () => (await (await fetch('/api/csrf', {cache: 'no-store', credentials: 'same-origin'})).json()).csrf;
@@ -196,7 +237,7 @@
     }
   }
   for (const t of tabs) t.addEventListener('click', () => show(t.dataset.tab));
-  // 小游戏 / 测试 / 作文 inside every subject (the choice holds for all subjects and is kept in the address as ?p=test
+  // 小游戏 / 测试 / 作文 / 视频 inside every subject (the choice holds for all subjects and is kept in the address as ?p=test
   // or ?p=essay; a subject without 作文 shows its 小游戏 then)
   const parts = [...document.querySelectorAll('[data-part]')];
   function showPart(which) {
@@ -210,6 +251,21 @@
     history.replaceState(null, '', u);
   }
   for (const b of parts) b.addEventListener('click', () => showPart(b.dataset.part));
+  // 视频: copy the 百度网盘 address; inside the mini program its own clipboard does it (pages/pay ?copy=)
+  for (const b of document.querySelectorAll('[data-video-copy]')) b.addEventListener('click', async () => {
+    const text = b.dataset.videoCopy, note = b.parentElement.querySelector('[role=status]');
+    if (window.wx && wx.miniProgram) { wx.miniProgram.navigateTo({url: '/pages/pay/pay?copy=' + encodeURIComponent(text)}); return; }
+    let ok = false;
+    try { if (window.isSecureContext && navigator.clipboard) { await navigator.clipboard.writeText(text); ok = true; } } catch {}
+    if (!ok) {
+      const a = document.createElement('textarea');
+      a.value = text; a.style.position = 'fixed'; a.style.opacity = '0';
+      document.body.append(a); a.select();
+      try { ok = document.execCommand('copy'); } catch {}
+      a.remove();
+    }
+    note.textContent = ok ? '已复制，请打开百度网盘' : '复制失败，请点“打开百度网盘”';
+  });
   // mistakes waiting in each subject's mistake book (kept in this browser)
   let total = 0;
   for (const el of document.querySelectorAll('.home [data-mistakes]')) {

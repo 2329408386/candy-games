@@ -1,0 +1,36 @@
+{# 后台「视频」: the 百度网盘 share of every subject and term (core/videos.py). #}
+{% extends 'base.html' %}
+{% block title %}视频 · 管理{% endblock %}
+{% block content %}
+  <div class="page-heading">
+    <div>
+      <span class="eyebrow">管理工作台</span>
+      <h1>视频</h1>
+      <p>每册一个百度网盘分享。把网盘里“复制链接”得到的整段文字粘贴进来，会自动取出链接和提取码。只有开通了这一册的账号能看到；没填的册在首页显示“整理中”。清空再保存就是撤下。</p>
+    </div>
+  </div>
+  <section class="panel">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>册</th><th>视频</th><th>分享链接和提取码</th></tr></thead>
+        <tbody>
+          {% for r in rows %}
+          <tr>
+            <td style="white-space:nowrap">{{r.name}}</td>
+            <td>{{r.count}} 个</td>
+            <td>
+              <form method="post" class="video-form">
+                <input type="hidden" name="csrf" value="{{csrf()}}">
+                <input type="hidden" name="subject" value="{{r.subject}}"><input type="hidden" name="edition" value="{{r.edition}}"><input type="hidden" name="term" value="{{r.term}}">
+                <input name="share" value="{{r.link.copy if r.link}}" placeholder="整理中 · 粘贴百度网盘分享" aria-label="{{r.name}}的分享链接" maxlength="1000" autocomplete="off">
+                <button>保存</button>{% if r.link %}<a class="text-button" href="{{r.link.url}}" target="_blank" rel="noopener noreferrer">打开</a>{% endif %}
+              </form>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <style>.video-form{display:flex;gap:8px;align-items:center;margin:0}.video-form input[name=share]{flex:1;min-width:260px}</style>
+{% endblock %}

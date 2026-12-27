@@ -120,3 +120,20 @@
 .essay-steps strong{font-size:16px}
 .essay-steps span{display:block;margin-top:6px;font-size:14px;color:var(--muted);line-height:1.7}
 @media(max-width:600px){.essay-steps{grid-template-columns:1fr}.portal .part-tabs.three{display:flex;width:100%}.portal .part-tabs.three button{gap:5px;padding:8px 4px;font-size:16px;white-space:nowrap}.portal .part-tabs.three .part-n{display:none}}
+
+/* 视频 (core/videos.py): covers of the videos, and the 百度网盘 address for who holds the term */
+.video-get{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;margin:0 0 20px;padding:18px 22px;border:1.5px solid var(--line);border-radius:20px;background:var(--white)}
+.video-get strong{font-size:18px}
+.video-get p{margin:6px 0 0;font-size:14px;color:var(--muted);line-height:1.7}
+.video-get b{padding:2px 8px;border-radius:8px;background:var(--tint);color:var(--ink);letter-spacing:1px;user-select:all}
+.video-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.video-unit{margin:26px 0 12px;font-size:18px}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 14px}
+.video-card{display:block;color:var(--ink);text-decoration:none}
+.video-cover{position:relative;display:block;overflow:hidden;border-radius:16px;background:var(--tint);aspect-ratio:3/4}
+.video-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.video-time{position:absolute;right:8px;bottom:8px;padding:1px 7px;border-radius:8px;background:#000a;color:#fff;font-size:12px}
+.video-lock{position:absolute;left:8px;bottom:8px;padding:1px 8px;border-radius:8px;background:#fffffff0;color:var(--ink);font-size:12px;font-weight:700}
+.video-card strong{display:block;margin-top:8px;font-size:15px;line-height:1.45}
+.portal .part-tabs.four button{padding:8px 22px;white-space:nowrap}
+@media(max-width:600px){.video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.video-actions{width:100%}.video-actions .button,.video-actions button{flex:1}.portal .part-tabs.four{display:flex;width:100%}.portal .part-tabs.four button{flex-direction:column;gap:2px;padding:6px 2px;font-size:14px;white-space:nowrap}.portal .part-tabs.four .part-n{display:none}}

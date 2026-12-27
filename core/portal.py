@@ -8,7 +8,7 @@ signed out, any term can be picked and every game offers its free trial round.
 import json, re, time
 from flask import render_template, request, session
 from sites import CHINESE, ENGLISH, MATH
-from . import account_store as store, accounts, papers, ranks
+from . import account_store as store, accounts, papers, ranks, videos
 from .app import GRADES, db, device_hash, in_miniprogram, picked_term
 from .social import period_start
 
@@ -152,7 +152,7 @@ def render():
         "portal.html",
         acct=acct,
         stu=student(acct) if acct else None,
-        part=request.args.get("p") if request.args.get("p") in ("test", "essay") else "games",
+        part=request.args.get("p") if request.args.get("p") in ("test", "essay", "video") else "games",
         held_terms=held,
         grade=grade,
         year=int(grade[1]),
@@ -162,6 +162,7 @@ def render():
         edition=edition,
         essay=essay_entry(acct, grade),
         papers=papers.for_term(grade, acct, edition),
+        videos={p["key"]: videos.for_term(p["key"], grade, edition, p["held"]) for p in panels},
         device_count=accounts.device_count(acct["id"]) if acct else 0,
         unread=accounts.unread(acct),
         wx_notice=wx_notice,

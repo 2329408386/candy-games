@@ -96,6 +96,7 @@ CREATE TABLE IF NOT EXISTS paper_attempts(id INTEGER PRIMARY KEY,account_id INTE
 CREATE INDEX IF NOT EXISTS paper_attempts_account ON paper_attempts(account_id,paper_id);
 CREATE TABLE IF NOT EXISTS paper_draws(id INTEGER PRIMARY KEY,account_id INTEGER NOT NULL,paper_id TEXT NOT NULL,body TEXT NOT NULL,created_at INTEGER NOT NULL,attempt_id INTEGER);
 CREATE INDEX IF NOT EXISTS paper_draws_account ON paper_draws(account_id,paper_id);
+CREATE TABLE IF NOT EXISTS video_links(subject TEXT NOT NULL,edition TEXT NOT NULL,term TEXT NOT NULL,url TEXT NOT NULL,code TEXT NOT NULL,updated_at INTEGER NOT NULL,PRIMARY KEY(subject,edition,term));
 """
 
 
