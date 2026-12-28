@@ -127,6 +127,8 @@
 .video-get p{margin:6px 0 0;font-size:14px;color:var(--muted);line-height:1.7}
 .video-get b{padding:2px 8px;border-radius:8px;background:var(--tint);color:var(--ink);letter-spacing:1px;user-select:all}
 .video-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.video-url{flex:1 0 100%;width:100%;min-width:0;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--tint);color:var(--ink);font-size:16px;user-select:text;-webkit-user-select:text}
+.video-note:empty{display:none}
 .video-unit{margin:26px 0 12px;font-size:18px}
 .video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 14px}
 .video-card{display:block;color:var(--ink);text-decoration:none}

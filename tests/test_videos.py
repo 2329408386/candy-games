@@ -48,6 +48,9 @@ def test_only_holders_get_the_address(db):
     holder.activate()
     html = holder.get("/?p=video").get_data(as_text=True)
     assert "https://pan.baidu.com/s/1AbC_dEf-123?pwd=x7k2" in html and "提取码" in html
+    # 复制链接 copies this address in the page itself, without leaving for the mini program's payment page
+    assert 'class="video-url" readonly value="https://pan.baidu.com/s/1AbC_dEf-123?pwd=x7k2"' in html
+    assert "/pages/pay/pay" not in html
 
 
 def test_other_subjects_terms_and_editions_do_not_leak(db):

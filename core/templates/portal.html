@@ -183,9 +183,10 @@
           <p class="video-help">链接打不开？<button type="button" class="text-button inline-link" data-contact>联系管理员</button></p></div>
           <div class="video-actions">
             {% if not in_mp %}<a class="button" href="{{vids.link.url}}" target="_blank" rel="noopener noreferrer">打开百度网盘</a>{% endif %}
-            <button type="button" class="{{'secondary' if not in_mp}}" data-video-copy="{{vids.link.copy}}">复制链接</button>
-            <span class="hint" role="status">{% if in_mp %}复制后打开百度网盘 App{% endif %}</span>
+            <button type="button" class="{{'secondary' if not in_mp}}" data-video-copy>复制链接</button>
           </div>
+          <input class="video-url" readonly value="{{vids.link.url}}" aria-label="百度网盘链接">
+          <span class="hint video-note" role="status">{% if in_mp %}复制后打开百度网盘 App，或粘贴到手机浏览器{% endif %}</span>
         </div>
         {% elif vids.may %}
         <p class="hint soon">这一册已经开通，下载链接还在整理中，准备好后会出现在这里。</p>
@@ -251,20 +252,15 @@
     history.replaceState(null, '', u);
   }
   for (const b of parts) b.addEventListener('click', () => showPart(b.dataset.part));
-  // 视频: copy the 百度网盘 address; inside the mini program its own clipboard does it (pages/pay ?copy=)
+  // 视频: copy the 百度网盘 address alone (it carries the 提取码), so it also opens when pasted into an address bar. The
+  // same in the mini program: the address stays in view, to be copied by a long press where a web-view refuses.
   for (const b of document.querySelectorAll('[data-video-copy]')) b.addEventListener('click', async () => {
-    const text = b.dataset.videoCopy, note = b.parentElement.querySelector('[role=status]');
-    if (window.wx && wx.miniProgram) { wx.miniProgram.navigateTo({url: '/pages/pay/pay?copy=' + encodeURIComponent(text)}); return; }
+    const box = b.closest('.video-get'), input = box.querySelector('.video-url');
+    input.focus(); input.select(); input.setSelectionRange(0, input.value.length);
     let ok = false;
-    try { if (window.isSecureContext && navigator.clipboard) { await navigator.clipboard.writeText(text); ok = true; } } catch {}
-    if (!ok) {
-      const a = document.createElement('textarea');
-      a.value = text; a.style.position = 'fixed'; a.style.opacity = '0';
-      document.body.append(a); a.select();
-      try { ok = document.execCommand('copy'); } catch {}
-      a.remove();
-    }
-    note.textContent = ok ? '已复制，请打开百度网盘' : '复制失败，请点“打开百度网盘”';
+    try { ok = document.execCommand('copy'); } catch {}
+    if (!ok) try { await navigator.clipboard.writeText(input.value); ok = true; } catch {}
+    box.querySelector('[role=status]').textContent = ok ? '✓ 已复制，请打开百度网盘 App，或粘贴到浏览器' : '没有复制成功，请长按上面的链接，全选后复制';
   });
   // mistakes waiting in each subject's mistake book (kept in this browser)
   let total = 0;

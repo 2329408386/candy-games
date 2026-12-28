@@ -48,7 +48,7 @@
 
 ## 视频（`core/videos.py`、`tools/videos.py`）
 - 首页「视频」：语文课文（316 个）和数学人教版（445 个）。网站只放封面、标题、时长（`sites/<学科>/videos.json`、`shared-static/video/`），视频本身在百度网盘，一学期一科一个分享。
-- 开通了这一册的账号（`account_terms`，和「测试」相同）看到「打开百度网盘」、提取码和「复制链接」；没开通的只看到封面，链接不会出现在发给他的页面里。没填链接的册显示「整理中」。小程序里打不开网盘，只给「复制链接」（用小程序 `pages/pay/pay?copy=`）。
+- 开通了这一册的账号（`account_terms`，和「测试」相同）看到「打开百度网盘」、提取码和「复制链接」；没开通的只看到封面，链接不会出现在发给他的页面里。没填链接的册显示「整理中」。小程序里打不开网盘，只给「复制链接」（在网页里直接复制，不跳页；链接也显示出来，可长按复制）。复制的只有带提取码的网址，粘贴到浏览器地址栏也能打开。
 - 链接在后台「视频」（`/admin/videos`）填写：把网盘复制的整段文字粘贴进去即可，存在表 `video_links`，不进 git。
 - 目录和封面：`python tools/videos.py --build` 通过 `ssh nas` 只读 NAS 上的原片，只给没有封面的视频截图；封面不好时删掉那张 webp（需要时在 `COVER_AT` 指定秒数）再运行。`--check` 核对目录和封面，测试里会跑。
 - 传到网盘的是带「小程序:敏而惠学」水印的版本，在 NAS 的 `教学视频/临时/水印版` 生成；NAS 长期只留原片。
@@ -63,7 +63,7 @@
 - 代码 `core/shop.py`（购买页 `/buy`、下单、回调、后台「订单」`/admin/orders`）、`core/wxpay.py`（微信支付 API v3，自己签名验签，不用 SDK）、`core/wxlogin.py`（电脑微信扫码登录）；小程序 `miniprogram/pages/pay`。
 - 价格：一学期一科 19.9 元（`shop.PRICE`，单位分），按「学科 × 学期」买，可以一次选多项；已开通的不能再买。付款后自动加到账号的 `account_terms`，发一条「购买成功」消息。
 - 安卓小程序：网页下 JSAPI 单，跳到小程序原生页 `pages/pay/pay` 调 `wx.requestPayment`，付完返回网页轮询结果。没登录的访客直接用这个微信新建账号（有授权码，显示在「我的」）。
-- iOS 小程序：虚拟商品不能用普通微信支付，购买页只提示用安卓手机或电脑购买，并给出可复制的网址 `https://ihuixue.com.cn/buy`（复制走小程序原生页 `pages/pay/pay?copy=`）。其他手机浏览器同样提示。
+- iOS 小程序：虚拟商品不能用普通微信支付，购买页只提示用安卓手机或电脑购买，并给出可复制的网址 `https://ihuixue.com.cn/buy`（在网页里直接复制）。其他手机浏览器同样提示。
 - 电脑：先「微信扫码登录」（`/wxlogin`，小程序码 `wxacode.getUnlimited`，scene `l<token>`；小程序 `pages/web/web` 收到 scene 打开 `/wxlogin/scan` 确认）。确认后电脑和手机是同一个账号：这个微信已绑定的账号 > 电脑上已登录且没绑微信的账号 > 手机上的账号 > 新建账号。然后下 Native 单，页面显示二维码（`segno` 生成），手机微信扫码付款。
 - 到账：微信回调 `/pay/notify`（验签 + 解密，免 CSRF）或页面轮询 `/api/pay/status`（回调没到时每 3 秒向微信查单）都会调用 `shop.fulfil`，每单只开通一次；金额不符的标为「金额不符待核对」不开通。订单 30 分钟内有效，过期查单时关单。后台「订单」可「查单」补开；退款在商户平台操作后，到授权码详情去掉对应学期。
 - 服务器 `secret.env`：`WXPAY_MCHID`、`WXPAY_SERIAL`（商户证书序列号）、`WXPAY_KEY_FILE`（`apiclient_key.pem`）、`WXPAY_APIV3_KEY`、`WXPAY_PUB_KEY_ID`、`WXPAY_PUB_KEY_FILE`（微信支付公钥），以及已有的 `WX_APPID`、`WX_SECRET`；可选 `WXPAY_NOTIFY_URL`、`WX_ENV_VERSION`（小程序码打开的版本，默认 release）。密钥文件放在 `/var/lib/candy-games/wxpay/`（只有 candy-games 用户可读），都不进 git。没配齐时购买页提示联系管理员。

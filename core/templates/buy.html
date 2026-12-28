@@ -137,12 +137,10 @@
     const copy = document.getElementById('buy-copy');
     if (copy) copy.addEventListener('click', () => {
       const input = document.getElementById('buy-url');
-      input.select();
+      input.focus(); input.select(); input.setSelectionRange(0, input.value.length);
       let ok = false;
       try { ok = document.execCommand('copy'); } catch {}
-      // the mini program's own clipboard is the reliable one in a web-view
-      if (window.wx && wx.miniProgram) wx.miniProgram.navigateTo({url: '/pages/pay/pay?copy=' + encodeURIComponent(input.value)});
-      else if (!ok) { say('请长按网址手动复制'); return; }
+      if (!ok) { say('请长按网址手动复制'); return; }
       say('网址已复制，请在电脑浏览器里打开');
     });
 
