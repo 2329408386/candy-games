@@ -22,7 +22,7 @@
               <form method="post" class="video-form">
                 <input type="hidden" name="csrf" value="{{csrf()}}">
                 <input type="hidden" name="subject" value="{{r.subject}}"><input type="hidden" name="edition" value="{{r.edition}}"><input type="hidden" name="term" value="{{r.term}}">
-                <input name="share" value="{{r.link.copy if r.link}}" placeholder="整理中 · 粘贴百度网盘分享" aria-label="{{r.name}}的分享链接" maxlength="1000" autocomplete="off">
+                <input name="share" value="{{r.link.text if r.link}}" placeholder="整理中 · 粘贴百度网盘分享" aria-label="{{r.name}}的分享链接" maxlength="1000" autocomplete="off">
                 <button>保存</button>{% if r.link %}<a class="text-button" href="{{r.link.url}}" target="_blank" rel="noopener noreferrer">打开</a>{% endif %}
               </form>
             </td>

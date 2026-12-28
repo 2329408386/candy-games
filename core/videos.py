@@ -43,7 +43,7 @@ def link_of(subject, edition, term):
         return None
     url, code = row
     full = url + (("&" if "?" in url else "?") + "pwd=" + code if code else "")
-    return {"url": full, "code": code, "copy": f"链接: {full}" + (f" 提取码: {code}" if code else "")}
+    return {"url": full, "code": code, "text": f"链接: {full}" + (f" 提取码: {code}" if code else "")}
 
 
 def for_term(subject, term, edition, held):

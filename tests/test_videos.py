@@ -79,7 +79,11 @@ def test_back_office(db):
     save(SHARE, term="g9-t1")
     assert stored(db) == []
     save(SHARE)
-    save("")
+    admin = SiteClient("chinese")
+    admin.login()
+    html = admin.get("/admin/videos").get_data(as_text=True)
+    assert 'value="链接: https://pan.baidu.com/s/1AbC_dEf-123?pwd=x7k2 提取码: x7k2"' in html and "built-in" not in html
+    admin.post("/admin/videos", {"subject": "chinese", "edition": "", "term": "g3-t1", "share": ""})
     assert stored(db) == []
 
 
